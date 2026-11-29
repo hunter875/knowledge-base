@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Second Brain — Lưu chat ChatGPT & Knowledge Base",
+  "version": "2.1.0",
+  "description": "Thu thập phiên ChatGPT siêu dài (không giới hạn 70k ký tự) đẩy thẳng vào D:\\knowledge-base\\inbox\\dump.md & Clipboard.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite", "storage"],
+  "host_permissions": ["http://127.0.0.1:8765/*", "http://127.0.0.1:8766/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "incognito": "not_allowed",
+  "action": {
+    "default_title": "Knowledge Base & Second Brain",
+    "default_popup": "popup.html"
+  }
+}

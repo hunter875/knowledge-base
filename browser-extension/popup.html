@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Knowledge Base & Second Brain</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="capture.js" defer></script>
+    <script src="popup.js" defer></script>
+    <script src="save.js" defer></script>
+  </head>
+  <body>
+    <h1>Knowledge Base Capture</h1>
+    <button id="send-kb" class="kb-primary" type="button" disabled>Quăng vào Knowledge Base (dump.md + Copy)</button>
+    <button id="copy" class="secondary" type="button" disabled>Chỉ sao chép toàn bộ chat</button>
+    <button id="download-md" class="secondary" type="button" hidden>Tải xuống file .md dự phòng</button>
+    <p id="status" role="status">Mở một cuộc trò chuyện ChatGPT đã lưu.</p>
+    <textarea id="transcript" aria-label="Văn bản cuộc trò chuyện" readonly hidden></textarea>
+    <hr>
+    <button id="preview-save" type="button" disabled>Xem trước để lưu vào Second Brain (8765)</button>
+    <form id="pair-form" hidden>
+      <label for="capture-token">Mã ghép nối từ kho tri thức</label>
+      <input id="capture-token" type="password" autocomplete="off" required>
+      <button type="submit">Ghép nối</button>
+    </form>
+    <section id="capture-review" hidden>
+      <p id="capture-details"></p>
+      <textarea id="capture-reviewed-text" readonly aria-label="Văn bản sẽ gửi"></textarea>
+      <button id="confirm-save" type="button">Gửi DeepSeek và lưu</button>
+    </section>
+    <p id="save-status" role="status"></p>
+    <button id="open-brain" type="button">Mở Second Brain 8765</button>
+  </body>
+</html>
