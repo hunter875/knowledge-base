@@ -6,7 +6,16 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 
 ## 1. Lĩnh vực Kiến thức Chung (`topics/`)
 
-*(Chưa có bài viết nào — sẽ tự động cập nhật khi xử lý dữ liệu)*
+### Tiếng Anh Giao Tiếp (`topics/english-speaking/`) — 9 bài · [Mở mục lục nhánh `_index.md`](./topics/english-speaking/_index.md)
+- [Tổng quan Phương pháp Học Nói Tiếng Anh & Lộ trình](./topics/english-speaking/tong-quan-phuong-phap-va-lo-trinh.md) — 12 phương pháp học nói, Chunking + Sentence Patterns, lịch 30 phút/ngày.
+- [Giai đoạn 1 – Xây dựng Phản xạ Tạo câu](./topics/english-speaking/giai-doan-01-phan-xa-tao-cau.md) — 15 patterns, 40 chunks nền tảng & 8 lỗi ngữ pháp cơ bản.
+- [Giai đoạn 2 – Mở rộng Câu và Phát triển Nội dung](./topics/english-speaking/giai-doan-02-mo-rong-cau.md) — 15 patterns, 50 chunks, kỹ thuật 5W1H & 6 mô hình mở rộng ý.
+- [Giai đoạn 3 – Liên kết và Triển khai Ý tưởng](./topics/english-speaking/giai-doan-03-lien-ket-trien-khai-y.md) — Liên kết mạch lạc, mô hình PREP & nói 60–90 giây có trọng tâm.
+- [Giai đoạn 4 – Kể chuyện, Trải nghiệm và Cảm xúc](./topics/english-speaking/giai-doan-04-ke-chuyen-cam-xuc.md) — Kể chuyện quá khứ theo trình tự, cảm xúc và bài học rút ra.
+- [Giai đoạn 5 – Quan điểm, Lập luận và Phản biện](./topics/english-speaking/giai-doan-05-quan-diem-lap-luan-phan-bien.md) — Trình bày quan điểm, so sánh trade-off, phản biện & bảo vệ lập luận.
+- [Giai đoạn 6 – Hội thoại Tự nhiên và Ứng biến](./topics/english-speaking/giai-doan-06-hoi-thoai-ung-bien.md) — Duy trì hội thoại không kịch bản, đặt câu hỏi tiếp nối và paraphrase.
+- [Giai đoạn 7 – Tự động hóa Phản xạ và Sự Trôi chảy](./topics/english-speaking/giai-doan-07-tu-dong-hoa-troi-chay.md) — Rút ngắn độ trễ tư duy, kỹ thuật 4-3-2 và tự động hóa phản xạ nói.
+- [Giai đoạn 8 – Sắc thái Ngôn ngữ và Diễn đạt Nâng cao](./topics/english-speaking/giai-doan-08-sac-thai-dien-dat-nang-cao.md) — Kiểm soát sắc thái, hedging, ngữ vực (register) và diễn đạt tinh tế.
 
 ---
 
