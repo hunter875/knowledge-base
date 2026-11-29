@@ -1,28 +1,34 @@
 # Knowledge Base
 
-Kho lưu trữ tài liệu Markdown (`.md`) cá nhân, đồng bộ giữa máy tính và điện thoại qua GitHub.
+Kho lưu trữ tri thức Markdown (`.md`) & PDF cá nhân — thu thập nhanh bằng phím tắt, làm sạch & phân loại tự động từ nguồn AI, đọc offline trên điện thoại qua GitHub + Obsidian.
 
-## Cấu trúc thư mục
+- Bản đồ tra cứu toàn kho: **[INDEX.md](./INDEX.md)**
+- Đặc tả kiến trúc 2 tầng & xử lý biên: **[WORKFLOW.md](./WORKFLOW.md)**
 
-- `docs/` — Tài liệu kỹ thuật, hướng dẫn, tài liệu tham khảo dài hạn.
-- `notes/` — Ghi chú nhanh, ý tưởng, nhật ký học tập/làm việc.
-- `assets/` — Hình ảnh, sơ đồ hoặc tệp đính kèm chèn trong file `.md`.
+---
 
-## Cách sử dụng nhanh trên máy tính
+## Cấu trúc Thư mục
 
-1. Mở thư mục `D:\knowledge-base` bằng **Obsidian** (chọn *Open folder as vault*) hoặc **VS Code**.
-2. Đẩy tài liệu mới lên GitHub:
-   ```bash
-   git add .
-   git commit -m "Cap nhat tai lieu"
-   git push
-   ```
-3. Kéo tài liệu mới nhất về máy:
-   ```bash
-   git pull
-   ```
+| Đường dẫn | Vai trò |
+| :--- | :--- |
+| `inbox/` | Phễu hứng nháp (`dump.md` + PDF thô). Đã chặn bởi `.gitignore`, tự động làm sạch sau mỗi lần xử lý. |
+| `topics/` | **Kiến thức chung** tái sử dụng cho mọi dự án (tự sinh `_index.md` khi nhánh đạt `>= 5` bài). |
+| `projects/` | **Kiến thức gắn với dự án cụ thể** (VD: `projects/edumatch/`), có link tham chiếu sang `topics/`. |
+| `notes/` | Ghi chú ngắn độc lập hoặc mảnh chờ phân loại (`cho-phan-loai.md`). |
+| `assets/pdfs/` | Toàn bộ file PDF gốc (`< 95MB`) đẩy lên GitHub kèm bản tóm tắt `.md`. |
+| `scripts/` | Bộ script kiểm soát cứng: Hotkey `Ctrl+Alt+S`, quét bản đồ kho, ẩn Secret, kiểm tra link 404 & đồng bộ Git. |
 
-## Cách đọc và đồng bộ trên điện thoại
+---
 
-- **Chỉ đọc & tìm kiếm nhanh:** Cài app **GitHub Mobile** (iOS/Android), đăng nhập tài khoản `hunter875` và mở repo `knowledge-base`.
-- **Đọc offline + sửa + tìm kiếm nâng cao:** Cài **Obsidian** kèm app đồng bộ Git (**GitSync** trên Android hoặc **Working Copy** trên iOS), hoặc bật plugin **Obsidian Git** để tự động pull/push với repo này.
+## Cách Sử dụng Hàng ngày
+
+### Bước 1 — Trong lúc đi Research (Thu thập không đứt mạch)
+- **Cách A (Phím tắt ngầm — khuyên dùng):** Chạy 1 lần file `Bat-Phim-Tat-CtrlAltS.vbs` (có biểu tượng dưới khay hệ thống). Đang đọc web/chat AI thấy đoạn hay: bấm `Ctrl + C` ➔ bấm **`Ctrl + Alt + S`**.
+- **Cách B (Dán dồn):** Mở `inbox/dump.md` và `Ctrl + V` liên tiếp các đoạn hội thoại dài.
+- **Cách C (File PDF / Ảnh):** Kéo thả thẳng file vào thư mục `inbox/`.
+
+### Bước 2 — Cuối buổi Research (Xử lý & Đẩy lên Git tự động A–Z)
+Ở bất kỳ cửa sổ chat Antigravity nào trên máy, chỉ cần nhắn:
+> **"dọn inbox"** *(hoặc dán thẳng đoạn chat kèm câu **"lưu kho"**)*
+
+Hệ thống sẽ tự động chạy trọn gói từ lọc nhiễu, xé chủ đề, ghép code, gộp bài, tóm tắt PDF, kiểm tra Secret + đứt link và `git push` thẳng lên GitHub để điện thoại đồng bộ đọc offline.

@@ -3,6 +3,18 @@
 Thumbs.db
 Desktop.ini
 
+# Inbox: chỉ giữ khung hướng dẫn, KHÔNG đẩy dữ liệu nháp thô hoặc mã hash tạm lên GitHub
+inbox/*
+!inbox/.gitkeep
+!inbox/README.md
+
+# File vượt giới hạn an toàn 95MB của GitHub (chỉ giữ trên máy để tránh lỗi git push)
+local_oversized/*
+!local_oversized/.gitkeep
+
+# PID / state file của trình lắng nghe phím tắt chạy ngầm
+scripts/.hotkey.pid
+
 # Obsidian temporary/session files (tránh xung đột khi đồng bộ điện thoại & máy tính)
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
