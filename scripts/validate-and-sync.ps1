@@ -99,7 +99,26 @@ try {
     }
     Write-Host "Link & Structure Validator: OK (0 broken links across $($checkFiles.Count) markdown files)." -ForegroundColor Green
 
-    # Buoc 5: Don sach inbox/ neu truyen co -CleanInbox
+    if ($DryRun) {
+        Write-Host "DryRun hoan tat — bo qua git commit, push va don inbox." -ForegroundColor Yellow
+        exit 0
+    }
+
+    # Buoc 5: Pull --rebase, Commit & Push len GitHub TRUOC khi xoa nhap
+    git pull --rebase --autostash origin main
+    git add -A
+
+    $status = git status --porcelain
+    if ($status) {
+        git commit -m $Message
+        git push origin main
+        $hash = git rev-parse --short HEAD
+        Write-Host "SUCCESS: Da commit [$hash] va push len https://github.com/hunter875/knowledge-base !" -ForegroundColor Green
+    } else {
+        Write-Host "Khong co thay doi moi can push len GitHub."
+    }
+
+    # Buoc 6: CHI don sach inbox/ va reset dump.md SAU KHI git push da thanh cong 100%
     if ($CleanInbox) {
         $inboxDir = Join-Path $RepoRoot "inbox"
         $dumpFile = Join-Path $inboxDir "dump.md"
@@ -114,29 +133,8 @@ Sau khi gọi "dọn inbox", AI sẽ xử lý hết nội dung ở đây và là
         Get-ChildItem -Path $inboxDir -Force -ErrorAction SilentlyContinue |
             Where-Object { $_.Name -notin @("dump.md", "README.md", ".gitkeep") } |
             Remove-Item -Recurse -Force
-        Write-Host "Da lam sach inbox/ va reset dump.md cho phien tiep theo." -ForegroundColor Cyan
+        Write-Host "Da tu dong clear dump.md va don sach inbox/ sau khi push thanh cong." -ForegroundColor Cyan
     }
-
-    if ($DryRun) {
-        Write-Host "DryRun hoan tat — bo qua git commit & push." -ForegroundColor Yellow
-        exit 0
-    }
-
-    # Buoc 6: Pull --rebase, Commit & Push len GitHub
-    git pull --rebase --autostash origin main
-    git add -A
-
-    $status = git status --porcelain
-    if (-not $status) {
-        Write-Host "Khong co thay doi moi can push len GitHub."
-        exit 0
-    }
-
-    git commit -m $Message
-    git push origin main
-
-    $hash = git rev-parse --short HEAD
-    Write-Host "SUCCESS: Da commit [$hash] va push len https://github.com/hunter875/knowledge-base !" -ForegroundColor Green
 }
 finally {
     Pop-Location
