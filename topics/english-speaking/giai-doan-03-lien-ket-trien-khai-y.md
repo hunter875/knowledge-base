@@ -465,4 +465,148 @@ Mục tiêu đề xuất là đạt ít nhất **24/30 điểm** và không có 
 
 ---
 
+## Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+Phần phụ lục này cung cấp các bài nói mẫu hoàn chỉnh (60–90 giây), bảng phân tích cấu trúc và bài tập kích hoạt trí nhớ để bạn luyện đọc thành tiếng (Shadowing), lắp ghép ý tưởng và kiểm tra phản xạ ngay sau khi học các mô hình tư duy ở trên.
+
+### Bài học A — Mô hình PREP (Chủ đề: Làm việc từ xa / Remote Work)
+
+**Câu hỏi gợi mở:** *What do you think about working remotely? Do you think it is a good option for most people?*
+
+#### 1. Bài nói mẫu (60–90 giây)
+
+> **Personally speaking**, **I think the main thing is that** remote work is a great option for modern professionals, as long as we manage our time well.
+>
+> **The main reason is that** it saves a huge amount of time and gives us much more flexibility. **To be more specific**, we don't have to spend hours stuck in traffic every morning and evening. **For example**, **in my case**, working from home saves me nearly two hours a day, which I can use to exercise, cook a healthy meal, or learn a new skill. **On top of that**, working in a quiet space **can help me** focus much better on deep tasks without constant office interruptions.
+>
+> **However**, it is not completely perfect. **The problem is that** some people feel isolated or struggle to separate work from their personal life. **That's why** **what matters most is** setting clear boundaries and staying connected with teammates.
+>
+> **Overall, I think** remote work **has a positive effect on** both productivity and well-being if we know how to **find the right balance**.
+
+#### 2. Phân tích cấu trúc P–R–E–P
+
+| Thành phần | Câu mẫu trong bài | Patterns & Chunks trọng tâm |
+| --- | --- | --- |
+| **P — Point** (Nêu quan điểm) | *Personally speaking, I think the main thing is that remote work is a great option...* | `Personally speaking`, `I think the main thing is that...` |
+| **R — Reason** (Giải thích lý do) | *The main reason is that it saves a huge amount of time and gives us much more flexibility.* | `The main reason is that...`, `To be more specific` |
+| **E — Example** (Đưa ví dụ + mở rộng) | *For example, in my case, working from home saves me nearly two hours a day... On top of that...* | `For example`, `in my case`, `On top of that`, `This can help me...` |
+| **P — Point** (Cân bằng & khẳng định lại) | *However, it is not completely perfect... Overall, I think remote work has a positive effect on...* | `However`, `The problem is that...`, `what matters most is...`, `Overall, I think...`, `find the right balance` |
+
+#### 3. 4 câu hỏi mở rộng thực tế (Follow-up Q&A)
+
+1. **Q:** *Don't you think people become less productive when working from home?*
+   **A:** **It depends on** the person's self-discipline. **In some cases**, people get distracted by chores or social media. **However**, if you have a clear daily schedule, remote work can actually **make a big difference** in your output.
+
+2. **Q:** *What is the biggest drawback of remote work, in your opinion?*
+   **A:** **To be honest**, **the first thing that comes to mind** is the lack of face-to-face communication. **In other words**, quick chats with colleagues don't happen naturally, which can sometimes slow down teamwork.
+
+3. **Q:** *Would you prefer full-time remote work or a hybrid schedule?*
+   **A:** **In my case**, I prefer a hybrid model. **For one thing**, I still enjoy meeting teammates in person a couple of days a week. **At the same time**, working from home the rest of the week lets me **focus on what matters** without commuting.
+
+4. **Q:** *Do you think remote work will remain popular in the future?*
+   **A:** **As far as I know**, many tech and international companies are keeping flexible policies. **In the long run**, offering remote options helps companies attract better talent from different cities or even countries.
+
+---
+
+### Bài học B — Mô hình Problem–Cause–Solution–Result (Chủ đề: Mất tập trung vì mạng xã hội)
+
+**Câu hỏi gợi mở:** *Do you ever have trouble staying focused when you study or work? How do you deal with it?*
+
+#### 1. Bài nói mẫu (60–90 giây)
+
+> **To be honest**, **the problem is that** I often lose focus because of social media whenever I try to study or work. Even when I sit down with a clear plan, I end up scrolling through short videos for thirty minutes without noticing.
+>
+> **The main reason is that** my phone is always right next to me, and constant notifications easily break my concentration. **Another reason is that** checking social media has become an automatic habit whenever a task feels boring or difficult. **As a result**, it **has a negative impact on** my productivity, and I often have to stay up late to finish my work.
+>
+> **One way to deal with this is to** put my phone in another room and turn off non-essential notifications during focus sessions. **In addition to that**, I use a 25-minute timer so I only check my messages during short breaks.
+>
+> Once I **put it into practice**, I noticed a clear change. **This can help me** finish my tasks faster and feel less stressed. **In the long run**, controlling this habit will definitely **make a big difference** in my daily life.
+
+#### 2. Phân tích từng bước theo Pattern
+
+| Bước | Chức năng | Patterns & Chunks đã dùng |
+| --- | --- | --- |
+| **1. Problem** | Nêu thẳng vấn đề và biểu hiện cụ thể | `To be honest`, `the problem is that...` |
+| **2. Cause** | Nêu nguyên nhân chính + nguyên nhân bổ sung + hệ quả | `The main reason is that...`, `Another reason is that...`, `As a result`, `have a negative impact on` |
+| **3. Solution** | Đề xuất hành động thực tế có thể làm ngay | `One way to deal with this is to...`, `In addition to that` |
+| **4. Result** | Nêu lợi ích ngắn hạn và dài hạn sau khi áp dụng | `put it into practice`, `This can help me...`, `In the long run`, `make a big difference` |
+
+#### 3. 5 câu luyện thay thế (Substitution Drills)
+
+Đọc to từng câu, sau đó tự thay cụm **in đậm** bằng tình huống thật của bạn:
+
+1. **The problem is that** I often **check my phone right after waking up**, which wastes my entire morning.
+2. **The main reason is that** I **don't set a clear time limit for my screen time**.
+3. **As a result**, this habit **has a negative impact on** **my sleep quality and my mood the next day**.
+4. **One way to deal with this is to** **keep my phone away from my desk while I am working**.
+5. **In the long run**, building better focus **can help me** **learn new skills much faster**.
+
+---
+
+### Bài học C — Mô hình Compare & Contrast (Chủ đề: Tự học vs Học ở lớp)
+
+**Câu hỏi gợi mở:** *Do you prefer self-study or learning in a classroom with a teacher?*
+
+#### 1. Bài nói mẫu (60–90 giây)
+
+> **When it comes to** learning a new skill, both self-study and classroom learning have their own strengths.
+>
+> **One thing I like about** self-study **is** the freedom to learn at my own pace. **For example**, if I don't understand a topic, I can pause, replay a video, or search for extra explanations right away. **At the same time**, it is much more affordable and fits easily into a busy schedule.
+>
+> **On the other hand**, learning in a classroom gives you a clear structure and direct feedback from a teacher. **Apart from that**, studying with classmates keeps you motivated and makes it easier to ask questions in real time. **In some cases**, self-study can **lead to a problem** where learners give up easily because nobody is checking their progress.
+>
+> **At the end of the day**, **it depends on** what I am learning. **In my case**, I prefer taking a class to build a solid foundation, and then using self-study to practice deeper on my own. **To sum it up**, combining both methods usually works best.
+
+#### 2. Bảng cụm từ So sánh & Tương phản (Comparison Phrases)
+
+| Nhóm chức năng | Cụm từ / Mẫu câu | Ví dụ nhanh |
+| --- | --- | --- |
+| **Mở đầu so sánh** | `When it comes to...`, `Both A and B have their own strengths.` | *When it comes to learning English, both methods are useful.* |
+| **Nêu ưu điểm A** | `One thing I like about A is...`, `At the same time...` | *One thing I like about self-study is its flexibility.* |
+| **Chuyển sang mặt đối lập B** | `On the other hand...`, `However...`, `Whereas...` | *On the other hand, a classroom offers instant feedback.* |
+| **Bổ sung khía cạnh** | `Apart from that...`, `In addition to that...`, `On top of that...` | *Apart from that, classmates help you stay accountable.* |
+| **Xét điều kiện & chốt lựa chọn** | `It depends on...`, `In my case...`, `At the end of the day...`, `To sum it up...` | *At the end of the day, it depends on your learning style.* |
+
+#### 3. 6 Flashcards Active Recall (Việt → Anh)
+
+Tự nói thành tiếng câu tiếng Anh bằng patterns/chunks của Giai đoạn 3 trước khi mở đáp án gợi ý:
+
+1. **Flashcard 1:** *"Thành thật mà nói, vấn đề là tôi hay bị mất tập trung khi làm việc ở nhà."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **To be honest**, **the problem is that** I often get distracted when I work from home.
+   </details>
+
+2. **Flashcard 2:** *"Một lý do khác là tự học giúp tôi chủ động quản lý thời gian của mình."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **Another reason is that** self-study **helps me** manage my own time.
+   </details>
+
+3. **Flashcard 3:** *"Mặt khác, học trên lớp cho phép bạn nhận phản hồi trực tiếp từ giáo viên."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **On the other hand**, learning in a classroom allows you to get direct feedback from a teacher.
+   </details>
+
+4. **Flashcard 4:** *"Một cách để giải quyết chuyện này là tắt hết thông báo trên điện thoại khi học."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **One way to deal with this is to** turn off all phone notifications while studying.
+   </details>
+
+5. **Flashcard 5:** *"Hệ quả là thói quen này có tác động tiêu cực đến năng suất làm việc của tôi."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **As a result**, this habit **has a negative impact on** my work productivity.
+   </details>
+
+6. **Flashcard 6:** *"Xét cho cùng, điều quan trọng nhất là tìm ra sự cân bằng phù hợp với bản thân."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **At the end of the day**, **what matters most is** **finding the right balance** for yourself.
+   </details>
+
+---
+
 [← Giai đoạn 2](./giai-doan-02-mo-rong-cau.md) | [Mục lục](./_index.md) | [Giai đoạn 4 →](./giai-doan-04-ke-chuyen-cam-xuc.md)

@@ -212,4 +212,83 @@ summary: "Giáo trình 14 ngày (15 Sentence Patterns mới, 50 Chunks mới) á
 
 ---
 
+## 8. Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+### Bài học A (Ngày 17–19) — Mục đích, Thời lượng & Tần suất (`so that`, `spend`, `it takes me`, `at least`)
+
+**Đoạn nói mẫu (60–75 giây — Chủ đề: Quản lý thời gian & Học tập):**
+> **I spend about 45 minutes practicing English** every evening **so that I can** communicate more naturally at work. **It takes me about 10 minutes to review** old chunks before I learn new ones. **I try to practice at least five times a week** on a regular basis. **It helps me improve my concentration** and **make steady progress**. **That's why I** always protect my evening schedule.
+
+**Luyện mở rộng câu 4 tầng (Sentence Expansion Drill):**
+- *Tầng 1:* `I study English.`
+- *Tầng 2 (+ Thời lượng & Tần suất):* `I spend 30 minutes studying English at least five times a week.`
+- *Tầng 3 (+ Mục đích):* `I spend 30 minutes studying English at least five times a week so that I can broaden my knowledge and boost my confidence.`
+- *Tầng 4 (+ Ngoại lệ):* `Even though I sometimes run out of time on busy days, I still review a few chunks before going to bed.`
+
+---
+
+### Bài học B (Ngày 21–23) — Tương phản, Thay thế & Sự thay đổi (`Even though`, `Instead of`, `I used to..., but now...`)
+
+**Đoạn nói mẫu (60–90 giây — Chủ đề: Thay đổi lối sống):**
+> **I used to stay up late** scrolling on my phone, **but now I** try to go to bed before 11 p.m. **Instead of playing video games** after a long day, **I usually go for a walk** around my neighborhood. **Even though I get distracted easily** at first, **I'm making an effort to stick to a plan** and **take things step by step**. **It helps me feel more relaxed** and **become more productive** the next morning.
+
+**5 câu thay thế thực tế:**
+1. `Instead of complaining about a problem, I try to figure out how to solve it.`
+2. `Even though I struggled with speaking at first, I can now see an improvement.`
+3. `I used to lose motivation quickly, but now I set realistic goals and make small changes.`
+4. `I sometimes work at a cafe depending on my schedule, especially when I need to stay focused.`
+5. `It takes me about 25 minutes to commute to work, so I listen to podcasts to make better use of my time.`
+
+---
+
+### Bài học C (Ngày 24–26) — Hội thoại Thực chiến theo Công thức `Answer + Extra Info + Reason`
+
+**Role-play (6 lượt — Chủ đề: Cuối tuần & Bạn bè):**
+- **A:** Do you usually go out on weekends?
+- **B:** It depends on my energy level. **If I feel stressed** after a long week, **I usually stay home** to **get some rest** because **it helps me clear my mind**. How about you?
+- **A:** I usually meet up with friends. Do you still keep in touch with your university friends?
+- **B:** Yes, **from time to time**. **Even though we're all busy**, **we try to meet at least once a month** **so that we can spend quality time together** and **share our thoughts**.
+- **A:** What do you guys usually do when you meet?
+- **B:** **Instead of going to noisy places**, **we usually find a quiet coffee shop** because **it's easier to talk** and **get to know each other better**.
+
+**Flashcard Active Recall (Việt → Anh — Tự nói thành tiếng rồi bấm mở đáp án):**
+
+1. *Mỗi khi cảm thấy căng thẳng sau một ngày dài, tôi thường đi dạo để giải tỏa đầu óc.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>Whenever I feel stressed after a long day, I usually go for a walk to clear my mind.</code>
+</details>
+
+2. *Tôi mất khoảng 20 phút để đi làm, nên tôi thường nghe tiếng Anh để tận dụng thời gian tốt hơn.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>It takes me about 20 minutes to get to work, so I usually listen to English to make better use of my time.</code>
+</details>
+
+3. *Mặc dù tôi đôi khi dễ bị phân tâm, tôi vẫn cố gắng bám sát kế hoạch ít nhất 5 ngày mỗi tuần.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>Even though I sometimes get distracted easily, I still try to stick to a plan at least five days a week.</code>
+</details>
+
+4. *Thay vì thức khuya lướt điện thoại, bây giờ tôi dành 30 phút đọc sách trước khi đi ngủ.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>Instead of staying up late scrolling on my phone, I now spend 30 minutes reading books before going to bed.</code>
+</details>
+
+5. *Trước đây tôi rất hay mất động lực, nhưng giờ tôi đặt mục tiêu thực tế và làm từng bước một.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>I used to lose motivation easily, but now I set realistic goals and take things step by step.</code>
+</details>
+
+6. *Đó là lý do tại sao tôi luyện tập đều đặn để có thể tăng sự tự tin khi giao tiếp.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>That's why I practice on a regular basis so that I can boost my confidence when communicating.</code>
+</details>
+
+---
+
 [← Giai đoạn 1](./giai-doan-01-phan-xa-tao-cau.md) | [Mục lục](./_index.md) | [Giai đoạn 3 →](./giai-doan-03-lien-ket-trien-khai-y.md)

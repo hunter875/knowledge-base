@@ -573,4 +573,125 @@ Giai đoạn 6 sẽ tập trung vào **Conversation Intelligence**: bắt đầu
 
 ---
 
+## Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+Phần phụ lục này cung cấp các bài nói mẫu hoàn chỉnh, bảng nâng cấp sắc thái (hedging), hội thoại phản biện thực tế và bài tập Active Recall để bạn luyện nói thành tiếng (shadowing) và tự thay thế ý tưởng theo đúng cấu trúc của Giai đoạn 5.
+
+### Bài học A — Mô hình CER + Phản biện
+
+- **Chủ đề:** *Will AI completely replace software developers?* (AI có thay thế hoàn toàn lập trình viên không?)
+- **Mục tiêu:** Nói liền mạch khoảng **2 phút** (~260 từ), kết hợp đầy đủ **Claim → Evidence → Reasoning → Counterargument → Rebuttal → Conclusion**, sử dụng các patterns/chunks Giai đoạn 5 và hedging (in đậm).
+
+> **[Claim — Nêu quan điểm]**  
+> **From my point of view**, AI is changing the software industry rapidly, **but I'm not entirely convinced that** it will completely replace human developers anytime soon.
+>
+> **[Evidence — Thông tin hỗ trợ]**  
+> **Based on personal experience** and what I've seen in tech teams, AI tools are great at writing boilerplate code, fixing simple bugs, or explaining unfamiliar syntax. However, when a project involves complex business rules or unclear client requirements, AI **often** makes mistakes or misses the bigger picture.
+>
+> **[Reasoning — Giải thích mối liên hệ]**  
+> **I would argue that** coding is only one part of a developer's job. A big part of software engineering is understanding human needs, making architectural trade-offs, and taking responsibility when something breaks in production. Because of that, **having a powerful AI tool doesn't necessarily mean that** companies no longer need experienced engineers to guide it.
+>
+> **[Counterargument — Quan điểm đối lập]**  
+> **I can understand why some people believe that** junior coding jobs might shrink. **That's true in some cases**, especially for repetitive tasks that can easily be automated.
+>
+> **[Rebuttal — Phản biện]**  
+> **That being said**, **I see it another way**. Instead of wiping out the profession, AI **is more likely to** change the developer's role from writing every single line of code to reviewing, designing, and solving higher-level problems. **The real question is whether** developers can adapt and learn how to work effectively with AI.
+>
+> **[Conclusion — Kết luận]**  
+> **Taking everything into account**, **ultimately, I believe that** AI won't replace programmers completely — **it's much more likely that** developers who use AI well will replace those who don't.
+
+> [!TIP]
+> **Cách luyện tập:** Đọc thành tiếng 2 lần để quen nhịp nối ý, sau đó giữ nguyên các cụm in đậm và đổi chủ đề sang *AI trong giáo dục* hoặc *AI trong thiết kế đồ họa*.
+
+---
+
+### Bài học B — Mô hình Cost–Benefit Analysis & Nâng cấp Hedging
+
+- **Chủ đề:** *Starting a business early vs. Working a corporate job to gain experience first* (Khởi nghiệp sớm hay đi làm tích lũy kinh nghiệm trước?)
+
+#### 1. Khung phân tích nhanh (Benefits vs. Costs)
+
+| Phương án | Lợi ích chính (Benefits) | Chi phí & Đánh đổi (Costs / Trade-offs) |
+| --- | --- | --- |
+| **Khởi nghiệp sớm** | Tự chủ cao, học nhanh qua thực chiến, cơ hội bứt phá lớn | Rủi ro tài chính cao, thiếu kinh nghiệm quản lý & mạng lưới quan hệ |
+| **Đi làm tích lũy trước** | Thu nhập ổn định, học quy trình bài bản, xây dựng mối quan hệ | Ít linh hoạt hơn, dễ quen vùng an toàn, mất nhiều năm trước khi tự làm |
+
+#### 2. Bài nói phân tích cân bằng (~1,5–2 phút)
+
+> When deciding whether to start a business early or get a corporate job first, it's important to **weigh the pros and cons** carefully rather than **jumping to conclusions**.
+>
+> **One of the main benefits** of starting a business right away **is that** it **offers more flexibility** and forces you to learn quickly from real-world challenges. If you're young and don't have heavy family responsibilities yet, failure **might be worth the risk**. However, **the biggest drawback is that** starting without industry experience **often comes at a cost** — you **may** waste time and money making avoidable mistakes.
+>
+> **Compared to** entrepreneurship, working for an established company gives you a steady income, mentorship, and a chance to see how real systems operate. **The main difference between** the two paths **is** the level of risk and structure. Of course, choosing a stable job means you have to **make a trade-off**: you give up some independence in exchange for financial security.
+>
+> **As far as I'm concerned**, there is no single right answer because it **depends on the circumstances**. **Personally, I would rather** work in the industry for a couple of years **than** launch a startup with zero background. **Taking everything into account**, **it would be better to** build a solid foundation of skills and savings first, so you can **make an informed decision** when the right opportunity comes along.
+
+#### 3. 5 nâng cấp Hedging (Từ Cực đoan / Thẳng thừng → Sắc thái / Thuyết phục)
+
+| # | Cách nói cực đoan / thẳng thừng (Blunt) | Cách nói có sắc thái & thuyết phục (Nuanced / Hedged) | Kỹ thuật áp dụng |
+| --- | --- | --- | --- |
+| 1 | Starting a business young always fails. | Starting a business without experience **can be quite risky**, and **there is no guarantee** of success. | Thay *always* bằng *can be* + *there is no guarantee* |
+| 2 | Corporate jobs are boring and useless. | Corporate jobs **may feel** restrictive **to some extent**, **though** they **often** provide valuable structure. | Dùng *may*, *to some extent*, *often* + nhượng bộ |
+| 3 | You are completely wrong about this. | **I see where you're coming from**, **but** I look at it a little differently. | Công nhận góc nhìn thay vì phủ định thẳng |
+| 4 | Money is the only reason people work. | **While** salary is **definitely** an important factor, **it doesn't necessarily mean** it's the only motivation. | Dùng *while* + *doesn't necessarily mean* |
+| 5 | Everyone should start their own company. | **In most situations**, whether to start a company **is a matter of personal preference** and risk tolerance. | Thay *everyone should* bằng *in most situations* + *personal preference* |
+
+---
+
+### Bài học C — Hội thoại Phản biện Lịch sự & Active Recall
+
+- **Chủ đề tranh luận:** *Should young people work overtime as much as possible to get ahead faster?* (Người trẻ có nên làm việc cật lực tối đa để thăng tiến nhanh hơn không?)
+- **Khung áp dụng:** **Acknowledge** (Công nhận) → **Disagree** (Nêu bất đồng nhẹ) → **Explain** (Giải thích) → **Invite** (Mời phản hồi).
+
+#### 1. Hội thoại mẫu (6 lượt)
+
+- **Lượt 1 — Minh:** Honestly, I think people in their twenties should work as hard as possible, even weekends, if they want to get ahead fast. You can always rest later.
+- **Lượt 2 — You:** *(Acknowledge → Disagree → Explain → Invite)* **I can understand why you feel that way**, especially when the job market is so competitive. **I agree to some extent, but** I'm **not entirely convinced that** working nonstop is the smartest strategy. In my experience, pushing too hard for too long **usually** leads to burnout, which actually slows your progress down. **Have you considered** how sustainable that pace is over five or ten years?
+- **Lượt 3 — Minh:** Sure, burnout is a risk, but if you don't put in extra hours early on, someone else who does will get the promotion instead of you.
+- **Lượt 4 — You:** *(Acknowledge → Disagree → Explain)* **You have a valid point** — effort definitely matters. **That's true in some cases, but** working longer hours **doesn't necessarily mean** you're producing better results. **I would argue that** focusing on high-impact skills, building good relationships, and staying healthy **can be just as important as** putting in overtime.
+- **Lượt 5 — Minh:** Hmm, I guess I mostly equated "working hard" with "working long hours." Maybe quality of work counts more than I thought.
+- **Lượt 6 — You:** *(Điều chỉnh lập trường & Tổng kết)* Exactly. **That being said**, I don't think intense periods of work are always bad — **under the right conditions**, like launching a big project, putting in extra effort **can be worth it**. **Ultimately**, it's about finding a balance **within reasonable limits**. **What do you think** would be a healthy boundary for you?
+
+#### 2. Active Recall Flashcards (Việt → Anh)
+
+Tự nói câu tiếng Anh thành tiếng trước khi mở đáp án gợi ý:
+
+1. **Thẻ 1:** *"Theo quan điểm của tôi, làm việc chăm chỉ hơn không nhất thiết có nghĩa là bạn sẽ thành công hơn."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**From my point of view**, working harder **doesn't necessarily mean that** you'll be more successful.
+</details>
+
+2. **Thẻ 2:** *"Tôi hiểu góc nhìn của bạn, nhưng tôi nghĩ chúng ta cần cân nhắc cả những hậu quả lâu dài nữa."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**I see where you're coming from**, **but** I think we need to **consider the long-term consequences** as well. *(Hoặc: **I see your point, but**...)*
+</details>
+
+3. **Thẻ 3:** *"Một trong những lợi ích chính của làm việc từ xa là nó mang lại sự linh hoạt hơn, nhưng nhược điểm lớn nhất là dễ cảm thấy cô lập."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**One of the main benefits** of remote work **is that** it **offers more flexibility**, **but the biggest drawback is that** it can be easy to feel isolated.
+</details>
+
+4. **Thẻ 4:** *"Tôi đồng ý ở một mức độ nào đó, nhưng quyết định cuối cùng vẫn phụ thuộc vào hoàn cảnh của từng người."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**I agree to some extent, but** the final decision still **depends on the circumstances** of each person.
+</details>
+
+5. **Thẻ 5:** *"Tôi thà kiếm ít tiền hơn một chút nhưng có thời gian cho gia đình còn hơn là làm việc 70 tiếng mỗi tuần."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**I would rather** earn a bit less and have time for my family **than** work 70 hours a week.
+</details>
+
+6. **Thẻ 6:** *"Cân nhắc mọi yếu tố lại, cuối cùng tôi tin rằng việc tìm ra một giải pháp thực tế quan trọng hơn là tranh cãi ai đúng ai sai."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**Taking everything into account**, **ultimately, I believe that** **finding a practical solution** is more important than arguing about who's right or wrong.
+</details>
+
+---
+
 [← Giai đoạn 4](./giai-doan-04-ke-chuyen-cam-xuc.md) | [Mục lục](./_index.md) | [Giai đoạn 6 →](./giai-doan-06-hoi-thoai-ung-bien.md)

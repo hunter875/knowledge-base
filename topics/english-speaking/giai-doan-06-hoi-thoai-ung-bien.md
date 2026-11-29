@@ -524,4 +524,97 @@ Mục tiêu cuối cùng không phải là nói thật dài hay sử dụng từ
 
 ---
 
+## Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+Phần phụ lục này giúp bạn luyện trực tiếp các kỹ năng cốt lõi của Giai đoạn 6 trong tình huống giao tiếp đời thực: duy trì mạch hội thoại tự nhiên, xử lý quên từ đột ngột (Circumlocution) và sửa lỗi / câu giờ trôi chảy (Communication Repair).
+
+### Bài học A — Hội thoại Tự nhiên 8 lượt (ACF + Threading + Question Ladder)
+
+- **Chủ đề:** Trò chuyện với đồng nghiệp mới (Alex) tại khu vực pantry về công việc & sở thích.
+- **Lưu ý:** Chú ý phần chú thích `[Kỹ thuật]` ở mỗi lượt và các patterns/chunks Giai đoạn 6 được **in đậm**.
+
+- **Lượt 1 — You:** `[Initiation + Follow-up]` Hey Alex, **how's it going?** How's your first week on the team been so far?
+- **Lượt 2 — Alex:** `[ACF: Answer → Comment → Follow-up]` Pretty good, thanks! *(Answer)* Everyone's been super welcoming, though I'm still trying to get used to all the internal tools we use. *(Comment)* **What about you?** Have you been with the company long? *(Follow-up)*
+- **Lượt 3 — You:** `[ACF + Reflect–Relate]` Almost two years now. *(Answer)* **I know what you mean** about the tools — it took me at least a month to feel comfortable with them, so don't stress too much. *(Comment / Relate)* **Just out of curiosity**, **what made you decide to** join our team? *(Question Ladder — Level 3: Motivation)*
+- **Lượt 4 — Alex:** `[Answer + Threading hooks: "product design", "small startup", "hiking"]` Well, I used to work at a small startup, and I wanted to experience building products at a larger scale. Plus, the flexible hours here are great because I love going hiking on weekends.
+- **Lượt 5 — You:** `[Threading (chọn nhánh "hiking") + Question Ladder — Level 3]` **That sounds great!** **How did you get into** hiking?
+- **Lượt 6 — Alex:** `[Answer + Experience]` A friend dragged me up a mountain two years ago. I hated the first hour, honestly, but the view at the top completely hooked me.
+- **Lượt 7 — You:** `[Reflect–Relate + Question Ladder — Level 2 + Bridge]` **I can relate to that** — the hardest part is always getting started! **What do you like most about** it now? **Speaking of** outdoor stuff, **that reminds me of** a trail near Da Lat I visited last year.
+- **Lượt 8 — Alex:** `[Engagement + Follow-up]` For me, it's just disconnecting from screens for a whole day. Oh, really? **What was that like?** I've been meaning to plan a trip down there!
+
+> [!TIP]
+> **Mẹo thực hành:** Nhìn vào **Lượt 4** của Alex — có ít nhất 3 nhánh Threading (*small startup*, *flexible hours*, *hiking*). Hãy thử viết lại Lượt 5–8 bằng cách rẽ sang nhánh *small startup* (ví dụ: *"Oh, you worked at a startup? What was that like?"*).
+
+---
+
+### Bài học B — Thực hành Circumlocution (Diễn đạt vòng khi quên từ đột ngột)
+
+Khi đang nói và đột ngột quên một từ tiếng Anh, **đừng im lặng quá lâu hay dịch từng chữ từ tiếng Việt**. Hãy dùng cụm câu giờ nhẹ (`I can't think of the right word...`, `how should I put it?`) rồi mô tả theo 4 bộ khung (`It's when...`, `It's something that...`, `It's someone who...`, `It's kind of like...`).
+
+| # | Từ bị quên | Cách xử lý mượt mà ngay giữa câu | Khung sử dụng |
+| --- | --- | --- | --- |
+| 1 | **burnout** *(kiệt sức)* | *"After six months of overtime, I hit — **I can't think of the right word**, **it's when** you're so exhausted from work that you just have zero energy or motivation left."* | `I can't think of the right word` + `It's when...` |
+| 2 | **procrastinate** *(trì hoãn)* | *"I have a bad habit of — **how should I put it?** — **it's when** you keep delaying an important task and do random small things instead until the deadline."* | `How should I put it?` + `It's when...` |
+| 3 | **algorithm** *(thuật toán)* | *"Social media apps use — **I forgot the exact word**, **it's kind of like** a smart system or set of rules that decides which videos show up on your feed."* | `It's kind of like...` + mô tả chức năng |
+| 4 | **insomnia** *(chứng mất ngủ)* | *"Lately I've been dealing with — **what do you call it?** — **it's when** you lie awake in bed for hours and just can't fall asleep, even when you're really tired."* | `It's when...` + mô tả tình huống |
+| 5 | **commute** *(quãng đường đi làm hằng ngày)* | *"The worst part of my old job was the — **I can't remember the word**, **it's** the daily trip going back and forth between home and the office in heavy traffic."* | Mô tả hành động + ngữ cảnh |
+| 6 | **micromanage** *(quản lý vi mô / soi xét từng chi tiết)* | *"My previous boss used to — **how should I put it?** — **he was someone who** checked every tiny detail of our work and never let us make decisions on our own, **something along those lines**."* | `It's someone who...` + `something along those lines` |
+
+---
+
+### Bài học C — Xử lý Sửa lỗi & Câu giờ Tự nhiên (Communication Repair) & Active Recall
+
+- **Tình huống:** Hội thoại không kịch bản với một người bạn nước ngoài (Sam) về kế hoạch chuyển việc — có đủ các pha **câu giờ**, **nghe chưa rõ**, **làm rõ ý**, **tự sửa lỗi** và **quay lại chủ đề chính**.
+
+#### 1. Hội thoại mẫu (6 lượt)
+
+- **Lượt 1 — Sam:** Hey, I heard you're thinking about pivoting into product management. What's the main trigger for that?
+- **Lượt 2 — You:** *(Nghe chưa rõ / Làm rõ từ)* **Sorry, I didn't quite catch that** last part — **what do you mean by** "trigger"? **Do you mean** what made me want to switch?
+- **Lượt 3 — Sam:** Yeah, exactly! Like, what sparked the idea?
+- **Lượt 4 — You:** *(Câu giờ tự nhiên)* **That's a good question. Let me think for a second...** I guess I realized I enjoy talking to users and figuring out what they need more than just coding all day. So I don't like engineering anymore—
+- **Lượt 5 — You (tự ngắt để sửa ý):** *(Self-correction — Diễn đạt lại)* Actually, **sorry, that's not what I meant.** **Let me put it another way.** I still respect engineering, I just want to be closer to the business and customer side of the product.
+- **Lượt 6 — Sam:** Oh, that makes total sense! **Correct me if I'm wrong, but** having a technical background is actually a huge plus for a PM, right? **Anyway, getting back to** your timeline — when are you planning to make the move?
+
+#### 2. Active Recall Flashcards (Việt → Anh)
+
+Tự nói câu tiếng Anh thành tiếng trước khi mở đáp án gợi ý:
+
+1. **Thẻ 1:** *"Bạn bắt đầu thích nhiếp ảnh từ khi nào vậy? Điều gì bạn thích nhất ở bộ môn đó?"*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**How did you get into** photography? **What do you like most about** it?
+</details>
+
+2. **Thẻ 2:** *"Nhân tiện nhắc đến du lịch, chuyện đó làm tôi nhớ đến chuyến đi Đà Nẵng cùng mấy người bạn hồi năm ngoái."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**Speaking of** travelling, **that reminds me of** a trip to Da Nang I took with my friends last year.
+</details>
+
+3. **Thẻ 3:** *"Xin lỗi, tôi chưa nghe rõ lắm. Bạn có thể nói chậm hơn một chút được không?"*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**Sorry, I didn't quite catch that.** **Could you speak a little more slowly?**
+</details>
+
+4. **Thẻ 4:** *"Nếu tôi hiểu đúng thì bạn muốn dành 6 tháng tới để tập trung vào kỹ năng giao tiếp trước khi xin việc mới, phải không?"*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**So, if I understand correctly**, you want to spend the next six months focusing on communication skills before applying for a new job, right?
+</details>
+
+5. **Thẻ 5:** *"Cho tôi một chút thời gian để nghĩ nhé... À, để tôi diễn đạt lại theo cách khác cho rõ hơn."*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**Give me a second** to think... *(Hoặc: **Let me think for a second**...)* Actually, **let me put it another way** to make it clearer.
+</details>
+
+6. **Thẻ 6:** *"Sửa giúp tôi nếu tôi sai nhé, nhưng hình như trước đây bạn từng sống ở nước ngoài đúng không? Trải nghiệm đó thế nào?"*
+<details><summary>Xem đáp án gợi ý</summary>
+
+**Correct me if I'm wrong, but** you used to live abroad, didn't you? **What was that like?**
+</details>
+
+---
+
 [← Giai đoạn 5](./giai-doan-05-quan-diem-lap-luan-phan-bien.md) | [Mục lục](./_index.md) | [Giai đoạn 7 →](./giai-doan-07-tu-dong-hoa-troi-chay.md)

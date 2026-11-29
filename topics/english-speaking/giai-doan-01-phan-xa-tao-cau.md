@@ -194,4 +194,76 @@ summary: "Giáo trình 14 ngày (15 Sentence Patterns, 40 Chunks) hình thành p
 
 ---
 
+## 6. Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+### Bài học A (Ngày 2–3) — Sở thích & Sự ưu tiên (`I like`, `I'm interested in`, `I prefer to`)
+
+**Đoạn nói mẫu (30–45 giây — đọc thành tiếng 3 lần):**
+> In my free time, **I like listening to music** and **reading books**. Recently, **I'm interested in learning new things** about technology and self-improvement. On weekends, **I prefer to spend time with friends** at a quiet coffee shop rather than stay at home all day. **I usually have a good time** when we talk and **try something new** together.
+
+**Luyện thay thế nhanh (Substitution Drill):**
+- `I like` + `watching movies` / `playing video games` / `going for a walk` / `meeting new people`.
+- `I'm interested in` + `improving my skills` / `building good habits` / `solving problems` / `software development`.
+- `I prefer to` + `wake up early` / `work in a quiet place` / `study in the morning` / `take a short break after lunch`.
+
+---
+
+### Bài học B (Ngày 7–9) — Mục tiêu, Dự định & Cảm xúc (`I'm trying to`, `I'm planning to`, `I feel`, `I think`)
+
+**Đoạn nói mẫu (45–60 giây):**
+> Right now, **I'm trying to build good habits** and **manage my time** better. **I'm planning to practice speaking English** for 30 minutes every day because **I want to achieve my goals** this year. Sometimes **I feel stressed** or **feel nervous** when I have to **deal with pressure** at work, so **I usually go for a walk** to **clear my mind**. **I think** consistency is the key to **making progress**.
+
+**Hội thoại thực chiến (4 lượt — Role-play):**
+- **A:** What are you focusing on these days?
+- **B:** Right now, **I'm trying to improve my skills** and **practice speaking English** every evening.
+- **A:** That sounds great. Do you find it hard to stay consistent?
+- **B:** Honestly, yes. Sometimes **I feel tired** after work, so **I have trouble staying focused**. Still, **I'm planning to stick to** my 30-minute routine.
+
+---
+
+### Bài học C (Ngày 10–12) — Thế mạnh, Khó khăn & Đánh giá (`I'm good at`, `I have trouble`, `I find it... to...`)
+
+**Đoạn nói mẫu (45–60 giây):**
+> At work, **I'm good at solving problems** and **learning new things** quickly. However, **I have trouble keeping a conversation going** in English when the topic is unfamiliar. **I find it difficult to express my feelings** naturally under time pressure, and **I'm trying to step out of my comfort zone** by talking more every day. Whenever I finish a practice session, **I feel proud of myself**.
+
+**Flashcard Active Recall (Nhìn tiếng Việt → Nói thành tiếng trong 5 giây → Bấm mở đáp án):**
+
+1. *Tôi thường không thức khuya vì tôi cần nghỉ ngơi.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>I don't usually stay up late because I need to get some rest.</code>
+</details>
+
+2. *Tôi đang cố gắng từ bỏ thói quen xấu và xây dựng thói quen tốt.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>I'm trying to break bad habits and build good habits.</code>
+</details>
+
+3. *Tôi thấy khá khó để duy trì một cuộc trò chuyện bằng tiếng Anh.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>I find it difficult to keep a conversation going in English.</code>
+</details>
+
+4. *Tôi gặp khó khăn trong việc quản lý thời gian khi có nhiều việc.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>I have trouble managing my time when I have a lot of work.</code>
+</details>
+
+5. *Tôi giỏi giải quyết vấn đề, nhưng đôi khi tôi cảm thấy lo lắng khi gặp người mới.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>I'm good at solving problems, but sometimes I feel nervous when I meet new people.</code>
+</details>
+
+6. *Tôi dự định tiết kiệm tiền và bước ra khỏi vùng an toàn của mình trong năm nay.*
+<details>
+<summary>Xem đáp án gợi ý</summary>
+<code>I'm planning to save money and step out of my comfort zone this year.</code>
+</details>
+
+---
+
 [← Tổng quan & Lộ trình](./tong-quan-phuong-phap-va-lo-trinh.md) | [Mục lục](./_index.md) | [Giai đoạn 2 →](./giai-doan-02-mo-rong-cau.md)

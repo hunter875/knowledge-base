@@ -333,4 +333,144 @@ Giai đoạn này hướng tới việc củng cố B1 và tạo nền tảng ti
 
 ---
 
+## Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+### Bài học A: Bài tập 4-3-2 thực chiến — Chủ đề *Công nghệ thay đổi cách học tập*
+
+Áp dụng phiên bản **120 – 90 – 60 giây** cho cùng một nội dung. Mục tiêu không phải là nói nhanh hơn một cách vội vã, mà là **loại bỏ từ thừa, rút ngắn cấu trúc dài dòng và giữ nguyên 4 ý cốt lõi**: (1) tiếp cận tri thức dễ dàng, (2) cá nhân hóa nhờ công cụ tương tác/AI, (3) mặt trái là dễ mất tập trung, và (4) kết luận về kỷ luật tự học.
+
+#### Lần 1 — 120 giây (Triển khai đầy đủ chi tiết & ví dụ, ~235 từ)
+
+> "When I think about how technology has changed the way we learn, **the first thing that comes to mind is** accessibility. In the past, if you wanted to learn a new skill, you had to buy expensive textbooks or sign up for a physical class. Nowadays, **it's much easier to** find high-quality courses, tutorials, and lectures online—often for free. **On top of that**, interactive tools and AI assistants have made learning a lot more personalized. For example, **whenever I get stuck on** a difficult concept at work or while studying English, I can ask for an immediate explanation or practice a conversation right away instead of waiting for a teacher. **However, there is a downside to** having everything at our fingertips. **I find it difficult to** stay focused when notifications keep popping up on my phone. Sometimes I sit down to watch a ten-minute lesson, and **before I know it**, I've spent an hour scrolling through social media. Another issue is information overload—there are so many resources that people often spend more time collecting materials than actually practicing. **So, at the end of the day**, technology is an incredible tool that can speed up learning dramatically, **as long as** we build the discipline to use it intentionally rather than letting it distract us."
+
+#### Lần 2 — 90 giây (Cắt bớt ví dụ dài & nối ý mượt hơn, ~165 từ)
+
+> "Technology has completely reshaped how we learn, **starting with** easy access to knowledge. Instead of relying solely on textbooks or traditional classrooms, **anyone can now** learn almost any skill online at their own pace. **More importantly**, AI and interactive apps have made studying much more personalized. **Whenever I run into** a tough concept, I can get instant feedback and practice immediately instead of waiting for a class. **On the other hand**, this convenience comes with real challenges. **I still find it hard to** stay focused with constant notifications, and it's easy to fall into the trap of information overload—collecting dozens of courses without finishing them. **At the end of the day**, technology gives us faster tools and endless resources, **but the key is** staying disciplined so that it supports our learning instead of distracting us."
+
+#### Lần 3 — 60 giây (Tốc độ cao, sắc gọn, giữ trọn thông điệp, ~115 từ)
+
+> "Technology has transformed learning in two major ways: **access and personalization**. Today, anyone can learn new skills online for free, and AI tools provide instant feedback **whenever we get stuck**. **The catch is** distraction and information overload—**it's easy to** lose focus to notifications or hoard resources without actually practicing. **Ultimately**, technology is a powerful multiplier for learning, **as long as** we have the discipline to use it with clear goals."
+
+> **Ghi chú luyện tập:** Hãy bấm giờ và đọc to cả 3 lượt liên tiếp (nghỉ 15 giây giữa các lượt). Sau đó, áp dụng ngay khung nén tương tự cho một chủ đề mới như *"How technology changed the way we work"* để kiểm tra khả năng chuyển giao kỹ năng (**Transfer**).
+
+---
+
+### Bài học B: Paraphrasing & Rapid Response Drill
+
+#### Phần 1 — Paraphrasing: 1 ý tưởng, 3 cấp độ diễn đạt
+
+Luyện chuyển đổi giữa **Simple** (đơn giản, an toàn), **Natural Conversational** (tự nhiên trong hội thoại) và **Concise / Fluency** (sắc gọn, tốc độ cao):
+
+| # | Ý gốc | Simple | Natural Conversational | Concise / Fluency |
+| --- | --- | --- | --- | --- |
+| 1 | Tôi không có đủ thời gian. | I don't have enough time for this. | **I'm a bit pressed for time** right now. | **Time is pretty tight** for me. |
+| 2 | Việc này khó hơn tôi nghĩ. | This task is harder than I thought. | **It turned out to be** much trickier than I expected. | **It's tougher than it looks.** |
+| 3 | Tôi đang cố tập thói quen dậy sớm. | I am trying to wake up early every day. | **I've been trying to get into the habit of** waking up early. | **I'm working on** becoming an early riser. |
+| 4 | Tôi rất thích làm việc từ xa vì nó linh hoạt. | I like working from home because it is flexible. | **What I love about** remote work **is** the flexibility it gives me. | Remote work **wins me over** with its flexibility. |
+| 5 | Đôi khi tôi ngại nói tiếng Anh vì sợ sai. | Sometimes I am afraid to speak English because I might make mistakes. | **I sometimes hesitate to** speak up because **I'm worried about** making mistakes. | Fear of mistakes **holds me back** from speaking. |
+| 6 | Chúng ta nên chia nhỏ vấn đề ra để xử lý. | We should divide this problem into smaller parts. | **I think the best approach is to break it down into** smaller steps. | **Let's tackle it** piece by piece. |
+
+#### Phần 2 — Rapid Response: 6 câu hỏi bất ngờ + Starter Hooks 2 giây
+
+Mục tiêu: **Không im lặng quá 2 giây.** Dùng ngay một *starter hook* (mồi mở câu) để kích hoạt luồng nói, sau đó nối 2–3 câu hoàn chỉnh.
+
+1. **Prompt:** *"What's something you recently changed your mind about?"*
+   - **2-second hook:** `Actually, one thing that comes to mind is...`
+   - **Sample response:** "**Actually, one thing that comes to mind is** taking short breaks during work. I used to think pushing through for hours made me more productive, **but lately I've realized** a ten-minute walk actually helps me solve problems faster."
+2. **Prompt:** *"Do you prefer working alone or in a team?"*
+   - **2-second hook:** `To be honest, it really depends on...`
+   - **Sample response:** "**To be honest, it really depends on** the kind of task I'm doing. **I find it easier to** focus when I work solo on deep tasks, **whereas** brainstorming is definitely better in a team."
+3. **Prompt:** *"How do you usually unwind after a stressful day?"*
+   - **2-second hook:** `My go-to way to relax is...`
+   - **Sample response:** "**My go-to way to relax is** going for an evening walk without checking my phone. It helps me **clear my head** and switch off from work mode before dinner."
+4. **Prompt:** *"Is it better to plan everything or go with the flow?"*
+   - **2-second hook:** `I'd say a mix of both works best, because...`
+   - **Sample response:** "**I'd say a mix of both works best, because** having a rough plan keeps me on track. **At the same time**, leaving some room to improvise stops me from getting stressed when things change."
+5. **Prompt:** *"What's a small habit that has improved your life?"*
+   - **2-second hook:** `Definitely the habit of...`
+   - **Sample response:** "**Definitely the habit of** writing down my top three priorities the night before. It takes less than five minutes, **and it saves me from** wasting my morning deciding where to start."
+6. **Prompt:** *"What's one skill you wish you had learned earlier?"*
+   - **2-second hook:** `Without a doubt, I wish I had learned...`
+   - **Sample response:** "**Without a doubt, I wish I had learned** how to manage my personal finances earlier. **Looking back**, understanding basic budgeting in college would have saved me a lot of unnecessary stress."
+
+---
+
+### Bài học C: Topic Switching — Chuyển chủ đề mượt trong 1 lượt nói & Active Recall
+
+#### Phần 1 — 2 ví dụ mẫu chuyển chủ đề mượt bằng cầu nối (Bridges)
+
+##### Ví dụ 1: *Thói quen buổi sáng* (5W1H) → *Làm việc từ xa vs. Văn phòng* (Cost–Benefit)
+
+> "**Usually**, my mornings are pretty structured—I wake up around 6:30, make a quick cup of coffee, and spend thirty minutes reading before opening my laptop. It's a simple routine, **mostly because** it gives me a quiet head start before messages start coming in. **Speaking of starting the workday, that actually reminds me of** the whole remote-versus-office debate. **On the plus side**, working from home lets me keep that calm morning routine and saves me an hour of commuting every day. **The downside, though, is** that it's much harder to separate work from personal life, and I sometimes miss the quick face-to-face chats with teammates. **Overall**, I think a hybrid setup gives you **the best of both worlds**."
+
+- **Cầu nối chuyển chủ đề:** `Speaking of starting the workday, that actually reminds me of...`
+- **Chuyển mô hình tư duy:** Từ **5W1H** (mô tả thói quen) → **Cost–Benefit** (phân tích lợi – hại).
+
+##### Ví dụ 2: *Một lần gặp sự cố nhỏ* (Story Arc) → *Vai trò của AI trong công việc* (PREP)
+
+> "**Just last week**, I accidentally deleted a draft report right before a meeting. **At first**, I panicked because I thought I'd lost two hours of work. **Luckily**, I checked the version history and recovered almost everything in two minutes—**which taught me** never to skip cloud backups. **On a related note**, mistakes like that are **actually why I'm a big fan of** using AI tools at work. **In my view**, AI isn't just about doing things faster; **the real value is** acting as a safety net for routine checks. **For instance**, I now use it to proofread summaries and catch missing details before I hit send. **So while** it can't replace human judgment, it definitely makes daily work a lot smoother."
+
+- **Cầu nối chuyển chủ đề:** `On a related note, mistakes like that are actually why...`
+- **Chuyển mô hình tư duy:** Từ **Story Arc** (bối cảnh → cao trào → giải quyết → bài học) → **PREP** (quan điểm → lý do → ví dụ → chốt lại).
+
+#### Phần 2 — Active Recall Flashcards (Việt → Anh)
+
+Tự nói thành tiếng câu tiếng Anh trong vòng **3 giây** trước khi mở đáp án gợi ý:
+
+1. **Tôi thấy khá khó để duy trì thói quen tập thể dục khi công việc bận rộn.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Automaticity pattern:** `I find it difficult to...`
+- **Gợi ý 1 (Cơ bản):** *I find it difficult to stick to a workout routine when work gets busy.*
+- **Gợi ý 2 (Tự nhiên):** *I struggle to keep up with exercising whenever my schedule gets packed.*
+</details>
+
+2. **Nói đến chuyện đọc sách, điều đó làm tôi nhớ tới một cuốn sách tôi vừa đọc tuần trước.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Topic-switching bridge:** `Speaking of..., that reminds me of...`
+- **Gợi ý 1:** *Speaking of reading, that actually reminds me of a book I just finished last week.*
+- **Gợi ý 2:** *That reminds me—on the topic of books, I read a really good one last week.*
+</details>
+
+3. **Lúc đầu tôi tưởng vấn đề này đơn giản, nhưng hóa ra nó phức tạp hơn tôi nghĩ nhiều.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Immersion / Storytelling chunks:** `At first, I thought...` + `turned out to be...`
+- **Gợi ý 1:** *At first, I thought this was a simple issue, but it turned out to be way more complicated than I expected.*
+- **Gợi ý 2:** *Initially, it looked straightforward, yet it ended up being much trickier than I thought.*
+</details>
+
+4. **Cách tiếp cận tốt nhất là chia dự án lớn này thành từng bước nhỏ dễ quản lý.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Problem–Solution chunk:** `The best approach is to break ... down into...`
+- **Gợi ý 1:** *I think the best approach is to break this big project down into smaller, manageable steps.*
+- **Gợi ý 2:** *Our best bet is to split this project into bite-sized tasks.*
+</details>
+
+5. **Thành thật mà nói, điều đó còn tùy vào mục tiêu của bạn ở thời điểm hiện tại.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Rapid Response hook:** `To be honest, it really depends on...`
+- **Gợi ý 1:** *To be honest, it really depends on what your main goal is right now.*
+- **Gợi ý 2:** *Honestly, it all comes down to what you're prioritizing at the moment.*
+</details>
+
+6. **Tóm lại, luyện tập đều đặn mỗi ngày hiệu quả hơn nhiều so với việc học dồn một lần.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Fluency / Compression:** `At the end of the day` / `Ultimately`
+- **Gợi ý 1:** *At the end of the day, practicing consistently every day is far more effective than cramming all at once.*
+- **Gợi ý 2:** *Ultimately, daily consistency beats last-minute cramming every single time.*
+</details>
+
+---
+
 [← Giai đoạn 6](./giai-doan-06-hoi-thoai-ung-bien.md) | [Mục lục](./_index.md) | [Giai đoạn 8 →](./giai-doan-08-sac-thai-dien-dat-nang-cao.md)

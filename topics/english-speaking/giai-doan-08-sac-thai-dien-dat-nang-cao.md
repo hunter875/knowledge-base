@@ -509,4 +509,120 @@ Từ giai đoạn 9 trở đi, đây không còn đơn thuần là chương trì
 
 ---
 
+## Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+### Bài học A: Register Switching — 1 Ý tưởng nói theo 3 Ngữ vực
+
+Cùng một thông điệp trong công việc và đời sống, hãy quan sát cách điều chỉnh cấu trúc và sắc thái từ **Thân mật (Bạn bè/Đồng nghiệp thân)** → **Trung tính** → **Ngoại giao – Công việc (Sếp/Khách hàng/Đối tác)**. Các patterns và chunks của Giai đoạn 8 được **in đậm**.
+
+#### Tình huống 1: Từ chối một deadline quá gấp
+
+- **Thân mật:** "No way I can finish this by Friday—**I've got a lot on my mind** already. **Tell me about it** if you're swamped too, let's push it to Monday."
+- **Trung tính:** "**It's not that** I don't want to help, **it's just that** my current workload is completely full. **Chances are** I won't be able to deliver quality work by Friday."
+- **Ngoại giao – Công việc:** "**I'd appreciate it if** we could revisit the timeline. **I want to make sure** we don't compromise on quality, so **would you be open to** moving the delivery to Tuesday, or reprioritizing one of my current tasks?"
+
+#### Tình huống 2: Góp ý code hoặc bài làm có lỗi
+
+- **Thân mật:** "Hey, **I hope you don't take this the wrong way, but** this function is kind of messy and might break on edge cases. Want to clean it up together?"
+- **Trung tính:** "**As far as I can tell**, there's a small logic bug in this section. **It's worth considering whether** we should add a few test cases before merging."
+- **Ngoại giao – Công việc:** "Thanks for putting this together so quickly. **I can see how** this structure keeps things concise; **however, there seems to be** an edge case that might cause an issue in production. **I was wondering if** we could walk through this module together to tighten it up."
+
+#### Tình huống 3: Không đồng tình với quyết định của sếp
+
+- **Thân mật:** "**I wouldn't necessarily say that**'s the right call. **Strictly speaking**, we haven't even tested it with real users yet."
+- **Trung tính:** "**The way I see it**, launching this feature now might be a bit premature. **I might be wrong, but** waiting another week could save us a lot of rework."
+- **Ngoại giao – Công việc:** "**It's perfectly understandable that** we want to hit the quarterly target. **I agree with the general direction, but I have some reservations** about the timing—**at least in theory**, rushing the rollout could hurt user trust. **Would you be open to** running a small pilot first so we can **see the bigger picture**?"
+
+#### Tình huống 4: Đề xuất thay đổi hướng đi giữa dự án
+
+- **Thân mật:** "**So much for** our original plan—it's clearly not clicking with users. Let's pivot before we burn more time."
+- **Trung tính:** "**The more I** look at the data, **the more I** think we need a different angle. **It's less about** adding features **and more about** fixing the core user flow."
+- **Ngoại giao – Công việc:** "**Having reviewed** the recent feedback, **I can't help but wonder if** our current roadmap is solving the right problem. **I didn't mean to imply that** our earlier work was wasted—**if anything**, it gave us the insights we need to **find common ground** and pivot toward a much stronger solution."
+
+---
+
+### Bài học B: Hedging & Emotional Precision — Nâng cấp câu nói "cộc" thành tinh tế
+
+Sáu cặp ví dụ chuyển hóa từ câu nói trực diện/mơ hồ (**Trước**) sang câu có sắc thái chính xác, giàu ngữ dụng và giữ hòa khí (**Sau**):
+
+| # | Trước (Cộc / Thiếu sắc thái) | Sau (Tinh tế / Chính xác cảm xúc) | Kỹ thuật Giai đoạn 8 áp dụng |
+| --- | --- | --- | --- |
+| 1 | *You didn't explain this clearly.* | "**I might have misunderstood** part of the brief—could we quickly **clear the air** on the main deliverables?" | **Diplomatic Communication + Modal Perfect** (tránh đổ lỗi trực tiếp, nhận phần kiểm tra lại về mình) |
+| 2 | *I'm angry about how the meeting went.* | "I'm not angry, just a bit **frustrated**—**I get the impression that** our team's concerns weren't really heard." | **Emotional Precision + Hedging** (tách *angry* → *frustrated*, dùng *get the impression* thay vì quy chụp) |
+| 3 | *She doesn't like working with me.* | "**I could be mistaken**, and I want to **give her the benefit of the doubt**, **but** she seemed a little distant today. Maybe she just **has a lot on her mind**." | **Hedging + Perspective** (tránh suy diễn cảm tính, mở ra giả thuyết khác) |
+| 4 | *I'm sad I didn't get the promotion.* | "I'm definitely **disappointed**, though **if anything**, it's pushed me to **acknowledge my limitations** and figure out what I need to grow." | **Emotional Precision + `If anything`** (thay *sad* bằng *disappointed*, điều chỉnh góc nhìn tích cực) |
+| 5 | *Your idea won't work in reality.* | "**At least in theory**, that sounds promising, **but** **it's one thing to** design a model **and another to** scale it with our current budget." | **Concession + `It's one thing to...`** (ghi nhận ý tưởng trước khi chỉ ra khoảng cách thực tế) |
+| 6 | *I'm nervous about moving to a new city.* | "**Part of me feels** **thrilled** about the fresh start, **but another part of me** feels **overwhelmed** by having to **deal with uncertainty**." | **Emotional Precision + `Part of me feels...`** (diễn đạt chính xác trạng thái tâm lý mâu thuẫn) |
+
+---
+
+### Bài học C: Hội thoại Nâng cao — Thảo luận trừu tượng & Active Recall
+
+#### Phần 1 — Hội thoại 6 lượt: *Work-life balance vs. Ambition* (Cân bằng cuộc sống và Tham vọng)
+
+- **Minh (Lượt 1):** "Lately I've been **torn between** pushing harder for a senior role and actually having a life outside of work. **The way I see it**, everyone talks about how to **strike a balance**, **but** in tech it feels **easier said than done**."
+- **Alex (Lượt 2):** "**Tell me about it.** **It's perfectly understandable that** you feel stretched thin. **What strikes me about** ambition **is** that people often treat it like an all-or-nothing game—either you burn out or you fall behind. **What does** 'success' actually mean to you right now?"
+- **Minh (Lượt 3):** "Good question. **The more I** think about it, **the more I** realize **it's less about** the job title **and more about** feeling proud of what I build. **Still**, **part of me feels** anxious that if I slow down even a little, I won't **live up to expectations**."
+- **Alex (Lượt 4):** "**I can see how that might** weigh on you. **I wouldn't go so far as to say** ambition is unhealthy, **but** **it's one thing to** be driven **and another to** let work **shape your entire identity**. **In a sense**, setting boundaries might actually keep you sharp in the long run."
+- **Minh (Lượt 5):** "**Fair enough.** **Had I known** a few years ago how fast burnout creeps up, **I would have** protected my weekends much earlier. **If anything**, taking a step back recently helped me **put things into perspective**."
+- **Alex (Lượt 6):** "**That makes two of us.** **More often than not**, the people who go the farthest aren't the ones sprinting nonstop—they're the ones who **make a conscious effort** to pace themselves and **acknowledge their limitations**."
+
+> **Gợi ý thực hành:** Đóng vai từng nhân vật và đọc to với ngữ điệu tự nhiên (chú ý giọng trầm lắng, suy tư ở các câu dùng *Part of me feels...* và giọng đồng cảm ở *Tell me about it*, *Fair enough*). Sau đó tự thay đổi chủ đề sang *Tech ethics* hoặc *Freedom vs. Responsibility*.
+
+#### Phần 2 — Active Recall Flashcards (Việt → Anh)
+
+Diễn đạt lại các ý sau bằng tiếng Anh sao cho giữ đúng **sắc thái và độ tinh tế** trước khi mở đáp án:
+
+1. **Không phải là tôi không thích dự án này, chỉ là tôi cần thêm thời gian để cân nhắc kỹ hơn.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Pattern:** `It's not that..., it's just that...`
+- **Gợi ý:** *It's not that I dislike this project, it's just that I need a bit more time to think it through.*
+</details>
+
+2. **Tôi hy vọng bạn không hiểu lầm, nhưng tôi có cảm giác chúng ta đang hiểu sai ý nhau.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Patterns:** `I hope you don't take this the wrong way, but...` + `I get the impression that...`
+- **Gợi ý:** *I hope you don't take this the wrong way, but I get the impression that we might be misunderstanding each other.*
+</details>
+
+3. **Một phần trong tôi muốn chấp nhận rủi ro, nhưng phần còn lại lại muốn sự ổn định.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Pattern + Chunk:** `Part of me feels..., but another part of me...` / `be torn between`
+- **Gợi ý 1:** *Part of me wants to take the risk, but another part of me craves stability.*
+- **Gợi ý 2:** *I'm torn between taking a leap of faith and playing it safe.*
+</details>
+
+4. **Hiểu một khái niệm là một chuyện, nhưng áp dụng nó dưới áp lực lại là chuyện hoàn toàn khác.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Pattern:** `It's one thing to..., but another to...`
+- **Gợi ý:** *It's one thing to understand a concept, but another to apply it under pressure.*
+</details>
+
+5. **Tôi không hề thất vọng đâu. Thậm chí ngược lại, chuyện đó còn khiến tôi có thêm động lực.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Pattern:** `If anything,...`
+- **Gợi ý:** *I'm not disappointed at all. If anything, it's made me even more motivated.*
+</details>
+
+6. **Tôi không muốn nói thẳng là kế hoạch này tệ, nhưng có lẽ chúng ta nên cân nhắc một hướng tiếp cận khác.**
+<details>
+<summary>Xem đáp án gợi ý</summary>
+
+- **Patterns:** `I wouldn't go so far as to say...` + `It's worth considering whether...` / `Would you be open to...?`
+- **Gợi ý 1:** *I wouldn't go so far as to say the plan won't work, but it's worth considering whether a different approach might be more effective.*
+- **Gợi ý 2:** *I wouldn't necessarily say this is the wrong direction, though would you be open to exploring an alternative?*
+</details>
+
+---
+
 [← Giai đoạn 7](./giai-doan-07-tu-dong-hoa-troi-chay.md) | [Mục lục](./_index.md)

@@ -524,4 +524,122 @@ Giai đoạn tiếp theo sẽ tập trung vào **Argumentation & Critical Thinki
 
 ---
 
+## Phụ lục Thực hành: Các Bài học Chi tiết & Ví dụ Mẫu
+
+Phần phụ lục này giúp bạn chuyển hóa 15 Sentence Patterns và 50 Chunks của Giai đoạn 4 thành câu chuyện hoàn chỉnh (90–120 giây), câu trả lời phỏng vấn theo chuẩn STAR và hội thoại tương tác tự nhiên.
+
+### Bài học A — Mô hình Story Arc 6 bước (Chủ đề: Một lần thuyết trình/làm việc gặp sự cố bất ngờ)
+
+**Câu hỏi gợi mở:** *Tell me about a time when something unexpected happened at work or during a presentation.*
+
+#### 1. Câu chuyện mẫu (90–120 giây)
+
+> **A while back**, I had an experience that I still remember clearly. **It all started when** my manager asked me to present our quarterly project update to a group of clients **for the first time**.
+>
+> **At first**, I felt pretty confident because I had spent the whole week preparing my slides and rehearsing every single point. However, **things didn't go as planned**. **While I was** connecting my laptop to the projector five minutes before the meeting, **all of a sudden**, the screen went completely black and the system froze.
+>
+> I was completely **caught off guard**. **At that moment**, I **felt overwhelmed** and **I wasn't sure how to** **handle the situation** because my backup file was on the same laptop. **The hardest part was** trying to **keep my cool** while ten people were sitting quietly and staring at me.
+>
+> **After taking** a deep breath, **I decided to** explain the issue honestly and switch to a whiteboard instead. I drew the main timeline by hand and walked the clients through the key numbers from memory. **A few moments later**, a teammate **managed to** open my slides from our shared drive on his laptop so I could show the final charts.
+>
+> **In the end**, the presentation **turned out well**, and the clients even praised me for staying calm under pressure. **I felt really relieved** **when** the meeting finally wrapped up.
+>
+> **Looking back, I realized that** knowing my content deeply mattered much more than having fancy slides. **What I learned from this was that** you should always have a cloud backup—and that staying calm can **work things out** even when technology fails.
+
+#### 2. Phân tích cấu trúc Story Arc 6 bước
+
+| Bước Story Arc | Nội dung chính trong bài | Patterns & Chunks trọng tâm |
+| --- | --- | --- |
+| **1. Background** (Bối cảnh) | Được quản lý giao thuyết trình cập nhật dự án cho khách hàng lần đầu | `A while back`, `It all started when...`, `for the first time` |
+| **2. Event** (Sự kiện) | Đã chuẩn bị kỹ slide, đang kết nối laptop với máy chiếu trước giờ họp | `At first`, `While I was...`, `things didn't go as planned` |
+| **3. Problem** (Sự cố) | Màn hình đen thui, máy treo, mất phương hướng trước ánh nhìn của mọi người | `all of a sudden`, `be caught off guard`, `feel overwhelmed`, `I wasn't sure how to...`, `The hardest part was...` |
+| **4. Action** (Hành động) | Hít thở sâu, giữ bình tĩnh, chuyển sang vẽ bảng trắng và trình bày bằng trí nhớ | `keep my cool`, `After + V-ing`, `I decided to...`, `handle the situation` |
+| **5. Result** (Kết quả) | Đồng đội mở được file dự phòng, buổi thuyết trình diễn ra suôn sẻ và được khen | `managed to`, `In the end`, `turn out well`, `I felt... when...` |
+| **6. Reflection** (Cảm nhận & bài học) | Hiểu sâu nội dung quan trọng hơn slide đẹp; luôn cần bản sao lưu trên cloud | `Looking back, I realized that...`, `What I learned from this was that...`, `work things out` |
+
+---
+
+### Bài học B — Mô hình STAR (Chủ đề: Vượt qua một thử thách kỹ thuật / dự án khó)
+
+**Câu hỏi phỏng vấn thường gặp:** *Tell me about a time you overcame a difficult technical challenge or tight deadline.*
+
+#### 1. Câu chuyện mẫu chuẩn phỏng vấn (90–120 giây)
+
+> **Situation:** **There was a time when** my team was preparing to launch an important feature just two days before a major deadline. **All of a sudden**, during final testing, we ran into a critical bug that caused the checkout page to crash under heavy traffic.
+>
+> **Task:** As the developer responsible for that module, I had to **find a solution** and fix the root cause before the release window closed, without breaking any existing features. **At first**, **I didn't realize that** the issue came from a third-party API limit rather than our own code.
+>
+> **Action:** **The hardest part was** staying focused while everyone was feeling stressed. Instead of guessing randomly, **I decided to** break the problem down step by step. **After checking** the server logs carefully, I isolated the exact request that was failing. I also **asked a senior teammate for help** to review my caching approach so I wouldn't miss any edge cases. We worked together late that evening to implement a clean retry and caching mechanism, then ran stress tests overnight.
+>
+> **Result:** **In the end**, **I managed to** fix the bug six hours ahead of the launch, and the release went smoothly with zero downtime. **I felt** genuinely proud because all the late hours **were worth the effort**. **Looking back, I realized that** **asking for help** early and debugging systematically helped me **gain valuable experience** and **build up my confidence**.
+
+#### 2. Nâng cấp câu chuyện với kỹ thuật "Show, Don't Just Tell"
+
+Áp dụng ở 1–2 chi tiết đắt giá để người nghe "thấy" được cảnh tượng thay vì chỉ nghe báo cáo cảm xúc:
+
+| Tình huống | ❌ Tell (Chỉ thông báo chung chung) | ✅ Show (Miêu tả chi tiết, có hình ảnh) |
+| --- | --- | --- |
+| **1. Áp lực trước deadline** | *I was very stressed about the bug.* | *I kept staring at the red error logs on my screen while the countdown to our release kept ticking.* |
+| **2. Khoảnh khắc tìm ra nguyên nhân** | *I was happy when I found the bug.* | *When the test finally turned green at 11 p.m., I leaned back in my chair and let out the biggest sigh of relief.* |
+| **3. Tự hào sau khi hoàn thành** | *I felt proud of my work.* | *Seeing hundreds of users complete their orders smoothly the next morning made every late hour worth the effort.* |
+
+---
+
+### Bài học C — Hội thoại Kể chuyện Tương tác (Chủ đề: Một quyết định thay đổi thói quen)
+
+Trong giao tiếp đời thường, đừng độc thoại một mạch 2 phút — hãy chia câu chuyện thành từng nhịp ngắn để đối phương phản ứng và hỏi tiếp.
+
+#### 1. Hội thoại mẫu 6 lượt nói (A & B)
+
+- **Turn 1 — A:** You won't believe this, **a few weeks ago** **I decided to** quit scrolling on my phone in bed and wake up at 6 a.m. every day.
+- **Turn 2 — B:** Wait, seriously? You used to stay up until 2 a.m.! What made you change your mind?
+- **Turn 3 — A:** **It all started when** I overslept and almost missed an important morning meeting. **At that moment**, I realized my bad habit was ruining my whole day, so I thought I'd **give it a try**.
+- **Turn 4 — B:** That sounds tough. How did the first week go? Did you actually stick with it?
+- **Turn 5 — A:** **At first**, **the hardest part was** not hitting the snooze button—I **felt** like a zombie for three days! **After leaving** my phone in the living room at night, though, **I managed to** fall asleep much earlier and wake up on time.
+- **Turn 6 — B:** That's awesome! I'm **pleasantly surprised** you kept it up. Maybe I should **take the first step** and try that too—did it really make you feel more energetic?
+
+*(Gợi ý luyện tập: Đóng vai A và trả lời tiếp lượt 7 bằng mẫu câu `Looking back, I realized that...` hoặc `What I learned from this was that...`)*
+
+#### 2. 6 Flashcards Active Recall (Việt → Anh)
+
+Tự nói thành tiếng câu tiếng Anh bằng patterns/chunks của Giai đoạn 4 trước khi mở đáp án gợi ý:
+
+1. **Flashcard 1:** *"Tôi đang thuyết trình thì đột nhiên máy chiếu bị tắt ngấm."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **I was giving** a presentation **when**, **all of a sudden**, the projector went completely black.
+   </details>
+
+2. **Flashcard 2:** *"Lúc đó tôi hoàn toàn bị bất ngờ và không biết phải xử lý tình huống thế nào."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **At that moment**, I was completely **caught off guard** and **I wasn't sure how to** **handle the situation**.
+   </details>
+
+3. **Flashcard 3:** *"Phần khó nhất là cố gắng giữ bình tĩnh khi mọi chuyện không diễn ra như kế hoạch."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **The hardest part was** trying to **keep my cool** when **things didn't go as planned**.
+   </details>
+
+4. **Flashcard 4:** *"Sau khi nhờ đồng nghiệp giúp đỡ, cuối cùng tôi cũng xoay xở hoàn thành đúng hạn."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **After asking** a colleague **for help**, **in the end**, **I managed to** finish it on time.
+   </details>
+
+5. **Flashcard 5:** *"Cuối cùng thì buổi gặp lại diễn ra tốt đẹp và tôi cảm thấy vô cùng nhẹ nhõm."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **In the end**, the meeting **turned out well**, and **I felt** completely **relieved**.
+   </details>
+
+6. **Flashcard 6:** *"Nhìn lại, tôi nhận ra rằng thử thách đó giúp tôi tự tin hơn rất nhiều."*
+   <details><summary>Xem đáp án gợi ý</summary>
+
+   > **Looking back, I realized that** the challenge helped me **build up my confidence** a lot.
+   </details>
+
+---
+
 [← Giai đoạn 3](./giai-doan-03-lien-ket-trien-khai-y.md) | [Mục lục](./_index.md) | [Giai đoạn 5 →](./giai-doan-05-quan-diem-lap-luan-phan-bien.md)
