@@ -3,6 +3,7 @@ const copy = document.querySelector('#copy')
 const downloadBtn = document.querySelector('#download-md')
 const status = document.querySelector('#status')
 const transcript = document.querySelector('#transcript')
+const KB_BRIDGE = 'http://127.0.0.1:8766'
 let fallbackMarkdown = ''
 let fallbackTitle = 'chatgpt-session'
 
@@ -46,6 +47,30 @@ function triggerMarkdownDownload(text, title) {
   setTimeout(() => URL.revokeObjectURL(url), 3000)
 }
 
+async function sendDirectToBridge(mode, result, expectedUrl) {
+  if (typeof fetch !== 'function') return null
+  const saveInbox = mode === 'kb-inbox'
+  const route = saveInbox ? '/ingest' : '/copy'
+  const response = await fetch(KB_BRIDGE + route, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-KB-Bridge': '1',
+    },
+    body: JSON.stringify({
+      text: result.text,
+      title: result.title || 'ChatGPT Session',
+      source_url: result.source_url || expectedUrl || '',
+      count: result.count || 0,
+      save_inbox: saveInbox,
+      also_copy: true,
+    }),
+  })
+  const data = await response.json()
+  if (!response.ok) throw new Error(data?.error || `HTTP ${response.status}`)
+  return data
+}
+
 async function initialize() {
   const [tab] = await chrome.tabs.query({active: true, currentWindow: true})
   if (tab?.id == null || tab.incognito) return
@@ -54,7 +79,7 @@ async function initialize() {
 
   copy.disabled = false
   if (sendKb) sendKb.disabled = false
-  status.textContent = 'Hỗ trợ phiên siêu dài (đóng popup giữa chừng vẫn chạy ngầm đến hết).'
+  status.textContent = 'Sẵn sàng thu thập toàn bộ phiên chat (không giới hạn độ dài).'
 
   if (downloadBtn) {
     downloadBtn.addEventListener('click', () => {
@@ -69,46 +94,56 @@ async function initialize() {
     transcript.hidden = true
     transcript.value = ''
     status.textContent = mode === 'kb-inbox'
-      ? 'Đang quét toàn bộ phiên chat (có thể đóng popup, xem tiến độ góc phải trang)…'
+      ? 'Đang cuộn & quét toàn bộ phiên chat (xem tiến độ ở góc phải trang)…'
       : 'Đang tải các lượt tin nhắn…'
 
     try {
-      // Uu tien chay qua Service Worker (background.js) de phien cuc dai khong bi ngat hay mat quyen Clipboard
+      // Thu chay qua Service Worker truoc; neu trinh duyet chua nap SW ("Receiving end does not exist") thi tu chuyen muot sang chay truc tiep!
       if (chrome.runtime?.sendMessage) {
-        const bgRes = await chrome.runtime.sendMessage({
-          type: 'kb-run-capture',
-          tabId: tab.id,
-          expectedUrl,
-          mode,
-        })
-        if (bgRes?.error) throw new Error(bgRes.error)
-        if (bgRes?.ok) {
-          const countStr = bgRes.count.toLocaleString('vi-VN')
-          const charStr = bgRes.chars.toLocaleString('vi-VN')
-          const coverage = bgRes.partial ? ' (Lưu ý: có thể còn lượt ẩn)' : ''
-          if (bgRes.bridge_ok) {
-            status.textContent = mode === 'kb-inbox'
-              ? (bgRes.duplicate
-                ? `Đã copy lại ${countStr} lượt (${charStr} ký tự) — bản này đã có trong dump.md.`
-                : ` Xong! Đã đẩy ${countStr} lượt (${charStr} ký tự) vào inbox/dump.md & Clipboard!${coverage}`)
-              : `Đã sao chép trọn vẹn ${countStr} lượt (${charStr} ký tự) vào Clipboard!${coverage}`
-            return
+        let bgRes = null
+        try {
+          bgRes = await chrome.runtime.sendMessage({
+            type: 'kb-run-capture',
+            tabId: tab.id,
+            expectedUrl,
+            mode,
+          })
+        } catch (swError) {
+          if (!/Receiving end does not exist|message port closed/i.test(String(swError?.message || swError))) {
+            throw swError
           }
-          // Neu daemon 8766 dang tat -> thu copy tren trinh duyet + hien nut tai file .md
-          if (bgRes.text) {
-            fallbackMarkdown = bgRes.text
-            fallbackTitle = bgRes.title || 'chatgpt-session'
-            const copied = await writeClipboard(bgRes.text)
-            if (downloadBtn) downloadBtn.hidden = false
-            status.textContent = copied
-              ? `Đã chép ${countStr} lượt (${charStr} ký tự) vào Clipboard! (Bật Bat-Phim-Tat-CtrlAltS.vbs để tự đẩy vào dump.md)`
-              : `Phiên quá dài (${charStr} ký tự) và cầu nối 8766 đang tắt -> bấm nút "Tải xuống file .md" ở trên!`
-            return
+          bgRes = null
+        }
+
+        if (bgRes) {
+          if (bgRes.error) throw new Error(bgRes.error)
+          if (bgRes.ok) {
+            const countStr = bgRes.count.toLocaleString('vi-VN')
+            const charStr = bgRes.chars.toLocaleString('vi-VN')
+            const coverage = bgRes.partial ? ' (Lưu ý: có thể còn lượt ẩn)' : ''
+            if (bgRes.bridge_ok) {
+              status.textContent = mode === 'kb-inbox'
+                ? (bgRes.duplicate
+                  ? `Đã copy lại ${countStr} lượt (${charStr} ký tự) — bản này đã có trong dump.md.`
+                  : `Xong! Đã đẩy ${countStr} lượt (${charStr} ký tự) vào inbox/dump.md & Clipboard!${coverage}`)
+                : `Đã sao chép trọn vẹn ${countStr} lượt (${charStr} ký tự) vào Clipboard!${coverage}`
+              return
+            }
+            if (bgRes.text) {
+              fallbackMarkdown = bgRes.text
+              fallbackTitle = bgRes.title || 'chatgpt-session'
+              const copied = await writeClipboard(bgRes.text)
+              if (downloadBtn) downloadBtn.hidden = false
+              status.textContent = copied
+                ? `Đã chép ${countStr} lượt (${charStr} ký tự) vào Clipboard!`
+                : `Phiên rất dài (${charStr} ký tự) -> bấm nút "Tải xuống file .md" ở trên!`
+              return
+            }
           }
         }
       }
 
-      // Fallback truc tiep (giu tuong thich 100% voi bo unit test coc-coc-copy.cjs)
+      // Chay truc tiep: inject thang captureChat vao tab (khong can F5 tab, khong phu thuoc Service Worker!)
       const [execution] = await chrome.scripting.executeScript({
         target: {tabId: tab.id},
         func: captureChat,
@@ -118,12 +153,33 @@ async function initialize() {
       if (!result?.text) {
         throw new Error(result?.error || execution?.error?.message || 'Không đọc được tab ChatGPT.')
       }
-      const copied = await writeClipboard(result.text)
-      const count = result.count.toLocaleString('vi-VN')
+
+      const countStr = result.count.toLocaleString('vi-VN')
+      const charStr = result.text.length.toLocaleString('vi-VN')
       const coverage = result.partial ? ' Có thể còn lượt chưa tải được.' : ''
+
+      // Thu day thang qua cong 127.0.0.1:8766 (luu vao dump.md + ghi Clipboard Windows khong lo mat focus!)
+      try {
+        const bridgeOut = await sendDirectToBridge(mode, result, expectedUrl)
+        if (bridgeOut) {
+          status.textContent = mode === 'kb-inbox'
+            ? (bridgeOut.status === 'duplicate'
+              ? `Đã copy lại ${countStr} lượt (${charStr} ký tự) — bản này đã có trong dump.md.`
+              : `Xong! Đã đẩy ${countStr} lượt (${charStr} ký tự) vào inbox/dump.md & Clipboard!${coverage}`)
+            : `Đã sao chép ${countStr} lượt (${charStr} ký tự).${coverage} Dùng Ctrl+V để dán.`
+          return
+        }
+      } catch {
+        // Neu khong goi duoc bridge (hoac trong moi truong unit test), roi xuong writeClipboard mac dinh
+      }
+
+      fallbackMarkdown = result.text
+      fallbackTitle = result.title || 'chatgpt-session'
+      const copied = await writeClipboard(result.text)
+      if (!copied && downloadBtn) downloadBtn.hidden = false
       status.textContent = copied
-        ? `Đã sao chép ${count} lượt.${coverage} Dùng Ctrl+V để dán.`
-        : `Đã lấy ${count} lượt.${coverage} Bấm Ctrl+C để chép đoạn đã chọn.`
+        ? `Đã sao chép ${countStr} lượt.${coverage} Dùng Ctrl+V để dán.`
+        : `Đã lấy ${countStr} lượt.${coverage} Bấm Ctrl+C để chép đoạn đã chọn.`
     } catch (error) {
       status.textContent = error.message || 'Chưa sao chép được. Hãy thử lại.'
     } finally {
