@@ -88,7 +88,7 @@ async function captureChat(expectedUrl) {
     return {error: 'Chờ ChatGPT trả lời xong rồi sao chép.'}
   }
 
-  // Chon container cuon chinh co khoang cuon lon nhat (tranh bi ket o pre/table con ben trong tin nhan dau)
+  // Chon container cuon chinh co khoang cuon lon nhat
   let bestScroller = null
   let bestRange = -1
   let cur = first.parentElement
@@ -111,12 +111,15 @@ async function captureChat(expectedUrl) {
     behavior: 'instant',
   })
 
-  // Cho phep toi da 4 phut cho cac phien cuc dai hang tram luot (chat ngan van ket thuc ngay trong < 0.5s)
   const deadline = performance.now() + 240000
   const rows = []
-  const keys = new Set()
+  const rowMap = new Map()
   let gap = false
   let sawAttachments = false
+
+  function stripSpeakerPrefix(str) {
+    return str.replace(/^(?:ChatGPT said|You said|ChatGPT đã nói|Bạn đã nói):?\s*/i, '').trim()
+  }
 
   function readableText(body) {
     let text = (body.innerText ?? body.textContent ?? '').trim()
@@ -147,6 +150,19 @@ async function captureChat(expectedUrl) {
     return text
   }
 
+  function extractKey(element, role, text, occurrences) {
+    const unitKey = element.dataset.contentSearchUnitKey || element.dataset.chatgptSearchUnitKey
+    const testId = element.dataset.testid
+    const id = element.dataset.messageId || element.dataset.chatgptSelectionMessageId ||
+      element.dataset.chatgptSearchMessageIds || element.dataset.turnId || unitKey ||
+      (testId && /^conversation-turn-\d+$/.test(testId) ? testId : null)
+    if (id) return 'id:' + id
+    const signature = JSON.stringify([role, text])
+    const occurrence = (occurrences.get(signature) || 0) + 1
+    occurrences.set(signature, occurrence)
+    return signature + ':' + occurrence
+  }
+
   function read() {
     const occurrences = new Map()
     const batch = []
@@ -162,26 +178,41 @@ async function captureChat(expectedUrl) {
           /^(chatgpt said|chatgpt đã nói):?$/i.test(headingText) ? 'assistant' : 'unknown')
       const body = element.matches(authors) ? element : element.querySelector('[data-message-content]') || element
       let text = readableText(body)
-      if (body === element && headingText && text.startsWith(headingText + '\n')) {
+      if (body === element && headingText && text.startsWith(headingText)) {
         text = text.slice(headingText.length).trim()
       }
-      if (!text) continue
-      const id = element.dataset.messageId || element.dataset.chatgptSelectionMessageId ||
-        element.dataset.chatgptSearchMessageIds || element.dataset.turnId || unitKey
-      const signature = JSON.stringify([role, text])
-      const occurrence = (occurrences.get(signature) || 0) + 1
-      occurrences.set(signature, occurrence)
-      batch.push({key: id ? 'id:' + id : signature + ':' + occurrence, role, text})
+      text = stripSpeakerPrefix(text)
+      const key = extractKey(element, role, text, occurrences)
+      // Ghi nhan ca shell chua hydrate (text rong) voi key on dinh de giu thu tu,
+      // khi cuon toi noi text se duoc cap nhat ghi de len shell do!
+      if (!text && !key.startsWith('id:')) continue
+      batch.push({key, role, text, element})
     }
     return batch
   }
 
   function append(batch) {
-    const fresh = batch.filter(row => !keys.has(row.key))
-    if (rows.length && fresh.length === batch.length && fresh.length) gap = true
-    for (const row of fresh) {
-      rows.push(row)
-      keys.add(row.key)
+    const nonEmptyBatch = batch.filter(row => row.text)
+    if (!nonEmptyBatch.length && !batch.length) return
+    const freshIds = batch.filter(row => !rowMap.has(row.key))
+    if (rows.length && freshIds.length === batch.length && freshIds.length) gap = true
+
+    for (const row of batch) {
+      const existing = rowMap.get(row.key)
+      if (!existing) {
+        const entry = {key: row.key, role: row.role, text: row.text, element: row.element}
+        rows.push(entry)
+        rowMap.set(row.key, entry)
+      } else {
+        // QUAN TRONG: Luon cap nhat noi dung day du hon khi tin nhan duoc hydrate vao khung nhin!
+        if (row.text.length > existing.text.length) {
+          existing.text = row.text
+        }
+        if (existing.role === 'unknown' && row.role !== 'unknown') {
+          existing.role = row.role
+        }
+        existing.element = row.element
+      }
     }
   }
 
@@ -193,7 +224,7 @@ async function captureChat(expectedUrl) {
     let priorBoundary = ''
     while (stable < 4 && performance.now() < deadline && atExpectedChat()) {
       move(0)
-      await delay(stable >= 2 ? 180 : 110)
+      await delay(stable >= 2 ? 160 : 100)
       oldest = read()
       const boundary = JSON.stringify([oldest[0]?.key, oldest.length, extent()])
       stable = boundary === priorBoundary ? stable + 1 : 0
@@ -201,15 +232,8 @@ async function captureChat(expectedUrl) {
     }
     append(oldest)
 
-    move(extent())
-    await delay(140)
-    const newest = read()
-    const contains = (outer, inner) => {
-      const outerKeys = new Set(outer.map(row => row.key))
-      return inner.length > 0 && inner.every(row => outerKeys.has(row.key))
-    }
-    const sameHistory = contains(oldest, newest) && contains(newest, oldest) && contains(newest, initial)
-    if (!sameHistory) {
+    // Luon cuon quet tu dau toi cuoi khi extent() > 0 de hydrate toan bo cac luot bi content-visibility/lazy-render!
+    if (extent() > 0) {
       move(0)
       await delay(120)
       append(read())
@@ -217,15 +241,15 @@ async function captureChat(expectedUrl) {
       while (position() < extent() - 2 && performance.now() < deadline && atExpectedChat()) {
         const previous = position()
         const prevExtent = extent()
-        move(Math.min(prevExtent, previous + Math.max(1, Math.floor(scroller.clientHeight * 0.72))))
-        await delay(95)
+        move(Math.min(prevExtent, previous + Math.max(1, Math.floor(scroller.clientHeight * 0.7))))
+        await delay(110)
         append(read())
         stepCount++
-        if (stepCount % 5 === 0) {
-          updateToast(`Knowledge Base: Đã gom ${rows.length} lượt tin nhắn…`)
+        if (stepCount % 4 === 0) {
+          const filled = rows.filter(r => r.text).length
+          updateToast(`Knowledge Base: Đã gom ${filled}/${rows.length} lượt tin nhắn…`)
         }
         if (position() <= previous + 0.5) {
-          // Cho them 1 nhip neu trang dang lazy-render them chieu cao
           await delay(220)
           append(read())
           if (extent() <= prevExtent && position() <= previous + 0.5) break
@@ -233,20 +257,48 @@ async function captureChat(expectedUrl) {
       }
     }
 
+    // Luot vet bo sung: neu con bat ky shell nao chua co text (do luot qua nhanh chua kip hydrate),
+    // cuon thang vao giua khung nhin tung luot do va cho hydrate!
+    const missing = rows.filter(r => !r.text && r.element && typeof r.element.scrollIntoView === 'function')
+    if (missing.length > 0 && performance.now() < deadline && atExpectedChat()) {
+      updateToast(`Knowledge Base: Đang vét thêm ${missing.length} lượt chưa tải kịp…`)
+      for (const item of missing) {
+        if (performance.now() >= deadline || !atExpectedChat()) break
+        try {
+          item.element.scrollIntoView({block: 'center', behavior: 'instant'})
+          for (let w = 0; w < 4; w++) {
+            await delay(120)
+            append(read())
+            if (item.text) break
+          }
+        } catch {}
+      }
+    }
+
+    move(extent())
+    await delay(120)
+    const newest = read()
+    append(newest)
+
     if (!atExpectedChat() || document.documentElement !== documentRoot) {
       return {error: 'Tab đã chuyển sang cuộc trò chuyện khác.'}
     }
-    const partial = stable < 4 || gap || position() < extent() - 2 ||
-      !initial.every(row => keys.has(row.key)) || !newest.every(row => keys.has(row.key))
-    if (!rows.length) return {error: 'Không tìm thấy văn bản để sao chép.'}
-    const text = rows.map(row => {
+
+    const hydratedRows = rows.filter(r => r.text)
+    const missingCount = rows.length - hydratedRows.length
+    const partial = stable < 4 || gap || missingCount > 0 || position() < extent() - 2 ||
+      !initial.filter(r => r.text).every(row => rowMap.get(row.key)?.text) ||
+      !newest.filter(r => r.text).every(row => rowMap.get(row.key)?.text)
+
+    if (!hydratedRows.length) return {error: 'Không tìm thấy văn bản để sao chép.'}
+    const text = hydratedRows.map(row => {
       const speaker = {assistant: 'ChatGPT', user: 'Người dùng', unknown: 'Tin nhắn'}[row.role]
       return `[${speaker}]\n${row.text}`
     }).join('\n\n')
     const title = (document.title || '').replace(/\s*[-–—]\s*ChatGPT\s*$/i, '').trim()
-    updateToast(`Hoàn tất: ${rows.length} lượt (${text.length.toLocaleString('vi-VN')} ký tự)!`)
-    await delay(350)
-    return {text, count: rows.length, partial, attachments_detected: sawAttachments,
+    updateToast(`Hoàn tất: ${hydratedRows.length} lượt (${text.length.toLocaleString('vi-VN')} ký tự)!`)
+    await delay(300)
+    return {text, count: hydratedRows.length, partial, attachments_detected: sawAttachments,
             title: title.slice(0, 180), source_url: pageUrl}
   } finally {
     removeToast()
