@@ -26,6 +26,9 @@ summary: "Tổng hợp đầy đủ bộ sách giáo trình, sách bổ trợ, l
 | **Irodori Starter (Nhập môn)** — Japan Foundation | N5 | 151.37 MB | `D:\knowledge-base\local_oversized\irodori-starter-full.pdf` |
 | **Irodori Elementary 2 (Sơ cấp 2)** — Japan Foundation | N4 | 106.31 MB | `D:\knowledge-base\local_oversized\irodori-elementary-2-full.pdf` |
 | **Anki Deck Kaishi 1.5k (v2.4.3)** — 1.500 từ + Audio bản xứ | N5 → N4 | 103.66 MB | `D:\knowledge-base\local_oversized\Kaishi.1.5k.v2.4.3.apkg` |
+| **Audio MP3 toàn khóa Irodori Starter** (Japan Foundation) | N5 | 189.25 MB | `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` |
+| **Audio MP3 toàn khóa Irodori Elementary 1** (Japan Foundation) | N4 | 121.46 MB | `D:\knowledge-base\local_oversized\irodori-audio\irodori-elementary-1-audio-all.zip` |
+| **Audio MP3 toàn khóa Irodori Elementary 2** (Japan Foundation) | N4 | 192.23 MB | `D:\knowledge-base\local_oversized\irodori-audio\irodori-elementary-2-audio-all.zip` |
 
 *(Các sách thương mại có bản quyền như Minna no Nihongo, Tango, Shinkanzen Master: khi có file PDF/EPUB chỉ cần thả vào `inbox/` là hệ thống tự phân loại gắn vào đây).*
 
