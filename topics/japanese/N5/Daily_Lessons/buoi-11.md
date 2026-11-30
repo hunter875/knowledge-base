@@ -2,229 +2,295 @@
 
 [← Ngày 10](./buoi-10.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 12 (Tổng ôn Tuần 2) →](./buoi-12.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 3 (**Ngày A**) — `ここ・そこ・あそこ` + hỏi giá tiền + 4 Kanji (`七・八・九・十`).
+> **Mục tiêu trọng tâm:** Minna Bài 3 (**Ngày A**) — Chỉ địa điểm (`ここ・そこ・あそこ` / `こちら・そちら・あちら`), hỏi xuất xứ (`どこの N`), hỏi giá tiền (`いくら`) + 4 Kanji (`七・八・九・十`) & hệ thống đọc số đếm 100 → 10.000.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## 1. Lộ trình Tự học 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **4 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
-
----
-
-## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng
-
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **泳ぐ** | `およぐ` | to swim |
-| 2 | **降りる** | `おりる` | to get off |
-| 3 | **終る** | `おわる` | to finish, to close |
-| 4 | **音楽** | `おんがく` | Music |
-| 5 | **女** | `おんな` | woman, female |
-| 6 | **女の子** | `おんなのこ` | girl |
-| 7 | **～回** | `～かい` | counter for occurrences (~ times) |
-| 8 | **～階** | `～かい` | counter for stories (floors) of a building |
-| 9 | **外国** | `がいこく` | foreign country; abroad |
-| 10 | **外国人** | `がいこくじん` | foreigner |
-| 11 | **会社** | `かいしゃ` | company, corporation |
-| 12 | **階段** | `かいだん` | stairs |
-| 13 | **買い物** | `かいもの` | shopping |
-| 14 | **買う** | `かう` | to buy |
-| 15 | **返す** | `かえす` | to return something |
-
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
-
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **七** | 2 | `しち` | `なな, なな.つ, なの` | Seven |
-| **八** | 2 | `はち` | `や, や.つ, やっ.つ, よう` | Eight, Eight Radical (no. 12) |
-| **九** | 2 | `きゅう, く` | `ここの, ここの.つ` | Nine |
-| **十** | 2 | `じゅう, じっ, じゅっ` | `とお, と` | Ten |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
-
-### 5. Địa điểm へ 行きます / 来ます / 帰ります (Bài 5)
-- **Chức năng:** Diễn tả phương hướng di chuyển (đi / đến / về đâu).
-- **Ví dụ:**
-  1. 来月（らいげつ）日本（にほん）へ行（い）きます。 → Tháng sau tôi sẽ đi Nhật.
-  2. 五時（ごじ）に家（うち）へ帰（かえ）ります。 → 5 giờ tôi về nhà.
-- **Lỗi thường gặp:** Đọc nhầm trợ từ **へ** thành *he* (đọc đúng là *e*).
----
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh **5 câu Spaced Review** (ôn Ngày 9–10) ở Mục 2.
+- [ ] **Phiên 1 — 20–75p:** Nạp **15 từ vựng địa điểm & mua sắm Minna Bài 3** + **4 Kanji (`七・八・九・十`)** + **Bảng đọc số tiền 100 → 10.000** ở Mục 3.
+- [ ] **Phiên 1 — 75–120p:** Học kỹ **Ngữ pháp Minna Bài 3** ở Mục 4 (`ここ/そこ/あそこ` vs `こちら/そちら/あちら`, `どこの N`, `いくらですか`).
+- [ ] **Phiên 2 — 00–50p:** Làm **8 câu Substitution Drill hỏi đường & giá tiền** ở Mục 5 (nói to cả câu hỏi lẫn câu trả lời).
+- [ ] **Phiên 2 — 50–90p:** Nghe audio Minna Bài 3 + luyện đọc nhanh 10 con số giá tiền ngẫu nhiên (`350円`, `680円`, `1,800円`, `3,600円`, `8,300円`, `14,800円`...).
+- [ ] **Phiên 2 — 90–110p:** Làm **Mini-Test 5 câu** ở Mục 6 (bấm giờ 5 phút).
+- [ ] **Phiên 2 — 110–120p:** Ghi lỗi biến âm số đếm & lỗi trợ từ vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## 2. Spaced Review — Ôn nhanh Ngày 9–10 (Minna Bài 2)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `一昨日`
+1. Phân biệt ý nghĩa 2 câu sau:
+   - (a) `これは なんの 本ですか。`
+   - (b) `これは だれの 本ですか。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おととい** — Nghĩa: **the day before yesterday**
+<summary>Xem đáp án</summary>
+
+- (a) **Đây là sách (về nội dung) gì?** → Trả lời: `日本語の 本です。`
+- (b) **Đây là sách của ai?** → Trả lời: `わたしの 本です。`
 </details>
 
-2. **Ôn lại:** `おととし`
+2. Hoàn thành hội thoại:
+   A: `それは ミラーさんの かぎですか。`
+   B: `いいえ、（　　　　　　）。わたしのです。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おととし** — Nghĩa: **year before last**
+<summary>Xem đáp án</summary>
+
+`ちがいます` (hoặc `そうじゃありません`)
 </details>
 
-3. **Ôn lại:** `大人`
+3. Chọn đúng: `（これ / この）ノートは 英語の ノートですか、日本語の ノートですか。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おとな** — Nghĩa: **adult**
+<summary>Xem đáp án</summary>
+
+`この` (vì phía sau có danh từ `ノート`).
 </details>
 
-4. **Ôn lại:** `お腹`
+4. Đọc các từ Kanji đã học ở Tuần 2: `四月` / `五日` / `六時`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おなか** — Nghĩa: **stomach**
+<summary>Xem đáp án</summary>
+
+`四月` (**しがつ**) / `五日` (**いつか**) / `六時` (**ろくじ**)
 </details>
 
-5. **Ôn lại:** `同じ`
+5. Dịch câu tặng quà lịch sự: *"Đây chỉ là chút lòng thành. Xin mời."*
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おなじ** — Nghĩa: **same, identical**
-</details>
+<summary>Xem đáp án</summary>
 
-6. **Ôn lại:** `ええ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ええ** — Nghĩa: **yes**
-</details>
-
-7. **Ôn lại:** `駅`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えき** — Nghĩa: **station**
-</details>
-
-8. **Ôn lại:** `エレベーター`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **エレベーター** — Nghĩa: **elevator**
-</details>
-
-9. **Ôn lại:** `～円`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～えん** — Nghĩa: **Yen**
-</details>
-
-10. **Ôn lại:** `鉛筆`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えんぴつ** — Nghĩa: **pencil**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Nghĩa:** `泳ぐ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **およぐ** — Nghĩa: **to swim**
-</details>
-
-2. **Nghĩa → Nhật:** *to get off*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **降りる** (`おりる`)
-</details>
-
-3. **Nhật → Nghĩa:** `終る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おわる** — Nghĩa: **to finish, to close**
-</details>
-
-4. **Nghĩa → Nhật:** *Music*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **音楽** (`おんがく`)
-</details>
-
-5. **Nhật → Nghĩa:** `女`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おんな** — Nghĩa: **woman, female**
-</details>
-
-6. **Nghĩa → Nhật:** *girl*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **女の子** (`おんなのこ`)
-</details>
-
-7. **Nhật → Nghĩa:** `～回`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～かい** — Nghĩa: **counter for occurrences (~ times)**
-</details>
-
-8. **Nghĩa → Nhật:** *counter for stories (floors) of a building*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～階** (`～かい`)
-</details>
-
-9. **Nhật → Nghĩa:** `外国`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこく** — Nghĩa: **foreign country; abroad**
-</details>
-
-10. **Nghĩa → Nhật:** *foreigner*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **外国人** (`がいこくじん`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **七** (2 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `しち` · Kun: `なな, なな.つ, なの` · Nghĩa: **Seven**
-</details>
-
-2. Chữ **八** (2 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `はち` · Kun: `や, や.つ, やっ.つ, よう` · Nghĩa: **Eight, Eight Radical (no. 12)**
-</details>
-
-3. Chữ **九** (2 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `きゅう, く` · Kun: `ここの, ここの.つ` · Nghĩa: **Nine**
-</details>
-
-4. Chữ **十** (2 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `じゅう, じっ, じゅっ` · Kun: `とお, と` · Nghĩa: **Ten**
+`これは ほんの 気持ちです。どうぞ。`
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## 3. Kiến thức Trọng tâm Của Buổi (15 Từ vựng · 4 Kanji · Số đếm 100–10.000)
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (hoặc Audio Minna I bài tương ứng). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** lặp từng câu (10p) → **Shadowing** bám nhịp (5p) → **Retelling** tự kể lại (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+### 3.1. 15 Từ vựng Địa điểm & Mua sắm Chuẩn Minna Bài 3
+
+| STT | Từ vựng | Kanji (nếu có) | Nghĩa tiếng Việt | Câu ví dụ thực chiến |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **きょうしつ** | 教室 | lớp học, phòng học | ここは **きょうしつ**です。*(Đây là phòng học.)* |
+| 2 | **しょくどう** | 食堂 | nhà ăn, căn-tin | **しょくどう**は あそこです。*(Nhà ăn ở đằng kia.)* |
+| 3 | **じむしょ** | 事務所 | văn phòng | **じむしょ**は 2階（にかい）です。*(Văn phòng ở tầng 2.)* |
+| 4 | **かいぎしつ** | 会議室 | phòng họp | **かいぎしつ**は こちらです。*(Phòng họp ở phía này ạ.)* |
+| 5 | **うけつけ** | 受付 | quầy lễ tân | そこは **うけつけ**です。*(Chỗ đó là quầy lễ tân.)* |
+| 6 | **ロビー** | — | đại sảnh, hành lang | **ロビー**は 1階（いっかい）です。*(Đại sảnh ở tầng 1.)* |
+| 7 | **へや** | 部屋 | căn phòng | ここは わたしの **へや**です。*(Đây là phòng của tôi.)* |
+| 8 | **トイレ** | — | nhà vệ sinh (lịch sự: `おてあらい`) | すみません、**トイレ**は どこですか。*(Xin lỗi, nhà vệ sinh ở đâu ạ?)* |
+| 9 | **かいだん** | 階段 | cầu thang bộ | **かいだん**は そちらです。*(Cầu thang ở phía đó ạ.)* |
+| 10 | **エレベーター** | — | thang máy | **エレベーター**は あちらです。*(Thang máy ở phía kia ạ.)* |
+| 11 | **くに** | 国 | đất nước (lịch sự: `おくに`) | お**くに**は どちらですか。*(Anh/chị đến từ nước nào ạ?)* |
+| 12 | **かいしゃ** | 会社 | công ty | **かいしゃ**は どちらですか。*(Công ty của anh/chị là công ty nào ạ?)* |
+| 13 | **うち** | 家 | nhà (của mình) | **うち**は ハノイです。*(Nhà tôi ở Hà Nội.)* |
+| 14 | **うりば** | 売り場 | quầy bán hàng | カメラ**うりば**は 3階です。*(Quầy bán máy ảnh ở tầng 3.)* |
+| 15 | **いくら** | — | bao nhiêu tiền | この かばんは **いくら**ですか。*(Chiếc cặp này bao nhiêu tiền?)* |
+
+> **Mẹo bổ sung đi kèm Bài 3:** Đếm tầng lầu với `～階（かい）`:
+> `1階 (いっかい)` · `2階 (にかい)` · `3階 (さんがい ⚠️ biến âm!)` · `4階 (よんかい)` · `5階 (ごかい)` · `何階 (なんがい: tầng mấy?)` · `地下1階 (ちかいっかい: tầng hầm B1)`.
 
 ---
 
-[← Ngày 10](./buoi-10.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [Ngày 12 (Tổng ôn Tuần 2) →](./buoi-12.md)
+### 3.2. 4 Kanji Của Ngày: `七・八・九・十` (Hoàn thành bộ 10 số `一 → 十`)
+
+| Kanji | Âm Hán Việt | Âm On (音読み) | Âm Kun (訓読み) | Nghĩa | Từ ghép bắt buộc thuộc |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **七** | **THẤT** | **シチ** | **なな、なな(つ)、なの** | số 7 | **七月** (`しちがつ`: tháng 7), **七時** (`しちじ`: 7 giờ), **七日** (`なのか`: mùng 7), **七つ** (`ななつ`: 7 cái) |
+| **八** | **BÁT** | **ハチ** | **や、やっ(つ)、よう** | số 8 | **八月** (`はちがつ`: tháng 8), **八時** (`はちじ`: 8 giờ), **八日** (`ようか`: mùng 8), **八百** (`はっぴゃく`: 800) |
+| **九** | **CỬU** | **キュウ、ク** | **ここの、ここの(つ)** | số 9 | **九月** (`くがつ`: tháng 9), **九時** (`くじ`: 9 giờ), **九日** (`ここのか`: mùng 9), **九つ** (`ここのつ`: 9 cái) |
+| **十** | **THẬP** | **ジュウ、ジッ** | **とお、と** | số 10 | **十月** (`じゅうがつ`: tháng 10), **十日** (`とおか`: mùng 10), **十分** (`じゅっぷん`: 10 phút), **二十歳** (`はたち`: 20 tuổi) |
+
+---
+
+### 3.3. Bảng Đọc Số Đếm 100 → 10.000 (Trọng tâm để nghe & nói giá tiền)
+
+> [!IMPORTANT]
+> Trong tiếng Nhật, các số hàng **trăm (`百`)** và **nghìn (`千`)** có **5 vị trí biến âm bắt buộc phải thuộc lòng** (được đánh dấu ⚠️ dưới đây):
+
+| Số | Kanji | Cách đọc (Hiragana) | Lưu ý biến âm |
+| :---: | :---: | :--- | :--- |
+| **100** | 百 | **ひゃく** | Không nói `いちひゃく` |
+| **200** | 二百 | にひゃく | Bình thường |
+| **300** | 三百 | **さんびゃく** ⚠️ | `ひゃく` → `びゃく` |
+| **400** | 四百 | よんひゃく | Dùng `よん` |
+| **500** | 五百 | ごひゃく | Bình thường |
+| **600** | 六百 | **ろっぴゃく** ⚠️ | `ろく + ひゃく` → `ろっぴゃく` |
+| **700** | 七百 | ななひゃく | Dùng `なな` |
+| **800** | 八百 | **はっぴゃく** ⚠️ | `はち + ひゃく` → `はっぴゃく` |
+| **900** | 九百 | きゅうひゃく | Dùng `きゅう` |
+| **1.000** | 千 | **せん** | Không nói `いちせん` |
+| **3.000** | 三千 | **さんぜん** ⚠️ | `せん` → `ぜん` |
+| **8.000** | 八千 | **はっせん** ⚠️ | `はち + せん` → `はっせん` |
+| **10.000** | 一万 | **いちまん** | **Bắt buộc** có `いち` trước `まん`! |
+
+**Thực hành ghép giá tiền (`～円 / えん`):**
+- `350円` → **さんびゃく ごじゅうえん**
+- `680円` → **ろっぴゃく はちじゅうえん**
+- `1,800円` → **せん はっぴゃくえん**
+- `3,600円` → **さんぜん ろっぴゃくえん**
+- `8,300円` → **はっせん さんびゃくえん**
+- `12,500円` → **いちまん にせん ごひゃくえん**
+
+---
+
+## 4. Ngữ pháp Trọng tâm Minna Bài 3
+
+### 4.1. Đại từ chỉ địa điểm `ここ・そこ・あそこ` & dạng lịch sự `こちら・そちら・あちら`
+
+| Vùng không gian | Chỉ địa điểm (thông thường) | Chỉ phương hướng / địa điểm (lịch sự) | Nghĩa |
+| :--- | :--- | :--- | :--- |
+| **Nơi người nói đứng** | **ここ** | **こちら** | ở đây / phía này |
+| **Nơi người nghe đứng** | **そこ** | **そちら** | ở đó / phía đó |
+| **Xa cả 2 người** | **あそこ** | **あちら** | ở kia / phía kia |
+| **Từ để hỏi** | **どこ** | **どちら** | ở đâu / phía nào |
+
+**2 mẫu câu vị trí cơ bản (phân biệt rõ chủ đề đứng trước `は`):**
+1. **Giới thiệu địa điểm đang chỉ:** `ここは 教室です。` *(Đây là phòng học.)*
+2. **Hỏi & chỉ vị trí của vật/người/nơi:** `トイレは どこですか。` → `あそこです。` (lịch sự hơn: `あちらです。` = *Ở phía kia ạ.*)
+
+> **Cách dùng đặc biệt của `どちら`:** Khi hỏi tên **đất nước, công ty, trường học** của đối phương một cách lịch sự, người Nhật dùng `どちら` thay cho `どこ`:
+> - `お国は **どちら**ですか。` *(Anh/chị đến từ nước nào ạ?)* → `ベトナムです。`
+> - `会社は **どちら**ですか。` *(Anh/chị làm ở công ty nào ạ?)* → `IMC です。`
+
+---
+
+### 4.2. Hỏi xuất xứ / hãng sản xuất: `どこの N ですか`
+
+Ở Bài 2 bạn học `なんの N` (nội dung) và `だれの N` (chủ sở hữu). Sang Bài 3, ta có thêm sắc thái thứ 4 của trợ từ `の` — **xuất xứ (quốc gia) hoặc hãng sản xuất**:
+
+- **Cấu trúc:** `これは どこの N ですか。` *(Cái này là N của nước nào / hãng nào vậy?)*
+- **Trả lời:** `[Tên nước / Tên hãng] の N です。` (có thể rút gọn N nếu đã rõ).
+
+**Ví dụ:**
+- A: `それは **どこの** パソコンですか。` *(Đó là máy tính của hãng nào / nước nào vậy?)*
+- B: `日本の パソコンです。` *(Là máy tính của Nhật Bản.)* hoặc `ソニーの パソコンです。` *(Là máy tính của hãng Sony.)*
+
+---
+
+### 4.3. Hỏi giá tiền: `N は いくらですか`
+
+- **Cấu trúc:** `[Đồ vật] は いくらですか。` *(Đồ vật này bao nhiêu tiền?)*
+- **Trả lời:** `[Số tiền] 円（えん）です。`
+
+**Ví dụ:**
+- A: `この かばんは **いくらですか**。` *(Chiếc cặp này bao nhiêu tiền ạ?)*
+- B: `**8,300円（はっせん さんびゃくえん）**です。` *(8.300 yên ạ.)*
+
+---
+
+## 5. Substitution Drill — 8 Câu Hỏi đường & Giá tiền
+
+> **Cách làm:** Tự dịch hoặc biến đổi thành tiếng trước, sau đó mở `<details>` kiểm tra.
+
+1. *(Hỏi đường)* Hỏi lịch sự: *"Xin lỗi, quầy lễ tân ở đâu ạ?"* → Trả lời lịch sự: *"Ở phía kia ạ."*
+<details>
+<summary>Xem đáp án</summary>
+
+- Hỏi: `すみません、うけつけは どちらですか。` (hoặc `どこですか`)
+- Trả lời: `あちらです。`
+</details>
+
+2. *(Chỉ tầng lầu)* Dịch: *"Quầy bán đồng hồ ở tầng 3."*
+<details>
+<summary>Xem đáp án</summary>
+
+`とけいうりばは 3階（さんがい）です。` *(Chú ý `3階` đọc là **さんがい**!)*
+</details>
+
+3. *(Hỏi đất nước lịch sự)* Hỏi đối tác người Nhật: *"Công ty của anh là công ty nào ạ?"* → *"Là công ty Power Electric (`パワーでんき`)."*
+<details>
+<summary>Xem đáp án</summary>
+
+- Hỏi: `会社は どちらですか。`
+- Trả lời: `パワーでんきです。`
+</details>
+
+4. *(Hỏi xuất xứ)* Hỏi: *"Chiếc đồng hồ kia là của nước nào vậy?"* → *"Là của Thụy Sĩ (`スイス`)."*
+<details>
+<summary>Xem đáp án</summary>
+
+- Hỏi: `あの とけいは どこの とけいですか。`
+- Trả lời: `スイスの とけいです。` (hoặc `スイスのです。`)
+</details>
+
+5. *(Hỏi giá tiền)* Hỏi: *"Cái ô này bao nhiêu tiền?"* → *"Là 680 yên."* (Viết cả cách đọc Hiragana của số tiền!)
+<details>
+<summary>Xem đáp án</summary>
+
+- Hỏi: `この かさは いくらですか。`
+- Trả lời: `680円（ろっぴゃく はちじゅうえん）です。`
+</details>
+
+6. *(Đọc số tiền có biến âm)* Viết cách đọc Hiragana cho 3 mức giá: `300円` / `3,800円` / `18,600円`
+<details>
+<summary>Xem đáp án</summary>
+
+- `300円` → **さんびゃくえん**
+- `3,800円` → **さんぜん はっぴゃくえん**
+- `18,600円` → **いちまん はっせん ろっぴゃくえん**
+</details>
+
+7. *(Phân biệt `なんの / だれの / どこの`)* Điền từ để hỏi thích hợp vào 3 câu sau:
+   - (a) `これは（　　）ワインですか。` — `フランスの ワインです。` *(rượu vang Pháp)*
+   - (b) `これは（　　）本ですか。` — `日本語の 本です。`
+   - (c) `これは（　　）かばんですか。` — `ランさんの かばんです。`
+<details>
+<summary>Xem đáp án</summary>
+
+- (a) **どこの** (hỏi xuất xứ)
+- (b) **なんの** (hỏi nội dung)
+- (c) **だれの** (hỏi chủ sở hữu)
+</details>
+
+8. *(Chuyển sang dạng lịch sự)* Chuyển câu sau sang sắc thái lịch sự hơn: `エレベーターは あそこです。`
+<details>
+<summary>Xem đáp án</summary>
+
+`エレベーターは あちらです。`
+</details>
+
+---
+
+## 6. Mini-Test 5 Câu (Kiểm tra nhanh cuối buổi)
+
+**Câu 1:** Cách đọc đúng của `8,300円` là:
+- A. はちせん さんひゃくえん
+- B. はっせん さんびゃくえん
+- C. はっせん さんぴゃくえん
+- D. はちぜん さんびゃくえん
+
+**Câu 2:** A: `すみません、カメラうりばは （　　）ですか。` — B: `地下 1階です。`
+- A. だれ
+- B. いくら
+- C. どこ
+- D. どれ
+
+**Câu 3:** A: `その くつは （　　）の くつですか。` — B: `イタリアの くつです。` (`くつ` = giày)
+- A. なん
+- B. だれ
+- C. どこ
+- D. いくら
+
+**Câu 4:** Cách đọc đúng của `九月` và `七日` lần lượt là:
+- A. きゅうがつ / なのか
+- B. くがつ / なのか
+- C. くがつ / しちか
+- D. きゅうがつ / しちにち
+
+**Câu 5:** Điền từ lịch sự nhất: `お国は （　　　）ですか。` — `ベトナムです。`
+- A. どちら
+- B. あちら
+- C. いくら
+- D. なん
+
+<details>
+<summary>Mở đáp án & giải thích chi tiết (5/5 câu)</summary>
+
+1. **B (`はっせん さんびゃくえん`)** — 8.000 biến âm thành `はっせん`, 300 biến âm thành `さんびゃく`.
+2. **C (`どこ`)** — Câu trả lời là vị trí (`地下 1階`: tầng hầm B1), nên hỏi bằng `どこ` (hoặc `どちら`).
+3. **C (`どこ`)** — Câu trả lời là quốc gia sản xuất (`イタリア`: Ý), nên hỏi bằng `どこの`.
+4. **B (`くがつ / なのか`)** — Tháng 9 đọc là `くがつ` (KHÔNG đọc `きゅうがつ`), mùng 7 đọc là `なのか`.
+5. **A (`どちら`)** — Hỏi quốc tịch/đất nước lịch sự dùng `お国は どちらですか`.
+</details>
+
+---
+
+[← Ngày 10](./buoi-10.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 12 (Tổng ôn Tuần 2) →](./buoi-12.md)

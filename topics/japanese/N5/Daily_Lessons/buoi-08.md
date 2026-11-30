@@ -2,208 +2,189 @@
 
 [← Ngày 7](./buoi-07.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 9 →](./buoi-09.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 1 (**Ngày B**) — Bài tập C + Tự giới thiệu bản thân 30 giây + *Irodori Starter* Bài 3.
+> **Mục tiêu trọng tâm:** *Minna no Nihongo* **Bài 1 (Ngày B)** + *Irodori Starter* **Bài 3** — Mở rộng từ vựng tuổi tác, quốc tịch, quê quán (`～から来ました`), luyện Đọc hiểu, Roleplay ngày đầu đi làm, **Tự giới thiệu bản thân 30 giây** và Viết 5 câu hoàn chỉnh.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## 1. Lộ trình Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
-
----
-
-## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng
-
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **ええ** | `ええ` | yes |
-| 2 | **駅** | `えき` | station |
-| 3 | **エレベーター** | `エレベーター` | elevator |
-| 4 | **～円** | `～えん` | Yen |
-| 5 | **鉛筆** | `えんぴつ` | pencil |
-| 6 | **お～** | `お～` | honorable ~ (honorific) |
-| 7 | **美味しい** | `おいしい` | delicious, tasty |
-| 8 | **多い** | `おおい` | many; there are a lot |
-| 9 | **大きい** | `おおきい` | big, large |
-| 10 | **大きな** | `おおきな` | big |
-| 11 | **大勢** | `おおぜい` | great number of people |
-| 12 | **お母さん** | `おかあさん` | mother (formal) |
-| 13 | **お菓子** | `おかし` | confections, sweets, snack |
-| 14 | **お金** | `おかね` | money |
-| 15 | **起きる** | `おきる` | to get up (e.g., from sleeping); to happen |
-
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
-
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **東** | 8 | `とう` | `ひがし` | East |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
-
-### 4. Thời gian に V ます (Bài 4)
-- **Chức năng:** Diễn tả thời điểm cụ thể thực hiện hành động.
-- **Ví dụ:**
-  1. 毎朝（まいあさ）六時（ろくじ）に起（お）きます。 → Mỗi sáng tôi thức dậy lúc 6 giờ.
-  2. 日曜日（にちようび）に友（とも）だちに会（あ）います。 → Chủ nhật tôi sẽ gặp bạn.
-- **Lỗi thường gặp:** Thêm **に** sau các từ chỉ thời gian tương đối như 今日 (hôm nay), 明日 (ngày mai), 毎日 (mỗi ngày), 今週 (tuần này) — các từ này **không đi với に**.
----
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ Anki đến hạn + làm ngay **Spaced Review 5 câu** (Mục 2.1) để khóa chặt kiến thức Ngày 7.
+- [ ] **Phiên 1 — 20–75p:** Học **10 từ vựng & cụm từ mở rộng Bài 1 + Irodori Bài 3** (Mục 2.2), đặc biệt thuộc lòng các mốc tuổi biến âm (`いっさい・はたち`).
+- [ ] **Phiên 1 — 75–120p:** Đọc to **Đoạn văn tự giới thiệu 6 câu** (Mục 2.3) 3 lần, trả lời 3 câu hỏi đọc hiểu.
+- [ ] **Phiên 2 — 00–45p:** Luyện **Hội thoại Roleplay 6 lượt** (Mục 3) kết hợp Nghe + Shadowing Audio *Irodori Starter* Bài 3 & *Minna* Bài 1 (Kaiwa).
+- [ ] **Phiên 2 — 45–80p:** Điền vào **Khung Tự nói 30 giây** (Mục 4), tập nói không nhìn giấy và **ghi âm bằng điện thoại** để tự nghe lại ít nhất 2 lần.
+- [ ] **Phiên 2 — 80–110p:** Làm **Đề Viết 5 câu** (Mục 5) + **Mini-Test 5 câu** (Mục 6).
+- [ ] **Phiên 2 — 110–120p:** Ghi lại các chỗ phát âm vấp hoặc sai ngữ pháp vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## 2. Ôn Tập & Kiến Thức Mở Rộng
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Spaced Review (Ôn nhanh 5 câu từ Ngày 7)
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+Trả lời thành tiếng trong 20 giây trước khi mở đáp án:
 
-1. **Ôn lại:** `上`
+1. Đọc đúng 3 từ Kanji: **`一人`**, **`二人`**, **`三月`**.
+2. Nói bằng tiếng Nhật: *"Tôi không phải là sinh viên."* (dạng giao tiếp lịch sự).
+3. Sửa lỗi câu: `ランさんはも かいしゃいんです。`
+4. Dịch sang tiếng Nhật: *"Giáo viên của trường đại học"*.
+5. Khi được hỏi `あのひとは だれですか。`, có bắt đầu câu trả lời bằng `はい` không?
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うえ** — Nghĩa: **above (up, top, etc.), over, on top of**
-</details>
+<summary>Bấm xem Đáp án Spaced Review</summary>
 
-2. **Ôn lại:** `後ろ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うしろ** — Nghĩa: **back, behind, rear**
-</details>
+1. **一人** = `ひとり` · **二人** = `ふたり` · **三月** = `さんがつ`.
+2. **わたしは がくせいじゃありません。**
+3. Bỏ `は` → **ランさんも かいしゃいんです。**
+4. **だいがくの せんせい**
+5. **Không!** Vì đây là câu hỏi có từ để hỏi (`だれ`), trả lời thẳng tên: `～さんです。`
 
-3. **Ôn lại:** `薄い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うすい** — Nghĩa: **thin, weak**
-</details>
-
-4. **Ôn lại:** `歌`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うた** — Nghĩa: **a song**
-</details>
-
-5. **Ôn lại:** `歌う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うたう** — Nghĩa: **to sing**
-</details>
-
-6. **Ôn lại:** `五日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いつか** — Nghĩa: **five days; fifth day of the month**
-</details>
-
-7. **Ôn lại:** `一緒`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いっしょ** — Nghĩa: **together**
-</details>
-
-8. **Ôn lại:** `五つ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いつつ** — Nghĩa: **five things**
-</details>
-
-9. **Ôn lại:** `いつも`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いつも** — Nghĩa: **always, usually, every time, never (with neg. verb)**
-</details>
-
-10. **Ôn lại:** `犬`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いぬ** — Nghĩa: **dog**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Nghĩa:** `ええ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ええ** — Nghĩa: **yes**
-</details>
-
-2. **Nghĩa → Nhật:** *station*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **駅** (`えき`)
-</details>
-
-3. **Nhật → Nghĩa:** `エレベーター`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **エレベーター** — Nghĩa: **elevator**
-</details>
-
-4. **Nghĩa → Nhật:** *Yen*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～円** (`～えん`)
-</details>
-
-5. **Nhật → Nghĩa:** `鉛筆`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えんぴつ** — Nghĩa: **pencil**
-</details>
-
-6. **Nghĩa → Nhật:** *honorable ~ (honorific)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お～** (`お～`)
-</details>
-
-7. **Nhật → Nghĩa:** `美味しい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おいしい** — Nghĩa: **delicious, tasty**
-</details>
-
-8. **Nghĩa → Nhật:** *many; there are a lot*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **多い** (`おおい`)
-</details>
-
-9. **Nhật → Nghĩa:** `大きい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おおきい** — Nghĩa: **big, large**
-</details>
-
-10. **Nghĩa → Nhật:** *big*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **大きな** (`おおきな`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **東** (8 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `とう` · Kun: `ひがし` · Nghĩa: **East**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+### 2.2. 10 Từ Vựng & Cụm Từ Mở Rộng (Minna Bài 1 + Irodori Bài 3)
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (hoặc Audio Minna I bài tương ứng). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** lặp từng câu (10p) → **Shadowing** bám nhịp (5p) → **Retelling** tự kể lại (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)
+| STT | Từ vựng / Cụm từ | Kanji | Nghĩa tiếng Việt | Câu ví dụ thực tế |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | **～じん** | ～人 | người nước ~ *(quốc tịch)* | わたしは **ベトナムじん**です。*(Tôi là người Việt Nam.)* |
+| 2 | **～さい** | ～歳 | ~ tuổi *(xem lưu ý biến âm bên dưới)* | わたしは **25さい**（にじゅうごさい）です。*(Tôi 25 tuổi.)* |
+| 3 | **～から きました** | ～から来ました | đến từ ~ *(Irodori Bài 3)* | **ベトナムから きました**。*(Tôi đến từ Việt Nam.)* |
+| 4 | **しゅっしん** | 出身 | quê quán, xuất thân | **しゅっしん**は ハノイです。*(Quê tôi ở Hà Nội.)* |
+| 5 | **しごと** | 仕事 | công việc | お**しごと**は なんですか。*(Công việc của anh/chị là gì ạ?)* |
+| 6 | **きょうし** | 教師 | giáo viên *(dùng khi tự xưng nghề của mình)* | わたしは にほんごの **きょうし**です。*(Tôi là giáo viên tiếng Nhật.)* |
+| 7 | **けんきゅうしゃ** | 研究者 | nhà nghiên cứu | やまださんは だいがくの **けんきゅうしゃ**です。*(Anh Yamada là nhà nghiên cứu đại học.)* |
+| 8 | **ぎんこういん** | 銀行員 | nhân viên ngân hàng | あのひとは **ぎんこういん**です。*(Người kia là nhân viên ngân hàng.)* |
+| 9 | **しつれいですが** | 失礼ですが | xin lỗi cho tôi hỏi... *(mào đầu lịch sự)* | **しつれいですが**、おなまえは？ *(Xin lỗi cho tôi hỏi tên anh/chị ạ?)* |
+| 10 | **おなまえは？** | お名前は？ | tên của anh/chị là gì ạ? | しつれいですが、**おなまえは**？ *(Xin lỗi, quý danh của anh/chị là gì ạ?)* |
+
+> **Bảng biến âm tuổi tác (`～歳`) bắt buộc nhớ:**
+> - **1 tuổi:** `いっさい` *(không đọc ichisai)* · **8 tuổi:** `はっさい` · **10 tuổi:** `じゅっさい`
+> - **20 tuổi:** **`はたち`** *(đặc biệt! Không thêm `さい` ở sau)* · **21 tuổi:** `にじゅういっさい` · **28 tuổi:** `にじゅうはっさい`.
+
+---
+
+### 2.3. Đọc Hiểu Ngắn (Tự Giới Thiệu Của Kỹ Sư Việt Nam Tại Tokyo)
+
+Hãy đọc to đoạn văn sau 2–3 lần theo đúng nhịp ngắt câu, không tra từ điển:
+
+> はじめまして。わたしは ミンです。
+> ベトナムの ハノイから きました。
+> 25さい（にじゅうごさい）です。
+> わたしは がくせいじゃありません。とうきょう（東京）の ITがいしゃ（IT会社）の エンジニアです。
+> ランさんも ベトナムじんです。ランさんは エンジニアじゃありません。びょういんの いしゃです。
+> どうぞ よろしく おねがいします。
+
+#### Câu hỏi đọc hiểu (3 câu)
+1. ミンさんは どこから きましたか。*(Anh Minh đến từ đâu?)*
+2. ミンさんの しごとは なんですか。*(Công việc của anh Minh là gì?)*
+3. ランさんも エンジニアですか。*(Chị Lan cũng là kỹ sư phải không?)*
+
+<details>
+<summary>Bấm xem Đáp án & Bản dịch đoạn đọc hiểu</summary>
+
+**Đáp án:**
+1. **ベトナムの ハノイから きました。** *(Anh ấy đến từ Hà Nội, Việt Nam.)*
+2. **（とうきょうの ITがいしゃの）エンジニアです。** *(Là kỹ sư của một công ty IT ở Tokyo.)*
+3. **いいえ、エンジニアじゃありません。びょういんの いしゃです。** *(Không, không phải kỹ sư. Chị ấy là bác sĩ bệnh viện.)*
+
+**Bản dịch tiếng Việt:**
+> Rất hân hạnh được gặp mọi người. Tôi là Minh. Tôi đến từ Hà Nội, Việt Nam. Tôi 25 tuổi. Tôi không phải là sinh viên. Tôi là kỹ sư của một công ty IT tại Tokyo. Chị Lan cũng là người Việt Nam. Chị Lan không phải là kỹ sư, mà là bác sĩ bệnh viện. Rất mong nhận được sự giúp đỡ của mọi người.
+
+</details>
+
+---
+
+## 3. Hội Thoại Roleplay 6 Lượt (Gặp Đồng Nghiệp Mới Ngày Đầu Đi Làm)
+
+> **Bối cảnh:** Anh Minh đến nhận việc ngày đầu tại công ty ở Nhật và trò chuyện với chị Sato (đồng nghiệp cùng tầng). Hãy đóng lần lượt cả 2 vai, nói to rõ ràng.
+
+| Lượt | Nhân vật | Hội thoại tiếng Nhật | Dịch tiếng Việt |
+| :---: | :---: | :--- | :--- |
+| **1** | **Sato** | おはようございます。しつれいですが、おなまえは？ | Chào buổi sáng. Xin lỗi cho tôi hỏi tên anh là gì ạ? |
+| **2** | **Minh** | はじめまして。ミンです。ベトナムから きました。 | Rất hân hạnh được gặp chị. Tôi là Minh. Tôi đến từ Việt Nam. |
+| **3** | **Sato** | ミンさんですね。わたしは さとうです。どうぞ よろしく おねがいします。 | Anh là Minh phải không ạ. Tôi là Sato. Rất mong được giúp đỡ. |
+| **4** | **Minh** | こちらこそ、よろしく おねがいします。さとうさんも エンジニアですか。 | Tôi cũng vậy, rất mong chị giúp đỡ. Chị Sato cũng là kỹ sư phải không ạ? |
+| **5** | **Sato** | いいえ、わたしは エンジニアじゃありません。IMCの かいしゃいんです。 | Không, tôi không phải là kỹ sư. Tôi là nhân viên văn phòng của công ty IMC. |
+| **6** | **Minh** | そうですか。これから よろしく おねがいします！ | Ra là vậy ạ. Từ nay về sau rất mong được chị chỉ bảo! |
+
+> **Mẹo giao tiếp tự nhiên:**
+> - **`～さんですね`** *(Là anh/chị ~ phải không ạ)*: Dùng để xác nhận lại tên đối phương vừa nói — rất lịch sự và giúp bạn nhớ tên họ ngay lập tức.
+> - **`そうですか`** *(Ra là vậy / Thế à)*: Hạ giọng xuống ở cuối câu để thể hiện sự lắng nghe (nếu lên giọng `そうですか↗` sẽ mang nghĩa ngạc nhiên *"Thật thế sao?"*).
+
+---
+
+## 4. Khung Tự Nói 30 Giây (Self-Introduction Framework)
+
+Hãy điền thông tin **thật của chính bạn** vào 5 ô dưới đây, bấm đồng hồ 30 giây, nhìn vào gương và nói liền mạch không nhìn chữ:
+
+1. **Chào hỏi:** `みなさん、はじめまして。`
+2. **Tên:** `わたしは [Tên bạn viết bằng Katakana] です。`
+3. **Quốc tịch / Quê quán:** `[Quốc gia / Thành phố] から きました。` *(hoặc `ベトナムじんです。しゅっしんは [Thành phố] です。`)*
+4. **Tuổi & Nghề nghiệp:** `[Số tuổi] さいです。[Công ty / Trường] の [Nghề nghiệp] です。`
+5. **Câu chốt:** `どうぞ よろしく おねがいします。`
+
+> **Bài mẫu 30 giây hoàn chỉnh:**
+> 「みなさん、はじめまして。わたしは ミンです。ベトナムの ハノイから きました。25さいです。ITがいしゃの エンジニアです。どうぞ よろしく おねがいします。」
+
+- [ ] **Thử thách ghi âm:** Bấm ghi âm trên điện thoại, nói trọn vẹn 5 câu trên trong 20–30 giây. Nghe lại và tự chấm 3 tiêu chí: *(1) Không vấp ngắt câu? (2) Đọc đúng `は` thành `わ`? (3) Không thêm `さん` vào tên mình?*
+
+---
+
+## 5. Đề Viết Ngắn (5 Câu)
+
+**Yêu cầu:** Viết 1 đoạn văn ngắn **5 câu** bằng Hiragana/Katakana (có thể dùng Kanji `一・二・三` nếu phù hợp) để giới thiệu về **bản thân và 1 người bạn / đồng nghiệp**, trong đó bắt buộc sử dụng đủ 4 cấu trúc:
+- `～から きました`
+- `N1 の N2`
+- `N1 は N2 じゃありません`
+- `N1 も N2 です`
+
+<details>
+<summary>Bấm xem Bài mẫu 5 câu (Tham khảo sau khi tự viết xong)</summary>
+
+1. はじめまして。わたしは ナムです。*(Rất hân hạnh. Tôi là Nam.)*
+2. ベトナムの ホーチミンから きました。*(Tôi đến từ TP. Hồ Chí Minh, Việt Nam.)*
+3. わたしは がくせいじゃありません。ITがいしゃの エンジニアです。*(Tôi không phải là sinh viên. Tôi là kỹ sư của một công ty IT.)*
+4. あのひとは リンさんです。リンさんも ベトナムじんです。*(Người kia là chị Linh. Chị Linh cũng là người Việt Nam.)*
+5. リンさんは だいがくの せんせいです。どうぞ よろしく おねがいします。*(Chị Linh là giảng viên đại học. Rất mong được giúp đỡ.)*
+
+</details>
+
+---
+
+## 6. Mini-Test Cuối Buổi (5 Câu)
+
+1. Cách đọc đúng của **20 tuổi** trong tiếng Nhật là gì?
+   - A. にじゅっさい　　B. はたち　　C. にじゅうさい
+2. Khi bạn muốn **tự giới thiệu nghề nghiệp của mình** là giáo viên, bạn nói:
+   - A. わたしは きょうしです。　　B. わたしは せんせいです。
+3. Điền từ vào chỗ trống: `わたしは ベトナム（　）きました。`
+   - A. の　　B. は　　C. から
+4. Khi muốn hỏi lịch sự tên của người lần đầu gặp, bạn mở đầu bằng cụm từ nào?
+   - A. こちらこそ、おなまえは？
+   - B. しつれいですが、おなまえは？
+   - C. はじめまして、だれですか？
+5. Dịch sang tiếng Nhật: *"Tôi đến từ Việt Nam. Tôi 28 tuổi."* *(Chú ý cách đọc 28 tuổi!)*
+
+<details>
+<summary>Bấm xem Đáp án & Giải thích Mini-Test Ngày 8</summary>
+
+1. **Đáp án B (`はたち`).** Đây là cách đọc đặc biệt cho 20 tuổi (không thêm `さい`).
+2. **Đáp án A (`わたしは きょうしです`).** `せんせい` dùng để gọi/tôn kính người khác; tự xưng nghề nghiệp dùng `きょうし`.
+3. **Đáp án C (`から`).** `～から きました` = đến từ ~.
+4. **Đáp án B (`しつれいですが、おなまえは？`).** Không bao giờ hỏi thẳng người đối diện bằng `だれですか` (rất thô lỗ!).
+5. **ベトナムから きました。28さい（にじゅうはっさい）です。** *(Chú ý 8 tuổi biến âm thành `はっさい`.)*
+
+</details>
+
+---
+
+## 7. Hướng dẫn Nghe hiểu, Shadowing & Tài liệu Bổ trợ
+
+- **Luyện Nghe & Shadowing (30p):** Mở bộ Audio **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (**Bài 3** — tự giới thiệu & nói quê quán) và Audio *Minna no Nihongo I* (**Bài 1 — Kaiwa**). Thực hiện đủ 5 bước: Nghe chay (5p) → Xem chữ (5p) → Repetition (10p) → Shadowing (5p) → Tự nói lại 30s không nhìn giấy (5p).
+- **Tài liệu Nói & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
 
 ---
 
-[← Ngày 7](./buoi-07.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [Ngày 9 →](./buoi-09.md)
+[← Ngày 7](./buoi-07.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 9 →](./buoi-09.md)

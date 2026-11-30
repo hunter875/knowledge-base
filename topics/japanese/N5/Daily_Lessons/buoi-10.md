@@ -2,208 +2,249 @@
 
 [← Ngày 9](./buoi-09.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 11 →](./buoi-11.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 2 (**Ngày B**) — Luyện hỏi đồ vật + *Irodori Starter* Bài 4.
+> **Mục tiêu trọng tâm:** Minna Bài 2 (**Ngày B**) — Luyện hỏi đồ vật (`なんの～ / だれの～`), phản hồi `そうです / そうじゃありません (ちがいます)`, 10 cụm giao tiếp thực tế & *Irodori Starter* Bài 4.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## 1. Lộ trình Tự học 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh **5 câu Spaced Review** (ôn Ngày 9) ở Mục 2.
+- [ ] **Phiên 1 — 20–75p:** Học thuộc **10 cụm từ & biểu hiện giao tiếp Bài 2** + phân biệt `なんの` / `だれの` và `そうです` / `ちがいます` ở Mục 3.
+- [ ] **Phiên 1 — 75–120p:** Đọc hiểu **Đoạn văn ngắn 5 câu** + trả lời 3 câu hỏi ở Mục 4 (đọc to thành tiếng ít nhất 3 lượt để luyện nhịp ngắt câu).
+- [ ] **Phiên 2 — 00–45p:** Luyện **Hội thoại Roleplay 6 lượt** ở Mục 5 (tự đóng cả 2 vai A & B, sau đó che bản dịch và nói lại theo ngữ cảnh).
+- [ ] **Phiên 2 — 45–80p:** Luyện **5 câu hỏi phản xạ Q&A** (Mục 6) — trả lời ngay trong 3–5 giây không dừng để dịch thầm.
+- [ ] **Phiên 2 — 80–110p:** Làm **Đề Viết 5 câu miêu tả đồ trong balo** (Mục 7) + **Mini-Test 5 câu** (Mục 8).
+- [ ] **Phiên 2 — 110–120p:** Tổng kết lỗi sai vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & chuẩn bị tâm thế sang Bài 3 (Ngày 11).
 
 ---
 
-## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 1 Kanji)
+## 2. Spaced Review — Ôn nhanh Ngày 9 (Minna Bài 2 Ngày A)
 
-### 2.1. Danh sách Từ vựng
+1. Điền `これ・それ・あれ` hoặc `この・その・あの`: `（　　）は わたしの かぎです。（　　）かぎは ランさんのです。`
+<details>
+<summary>Xem đáp án</summary>
 
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
+- `これは わたしの かぎです。その（hoặc あの）かぎは ランさんのです。`
+- Vế 1 đứng trước `は` → dùng đại từ (`これ`); Vế 2 đứng trước danh từ `かぎ` → dùng định từ (`その / あの`).
+</details>
+
+2. Dịch sang tiếng Nhật: *"Đây là tạp chí về ô tô."* (`くるま` = ô tô)
+<details>
+<summary>Xem đáp án</summary>
+
+`これは くるまの ざっしです。`
+</details>
+
+3. Đọc 3 từ ghép Kanji sau: `四時` / `五日` / `六月`
+<details>
+<summary>Xem đáp án</summary>
+
+`四時` (**よじ**) / `五日` (**いつか**) / `六月` (**ろくがつ**)
+</details>
+
+4. Đặt câu hỏi lựa chọn: *"Cái kia là đồng hồ hay máy ảnh?"* (`カメラ`)
+<details>
+<summary>Xem đáp án</summary>
+
+`あれは とけいですか、カメラですか。`
+</details>
+
+5. Rút gọn phần lặp từ trong câu sau: `この パソコンは ミラーさんの パソコンじゃありません。わたしの パソコンです。`
+<details>
+<summary>Xem đáp án</summary>
+
+`この パソコンは ミラーさんの じゃありません。わたしのです。`
+</details>
+
+---
+
+## 3. 10 Cụm từ & Biểu hiện Giao tiếp Bài 2 (+ Ngữ pháp Ngày B)
+
+### 3.1. 10 Cụm giao tiếp thực chiến (Chuẩn Minna Bài 2 & Irodori)
+
+| STT | Cụm tiếng Nhật | Nghĩa tiếng Việt | Ngữ cảnh sử dụng thực tế |
 | :---: | :--- | :--- | :--- |
-| 1 | **一昨日** | `おととい` | the day before yesterday |
-| 2 | **おととし** | `おととし` | year before last |
-| 3 | **大人** | `おとな` | adult |
-| 4 | **お腹** | `おなか` | stomach |
-| 5 | **同じ** | `おなじ` | same, identical |
-| 6 | **お兄さん** | `おにいさん` | (someone else's) older brother (formal) |
-| 7 | **お姉さん** | `おねえさん` | older sister (formal) |
-| 8 | **伯母さん; 叔母さん** | `おばさん` | aunt |
-| 9 | **おばあさん** | `おばあさん` | grandmother, female senior-citizen |
-| 10 | **お風呂** | `おふろ` | a bath |
-| 11 | **お弁当** | `おべんとう` | a boxed lunch |
-| 12 | **覚える** | `おぼえる` | to learn, to commit to memory, to remember, to memorize |
-| 13 | **おまわりさん** | `おまわりさん` | policeman (friendly term) |
-| 14 | **重い** | `おもい` | heavy; serious |
-| 15 | **面白い** | `おもしろい` | interesting, amusing |
-
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
-
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **今** | 4 | `こん, きん` | `いま` | Now |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
-
-### 5. Địa điểm へ 行きます / 来ます / 帰ります (Bài 5)
-- **Chức năng:** Diễn tả phương hướng di chuyển (đi / đến / về đâu).
-- **Ví dụ:**
-  1. 来月（らいげつ）日本（にほん）へ行（い）きます。 → Tháng sau tôi sẽ đi Nhật.
-  2. 五時（ごじ）に家（うち）へ帰（かえ）ります。 → 5 giờ tôi về nhà.
-- **Lỗi thường gặp:** Đọc nhầm trợ từ **へ** thành *he* (đọc đúng là *e*).
----
+| 1 | **ほんの気持ち（きもち）です。** | Chỉ là chút lòng thành thôi ạ. | Câu cửa miệng khiêm tốn khi tặng quà cho hàng xóm, đồng nghiệp mới. |
+| 2 | **これから お世話（せわ）になります。** | Từ nay về sau mong được anh/chị giúp đỡ. | Nói khi mới chuyển nhà, mới vào công ty hoặc lớp học. |
+| 3 | **こちらこそ よろしく お願いします。** | Chính tôi mới mong được giúp đỡ ạ. | Dùng để đáp lại câu chào làm quen hoặc câu số 2. |
+| 4 | **なんの N ですか。** | Là N (về nội dung) gì vậy? | Hỏi chủ đề/nội dung của sách, báo, tạp chí, CD... (`なんの本ですか`). |
+| 5 | **だれの N ですか。** | Là N của ai vậy? | Hỏi chủ sở hữu đồ vật (`だれの傘ですか` / `あれはだれのですか`). |
+| 6 | **そうです。** | Đúng vậy. | Xác nhận thông tin trong câu hỏi danh từ (`はい、そうです`). |
+| 7 | **そうじゃありません。** | Không phải vậy. | Phủ nhận nhẹ nhàng câu hỏi danh từ (`いいえ、そうじゃありません`). |
+| 8 | **ちがいます。** | Không đúng / Nhầm rồi. | Phủ định tự nhiên, dùng cực nhiều trong hội thoại thay cho `そうじゃありません`. |
+| 9 | **あのう** | À... / Ơ... (ngập ngừng) | Dùng mở lời lịch sự khi muốn nhờ vả, hỏi chuyện người lạ hoặc đưa quà. |
+| 10 | **どうぞ / どうも ありがとうございます。** | Xin mời / Cảm ơn rất nhiều. | `どうぞ` khi trao đồ/mời vào nhà; `どうもありがとうございます` khi nhận quà. |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+### 3.2. Phân biệt nhanh 2 điểm ngữ pháp trọng tâm Ngày B
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+1. **`そうです` vs `そうじゃありません / ちがいます`:**
+   - Khi trả lời câu hỏi **Danh từ** (`これは N ですか`), thay vì lặp lại cả danh từ dài dòng, ta thay bằng `そう`:
+     - A: `それは テレホンカードですか。` *(Đó là thẻ điện thoại phải không?)*
+     - B (Đúng): `はい、**そうです**。` *(Vâng, đúng vậy.)*
+     - B (Sai): `いいえ、**そうじゃありません**。` hoặc `いいえ、**ちがいます**。` *(Không, không phải đâu.)*
+   - ⚠️ Lưu ý: Với câu hỏi **lựa chọn** (`A ですか、B ですか`) hoặc có **từ để hỏi** (`なんですか`, `だれですか`), **KHÔNG** trả lời bằng `そうです`.
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+2. **Phân biệt `なんの N` vs `だれの N`:**
+   - `これは **なんの** 本ですか。` → Hỏi **nội dung** → `日本語の 本です。` *(Sách tiếng Nhật.)*
+   - `これは **だれの** 本ですか。` → Hỏi **chủ sở hữu** → `わたしの 本です。` *(Sách của tôi.)*
 
-1. **Ôn lại:** `置く`
+---
+
+## 4. Luyện Đọc hiểu Ngắn (Tặng quà đồng nghiệp mới & Đồ trên bàn)
+
+> **Hướng dẫn:** Đọc to thành tiếng 2 lần, chú ý gạch chân các trợ từ `は・の・も` và cụm chỉ định `これ・その・あれ`.
+
+> わたしは ナムです。ベトナム人です。
+> きょうから IMC の しゃいんです。これから お世話になります。
+> あのう、これは ベトナムの コーヒーです。ほんの 気持ちです。どうぞ。
+> あ、すみません。その つくえの ノートは だれのですか。
+> それは ランさんの ノートです。日本語の ノートです。
+
+*(Từ bổ trợ: `きょうから` = từ hôm nay; `つくえ` = cái bàn; `コーヒー` = cà phê)*
+
+### Câu hỏi đọc hiểu (3 câu)
+
+1. Anh Nam là nhân viên của công ty nào và anh ấy tặng món quà gì?
+2. Quyển vở trên bàn là của ai?
+3. Đó là quyển vở gì?
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おく** — Nghĩa: **to put; to lay; to place**
-</details>
+<summary>Xem đáp án & bản dịch tiếng Việt</summary>
 
-2. **Ôn lại:** `奥さん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくさん** — Nghĩa: **(someone else's) wife (hon.)**
-</details>
+**Đáp án:**
+1. Anh Nam là nhân viên của công ty **IMC**, anh tặng **cà phê Việt Nam** (`ベトナムの コーヒー`).
+2. Quyển vở trên bàn là của **chị Lan** (`ランさんの ノート`).
+3. Đó là **vở tiếng Nhật** (`日本語の ノート`).
 
-3. **Ôn lại:** `お酒`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おさけ** — Nghĩa: **sake; alcohol**
-</details>
-
-4. **Ôn lại:** `お皿`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おさら** — Nghĩa: **plate, dish**
-</details>
-
-5. **Ôn lại:** `伯父; 叔父さん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おじさん** — Nghĩa: **uncle, middle-aged man**
-</details>
-
-6. **Ôn lại:** `上`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うえ** — Nghĩa: **above (up, top, etc.), over, on top of**
-</details>
-
-7. **Ôn lại:** `後ろ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うしろ** — Nghĩa: **back, behind, rear**
-</details>
-
-8. **Ôn lại:** `薄い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うすい** — Nghĩa: **thin, weak**
-</details>
-
-9. **Ôn lại:** `歌`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うた** — Nghĩa: **a song**
-</details>
-
-10. **Ôn lại:** `歌う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うたう** — Nghĩa: **to sing**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Nghĩa:** `一昨日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おととい** — Nghĩa: **the day before yesterday**
-</details>
-
-2. **Nghĩa → Nhật:** *year before last*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **おととし** (`おととし`)
-</details>
-
-3. **Nhật → Nghĩa:** `大人`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おとな** — Nghĩa: **adult**
-</details>
-
-4. **Nghĩa → Nhật:** *stomach*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お腹** (`おなか`)
-</details>
-
-5. **Nhật → Nghĩa:** `同じ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おなじ** — Nghĩa: **same, identical**
-</details>
-
-6. **Nghĩa → Nhật:** *(someone else's) older brother (formal)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お兄さん** (`おにいさん`)
-</details>
-
-7. **Nhật → Nghĩa:** `お姉さん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おねえさん** — Nghĩa: **older sister (formal)**
-</details>
-
-8. **Nghĩa → Nhật:** *aunt*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **伯母さん; 叔母さん** (`おばさん`)
-</details>
-
-9. **Nhật → Nghĩa:** `おばあさん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おばあさん** — Nghĩa: **grandmother, female senior-citizen**
-</details>
-
-10. **Nghĩa → Nhật:** *a bath*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お風呂** (`おふろ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **今** (4 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `こん, きん` · Kun: `いま` · Nghĩa: **Now**
+**Bản dịch tiếng Việt:**
+> Tôi là Nam. Tôi là người Việt Nam.
+> Từ hôm nay tôi là nhân viên của công ty IMC. Từ nay về sau mong được mọi người giúp đỡ.
+> À, đây là cà phê Việt Nam. Chỉ là chút lòng thành thôi ạ. Xin mời.
+> À, xin lỗi. Quyển vở trên chiếc bàn đó là của ai vậy ạ?
+> Đó là vở của chị Lan. Là vở tiếng Nhật đấy.
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## 5. Hội thoại Roleplay 6 Lượt — Tìm đồ thất lạc ở văn phòng
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (hoặc Audio Minna I bài tương ứng). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** lặp từng câu (10p) → **Shadowing** bám nhịp (5p) → **Retelling** tự kể lại (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Bối cảnh:** Cuối giờ làm việc, Minh (A) thấy một chiếc ô và một cuốn sổ tay để quên ở góc văn phòng nên hỏi đồng nghiệp người Nhật — chị Sato (B).
+
+- **A (Minh):** すみません、さとうさん。**あれは** さとうさんの かさですか。
+- **B (Sato):** いいえ、**ちがいます**。わたしの じゃありません。ミラーさんのです。
+- **A (Minh):** そうですか。じゃ、**この てちょうは** だれのですか。
+- **B (Sato):** あ、**それは** わたしのです！ ありがとうございます。
+- **A (Minh):** いいえ。あ、**この 本も** さとうさんのですか。なんの 本ですか。
+- **B (Sato):** はい、**そうです**。コンピューターの 本です。どうも ありがとうございます。
+
+<details>
+<summary>Xem bản dịch tiếng Việt & ghi chú Shadowing</summary>
+
+- **A (Minh):** Xin lỗi chị Sato. Chiếc ô kia có phải của chị không ạ?
+- **B (Sato):** Không, không phải đâu. Không phải của tôi. Là của anh Miller đấy.
+- **A (Minh):** Vậy à. Thế cuốn sổ tay này là của ai vậy chị?
+- **B (Sato):** Ồ, cuốn đó là của tôi! Cảm ơn anh.
+- **A (Minh):** Không có gì đâu ạ. À, quyển sách này cũng của chị phải không? Là sách về gì vậy ạ?
+- **B (Sato):** Vâng, đúng rồi. Là sách về máy tính. Cảm ơn anh rất nhiều nhé.
+
+**Ghi chú Shadowing:**
+- Nhấn giọng nhẹ ở `あれは` (xa cả 2 người), `この てちょうは` (cầm trên tay A), `それは` (B chỉ về phía A đang cầm).
+- Nối âm tự nhiên ở `そうですか` (xuống giọng cuối câu = "Ồ, vậy à" để tỏ ý đã hiểu, KHÔNG lên giọng như câu hỏi).
+</details>
 
 ---
 
-[← Ngày 9](./buoi-09.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [Ngày 11 →](./buoi-11.md)
+## 6. Luyện Phản xạ Nhanh Q&A (5 câu)
+
+> **Cách tập:** Tự hỏi to câu hỏi, trả lời ngay lập tức theo đồ vật thật quanh bạn trong 3–5 giây.
+
+1. `これは なんですか。` *(Cầm một đồ vật bất kỳ trên bàn lên và tự trả lời)*
+2. `その ボールペンは あなたのですか。` *(Trả lời khẳng định bằng `そうです`)*
+3. `それは 英語の 辞書ですか、日本語の 辞書ですか。`
+4. `あの かばんは だれのですか。`
+5. `これから お世話になります。` *(Đáp lại tự nhiên nhất)*
+
+<details>
+<summary>Xem gợi ý câu trả lời chuẩn</summary>
+
+1. `それは わたしの パソコン（／とけい／ノート）です。`
+2. `はい、そうです。わたしのです。`
+3. `日本語の 辞書です。` *(Nhớ không dùng `はい／いいえ`)*
+4. `あれは 先生の かばんです。` *(hoặc `わたしのです`)*
+5. `こちらこそ よろしく お願いします。`
+</details>
+
+---
+
+## 7. Đề Viết Output Chậm (5 câu — Miêu tả đồ trong balo của bạn)
+
+**Yêu cầu:** Viết một đoạn văn ngắn **5 câu** giới thiệu những đồ vật có trong balo/cặp sách của bạn hôm nay. Bắt buộc sử dụng ít nhất:
+- `これは～です` và `この N は～です`
+- `N1 の N2` (nội dung & sở hữu)
+- Ít nhất 1 câu phủ định (`じゃありません`) hoặc `も` (cũng).
+
+<details>
+<summary>Xem bài mẫu tham khảo & phân tích cấu trúc</summary>
+
+**Bài mẫu (5 câu):**
+1. `これは わたしの かばんです。` *(Đây là chiếc cặp của tôi.)*
+2. `これは 日本語の 本です。` *(Đây là sách tiếng Nhật.)*
+3. `この ノートも わたしのです。` *(Quyển vở này cũng là của tôi.)*
+4. `これは ボールペンです。えんぴつじゃありません。` *(Đây là bút bi. Không phải bút chì.)*
+5. `この かさは ランさんのです。` *(Chiếc ô này là của chị Lan.)*
+
+**Checklist tự chấm bài viết của bạn:**
+- [ ] Đúng chính tả Hiragana/Katakana (`ノート`, `ボールペン`, `パソコン`, `カード`).
+- [ ] Không viết nhầm `このは` hay `これ 本は`.
+- [ ] Dùng đúng `は` (đọc là *wa*) làm trợ từ chủ đề.
+</details>
+
+---
+
+## 8. Mini-Test 5 Câu (Kiểm tra nhanh cuối buổi)
+
+**Câu 1:** A: `それは カメラの 雑誌ですか。` — B: `いいえ、（　　　　）。コンピューターの 雑誌です。`
+- A. そうです
+- B. ちがいます
+- C. どうぞ
+- D. こちらこそ
+
+**Câu 2:** Chọn câu hỏi đúng cho câu trả lời: `日本語の 本です。`
+- A. これは だれの 本ですか。
+- B. これは なんの 本ですか。
+- C. これは なんですか。
+- D. この 本は だれですか。
+
+**Câu 3:** Khi tặng một hộp bánh nhỏ cho hàng xóm mới chuyển đến, bạn nên nói câu nào?
+- A. こちらこそ よろしく お願いします。
+- B. そうですか。
+- C. あのう、これ、ほんの 気持ちです。どうぞ。
+- D. いいえ、ちがいます。
+
+**Câu 4:** A: `これから お世話になります。` — B: `（　　　　　　　　）。`
+- A. ほんの 気持ちです。
+- B. こちらこそ よろしく お願いします。
+- C. どうも ありがとうございます。
+- D. そうじゃありません。
+
+**Câu 5:** Điền từ thích hợp: `この めいしは（　　）のですか。` — `ミラーさんのです。`
+- A. なん
+- B. なに
+- C. だれ
+- D. どちら
+
+<details>
+<summary>Mở đáp án & giải thích chi tiết (5/5 câu)</summary>
+
+1. **B (`ちがいます`)** — Phủ nhận thông tin câu hỏi danh từ (`いいえ、ちがいます` = Không, không phải đâu).
+2. **B (`これは なんの 本ですか`)** — Câu trả lời nêu nội dung sách (`日本語の 本`) nên phải hỏi bằng `なんの`.
+3. **C (`あのう、これ、ほんの 気持ちです。どうぞ。`)** — Mẫu câu tặng quà kinh điển trong Minna Bài 2.
+4. **B (`こちらこそ よろしく お願いします。`)** — Câu đáp lại chuẩn mực cho `これから お世話になります`.
+5. **C (`だれ`)** — Câu trả lời là tên chủ sở hữu (`ミラーさんのです`), nên hỏi bằng `だれのですか`.
+</details>
+
+---
+
+[← Ngày 9](./buoi-09.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 11 →](./buoi-11.md)

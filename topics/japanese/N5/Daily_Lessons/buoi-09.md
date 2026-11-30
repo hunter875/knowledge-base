@@ -2,192 +2,280 @@
 
 [← Ngày 8](./buoi-08.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 10 →](./buoi-10.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 2 (**Ngày A**) — `これ・それ・あれ / この・その・あの` + 3 Kanji (`四・五・六`).
+> **Mục tiêu trọng tâm:** Minna Bài 2 (**Ngày A**) — Phân biệt `これ・それ・あれ` vs `この・その・あの`, câu hỏi lựa chọn `A ですか、B ですか`, trợ từ `の` (nội dung & sở hữu) + 3 Kanji (`四・五・六`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## 1. Lộ trình Tự học 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **3 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
-
----
-
-## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 3 Kanji)
-
-### 2.1. Danh sách Từ vựng
-
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **置く** | `おく` | to put; to lay; to place |
-| 2 | **奥さん** | `おくさん` | (someone else's) wife (hon.) |
-| 3 | **お酒** | `おさけ` | sake; alcohol |
-| 4 | **お皿** | `おさら` | plate, dish |
-| 5 | **伯父; 叔父さん** | `おじさん` | uncle, middle-aged man |
-| 6 | **おじいさん** | `おじいさん` | grandfather, male senior citizen |
-| 7 | **教える** | `おしえる` | to teach, to inform, to instruct |
-| 8 | **押す** | `おす` | to push, to press, to stamp (e.g., a passport) |
-| 9 | **遅い** | `おそい` | slow; (to be) late |
-| 10 | **お茶** | `おちゃ` | (green) tea |
-| 11 | **お手洗い** | `おてあらい` | toilet, restroom, bathroom (lit., a place to wash one's hands) |
-| 12 | **お父さん** | `おとうさん` | father (formal) |
-| 13 | **弟** | `おとうと` | younger brother |
-| 14 | **男** | `おとこ` | man, male |
-| 15 | **男の子** | `おとこのこ` | boy |
-
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
-
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **四** | 5 | `し` | `よ, よ.つ, よっ.つ, よん` | Four |
-| **五** | 4 | `ご` | `いつ, いつ.つ` | Five |
-| **六** | 4 | `ろく, りく` | `む, む.つ, むっ.つ, むい` | Six |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
-
-### 4. Thời gian に V ます (Bài 4)
-- **Chức năng:** Diễn tả thời điểm cụ thể thực hiện hành động.
-- **Ví dụ:**
-  1. 毎朝（まいあさ）六時（ろくじ）に起（お）きます。 → Mỗi sáng tôi thức dậy lúc 6 giờ.
-  2. 日曜日（にちようび）に友（とも）だちに会（あ）います。 → Chủ nhật tôi sẽ gặp bạn.
-- **Lỗi thường gặp:** Thêm **に** sau các từ chỉ thời gian tương đối như 今日 (hôm nay), 明日 (ngày mai), 毎日 (mỗi ngày), 今週 (tuần này) — các từ này **không đi với に**.
----
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh **5 câu Spaced Review** (ôn Ngày 7–8) ở Mục 2.
+- [ ] **Phiên 1 — 20–75p:** Nạp **15 từ vựng đồ vật Minna Bài 2** + **3 Kanji (`四・五・六`)** ở Mục 3. Vừa đọc to vừa chỉ tay vào đồ vật thật xung quanh bàn học.
+- [ ] **Phiên 1 — 75–120p:** Học kỹ **Ngữ pháp Minna Bài 2** ở Mục 4 (phân biệt khoảng cách 3 vùng, `これ` vs `この + N`, câu hỏi lựa chọn, `N1 の N2`).
+- [ ] **Phiên 2 — 00–50p:** Làm **8 câu Substitution & Transformation Drill** ở Mục 5 (nói thành tiếng trước rồi mới mở đáp án).
+- [ ] **Phiên 2 — 50–90p:** Nghe audio từ vựng & mẫu câu Minna Bài 2 (lặp lại 3 lần: nghe không nhìn → nghe nhìn chữ → Shadowing không nhìn chữ).
+- [ ] **Phiên 2 — 90–110p:** Làm **Mini-Test 5 câu** ở Mục 6 (tự bấm giờ 5 phút, không tra cứu).
+- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & tạo thẻ Anki cho các từ còn ngập ngừng.
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## 2. Spaced Review — Ôn nhanh Ngày 7–8 (Minna Bài 1 & Kanji `一・二・三`)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+> **Cách làm:** Đọc câu hỏi, tự trả lời thành tiếng trong **5 giây** rồi mới bấm mở đáp án.
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `ええ`
+1. Điền trợ từ thích hợp: `わたし（　）ベトナム人です。ランさん（　）ベトナム人です。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ええ** — Nghĩa: **yes**
+<summary>Xem đáp án & giải thích</summary>
+
+- **Đáp án:** `は` — `も`
+- **Câu hoàn chỉnh:** `わたしはベトナム人です。ランさんもベトナム人です。` *(Tôi là người Việt Nam. Chị Lan cũng là người Việt Nam.)*
+- **Giải thích:** `は` đánh dấu chủ đề; `も` (cũng) thay thế hoàn toàn cho `は` khi thông tin vị ngữ giống câu trước.
 </details>
 
-2. **Ôn lại:** `駅`
+2. Chuyển câu sau sang thể phủ định lịch sự: `ミラーさんは 先生です。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えき** — Nghĩa: **station**
+<summary>Xem đáp án & giải thích</summary>
+
+- **Đáp án:** `ミラーさんは 先生じゃありません。` (hoặc trang trọng hơn: `先生ではありません。`)
+- **Nghĩa:** Anh Miller không phải là giáo viên.
 </details>
 
-3. **Ôn lại:** `エレベーター`
+3. Hỏi tuổi một cách lịch sự nhất bằng tiếng Nhật và trả lời "23 tuổi".
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **エレベーター** — Nghĩa: **elevator**
+<summary>Xem đáp án & giải thích</summary>
+
+- **Câu hỏi:** `おいくつですか。` (thân mật hơn: `なんさいですか。`)
+- **Trả lời:** `23歳（にじゅうさんさい）です。`
 </details>
 
-4. **Ôn lại:** `～円`
+4. Đọc các từ ghép chứa Kanji `一・二・三`: `一月` / `二人` / `三時`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～えん** — Nghĩa: **Yen**
+<summary>Xem đáp án & giải thích</summary>
+
+- `一月` → **いちがつ** (tháng 1)
+- `二人` → **ふたり** (2 người — cách đọc đặc biệt, không đọc là ににん!)
+- `三時` → **さんじ** (3 giờ)
 </details>
 
-5. **Ôn lại:** `鉛筆`
+5. Dịch sang tiếng Nhật: *"Chị Sato là nhân viên của công ty IMC."*
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えんぴつ** — Nghĩa: **pencil**
-</details>
+<summary>Xem đáp án & giải thích</summary>
 
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Nghĩa:** `置く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おく** — Nghĩa: **to put; to lay; to place**
-</details>
-
-2. **Nghĩa → Nhật:** *(someone else's) wife (hon.)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **奥さん** (`おくさん`)
-</details>
-
-3. **Nhật → Nghĩa:** `お酒`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おさけ** — Nghĩa: **sake; alcohol**
-</details>
-
-4. **Nghĩa → Nhật:** *plate, dish*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お皿** (`おさら`)
-</details>
-
-5. **Nhật → Nghĩa:** `伯父; 叔父さん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おじさん** — Nghĩa: **uncle, middle-aged man**
-</details>
-
-6. **Nghĩa → Nhật:** *grandfather, male senior citizen*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **おじいさん** (`おじいさん`)
-</details>
-
-7. **Nhật → Nghĩa:** `教える`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おしえる** — Nghĩa: **to teach, to inform, to instruct**
-</details>
-
-8. **Nghĩa → Nhật:** *to push, to press, to stamp (e.g., a passport)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **押す** (`おす`)
-</details>
-
-9. **Nhật → Nghĩa:** `遅い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おそい** — Nghĩa: **slow; (to be) late**
-</details>
-
-10. **Nghĩa → Nhật:** *(green) tea*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お茶** (`おちゃ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **四** (5 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `し` · Kun: `よ, よ.つ, よっ.つ, よん` · Nghĩa: **Four**
-</details>
-
-2. Chữ **五** (4 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `ご` · Kun: `いつ, いつ.つ` · Nghĩa: **Five**
-</details>
-
-3. Chữ **六** (4 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `ろく, りく` · Kun: `む, む.つ, むっ.つ, むい` · Nghĩa: **Six**
+- **Đáp án:** `さとうさんは IMC の しゃいんです。`
+- **Lưu ý:** Trong tiếng Nhật, tổ chức/công ty (`IMC`) đứng **trước** trợ từ `の`, chức vụ (`しゃいん`) đứng **sau** `の` (ngược trật tự tiếng Việt).
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## 3. Kiến thức Trọng tâm Của Buổi (15 Từ vựng · 3 Kanji)
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (hoặc Audio Minna I bài tương ứng). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** lặp từng câu (10p) → **Shadowing** bám nhịp (5p) → **Retelling** tự kể lại (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+### 3.1. 15 Từ vựng Đồ vật Chuẩn Minna Bài 2
+
+| STT | Từ vựng | Kanji (nếu có) | Nghĩa tiếng Việt | Câu ví dụ thực chiến |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **ほん** | 本 | sách | これは 日本語の **本**です。*(Đây là sách tiếng Nhật.)* |
+| 2 | **じしょ** | 辞書 | từ điển | それは 英語の **じしょ**ですか。*(Đó có phải là từ điển tiếng Anh không?)* |
+| 3 | **ざっし** | 雑誌 | tạp chí | あれは カメラの **ざっし**です。*(Kia là tạp chí về máy ảnh.)* |
+| 4 | **しんぶん** | 新聞 | báo (giấy) | これは 日本の **しんぶん**です。*(Đây là báo Nhật Bản.)* |
+| 5 | **ノート** | — | vở ghi chép | その **ノート**は わたしのです。*(Quyển vở đó là của tôi.)* |
+| 6 | **てちょう** | 手帳 | sổ tay | これは 先生の **てちょう**です。*(Đây là sổ tay của giáo viên.)* |
+| 7 | **めいし** | 名刺 | danh thiếp | それは 社長の **めいし**ですか。*(Đó là danh thiếp của giám đốc phải không?)* |
+| 8 | **カード** | — | thẻ (card) | これは テレホン**カード**です。*(Đây là thẻ điện thoại.)* |
+| 9 | **えんぴつ** | 鉛筆 | bút chì | それは **えんぴつ**ですか、ペンですか。*(Đó là bút chì hay bút mực?)* |
+| 10 | **ボールペン** | — | bút bi | この **ボールペン**は わたしのです。*(Cây bút bi này là của tôi.)* |
+| 11 | **かぎ** | 鍵 | chìa khóa | あの **かぎ**は だれのですか。*(Chiếc chìa khóa kia là của ai vậy?)* |
+| 12 | **とけい** | 時計 | đồng hồ | これは わたしの **とけい**です。*(Đây là đồng hồ của tôi.)* |
+| 13 | **かさ** | 傘 | ô, dù | その **かさ**は ランさんのですか。*(Chiếc ô đó là của chị Lan phải không?)* |
+| 14 | **かばん** | 鞄 | cặp sách, túi xách | あの **かばん**は ミラーさんのです。*(Chiếc cặp kia là của anh Miller.)* |
+| 15 | **パソコン** | — | máy tính cá nhân (PC) | これは 会社の **パソコン**です。*(Đây là máy tính của công ty.)* |
+
+> **Mẹo nhớ nhanh:** Nhóm các từ theo **cụm tình huống trên bàn làm việc**:
+> - *Đọc & Viết:* `ほん・じしょ・ざっし・しんぶん` — `ノート・てちょう・えんぴつ・ボールペン`
+> - *Đi làm / Ra ngoài:* `めいし・カード・かぎ・とけい・かさ・かばん・パソコン`
 
 ---
 
-[← Ngày 8](./buoi-08.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [Ngày 10 →](./buoi-10.md)
+### 3.2. 3 Kanji Của Ngày: `四・五・六`
+
+| Kanji | Âm Hán Việt | Âm On (音読み) | Âm Kun (訓読み) | Nghĩa | Từ ghép bắt buộc thuộc |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **四** | **TỨ** | **シ** | **よ、よっ(つ)、よん** | số 4 | **四月** (`しがつ`: tháng 4), **四時** (`よじ`: 4 giờ), **四日** (`よっか`: mùng 4), **四つ** (`よっつ`: 4 cái) |
+| **五** | **NGŨ** | **ゴ** | **いつ、いつ(つ)** | số 5 | **五月** (`ごがつ`: tháng 5), **五日** (`いつか`: mùng 5), **五時** (`ごじ`: 5 giờ), **五つ** (`いつつ`: 5 cái) |
+| **六** | **LỤC** | **ロク** | **む、むっ(つ)、むい** | số 6 | **六月** (`ろくがつ`: tháng 6), **六時** (`ろくじ`: 6 giờ), **六日** (`むいか`: mùng 6), **六つ** (`むっつ`: 6 cái) |
+
+> [!WARNING]
+> **Bẫy phát âm cực hay ra thi N5:**
+> - **Tháng 4** đọc là **しがつ** (KHÔNG đọc `よんがつ`).
+> - **4 giờ** đọc là **よじ** (KHÔNG đọc `しじ` hay `よんじ`).
+> - **Ngày mùng 4 / 5 / 6** dùng cách đọc đặc biệt theo âm Kun: `四日 (よっか)`, `五日 (いつか)`, `六日 (むいか)`.
+
+---
+
+## 4. Ngữ pháp Trọng tâm Minna Bài 2
+
+### 4.1. Phân biệt khoảng cách `これ・それ・あれ` vs `この・その・あの + N`
+
+Trong tiếng Nhật, hệ thống chỉ định **Ko–So–A (こ・そ・あ)** chia không gian thành 3 vùng dựa theo vị trí của **người nói** và **người nghe**:
+
+| Vùng không gian | Đứng độc lập (Đại từ) | Bắt buộc đi kèm Danh từ (Định từ) | Nghĩa tiếng Việt |
+| :--- | :--- | :--- | :--- |
+| **Gần người nói** | **これ** | **この + N** | cái này / N này |
+| **Gần người nghe** | **それ** | **その + N** | cái đó / N đó |
+| **Xa cả 2 người** | **あれ** | **あの + N** | cái kia / N kia |
+
+**So sánh trực tiếp để không bao giờ nhầm:**
+- ✅ `**これは** 辞書です。` *(Cái này là từ điển.)* — `これ` đứng một mình làm chủ ngữ.
+- ✅ `**この 辞書は** わたしのです。` *(Quyển từ điển này là của tôi.)* — `この` bổ nghĩa cho `辞書`.
+- ❌ `このは 辞書です。` *(SAI hoàn toàn! Sau `この・その・あの` bắt buộc phải có Danh từ.)*
+- ❌ `これ 辞書は わたしのです。` *(SAI! `これ` không đứng trực tiếp trước Danh từ.)*
+
+> **Mẹo ghi nhớ:** Khi hỏi tên một vật chưa biết là gì, dùng **`これ・それ・あれ`** (`それは なんですか`). Khi đã biết tên vật đó và muốn hỏi thêm thông tin về nó (của ai, nội dung gì...), dùng **`この・その・あの + N`** (`その本は だれのですか`).
+
+---
+
+### 4.2. Câu hỏi lựa chọn: `～ですか、～ですか`
+
+Dùng khi đưa ra 2 (hoặc nhiều) phương án để người nghe chọn một.
+
+- **Cấu trúc:** `[Câu 1] ですか、[Câu 2] ですか。`
+- **Quy tắc trả lời:** **KHÔNG** dùng `はい` hay `いいえ`. Chọn thẳng đáp án đúng rồi thêm `です`.
+
+**Ví dụ:**
+- A: `それは 「い」ですか、「り」ですか。` *(Đó là chữ "i" hay chữ "ri" vậy?)*
+- B: `「り」です。` *(Là chữ "ri".)* — *(KHÔNG nói `はい、「り」です`)*
+- A: `あれは ボールペンですか、えんぴつですか。` *(Kia là bút bi hay bút chì?)*
+- B: `ボールペンです。` *(Là bút bi.)*
+
+---
+
+### 4.3. Hai sắc thái mới của trợ từ `の` (`N1 の N2`)
+
+Ở Bài 1, bạn đã học `N1 の N2` chỉ sự trực thuộc (`IMC の しゃいん`). Ở Bài 2, `の` mở rộng thêm 2 nghĩa cực kỳ thông dụng:
+
+1. **N1 giải thích nội dung / chủ đề của N2:**
+   - `日本語 **の** 本` *(sách tiếng Nhật — sách có nội dung về tiếng Nhật)*
+   - `コンピューター **の** 雑誌` *(tạp chí về máy tính)*
+   - `英語 **の** 辞書` *(từ điển tiếng Anh)*
+
+2. **N1 là chủ sở hữu của N2:**
+   - `わたし **の** 傘` *(cây ô của tôi)*
+   - `ミラーさん **の** かばん` *(cái cặp của anh Miller)*
+   - **Quy tắc lược bỏ N2:** Khi N2 đã được nhắc ở phía trước và cả hai người đều biết đang nói về vật gì, ta lược bỏ N2 để tránh lặp từ:
+     - A: `この かばんは ミラーさんの かばんですか。`
+     - B: `いいえ、ミラーさんの じゃありません。**わたしの** です。` *(Không, không phải của anh Miller. Là **của tôi**.)*
+   - ⚠️ **Ngoại lệ:** Không lược bỏ N2 khi N2 là **người** (ví dụ: không nói `ミラーさんは IMC のです` mà phải nói đủ `IMC の しゃいんです`).
+
+---
+
+## 5. Substitution & Transformation Drill (8 câu)
+
+> **Cách làm:** Tự biến đổi câu thành tiếng trước, sau đó mở `<details>` để đối chiếu.
+
+1. *(Thay thế)* Tạo câu: *"Đây là sổ tay của tôi."* (dùng `これ`, `わたし`, `てちょう`)
+<details>
+<summary>Xem đáp án</summary>
+
+`これは わたしの てちょうです。`
+</details>
+
+2. *(Chuyển `これ` → `この + N`)* Viết lại câu sau theo hướng nhấn mạnh chủ sở hữu: `それは ミラーさんの かさです。`
+<details>
+<summary>Xem đáp án</summary>
+
+`その かさは ミラーさんのです。` *(Chiếc ô đó là của anh Miller.)*
+</details>
+
+3. *(Chuyển `あれ` → `あの + N`)* Viết lại câu: `あれは 先生の パソコンです。`
+<details>
+<summary>Xem đáp án</summary>
+
+`あの パソコンは 先生のです。` *(Cái máy tính kia là của giáo viên.)*
+</details>
+
+4. *(Câu hỏi lựa chọn)* Đặt câu hỏi: *"Đó là báo hay tạp chí?"* và trả lời *"Là tạp chí."*
+<details>
+<summary>Xem đáp án</summary>
+
+- Hỏi: `それは しんぶんですか、ざっしですか。`
+- Trả lời: `ざっしです。`
+</details>
+
+5. *(Ghép `N1 の N2` nội dung)* Dịch sang tiếng Nhật: *"Đây là sách về máy tính."* (`コンピューター`)
+<details>
+<summary>Xem đáp án</summary>
+
+`これは コンピューターの 本です。`
+</details>
+
+6. *(Lược bỏ N2)* Hoàn thành câu trả lời:
+   A: `この かぎは ランさんのですか。`
+   B: `いいえ、ランさんの じゃありません。（　　　　　　　　）。` *(Là của anh Nam.)*
+<details>
+<summary>Xem đáp án</summary>
+
+`ナムさんのです。`
+</details>
+
+7. *(Phủ định với `この + N`)* Dịch sang tiếng Nhật: *"Quyển vở này không phải của tôi."*
+<details>
+<summary>Xem đáp án</summary>
+
+`この ノートは わたしの じゃありません。`
+</details>
+
+8. *(Sửa lỗi sai)* Tìm và sửa lỗi trong câu sau: `あの は わたしの とけいです。`
+<details>
+<summary>Xem đáp án</summary>
+
+- **Lỗi:** `あの` không thể đứng một mình trước `は`.
+- **Sửa lại:** `あれは わたしの とけいです。` *(hoặc: `あの とけいは わたしのです。`)*
+</details>
+
+---
+
+## 6. Mini-Test 5 Câu (Kiểm tra nhanh cuối buổi)
+
+> Tự làm cả 5 câu trong 5 phút rồi mới kiểm tra đáp án.
+
+**Câu 1:** Chọn từ đúng điền vào chỗ trống: `（　　）かばんは ミラーさんのですか。`
+- A. これ
+- B. それ
+- C. あの
+- D. あれ
+
+**Câu 2:** A: `それは 「1」ですか、「7」ですか。` — B: `（　　　　　）。`
+- A. はい、「7」です。
+- B. 「7」です。
+- C. いいえ、「7」です。
+- D. そうです。
+
+**Câu 3:** Cách đọc đúng của `四月` và `六時` lần lượt là:
+- A. よんがつ / ろくじ
+- B. しがつ / ろくじ
+- C. しがつ / むじ
+- D. よがつ / ろくとき
+
+**Câu 4:** Câu nào sau đây **SAI** về mặt ngữ pháp?
+- A. これは 英語の 辞書です。
+- B. その 傘は わたしのです。
+- C. あの ノートは ランさんのです。
+- D. それ 本は 先生の 本です。
+
+**Câu 5:** Từ `五日` có cách đọc và nghĩa là:
+- A. ごにち — 5 ngày
+- B. ごか — mùng 5
+- C. いつか — mùng 5
+- D. いつつ — 5 cái
+
+<details>
+<summary>Mở đáp án & giải thích chi tiết (5/5 câu)</summary>
+
+1. **C (`あの`)** — Phía sau chỗ trống có danh từ `かばん`, nên bắt buộc dùng định từ `この / その / あの`.
+2. **B (`「7」です。`)** — Câu hỏi lựa chọn `A ですか、B ですか` tuyệt đối không dùng `はい` hoặc `いいえ`.
+3. **B (`しがつ / ろくじ`)** — Tháng 4 là `しがつ`, 6 giờ là `ろくじ`.
+4. **D (`それ 本は...`)** — `それ` là đại từ đứng độc lập, không đứng trước danh từ `本`. Đúng phải là `その 本は 先生の 本です` (hoặc `先生のです`).
+5. **C (`いつか — mùng 5`)** — Ngày mùng 5 đọc đặc biệt theo âm Kun là `いつか`.
+</details>
+
+---
+
+[← Ngày 8](./buoi-08.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 10 →](./buoi-10.md)

@@ -2,192 +2,203 @@
 
 [← Ngày 6 (Kiểm tra Tuần 1)](./buoi-06.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 8 →](./buoi-08.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 1 (**Ngày A**) — `AはBです / ではありません / ですか` + 3 Kanji số đếm (`一・二・三`).
+> **Mục tiêu trọng tâm:** *Minna no Nihongo* **Bài 1 (Ngày A)** — Làm chủ cấu trúc nền tảng `N1 は N2 です / ではありません / ですか`, trợ từ `も` & `の`, 15 từ vựng cốt lõi Bài 1 và 3 Kanji số đếm đầu tiên (**`一・二・三`**). **100% không dùng Romaji.**
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## 1. Lộ trình Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **3 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] **Phiên 1 — 00–20p:** Ôn thẻ Anki Kana đến hạn + đọc lướt lại các chữ từng sai ở [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng Minna Bài 1** (Mục 2.1) và **3 Kanji `一・二・三`** (Mục 2.2). Đọc to thành tiếng từng câu ví dụ, không đọc thầm.
+- [ ] **Phiên 1 — 75–120p:** Học sâu **5 điểm Ngữ pháp Minna Bài 1** (Mục 2.3), gạch chân các bẫy trợ từ (`は`, `も`, `の`).
+- [ ] **Phiên 2 — 00–45p:** Làm **Substitution & Transformation Drill 8 câu** (Mục 3) ra giấy + tự bịa thêm 10 câu về bản thân và gia đình.
+- [ ] **Phiên 2 — 45–80p:** Luyện Nghe & Repetition Audio *Minna no Nihongo I* — Bài 1 (Bunkei & Reibun).
+- [ ] **Phiên 2 — 80–110p:** Lật **5 Flashcard Việt → Nhật** (Mục 4) trong 3–5 giây/câu + làm **Mini-Test 5 câu** (Mục 5).
+- [ ] **Phiên 2 — 110–120p:** Ghi lỗi sai về trợ từ/Kanji vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 
 ---
 
-## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 3 Kanji)
+## 2. Kiến thức Trọng tâm Của Buổi
 
-### 2.1. Danh sách Từ vựng
+### 2.1. 15 Từ Vựng Chuẩn Minna Bài 1 (Kèm Ví Dụ Thực Tế)
 
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **上** | `うえ` | above (up, top, etc.), over, on top of |
-| 2 | **後ろ** | `うしろ` | back, behind, rear |
-| 3 | **薄い** | `うすい` | thin, weak |
-| 4 | **歌** | `うた` | a song |
-| 5 | **歌う** | `うたう` | to sing |
-| 6 | **うち** | `うち` | home; house; my place |
-| 7 | **生まれる** | `うまれる` | to be born |
-| 8 | **海** | `うみ` | sea, beach |
-| 9 | **売る** | `うる` | to sell (v.t.) |
-| 10 | **うるさい** | `うるさい` | noisy; annoying |
-| 11 | **上着** | `うわぎ` | coat, jacket |
-| 12 | **絵** | `え` | a painting; a picture; a drawing |
-| 13 | **映画** | `えいが` | movie, film |
-| 14 | **映画館** | `えいがかん` | movie theater, cinema |
-| 15 | **英語** | `えいご` | English (language) |
+| STT | Từ vựng (Kana) | Kanji | Nghĩa tiếng Việt | Câu ví dụ thực tế |
+| :---: | :--- | :---: | :--- | :--- |
+| 1 | **わたし** | 私 | tôi | わたしは ミンです。*(Tôi là Minh.)* |
+| 2 | **あなた** | — | bạn, anh, chị *(tránh lạm dụng, nên gọi Tên + さん)* | あなたは エンジニアですか。*(Anh có phải là kỹ sư không?)* |
+| 3 | **あのひと** | あの人 | người kia *(lịch sự: `あのかた`)* | あのひとは だれですか。*(Người kia là ai vậy?)* |
+| 4 | **みなさん** | 皆さん | mọi người, các anh chị | みなさん、おはようございます。*(Chào buổi sáng mọi người.)* |
+| 5 | **せんせい** | 先生 | thầy/cô giáo *(dùng gọi người khác, không tự xưng)* | たなかさんは せんせいです。*(Anh Tanaka là giáo viên.)* |
+| 6 | **がくせい** | 学生 | học sinh, sinh viên | わたしは がくせいじゃありません。*(Tôi không phải là sinh viên.)* |
+| 7 | **かいしゃいん** | 会社員 | nhân viên công ty | やまださんは かいしゃいんです。*(Anh Yamada là nhân viên công ty.)* |
+| 8 | **エンジニア** | — | kỹ sư | わたしは ベトナムの エンジニアです。*(Tôi là kỹ sư người Việt Nam.)* |
+| 9 | **いしゃ** | 医者 | bác sĩ | あのひとは いしゃです。*(Người kia là bác sĩ.)* |
+| 10 | **ベトナム** *(べとなむ)* | — | Việt Nam *(thực tế luôn viết Katakana)* | ベトナムは きれいな くにです。*(Việt Nam là đất nước xinh đẹp.)* |
+| 11 | **にほん** | 日本 | Nhật Bản | ここは にほんです。*(Đây là Nhật Bản.)* |
+| 12 | **だいがく** | 大学 | trường đại học | あのひとは だいがくの せんせいです。*(Người kia là giảng viên đại học.)* |
+| 13 | **びょういん** | 病院 | bệnh viện | さとうさんは びょういんの いしゃです。*(Chị Sato là bác sĩ của bệnh viện.)* |
+| 14 | **だれ** | 誰 | ai *(lịch sự: `どなた`)* | あのかたは どなたですか。*(Vị kia là ai vậy ạ?)* |
+| 15 | **なんさい** | 何歳 | mấy tuổi *(lịch sự: `おいくつ`)* | ミンさんは なんさいですか。*(Anh Minh bao nhiêu tuổi?)* |
 
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
+> **Ghi chú văn hóa quan trọng:**
+> - Không bao giờ thêm **`さん`** vào sau tên của chính mình! (Sai: ~~わたしは ミンさんです~~ → Đúng: **わたしは ミンです**).
+> - Khi nói chuyện trực tiếp với người Nhật, một khi đã biết tên họ, hãy gọi **`たなかさん`** thay vì **`あなた`** (gọi `あなた` với người trên tuổi hoặc người mới quen có thể bị coi là thiếu lịch sự).
 
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **一** | 1 | `いち, いつ` | `ひと-, ひと.つ` | One, One Radical (no.1) |
-| **二** | 2 | `に, じ` | `ふた, ふた.つ, ふたたび` | Two, Two Radical (no. 7) |
-| **三** | 3 | `さん, ぞう` | `み, み.つ, みっ.つ` | Three |
+---
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+### 2.2. 3 Kanji Chính Xác Của Ngày (`一・二・三`)
 
-### 3. N1（địa điểm）に N2 が あります / います (Bài 10)
-- **Chức năng:** Nói về sự tồn tại ("Ở N1 có N2"). **あります** dùng cho vật/cây cối, **います** dùng cho người/động vật.
+| Kanji | Âm Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép thực tế bắt buộc thuộc |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **一** | Nhất (1) | 1 | `イチ・イツ` | `ひと・ひと(つ)` | **一人**（ひとり: 1 người）· **一日**（ついたち: mùng 1 / いちにち: 1 ngày）· **一月**（いちがつ: tháng 1） |
+| **二** | Nhị (2) | 2 | `ニ` | `ふた・ふた(つ)` | **二人**（ふたり: 2 người）· **二日**（ふつか: mùng 2 / 2 ngày）· **二月**（にがつ: tháng 2） |
+| **三** | Tam (3) | 3 | `サン` | `み・みっ(つ)` | **三人**（さんにん: 3 người）· **三日**（みっか: mùng 3 / 3 ngày）· **三月**（さんがつ: tháng 3） |
+
+> **Bẫy phát âm Kanji số đếm:** Đếm người thì **1 người = 一人（ひとり）**, **2 người = 二人（ふたり）** là bất quy tắc! Từ **3 người** trở đi mới đọc đều theo âm On: **三人（さんにん）**.
+
+---
+
+### 2.3. Ngữ Pháp Trọng Tâm Minna Bài 1
+
+#### 1. Câu khẳng định: `N1 は N2 です` *(N1 là N2)*
+- **Giải thích:** Trợ từ **`は`** đánh dấu chủ đề của câu (viết là `は` nhưng **BẮT BUỘC đọc là `わ`**). **`です`** đặt ở cuối câu để biểu thị câu khẳng định lịch sự.
 - **Ví dụ:**
-  1. 机（つくえ）の上（うえ）にパソコンがあります。 → Trên bàn có máy tính xách tay.
-  2. 公園（こうえん）に犬（いぬ）がいます。 → Ở công viên có một con chó.
-- **Lỗi thường gặp:** Dùng nhầm trợ từ **で** thay vì **に** với あります/います, hoặc dùng あります cho người/thú cưng.
----
+  1. わたし**は** ミン**です**。 → Tôi là Minh.
+  2. やまださん**は** かいしゃいん**です**。 → Anh Yamada là nhân viên công ty.
+- **Lỗi thường gặp:** Quên đọc `は` thành `わ`, hoặc dịch sát tiếng Việt nên quên mất `です` ở cuối câu.
+
+#### 2. Câu phủ định: `N1 は N2 じゃありません / ではありません` *(N1 không phải là N2)*
+- **Giải thích:**
+  - **`じゃありません`**: Dùng phổ biến trong **giao tiếp hằng ngày**.
+  - **`ではありません`**: Trang trọng hơn, dùng trong **văn viết, bài phát biểu, thuyết trình, phỏng vấn**. *(Lưu ý: chữ `は` trong `ではありません` cũng đọc là **`わ`**!)*
+- **Ví dụ:**
+  1. わたしは がくせい**じゃありません**。 → Tôi không phải là sinh viên.
+  2. たなかさんは いしゃ**ではありません**。 → Anh Tanaka không phải là bác sĩ.
+- **Lỗi thường gặp:** Đọc nhầm `では` thành *de-ha* (phải đọc là *de-wa*).
+
+#### 3. Câu nghi vấn: `N1 は N2 ですか` *(N1 có phải là N2 không?)*
+- **Giải thích:** Chỉ cần thêm trợ từ **`か`** vào cuối câu khẳng định và **lên giọng nhẹ** ở chữ `か` (tiếng Nhật chuẩn dùng dấu chấm `。`, không bắt buộc dùng dấu `?`).
+- **Cách trả lời:**
+  - **Câu hỏi Có/Không:**
+    - `ミラーさんは かいしゃいんですか。` *(Anh Miller là nhân viên công ty phải không?)*
+    - **はい**、かいしゃいんです。 *(Vâng, là nhân viên công ty.)*
+    - **いいえ**、かいしゃいんじゃありません。エンジニアです。 *(Không, không phải nhân viên công ty. Là kỹ sư.)*
+  - **Câu hỏi có từ để hỏi (`だれ`, `どなた`, `なんさい`, `おいくつ`):** Trả lời thẳng thông tin, **KHÔNG dùng `はい / いいえ`**.
+    - `あのひとは だれですか。` → `さとうさんです。` *(Là chị Sato.)*
+- **Lỗi thường gặp:** Thấy câu hỏi nào có `か` cũng phản xạ trả lời `はい`, kể cả câu hỏi `だれですか`!
+
+#### 4. Trợ từ `も` *(Cũng)*: `N1 も N2 です`
+- **Giải thích:** Dùng khi N1 có cùng đặc điểm/nghề nghiệp/quốc tịch với đối tượng vừa nêu trước đó. **`も` thay thế hoàn toàn cho `は`**.
+- **Ví dụ:**
+  - ミンさんは エンジニアです。たなかさん**も** エンジニアです。 → Anh Minh là kỹ sư. Anh Tanaka **cũng** là kỹ sư.
+- **Lỗi thường gặp:** Viết thừa cả hai trợ từ ~~たなかさんはも エンジニアです~~ → **SAI TUYỆT ĐỐI!** Chỉ dùng `も`.
+
+#### 5. Trợ từ `の` *(Thuộc về / Của)*: `N1 の N2`
+- **Giải thích:** Nối hai danh từ, trong đó **N1 bổ nghĩa cho N2** (ngược hoàn toàn với thứ tự tiếng Việt!).
+  - Tiếng Việt: `[Kỹ sư]` của `[Việt Nam]` → Tiếng Nhật: **`ベトナム` の `エンジニア`**.
+  - Tiếng Việt: `[Giáo viên]` của `[trường đại học]` → Tiếng Nhật: **`だいがく` の `せんせい`**.
+  - Tiếng Việt: `[Nhân viên]` của `[công ty IMC]` → Tiếng Nhật: **`IMC` の `かいしゃいん`**.
+- **Lỗi thường gặp:** Dịch ngược thứ tự thành ~~エンジニアのベトナム~~ (sai nghĩa hoàn toàn: "Việt Nam của kỹ sư"!).
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## 3. Substitution & Transformation Drill (8 Câu Luyện Phản Xạ)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+Tự viết đầy đủ câu tiếng Nhật ra giấy (không dùng Romaji) rồi mở đáp án đối chiếu:
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+1. *(Chuyển sang Phủ định giao tiếp)* `わたしは がくせいです。` → ________________
+2. *(Chuyển sang Phủ định trang trọng)* `さとうさんは せんせいです。` → ________________
+3. *(Chuyển sang Nghi vấn)* `やまださんは かいしゃいんです。` → ________________
+4. *(Trả lời Phủ định + sửa thông tin)* `ミンさんは いしゃですか。` *(Không, là kỹ sư)* → ________________
+5. *(Dùng trợ từ `も`)* `ミンさんは エンジニアです。ランさん（エンジニア）` → ________________
+6. *(Ghép cụm `N1 の N2`)* "bác sĩ của bệnh viện" → ________________
+7. *(Ghép cụm `N1 の N2`)* "giáo viên của trường đại học" → ________________
+8. *(Tìm & sửa lỗi sai)* `わたしは ミンさんです。たなかさんはも エンジニアです。` → ________________
 
-1. **Ôn lại:** `言う`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いう** — Nghĩa: **to say**
-</details>
+<summary>Bấm xem Đáp án 8 câu Drill</summary>
 
-2. **Ôn lại:** `家`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いえ** — Nghĩa: **house, home**
-</details>
+1. **わたしは がくせいじゃありません。**
+2. **さとうさんは せんせいではありません。**
+3. **やまださんは かいしゃいんですか。**
+4. **いいえ、いしゃじゃありません。エンジニアです。**
+5. **ランさんも エンジニアです。**
+6. **びょういんの いしゃ**
+7. **だいがくの せんせい**
+8. Sửa 2 lỗi: bỏ `さん` ở tên mình và bỏ `は` trước `も` → **わたしは ミンです。たなかさんも エンジニアです。**
 
-3. **Ôn lại:** `いかが`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いかが** — Nghĩa: **how, in what way**
-</details>
-
-4. **Ôn lại:** `行く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いく; ゆく** — Nghĩa: **to go**
-</details>
-
-5. **Ôn lại:** `いくつ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いくつ** — Nghĩa: **how many, how old**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Nghĩa:** `上`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うえ** — Nghĩa: **above (up, top, etc.), over, on top of**
-</details>
-
-2. **Nghĩa → Nhật:** *back, behind, rear*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **後ろ** (`うしろ`)
-</details>
-
-3. **Nhật → Nghĩa:** `薄い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うすい** — Nghĩa: **thin, weak**
-</details>
-
-4. **Nghĩa → Nhật:** *a song*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **歌** (`うた`)
-</details>
-
-5. **Nhật → Nghĩa:** `歌う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うたう** — Nghĩa: **to sing**
-</details>
-
-6. **Nghĩa → Nhật:** *home; house; my place*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **うち** (`うち`)
-</details>
-
-7. **Nhật → Nghĩa:** `生まれる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うまれる** — Nghĩa: **to be born**
-</details>
-
-8. **Nghĩa → Nhật:** *sea, beach*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **海** (`うみ`)
-</details>
-
-9. **Nhật → Nghĩa:** `売る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うる** — Nghĩa: **to sell (v.t.)**
-</details>
-
-10. **Nghĩa → Nhật:** *noisy; annoying*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **うるさい** (`うるさい`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **一** (1 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `いち, いつ` · Kun: `ひと-, ひと.つ` · Nghĩa: **One, One Radical (no.1)**
-</details>
-
-2. Chữ **二** (2 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `に, じ` · Kun: `ふた, ふた.つ, ふたたび` · Nghĩa: **Two, Two Radical (no. 7)**
-</details>
-
-3. Chữ **三** (3 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `さん, ぞう` · Kun: `み, み.つ, みっ.つ` · Nghĩa: **Three**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## 4. 5 Flashcard Việt → Nhật (Phản Xạ Trong 3–5 Giây)
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (hoặc Audio Minna I bài tương ứng). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** lặp từng câu (10p) → **Shadowing** bám nhịp (5p) → **Retelling** tự kể lại (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)
+Nhìn câu tiếng Việt, **nói to thành tiếng bằng tiếng Nhật** rồi mới lật đáp án:
+
+1. **Tôi là kỹ sư của Việt Nam.**
+<details>
+<summary>Lật đáp án</summary>
+**わたしは ベトナムの エンジニアです。**
+</details>
+
+2. **Người kia là ai vậy?**
+<details>
+<summary>Lật đáp án</summary>
+**あのひとは だれですか。** *(Lịch sự hơn: **あのかたは どなたですか。**)*
+</details>
+
+3. **Anh Yamada không phải là giáo viên. Anh ấy là nhân viên công ty.**
+<details>
+<summary>Lật đáp án</summary>
+**やまださんは せんせいじゃありません。かいしゃいんです。**
+</details>
+
+4. **Chào buổi sáng mọi người.**
+<details>
+<summary>Lật đáp án</summary>
+**みなさん、おはようございます。**
+</details>
+
+5. **Anh Tanaka cũng là nhân viên công ty phải không?**
+<details>
+<summary>Lật đáp án</summary>
+**たなかさんも かいしゃいんですか。**
+</details>
+
+---
+
+## 5. Mini-Test Cuối Buổi (5 Câu)
+
+1. Điền trợ từ thích hợp (`は` / `も` / `の` / `か`):
+   `わたし（　）ベトナム（　）エンジニアです。ランさん（　）エンジニアです（　）。`
+2. Chọn câu trả lời **ĐÚNG** cho câu hỏi: `あのかたは どなたですか。`
+   - A. はい、やまださんです。
+   - B. やまださんです。
+   - C. いいえ、やまださんじゃありません。
+3. Viết cách đọc Hiragana của 3 từ ghép Kanji sau: **一人** · **二人** · **三月**.
+4. Câu `わたしは せんせいではありません。` — chữ `は` thứ nhất và chữ `は` thứ hai đều đọc là gì?
+5. Dịch sang tiếng Nhật: **"Chị Sato là bác sĩ của bệnh viện Sakura."** *(さくらびょういん)*
+
+<details>
+<summary>Bấm xem Đáp án & Giải thích Mini-Test Ngày 7</summary>
+
+1. `わたし（は）ベトナム（の）エンジニアです。ランさん（も）エンジニアです（か）。`
+   *(Tôi là kỹ sư của Việt Nam. Chị Lan cũng là kỹ sư phải không?)*
+2. **Đáp án B.** Câu hỏi có từ để hỏi (`どなた` = ai) KHÔNG dùng `はい / いいえ`.
+3. **一人** = `ひとり` · **二人** = `ふたり` · **三月** = `さんがつ`.
+4. Cả hai chữ `は` đều đọc là **`わ`** *(wa)*!
+5. **さとうさんは さくらびょういんの いしゃです。**
+
+</details>
+
+---
+
+## 6. Hướng dẫn Nghe hiểu, Shadowing & Tài liệu Bổ trợ
+
+- **Luyện Nghe & Shadowing (30p):** Mở Audio *Minna no Nihongo I* — **Bài 1** (phần Mẫu câu *Bunkei* & Câu ví dụ *Reibun*). Nghe và lặp lại 3 vòng, chú ý ngữ điệu đi lên nhẹ ở cuối câu hỏi `ですか↗` và ngắt hơi nhẹ sau trợ từ `は`.
+- **Tài liệu Ngữ pháp mở rộng:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
 
 ---
 
-[← Ngày 6 (Kiểm tra Tuần 1)](./buoi-06.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [Ngày 8 →](./buoi-08.md)
+[← Ngày 6 (Kiểm tra Tuần 1)](./buoi-06.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 8 →](./buoi-08.md)
