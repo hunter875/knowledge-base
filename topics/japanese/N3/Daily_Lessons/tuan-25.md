@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **77 từ vựng** + **14 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (77 từ) & Kanji (14 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (77 từ · 14 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -102,7 +102,7 @@
 | 76 | **資本** | `しほん` | funds, capital |
 | 77 | **姉妹** | `しまい` | sisters |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -121,11 +121,24 @@
 | **選** | 15 | `せん` | `えら.ぶ` | Elect, Select, Choose, Prefer |
 | **米** | 6 | `べい, まい, めえとる` | `こめ, よね` | Rice, Usa, Metre |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 1. ～うちに (Trong lúc... tranh thủ / bất giác xảy ra)
+- **Cấu trúc:** `V-る / V-ている / V-ない / Aい / Aな-な / N-の + うちに`
+- **Sắc thái:** (1) Tranh thủ làm gì trước khi trạng thái thay đổi; (2) Trong lúc đang làm A thì B tự nhiên xảy ra.
+- **Ví dụ:**
+  1. 忘れない**うちに**、会議の内容をメモしておこう。
+     *(Tranh thủ lúc chưa quên, hãy ghi chú lại nội dung cuộc họp.)*
+  2. 日本で生活している**うちに**、自然と敬語が身についた。
+     *(Trong lúc sống ở Nhật, tôi tự nhiên tiếp thu được kính ngữ.)*
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `作法`
 <details>
@@ -187,7 +200,7 @@ Cách đọc: **さらに** — Nghĩa: **furthermore, moreover**
 Tiếng Nhật: **去る** (`さる`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **政** (9 nét) có âm On/Kun và nghĩa gì?
 <details>

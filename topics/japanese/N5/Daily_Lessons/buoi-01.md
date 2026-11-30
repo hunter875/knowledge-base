@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **2 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (2 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 1 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,18 +40,29 @@
 | 14 | **明後日** | `あさって` | day after tomorrow |
 | 15 | **足; 脚** | `あし` | foot; leg |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **日** | 4 | `にち, じつ` | `ひ, -び, -か` | Day, Sun, Japan, Counter For Days |
-| **一** | 1 | `いち, いつ` | `ひと-, ひと.つ` | One, One Radical (no.1) |
+| **国** | 8 | `こく` | `くに` | Country |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 1. N1 は N2 です / じゃありません (Bài 1)
+- **Chức năng:** Khẳng định / phủ định danh từ ("N1 là / không phải là N2").
+- **Ví dụ:**
+  1. わたしはベトナム人（じん）です。 → Tôi là người Việt Nam.
+  2. 田中（たなか）さんは医者（いしゃ）じゃありません。 → Anh Tanaka không phải là bác sĩ.
+- **Lỗi thường gặp:** Quên đọc trợ từ **は** là *wa* (không đọc *ha*), hoặc dùng です sau động từ.
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `ああ`
 <details>
@@ -113,18 +124,12 @@ Cách đọc: **あく** — Nghĩa: **to open, to become open**
 Tiếng Nhật: **開ける** (`あける`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **日** (4 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **国** (8 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `にち, じつ` · Kun: `ひ, -び, -か` · Nghĩa: **Day, Sun, Japan, Counter For Days**
-</details>
-
-2. Chữ **一** (1 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `いち, いつ` · Kun: `ひと-, ひと.つ` · Nghĩa: **One, One Radical (no.1)**
+On: `こく` · Kun: `くに` · Nghĩa: **Country**
 </details>
 
 ---

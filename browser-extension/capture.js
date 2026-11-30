@@ -1,8 +1,15 @@
 function chatPageUrl(value) {
   try {
     const url = new URL(value)
-    if (url.protocol === 'https:' && ['chatgpt.com', 'chat.openai.com'].includes(url.hostname) &&
+    if (url.protocol !== 'https:') return null
+    if (['chatgpt.com', 'chat.openai.com'].includes(url.hostname) &&
         /^\/(?:(?:g\/[^/]+\/)?c\/[\w-]+|share\/[\w-]+)\/?$/.test(url.pathname)) {
+      return url.origin + url.pathname.replace(/\/$/, '')
+    }
+    if (url.hostname === 'claude.ai' && /^\/chat\/[\w-]+\/?$/.test(url.pathname)) {
+      return url.origin + url.pathname.replace(/\/$/, '')
+    }
+    if (url.hostname === 'gemini.google.com' && /^\/(?:u\/\d+\/)?app(?:\/[\w-]+)?\/?$/.test(url.pathname)) {
       return url.origin + url.pathname.replace(/\/$/, '')
     }
   } catch {
@@ -14,22 +21,30 @@ function chatPageUrl(value) {
 async function captureChat(expectedUrl) {
   // Chromium serializes this function for injection without its outer scope.
   const pageUrl = location.origin + location.pathname.replace(/\/$/, '')
-  if (location.protocol !== 'https:' || !['chatgpt.com', 'chat.openai.com'].includes(location.hostname) ||
-      !/^\/(?:(?:g\/[^/]+\/)?c\/[\w-]+|share\/[\w-]+)\/?$/.test(location.pathname)) {
-    return {error: 'Mở một cuộc trò chuyện ChatGPT đã lưu rồi thử lại.'}
+  const isChatGPT = ['chatgpt.com', 'chat.openai.com'].includes(location.hostname) &&
+    /^\/(?:(?:g\/[^/]+\/)?c\/[\w-]+|share\/[\w-]+)\/?$/.test(location.pathname)
+  const isClaude = location.hostname === 'claude.ai' && /^\/chat\/[\w-]+\/?$/.test(location.pathname)
+  const isGemini = location.hostname === 'gemini.google.com' && /^\/(?:u\/\d+\/)?app(?:\/[\w-]+)?\/?$/.test(location.pathname)
+  if (location.protocol !== 'https:' || (!isChatGPT && !isClaude && !isGemini)) {
+    return {error: 'Mở một cuộc trò chuyện ChatGPT, Claude hoặc Gemini đã lưu rồi thử lại.'}
   }
   const atExpectedChat = () => location.origin + location.pathname.replace(/\/$/, '') ===
     (expectedUrl || pageUrl)
   if (!atExpectedChat()) return {error: 'Tab đã chuyển sang cuộc trò chuyện khác.'}
 
-  const authors = '[data-message-author-role="user"], [data-message-author-role="assistant"]'
+  const authors = isClaude
+    ? '[data-testid="user-message"], .font-claude-message, .font-claude-response'
+    : isGemini
+      ? 'user-query, model-response'
+      : '[data-message-author-role="user"], [data-message-author-role="assistant"]'
   const turns = '[data-turn="user"], [data-turn="assistant"], [data-testid^="conversation-turn-"]'
   const units = ['data-content-search-unit-key', 'data-chatgpt-search-unit-key']
     .flatMap(attribute => ['user', 'assistant'].map(role => `[${attribute}$=":${role}"]`)).join(', ')
-  const userBody = '[data-user-message-bubble]'
-  const assistantBody = '[data-markdown-text-style="assistant-message"]'
-  const messages = `${authors}, ${units}`
-  const selector = `${messages}, ${turns}, ${userBody}, ${assistantBody}`
+  const userBody = isClaude ? '[data-testid="user-message"]' : isGemini ? 'user-query' : '[data-user-message-bubble]'
+  const assistantBody = isClaude ? '.font-claude-message, .font-claude-response' : isGemini ? 'model-response' : '[data-markdown-text-style="assistant-message"]'
+  const messages = isChatGPT ? `${authors}, ${units}` : authors
+  const selector = isChatGPT ? `${messages}, ${turns}, ${userBody}, ${assistantBody}` : authors
+  const assistantName = isClaude ? 'Claude' : isGemini ? 'Gemini' : 'ChatGPT'
   const delay = ms => new Promise(resolve => setTimeout(resolve, ms))
 
   let toast = null
@@ -292,10 +307,10 @@ async function captureChat(expectedUrl) {
 
     if (!hydratedRows.length) return {error: 'Không tìm thấy văn bản để sao chép.'}
     const text = hydratedRows.map(row => {
-      const speaker = {assistant: 'ChatGPT', user: 'Người dùng', unknown: 'Tin nhắn'}[row.role]
+      const speaker = {assistant: assistantName, user: 'Người dùng', unknown: 'Tin nhắn'}[row.role]
       return `[${speaker}]\n${row.text}`
     }).join('\n\n')
-    const title = (document.title || '').replace(/\s*[-–—]\s*ChatGPT\s*$/i, '').trim()
+    const title = (document.title || '').replace(/\s*[-–—]\s*(ChatGPT|Claude|Google Gemini|Gemini)\s*$/i, '').trim()
     updateToast(`Hoàn tất: ${hydratedRows.length} lượt (${text.length.toLocaleString('vi-VN')} ký tự)!`)
     await delay(300)
     return {text, count: hydratedRows.length, partial, attachments_detected: sawAttachments,

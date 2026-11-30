@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **4 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **5 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (4 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 5 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,20 +40,67 @@
 | 14 | **投げる** | `なげる` | to pitch, to cast away |
 | 15 | **故障** | `こしょうする` | breakdown |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **公** | 4 | `こう, く` | `おおやけ` | Public, Prince, Official, Governmental |
-| **持** | 9 | `じ` | `も.つ, -も.ち, も.てる` | Hold, Have |
+| **意** | 13 | `い` | `-` | Idea, Mind, Heart, Taste |
 | **野** | 11 | `や, しょ` | `の, の-` | Plains, Field, Rustic, Civilian Life |
 | **以** | 5 | `い` | `もっ.て` | By Means Of, Because, In View Of, Compared With |
+| **思** | 9 | `し` | `おも.う, おもえら.く, おぼ.す` | Think |
+| **家** | 10 | `か, け` | `いえ, や, うち` | House, Home, Family, Professional |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 6. ～ておく (Làm sẵn trước để chuẩn bị)
+- **Công thức:** `V-て` + `おく` (Văn nói rút gọn: `～とく`)
+- **Chức năng:** Làm trước một việc để chuẩn bị cho sự kiện sắp tới, hoặc giữ nguyên trạng thái hiện tại.
+- **Ví dụ:**
+  1. 明日のお客さんのために、部屋を掃除しておきます。
+     *(Tôi sẽ dọn sẵn phòng cho vị khách ngày mai.)*
+  2. 資料は後で使うので、そのまま置いておいてください。
+     *(Tài liệu lát nữa sẽ dùng nên cứ để nguyên ở đó nhé.)*
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `親`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おや** — Nghĩa: **a parent**
+</details>
+
+2. **Ôn lại:** `それに`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **それに** — Nghĩa: **moreover; besides**
+</details>
+
+3. **Ôn lại:** `西洋`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **せいよう** — Nghĩa: **the West, Western countries**
+</details>
+
+4. **Ôn lại:** `思う`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おもう** — Nghĩa: **to think, to feel**
+</details>
+
+5. **Ôn lại:** `パート (タイム)`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **パート (タイム)** — Nghĩa: **part time (esp. female part time employees)**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `サンドイッチ`
 <details>
@@ -115,30 +162,36 @@ Cách đọc: **いくら～ても** — Nghĩa: **however much one may ~**
 Tiếng Nhật: **用事** (`ようじ`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **公** (4 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **意** (13 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `こう, く` · Kun: `おおやけ` · Nghĩa: **Public, Prince, Official, Governmental**
+On: `い` · Kun: `-` · Nghĩa: **Idea, Mind, Heart, Taste**
 </details>
 
-2. Chữ **持** (9 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `じ` · Kun: `も.つ, -も.ち, も.てる` · Nghĩa: **Hold, Have**
-</details>
-
-3. Chữ **野** (11 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **野** (11 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
 On: `や, しょ` · Kun: `の, の-` · Nghĩa: **Plains, Field, Rustic, Civilian Life**
 </details>
 
-4. Chữ **以** (5 nét) có âm On/Kun và nghĩa gì?
+3. Chữ **以** (5 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
 On: `い` · Kun: `もっ.て` · Nghĩa: **By Means Of, Because, In View Of, Compared With**
+</details>
+
+4. Chữ **思** (9 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `し` · Kun: `おも.う, おもえら.く, おぼ.す` · Nghĩa: **Think**
+</details>
+
+5. Chữ **家** (10 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `か, け` · Kun: `いえ, や, うち` · Nghĩa: **House, Home, Family, Professional**
 </details>
 
 ---

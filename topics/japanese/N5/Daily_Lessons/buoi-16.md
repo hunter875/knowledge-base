@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **2 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (2 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 1 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,18 +40,91 @@
 | 14 | **切る** | `きる` | to cut; to hang up (a phone) |
 | 15 | **着る** | `きる` | to put on (clothes above your waist); to wear |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **金** | 8 | `きん, こん, ごん` | `かね, かな-, -がね` | Gold |
-| **九** | 2 | `きゅう, く` | `ここの, ここの.つ` | Nine |
+| **円** | 4 | `えん` | `まる.い, まる, まど, まど.か, まろ.やか` | Circle, Yen, Round |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 7. Địa điểm で V ます (Bài 6)
+- **Chức năng:** Chỉ địa điểm nơi hành động diễn ra.
+- **Ví dụ:**
+  1. 図書館（としょかん）で日本語を勉強（べんきょう）します。 → Tôi học tiếng Nhật ở thư viện.
+  2. 駅（えき）のレストランで昼（ひる）ごはんを食べました。 → Tôi đã ăn trưa ở nhà hàng trong ga.
+- **Lỗi thường gặp:** Nhầm **で** (nơi diễn ra hành động) với **に** (nơi tồn tại: います/あります/住んでいます).
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `～がる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **～がる** — Nghĩa: **feel**
+</details>
+
+2. **Ôn lại:** `軽い`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かるい** — Nghĩa: **light, non-serious, minor**
+</details>
+
+3. **Ôn lại:** `カレー`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **カレー** — Nghĩa: **curry (abbr. for curry and rice)**
+</details>
+
+4. **Ôn lại:** `カレンダー`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **カレンダー** — Nghĩa: **calendar**
+</details>
+
+5. **Ôn lại:** `川; 河`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かわ** — Nghĩa: **river**
+</details>
+
+6. **Ôn lại:** `帰る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かえる** — Nghĩa: **to go back, to go home, to return**
+</details>
+
+7. **Ôn lại:** `顔`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かお** — Nghĩa: **face (body part)**
+</details>
+
+8. **Ôn lại:** `かかる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かかる** — Nghĩa: **it takes (amount of time, money) (v.i.)**
+</details>
+
+9. **Ôn lại:** `鍵`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かぎ** — Nghĩa: **a lock; a key**
+</details>
+
+10. **Ôn lại:** `書く`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かく** — Nghĩa: **to write**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `汚い`
 <details>
@@ -113,18 +186,12 @@ Cách đọc: **きょう** — Nghĩa: **today, this day**
 Tiếng Nhật: **教室** (`きょうしつ`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **金** (8 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **円** (4 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `きん, こん, ごん` · Kun: `かね, かな-, -がね` · Nghĩa: **Gold**
-</details>
-
-2. Chữ **九** (2 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `きゅう, く` · Kun: `ここの, ここの.つ` · Nghĩa: **Nine**
+On: `えん` · Kun: `まる.い, まる, まど, まど.か, まろ.やか` · Nghĩa: **Circle, Yen, Round**
 </details>
 
 ---

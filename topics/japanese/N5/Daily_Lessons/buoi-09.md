@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **2 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **3 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (2 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 3 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,18 +40,63 @@
 | 14 | **男** | `おとこ` | man, male |
 | 15 | **男の子** | `おとこのこ` | boy |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **行** | 6 | `こう, ぎょう, あん` | `い.く, ゆ.く, -ゆ.き, -ゆき, -い.き, -いき, おこな.う, おこ.なう` | Going, Journey, Carry Out, Conduct |
-| **見** | 7 | `けん` | `み.る, み.える, み.せる` | See, Hopes, Chances, Idea |
+| **四** | 5 | `し` | `よ, よ.つ, よっ.つ, よん` | Four |
+| **五** | 4 | `ご` | `いつ, いつ.つ` | Five |
+| **六** | 4 | `ろく, りく` | `む, む.つ, むっ.つ, むい` | Six |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 4. Thời gian に V ます (Bài 4)
+- **Chức năng:** Diễn tả thời điểm cụ thể thực hiện hành động.
+- **Ví dụ:**
+  1. 毎朝（まいあさ）六時（ろくじ）に起（お）きます。 → Mỗi sáng tôi thức dậy lúc 6 giờ.
+  2. 日曜日（にちようび）に友（とも）だちに会（あ）います。 → Chủ nhật tôi sẽ gặp bạn.
+- **Lỗi thường gặp:** Thêm **に** sau các từ chỉ thời gian tương đối như 今日 (hôm nay), 明日 (ngày mai), 毎日 (mỗi ngày), 今週 (tuần này) — các từ này **không đi với に**.
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `ええ`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ええ** — Nghĩa: **yes**
+</details>
+
+2. **Ôn lại:** `駅`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **えき** — Nghĩa: **station**
+</details>
+
+3. **Ôn lại:** `エレベーター`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **エレベーター** — Nghĩa: **elevator**
+</details>
+
+4. **Ôn lại:** `～円`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **～えん** — Nghĩa: **Yen**
+</details>
+
+5. **Ôn lại:** `鉛筆`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **えんぴつ** — Nghĩa: **pencil**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `置く`
 <details>
@@ -113,18 +158,24 @@ Cách đọc: **おそい** — Nghĩa: **slow; (to be) late**
 Tiếng Nhật: **お茶** (`おちゃ`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **行** (6 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **四** (5 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `こう, ぎょう, あん` · Kun: `い.く, ゆ.く, -ゆ.き, -ゆき, -い.き, -いき, おこな.う, おこ.なう` · Nghĩa: **Going, Journey, Carry Out, Conduct**
+On: `し` · Kun: `よ, よ.つ, よっ.つ, よん` · Nghĩa: **Four**
 </details>
 
-2. Chữ **見** (7 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **五** (4 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `けん` · Kun: `み.る, み.える, み.せる` · Nghĩa: **See, Hopes, Chances, Idea**
+On: `ご` · Kun: `いつ, いつ.つ` · Nghĩa: **Five**
+</details>
+
+3. Chữ **六** (4 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `ろく, りく` · Kun: `む, む.つ, むっ.つ, むい` · Nghĩa: **Six**
 </details>
 
 ---

@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
@@ -18,7 +18,7 @@
 
 ---
 
-## 2. Từ vựng (0 từ) & Kanji (0 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (0 từ · 0 Kanji)
 
 *(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
 
@@ -27,6 +27,68 @@
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `タイプ`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **タイプ** — Nghĩa: **type, style**
+</details>
+
+2. **Ôn lại:** `すり`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **すり** — Nghĩa: **pickpocket**
+</details>
+
+3. **Ôn lại:** `嬉しい`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **うれしい** — Nghĩa: **to be happy; to be glad**
+</details>
+
+4. **Ôn lại:** `アルコール`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **アルコール** — Nghĩa: **alcohol**
+</details>
+
+5. **Ôn lại:** `ソフト`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ソフト** — Nghĩa: **soft; soft hat; software**
+</details>
+
+6. **Ôn lại:** `競争`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きょうそう** — Nghĩa: **competition, contest**
+</details>
+
+7. **Ôn lại:** `会議`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かいぎ** — Nghĩa: **business meeting; conference**
+</details>
+
+8. **Ôn lại:** `湖`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **みずうみ** — Nghĩa: **lake**
+</details>
+
+9. **Ôn lại:** `集まる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **あつまる** — Nghĩa: **to gather (v.i.), to collect**
+</details>
+
+10. **Ôn lại:** `～にくい`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **～にくい** — Nghĩa: **difficult to do ~**
+</details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---

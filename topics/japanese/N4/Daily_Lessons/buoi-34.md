@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **4 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (4 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 4 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,20 +40,96 @@
 | 14 | **折れる** | `おれる` | to break, to be folded, to give in; to turn (a corner) |
 | 15 | **正しい** | `ただしい` | correct |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **医** | 7 | `い` | `い.やす, い.する, くすし` | Doctor, Medicine |
-| **仕** | 5 | `し, じ` | `つか.える` | Attend, Doing, Official, Serve |
-| **去** | 5 | `きょ, こ` | `さ.る, -さ.る` | Gone, Past, Quit, Leave |
 | **味** | 8 | `み` | `あじ, あじ.わう` | Flavor, Taste |
+| **写** | 5 | `しゃ, じゃ` | `うつ.す, うつ.る, うつ-, うつ.し` | Copy, Be Photographed, Describe |
+| **字** | 6 | `じ` | `あざ, あざな, -な` | Character, Letter, Word, Section Of Village |
+| **答** | 12 | `とう` | `こた.える, こた.え` | Solution, Answer |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 18. ～ようになる (Trở nên có thể / Thay đổi thói quen)
+- **Công thức:** `V-る (thường là thể khả năng) / V-ない` + `ようになる`
+- **Chức năng:** Diễn tả sự biến đổi trạng thái từ không làm được thành làm được, hoặc hình thành một thói quen mới.
+- **Ví dụ:**
+  1. 日本に来てから、納豆が食べられるようになりました。
+     *(Từ khi sang Nhật, tôi đã có thể ăn được natto.)*
+  2. 最近、子どもが自分で部屋を片付けるようになりました。
+     *(Gần đây, con tôi đã biết tự dọn dẹp phòng rồi.)*
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `しばらく`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **しばらく** — Nghĩa: **little while**
+</details>
+
+2. **Ôn lại:** `特に`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **とくに** — Nghĩa: **particularly**
+</details>
+
+3. **Ôn lại:** `空く`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **あく** — Nghĩa: **to open, to become empty (vacant)**
+</details>
+
+4. **Ôn lại:** `計画`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けいかくする** — Nghĩa: **plan, project, schedule**
+</details>
+
+5. **Ôn lại:** `通り`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **とおり** — Nghĩa: **~ Street, ~ Avenue**
+</details>
+
+6. **Ôn lại:** `邪魔`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **じゃま** — Nghĩa: **hindrance, intrusion**
+</details>
+
+7. **Ôn lại:** `国際`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **こくさい** — Nghĩa: **international**
+</details>
+
+8. **Ôn lại:** `隅`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **すみ** — Nghĩa: **corner**
+</details>
+
+9. **Ôn lại:** `伺う`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **うかがう** — Nghĩa: **humble form of 行く (いく), 聞く (きく) and 来る (くる)**
+</details>
+
+10. **Ôn lại:** `再来週`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **さらいしゅう** — Nghĩa: **the week after next**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `ハンバーグ`
 <details>
@@ -115,30 +191,30 @@ Cách đọc: **おと** — Nghĩa: **sound, note**
 Tiếng Nhật: **きっと** (`きっと`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **医** (7 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `い` · Kun: `い.やす, い.する, くすし` · Nghĩa: **Doctor, Medicine**
-</details>
-
-2. Chữ **仕** (5 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `し, じ` · Kun: `つか.える` · Nghĩa: **Attend, Doing, Official, Serve**
-</details>
-
-3. Chữ **去** (5 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `きょ, こ` · Kun: `さ.る, -さ.る` · Nghĩa: **Gone, Past, Quit, Leave**
-</details>
-
-4. Chữ **味** (8 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **味** (8 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
 On: `み` · Kun: `あじ, あじ.わう` · Nghĩa: **Flavor, Taste**
+</details>
+
+2. Chữ **写** (5 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `しゃ, じゃ` · Kun: `うつ.す, うつ.る, うつ-, うつ.し` · Nghĩa: **Copy, Be Photographed, Describe**
+</details>
+
+3. Chữ **字** (6 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `じ` · Kun: `あざ, あざな, -な` · Nghĩa: **Character, Letter, Word, Section Of Village**
+</details>
+
+4. Chữ **答** (12 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `とう` · Kun: `こた.える, こた.え` · Nghĩa: **Solution, Answer**
 </details>
 
 ---

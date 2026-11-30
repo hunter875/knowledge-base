@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **2 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (2 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 1 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,18 +40,61 @@
 | 14 | **兄** | `あに` | (my) older brother (humble) |
 | 15 | **姉** | `あね` | (my) older sister (humble) |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **国** | 8 | `こく` | `くに` | Country |
-| **人** | 2 | `じん, にん` | `ひと, -り, -と` | Person |
+| **長** | 8 | `ちょう` | `なが.い, おさ` | Long, Leader, Superior, Senior |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 1. N1 は N2 です / じゃありません (Bài 1)
+- **Chức năng:** Khẳng định / phủ định danh từ ("N1 là / không phải là N2").
+- **Ví dụ:**
+  1. わたしはベトナム人（じん）です。 → Tôi là người Việt Nam.
+  2. 田中（たなか）さんは医者（いしゃ）じゃありません。 → Anh Tanaka không phải là bác sĩ.
+- **Lỗi thường gặp:** Quên đọc trợ từ **は** là *wa* (không đọc *ha*), hoặc dùng です sau động từ.
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `ああ`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ああ** — Nghĩa: **Ah!, Oh!**
+</details>
+
+2. **Ôn lại:** `会う`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **あう** — Nghĩa: **to meet, to see**
+</details>
+
+3. **Ôn lại:** `青`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **あお** — Nghĩa: **blue**
+</details>
+
+4. **Ôn lại:** `青い`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **あおい** — Nghĩa: **blue**
+</details>
+
+5. **Ôn lại:** `赤`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **あか** — Nghĩa: **red**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `明日`
 <details>
@@ -113,18 +156,12 @@ Cách đọc: **あつい** — Nghĩa: **hot (objects)**
 Tiếng Nhật: **厚い** (`あつい`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **国** (8 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **長** (8 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `こく` · Kun: `くに` · Nghĩa: **Country**
-</details>
-
-2. Chữ **人** (2 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `じん, にん` · Kun: `ひと, -り, -と` · Nghĩa: **Person**
+On: `ちょう` · Kun: `なが.い, おさ` · Nghĩa: **Long, Leader, Superior, Senior**
 </details>
 
 ---

@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **76 từ vựng** + **13 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (76 từ) & Kanji (13 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (76 từ · 13 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -101,7 +101,7 @@
 | 75 | **差別** | `さべつ` | discrimination, differentiation |
 | 76 | **ママ** | `ママ` | Mama |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -119,11 +119,86 @@
 | **失** | 5 | `しつ` | `うしな.う, う.せる` | Lose, Error, Fault, Disadvantage |
 | **差** | 10 | `さ` | `さ.す, さ.し` | Distinction, Difference, Variation, Discrepancy |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 16. ～に対して（にたいして）(Trái ngược với... / Đối với...)
+- **Cấu trúc:** `Thể thường (Aな-な / N-の) + のに対して` (tương phản) / `N + に対して` (đối tượng)
+- **Sắc thái:** So sánh hai sự việc đối lập nhau rõ rệt, hoặc chỉ đối tượng hướng tới của hành động/thái độ.
+- **Ví dụ:**
+  1. 去年は売上が伸びたの**に対して**、今年は少し下がっている。
+     *(Trái ngược với năm ngoái doanh thu tăng trưởng, năm nay lại hơi giảm.)*
+  2. お客様**に対して**は、常に丁寧な言葉遣いを心がけている。
+     *(Đối với khách hàng, tôi luôn chú ý dùng lời lẽ lịch sự.)*
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `欠点`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けってん** — Nghĩa: **faults, defect, weakness**
+</details>
+
+2. **Ôn lại:** `結論`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けつろん** — Nghĩa: **conclusion**
+</details>
+
+3. **Ôn lại:** `煙`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けむり** — Nghĩa: **smoke, fumes**
+</details>
+
+4. **Ôn lại:** `蹴る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ける** — Nghĩa: **to kick**
+</details>
+
+5. **Ôn lại:** `券`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けん** — Nghĩa: **ticket, certificate**
+</details>
+
+6. **Ôn lại:** `器械`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きかい** — Nghĩa: **instrument**
+</details>
+
+7. **Ôn lại:** `議会`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ぎかい** — Nghĩa: **Diet, congress, parliament**
+</details>
+
+8. **Ôn lại:** `期間`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きかん** — Nghĩa: **period, term**
+</details>
+
+9. **Ôn lại:** `機関`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きかん** — Nghĩa: **engine; institution, organization**
+</details>
+
+10. **Ôn lại:** `企業`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きぎょう** — Nghĩa: **industry, business, undertaking**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `個人`
 <details>
@@ -185,7 +260,7 @@ Cách đọc: **こと** — Nghĩa: **Japanese harp**
 Tiếng Nhật: **異なる** (`ことなる`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **葉** (12 nét) có âm On/Kun và nghĩa gì?
 <details>

@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
-- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **2 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **3 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (14 từ) & Kanji (2 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (14 từ · 3 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -39,18 +39,63 @@
 | 13 | **沢山** | `たくさん` | many, much |
 | 14 | **タクシー** | `タクシー` | taxi |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **川** | 3 | `せん` | `かわ` | Stream, River, River Or Three-stroke River Radical (no. 47) |
-| **千** | 3 | `せん` | `ち` | Thousand |
+| **火** | 4 | `か` | `ひ, -び, ほ-` | Fire |
+| **土** | 3 | `ど, と` | `つち` | Soil, Earth, Ground, Turkey |
+| **金** | 8 | `きん, こん, ごん` | `かね, かな-, -がね` | Gold |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 13. So sánh hơn & So sánh nhất (Bài 12)
+- **Công thức:** `A は B より Adj です` (A hơn B) / `A と B と どちらが Adj ですか` / `Nhóm の中で N が いちばん Adj です`.
+- **Ví dụ:**
+  1. 東京（とうきょう）は大阪（おおさか）より大きいです。 → Tokyo lớn hơn Osaka.
+  2. スポーツの中（なか）でサッカーがいちばん好きです。 → Trong các môn thể thao, tôi thích bóng đá nhất.
+- **Lỗi thường gặp:** Đảo ngược vị trí A và B quanh **より** (đối tượng đứng ngay trước より luôn là vật bị so sánh kém hơn).
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `ズボン`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ズボン** — Nghĩa: **trousers**
+</details>
+
+2. **Ôn lại:** `住む`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **すむ** — Nghĩa: **to reside, to live in**
+</details>
+
+3. **Ôn lại:** `する`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **する** — Nghĩa: **to do, to try; to wear small items (e.g., necktie, watch, etc.)**
+</details>
+
+4. **Ôn lại:** `座る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **すわる** — Nghĩa: **to sit**
+</details>
+
+5. **Ôn lại:** `背`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **せい** — Nghĩa: **(one's) height, stature**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `それから`
 <details>
@@ -112,18 +157,24 @@ Cách đọc: **だいどころ** — Nghĩa: **kitchen**
 Tiếng Nhật: **大変** (`たいへん`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **川** (3 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **火** (4 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `せん` · Kun: `かわ` · Nghĩa: **Stream, River, River Or Three-stroke River Radical (no. 47)**
+On: `か` · Kun: `ひ, -び, ほ-` · Nghĩa: **Fire**
 </details>
 
-2. Chữ **千** (3 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **土** (3 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `せん` · Kun: `ち` · Nghĩa: **Thousand**
+On: `ど, と` · Kun: `つち` · Nghĩa: **Soil, Earth, Ground, Turkey**
+</details>
+
+3. Chữ **金** (8 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `きん, こん, ごん` · Kun: `かね, かな-, -がね` · Nghĩa: **Gold**
 </details>
 
 ---

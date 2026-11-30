@@ -1,34 +1,25 @@
 # Knowledge Base
 
-Kho lưu trữ tri thức Markdown (`.md`) & PDF cá nhân — thu thập nhanh bằng phím tắt, làm sạch & phân loại tự động từ nguồn AI, đọc offline trên điện thoại qua GitHub + Obsidian.
+Kho tri thức Markdown (`.md`) & PDF cá nhân — thu thập phiên AI siêu dài không giới hạn độ dài, tự động làm sạch/phân loại bằng quy trình 2 tầng (Script + AI), đọc offline trên điện thoại qua GitHub + Obsidian.
 
-- Bản đồ tra cứu toàn kho: **[INDEX.md](./INDEX.md)**
-- Đặc tả kiến trúc 2 tầng & xử lý biên: **[WORKFLOW.md](./WORKFLOW.md)**
+- **Bản đồ Tổng toàn kho:** [INDEX.md](./INDEX.md)
+- **Học Tiếng Nhật mỗi ngày (1 chạm):** [topics/japanese/START-HERE.md](./topics/japanese/START-HERE.md)
+- **Học Nói Tiếng Anh (8 Giai đoạn):** [topics/english-speaking/_index.md](./topics/english-speaking/_index.md)
+- **Đặc tả quy trình 2 tầng & 7 biên:** [WORKFLOW.md](./WORKFLOW.md)
 
 ---
 
-## Cấu trúc Thư mục
+## Kho Nội dung Hiện có
 
-| Đường dẫn | Vai trò |
+| Chuyên mục | Nội dung nổi bật |
 | :--- | :--- |
-| `inbox/` | Phễu hứng nháp (`dump.md` + PDF thô). Đã chặn bởi `.gitignore`, tự động làm sạch sau mỗi lần xử lý. |
-| `topics/` | **Kiến thức chung** tái sử dụng cho mọi dự án (tự sinh `_index.md` khi nhánh đạt `>= 5` bài). |
-| `projects/` | **Kiến thức gắn với dự án cụ thể** (VD: `projects/edumatch/`), có link tham chiếu sang `topics/`. |
-| `notes/` | Ghi chú ngắn độc lập hoặc mảnh chờ phân loại (`cho-phan-loai.md`). |
-| `assets/pdfs/` | Toàn bộ file PDF gốc (`< 95MB`) đẩy lên GitHub kèm bản tóm tắt `.md`. |
-| `scripts/` | Bộ script kiểm soát cứng: Hotkey `Ctrl+Alt+S`, quét bản đồ kho, ẩn Secret, kiểm tra link 404 & đồng bộ Git. |
+| **[Tiếng Nhật (`topics/japanese/`)](./topics/japanese/START-HERE.md)** | Lộ trình 12 tháng (0 → N5 → N4 → N3), **153 trang bài học từng ngày/tuần** (kèm Flashcard `<details>` & Spaced Review), **3.526 từ vựng JLPT + CSV Anki**, **612 Kanji**, **30 đề thi thử (900 câu)**, Kính ngữ IT/BrSE, Tự/Tha động từ, Bẫy nghe hiểu, 24 đề viết & sách PDF *Irodori / Tae Kim*. |
+| **[Tiếng Anh Giao Tiếp (`topics/english-speaking/`)](./topics/english-speaking/_index.md)** | Trọn bộ **8 giai đoạn** Chunking + Sentence Patterns kèm phụ lục bài nói mẫu, hội thoại thực chiến & Flashcard `<details>`. |
 
 ---
 
-## Cách Sử dụng Hàng ngày
+## Công cụ Thu thập & Đồng bộ
 
-### Bước 1 — Trong lúc đi Research (Thu thập không đứt mạch)
-- **Cách A (Phím tắt ngầm — khuyên dùng):** Chạy 1 lần file `Bat-Phim-Tat-CtrlAltS.vbs` (có biểu tượng dưới khay hệ thống). Đang đọc web/chat AI thấy đoạn hay: bấm `Ctrl + C` ➔ bấm **`Ctrl + Alt + S`**.
-- **Cách B (Dán dồn):** Mở `inbox/dump.md` và `Ctrl + V` liên tiếp các đoạn hội thoại dài.
-- **Cách C (File PDF / Ảnh):** Kéo thả thẳng file vào thư mục `inbox/`.
-
-### Bước 2 — Cuối buổi Research (Xử lý & Đẩy lên Git tự động A–Z)
-Ở bất kỳ cửa sổ chat Antigravity nào trên máy, chỉ cần nhắn:
-> **"dọn inbox"** *(hoặc dán thẳng đoạn chat kèm câu **"lưu kho"**)*
-
-Hệ thống sẽ tự động chạy trọn gói từ lọc nhiễu, xé chủ đề, ghép code, gộp bài, tóm tắt PDF, kiểm tra Secret + đứt link và `git push` thẳng lên GitHub để điện thoại đồng bộ đọc offline.
+1. **Extension trình duyệt (`browser-extension/`):** Hỗ trợ quét phiên siêu dài (tới 25 MB, không ngắt khi đóng popup) trên **ChatGPT, Claude và Gemini**, đẩy thẳng qua cầu nối `127.0.0.1:8766` vào `inbox/dump.md` + Clipboard Windows.
+2. **Phím tắt toàn cục `Ctrl + Alt + S`:** Bật ngầm bằng `Bat-Phim-Tat-CtrlAltS.vbs` (tự khởi động cùng Windows qua `scripts/enable-autostart-hotkey.cmd`).
+3. **Nạp & Push tự động A–Z:** Quăng dữ liệu vào `inbox/` rồi nhắn **`dọn inbox`** ở bất kỳ cửa sổ Antigravity nào — hệ thống tự quét bản đồ kho, ẩn Secret, biên tập, kiểm định `0` đứt link 404, push GitHub và tự clear `dump.md`.

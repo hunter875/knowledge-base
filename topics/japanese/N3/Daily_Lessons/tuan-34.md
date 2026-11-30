@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **77 từ vựng** + **13 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (77 từ) & Kanji (13 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (77 từ · 13 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -102,7 +102,7 @@
 | 76 | **金額** | `きんがく` | amount of money |
 | 77 | **金庫** | `きんこ` | safe, vault |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -120,11 +120,88 @@
 | **断** | 11 | `だん` | `た.つ, ことわ.る, さだ.める` | Severance, Decline, Refuse, Apologize |
 | **石** | 5 | `せき, しゃく, こく` | `いし` | Stone |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 12. ～結果（けっか）(Kết quả là...)
+- **Cấu trúc:** `V-た / N-の + 結果`
+- **Sắc thái:** Diễn tả kết quả cuối cùng sau một quá trình nỗ lực, thảo luận hoặc điều tra.
+- **Ví dụ:**
+  1. チーム全員で話し合った**結果**、新しい方針を採用することになった。
+     *(Kết quả sau khi cả nhóm thảo luận là chúng tôi quyết định áp dụng phương châm mới.)*
+  2. 調査の**結果**、リモートワークを希望する社員が8割を超えた。
+     *(Kết quả khảo sát cho thấy nhân viên mong muốn làm việc từ xa vượt quá 80%.)*
+---
+## 3. Nhượng bộ & Tương phản (6 mẫu)
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `方々`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かたがた** — Nghĩa: **persons**
+</details>
+
+2. **Ôn lại:** `片付く`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かたづく** — Nghĩa: **to put in order, to solve**
+</details>
+
+3. **Ôn lại:** `刀`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かたな** — Nghĩa: **sword, saber**
+</details>
+
+4. **Ôn lại:** `語る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かたる** — Nghĩa: **to talk, to tell, to recite**
+</details>
+
+5. **Ôn lại:** `勝ち`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かち** — Nghĩa: **win, victory**
+</details>
+
+6. **Ôn lại:** `噂`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **うわさ** — Nghĩa: **rumor, gossip**
+</details>
+
+7. **Ôn lại:** `運`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **うん** — Nghĩa: **fortune, luck**
+</details>
+
+8. **Ôn lại:** `運転`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **うんてん** — Nghĩa: **operation, driving**
+</details>
+
+9. **Ôn lại:** `柄`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **え** — Nghĩa: **handle (of a sword, dagger, etc.), grip**
+</details>
+
+10. **Ôn lại:** `永遠`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **えいえん** — Nghĩa: **eternity, perpetuity, immortality**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `器械`
 <details>
@@ -186,7 +263,7 @@ Cách đọc: **きこう** — Nghĩa: **climate**
 Tiếng Nhật: **岸** (`きし`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **役** (7 nét) có âm On/Kun và nghĩa gì?
 <details>

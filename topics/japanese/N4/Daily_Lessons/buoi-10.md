@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **4 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (16 từ) & Kanji (4 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (16 từ · 4 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -41,20 +41,96 @@
 | 15 | **動物園** | `どうぶつえん` | zoo |
 | 16 | **捕まえる** | `つかまえる` | to catch, to arrest |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **主** | 5 | `しゅ, す, しゅう` | `ぬし, おも, あるじ` | Lord, Chief, Master, Main Thing |
 | **題** | 18 | `だい` | `-` | Topic, Subject |
-| **意** | 13 | `い` | `-` | Idea, Mind, Heart, Taste |
 | **不** | 4 | `ふ, ぶ` | `-` | Negative, Non-, Bad, Ugly |
+| **作** | 7 | `さく, さ` | `つく.る, つく.り, -づく.り` | Make, Production, Prepare, Build |
+| **用** | 5 | `よう` | `もち.いる` | Utilize, Business, Service, Use |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 5. ～てある (Trạng thái có sẵn do ai đó làm)
+- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
+- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+- **Ví dụ:**
+  1. 机の上に会議の資料が並べてあります。
+     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
+  2. カレンダーに今月の予定が書いてありますよ。
+     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `揺れる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ゆれる** — Nghĩa: **to shake, to sway**
+</details>
+
+2. **Ôn lại:** `落る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おちる** — Nghĩa: **to fall, to drop**
+</details>
+
+3. **Ôn lại:** `できるだけ`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **できるだけ** — Nghĩa: **if at all possible, as much as possible**
+</details>
+
+4. **Ôn lại:** `悲しい`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かなしい** — Nghĩa: **sad, sorrowful**
+</details>
+
+5. **Ôn lại:** `中学校`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ちゅうがっこう** — Nghĩa: **junior high school pupil**
+</details>
+
+6. **Ôn lại:** `複雑`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ふくざつ** — Nghĩa: **complexity, complication**
+</details>
+
+7. **Ôn lại:** `彼`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かれ** — Nghĩa: **he, boyfriend**
+</details>
+
+8. **Ôn lại:** `いらっしゃる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **いらっしゃる** — Nghĩa: **-- honorific expression for いく, くる, and いる --**
+</details>
+
+9. **Ôn lại:** `布団`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ふとん** — Nghĩa: **futon**
+</details>
+
+10. **Ôn lại:** `大事`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **だいじ** — Nghĩa: **important, valuable, serious matter**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `親`
 <details>
@@ -116,30 +192,30 @@ Cách đọc: **しゅっせきする** — Nghĩa: **attendance**
 Tiếng Nhật: **～家** (`～か`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **主** (5 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `しゅ, す, しゅう` · Kun: `ぬし, おも, あるじ` · Nghĩa: **Lord, Chief, Master, Main Thing**
-</details>
-
-2. Chữ **題** (18 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **題** (18 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
 On: `だい` · Kun: `-` · Nghĩa: **Topic, Subject**
 </details>
 
-3. Chữ **意** (13 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `い` · Kun: `-` · Nghĩa: **Idea, Mind, Heart, Taste**
-</details>
-
-4. Chữ **不** (4 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **不** (4 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
 On: `ふ, ぶ` · Kun: `-` · Nghĩa: **Negative, Non-, Bad, Ugly**
+</details>
+
+3. Chữ **作** (7 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `さく, さ` · Kun: `つく.る, つく.り, -づく.り` · Nghĩa: **Make, Production, Prepare, Build**
+</details>
+
+4. Chữ **用** (5 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `よう` · Kun: `もち.いる` · Nghĩa: **Utilize, Business, Service, Use**
 </details>
 
 ---

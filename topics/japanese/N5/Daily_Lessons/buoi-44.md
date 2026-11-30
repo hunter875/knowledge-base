@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **1 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (14 từ) & Kanji (1 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (14 từ · 1 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -39,17 +39,91 @@
 | 13 | **働く** | `はたらく` | to work |
 | 14 | **八** | `はち` | eight |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **南** | 9 | `なん, な` | `みなみ` | South |
+| **車** | 7 | `しゃ` | `くるま` | Car |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 19. V ないで ください / V なければ なりません (Bài 17)
+- **Chức năng:** **ないでください** ("Xin đừng..."); **なければなりません** ("Phải...").
+- **Ví dụ:**
+  1. ここでタバコを吸（す）わないでください。 → Xin đừng hút thuốc ở đây.
+  2. 明日（あした）までにレポートを出（だ）さなければなりません。 → Tôi phải nộp báo cáo trước ngày mai.
+- **Lỗi thường gặp:** Quên chia thể **ない** của 買います là **買わない** (không phải ~~買あない~~).
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `猫`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ねこ** — Nghĩa: **cat**
+</details>
+
+2. **Ôn lại:** `寝る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ねる** — Nghĩa: **to sleep; to go to sleep; to go to bed**
+</details>
+
+3. **Ôn lại:** `～年`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **～ねん** — Nghĩa: **~ years**
+</details>
+
+4. **Ôn lại:** `ノート`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ノート** — Nghĩa: **notebook**
+</details>
+
+5. **Ôn lại:** `登る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **のぼる** — Nghĩa: **to climb**
+</details>
+
+6. **Ôn lại:** `何～`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **なん～** — Nghĩa: **what sort of ~**
+</details>
+
+7. **Ôn lại:** `二`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **に** — Nghĩa: **two**
+</details>
+
+8. **Ôn lại:** `にぎやか`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **にぎやか** — Nghĩa: **bustling, busy**
+</details>
+
+9. **Ôn lại:** `肉`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **にく** — Nghĩa: **meat**
+</details>
+
+10. **Ôn lại:** `西`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **にし** — Nghĩa: **west**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `葉書`
 <details>
@@ -111,12 +185,12 @@ Cách đọc: **はしる** — Nghĩa: **to run**
 Tiếng Nhật: **バス** (`バス`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **南** (9 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **車** (7 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `なん, な` · Kun: `みなみ` · Nghĩa: **South**
+On: `しゃ` · Kun: `くるま` · Nghĩa: **Car**
 </details>
 
 ---

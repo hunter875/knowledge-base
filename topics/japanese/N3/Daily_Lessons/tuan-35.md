@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **77 từ vựng** + **13 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (77 từ) & Kanji (13 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (77 từ · 13 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -102,7 +102,7 @@
 | 76 | **欠席** | `けっせき` | absence, non-attendance |
 | 77 | **決定** | `けってい` | decision, determination |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -120,11 +120,86 @@
 | **育** | 8 | `いく` | `そだ.つ, そだ.ち, そだ.てる, はぐく.む` | Bring Up, Grow Up, Raise, Rear |
 | **席** | 10 | `せき` | `むしろ` | Seat, Mat, Occasion, Place |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 13. ～にもかかわらず (Mặc dù... thế nhưng...)
+- **Cấu trúc:** `Thể thường (bỏ だ) / N / Aな + にもかかわらず`
+- **Sắc thái:** Trang trọng hơn のに. Nhấn mạnh kết quả trái ngược hoàn toàn với điều kiện vế trước.
+- **Ví dụ:**
+  1. 何度も確認した**にもかかわらず**、小さなミスが残っていた。
+     *(Mặc dù đã kiểm tra rất nhiều lần, thế nhưng vẫn còn sót lỗi nhỏ.)*
+  2. 雨天**にもかかわらず**、多くの来場者が集まった。
+     *(Mặc dù trời mưa nhưng rất đông khách tham quan đã tập trung.)*
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `器械`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きかい** — Nghĩa: **instrument**
+</details>
+
+2. **Ôn lại:** `議会`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ぎかい** — Nghĩa: **Diet, congress, parliament**
+</details>
+
+3. **Ôn lại:** `期間`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きかん** — Nghĩa: **period, term**
+</details>
+
+4. **Ôn lại:** `機関`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きかん** — Nghĩa: **engine; institution, organization**
+</details>
+
+5. **Ôn lại:** `企業`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きぎょう** — Nghĩa: **industry, business, undertaking**
+</details>
+
+6. **Ôn lại:** `音`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おん** — Nghĩa: **sound, note**
+</details>
+
+7. **Ôn lại:** `恩`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おん** — Nghĩa: **favor, obligation, debt of gratitude**
+</details>
+
+8. **Ôn lại:** `温暖`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おんだん** — Nghĩa: **warmth**
+</details>
+
+9. **Ôn lại:** `温度`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おんど** — Nghĩa: **temperature**
+</details>
+
+10. **Ôn lại:** `可`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **か** — Nghĩa: **passable**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `禁止`
 <details>
@@ -186,7 +261,7 @@ Cách đọc: **くう** — Nghĩa: **(male) (vulg.) to eat**
 Tiếng Nhật: **偶然** (`ぐうぜん`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **違** (13 nét) có âm On/Kun và nghĩa gì?
 <details>

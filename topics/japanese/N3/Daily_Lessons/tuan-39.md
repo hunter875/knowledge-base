@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **76 từ vựng** + **13 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (76 từ) & Kanji (13 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (76 từ · 13 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -101,7 +101,7 @@
 | 75 | **より** | `より` | twist, ply |
 | 76 | **因る** | `よる` | to come from |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -119,11 +119,88 @@
 | **満** | 12 | `まん, ばん` | `み.ちる, み.つ, み.たす` | Full, Fullness, Enough, Satisfy |
 | **敗** | 11 | `はい` | `やぶ.れる` | Failure, Defeat, Reversal |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 18. ～ものの (Tuy là... nhưng...)
+- **Cấu trúc:** `Thể thường (Aな-な / N-である) + ものの`
+- **Sắc thái:** Văn viết trang trọng. Thừa nhận sự thật ở vế 1, nhưng vế 2 nêu thực tế chưa đạt kỳ vọng.
+- **Ví dụ:**
+  1. 参考書を買った**ものの**、忙しくてまだ1ページも読んでいない。
+     *(Tuy đã mua sách tham khảo rồi nhưng bận quá vẫn chưa đọc nổi 1 trang.)*
+  2. 新しい機能を追加した**ものの**、利用者はあまり増えなかった。
+     *(Tuy đã thêm tính năng mới nhưng lượng người dùng chẳng tăng lên mấy.)*
+---
+## 4. Phỏng đoán & Khẳng định (7 mẫu)
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `豆`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **まめ** — Nghĩa: **beans, peas**
+</details>
+
+2. **Ôn lại:** `守る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **まもる** — Nghĩa: **to protect; to abide (by the rules)**
+</details>
+
+3. **Ôn lại:** `迷う`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **まよう** — Nghĩa: **to be puzzled, to be perplexed, to lose one's way**
+</details>
+
+4. **Ôn lại:** `丸`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **まる** — Nghĩa: **circle, full (month)**
+</details>
+
+5. **Ôn lại:** `円`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **まる** — Nghĩa: **circle**
+</details>
+
+6. **Ôn lại:** `欠点`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けってん** — Nghĩa: **faults, defect, weakness**
+</details>
+
+7. **Ôn lại:** `結論`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けつろん** — Nghĩa: **conclusion**
+</details>
+
+8. **Ôn lại:** `煙`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けむり** — Nghĩa: **smoke, fumes**
+</details>
+
+9. **Ôn lại:** `蹴る`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ける** — Nghĩa: **to kick**
+</details>
+
+10. **Ôn lại:** `券`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **けん** — Nghĩa: **ticket, certificate**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `素`
 <details>
@@ -185,7 +262,7 @@ Cách đọc: **もやす** — Nghĩa: **to burn**
 Tiếng Nhật: **模様** (`もよう`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **深** (11 nét) có âm On/Kun và nghĩa gì?
 <details>

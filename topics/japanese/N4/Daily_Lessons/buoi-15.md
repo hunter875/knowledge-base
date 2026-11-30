@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **4 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (4 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 4 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,20 +40,66 @@
 | 14 | **坂** | `さか` | slope, hill |
 | 15 | **～(て) しまう** | `～(て) しまう` | to end up ~ |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **正** | 5 | `せい, しょう` | `ただ.しい, ただ.す, まさ, まさ.に` | Correct, Justice, Righteous, 10**40 |
-| **安** | 6 | `あん` | `やす.い, やす.まる, やす, やす.らか` | Relax, Cheap, Low, Quiet |
 | **院** | 10 | `いん` | `-` | Inst., Institution, Temple, Mansion |
 | **心** | 4 | `しん` | `こころ, -ごころ` | Heart, Mind, Spirit, Heart Radical (no. 61) |
+| **界** | 9 | `かい` | `-` | World, Boundary |
+| **教** | 11 | `きょう` | `おし.える, おそ.わる` | Teach, Faith, Doctrine |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 8. ～(よ)うと思っている (Đang dự định làm gì)
+- **Công thức:** `V-ý chí (～おう / ～よう)` + `と思っている`
+- **Chức năng:** Diễn tả dự định cá nhân đã có từ trước và hiện vẫn đang ấp ủ thực hiện.
+- **Ví dụ:**
+  1. 来年の夏休みに、友達と北海道へ旅行しようと思っています。
+     *(Kỳ nghỉ hè năm sau tôi đang dự định đi du lịch Hokkaido cùng bạn.)*
+  2. もっと日本語が上手になりたいので、毎日日記を書こうと思っています。
+     *(Vì muốn giỏi tiếng Nhật hơn nên tôi dự định sẽ viết nhật ký mỗi ngày.)*
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `力`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ちから** — Nghĩa: **strength, power**
+</details>
+
+2. **Ôn lại:** `受ける`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **うける** — Nghĩa: **to take (an examination, interview, etc.); to receive**
+</details>
+
+3. **Ôn lại:** `気分`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きぶん** — Nghĩa: **feeling, mood**
+</details>
+
+4. **Ôn lại:** `間違える`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **まちがえる** — Nghĩa: **to make a mistake**
+</details>
+
+5. **Ôn lại:** `そんな`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **そんな** — Nghĩa: **such, like that, that sort of**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `再来月`
 <details>
@@ -115,30 +161,30 @@ Cách đọc: **ねぼう** — Nghĩa: **sleeping in late**
 Tiếng Nhật: **パパ** (`パパ`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **正** (5 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `せい, しょう` · Kun: `ただ.しい, ただ.す, まさ, まさ.に` · Nghĩa: **Correct, Justice, Righteous, 10**40**
-</details>
-
-2. Chữ **安** (6 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `あん` · Kun: `やす.い, やす.まる, やす, やす.らか` · Nghĩa: **Relax, Cheap, Low, Quiet**
-</details>
-
-3. Chữ **院** (10 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **院** (10 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
 On: `いん` · Kun: `-` · Nghĩa: **Inst., Institution, Temple, Mansion**
 </details>
 
-4. Chữ **心** (4 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **心** (4 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
 On: `しん` · Kun: `こころ, -ごころ` · Nghĩa: **Heart, Mind, Spirit, Heart Radical (no. 61)**
+</details>
+
+3. Chữ **界** (9 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `かい` · Kun: `-` · Nghĩa: **World, Boundary**
+</details>
+
+4. Chữ **教** (11 nét) có âm On/Kun và nghĩa gì?
+<details>
+<summary>Xem đáp án Kanji</summary>
+On: `きょう` · Kun: `おし.える, おそ.わる` · Nghĩa: **Teach, Faith, Doctrine**
 </details>
 
 ---

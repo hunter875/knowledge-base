@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **3 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (3 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 3 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,7 +40,7 @@
 | 14 | **直る** | `なおる` | to be fixed |
 | 15 | **集める** | `あつめる` | to collect, to gather (v.t.), to assemble |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -48,11 +48,57 @@
 | **走** | 7 | `そう` | `はし.る` | Run |
 | **秋** | 9 | `しゅう` | `あき, とき` | Autumn |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 22. ～ので (Vì... nên... - Lịch sự, khách quan)
+- **Công thức:** `V/Aい [Thể thông thường]` + `ので` | `Aな/N` + `なので`
+- **Chức năng:** Nêu nguyên nhân khách quan, sắc thái nhẹ nhàng và lịch sự hơn `から`, rất hay dùng khi xin phép, giải thích ở công sở.
+- **Ví dụ:**
+  1. 電車が遅れたので、会議に間に合いませんでした。
+     *(Vì tàu bị trễ nên tôi đã không kịp cuộc họp.)*
+  2. ここは静かなので、勉強するのにちょうどいいです。
+     *(Chỗ này yên tĩnh nên rất thích hợp để học bài.)*
+---
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `寺`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **てら** — Nghĩa: **Buddhist temple**
+</details>
+
+2. **Ôn lại:** `慣れる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **なれる** — Nghĩa: **to grow accustomed to**
+</details>
+
+3. **Ôn lại:** `普通`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ふつう** — Nghĩa: **common; usual**
+</details>
+
+4. **Ôn lại:** `手伝う`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **てつだう** — Nghĩa: **to help**
+</details>
+
+5. **Ôn lại:** `なるほど`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **なるほど** — Nghĩa: **I see; I now understand**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `久しぶり`
 <details>
@@ -114,7 +160,7 @@ Cách đọc: **よう** — Nghĩa: **way, manner, kind**
 Tiếng Nhật: **～おき** (`～おき`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **色** (6 nét) có âm On/Kun và nghĩa gì?
 <details>

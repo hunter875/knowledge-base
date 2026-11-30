@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
-- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **1 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **0 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (14 từ) & Kanji (1 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (14 từ · 0 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -39,17 +39,54 @@
 | 13 | **零** | `れい` | zero, nought |
 | 14 | **冷蔵庫** | `れいぞうこ` | refrigerator |
 
-### Danh sách Kanji
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
 
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **父** | 4 | `ふ` | `ちち` | Father |
+### 25. V(た形) ら、〜 / V(て形) も、〜 (Bài 25)
+- **Chức năng:** **V たら** (Nếu / Sau khi...); **V ても** (Dù... nhưng vẫn...).
+- **Ví dụ:**
+  1. お金（かね）があったら、車（くるま）を買いたいです。 → Nếu có tiền, tôi muốn mua ô tô.
+  2. 雨（あめ）が降（ふ）っても、出（で）かけます。 → Dù trời có mưa, tôi vẫn ra ngoài.
+- **Lỗi thường gặp:** Chia thể điều kiện sai ở tính từ đuôi い (安い → **安かったら** / **安くても**).
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `夕飯`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ゆうはん** — Nghĩa: **dinner, supper, evening meal**
+</details>
+
+2. **Ôn lại:** `郵便局`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ゆうびんきょく** — Nghĩa: **post office**
+</details>
+
+3. **Ôn lại:** `昨夜`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ゆうべ** — Nghĩa: **last night**
+</details>
+
+4. **Ôn lại:** `有名`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ゆうめい** — Nghĩa: **famous**
+</details>
+
+5. **Ôn lại:** `雪`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ゆき** — Nghĩa: **snow**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `夜`
 <details>
@@ -109,14 +146,6 @@ Cách đọc: **りゅうがくせい** — Nghĩa: **international student**
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **両親** (`りょうしん`)
-</details>
-
-### Flashcard Kanji hôm nay
-
-1. Chữ **父** (4 nét) có âm On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-On: `ふ` · Kun: `ちち` · Nghĩa: **Father**
 </details>
 
 ---

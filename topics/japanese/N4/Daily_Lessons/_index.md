@@ -16,7 +16,7 @@
 | [**Ngày 82**](./buoi-10.md) | Minna Bài 29 (**Ngày B**) — Kể lại một lần lỡ làm hỏng/quên đồ + Shadowing 20p. | 16 | 4 |
 | [**Ngày 83**](./buoi-11.md) | Minna Bài 30 (**Ngày A**) — Trạng thái có chủ ý `～てあります`, làm trước `～ておきます`. | 15 | 4 |
 | [**Ngày 84 (Tổng ôn Tuần 14)**](./buoi-12.md) | Minna Bài 30 (**Ngày B**) + Kiểm tra Bài 28–30 + Roleplay chuẩn bị cuộc họp (`仕事`). | 0 | 0 |
-| [**Ngày 85**](./buoi-13.md) | Minna Bài 31 (**Ngày A**) — **Thể Ý chí (`意向形`)**, `～つもりです`, `～予定です`. | 15 | 4 |
+| [**Ngày 85**](./buoi-13.md) | Minna Bài 31 (**Ngày A**) — **Thể Ý chí (`意向形`)**, `～つもりです`, `～予定です`. | 15 | 5 |
 | [**Ngày 86**](./buoi-14.md) | Minna Bài 31 (**Ngày B**) — Trình bày kế hoạch tuần tới (2 phút) + *Irodori E1* Bài 4–5. | 15 | 4 |
 | [**Ngày 87**](./buoi-15.md) | Minna Bài 32 (**Ngày A**) — Khuyên bảo `～たほうがいい`, phỏng đoán `でしょう・かもしれません`. | 15 | 4 |
 | [**Ngày 88**](./buoi-16.md) | Minna Bài 32 (**Ngày B**) — Roleplay xin và đưa lời khuyên sức khỏe/học tập. | 15 | 4 |
@@ -42,15 +42,15 @@
 | [**Ngày 108 (Tổng ôn Tuần 18)**](./buoi-36.md) | Minna Bài 42 (**Ngày B**) + Kiểm tra phân biệt `ために` vs `ように` & Bài 40–42. | 0 | 0 |
 | [**Ngày 109**](./buoi-37.md) | Minna Bài 43 (**Ngày A**) — Trông có vẻ `～そうです`, đi rồi quay lại `～てきます`. | 15 | 4 |
 | [**Ngày 110**](./buoi-38.md) | Minna Bài 43 (**Ngày B**) — Miêu tả cảm nhận bề ngoài + *Irodori E2* Bài 3–4. | 15 | 4 |
-| [**Ngày 111**](./buoi-39.md) | Minna Bài 44 (**Ngày A**) — Quá mức `～すぎます`, dễ/khó `～やすい・にくい`, `～にします`. | 15 | 4 |
-| [**Ngày 112**](./buoi-40.md) | Minna Bài 44 (**Ngày B**) — So sánh 2 sản phẩm / phương án bằng `やすい・にくい`. | 15 | 4 |
+| [**Ngày 111**](./buoi-39.md) | Minna Bài 44 (**Ngày A**) — Quá mức `～すぎます`, dễ/khó `～やすい・にくい`, `～にします`. | 15 | 3 |
+| [**Ngày 112**](./buoi-40.md) | Minna Bài 44 (**Ngày B**) — So sánh 2 sản phẩm / phương án bằng `やすい・にくい`. | 15 | 3 |
 | [**Ngày 113**](./buoi-41.md) | Minna Bài 45 (**Ngày A**) — Trường hợp `～場合は`, tương phản bất ngờ `～のに`. | 15 | 4 |
 | [**Ngày 114 (Tổng ôn Tuần 19)**](./buoi-42.md) | Minna Bài 45 (**Ngày B**) + Kiểm tra Bài 43–45 + Cập nhật `Error Log`. | 0 | 0 |
 | [**Ngày 115**](./buoi-43.md) | Minna Bài 46 (**Ngày A**) — `～ところです` (sắp/đang/vừa), `～ばかり`, `～はずです`. | 15 | 3 |
 | [**Ngày 116**](./buoi-44.md) | Minna Bài 46 (**Ngày B**) — Luyện báo cáo tiến độ công việc + *Irodori E2* Bài 5–6. | 15 | 3 |
 | [**Ngày 117**](./buoi-45.md) | Minna Bài 47 (**Ngày A**) — Nghe nói `～そうです`, hình như `～ようです`. | 15 | 3 |
 | [**Ngày 118**](./buoi-46.md) | Minna Bài 47 (**Ngày B**) — Kể lại tin tức vừa đọc được (*NHK Easy* bài siêu ngắn). | 15 | 3 |
-| [**Ngày 119**](./buoi-47.md) | Minna Bài 48 (**Ngày A**) — **Thể Sai khiến (`使役形`)**, xin phép `～させていただけませんか`. | 15 | 3 |
+| [**Ngày 119**](./buoi-47.md) | Minna Bài 48 (**Ngày A**) — **Thể Sai khiến (`使役形`)**, xin phép `～させていただけませんか`. | 15 | 4 |
 | [**Ngày 120 (Tổng ôn Tuần 20)**](./buoi-48.md) | Minna Bài 48 (**Ngày B**) + Kiểm tra Bài 46–48. | 0 | 0 |
 | [**Ngày 121**](./buoi-49.md) | Minna Bài 49 (**Ngày A**) — Tôn kính ngữ (`尊敬語`: `お～になります`, dạng đặc biệt `いらっしゃる...`). | 15 | 3 |
 | [**Ngày 122**](./buoi-50.md) | Minna Bài 49 (**Ngày B**) — Roleplay nói chuyện với cấp trên/khách hàng + *Irodori E2* Bài 7–8. | 15 | 3 |

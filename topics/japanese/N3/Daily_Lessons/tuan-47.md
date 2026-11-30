@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **76 từ vựng** + **13 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (76 từ) & Kanji (13 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (76 từ · 13 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -101,7 +101,7 @@
 | 75 | **激しい** | `はげしい` | violent, vehement, intense |
 | 76 | **はさみ** | `はさみ` | scissors |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -119,11 +119,86 @@
 | **越** | 12 | `えつ, おつ` | `こ.す, -こ.す, -ご.し, こ.える, -ご.え` | Surpass, Cross Over, Move To, Exceed |
 | **欲** | 11 | `よく` | `ほっ.する, ほ.しい` | Longing, Covetousness, Greed, Passion |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 28. ～に関して（にかんして）(Liên quan đến...)
+- **Cấu trúc:** `N + に関して（は / も / の + N）`
+- **Sắc thái:** Trang trọng và phạm vi rộng hơn について (bao gồm cả các vấn đề xung quanh chủ đề đó).
+- **Ví dụ:**
+  1. このサービス**に関して**ご不明な点があれば、いつでもご連絡ください。
+     *(Nếu có điểm nào chưa rõ liên quan đến dịch vụ này, xin hãy liên hệ bất cứ lúc nào.)*
+  2. セキュリティ**に関する**社内規定が新しくなった。
+     *(Quy định nội bộ liên quan đến bảo mật đã được cập nhật mới.)*
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `登山`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **とざん** — Nghĩa: **mountain-climbing**
+</details>
+
+2. **Ôn lại:** `都市`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **とし** — Nghĩa: **town, city, urban**
+</details>
+
+3. **Ôn lại:** `年月`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **としつき** — Nghĩa: **months and years**
+</details>
+
+4. **Ôn lại:** `図書`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **としょ** — Nghĩa: **books**
+</details>
+
+5. **Ôn lại:** `年寄`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **としより** — Nghĩa: **old people, the aged**
+</details>
+
+6. **Ôn lại:** `地下`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ちか** — Nghĩa: **basement, underground**
+</details>
+
+7. **Ôn lại:** `違い`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ちがい** — Nghĩa: **difference, discrepancy**
+</details>
+
+8. **Ôn lại:** `違いない`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ちがいない** — Nghĩa: **(phrase) sure, no mistaking it, for certain**
+</details>
+
+9. **Ôn lại:** `近頃`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ちかごろ** — Nghĩa: **lately, recently, nowadays**
+</details>
+
+10. **Ôn lại:** `地球`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ちきゅう** — Nghĩa: **the earth**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `にっこり`
 <details>
@@ -185,7 +260,7 @@ Cách đọc: **ぬける** — Nghĩa: **to come out, to fall out, to be omitte
 Tiếng Nhật: **布** (`ぬの`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **更** (7 nét) có âm On/Kun và nghĩa gì?
 <details>

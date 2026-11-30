@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **3 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (15 từ) & Kanji (3 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 3 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -40,7 +40,7 @@
 | 14 | **失敗** | `しっぱい` | failure, mistake |
 | 15 | **工業** | `こうぎょう` | (manufacturing) industry |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
@@ -48,11 +48,87 @@
 | **借** | 10 | `しゃく` | `か.りる` | Borrow, Rent |
 | **曜** | 18 | `よう` | `-` | Weekday |
 
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 24. ～そうだ (Trông có vẻ - Phỏng đoán trực quan)
+- **Công thức:** `V-ます (bỏ ます)` / `Aい (bỏ い)` / `Aな (bỏ な)` + `そうだ` *(Ngoại lệ: `いい` → `よさそうだ`, `ない` → `なさそうだ`)*
+- **Chức năng:** Dự đoán điều sắp xảy ra hoặc nhận xét tính chất dựa trên những gì mắt thấy tai nghe ngay trước mắt.
+- **Ví dụ:**
+  1. 空が暗くなってきましたね。今にも雨が降りそうです。
+     *(Trời tối sầm lại rồi nhỉ. Trông như sắp mưa đến nơi rồi.)*
+  2. このケーキ、とても美味しそうですね。
+     *(Cái bánh kem này trông có vẻ ngon quá nhỉ.)*
+---
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `点く`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **つく** — Nghĩa: **to be started, to be switched on**
+</details>
+
+2. **Ôn lại:** `この間`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **このあいだ** — Nghĩa: **the other day, recently**
+</details>
+
+3. **Ôn lại:** `格好`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **かっこう** — Nghĩa: **appearance, manner, shape, form, posture**
+</details>
+
+4. **Ôn lại:** `かまう`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **** — Nghĩa: **to mind, to care about, to be concerned about**
+</details>
+
+5. **Ôn lại:** `続ける`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **つづける** — Nghĩa: **to continue, to keep up**
+</details>
+
+6. **Ôn lại:** `久しぶり`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ひさしぶり** — Nghĩa: **it has been a long time; for the first time in a long time**
+</details>
+
+7. **Ôn lại:** `カーテン`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **カーテン** — Nghĩa: **curtain**
+</details>
+
+8. **Ôn lại:** `汽車`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **きしゃ** — Nghĩa: **train (steam)**
+</details>
+
+9. **Ôn lại:** `遅れる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **おくれる** — Nghĩa: **to (be) become late**
+</details>
+
+10. **Ôn lại:** `見つかる`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **みつかる** — Nghĩa: **to be found (v.i.), to be discovered**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `おっしゃる`
 <details>
@@ -114,7 +190,7 @@ Cách đọc: **じゆう** — Nghĩa: **freedom**
 Tiếng Nhật: **仕方** (`しかた`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
 1. Chữ **夕** (3 nét) có âm On/Kun và nghĩa gì?
 <details>

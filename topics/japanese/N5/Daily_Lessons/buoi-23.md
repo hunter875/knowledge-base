@@ -8,9 +8,9 @@
 
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn (không lật đáp án trước khi tự nhớ).
+- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
 - [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **2 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm của buổi & làm nhanh bài tập lắp câu ([25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 - [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
@@ -18,9 +18,9 @@
 
 ---
 
-## 2. Từ vựng (14 từ) & Kanji (2 chữ) Của Buổi Này
+## 2. Kiến thức Trọng tâm Của Buổi (14 từ · 2 Kanji)
 
-### Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
 | :---: | :--- | :--- | :--- |
@@ -39,18 +39,94 @@
 | 13 | **辞書** | `じしょ` | dictionary |
 | 14 | **静か** | `しずか` | quiet, calm |
 
-### Danh sách Kanji
+### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
 
 | Kanji | Nét | Âm On | Âm Kun | Nghĩa |
 | :---: | :---: | :--- | :--- | :--- |
-| **気** | 6 | `き, け` | `いき` | Spirit, Mind, Air, Atmosphere |
-| **小** | 3 | `しょう` | `ちい.さい, こ-, お-, さ-` | Little, Small |
+| **上** | 3 | `じょう, しょう, しゃん` | `うえ, -うえ, うわ-, かみ, あ.げる, -あ.げる, あ.がる, -あ.がる, あ.がり, -あ.がり, のぼ.る, のぼ.り, のぼ.せる, のぼ.す, たてまつ.る` | Above, Up |
+| **高** | 10 | `こう` | `たか.い, たか, -だか, たか.まる, たか.める` | Tall, High, Expensive |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+
+### 10. Tính từ đuôi い & Tính từ đuôi な (Bài 8)
+- **Chức năng:** Miêu tả trạng thái, tính chất (hiện tại, phủ định, quá khứ).
+  - **い-adj:** 高い → 高くない → 高かった → 高くなかった
+  - **な-adj:** 静かです → 静かじゃありません → 静かでした → 静かじゃありませんでした
+- **Ví dụ:**
+  1. きのうの映画（えいが）はあまり面白（おもしろ）くなかったです。 → Bộ phim hôm qua không hay lắm.
+  2. 奈良（なら）は静（しず）かな町（まち）です。 → Nara là một thị trấn yên tĩnh.
+- **Lỗi thường gặp:** Quên **きれい (đẹp)** và **有名 (nổi tiếng)** là tính từ đuôi **な** chứ không phải đuôi い (sai: ~~きれくない~~ → đúng: **きれいじゃない**).
+---
 
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
 
 > **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+
+### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+
+1. **Ôn lại:** `今週`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **こんしゅう** — Nghĩa: **this week**
+</details>
+
+2. **Ôn lại:** `こんな`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **こんな** — Nghĩa: **such, like this**
+</details>
+
+3. **Ôn lại:** `今晩`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **こんばん** — Nghĩa: **tonight, this evening**
+</details>
+
+4. **Ôn lại:** `さあ`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **さあ** — Nghĩa: **come now, well**
+</details>
+
+5. **Ôn lại:** `～歳`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **～さい** — Nghĩa: **~ years old**
+</details>
+
+6. **Ôn lại:** `元気`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **げんき** — Nghĩa: **health(y), energetic**
+</details>
+
+7. **Ôn lại:** `～個`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **～こ** — Nghĩa: **counter for small items (e.g., fruits, cups)**
+</details>
+
+8. **Ôn lại:** `五`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **ご** — Nghĩa: **five**
+</details>
+
+9. **Ôn lại:** `～語`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **～ご** — Nghĩa: **word, language**
+</details>
+
+10. **Ôn lại:** `公園`
+<details>
+<summary>Xem cách đọc & nghĩa</summary>
+Cách đọc: **こうえん** — Nghĩa: **a park**
+</details>
+
+### Flashcard Từ mới buổi này
 
 1. **Nhật → Nghĩa:** `寒い`
 <details>
@@ -112,18 +188,18 @@ Cách đọc: **しかし** — Nghĩa: **however; but**
 Tiếng Nhật: **時間** (`じかん`)
 </details>
 
-### Flashcard Kanji hôm nay
+### Flashcard Kanji buổi này
 
-1. Chữ **気** (6 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **上** (3 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `き, け` · Kun: `いき` · Nghĩa: **Spirit, Mind, Air, Atmosphere**
+On: `じょう, しょう, しゃん` · Kun: `うえ, -うえ, うわ-, かみ, あ.げる, -あ.げる, あ.がる, -あ.がる, あ.がり, -あ.がり, のぼ.る, のぼ.り, のぼ.せる, のぼ.す, たてまつ.る` · Nghĩa: **Above, Up**
 </details>
 
-2. Chữ **小** (3 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **高** (10 nét) có âm On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `しょう` · Kun: `ちい.さい, こ-, お-, さ-` · Nghĩa: **Little, Small**
+On: `こう` · Kun: `たか.い, たか, -だか, たか.まる, たか.める` · Nghĩa: **Tall, High, Expensive**
 </details>
 
 ---
