@@ -1,6 +1,6 @@
 # Lịch Học & Theo Dõi Từng Ngày — JLPT N5 (Ngày 1 → Ngày 72)
 
-> [← Về Bảng Điều khiển (START-HERE)](./START-HERE.md) · [Giáo trình Chi tiết N5](../topics/japanese/04-giao-trinh-chi-tiet-n5.md) · [Sổ Lỗi Sai N5](./N5/11_Error_Log/error-log.md)
+> [← Về Bảng Điều khiển (START-HERE)](./START-HERE.md) · [Giáo trình Chi tiết N5](./04-giao-trinh-chi-tiet-n5.md) · [Sổ Lỗi Sai N5](./N5/11_Error_Log/error-log.md)
 >
 > **Nhịp 2 ngày / 1 bài Minna:** **Ngày A** *(Nửa đầu từ vựng + Kanji + Ngữ pháp + Bài tập A, B)* ➔ **Ngày B** *(Nửa sau từ vựng + Bài tập B, C, 問題 + Nghe hội thoại + Irodori + Tự nói)*.
 

@@ -1,6 +1,6 @@
 # Lịch Học & Theo Dõi Từng Tuần — JLPT N3 (Tháng 6 → Tháng 12 · Tuần 25 → 52)
 
-> [← Về Bảng Điều khiển (START-HERE)](./START-HERE.md) · [Bộ Sách & Tài liệu N3](../topics/japanese/01-bo-sach-va-tai-lieu-chuan.md) · [Văn nói Rút gọn N3](./N3/03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md) · [Sổ Lỗi Sai N3](./N3/11_Error_Log/error-log.md)
+> [← Về Bảng Điều khiển (START-HERE)](./START-HERE.md) · [Bộ Sách & Tài liệu N3](./01-bo-sach-va-tai-lieu-chuan.md) · [Văn nói Rút gọn N3](./N3/03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md) · [Sổ Lỗi Sai N3](./N3/11_Error_Log/error-log.md)
 >
 > **Nhịp chuẩn 6 ngày/tuần (4 tiếng/ngày):**
 > - **Thứ 2 – Thứ 5:** Anki (20p) · *Tango N3* + Kanji (40p) · Ngữ pháp *Try!/Shinkanzen* (30p) · Đọc *NHK News Web Easy / Dokkai* (40p) · Nghe *Choukai / Japanese with Shun* (50p) · Nói & Retelling (60p).

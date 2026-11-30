@@ -1,6 +1,6 @@
 # Lịch Học & Theo Dõi Từng Ngày — JLPT N4 (Ngày 73 → Ngày 144)
 
-> [← Về Bảng Điều khiển (START-HERE)](./START-HERE.md) · [Giáo trình Chi tiết N4](../topics/japanese/05-giao-trinh-chi-tiet-n4-va-buoc-dem-n3.md) · [Bảng Chia Thể](./N4/03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [So sánh Ngữ pháp](./N4/03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) · [Sổ Lỗi Sai N4](./N4/11_Error_Log/error-log.md)
+> [← Về Bảng Điều khiển (START-HERE)](./START-HERE.md) · [Giáo trình Chi tiết N4](./05-giao-trinh-chi-tiet-n4-va-buoc-dem-n3.md) · [Bảng Chia Thể](./N4/03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [So sánh Ngữ pháp](./N4/03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) · [Sổ Lỗi Sai N4](./N4/11_Error_Log/error-log.md)
 >
 > **Chỉ tiêu ngày (4 tiếng):** 15–20 từ + Collocations · 4–5 Kanji · 2 mẫu ngữ pháp · 20–30 câu tự tạo · 1–2 đoạn đọc · 2–3 đoạn nghe + Shadowing 20p · 2 Roleplay + 1 độc thoại.
 

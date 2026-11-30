@@ -8,7 +8,7 @@ summary: "Mục lục tổng hợp bộ giáo trình tự học tiếng Nhật t
 
 # Mục lục: Giáo trình Tự học Tiếng Nhật (`topics/japanese/`)
 
-> **Mở học hằng ngày (1 chạm):** [**Bảng Điều khiển & Tick Tiến độ Từng Ngày (`START-HERE`)**](../../Japanese/START-HERE.md) · [Lịch N5 (Ngày 1–72)](../../Japanese/N5-LICH-HOC-HANG-NGAY.md) · [Lịch N4 (Ngày 73–144)](../../Japanese/N4-LICH-HOC-HANG-NGAY.md) · [Lịch N3 (Tuần 25–52)](../../Japanese/N3-LICH-HOC-HANG-NGAY.md)
+> **Mở học hằng ngày (1 chạm):** [**Bảng Điều khiển & Tick Tiến độ Từng Ngày (`START-HERE`)**](./START-HERE.md) · [Lịch N5 (Ngày 1–72)](./N5-LICH-HOC-HANG-NGAY.md) · [Lịch N4 (Ngày 73–144)](./N4-LICH-HOC-HANG-NGAY.md) · [Lịch N3 (Tuần 25–52)](./N3-LICH-HOC-HANG-NGAY.md)
 
 Hệ thống tài liệu thống nhất từ **số 0 → N5 → N4 → N3** (học 4 tiếng/ngày, mục tiêu 10–12 tháng vừa thi đỗ JLPT vừa giao tiếp tự nhiên, tạo nền tảng lên N2 / BrSE).
 

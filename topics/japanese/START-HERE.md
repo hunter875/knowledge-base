@@ -33,8 +33,8 @@
 
 ## 3. Lối tắt 1 Chạm (Mở nhanh khi đang học)
 
-- **Giáo trình & Phương pháp:** [01 Bộ Sách & Link](../topics/japanese/01-bo-sach-va-tai-lieu-chuan.md) · [02 Lộ trình 12 Tháng](../topics/japanese/02-lo-trinh-12-thang-tu-0-den-n3.md) · [03 Phương pháp & Prompt AI](../topics/japanese/03-phuong-phap-tu-vung-kanji-anki-va-giao-tiep.md)
-- **Sách PDF mở ngay trên điện thoại:** [Ngữ pháp Tae Kim PDF](../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf) · [Irodori Sơ cấp 1 PDF](../assets/pdfs/japanese/irodori-elementary-1-full.pdf)
+- **Giáo trình & Phương pháp:** [01 Bộ Sách & Link](./01-bo-sach-va-tai-lieu-chuan.md) · [02 Lộ trình 12 Tháng](./02-lo-trinh-12-thang-tu-0-den-n3.md) · [03 Phương pháp & Prompt AI](./03-phuong-phap-tu-vung-kanji-anki-va-giao-tiep.md)
+- **Sách PDF mở ngay trên điện thoại:** [Ngữ pháp Tae Kim PDF](../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf) · [Irodori Sơ cấp 1 PDF](../../assets/pdfs/japanese/irodori-elementary-1-full.pdf)
 - **Bảng tra nhanh (Cheat Sheets):**
   - N5: [10 Trợ từ cốt lõi](./N5/03_Grammar/Grammar_List/tro-tu-n5.md) · [Sổ Lỗi Sai N5](./N5/11_Error_Log/error-log.md)
   - N4: [Bảng Chia 10 Thể Động từ](./N4/03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [Phân biệt Ngữ pháp N4](./N4/03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) · [Collocations N4](./N4/01_Vocabulary/Collocations/collocations-n4.md) · [Sổ Lỗi Sai N4](./N4/11_Error_Log/error-log.md)

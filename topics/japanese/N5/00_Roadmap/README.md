@@ -1,9 +1,9 @@
 # Roadmap JLPT N5 (Tháng 1 – Tháng 2 · 4 Tiếng/Ngày)
 
 Xem bản giáo trình & kế hoạch chi tiết tại:
-- [Lộ trình 12 Tháng (Tháng 1 → 2)](../../../topics/japanese/02-lo-trinh-12-thang-tu-0-den-n3.md)
-- [Giáo trình Chi tiết N5 (4 Tiếng/Ngày)](../../../topics/japanese/04-giao-trinh-chi-tiet-n5.md)
-- [Sách PDF Ngữ pháp Tae Kim](../../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf)
+- [Lộ trình 12 Tháng (Tháng 1 → 2)](../../02-lo-trinh-12-thang-tu-0-den-n3.md)
+- [Giáo trình Chi tiết N5 (4 Tiếng/Ngày)](../../04-giao-trinh-chi-tiet-n5.md)
+- [Sách PDF Ngữ pháp Tae Kim](../../../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf)
 - Sách *Irodori Starter (151 MB)* & *Anki Kaishi 1.5k (104 MB)* đã tải sẵn tại `D:\knowledge-base\local_oversized\`.
 
 ## Checklist 12 tuần N5 (25 bài Minna I)
