@@ -17,6 +17,13 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 - [Giai đoạn 7 – Tự động hóa Phản xạ và Sự Trôi chảy](./topics/english-speaking/giai-doan-07-tu-dong-hoa-troi-chay.md) — Rút ngắn độ trễ tư duy, kỹ thuật 4-3-2 và tự động hóa phản xạ nói.
 - [Giai đoạn 8 – Sắc thái Ngôn ngữ và Diễn đạt Nâng cao](./topics/english-speaking/giai-doan-08-sac-thai-dien-dat-nang-cao.md) — Kiểm soát sắc thái, hedging, ngữ vực (register) và diễn đạt tinh tế.
 
+### Tiếng Nhật (`topics/japanese/`) — 5 bài · [Mở mục lục nhánh `_index.md`](./topics/japanese/_index.md)
+- [01 – Bộ Sách, Tài liệu & Kho Nguồn Miễn phí Chuẩn (N5 → N3)](./topics/japanese/01-bo-sach-va-tai-lieu-chuan.md) — Danh mục sách Minna, Irodori, Tango, Tadoku, Shinkanzen, link tải chính chủ & phương án học offline 100%.
+- [02 – Lộ trình 12 Tháng Tự học Tiếng Nhật từ Số 0 đến N3 (4 Tiếng/Ngày)](./topics/japanese/02-lo-trinh-12-thang-tu-0-den-n3.md) — Kế hoạch chi tiết từng tháng (Tháng 1 → 12), mốc KPI, kỹ năng cần ôn & chuẩn điểm đỗ JLPT.
+- [03 – Phương pháp Từ vựng, Kanji, Anki FSRS & Giao tiếp](./topics/japanese/03-phuong-phap-tu-vung-kanji-anki-va-giao-tiep.md) — Hệ thống 5 tầng năng lực (L1→L5), quy trình Đọc–Nghe–Shadowing–Retelling, Anki FSRS & Prompt luyện nói AI.
+- [04 – Giáo trình Chi tiết N5 (4 Tiếng/Ngày)](./topics/japanese/04-giao-trinh-chi-tiet-n5.md) — 26 nhóm ngữ pháp N5, quy trình 240 phút/ngày, chu kỳ 2 ngày/bài Minna I, bài học mẫu & tiêu chuẩn đầu ra.
+- [05 – Giáo trình Chi tiết N4 & Bước đệm lên N3](./topics/japanese/05-giao-trinh-chi-tiet-n4-va-buoc-dem-n3.md) — 28 nhóm ngữ pháp N4, Collocations, lịch 12 tuần, bài học mẫu 9 bước chủ đề Công việc (`仕事`) & lộ trình IT/BrSE.
+
 ---
 
 ## 2. Dự án Cụ thể (`projects/`)
