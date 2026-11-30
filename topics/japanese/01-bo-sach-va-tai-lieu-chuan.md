@@ -12,6 +12,25 @@ summary: "Tổng hợp đầy đủ bộ sách giáo trình, sách bổ trợ, l
 
 ---
 
+## 0. Bộ Sách PDF & Thẻ Anki ĐÃ TẢI SẴN Trong Kho (Mở dùng ngay!)
+
+### Đã đẩy trực tiếp lên GitHub (`assets/pdfs/japanese/` — mở đọc được trên cả điện thoại)
+| Tài liệu | Cấp độ | Dung lượng | Mở file trực tiếp |
+| :--- | :---: | :---: | :--- |
+| **Tae Kim's Guide to Learning Japanese** (Full Ngữ pháp) | N5 → N3 | 1.91 MB | [Mở PDF](../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf) |
+| **Irodori Elementary 1 (Sơ cấp 1)** — Japan Foundation | N4 | 71.17 MB | [Mở PDF](../../assets/pdfs/japanese/irodori-elementary-1-full.pdf) |
+
+### Đã tải sẵn trên máy tính (`D:\knowledge-base\local_oversized\` — > 100 MB nên không đẩy Git)
+| Tài liệu | Cấp độ | Dung lượng | Vị trí trên máy |
+| :--- | :---: | :---: | :--- |
+| **Irodori Starter (Nhập môn)** — Japan Foundation | N5 | 151.37 MB | `D:\knowledge-base\local_oversized\irodori-starter-full.pdf` |
+| **Irodori Elementary 2 (Sơ cấp 2)** — Japan Foundation | N4 | 106.31 MB | `D:\knowledge-base\local_oversized\irodori-elementary-2-full.pdf` |
+| **Anki Deck Kaishi 1.5k (v2.4.3)** — 1.500 từ + Audio bản xứ | N5 → N4 | 103.66 MB | `D:\knowledge-base\local_oversized\Kaishi.1.5k.v2.4.3.apkg` |
+
+*(Các sách thương mại có bản quyền như Minna no Nihongo, Tango, Shinkanzen Master: khi có file PDF/EPUB chỉ cần thả vào `inbox/` là hệ thống tự phân loại gắn vào đây).*
+
+---
+
 ## 1. Bộ Sách Cốt lõi Theo Từng Cấp độ
 
 ### A. Giai đoạn N5 (Tháng 1–2)

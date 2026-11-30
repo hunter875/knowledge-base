@@ -42,4 +42,7 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 
 | Tên tài liệu | Nhóm / Dự án | Bài tóm tắt & Ngữ cảnh | File PDF gốc |
 | :--- | :--- | :--- | :--- |
-| *(Trống)* | - | - | - |
+| **Tae Kim's Guide to Learning Japanese** (1.91 MB) | Tiếng Nhật (N5 → N3) | [Bộ Sách & Tài liệu Tiếng Nhật](./topics/japanese/01-bo-sach-va-tai-lieu-chuan.md) | [tae-kim-japanese-grammar-guide.pdf](./assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf) |
+| **Irodori Elementary 1 — Japan Foundation** (71.17 MB) | Tiếng Nhật (N4) | [Giáo trình N4 & Bước đệm N3](./topics/japanese/05-giao-trinh-chi-tiet-n4-va-buoc-dem-n3.md) | [irodori-elementary-1-full.pdf](./assets/pdfs/japanese/irodori-elementary-1-full.pdf) |
+
+*(Ngoài ra còn 3 bộ sách/thẻ > 100MB đã tải sẵn trên máy tại `D:\knowledge-base\local_oversized\`: `irodori-starter-full.pdf` 151 MB, `irodori-elementary-2-full.pdf` 106 MB, và `Kaishi.1.5k.v2.4.3.apkg` 104 MB).*
