@@ -25,14 +25,14 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **万** | `まん` | VẠN | mười nghìn |
-| 2 | **万年筆** | `まんねんひつ` | VẠN NÊN BÚT | bút máy |
+| 2 | **万年筆** | `まんねんひつ` | VẠN NIÊN BÚT | bút máy |
 | 3 | **どうして** | `どうして` | - | tại sao, vì lý do gì |
 | 4 | **テープ** | `テープ` | - | băng |
 | 5 | **切手** | `きって` | THIẾT THỦ | tem bưu chính (bưu chính) |
 | 6 | **声** | `こえ` | THANH | giọng nói |
-| 7 | **嫌** | `いや` | HIỀM | khó chịu, đáng ghét, khó chịu |
+| 7 | **嫌** | `いや` | HIỀM | khó chịu, đáng ghét |
 | 8 | **二人** | `ふたり` | NHÌ NHÂN | hai người |
-| 9 | **昼御飯** | `ひるごはん` | TRÚ NGỰ PHẠN | bữa trưa, bữa trưa |
+| 9 | **昼御飯** | `ひるごはん` | TRÚ NGỰ PHẠN | bữa trưa |
 | 10 | **日曜日** | `にちようび` | NHẬT DIỆU NHẬT | Chủ Nhật |
 | 11 | **すぐに** | `すぐに` | - | ngay lập tức, sớm |
 | 12 | **そっち** | `そっち` | - | đằng kia |
@@ -70,7 +70,7 @@ Cách đọc: **いま** · Hán–Việt: **KIM** — Nghĩa: **bây giờ**
 2. **Ôn lại:** `今朝`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けさ** · Hán–Việt: **KIM TRIỀU** — Nghĩa: **sáng nay**
+Cách đọc: **けさ** · Hán–Việt: **KIM TRIÊU** — Nghĩa: **sáng nay**
 </details>
 
 3. **Ôn lại:** `今月`
@@ -88,7 +88,7 @@ Cách đọc: **こんしゅう** · Hán–Việt: **KIM CHU** — Nghĩa: **tu
 5. **Ôn lại:** `読む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よむ** · Hán–Việt: **ĐỘC** — Nghĩa: **để đọc**
+Cách đọc: **よむ** · Hán–Việt: **ĐỘC** — Nghĩa: **đọc**
 </details>
 
 6. **Ôn lại:** `晴れる`
@@ -106,7 +106,7 @@ Cách đọc: **いつも** — Nghĩa: **luôn luôn, thường xuyên, mọi l
 8. **Ôn lại:** `地下鉄`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちかてつ** · Hán–Việt: **ĐỊA HẠ THIẾT** — Nghĩa: **tàu điện ngầm, tàu điện ngầm**
+Cách đọc: **ちかてつ** · Hán–Việt: **ĐỊA HẠ THIẾT** — Nghĩa: **tàu điện ngầm**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -120,7 +120,7 @@ Cách đọc: **まん** · Hán–Việt: **VẠN** — Nghĩa: **mười nghì
 2. **Việt → Nhật:** *bút máy*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **万年筆** (`まんねんひつ`) · Hán–Việt: **VẠN NÊN BÚT**
+Tiếng Nhật: **万年筆** (`まんねんひつ`) · Hán–Việt: **VẠN NIÊN BÚT**
 </details>
 
 3. **Nhật → Việt:** `どうして`
@@ -150,7 +150,7 @@ Tiếng Nhật: **声** (`こえ`) · Hán–Việt: **THANH**
 7. **Nhật → Việt:** `嫌`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いや** · Hán–Việt: **HIỀM** — Nghĩa: **khó chịu, đáng ghét, khó chịu**
+Cách đọc: **いや** · Hán–Việt: **HIỀM** — Nghĩa: **khó chịu, đáng ghét**
 </details>
 
 8. **Việt → Nhật:** *hai người*
@@ -162,7 +162,7 @@ Tiếng Nhật: **二人** (`ふたり`) · Hán–Việt: **NHÌ NHÂN**
 9. **Nhật → Việt:** `昼御飯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひるごはん** · Hán–Việt: **TRÚ NGỰ PHẠN** — Nghĩa: **bữa trưa, bữa trưa**
+Cách đọc: **ひるごはん** · Hán–Việt: **TRÚ NGỰ PHẠN** — Nghĩa: **bữa trưa**
 </details>
 
 10. **Việt → Nhật:** *Chủ Nhật*

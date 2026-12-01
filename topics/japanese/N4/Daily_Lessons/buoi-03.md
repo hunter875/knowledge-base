@@ -24,20 +24,20 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **足りる** | `たりる` | TÚC | là đủ; là đủ |
+| 1 | **足りる** | `たりる` | TÚC | là đủ |
 | 2 | **～員** | `～いん` | VIÊN | thành viên của ~ |
 | 3 | **公務員** | `こうむいん` | CÔNG VỤ VIÊN | nhân viên chính phủ, công chức |
-| 4 | **店員** | `てんいん` | ĐIẾM VIÊN | thư ký; nhân viên cửa hàng |
-| 5 | **足す** | `たす` | TÚC | để cộng (số) |
-| 6 | **残念** | `ざんねん` | TÀN NIỆM | hối hận; đáng tiếc |
+| 4 | **店員** | `てんいん` | ĐIẾM VIÊN | thư ký, nhân viên cửa hàng |
+| 5 | **足す** | `たす` | TÚC | cộng (số) |
+| 6 | **残念** | `ざんねん` | TÀN NIỆM | hối hận, đáng tiếc |
 | 7 | **けがする** | `けがする` | - | chấn thương (làm vật thể sinh động), tổn thương |
 | 8 | **島** | `しま` | ĐẢO | đảo |
 | 9 | **入学** | `にゅうがくする` | NHẬP HỌC | nhập học vào trường học hoặc đại học |
 | 10 | **込む** | `こむ` | QUỐC TỰ (NHẬP) | đông đúc |
 | 11 | **サンドイッチ** | `サンドイッチ` | - | bánh mì kẹp |
-| 12 | **怖い** | `こわい` | BỐ | đáng sợ, đáng sợ |
+| 12 | **怖い** | `こわい` | BỐ | đáng sợ |
 | 13 | **祖父** | `そふ` | TỔ PHỤ | ông nội |
-| 14 | **危険** | `きけん` | NGUY HIỂM | nguy hiểm, rủi ro, nguy hiểm |
+| 14 | **危険** | `きけん` | NGUY HIỂM | nguy hiểm, rủi ro |
 | 15 | **暮れる** | `くれる` | MỘ | tối tăm, đi đến hồi kết |
 | 16 | **看護婦** | `かんごふ` | KHAN HỘ PHỤ | (nữ) y tá |
 | 17 | **謝る** | `あやまる` | TẠ | xin lỗi |
@@ -46,9 +46,9 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **飲** | **ẨM** | 12 | `いん, おん` | `の.む, -の.み` | Uống, hút thuốc, uống |
+| **飲** | **ẨM** | 12 | `いん, おん` | `の.む, -の.み` | Uống, hút thuốc |
 | **青** | **THANH** | 8 | `せい, しょう` | `あお, あお-, あお.い` | Xanh lam, Xanh lục |
-| **足** | **TÚC** | 7 | `そく` | `あし, た.りる, た.る, た.す` | Chân, Chân, Đủ, Đếm Cho Đôi Giày |
+| **足** | **TÚC** | 7 | `そく` | `あし, た.りる, た.る, た.す` | Chân, Đủ, Đếm Cho Đôi Giày |
 | **員** | **VIÊN** | 10 | `いん` | `-` | Nhân viên, Thành viên, Số lượng, Người phụ trách |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
@@ -99,7 +99,7 @@ Cách đọc: **はいしゃ** · Hán–Việt: **XỈ Y GIẢ** — Nghĩa: **
 1. **Nhật → Việt:** `足りる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たりる** · Hán–Việt: **TÚC** — Nghĩa: **là đủ; là đủ**
+Cách đọc: **たりる** · Hán–Việt: **TÚC** — Nghĩa: **là đủ**
 </details>
 
 2. **Việt → Nhật:** *thành viên của ~*
@@ -114,7 +114,7 @@ Tiếng Nhật: **～員** (`～いん`) · Hán–Việt: **VIÊN**
 Cách đọc: **こうむいん** · Hán–Việt: **CÔNG VỤ VIÊN** — Nghĩa: **nhân viên chính phủ, công chức**
 </details>
 
-4. **Việt → Nhật:** *thư ký; nhân viên cửa hàng*
+4. **Việt → Nhật:** *thư ký, nhân viên cửa hàng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **店員** (`てんいん`) · Hán–Việt: **ĐIẾM VIÊN**
@@ -123,10 +123,10 @@ Tiếng Nhật: **店員** (`てんいん`) · Hán–Việt: **ĐIẾM VIÊN**
 5. **Nhật → Việt:** `足す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たす** · Hán–Việt: **TÚC** — Nghĩa: **để cộng (số)**
+Cách đọc: **たす** · Hán–Việt: **TÚC** — Nghĩa: **cộng (số)**
 </details>
 
-6. **Việt → Nhật:** *hối hận; đáng tiếc*
+6. **Việt → Nhật:** *hối hận, đáng tiếc*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **残念** (`ざんねん`) · Hán–Việt: **TÀN NIỆM**
@@ -161,7 +161,7 @@ Tiếng Nhật: **込む** (`こむ`) · Hán–Việt: **QUỐC TỰ (NHẬP)**
 1. Chữ **飲** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ẨM** · On: `いん, おん` · Kun: `の.む, -の.み` · Nghĩa: **Uống, hút thuốc, uống**
+Hán–Việt: **ẨM** · On: `いん, おん` · Kun: `の.む, -の.み` · Nghĩa: **Uống, hút thuốc**
 </details>
 
 2. Chữ **青** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
@@ -173,7 +173,7 @@ Hán–Việt: **THANH** · On: `せい, しょう` · Kun: `あお, あお-, �
 3. Chữ **足** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TÚC** · On: `そく` · Kun: `あし, た.りる, た.る, た.す` · Nghĩa: **Chân, Chân, Đủ, Đếm Cho Đôi Giày**
+Hán–Việt: **TÚC** · On: `そく` · Kun: `あし, た.りる, た.る, た.す` · Nghĩa: **Chân, Đủ, Đếm Cho Đôi Giày**
 </details>
 
 4. Chữ **員** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

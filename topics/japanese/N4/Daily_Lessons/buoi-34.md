@@ -24,22 +24,22 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **建てる** | `たてる` | KIẾN | để xây dựng |
+| 1 | **建てる** | `たてる` | KIẾN | xây dựng |
 | 2 | **建て** | `～だて` | KIẾN | ~ nhà ở nhiều tầng, riêng biệt |
 | 3 | **以下** | `いか` | DĨ HẠ | ít hơn, dưới đây |
 | 4 | **以内** | `いない` | DĨ NỘI | bên trong, ít hơn (không nhiều hơn) |
-| 5 | **以外** | `いがい` | DĨ NGOẠI | ngoại trừ, ngoại trừ, ngoại trừ |
-| 6 | **以上** | `いじょう` | DĨ THƯỢNG | hơn; đây là tất cả |
+| 5 | **以外** | `いがい` | DĨ NGOẠI | ngoại trừ |
+| 6 | **以上** | `いじょう` | DĨ THƯỢNG | hơn, đây là tất cả |
 | 7 | **工業** | `こうぎょう` | CÔNG NGHIỆP | (sản xuất) ngành công nghiệp |
 | 8 | **もちろん** | `もちろん` | - | tất nhiên rồi |
 | 9 | **都合** | `つごう` | ĐÔ HỢP | hoàn cảnh, thuận tiện |
 | 10 | **まず** | `まず` | - | đầu tiên (trong tất cả), bắt đầu với |
 | 11 | **案内** | `あんないする` | AN NỘI | thông tin, hướng dẫn |
-| 12 | **うかがう** | `うかがう` | - | để hỏi |
+| 12 | **うかがう** | `うかがう` | - | hỏi |
 | 13 | **喉** | `のど` | HẦU | cổ họng |
 | 14 | **雲** | `くも` | VÂN | đám mây |
 | 15 | **背中** | `せなか` | BỐI TRUNG | lưng (của cơ thể) |
-| 16 | **全然** | `ぜんぜん` | TOÀN NHIÊN | hoàn toàn không; toàn bộ, hoàn toàn |
+| 16 | **全然** | `ぜんぜん` | TOÀN NHIÊN | hoàn toàn không, toàn bộ, hoàn toàn |
 | 17 | **くれる** | `くれる` | - | cho, làm cho |
 | 18 | **～やすい** | `～やすい` | - | dễ làm ~ |
 
@@ -50,18 +50,20 @@
 | **工** | **CÔNG** | 3 | `こう, く, ぐ` | `-` | Thủ công, Xây dựng, Katakana E Radical (số 48) |
 | **建** | **KIẾN** | 9 | `けん, こん` | `た.てる, た.て, -だ.て, た.つ` | Xây dựng |
 | **仕** | **SĨ** | 5 | `し, じ` | `つか.える` | Tham dự, làm, chính thức, phục vụ |
-| **以** | **DĨ** | 5 | `い` | `もっ.て` | Bởi vì, bởi vì, xét về, so sánh với |
+| **以** | **DĨ** | 5 | `い` | `もっ.て` | Bởi vì, xét về, so sánh với |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 21. Thể sai khiến: V-させる (Bắt / Cho phép ai làm gì)
-- **Công thức:** Nhóm I: `う`→`あ+せる` (`う`→`わせる`) | Nhóm II: `る`→`させる` | `する`→`させる`, `来る`→`こさせる`
-- **Chức năng:** Cấp trên/cha mẹ bắt buộc hoặc cho phép cấp dưới/con cái làm việc gì.
+### 28. Kính ngữ nhập môn (Tôn kính ngữ & Khiêm nhường ngữ)
+- **Công thức:**
+  - **Tôn kính ngữ (nâng hành động người trên):** `お + V-ます + になる` / Dạng đặc biệt: `行く・来る・いる` → `いらっしゃる`, `言う` → `おっしゃる`, `見る` → `ご覧になる`
+  - **Khiêm nhường ngữ (hạ hành động bản thân):** `お + V-ます + する` (`ご + Danh động từ + する`) / Dạng đặc biệt: `行く・来る` → `参る`, `いる` → `おる`, `言う` → `申す`
+- **Chức năng:** Thể hiện sự tôn trọng với cấp trên, khách hàng, thầy cô trong môi trường công sở và xã giao lịch sự.
 - **Ví dụ:**
-  1. 部長は新入社員に会議の資料を作らせました。
-     *(Trưởng phòng bảo nhân viên mới làm tài liệu cuộc họp.)*
-  2. 気分が悪いので、今日は早めに帰らせていただけませんか。
-     *(Vì thấy trong người không khỏe, xin cho phép tôi về sớm hôm nay được không ạ?)*
+  1. 社長はもうお帰りになりましたか。(Tôn kính ngữ)
+     *(Giám đốc đã về rồi phải không ạ?)*
+  2. 重そうですね。私がお持ちしましょうか。(Khiêm nhường ngữ)
+     *(Trông nặng quá ạ. Để tôi xách giúp ngài nhé?)*
 
 ---
 
@@ -74,13 +76,13 @@
 1. **Ôn lại:** `地理`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÍ** — Nghĩa: **địa lý**
+Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÝ** — Nghĩa: **địa lý**
 </details>
 
 2. **Ôn lại:** `無理`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むり** · Hán–Việt: **VÔ LÍ** — Nghĩa: **vô lý, không thể**
+Cách đọc: **むり** · Hán–Việt: **VÔ LÝ** — Nghĩa: **vô lý, không thể**
 </details>
 
 3. **Ôn lại:** `世界`
@@ -92,7 +94,7 @@ Cách đọc: **せかい** · Hán–Việt: **THẾ GIỚI** — Nghĩa: **th�
 4. **Ôn lại:** `楽む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たのしむ** · Hán–Việt: **LẠC** — Nghĩa: **để thưởng thức**
+Cách đọc: **たのしむ** · Hán–Việt: **LẠC** — Nghĩa: **thưởng thức**
 </details>
 
 5. **Ôn lại:** `発音`
@@ -124,7 +126,7 @@ Cách đọc: **このあいだ** · Hán–Việt: **GIAN** — Nghĩa: **ngày
 1. **Nhật → Việt:** `建てる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たてる** · Hán–Việt: **KIẾN** — Nghĩa: **để xây dựng**
+Cách đọc: **たてる** · Hán–Việt: **KIẾN** — Nghĩa: **xây dựng**
 </details>
 
 2. **Việt → Nhật:** *~ nhà ở nhiều tầng, riêng biệt*
@@ -148,10 +150,10 @@ Tiếng Nhật: **以内** (`いない`) · Hán–Việt: **DĨ NỘI**
 5. **Nhật → Việt:** `以外`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いがい** · Hán–Việt: **DĨ NGOẠI** — Nghĩa: **ngoại trừ, ngoại trừ, ngoại trừ**
+Cách đọc: **いがい** · Hán–Việt: **DĨ NGOẠI** — Nghĩa: **ngoại trừ**
 </details>
 
-6. **Việt → Nhật:** *hơn; đây là tất cả*
+6. **Việt → Nhật:** *hơn, đây là tất cả*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **以上** (`いじょう`) · Hán–Việt: **DĨ THƯỢNG**
@@ -204,7 +206,7 @@ Hán–Việt: **SĨ** · On: `し, じ` · Kun: `つか.える` · Nghĩa: **Th
 4. Chữ **以** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DĨ** · On: `い` · Kun: `もっ.て` · Nghĩa: **Bởi vì, bởi vì, xét về, so sánh với**
+Hán–Việt: **DĨ** · On: `い` · Kun: `もっ.て` · Nghĩa: **Bởi vì, xét về, so sánh với**
 </details>
 
 ---

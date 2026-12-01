@@ -30,14 +30,14 @@
 | 4 | **歯医者** | `はいしゃ` | XỈ Y GIẢ | nha sĩ |
 | 5 | **食料品** | `しょくりょうひん` | THỰC LIỆU PHẨM | thực phẩm, hàng tạp hóa |
 | 6 | **正しい** | `ただしい` | CHÍNH | đúng |
-| 7 | **将来** | `しょうらい` | TƯƠNG LAI | (trong) tương lai; triển vọng |
-| 8 | **高校生** | `こうこうせい` | CAO CHÒ SINH | học sinh trung học |
-| 9 | **必ず** | `かならず` | TẤT | chắc chắn, chắc chắn |
-| 10 | **～式** | `～しき` | THỨC | ~ lễ; ~ phong cách |
-| 11 | **反対** | `はんたい` | PHẢN ĐỐI | phản đối, phản đối, phản kháng |
+| 7 | **将来** | `しょうらい` | TƯƠNG LAI | (trong) tương lai, triển vọng |
+| 8 | **高校生** | `こうこうせい` | CAO HIỆU SINH | học sinh trung học |
+| 9 | **必ず** | `かならず` | TẤT | chắc chắn |
+| 10 | **～式** | `～しき` | THỨC | ~ lễ, ~ phong cách |
+| 11 | **反対** | `はんたい` | PHẢN ĐỐI | phản đối, phản kháng |
 | 12 | **ガス** | `ガス` | - | khí |
 | 13 | **最も** | `もっとも` | TỐI | nhất |
-| 14 | **やっと** | `やっと` | - | cuối cùng, cuối cùng |
+| 14 | **やっと** | `やっと` | - | cuối cùng |
 | 15 | **講義** | `こうぎ` | GIẢNG NGHĨA | một bài giảng |
 | 16 | **逃げる** | `にげる` | ĐÀO | trốn thoát, chạy trốn |
 | 17 | **コンピュータ; コンピューター** | `コンピュータ; コンピューター` | - | máy tính |
@@ -48,20 +48,20 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **品** | **PHẨM** | 9 | `ひん, ほん` | `しな` | Hàng hóa, Sự trau chuốt, Nhân phẩm, Bài viết |
-| **英** | **ANH** | 8 | `えい` | `はなぶさ` | Anh, Anh, Anh Hùng, Xuất Sắc |
+| **英** | **ANH** | 8 | `えい` | `はなぶさ` | Anh, Anh Hùng, Xuất Sắc |
 | **医** | **Y** | 7 | `い` | `い.やす, い.する, くすし` | Bác sĩ, Y học |
 | **正** | **CHÍNH** | 5 | `せい, しょう` | `ただ.しい, ただ.す, まさ, まさ.に` | Đúng, Công lý, Chính trực, 10**40 |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 1. ～んです (Giải thích, hỏi rõ tình huống)
+- **Công thức:** `V/Aい/Aな・N(な) [Thể thông thường]` + `んです`
+- **Chức năng:** Dùng để hỏi lý do khi thấy dấu hiệu bất thường, hoặc giải thích nguyên nhân/hoàn cảnh một cách mềm mại, có sắc thái nhấn mạnh.
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. どうしたんですか。顔色が悪いですよ。
+     *(Bạn làm sao thế? Sắc mặt trông không tốt đâu.)*
+  2. 頭が痛いんです。すみませんが、先に帰ってもいいですか。
+     *(Tôi bị đau đầu ạ. Xin lỗi, tôi về trước có được không?)*
 
 ---
 
@@ -110,22 +110,22 @@ Tiếng Nhật: **正しい** (`ただしい`) · Hán–Việt: **CHÍNH**
 7. **Nhật → Việt:** `将来`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうらい** · Hán–Việt: **TƯƠNG LAI** — Nghĩa: **(trong) tương lai; triển vọng**
+Cách đọc: **しょうらい** · Hán–Việt: **TƯƠNG LAI** — Nghĩa: **(trong) tương lai, triển vọng**
 </details>
 
 8. **Việt → Nhật:** *học sinh trung học*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **高校生** (`こうこうせい`) · Hán–Việt: **CAO CHÒ SINH**
+Tiếng Nhật: **高校生** (`こうこうせい`) · Hán–Việt: **CAO HIỆU SINH**
 </details>
 
 9. **Nhật → Việt:** `必ず`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かならず** · Hán–Việt: **TẤT** — Nghĩa: **chắc chắn, chắc chắn**
+Cách đọc: **かならず** · Hán–Việt: **TẤT** — Nghĩa: **chắc chắn**
 </details>
 
-10. **Việt → Nhật:** *~ lễ; ~ phong cách*
+10. **Việt → Nhật:** *~ lễ, ~ phong cách*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **～式** (`～しき`) · Hán–Việt: **THỨC**
@@ -142,7 +142,7 @@ Hán–Việt: **PHẨM** · On: `ひん, ほん` · Kun: `しな` · Nghĩa: **
 2. Chữ **英** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ANH** · On: `えい` · Kun: `はなぶさ` · Nghĩa: **Anh, Anh, Anh Hùng, Xuất Sắc**
+Hán–Việt: **ANH** · On: `えい` · Kun: `はなぶさ` · Nghĩa: **Anh, Anh Hùng, Xuất Sắc**
 </details>
 
 3. Chữ **医** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

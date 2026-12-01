@@ -39,19 +39,19 @@ Cách đọc: **ひくい** · Hán–Việt: **ĐÂY** — Nghĩa: **ngắn, th
 2. **Ôn lại:** `番号`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばんごう** · Hán–Việt: **PHAN HIỆU** — Nghĩa: **số, dãy chữ số**
+Cách đọc: **ばんごう** · Hán–Việt: **PHIÊN HIỆU** — Nghĩa: **số, dãy chữ số**
 </details>
 
 3. **Ôn lại:** `こちら`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こちら** — Nghĩa: **người này (lịch sự); lối này (lịch sự)**
+Cách đọc: **こちら** — Nghĩa: **người này (lịch sự), lối này (lịch sự)**
 </details>
 
 4. **Ôn lại:** `ちょっと`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちょっと** — Nghĩa: **một chút, phần nào; chỉ một chút, một chút**
+Cách đọc: **ちょっと** — Nghĩa: **một chút, phần nào, chỉ một chút**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

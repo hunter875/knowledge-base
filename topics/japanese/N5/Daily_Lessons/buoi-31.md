@@ -27,15 +27,15 @@
 | 1 | **お金** | `おかね` | KIM | tiền |
 | 2 | **金曜日** | `きんようび` | KIM DIỆU NHẬT | Thứ sáu |
 | 3 | **土曜日** | `どようび` | THỔ DIỆU NHẬT | Thứ bảy |
-| 4 | **もう** | `もう` | - | rồi; lại; hơn thế nữa |
+| 4 | **もう** | `もう` | - | rồi, lại, hơn thế nữa |
 | 5 | **～側** | `～がわ` | TRẮC | ~ bên |
 | 6 | **脱ぐ** | `ぬぐ` | THOÁT | cởi (quần áo) |
-| 7 | **曇る** | `くもる` | - | trở nên u ám, trở nên mờ mịt |
+| 7 | **曇る** | `くもる` | ĐÀM | trở nên u ám, trở nên mờ mịt |
 | 8 | **それから** | `それから` | - | và sau đó, sau đó |
-| 9 | **警官** | `けいかん` | KHỂNH QUAN | cảnh sát |
+| 9 | **警官** | `けいかん` | CẢNH QUAN | cảnh sát |
 | 10 | **住む** | `すむ` | TRÚ | cư trú, ở |
-| 11 | **お皿** | `おさら` | MÃNH | cái đĩa, cái đĩa |
-| 12 | **中** | `なか` | TRUNG | bên trong, giữa, giữa |
+| 11 | **お皿** | `おさら` | MÃNH | cái đĩa |
+| 12 | **中** | `なか` | TRUNG | bên trong, giữa |
 | 13 | **嫌い** | `きらい` | HIỀM | không thích |
 | 14 | **要る** | `いる` | YẾU | cần |
 
@@ -43,8 +43,8 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **火** | **HOẢ** | 4 | `か` | `ひ, -び, ほ-` | Lửa |
-| **土** | **THỔ** | 3 | `ど, と` | `つち` | Đất, Đất, Mặt đất, Thổ Nhĩ Kỳ |
+| **火** | **HỎA** | 4 | `か` | `ひ, -び, ほ-` | Lửa |
+| **土** | **THỔ** | 3 | `ど, と` | `つち` | Đất, Mặt đất, Thổ Nhĩ Kỳ |
 | **金** | **KIM** | 8 | `きん, こん, ごん` | `かね, かな-, -がね` | Vàng |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
@@ -85,7 +85,7 @@ Cách đọc: **でんき** · Hán–Việt: **ĐIỆN KHÍ** — Nghĩa: **đi
 4. **Ôn lại:** `病気`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **びょうき** · Hán–Việt: **BỆNH KHÍ** — Nghĩa: **bệnh tật; bệnh tật**
+Cách đọc: **びょうき** · Hán–Việt: **BỆNH KHÍ** — Nghĩa: **bệnh tật**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -108,7 +108,7 @@ Tiếng Nhật: **金曜日** (`きんようび`) · Hán–Việt: **KIM DIỆU
 Cách đọc: **どようび** · Hán–Việt: **THỔ DIỆU NHẬT** — Nghĩa: **Thứ bảy**
 </details>
 
-4. **Việt → Nhật:** *rồi; lại; hơn thế nữa*
+4. **Việt → Nhật:** *rồi, lại, hơn thế nữa*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **もう** (`もう`)
@@ -129,7 +129,7 @@ Tiếng Nhật: **脱ぐ** (`ぬぐ`) · Hán–Việt: **THOÁT**
 7. **Nhật → Việt:** `曇る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くもる** — Nghĩa: **trở nên u ám, trở nên mờ mịt**
+Cách đọc: **くもる** · Hán–Việt: **ĐÀM** — Nghĩa: **trở nên u ám, trở nên mờ mịt**
 </details>
 
 8. **Việt → Nhật:** *và sau đó, sau đó*
@@ -141,7 +141,7 @@ Tiếng Nhật: **それから** (`それから`)
 9. **Nhật → Việt:** `警官`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいかん** · Hán–Việt: **KHỂNH QUAN** — Nghĩa: **cảnh sát**
+Cách đọc: **けいかん** · Hán–Việt: **CẢNH QUAN** — Nghĩa: **cảnh sát**
 </details>
 
 10. **Việt → Nhật:** *cư trú, ở*
@@ -155,13 +155,13 @@ Tiếng Nhật: **住む** (`すむ`) · Hán–Việt: **TRÚ**
 1. Chữ **火** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HOẢ** · On: `か` · Kun: `ひ, -び, ほ-` · Nghĩa: **Lửa**
+Hán–Việt: **HỎA** · On: `か` · Kun: `ひ, -び, ほ-` · Nghĩa: **Lửa**
 </details>
 
 2. Chữ **土** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THỔ** · On: `ど, と` · Kun: `つち` · Nghĩa: **Đất, Đất, Mặt đất, Thổ Nhĩ Kỳ**
+Hán–Việt: **THỔ** · On: `ど, と` · Kun: `つち` · Nghĩa: **Đất, Mặt đất, Thổ Nhĩ Kỳ**
 </details>
 
 3. Chữ **金** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

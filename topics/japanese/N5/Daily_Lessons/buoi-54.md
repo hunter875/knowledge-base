@@ -45,7 +45,7 @@ Cách đọc: **なん～** · Hán–Việt: **HÀ** — Nghĩa: **cái gì v�
 3. **Ôn lại:** `郵便局`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうびんきょく** · Hán–Việt: **? TIỆN CỤC** — Nghĩa: **bưu điện**
+Cách đọc: **ゆうびんきょく** · Hán–Việt: **BƯU TIỆN CỤC** — Nghĩa: **bưu điện**
 </details>
 
 4. **Ôn lại:** `これ`
@@ -75,7 +75,7 @@ Cách đọc: **きょうしつ** · Hán–Việt: **GIÁO THẤT** — Nghĩa:
 8. **Ôn lại:** `どうも`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうも** — Nghĩa: **Cảm ơn bạn; bằng cách nào đó; cho dù người ta có thể cố gắng thế nào**
+Cách đọc: **どうも** — Nghĩa: **Cảm ơn bạn, bằng cách nào đó, cho dù người ta có thể cố gắng thế nào**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

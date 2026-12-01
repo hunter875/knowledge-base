@@ -24,22 +24,22 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **社長** | `しゃちょう` | XÃ TRƯỜNG | chủ tịch của một công ty |
+| 1 | **社長** | `しゃちょう` | XÃ TRƯỞNG | chủ tịch của một công ty |
 | 2 | **招待** | `しょうたいする` | CHIÊU ĐÃI | lời mời |
 | 3 | **新聞社** | `しんぶんしゃ` | TÂN VĂN XÃ | công ty báo chí |
 | 4 | **神社** | `じんじゃ` | THẦN XÃ | Đền thờ Thần đạo |
 | 5 | **社会** | `しゃかい` | XÃ HỘI | xã hội |
-| 6 | **原因** | `げんいん` | NGUYÊN NHÂN | nguyên nhân, nguồn gốc, nguồn gốc |
-| 7 | **小学校** | `しょうがっこう` | TIỂU HỌC CHÒ | trường tiểu học |
-| 8 | **それほど** | `それほど` | - | đến mức độ đó; phạm vi |
+| 6 | **原因** | `げんいん` | NGUYÊN NHÂN | nguyên nhân, nguồn gốc |
+| 7 | **小学校** | `しょうがっこう` | TIỂU HỌC HIỆU | trường tiểu học |
+| 8 | **それほど** | `それほど` | - | đến mức độ đó, phạm vi |
 | 9 | **お陰** | `おかげ` | ÂM | nhờ hoặc nhờ |
 | 10 | **十分** | `じゅうぶん` | THẬP PHÂN | đủ rồi |
 | 11 | **見つかる** | `みつかる` | KIẾN | được tìm thấy (v.i.), được khám phá |
-| 12 | **細かい** | `こまかい` | TỚI | nhỏ; được rồi, phút thôi |
+| 12 | **細かい** | `こまかい` | TỚI | nhỏ, được rồi, phút thôi |
 | 13 | **～(に) ついて** | `～(に) ついて` | - | về, liên quan đến |
 | 14 | **パート (タイム)** | `パート (タイム)` | - | bán thời gian (đặc biệt là nữ nhân viên bán thời gian) |
 | 15 | **虫** | `むし` | TRÙNG | côn trùng |
-| 16 | **乾く** | `かわく` | KIỀN | để có được khô |
+| 16 | **乾く** | `かわく` | KIỀN | có được khô |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -48,18 +48,27 @@
 | **社** | **XÃ** | 7 | `しゃ` | `やしろ` | Công ty, xí nghiệp, văn phòng, hiệp hội |
 | **待** | **ĐÃI** | 9 | `たい` | `ま.つ, -ま.ち` | Đợi đã, dựa vào |
 | **飯** | **PHẠN** | 12 | `はん` | `めし` | Bữa cơm, cơm luộc |
-| **多** | **ĐA** | 6 | `た` | `おお.い, まさ.に, まさ.る` | Nhiều, Thường Xuyên, Nhiều |
+| **多** | **ĐA** | 6 | `た` | `おお.い, まさ.に, まさ.る` | Nhiều, Thường Xuyên |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
-- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
-- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
+### 12. ～ば (Nếu... thì - Điều kiện giả định)
+- **Công thức:** Nhóm I: `う`→`え+ば` | Nhóm II: `る`→`れば` | `する`→`すれば`, `来る`→`くれば` | `Aい`: bỏ `い`+`ければ` | `Aな/N`: + `なら(ば)`
+- **Chức năng:** Diễn tả điều kiện cần và đủ mang tính giả định chung hoặc logic; hay đi với `どうすればいいですか`.
 - **Ví dụ:**
-  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
-     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
-  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
-     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+  1. 安ければ、そのパソコンを買いたいです。
+     *(Nếu rẻ thì tôi muốn mua chiếc máy tính đó.)*
+  2. 駅までどうやって行けばいいですか。
+     *(Tôi nên đi đến nhà ga bằng cách nào thì được ạ?)*
+
+### 15. ～なら (Nếu là... thì...)
+- **Công thức:** `V/Aい/Aな・N [Thể thông thường, bỏ だ]` + `なら`
+- **Chức năng:** Tiếp nhận thông tin hoặc chủ đề đối phương vừa nêu để đưa ra lời khuyên, đề xuất phù hợp.
+- **Ví dụ:**
+  1. 京都へ行くなら、秋が一番きれいですよ。
+     *(Nếu bạn đi Kyoto thì mùa thu là đẹp nhất đấy.)*
+  2. 部長なら、さっき会議室へ行きましたよ。
+     *(Nếu bạn tìm trưởng phòng thì lúc nãy ông ấy vừa sang phòng họp rồi.)*
 
 ---
 
@@ -78,13 +87,13 @@ Cách đọc: **さいきん** · Hán–Việt: **TỐI CẬN** — Nghĩa: **g
 2. **Ôn lại:** `近所`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きんじょ** · Hán–Việt: **CẬN SỠ** — Nghĩa: **khu phố**
+Cách đọc: **きんじょ** · Hán–Việt: **CẬN SỞ** — Nghĩa: **khu phố**
 </details>
 
 3. **Ôn lại:** `滑る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt, trượt**
+Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt**
 </details>
 
 4. **Ôn lại:** `残る`
@@ -102,13 +111,13 @@ Cách đọc: **おこす** · Hán–Việt: **KHỞI** — Nghĩa: **đánh th
 6. **Ôn lại:** `開く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひらく** · Hán–Việt: **KHAI** — Nghĩa: **để mở; tổ chức (một sự kiện)**
+Cách đọc: **ひらく** · Hán–Việt: **KHAI** — Nghĩa: **mở, tổ chức (một sự kiện)**
 </details>
 
 7. **Ôn lại:** `決まる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập; đã sửa (v.i.)**
+Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập, đã sửa (v.i.)**
 </details>
 
 8. **Ôn lại:** `食事`
@@ -122,7 +131,7 @@ Cách đọc: **しょくじする** · Hán–Việt: **THỰC SỰ** — Nghĩ
 1. **Nhật → Việt:** `社長`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゃちょう** · Hán–Việt: **XÃ TRƯỜNG** — Nghĩa: **chủ tịch của một công ty**
+Cách đọc: **しゃちょう** · Hán–Việt: **XÃ TRƯỞNG** — Nghĩa: **chủ tịch của một công ty**
 </details>
 
 2. **Việt → Nhật:** *lời mời*
@@ -149,7 +158,7 @@ Tiếng Nhật: **神社** (`じんじゃ`) · Hán–Việt: **THẦN XÃ**
 Cách đọc: **しゃかい** · Hán–Việt: **XÃ HỘI** — Nghĩa: **xã hội**
 </details>
 
-6. **Việt → Nhật:** *nguyên nhân, nguồn gốc, nguồn gốc*
+6. **Việt → Nhật:** *nguyên nhân, nguồn gốc*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **原因** (`げんいん`) · Hán–Việt: **NGUYÊN NHÂN**
@@ -158,10 +167,10 @@ Tiếng Nhật: **原因** (`げんいん`) · Hán–Việt: **NGUYÊN NHÂN**
 7. **Nhật → Việt:** `小学校`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうがっこう** · Hán–Việt: **TIỂU HỌC CHÒ** — Nghĩa: **trường tiểu học**
+Cách đọc: **しょうがっこう** · Hán–Việt: **TIỂU HỌC HIỆU** — Nghĩa: **trường tiểu học**
 </details>
 
-8. **Việt → Nhật:** *đến mức độ đó; phạm vi*
+8. **Việt → Nhật:** *đến mức độ đó, phạm vi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **それほど** (`それほど`)
@@ -202,7 +211,7 @@ Hán–Việt: **PHẠN** · On: `はん` · Kun: `めし` · Nghĩa: **Bữa c�
 4. Chữ **多** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐA** · On: `た` · Kun: `おお.い, まさ.に, まさ.る` · Nghĩa: **Nhiều, Thường Xuyên, Nhiều**
+Hán–Việt: **ĐA** · On: `た` · Kun: `おお.い, まさ.に, まさ.る` · Nghĩa: **Nhiều, Thường Xuyên**
 </details>
 
 ---

@@ -24,17 +24,17 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **景色** | `けしき` | CẢNH SẮC | phong cảnh, phong cảnh |
-| 2 | **焼く** | `やく` | THIÊU | nướng, nướng |
+| 1 | **景色** | `けしき` | CẢNH SẮC | phong cảnh |
+| 2 | **焼く** | `やく` | THIÊU | nướng |
 | 3 | **下宿** | `げしゅく` | HẠ TÚC | chỗ ở, nhà trọ |
-| 4 | **内** | `うち` | NỘI | bên trong, bên trong |
-| 5 | **祈る** | `いのる` | KỲ | cầu nguyện; ước |
-| 6 | **お宅** | `おたく` | TRẠCH | nhà (của người khác); nhà -- từ lịch sự dành cho 家 (いえ) -- |
-| 7 | **生産** | `せいさんする` | SINH SẢN | sản xuất; để sản xuất |
-| 8 | **昔** | `むかし` | TÍCH | ngày xưa; quá khứ |
-| 9 | **釣る** | `つる` | - | để câu cá |
+| 4 | **内** | `うち` | NỘI | bên trong |
+| 5 | **祈る** | `いのる` | KỲ | cầu nguyện, ước |
+| 6 | **お宅** | `おたく` | TRẠCH | nhà (của người khác), nhà -- từ lịch sự dành cho 家 (いえ) -- |
+| 7 | **生産** | `せいさんする` | SINH SẢN | sản xuất, để sản xuất |
+| 8 | **昔** | `むかし` | TÍCH | ngày xưa, quá khứ |
+| 9 | **釣る** | `つる` | ĐIẾU | câu cá |
 | 10 | **最初** | `さいしょ` | TỐI SƠ | bắt đầu, đầu tiên |
-| 11 | **裏** | `うら` | - | mặt sau, mặt sau |
+| 11 | **裏** | `うら` | LÝ | mặt sau |
 | 12 | **ステーキ** | `ステーキ` | - | bít tết |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -43,19 +43,28 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **漢** | **HÁN** | 13 | `かん` | `-` | Trung-, Trung Quốc |
 | **色** | **SẮC** | 6 | `しょく, しき` | `いろ` | Màu sắc |
-| **映** | **ÁNH** | 9 | `えい` | `うつ.る, うつ.す, は.える, -ば.え` | Phản ánh, phản ánh, chiếu |
-| **病** | **BỆNH** | 10 | `びょう, へい` | `や.む, -や.み, やまい` | Ốm, Ốm |
+| **映** | **ÁNH** | 9 | `えい` | `うつ.る, うつ.す, は.える, -ば.え` | Phản ánh, chiếu |
+| **病** | **BỆNH** | 10 | `びょう, へい` | `や.む, -や.み, やまい` | Ốm |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 12. ～ば (Nếu... thì - Điều kiện giả định)
-- **Công thức:** Nhóm I: `う`→`え+ば` | Nhóm II: `る`→`れば` | `する`→`すれば`, `来る`→`くれば` | `Aい`: bỏ `い`+`ければ` | `Aな/N`: + `なら(ば)`
-- **Chức năng:** Diễn tả điều kiện cần và đủ mang tính giả định chung hoặc logic; hay đi với `どうすればいいですか`.
+### 18. ～ようになる (Trở nên có thể / Thay đổi thói quen)
+- **Công thức:** `V-る (thường là thể khả năng) / V-ない` + `ようになる`
+- **Chức năng:** Diễn tả sự biến đổi trạng thái từ không làm được thành làm được, hoặc hình thành một thói quen mới.
 - **Ví dụ:**
-  1. 安ければ、そのパソコンを買いたいです。
-     *(Nếu rẻ thì tôi muốn mua chiếc máy tính đó.)*
-  2. 駅までどうやって行けばいいですか。
-     *(Tôi nên đi đến nhà ga bằng cách nào thì được ạ?)*
+  1. 日本に来てから、納豆が食べられるようになりました。
+     *(Từ khi sang Nhật, tôi đã có thể ăn được natto.)*
+  2. 最近、子どもが自分で部屋を片付けるようになりました。
+     *(Gần đây, con tôi đã biết tự dọn dẹp phòng rồi.)*
+
+### 19. ～ようにする (Cố gắng duy trì thói quen/hành động)
+- **Công thức:** `V-る / V-ない` + `ようにする` (thường dùng `ようにしている` cho thói quen hiện tại)
+- **Chức năng:** Thể hiện nỗ lực có ý thức để làm hoặc tránh làm một việc gì đó đều đặn.
+- **Ví dụ:**
+  1. 毎日寝る前に、新しい漢字を10個覚えるようにしています。
+     *(Mỗi ngày trước khi ngủ, tôi cố gắng học thuộc 10 chữ Kanji mới.)*
+  2. 遅刻しないように、毎朝いつもより15分早く家を出ます。
+     *(Để không bị đi muộn, mỗi sáng tôi ra khỏi nhà sớm hơn thường lệ 15 phút.)*
 
 ---
 
@@ -68,7 +77,7 @@
 1. **Ôn lại:** `社長`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゃちょう** · Hán–Việt: **XÃ TRƯỜNG** — Nghĩa: **chủ tịch của một công ty**
+Cách đọc: **しゃちょう** · Hán–Việt: **XÃ TRƯỞNG** — Nghĩa: **chủ tịch của một công ty**
 </details>
 
 2. **Ôn lại:** `招待`
@@ -92,13 +101,13 @@ Cách đọc: **じんじゃ** · Hán–Việt: **THẦN XÃ** — Nghĩa: **Đ
 5. **Ôn lại:** `贈り物`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà; một món quà**
+Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà**
 </details>
 
 6. **Ôn lại:** `ご主人`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごしゅじん** · Hán–Việt: **CHÚA NHÂN** — Nghĩa: **chồng (của bạn, cô ấy)**
+Cách đọc: **ごしゅじん** · Hán–Việt: **CHỦ NHÂN** — Nghĩa: **chồng (của bạn, cô ấy)**
 </details>
 
 7. **Ôn lại:** `乗り物`
@@ -110,7 +119,7 @@ Cách đọc: **のりもの** · Hán–Việt: **THỪA VẬT** — Nghĩa: **
 8. **Ôn lại:** `着物`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもの** · Hán–Việt: **TRỨ VẬT** — Nghĩa: **kimono; Trang phục truyền thống Nhật Bản**
+Cách đọc: **きもの** · Hán–Việt: **TRƯỚC VẬT** — Nghĩa: **kimono, Trang phục truyền thống Nhật Bản**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -118,10 +127,10 @@ Cách đọc: **きもの** · Hán–Việt: **TRỨ VẬT** — Nghĩa: **kimo
 1. **Nhật → Việt:** `景色`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けしき** · Hán–Việt: **CẢNH SẮC** — Nghĩa: **phong cảnh, phong cảnh**
+Cách đọc: **けしき** · Hán–Việt: **CẢNH SẮC** — Nghĩa: **phong cảnh**
 </details>
 
-2. **Việt → Nhật:** *nướng, nướng*
+2. **Việt → Nhật:** *nướng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **焼く** (`やく`) · Hán–Việt: **THIÊU**
@@ -133,7 +142,7 @@ Tiếng Nhật: **焼く** (`やく`) · Hán–Việt: **THIÊU**
 Cách đọc: **げしゅく** · Hán–Việt: **HẠ TÚC** — Nghĩa: **chỗ ở, nhà trọ**
 </details>
 
-4. **Việt → Nhật:** *bên trong, bên trong*
+4. **Việt → Nhật:** *bên trong*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **内** (`うち`) · Hán–Việt: **NỘI**
@@ -142,10 +151,10 @@ Tiếng Nhật: **内** (`うち`) · Hán–Việt: **NỘI**
 5. **Nhật → Việt:** `祈る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いのる** · Hán–Việt: **KỲ** — Nghĩa: **cầu nguyện; ước**
+Cách đọc: **いのる** · Hán–Việt: **KỲ** — Nghĩa: **cầu nguyện, ước**
 </details>
 
-6. **Việt → Nhật:** *nhà (của người khác); nhà -- từ lịch sự dành cho 家 (いえ) --*
+6. **Việt → Nhật:** *nhà (của người khác), nhà -- từ lịch sự dành cho 家 (いえ) --*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **お宅** (`おたく`) · Hán–Việt: **TRẠCH**
@@ -154,10 +163,10 @@ Tiếng Nhật: **お宅** (`おたく`) · Hán–Việt: **TRẠCH**
 7. **Nhật → Việt:** `生産`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せいさんする** · Hán–Việt: **SINH SẢN** — Nghĩa: **sản xuất; để sản xuất**
+Cách đọc: **せいさんする** · Hán–Việt: **SINH SẢN** — Nghĩa: **sản xuất, để sản xuất**
 </details>
 
-8. **Việt → Nhật:** *ngày xưa; quá khứ*
+8. **Việt → Nhật:** *ngày xưa, quá khứ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **昔** (`むかし`) · Hán–Việt: **TÍCH**
@@ -166,7 +175,7 @@ Tiếng Nhật: **昔** (`むかし`) · Hán–Việt: **TÍCH**
 9. **Nhật → Việt:** `釣る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つる** — Nghĩa: **để câu cá**
+Cách đọc: **つる** · Hán–Việt: **ĐIẾU** — Nghĩa: **câu cá**
 </details>
 
 10. **Việt → Nhật:** *bắt đầu, đầu tiên*
@@ -192,13 +201,13 @@ Hán–Việt: **SẮC** · On: `しょく, しき` · Kun: `いろ` · Nghĩa: 
 3. Chữ **映** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ÁNH** · On: `えい` · Kun: `うつ.る, うつ.す, は.える, -ば.え` · Nghĩa: **Phản ánh, phản ánh, chiếu**
+Hán–Việt: **ÁNH** · On: `えい` · Kun: `うつ.る, うつ.す, は.える, -ば.え` · Nghĩa: **Phản ánh, chiếu**
 </details>
 
 4. Chữ **病** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **BỆNH** · On: `びょう, へい` · Kun: `や.む, -や.み, やまい` · Nghĩa: **Ốm, Ốm**
+Hán–Việt: **BỆNH** · On: `びょう, へい` · Kun: `や.む, -や.み, やまい` · Nghĩa: **Ốm**
 </details>
 
 ---

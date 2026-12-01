@@ -24,15 +24,15 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **遅い** | `おそい` | TRÌ | chậm; (đến) muộn |
+| 1 | **遅い** | `おそい` | TRÌ | chậm, (đến) muộn |
 | 2 | **もっと** | `もっと` | - | thêm |
-| 3 | **方** | `かた` | PHƯƠNG | -- dạng kính ngữ của 人 (ひと) --; cách làm |
+| 3 | **方** | `かた` | PHƯƠNG | -- dạng kính ngữ của 人 (ひと) --, cách làm |
 | 4 | **止まる** | `とまる` | CHỈ | dừng lại |
 | 5 | **まずい** | `まずい` | - | khủng khiếp (liên quan đến thực phẩm), không ngon miệng, khó chịu (hương vị) |
 | 6 | **灰皿** | `はいざら` | HÔI MÃNH | gạt tàn |
-| 7 | **家庭** | `かてい` | GIA ĐÌNH | nhà; gia đình |
-| 8 | **お酒** | `おさけ` | TỬU | vì lợi ích; rượu |
-| 9 | **自分** | `じぶん` | TỰ PHÂN | chính tôi, chính tôi |
+| 7 | **家庭** | `かてい` | GIA ĐÌNH | nhà, gia đình |
+| 8 | **お酒** | `おさけ` | TỬU | vì lợi ích, rượu |
+| 9 | **自分** | `じぶん` | TỰ PHÂN | chính tôi |
 | 10 | **ボタン** | `ボタン` | - | button |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
@@ -55,7 +55,7 @@
 1. **Nhật → Việt:** `遅い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おそい** · Hán–Việt: **TRÌ** — Nghĩa: **chậm; (đến) muộn**
+Cách đọc: **おそい** · Hán–Việt: **TRÌ** — Nghĩa: **chậm, (đến) muộn**
 </details>
 
 2. **Việt → Nhật:** *thêm*
@@ -67,7 +67,7 @@ Tiếng Nhật: **もっと** (`もっと`)
 3. **Nhật → Việt:** `方`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かた** · Hán–Việt: **PHƯƠNG** — Nghĩa: **-- dạng kính ngữ của 人 (ひと) --; cách làm**
+Cách đọc: **かた** · Hán–Việt: **PHƯƠNG** — Nghĩa: **-- dạng kính ngữ của 人 (ひと) --, cách làm**
 </details>
 
 4. **Việt → Nhật:** *dừng lại*
@@ -91,10 +91,10 @@ Tiếng Nhật: **灰皿** (`はいざら`) · Hán–Việt: **HÔI MÃNH**
 7. **Nhật → Việt:** `家庭`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かてい** · Hán–Việt: **GIA ĐÌNH** — Nghĩa: **nhà; gia đình**
+Cách đọc: **かてい** · Hán–Việt: **GIA ĐÌNH** — Nghĩa: **nhà, gia đình**
 </details>
 
-8. **Việt → Nhật:** *vì lợi ích; rượu*
+8. **Việt → Nhật:** *vì lợi ích, rượu*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **お酒** (`おさけ`) · Hán–Việt: **TỬU**
@@ -103,7 +103,7 @@ Tiếng Nhật: **お酒** (`おさけ`) · Hán–Việt: **TỬU**
 9. **Nhật → Việt:** `自分`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じぶん** · Hán–Việt: **TỰ PHÂN** — Nghĩa: **chính tôi, chính tôi**
+Cách đọc: **じぶん** · Hán–Việt: **TỰ PHÂN** — Nghĩa: **chính tôi**
 </details>
 
 10. **Việt → Nhật:** *button*

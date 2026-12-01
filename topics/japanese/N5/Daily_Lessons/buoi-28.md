@@ -27,8 +27,8 @@
 | 1 | **元気** | `げんき` | NGUYÊN KHÍ | sức khỏe(y), tràn đầy năng lượng |
 | 2 | **天気** | `てんき` | THIÊN KHÍ | thời tiết |
 | 3 | **電気** | `でんき` | ĐIỆN KHÍ | điện, (điện) ánh sáng |
-| 4 | **病気** | `びょうき` | BỆNH KHÍ | bệnh tật; bệnh tật |
-| 5 | **絵** | `え` | HỘI | một bức tranh; một bức tranh; một bản vẽ |
+| 4 | **病気** | `びょうき` | BỆNH KHÍ | bệnh tật |
+| 5 | **絵** | `え` | HỘI | một bức tranh, một bản vẽ |
 | 6 | **お茶** | `おちゃ` | TRÀ | (xanh) trà |
 | 7 | **店** | `みせ` | ĐIẾM | cửa hàng, cửa hiệu |
 | 8 | **八** | `はち` | BÁT | tám |
@@ -37,8 +37,8 @@
 | 11 | **テーブル** | `テーブル` | - | bảng |
 | 12 | **二十日** | `はつか` | NHÌ THẬP NHẬT | hai mươi ngày, hai mươi (ngày trong tháng) |
 | 13 | **細い** | `ほそい` | TỚI | mỏng, mảnh khảnh, mịn |
-| 14 | **どちら** | `どちら` | - | mà (một) (cách); ở đâu (lịch sự) |
-| 15 | **誰** | `だれ` | - | ai |
+| 14 | **どちら** | `どちら` | - | mà (một) (cách), ở đâu (lịch sự) |
+| 15 | **誰** | `だれ` | THÙY | ai |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -66,13 +66,13 @@
 1. **Ôn lại:** `後`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này); trong tương lai; phần còn lại; kể từ đó**
+Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này), trong tương lai, phần còn lại, kể từ đó**
 </details>
 
 2. **Ôn lại:** `後ろ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うしろ** · Hán–Việt: **HẬU** — Nghĩa: **phía sau, phía sau, phía sau**
+Cách đọc: **うしろ** · Hán–Việt: **HẬU** — Nghĩa: **phía sau**
 </details>
 
 3. **Ôn lại:** `午後`
@@ -90,7 +90,7 @@ Cách đọc: **ごぜん** · Hán–Việt: **NGỌ TIỀN** — Nghĩa: **bu�
 5. **Ôn lại:** `外国`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài; ở nước ngoài**
+Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài, ở nước ngoài**
 </details>
 
 6. **Ôn lại:** `外国人`
@@ -131,7 +131,7 @@ Tiếng Nhật: **天気** (`てんき`) · Hán–Việt: **THIÊN KHÍ**
 Cách đọc: **でんき** · Hán–Việt: **ĐIỆN KHÍ** — Nghĩa: **điện, (điện) ánh sáng**
 </details>
 
-4. **Việt → Nhật:** *bệnh tật; bệnh tật*
+4. **Việt → Nhật:** *bệnh tật*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **病気** (`びょうき`) · Hán–Việt: **BỆNH KHÍ**
@@ -140,7 +140,7 @@ Tiếng Nhật: **病気** (`びょうき`) · Hán–Việt: **BỆNH KHÍ**
 5. **Nhật → Việt:** `絵`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **え** · Hán–Việt: **HỘI** — Nghĩa: **một bức tranh; một bức tranh; một bản vẽ**
+Cách đọc: **え** · Hán–Việt: **HỘI** — Nghĩa: **một bức tranh, một bản vẽ**
 </details>
 
 6. **Việt → Nhật:** *(xanh) trà*

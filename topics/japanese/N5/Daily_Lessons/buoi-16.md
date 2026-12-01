@@ -26,17 +26,17 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **電話** | `でんわ` | ĐIỆN THOẠI | một chiếc điện thoại |
 | 2 | **話** | `はなし` | THOẠI | nói chuyện (trò chuyện), câu chuyện |
-| 3 | **話す** | `はなす` | THOẠI | để nói |
+| 3 | **話す** | `はなす` | THOẠI | nói |
 | 4 | **私** | `わたくし` | TƯ | Tôi (chính thức), bản thân tôi, việc riêng |
-| 5 | **飴** | `あめ` | - | (cứng) kẹo |
+| 5 | **飴** | `あめ` | DI | (cứng) kẹo |
 | 6 | **背** | `せい` | BỐI | (của) chiều cao, tầm vóc |
-| 7 | **返す** | `かえす` | PHẢN | để trả lại một cái gì đó |
-| 8 | **掛ける** | `かける` | QUẨY | để đeo (ví dụ: kính); treo (ví dụ: trên tường) |
+| 7 | **返す** | `かえす` | PHẢN | trả lại một cái gì đó |
+| 8 | **掛ける** | `かける` | QUẨY | đeo (ví dụ: kính), treo (ví dụ: trên tường) |
 | 9 | **タクシー** | `タクシー` | - | taxi |
-| 10 | **こっち** | `こっち` | - | người này; hướng này; bên này |
+| 10 | **こっち** | `こっち` | - | người này, hướng này, bên này |
 | 11 | **お弁当** | `おべんとう` | BIỆN ĐƯƠNG | một hộp cơm trưa |
 | 12 | **あそこ** | `あそこ` | - | đằng kia, chỗ đó |
-| 13 | **そう; そうです** | `そう; そうです` | - | có; có vẻ như vậy |
+| 13 | **そう; そうです** | `そう; そうです` | - | có, có vẻ như vậy |
 | 14 | **鳴く** | `なく` | MINH | tạo ra âm thanh (động vật) |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -72,19 +72,19 @@
 1. **Ôn lại:** `行く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNG** — Nghĩa: **đi**
+Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNH** — Nghĩa: **đi**
 </details>
 
 2. **Ôn lại:** `去年`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょねん** · Hán–Việt: **KHỨ NÊN** — Nghĩa: **năm ngoái**
+Cách đọc: **きょねん** · Hán–Việt: **KHỨ NIÊN** — Nghĩa: **năm ngoái**
 </details>
 
 3. **Ôn lại:** `銀行`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNG** — Nghĩa: **ngân hàng**
+Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNH** — Nghĩa: **ngân hàng**
 </details>
 
 4. **Ôn lại:** `来る`
@@ -134,7 +134,7 @@ Tiếng Nhật: **話** (`はなし`) · Hán–Việt: **THOẠI**
 3. **Nhật → Việt:** `話す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はなす** · Hán–Việt: **THOẠI** — Nghĩa: **để nói**
+Cách đọc: **はなす** · Hán–Việt: **THOẠI** — Nghĩa: **nói**
 </details>
 
 4. **Việt → Nhật:** *Tôi (chính thức), bản thân tôi, việc riêng*
@@ -146,7 +146,7 @@ Tiếng Nhật: **私** (`わたくし`) · Hán–Việt: **TƯ**
 5. **Nhật → Việt:** `飴`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あめ** — Nghĩa: **(cứng) kẹo**
+Cách đọc: **あめ** · Hán–Việt: **DI** — Nghĩa: **(cứng) kẹo**
 </details>
 
 6. **Việt → Nhật:** *(của) chiều cao, tầm vóc*
@@ -158,10 +158,10 @@ Tiếng Nhật: **背** (`せい`) · Hán–Việt: **BỐI**
 7. **Nhật → Việt:** `返す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かえす** · Hán–Việt: **PHẢN** — Nghĩa: **để trả lại một cái gì đó**
+Cách đọc: **かえす** · Hán–Việt: **PHẢN** — Nghĩa: **trả lại một cái gì đó**
 </details>
 
-8. **Việt → Nhật:** *để đeo (ví dụ: kính); treo (ví dụ: trên tường)*
+8. **Việt → Nhật:** *đeo (ví dụ: kính), treo (ví dụ: trên tường)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **掛ける** (`かける`) · Hán–Việt: **QUẨY**
@@ -173,7 +173,7 @@ Tiếng Nhật: **掛ける** (`かける`) · Hán–Việt: **QUẨY**
 Cách đọc: **タクシー** — Nghĩa: **taxi**
 </details>
 
-10. **Việt → Nhật:** *người này; hướng này; bên này*
+10. **Việt → Nhật:** *người này, hướng này, bên này*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **こっち** (`こっち`)

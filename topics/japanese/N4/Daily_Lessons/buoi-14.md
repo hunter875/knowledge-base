@@ -25,18 +25,18 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **漫画** | `まんが` | MAN HỌA | truyện tranh (sách), phim hoạt hình |
-| 2 | **計画** | `けいかくする` | KỂ HỌA | kế hoạch, dự án, tiến độ |
+| 2 | **計画** | `けいかくする` | KẾ HỌA | kế hoạch, dự án, tiến độ |
 | 3 | **安心** | `あんしん` | AN TÂM | an tâm, nhẹ nhõm |
 | 4 | **安全** | `あんぜん` | AN TOÀN | an toàn, an ninh |
-| 5 | **～おわる** | `～おわる` | - | để làm xong ~ |
-| 6 | **割れる** | `われる` | CẮT | để phá vỡ |
-| 7 | **踊り** | `おどり` | - | khiêu vũ |
+| 5 | **～おわる** | `～おわる` | - | làm xong ~ |
+| 6 | **割れる** | `われる` | CÁT | phá vỡ |
+| 7 | **踊り** | `おどり` | DŨNG | khiêu vũ |
 | 8 | **～ばかり** | `～ばかり` | - | vừa làm ~, chỉ |
-| 9 | **折れる** | `おれる` | CHIẾT | bẻ gãy, gấp lại, nhượng bộ; rẽ (một góc) |
+| 9 | **折れる** | `おれる` | CHIẾT | bẻ gãy, gấp lại, nhượng bộ, rẽ (một góc) |
 | 10 | **すっと** | `すっと` | - | thẳng, nhanh chóng |
 | 11 | **～月** | `～つき` | NGUYỆT | tháng |
-| 12 | **専門** | `せんもん` | CHUYÊN MÔN | chính; đặc sản |
-| 13 | **子** | `こ` | TÍ | đứa trẻ |
+| 12 | **専門** | `せんもん` | CHUYÊN MÔN | chính, đặc sản |
+| 13 | **子** | `こ` | TỬ | đứa trẻ |
 | 14 | **辞典** | `じてん` | TỪ ĐIỂN | bách khoa toàn thư, sách tham khảo |
 | 15 | **技術** | `ぎじゅつ` | KĨ THUẬT | kỹ thuật, công nghệ, kỹ năng |
 
@@ -46,19 +46,28 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **画** | **HỌA** | 8 | `が, かく, え, かい` | `えが.く, かく.する, かぎ.る, はかりごと, はか.る` | Nét vẽ, hình ảnh |
 | **安** | **AN** | 6 | `あん` | `やす.い, やす.まる, やす, やす.らか` | Thư giãn, Rẻ, Thấp, Yên tĩnh |
-| **死** | **TỢ** | 6 | `し` | `し.ぬ, し.に-` | Chết, Chết |
+| **死** | **TỬ** | 6 | `し` | `し.ぬ, し.に-` | Chết |
 | **銀** | **NGÂN** | 14 | `ぎん` | `しろがね` | Bạc |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 7. ～てしまう (Hoàn thành hết / Lỡ làm điều đáng tiếc)
-- **Công thức:** `V-て` + `しまう` (Văn nói rút gọn: `～ちゃう / ～じゃう`)
-- **Chức năng:** (1) Làm xong hoàn toàn việc gì; (2) Lỡ làm việc gì ngoài ý muốn kèm cảm giác tiếc nuối.
+### 8. ～(よ)うと思っている (Đang dự định làm gì)
+- **Công thức:** `V-ý chí (～おう / ～よう)` + `と思っている`
+- **Chức năng:** Diễn tả dự định cá nhân đã có từ trước và hiện vẫn đang ấp ủ thực hiện.
 - **Ví dụ:**
-  1. この小説は面白かったので、一日で全部読んでしまいました。
-     *(Cuốn tiểu thuyết này hay quá nên tôi đã đọc hết sạch trong một ngày.)*
-  2. うっかりして、電車に傘を忘れてしまいました。
-     *(Lơ đãng quá nên tôi lỡ để quên ô trên tàu mất rồi.)*
+  1. 来年の夏休みに、友達と北海道へ旅行しようと思っています。
+     *(Kỳ nghỉ hè năm sau tôi đang dự định đi du lịch Hokkaido cùng bạn.)*
+  2. もっと日本語が上手になりたいので、毎日日記を書こうと思っています。
+     *(Vì muốn giỏi tiếng Nhật hơn nên tôi dự định sẽ viết nhật ký mỗi ngày.)*
+
+### 9. ～つもりだ / ～予定だ (Dự định chắc chắn / Lịch trình đã định)
+- **Công thức:** `V-る / V-ない` + `つもりだ` | `V-る / Nの` + `予定だ`
+- **Chức năng:** `つもりだ` dùng cho ý định quyết tâm cá nhân; `予定だ` dùng cho lịch trình, kế hoạch mang tính khách quan (công việc, tàu xe, sự kiện).
+- **Ví dụ:**
+  1. 大学を卒業したら、日本のIT企業で働くつもりです。
+     *(Sau khi tốt nghiệp đại học, tôi dự định sẽ làm việc tại công ty IT của Nhật.)*
+  2. 会議は午後3時に終わる予定です。
+     *(Cuộc họp dự kiến sẽ kết thúc lúc 3 giờ chiều.)*
 
 ---
 
@@ -107,13 +116,13 @@ Cách đọc: **しんせつ** · Hán–Việt: **THÂN THIẾT** — Nghĩa: *
 7. **Ôn lại:** `海岸`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かいがん** · Hán–Việt: **HẢI NGÀN** — Nghĩa: **bờ biển, bờ biển**
+Cách đọc: **かいがん** · Hán–Việt: **HẢI NGÀN** — Nghĩa: **bờ biển**
 </details>
 
 8. **Ôn lại:** `今夜`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こんや** · Hán–Việt: **KIM DẠ** — Nghĩa: **tối nay, tối nay**
+Cách đọc: **こんや** · Hán–Việt: **KIM DẠ** — Nghĩa: **tối nay**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -127,7 +136,7 @@ Cách đọc: **まんが** · Hán–Việt: **MAN HỌA** — Nghĩa: **truy�
 2. **Việt → Nhật:** *kế hoạch, dự án, tiến độ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **計画** (`けいかくする`) · Hán–Việt: **KỂ HỌA**
+Tiếng Nhật: **計画** (`けいかくする`) · Hán–Việt: **KẾ HỌA**
 </details>
 
 3. **Nhật → Việt:** `安心`
@@ -145,19 +154,19 @@ Tiếng Nhật: **安全** (`あんぜん`) · Hán–Việt: **AN TOÀN**
 5. **Nhật → Việt:** `～おわる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～おわる** — Nghĩa: **để làm xong ~**
+Cách đọc: **～おわる** — Nghĩa: **làm xong ~**
 </details>
 
-6. **Việt → Nhật:** *để phá vỡ*
+6. **Việt → Nhật:** *phá vỡ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **割れる** (`われる`) · Hán–Việt: **CẮT**
+Tiếng Nhật: **割れる** (`われる`) · Hán–Việt: **CÁT**
 </details>
 
 7. **Nhật → Việt:** `踊り`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おどり** — Nghĩa: **khiêu vũ**
+Cách đọc: **おどり** · Hán–Việt: **DŨNG** — Nghĩa: **khiêu vũ**
 </details>
 
 8. **Việt → Nhật:** *vừa làm ~, chỉ*
@@ -169,7 +178,7 @@ Tiếng Nhật: **～ばかり** (`～ばかり`)
 9. **Nhật → Việt:** `折れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おれる** · Hán–Việt: **CHIẾT** — Nghĩa: **bẻ gãy, gấp lại, nhượng bộ; rẽ (một góc)**
+Cách đọc: **おれる** · Hán–Việt: **CHIẾT** — Nghĩa: **bẻ gãy, gấp lại, nhượng bộ, rẽ (một góc)**
 </details>
 
 10. **Việt → Nhật:** *thẳng, nhanh chóng*
@@ -195,7 +204,7 @@ Hán–Việt: **AN** · On: `あん` · Kun: `やす.い, やす.まる, やす
 3. Chữ **死** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TỢ** · On: `し` · Kun: `し.ぬ, し.に-` · Nghĩa: **Chết, Chết**
+Hán–Việt: **TỬ** · On: `し` · Kun: `し.ぬ, し.に-` · Nghĩa: **Chết**
 </details>
 
 4. Chữ **銀** (14 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

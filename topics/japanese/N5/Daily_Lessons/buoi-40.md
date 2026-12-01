@@ -24,15 +24,15 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **つける** | `つける` | - | để bật (ví dụ: đèn); lấy |
+| 1 | **つける** | `つける` | - | bật (ví dụ: đèn), lấy |
 | 2 | **カップ** | `カップ` | - | cốc |
-| 3 | **置く** | `おく` | TRÍ | để đặt; nằm; đặt |
-| 4 | **速い** | `はやい` | TỐC | nhanh, nhanh |
-| 5 | **開ける** | `あける` | KHAI | để mở (v.t.) |
+| 3 | **置く** | `おく` | TRÍ | đặt, nằm |
+| 4 | **速い** | `はやい` | TỐC | nhanh |
+| 5 | **開ける** | `あける` | KHAI | mở (v.t.) |
 | 6 | **晴れ** | `はれ` | TẠNH | thời tiết trong xanh (nắng) |
-| 7 | **歌う** | `うたう` | CA | để hát |
+| 7 | **歌う** | `うたう` | CA | hát |
 | 8 | **赤** | `あか` | XÍCH | màu đỏ |
-| 9 | **疲れる** | `つかれる` | BÌ | trở nên mệt mỏi; trở nên mệt mỏi |
+| 9 | **疲れる** | `つかれる` | BÌ | trở nên mệt mỏi |
 | 10 | **ワイシャツ** | `ワイシャツ` | - | áo sơ mi (lit: áo sơ mi trắng), áo sơ mi công sở |
 | 11 | **建物** | `たてもの` | KIẾN VẬT | tòa nhà |
 
@@ -68,13 +68,13 @@ Cách đọc: **なつやすみ** · Hán–Việt: **HẠ HƯU** — Nghĩa: **
 2. **Ôn lại:** `休み`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすみ** · Hán–Việt: **HƯU** — Nghĩa: **ngày lễ; ngày nghỉ; sự vắng mặt**
+Cách đọc: **やすみ** · Hán–Việt: **HƯU** — Nghĩa: **ngày lễ, ngày nghỉ, sự vắng mặt**
 </details>
 
 3. **Ôn lại:** `休む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi, nghỉ ngơi, nghỉ ngơi**
+Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi**
 </details>
 
 4. **Ôn lại:** `短い`
@@ -98,7 +98,7 @@ Cách đọc: **がくせい** · Hán–Việt: **HỌC SINH** — Nghĩa: **si
 7. **Ôn lại:** `学校`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がっこう** · Hán–Việt: **HỌC CHÒ** — Nghĩa: **một trường học**
+Cách đọc: **がっこう** · Hán–Việt: **HỌC HIỆU** — Nghĩa: **một trường học**
 </details>
 
 8. **Ôn lại:** `～語`
@@ -112,7 +112,7 @@ Cách đọc: **～ご** · Hán–Việt: **NGỮ** — Nghĩa: **từ ngữ, n
 1. **Nhật → Việt:** `つける`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つける** — Nghĩa: **để bật (ví dụ: đèn); lấy**
+Cách đọc: **つける** — Nghĩa: **bật (ví dụ: đèn), lấy**
 </details>
 
 2. **Việt → Nhật:** *cốc*
@@ -124,10 +124,10 @@ Tiếng Nhật: **カップ** (`カップ`)
 3. **Nhật → Việt:** `置く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おく** · Hán–Việt: **TRÍ** — Nghĩa: **để đặt; nằm; đặt**
+Cách đọc: **おく** · Hán–Việt: **TRÍ** — Nghĩa: **đặt, nằm**
 </details>
 
-4. **Việt → Nhật:** *nhanh, nhanh*
+4. **Việt → Nhật:** *nhanh*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **速い** (`はやい`) · Hán–Việt: **TỐC**
@@ -136,7 +136,7 @@ Tiếng Nhật: **速い** (`はやい`) · Hán–Việt: **TỐC**
 5. **Nhật → Việt:** `開ける`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あける** · Hán–Việt: **KHAI** — Nghĩa: **để mở (v.t.)**
+Cách đọc: **あける** · Hán–Việt: **KHAI** — Nghĩa: **mở (v.t.)**
 </details>
 
 6. **Việt → Nhật:** *thời tiết trong xanh (nắng)*
@@ -148,7 +148,7 @@ Tiếng Nhật: **晴れ** (`はれ`) · Hán–Việt: **TẠNH**
 7. **Nhật → Việt:** `歌う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うたう** · Hán–Việt: **CA** — Nghĩa: **để hát**
+Cách đọc: **うたう** · Hán–Việt: **CA** — Nghĩa: **hát**
 </details>
 
 8. **Việt → Nhật:** *màu đỏ*
@@ -160,7 +160,7 @@ Tiếng Nhật: **赤** (`あか`) · Hán–Việt: **XÍCH**
 9. **Nhật → Việt:** `疲れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つかれる** · Hán–Việt: **BÌ** — Nghĩa: **trở nên mệt mỏi; trở nên mệt mỏi**
+Cách đọc: **つかれる** · Hán–Việt: **BÌ** — Nghĩa: **trở nên mệt mỏi**
 </details>
 
 10. **Việt → Nhật:** *áo sơ mi (lit: áo sơ mi trắng), áo sơ mi công sở*

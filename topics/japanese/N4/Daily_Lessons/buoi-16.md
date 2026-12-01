@@ -30,17 +30,17 @@
 | 4 | **終わり** | `おわり` | CHUNG | kết thúc |
 | 5 | **特に** | `とくに` | ĐẶC | đặc biệt |
 | 6 | **特急** | `とっきゅう` | ĐẶC CẤP | Limited Express (tàu nhanh hơn Express) |
-| 7 | **特別** | `とくべつ` | ĐẶC BIẾT | đặc biệt |
-| 8 | **かまう** | `` | - | quan tâm đến, quan tâm đến, quan tâm tới |
+| 7 | **特別** | `とくべつ` | ĐẶC BIỆT | đặc biệt |
+| 8 | **かまう** | `` | - | quan tâm đến, quan tâm tới |
 | 9 | **申し上げる** | `もうしあげる` | THÂN THƯỢNG | (khiêm tốn)nói, kể |
 | 10 | **レジ** | `レジ` | - | đăng ký |
 | 11 | **コンサート** | `コンサート` | - | buổi hòa nhạc |
 | 12 | **連れる** | `つれる` | LIÊN | dẫn dắt, dẫn dắt (một người) |
 | 13 | **～ちゃん** | `～ちゃん` | - | hậu tố chỉ người quen (nữ) |
 | 14 | **濡れる** | `ぬれる` | NHỤA | bị ướt |
-| 15 | **ソフト** | `ソフト` | - | mềm mại; mũ mềm; phần mềm |
-| 16 | **舟** | `ふね` | - | tàu, thuyền |
-| 17 | **過ぎる** | `すぎる` | QUÁ | vượt quá, vượt quá |
+| 15 | **ソフト** | `ソフト` | - | mềm mại, mũ mềm, phần mềm |
+| 16 | **舟** | `ふね` | CHU | tàu, thuyền |
+| 17 | **過ぎる** | `すぎる` | QUÁ | vượt quá |
 | 18 | **遊び** | `あそび` | DU | chơi |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -48,20 +48,29 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **特** | **ĐẶC** | 10 | `とく` | `-` | Đặc biệt |
-| **問** | **VẤN** | 11 | `もん` | `と.う, と.い, とん` | Hỏi, Hỏi, Vấn Đề |
-| **止** | **CHỈ** | 4 | `し` | `と.まる, -ど.まり, と.める, -と.める, -ど.め, とど.める, とど.め, とど.まる, や.める, や.む, -や.む, よ.す, -さ.す, -さ.し` | Dừng lại, dừng lại |
-| **終** | **CHUNG** | 11 | `しゅう` | `お.わる, -お.わる, おわ.る, お.える, つい, つい.に` | Kết thúc, kết thúc |
+| **問** | **VẤN** | 11 | `もん` | `と.う, と.い, とん` | Hỏi, Vấn Đề |
+| **止** | **CHỈ** | 4 | `し` | `と.まる, -ど.まり, と.める, -と.める, -ど.め, とど.める, とど.め, とど.まる, や.める, や.む, -や.む, よ.す, -さ.す, -さ.し` | Dừng lại |
+| **終** | **CHUNG** | 11 | `しゅう` | `お.わる, -お.わる, おわ.る, お.える, つい, つい.に` | Kết thúc |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 8. ～(よ)うと思っている (Đang dự định làm gì)
-- **Công thức:** `V-ý chí (～おう / ～よう)` + `と思っている`
-- **Chức năng:** Diễn tả dự định cá nhân đã có từ trước và hiện vẫn đang ấp ủ thực hiện.
+### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
+- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
+- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
 - **Ví dụ:**
-  1. 来年の夏休みに、友達と北海道へ旅行しようと思っています。
-     *(Kỳ nghỉ hè năm sau tôi đang dự định đi du lịch Hokkaido cùng bạn.)*
-  2. もっと日本語が上手になりたいので、毎日日記を書こうと思っています。
-     *(Vì muốn giỏi tiếng Nhật hơn nên tôi dự định sẽ viết nhật ký mỗi ngày.)*
+  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
+     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
+  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
+     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+
+### 11. ～かもしれない (Có lẽ, có khả năng)
+- **Công thức:** `V/Aい/Aな・N (bỏ だ)` + `かもしれない`
+- **Chức năng:** Phỏng đoán một khả năng có thể xảy ra (độ chắc chắn khoảng 50% hoặc thấp hơn).
+- **Ví dụ:**
+  1. 道路が混んでいるので、少し遅れるかもしれません。
+     *(Vì đường đang đông nên có lẽ tôi sẽ đến muộn một chút.)*
+  2. 田中さんは今日、風邪で休んでいるかもしれません。
+     *(Có lẽ hôm nay anh Tanaka nghỉ làm vì bị cảm rồi.)*
 
 ---
 
@@ -86,7 +95,7 @@ Cách đọc: **あさい** · Hán–Việt: **THIỂN** — Nghĩa: **nông c�
 3. **Ôn lại:** `褒める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **để khen ngợi; nói những điều tốt đẹp**
+Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **khen ngợi, nói những điều tốt đẹp**
 </details>
 
 4. **Ôn lại:** `都`
@@ -160,10 +169,10 @@ Tiếng Nhật: **特急** (`とっきゅう`) · Hán–Việt: **ĐẶC CẤP*
 7. **Nhật → Việt:** `特別`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とくべつ** · Hán–Việt: **ĐẶC BIẾT** — Nghĩa: **đặc biệt**
+Cách đọc: **とくべつ** · Hán–Việt: **ĐẶC BIỆT** — Nghĩa: **đặc biệt**
 </details>
 
-8. **Việt → Nhật:** *quan tâm đến, quan tâm đến, quan tâm tới*
+8. **Việt → Nhật:** *quan tâm đến, quan tâm tới*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **かまう** (``)
@@ -192,19 +201,19 @@ Hán–Việt: **ĐẶC** · On: `とく` · Kun: `-` · Nghĩa: **Đặc biệt
 2. Chữ **問** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VẤN** · On: `もん` · Kun: `と.う, と.い, とん` · Nghĩa: **Hỏi, Hỏi, Vấn Đề**
+Hán–Việt: **VẤN** · On: `もん` · Kun: `と.う, と.い, とん` · Nghĩa: **Hỏi, Vấn Đề**
 </details>
 
 3. Chữ **止** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHỈ** · On: `し` · Kun: `と.まる, -ど.まり, と.める, -と.める, -ど.め, とど.める, とど.め, とど.まる, や.める, や.む, -や.む, よ.す, -さ.す, -さ.し` · Nghĩa: **Dừng lại, dừng lại**
+Hán–Việt: **CHỈ** · On: `し` · Kun: `と.まる, -ど.まり, と.める, -と.める, -ど.め, とど.める, とど.め, とど.まる, や.める, や.む, -や.む, よ.す, -さ.す, -さ.し` · Nghĩa: **Dừng lại**
 </details>
 
 4. Chữ **終** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHUNG** · On: `しゅう` · Kun: `お.わる, -お.わる, おわ.る, お.える, つい, つい.に` · Nghĩa: **Kết thúc, kết thúc**
+Hán–Việt: **CHUNG** · On: `しゅう` · Kun: `お.わる, -お.わる, おわ.る, お.える, つい, つい.に` · Nghĩa: **Kết thúc**
 </details>
 
 ---

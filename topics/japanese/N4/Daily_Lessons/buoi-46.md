@@ -24,15 +24,15 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **お礼** | `おれい` | LỄ | bày tỏ lòng biết ơn; cảm ơn; món quà đánh giá cao; cúi đầu |
+| 1 | **お礼** | `おれい` | LỄ | bày tỏ lòng biết ơn, cảm ơn, món quà đánh giá cao, cúi đầu |
 | 2 | **歴史** | `れきし` | LỊCH SỬ | lịch sử |
 | 3 | **席** | `せき` | TỊCH | một chỗ ngồi |
 | 4 | **畳** | `たたみ` | ĐIỆP | chiếu tatami (thảm rơm Nhật Bản) |
-| 5 | **代わり** | `かわり` | ĐẠI | thay thế, thay thế |
-| 6 | **はっきり** | `はっきり` | - | rõ ràng, rõ ràng |
-| 7 | **眠い** | `ねむい` | MIÊN | buồn ngủ, buồn ngủ |
-| 8 | **～続ける** | `～つづける` | TỤC | để tiếp tục làm ~ |
-| 9 | **直す** | `なおす` | TRỰC | để sửa (v.t.); sửa chữa |
+| 5 | **代わり** | `かわり` | ĐẠI | thay thế |
+| 6 | **はっきり** | `はっきり` | - | rõ ràng |
+| 7 | **眠い** | `ねむい` | MIÊN | buồn ngủ |
+| 8 | **～続ける** | `～つづける` | TỤC | tiếp tục làm ~ |
+| 9 | **直す** | `なおす` | TRỰC | sửa (v.t.), sửa chữa |
 | 10 | **アルコール** | `アルコール` | - | rượu |
 | 11 | **美しい** | `うつくしい` | MỈ | xinh đẹp, đáng yêu |
 
@@ -46,14 +46,23 @@
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 24. ～そうだ (Trông có vẻ - Phỏng đoán trực quan)
-- **Công thức:** `V-ます (bỏ ます)` / `Aい (bỏ い)` / `Aな (bỏ な)` + `そうだ` *(Ngoại lệ: `いい` → `よさそうだ`, `ない` → `なさそうだ`)*
-- **Chức năng:** Dự đoán điều sắp xảy ra hoặc nhận xét tính chất dựa trên những gì mắt thấy tai nghe ngay trước mắt.
+### 25. ～そうだ (Nghe nói - Truyền đạt thông tin)
+- **Công thức:** `V/Aい/Aな・N [Thể thông thường]` + `そうだ` (thường đi với `～によると`)
+- **Chức năng:** Truyền đạt lại thông tin nghe được từ người khác, báo đài, dự báo thời tiết.
 - **Ví dụ:**
-  1. 空が暗くなってきましたね。今にも雨が降りそうです。
-     *(Trời tối sầm lại rồi nhỉ. Trông như sắp mưa đến nơi rồi.)*
-  2. このケーキ、とても美味しそうですね。
-     *(Cái bánh kem này trông có vẻ ngon quá nhỉ.)*
+  1. 天気予報によると、明日は台風が来るそうです。
+     *(Theo dự báo thời tiết thì nghe nói ngày mai bão sẽ đến.)*
+  2. 田中さんは来月、結婚するそうですよ。
+     *(Nghe nói tháng sau anh Tanaka sẽ kết hôn đấy.)*
+
+### 26. ～ようだ / ～みたいだ (Hình như, có vẻ như)
+- **Công thức:** `V/Aい [Thể thông thường]` + `ようだ` (`Aな+な / N+の`) | `みたいだ` ghép trực tiếp (bỏ `だ` với `Aな/N`).
+- **Chức năng:** Suy đoán chủ quan dựa trên giác quan/tình huống (`みたいだ` dùng nhiều trong văn nói thân mật).
+- **Ví dụ:**
+  1. 部屋の電気が消えていますね。誰もいないようです。
+     *(Đèn phòng đang tắt nhỉ. Hình như không có ai ở trong.)*
+  2. 外で声がしますね。誰か来たみたいです。
+     *(Ngoài kia có tiếng nói kìa. Hình như có ai đó đến rồi.)*
 
 ---
 
@@ -66,7 +75,7 @@
 1. **Ôn lại:** `知らせる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しらせる** · Hán–Việt: **TRI** — Nghĩa: **để thông báo**
+Cách đọc: **しらせる** · Hán–Việt: **TRI** — Nghĩa: **thông báo**
 </details>
 
 2. **Ôn lại:** `承知`
@@ -108,7 +117,7 @@ Cách đọc: **ピアノ** — Nghĩa: **đàn piano**
 8. **Ôn lại:** `火`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひ** · Hán–Việt: **HOẢ** — Nghĩa: **lửa**
+Cách đọc: **ひ** · Hán–Việt: **HỎA** — Nghĩa: **lửa**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -116,7 +125,7 @@ Cách đọc: **ひ** · Hán–Việt: **HOẢ** — Nghĩa: **lửa**
 1. **Nhật → Việt:** `お礼`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おれい** · Hán–Việt: **LỄ** — Nghĩa: **bày tỏ lòng biết ơn; cảm ơn; món quà đánh giá cao; cúi đầu**
+Cách đọc: **おれい** · Hán–Việt: **LỄ** — Nghĩa: **bày tỏ lòng biết ơn, cảm ơn, món quà đánh giá cao, cúi đầu**
 </details>
 
 2. **Việt → Nhật:** *lịch sử*
@@ -140,10 +149,10 @@ Tiếng Nhật: **畳** (`たたみ`) · Hán–Việt: **ĐIỆP**
 5. **Nhật → Việt:** `代わり`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かわり** · Hán–Việt: **ĐẠI** — Nghĩa: **thay thế, thay thế**
+Cách đọc: **かわり** · Hán–Việt: **ĐẠI** — Nghĩa: **thay thế**
 </details>
 
-6. **Việt → Nhật:** *rõ ràng, rõ ràng*
+6. **Việt → Nhật:** *rõ ràng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **はっきり** (`はっきり`)
@@ -152,10 +161,10 @@ Tiếng Nhật: **はっきり** (`はっきり`)
 7. **Nhật → Việt:** `眠い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねむい** · Hán–Việt: **MIÊN** — Nghĩa: **buồn ngủ, buồn ngủ**
+Cách đọc: **ねむい** · Hán–Việt: **MIÊN** — Nghĩa: **buồn ngủ**
 </details>
 
-8. **Việt → Nhật:** *để tiếp tục làm ~*
+8. **Việt → Nhật:** *tiếp tục làm ~*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **～続ける** (`～つづける`) · Hán–Việt: **TỤC**
@@ -164,7 +173,7 @@ Tiếng Nhật: **～続ける** (`～つづける`) · Hán–Việt: **TỤC**
 9. **Nhật → Việt:** `直す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なおす** · Hán–Việt: **TRỰC** — Nghĩa: **để sửa (v.t.); sửa chữa**
+Cách đọc: **なおす** · Hán–Việt: **TRỰC** — Nghĩa: **sửa (v.t.), sửa chữa**
 </details>
 
 10. **Việt → Nhật:** *rượu*

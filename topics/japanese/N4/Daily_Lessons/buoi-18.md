@@ -45,13 +45,13 @@ Cách đọc: **りょかん** · Hán–Việt: **LỮ QUÁN** — Nghĩa: **m�
 3. **Ôn lại:** `大体`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ; trong hầu hết các trường hợp; nói chung; bắt đầu bằng (giống như もともと)**
+Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ, trong hầu hết các trường hợp, nói chung, bắt đầu bằng (giống như もともと)**
 </details>
 
 4. **Ôn lại:** `字`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じ** · Hán–Việt: **TỰ** — Nghĩa: **thư; nhân vật**
+Cách đọc: **じ** · Hán–Việt: **TỰ** — Nghĩa: **thư, nhân vật**
 </details>
 
 5. **Ôn lại:** `帰り`
@@ -69,7 +69,7 @@ Cách đọc: **あさい** · Hán–Việt: **THIỂN** — Nghĩa: **nông c�
 7. **Ôn lại:** `褒める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **để khen ngợi; nói những điều tốt đẹp**
+Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **khen ngợi, nói những điều tốt đẹp**
 </details>
 
 8. **Ôn lại:** `都`

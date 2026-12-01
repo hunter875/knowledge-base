@@ -24,24 +24,24 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **後** | `あと` | HẬU | sau đó (sau này); trong tương lai; phần còn lại; kể từ đó |
-| 2 | **後ろ** | `うしろ` | HẬU | phía sau, phía sau, phía sau |
+| 1 | **後** | `あと` | HẬU | sau đó (sau này), trong tương lai, phần còn lại, kể từ đó |
+| 2 | **後ろ** | `うしろ` | HẬU | phía sau |
 | 3 | **午後** | `ごご` | NGỌ HẬU | buổi chiều, chiều. |
 | 4 | **午前** | `ごぜん` | NGỌ TIỀN | buổi sáng, A.M. |
 | 5 | **左** | `ひだり` | TẢ | bên tay trái |
 | 6 | **前** | `まえ` | TIỀN | trước, phía trước |
 | 7 | **～前** | `～まえ` | TIỀN | ở phía trước ~ |
 | 8 | **いいえ** | `いいえ` | - | không, không hề |
-| 9 | **なる** | `なる` | - | để trở thành |
+| 9 | **なる** | `なる` | - | trở thành |
 | 10 | **お腹** | `おなか` | PHỤC | dạ dày |
-| 11 | **ネクタイ** | `ネクタイ` | - | cà vạt, cà vạt |
+| 11 | **ネクタイ** | `ネクタイ` | - | cà vạt |
 | 12 | **キロ; キログラム** | `キロ; キログラム` | - | (viết tắt) kilo (kg) |
 | 13 | **寒い** | `さむい` | HÀN | lạnh (liên quan đến thời tiết) |
 | 14 | **会う** | `あう` | HỘI | gặp, để xem |
 | 15 | **ここ** | `ここ` | - | ở đây, nơi này |
 | 16 | **おばあさん** | `おばあさん` | - | bà nội, nữ công dân cao tuổi |
 | 17 | **じゃ; じゃあ** | `じゃ; じゃあ` | - | à, vậy thì |
-| 18 | **あの** | `あの` | - | đằng kia; như thế, như thế; ừm... |
+| 18 | **あの** | `あの` | - | đằng kia, như thế, ừm... |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -49,8 +49,8 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **左** | **TẢ** | 5 | `さ, しゃ` | `ひだり` | Còn lại |
 | **右** | **HỮU** | 5 | `う, ゆう` | `みぎ` | Đúng rồi |
-| **前** | **TIỀN** | 9 | `ぜん` | `まえ, -まえ` | Trước, Trước |
-| **後** | **HẬU** | 9 | `ご, こう` | `のち, うし.ろ, うしろ, あと, おく.れる` | Sau, Sau, Sau |
+| **前** | **TIỀN** | 9 | `ぜん` | `まえ, -まえ` | Trước |
+| **後** | **HẬU** | 9 | `ご, こう` | `のち, うし.ろ, うしろ, あと, おく.れる` | Sau |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -98,10 +98,10 @@ Cách đọc: **でんしゃ** · Hán–Việt: **ĐIỆN XA** — Nghĩa: **t�
 1. **Nhật → Việt:** `後`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này); trong tương lai; phần còn lại; kể từ đó**
+Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này), trong tương lai, phần còn lại, kể từ đó**
 </details>
 
-2. **Việt → Nhật:** *phía sau, phía sau, phía sau*
+2. **Việt → Nhật:** *phía sau*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **後ろ** (`うしろ`) · Hán–Việt: **HẬU**
@@ -146,7 +146,7 @@ Tiếng Nhật: **いいえ** (`いいえ`)
 9. **Nhật → Việt:** `なる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なる** — Nghĩa: **để trở thành**
+Cách đọc: **なる** — Nghĩa: **trở thành**
 </details>
 
 10. **Việt → Nhật:** *dạ dày*
@@ -172,13 +172,13 @@ Hán–Việt: **HỮU** · On: `う, ゆう` · Kun: `みぎ` · Nghĩa: **Đú
 3. Chữ **前** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TIỀN** · On: `ぜん` · Kun: `まえ, -まえ` · Nghĩa: **Trước, Trước**
+Hán–Việt: **TIỀN** · On: `ぜん` · Kun: `まえ, -まえ` · Nghĩa: **Trước**
 </details>
 
 4. Chữ **後** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HẬU** · On: `ご, こう` · Kun: `のち, うし.ろ, うしろ, あと, おく.れる` · Nghĩa: **Sau, Sau, Sau**
+Hán–Việt: **HẬU** · On: `ご, こう` · Kun: `のち, うし.ろ, うしろ, あと, おく.れる` · Nghĩa: **Sau**
 </details>
 
 ---

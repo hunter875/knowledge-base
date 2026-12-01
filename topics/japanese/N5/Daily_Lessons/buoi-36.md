@@ -39,7 +39,7 @@ Cách đọc: **まん** · Hán–Việt: **VẠN** — Nghĩa: **mười nghì
 2. **Ôn lại:** `万年筆`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まんねんひつ** · Hán–Việt: **VẠN NÊN BÚT** — Nghĩa: **bút máy**
+Cách đọc: **まんねんひつ** · Hán–Việt: **VẠN NIÊN BÚT** — Nghĩa: **bút máy**
 </details>
 
 3. **Ôn lại:** `どうして`

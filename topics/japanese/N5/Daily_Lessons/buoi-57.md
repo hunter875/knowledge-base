@@ -39,7 +39,7 @@ Cách đọc: **いりぐち** · Hán–Việt: **NHẬP KHẨU** — Nghĩa: *
 2. **Ôn lại:** `入れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いれる** · Hán–Việt: **NHẬP** — Nghĩa: **để đưa vào**
+Cách đọc: **いれる** · Hán–Việt: **NHẬP** — Nghĩa: **đưa vào**
 </details>
 
 3. **Ôn lại:** `入る`

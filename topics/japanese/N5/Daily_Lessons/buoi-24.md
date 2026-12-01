@@ -33,7 +33,7 @@
 1. **Ôn lại:** `上げる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên, nâng lên**
+Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên**
 </details>
 
 2. **Ôn lại:** `上`
@@ -45,7 +45,7 @@ Cách đọc: **うえ** · Hán–Việt: **THƯỢNG** — Nghĩa: **ở trên
 3. **Ôn lại:** `上着`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRỨ** — Nghĩa: **áo khoác, áo khoác**
+Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRƯỚC** — Nghĩa: **áo khoác**
 </details>
 
 4. **Ôn lại:** `上手`
@@ -57,7 +57,7 @@ Cách đọc: **じょうず** · Hán–Việt: **THƯỢNG THỦ** — Nghĩa:
 5. **Ôn lại:** `大きい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おおきい** · Hán–Việt: **ĐẠI** — Nghĩa: **lớn, lớn**
+Cách đọc: **おおきい** · Hán–Việt: **ĐẠI** — Nghĩa: **lớn**
 </details>
 
 6. **Ôn lại:** `大きな`
@@ -75,7 +75,7 @@ Cách đọc: **おおぜい** · Hán–Việt: **ĐẠI THẾ** — Nghĩa: **
 8. **Ôn lại:** `大学`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいがく** · Hán–Việt: **ĐẠI HỌC** — Nghĩa: **đại học; trường đại học**
+Cách đọc: **だいがく** · Hán–Việt: **ĐẠI HỌC** — Nghĩa: **đại học, trường đại học**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

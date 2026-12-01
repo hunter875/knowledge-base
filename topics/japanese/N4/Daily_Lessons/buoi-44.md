@@ -24,17 +24,17 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **世話** | `せわする` | THẾ THOẠI | chăm sóc; để chăm sóc |
+| 1 | **世話** | `せわする` | THẾ THOẠI | chăm sóc, để chăm sóc |
 | 2 | **アクセサリー** | `アクセサリー` | - | phụ kiện |
 | 3 | **いらっしゃる** | `いらっしゃる` | - | -- cách diễn đạt kính ngữ đối với いく, くる, và いる -- |
 | 4 | **億** | `おく` | ỨC | trăm triệu |
-| 5 | **経済** | `けいざい` | KINH TẾ | kinh tế, tài chính, kinh tế |
-| 6 | **厳しい** | `きびしい` | NGHIÊM | cứng; nghiêm ngặt; nghiêm khắc |
+| 5 | **経済** | `けいざい` | KINH TẾ | kinh tế, tài chính |
+| 6 | **厳しい** | `きびしい` | NGHIÊM | cứng, nghiêm ngặt, nghiêm khắc |
 | 7 | **そんなに** | `そんなに` | - | rất nhiều, như thế |
 | 8 | **一杯** | `いっぱい` | NHẤT BÔI | đầy đủ, đến mức tối đa |
 | 9 | **お祭り** | `おまつり` | TẾ | lễ hội |
-| 10 | **複雑** | `ふくざつ` | ? TẠP | sự phức tạp, sự phức tạp |
-| 11 | **お子さん** | `おこさん` | TÍ | con (của người khác) (lịch sự) |
+| 10 | **複雑** | `ふくざつ` | PHỨC TẠP | sự phức tạp |
+| 11 | **お子さん** | `おこさん` | TỬ | con (của người khác) (lịch sự) |
 | 12 | **取り替える** | `とりかえる` | THỦ THẾ | trao đổi, thay thế |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -43,18 +43,18 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **世** | **THẾ** | 5 | `せい, せ, そう` | `よ` | Thế hệ, Thế giới, Xã hội, Công cộng |
 | **同** | **ĐỒNG** | 6 | `どう` | `おな.じ` | Giống nhau, Đồng ý, Bình đẳng |
-| **広** | **QUẢNG** | 5 | `こう` | `ひろ.い, ひろ.まる, ひろ.める, ひろ.がる, ひろ.げる` | Rộng, rộng, rộng rãi |
+| **広** | **QUẢNG** | 5 | `こう` | `ひろ.い, ひろ.まる, ひろ.める, ひろ.がる, ひろ.げる` | Rộng, rộng rãi |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 23. ～のに (Mặc dù... vậy mà...)
-- **Công thức:** `V/Aい [Thể thông thường]` + `のに` | `Aな/N` + `なのに`
-- **Chức năng:** Nối hai vế trái ngược nhau, thể hiện sự ngạc nhiên, bất ngờ hoặc tiếc nuối/bất mãn của người nói.
+### 27. ～ところだ / ～ばかりだ (Sắp, đang, vừa mới)
+- **Công thức:** `V-る` + `ところだ` (sắp) | `V-ている` + `ところだ` (đang đúng lúc) | `V-た` + `ところだ` (vừa mới xong tức thì) | `V-た` + `ばかりだ` (vừa mới theo cảm nhận)
+- **Chức năng:** Nhấn mạnh chính xác thời điểm của hành động (`たところ` là vừa mới tính bằng giây/phút; `たばかり` có thể lâu hơn như vài ngày/tuần theo cảm giác người nói).
 - **Ví dụ:**
-  1. 一生懸命勉強したのに、テストの結果がよくありませんでした。
-     *(Mặc dù đã học hành chăm chỉ thế mà kết quả bài kiểm tra lại không tốt.)*
-  2. 約束したのに、彼は時間通りに来ませんでした。
-     *(Đã hẹn rồi vậy mà anh ấy lại không đến đúng giờ.)*
+  1. 今ちょうどレポートを書き終わったところです。
+     *(Ngay lúc này tôi vừa mới viết xong báo cáo.)*
+  2. 先月日本に来たばかりなので、まだ道がよく分かりません。
+     *(Vì tôi vừa mới sang Nhật tháng trước nên vẫn chưa rành đường sá lắm.)*
 
 ---
 
@@ -85,7 +85,7 @@ Cách đọc: **ピアノ** — Nghĩa: **đàn piano**
 4. **Ôn lại:** `火`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひ** · Hán–Việt: **HOẢ** — Nghĩa: **lửa**
+Cách đọc: **ひ** · Hán–Việt: **HỎA** — Nghĩa: **lửa**
 </details>
 
 5. **Ôn lại:** `売り場`
@@ -109,7 +109,7 @@ Cách đọc: **ばあい** · Hán–Việt: **TRƯỜNG HỢP** — Nghĩa: **
 8. **Ôn lại:** `飛行場`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひこうじょう** · Hán–Việt: **PHI HÀNG TRƯỜNG** — Nghĩa: **sân bay**
+Cách đọc: **ひこうじょう** · Hán–Việt: **PHI HÀNH TRƯỜNG** — Nghĩa: **sân bay**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -117,7 +117,7 @@ Cách đọc: **ひこうじょう** · Hán–Việt: **PHI HÀNG TRƯỜNG** �
 1. **Nhật → Việt:** `世話`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せわする** · Hán–Việt: **THẾ THOẠI** — Nghĩa: **chăm sóc; để chăm sóc**
+Cách đọc: **せわする** · Hán–Việt: **THẾ THOẠI** — Nghĩa: **chăm sóc, để chăm sóc**
 </details>
 
 2. **Việt → Nhật:** *phụ kiện*
@@ -141,10 +141,10 @@ Tiếng Nhật: **億** (`おく`) · Hán–Việt: **ỨC**
 5. **Nhật → Việt:** `経済`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいざい** · Hán–Việt: **KINH TẾ** — Nghĩa: **kinh tế, tài chính, kinh tế**
+Cách đọc: **けいざい** · Hán–Việt: **KINH TẾ** — Nghĩa: **kinh tế, tài chính**
 </details>
 
-6. **Việt → Nhật:** *cứng; nghiêm ngặt; nghiêm khắc*
+6. **Việt → Nhật:** *cứng, nghiêm ngặt, nghiêm khắc*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **厳しい** (`きびしい`) · Hán–Việt: **NGHIÊM**
@@ -168,10 +168,10 @@ Tiếng Nhật: **一杯** (`いっぱい`) · Hán–Việt: **NHẤT BÔI**
 Cách đọc: **おまつり** · Hán–Việt: **TẾ** — Nghĩa: **lễ hội**
 </details>
 
-10. **Việt → Nhật:** *sự phức tạp, sự phức tạp*
+10. **Việt → Nhật:** *sự phức tạp*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **複雑** (`ふくざつ`) · Hán–Việt: **? TẠP**
+Tiếng Nhật: **複雑** (`ふくざつ`) · Hán–Việt: **PHỨC TẠP**
 </details>
 
 ### Flashcard Kanji buổi này
@@ -191,7 +191,7 @@ Hán–Việt: **ĐỒNG** · On: `どう` · Kun: `おな.じ` · Nghĩa: **Gi�
 3. Chữ **広** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **QUẢNG** · On: `こう` · Kun: `ひろ.い, ひろ.まる, ひろ.める, ひろ.がる, ひろ.げる` · Nghĩa: **Rộng, rộng, rộng rãi**
+Hán–Việt: **QUẢNG** · On: `こう` · Kun: `ひろ.い, ひろ.まる, ひろ.める, ひろ.がる, ひろ.げる` · Nghĩa: **Rộng, rộng rãi**
 </details>
 
 ---

@@ -24,19 +24,19 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **別** | `べつ` | BIẾT | sự khác biệt, khác biệt |
+| 1 | **別** | `べつ` | BIỆT | sự khác biệt, khác biệt |
 | 2 | **赤ちゃん** | `あかちゃん` | XÍCH | em bé, trẻ sơ sinh |
 | 3 | **赤ん坊** | `あかんぼう` | XÍCH PHƯỜNG | em bé |
-| 4 | **別れる** | `わかれる` | BIẾT | chia tay, tách ra |
+| 4 | **別れる** | `わかれる` | BIỆT | chia tay, tách ra |
 | 5 | **ご存じ** | `ごぞんじ` | TỒN | biết, quen biết |
-| 6 | **線** | `せん` | - | đường dây, dây điện |
-| 7 | **移る** | `うつる` | DỜI | chuyển đi (từ một ngôi nhà); chuyển (từ một bộ phận); thay đổi |
-| 8 | **写す** | `うつす` | TẢ | sao chép (v.t.); chụp ảnh |
+| 6 | **線** | `せん` | TUYẾN | đường dây, dây điện |
+| 7 | **移る** | `うつる` | DỜI | chuyển đi (từ một ngôi nhà), chuyển (từ một bộ phận), thay đổi |
+| 8 | **写す** | `うつす` | TẢ | sao chép (v.t.), chụp ảnh |
 | 9 | **邪魔** | `じゃま` | TÀ MA | trở ngại, xâm nhập |
-| 10 | **水泳** | `すいえい` | THUỶ VỊNH | bơi lội |
+| 10 | **水泳** | `すいえい` | THỦY VỊNH | bơi lội |
 | 11 | **相談** | `そうだんする` | TƯƠNG ĐÀM | tư vấn |
-| 12 | **頑張る** | `がんばる` | NGOAN TRƯƠNG | cố gắng hết sức, cố gắng hết sức, kiên trì |
-| 13 | **戻る** | `もどる` | LỆ | trở về (v.i.); quay lại |
+| 12 | **頑張る** | `がんばる` | NGOAN TRƯƠNG | cố gắng hết sức, kiên trì |
+| 13 | **戻る** | `もどる` | LỆ | trở về (v.i.), quay lại |
 | 14 | **なるべく** | `なるべく` | - | nếu có thể, càng nhiều càng tốt |
 | 15 | **石** | `いし` | THẠCH | đá |
 
@@ -44,21 +44,21 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **使** | **SỨ** | 8 | `し` | `つか.う, つか.い, -つか.い, -づか.い` | Sử dụng, Gửi nhiệm vụ, Đặt hàng, Messenger |
-| **姉** | **CHỊ** | 8 | `し` | `あね, はは` | Chị Cả |
+| **使** | **SỬ** | 8 | `し` | `つか.う, つか.い, -つか.い, -づか.い` | Sử dụng, Gửi nhiệm vụ, Đặt hàng, Messenger |
+| **姉** | **TỶ** | 8 | `し` | `あね, はは` | Chị Cả |
 | **赤** | **XÍCH** | 7 | `せき, しゃく` | `あか, あか-, あか.い, あか.らむ, あか.らめる` | Đỏ |
-| **別** | **BIẾT** | 7 | `べつ` | `わか.れる, わ.ける` | Tách biệt, tách nhánh, phân kỳ, phân nhánh |
+| **別** | **BIỆT** | 7 | `べつ` | `わか.れる, わ.ける` | Tách biệt, tách nhánh, phân kỳ, phân nhánh |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 21. Thể sai khiến: V-させる (Bắt / Cho phép ai làm gì)
+- **Công thức:** Nhóm I: `う`→`あ+せる` (`う`→`わせる`) | Nhóm II: `る`→`させる` | `する`→`させる`, `来る`→`こさせる`
+- **Chức năng:** Cấp trên/cha mẹ bắt buộc hoặc cho phép cấp dưới/con cái làm việc gì.
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. 部長は新入社員に会議の資料を作らせました。
+     *(Trưởng phòng bảo nhân viên mới làm tài liệu cuộc họp.)*
+  2. 気分が悪いので、今日は早めに帰らせていただけませんか。
+     *(Vì thấy trong người không khỏe, xin cho phép tôi về sớm hôm nay được không ạ?)*
 
 ---
 
@@ -71,7 +71,7 @@
 1. **Ôn lại:** `お礼`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おれい** · Hán–Việt: **LỄ** — Nghĩa: **bày tỏ lòng biết ơn; cảm ơn; món quà đánh giá cao; cúi đầu**
+Cách đọc: **おれい** · Hán–Việt: **LỄ** — Nghĩa: **bày tỏ lòng biết ơn, cảm ơn, món quà đánh giá cao, cúi đầu**
 </details>
 
 2. **Ôn lại:** `歴史`
@@ -95,7 +95,7 @@ Cách đọc: **たたみ** · Hán–Việt: **ĐIỆP** — Nghĩa: **chiếu 
 5. **Ôn lại:** `世話`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せわする** · Hán–Việt: **THẾ THOẠI** — Nghĩa: **chăm sóc; để chăm sóc**
+Cách đọc: **せわする** · Hán–Việt: **THẾ THOẠI** — Nghĩa: **chăm sóc, để chăm sóc**
 </details>
 
 6. **Ôn lại:** `アクセサリー`
@@ -121,7 +121,7 @@ Cách đọc: **おく** · Hán–Việt: **ỨC** — Nghĩa: **trăm triệu*
 1. **Nhật → Việt:** `別`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **べつ** · Hán–Việt: **BIẾT** — Nghĩa: **sự khác biệt, khác biệt**
+Cách đọc: **べつ** · Hán–Việt: **BIỆT** — Nghĩa: **sự khác biệt, khác biệt**
 </details>
 
 2. **Việt → Nhật:** *em bé, trẻ sơ sinh*
@@ -139,7 +139,7 @@ Cách đọc: **あかんぼう** · Hán–Việt: **XÍCH PHƯỜNG** — Ngh�
 4. **Việt → Nhật:** *chia tay, tách ra*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **別れる** (`わかれる`) · Hán–Việt: **BIẾT**
+Tiếng Nhật: **別れる** (`わかれる`) · Hán–Việt: **BIỆT**
 </details>
 
 5. **Nhật → Việt:** `ご存じ`
@@ -151,16 +151,16 @@ Cách đọc: **ごぞんじ** · Hán–Việt: **TỒN** — Nghĩa: **biết,
 6. **Việt → Nhật:** *đường dây, dây điện*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **線** (`せん`)
+Tiếng Nhật: **線** (`せん`) · Hán–Việt: **TUYẾN**
 </details>
 
 7. **Nhật → Việt:** `移る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うつる** · Hán–Việt: **DỜI** — Nghĩa: **chuyển đi (từ một ngôi nhà); chuyển (từ một bộ phận); thay đổi**
+Cách đọc: **うつる** · Hán–Việt: **DỜI** — Nghĩa: **chuyển đi (từ một ngôi nhà), chuyển (từ một bộ phận), thay đổi**
 </details>
 
-8. **Việt → Nhật:** *sao chép (v.t.); chụp ảnh*
+8. **Việt → Nhật:** *sao chép (v.t.), chụp ảnh*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **写す** (`うつす`) · Hán–Việt: **TẢ**
@@ -175,7 +175,7 @@ Cách đọc: **じゃま** · Hán–Việt: **TÀ MA** — Nghĩa: **trở ng�
 10. **Việt → Nhật:** *bơi lội*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **水泳** (`すいえい`) · Hán–Việt: **THUỶ VỊNH**
+Tiếng Nhật: **水泳** (`すいえい`) · Hán–Việt: **THỦY VỊNH**
 </details>
 
 ### Flashcard Kanji buổi này
@@ -183,13 +183,13 @@ Tiếng Nhật: **水泳** (`すいえい`) · Hán–Việt: **THUỶ VỊNH**
 1. Chữ **使** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **SỨ** · On: `し` · Kun: `つか.う, つか.い, -つか.い, -づか.い` · Nghĩa: **Sử dụng, Gửi nhiệm vụ, Đặt hàng, Messenger**
+Hán–Việt: **SỬ** · On: `し` · Kun: `つか.う, つか.い, -つか.い, -づか.い` · Nghĩa: **Sử dụng, Gửi nhiệm vụ, Đặt hàng, Messenger**
 </details>
 
 2. Chữ **姉** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHỊ** · On: `し` · Kun: `あね, はは` · Nghĩa: **Chị Cả**
+Hán–Việt: **TỶ** · On: `し` · Kun: `あね, はは` · Nghĩa: **Chị Cả**
 </details>
 
 3. Chữ **赤** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
@@ -201,7 +201,7 @@ Hán–Việt: **XÍCH** · On: `せき, しゃく` · Kun: `あか, あか-, �
 4. Chữ **別** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **BIẾT** · On: `べつ` · Kun: `わか.れる, わ.ける` · Nghĩa: **Tách biệt, tách nhánh, phân kỳ, phân nhánh**
+Hán–Việt: **BIỆT** · On: `べつ` · Kun: `わか.れる, わ.ける` · Nghĩa: **Tách biệt, tách nhánh, phân kỳ, phân nhánh**
 </details>
 
 ---

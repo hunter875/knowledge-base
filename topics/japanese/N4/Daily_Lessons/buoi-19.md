@@ -25,13 +25,13 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **起こす** | `おこす` | KHỞI | đánh thức (ai đó) dậy |
-| 2 | **開く** | `ひらく` | KHAI | để mở; tổ chức (một sự kiện) |
-| 3 | **決まる** | `きまる` | QUYẾT | được thiết lập; đã sửa (v.i.) |
+| 2 | **開く** | `ひらく` | KHAI | mở, tổ chức (một sự kiện) |
+| 3 | **決まる** | `きまる` | QUYẾT | được thiết lập, đã sửa (v.i.) |
 | 4 | **食事** | `しょくじする` | THỰC SỰ | bữa ăn |
-| 5 | **絹** | `きぬ` | - | lụa |
+| 5 | **絹** | `きぬ` | QUYÊN | lụa |
 | 6 | **～おき** | `～おき` | - | sau mỗi ~ |
 | 7 | **途中** | `とちゅう` | ĐỒ TRUNG | trên đường, giữa chừng |
-| 8 | **見える** | `みえる` | KIẾN | được nhìn thấy; -- ý nghĩa động từ lịch sự 来る (くる) -- |
+| 8 | **見える** | `みえる` | KIẾN | được nhìn thấy, -- ý nghĩa động từ lịch sự 来る (くる) -- |
 | 9 | **見つける** | `みつける` | KIẾN | khám phá, tìm thấy (v.t.) |
 | 10 | **簡単** | `かんたん` | GIẢN ĐƠN | đơn giản |
 | 11 | **決して** | `けっして` | QUYẾT | không bao giờ |
@@ -42,21 +42,21 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **開** | **KHAI** | 12 | `かい` | `ひら.く, ひら.き, -びら.き, ひら.ける, あ.く, あ.ける` | Mở ra, mở ra, mở ra |
-| **起** | **KHỞI** | 10 | `き` | `お.きる, お.こる, お.こす, おこ.す, た.つ` | Rouse, Dậy đi, Dậy đi |
+| **開** | **KHAI** | 12 | `かい` | `ひら.く, ひら.き, -びら.き, ひら.ける, あ.く, あ.ける` | Mở ra |
+| **起** | **KHỞI** | 10 | `き` | `お.きる, お.こる, お.こす, おこ.す, た.つ` | Rouse, Dậy đi |
 | **走** | **TẨU** | 7 | `そう` | `はし.る` | Chạy |
 | **旅** | **LỮ** | 10 | `りょ` | `たび` | Chuyến đi, du lịch |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
-- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
-- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
+### 17. ～ように (Để đạt trạng thái / khả năng)
+- **Công thức:** `V-khả năng / V-ない / Tự động từ` + `ように`
+- **Chức năng:** Diễn tả mục đích là một trạng thái hoặc năng lực không thể dùng ý chí thực hiện ngay lập tức (thường đi với động từ khả năng, phủ định).
 - **Ví dụ:**
-  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
-     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
-  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
-     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+  1. 後ろの席の人にも聞こえるように、大きい声で話しました。
+     *(Tôi đã nói giọng to để người ngồi hàng ghế sau cũng có thể nghe thấy.)*
+  2. 忘れないように、スマホにメモしておきます。
+     *(Tôi sẽ ghi chú vào điện thoại để không bị quên.)*
 
 ---
 
@@ -98,7 +98,7 @@ Cách đọc: **おわり** · Hán–Việt: **CHUNG** — Nghĩa: **kết thú
 Cách đọc: **おこす** · Hán–Việt: **KHỞI** — Nghĩa: **đánh thức (ai đó) dậy**
 </details>
 
-2. **Việt → Nhật:** *để mở; tổ chức (một sự kiện)*
+2. **Việt → Nhật:** *mở, tổ chức (một sự kiện)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **開く** (`ひらく`) · Hán–Việt: **KHAI**
@@ -107,7 +107,7 @@ Tiếng Nhật: **開く** (`ひらく`) · Hán–Việt: **KHAI**
 3. **Nhật → Việt:** `決まる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập; đã sửa (v.i.)**
+Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập, đã sửa (v.i.)**
 </details>
 
 4. **Việt → Nhật:** *bữa ăn*
@@ -119,7 +119,7 @@ Tiếng Nhật: **食事** (`しょくじする`) · Hán–Việt: **THỰC S�
 5. **Nhật → Việt:** `絹`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きぬ** — Nghĩa: **lụa**
+Cách đọc: **きぬ** · Hán–Việt: **QUYÊN** — Nghĩa: **lụa**
 </details>
 
 6. **Việt → Nhật:** *sau mỗi ~*
@@ -134,7 +134,7 @@ Tiếng Nhật: **～おき** (`～おき`)
 Cách đọc: **とちゅう** · Hán–Việt: **ĐỒ TRUNG** — Nghĩa: **trên đường, giữa chừng**
 </details>
 
-8. **Việt → Nhật:** *được nhìn thấy; -- ý nghĩa động từ lịch sự 来る (くる) --*
+8. **Việt → Nhật:** *được nhìn thấy, -- ý nghĩa động từ lịch sự 来る (くる) --*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **見える** (`みえる`) · Hán–Việt: **KIẾN**
@@ -157,13 +157,13 @@ Tiếng Nhật: **簡単** (`かんたん`) · Hán–Việt: **GIẢN ĐƠN**
 1. Chữ **開** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHAI** · On: `かい` · Kun: `ひら.く, ひら.き, -びら.き, ひら.ける, あ.く, あ.ける` · Nghĩa: **Mở ra, mở ra, mở ra**
+Hán–Việt: **KHAI** · On: `かい` · Kun: `ひら.く, ひら.き, -びら.き, ひら.ける, あ.く, あ.ける` · Nghĩa: **Mở ra**
 </details>
 
 2. Chữ **起** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHỞI** · On: `き` · Kun: `お.きる, お.こる, お.こす, おこ.す, た.つ` · Nghĩa: **Rouse, Dậy đi, Dậy đi**
+Hán–Việt: **KHỞI** · On: `き` · Kun: `お.きる, お.こる, お.こす, おこ.す, た.つ` · Nghĩa: **Rouse, Dậy đi**
 </details>
 
 3. Chữ **走** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

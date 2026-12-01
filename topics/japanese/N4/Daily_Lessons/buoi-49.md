@@ -24,18 +24,18 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **地震** | `じしん` | ĐỊA ? | trận động đất |
-| 2 | **点** | `てん` | ĐIỂM | điểm, điểm, thứ hạng; điểm, dấu chấm |
-| 3 | **痩せる** | `やせる` | - | để giảm cân |
+| 1 | **地震** | `じしん` | ĐỊA CHẤN | trận động đất |
+| 2 | **点** | `てん` | ĐIỂM | điểm, thứ hạng, dấu chấm |
+| 3 | **痩せる** | `やせる` | SẤU | giảm cân |
 | 4 | **～(に) よると** | `～(に) よると` | - | theo ~ |
 | 5 | **翻訳** | `ほんやく` | PHIÊN DỊCH | bản dịch |
-| 6 | **払う** | `はらう` | PHẤT | để trả tiền |
+| 6 | **払う** | `はらう` | PHẤT | trả tiền |
 | 7 | **おいでになる** | `おいでになる` | - | (hon.) được |
 | 8 | **負ける** | `まける` | PHỤ | thua (một trò chơi) (v.i.), bị đánh bại |
 | 9 | **続ける** | `つづける` | TỤC | tiếp tục, theo kịp |
 | 10 | **間違える** | `まちがえる` | GIAN VI | phạm sai lầm |
 | 11 | **進む** | `すすむ` | TIẾN | tiến lên, tiến tới |
-| 12 | **訳** | `わけ` | DỊCH | lý do; lời giải thích |
+| 12 | **訳** | `わけ` | DỊCH | lý do, lời giải thích |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -69,7 +69,7 @@
 1. **Ôn lại:** `お礼`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おれい** · Hán–Việt: **LỄ** — Nghĩa: **bày tỏ lòng biết ơn; cảm ơn; món quà đánh giá cao; cúi đầu**
+Cách đọc: **おれい** · Hán–Việt: **LỄ** — Nghĩa: **bày tỏ lòng biết ơn, cảm ơn, món quà đánh giá cao, cúi đầu**
 </details>
 
 2. **Ôn lại:** `歴史`
@@ -95,10 +95,10 @@ Cách đọc: **たたみ** · Hán–Việt: **ĐIỆP** — Nghĩa: **chiếu 
 1. **Nhật → Việt:** `地震`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じしん** · Hán–Việt: **ĐỊA ?** — Nghĩa: **trận động đất**
+Cách đọc: **じしん** · Hán–Việt: **ĐỊA CHẤN** — Nghĩa: **trận động đất**
 </details>
 
-2. **Việt → Nhật:** *điểm, điểm, thứ hạng; điểm, dấu chấm*
+2. **Việt → Nhật:** *điểm, thứ hạng, dấu chấm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **点** (`てん`) · Hán–Việt: **ĐIỂM**
@@ -107,7 +107,7 @@ Tiếng Nhật: **点** (`てん`) · Hán–Việt: **ĐIỂM**
 3. **Nhật → Việt:** `痩せる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やせる** — Nghĩa: **để giảm cân**
+Cách đọc: **やせる** · Hán–Việt: **SẤU** — Nghĩa: **giảm cân**
 </details>
 
 4. **Việt → Nhật:** *theo ~*
@@ -122,7 +122,7 @@ Tiếng Nhật: **～(に) よると** (`～(に) よると`)
 Cách đọc: **ほんやく** · Hán–Việt: **PHIÊN DỊCH** — Nghĩa: **bản dịch**
 </details>
 
-6. **Việt → Nhật:** *để trả tiền*
+6. **Việt → Nhật:** *trả tiền*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **払う** (`はらう`) · Hán–Việt: **PHẤT**

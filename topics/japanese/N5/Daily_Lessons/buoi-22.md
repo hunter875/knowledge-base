@@ -29,13 +29,13 @@
 | 3 | **～杯** | `～はい` | BÔI | quầy tính tiền cốc |
 | 4 | **問題** | `もんだい` | VẤN ĐỀ | một vấn đề |
 | 5 | **シャツ** | `シャツ` | - | áo sơ mi |
-| 6 | **使う** | `つかう` | SỨ | để sử dụng |
-| 7 | **映画** | `えいが` | ÁNH HỌA | phim, phim |
+| 6 | **使う** | `つかう` | SỬ | sử dụng |
+| 7 | **映画** | `えいが` | ÁNH HỌA | phim |
 | 8 | **飛ぶ** | `とぶ` | PHI | bay, nhảy |
-| 9 | **切る** | `きる` | THIẾT | để cắt; cúp máy (điện thoại) |
-| 10 | **渡す** | `わたす` | ĐÒ | giao (cái gì) qua (v.t.); để vượt qua |
-| 11 | **言葉** | `ことば` | NGÔN DIỆP | ngôn ngữ; từ); (các) biểu thức |
-| 12 | **鼻** | `はな` | - | mũi |
+| 9 | **切る** | `きる` | THIẾT | cắt, cúp máy (điện thoại) |
+| 10 | **渡す** | `わたす` | ĐÒ | giao (cái gì) qua (v.t.), để vượt qua |
+| 11 | **言葉** | `ことば` | NGÔN DIỆP | ngôn ngữ, từ), (các) biểu thức |
+| 12 | **鼻** | `はな` | TỴ | mũi |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -65,7 +65,7 @@
 1. **Ôn lại:** `大きい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おおきい** · Hán–Việt: **ĐẠI** — Nghĩa: **lớn, lớn**
+Cách đọc: **おおきい** · Hán–Việt: **ĐẠI** — Nghĩa: **lớn**
 </details>
 
 2. **Ôn lại:** `大きな`
@@ -83,13 +83,13 @@ Cách đọc: **おおぜい** · Hán–Việt: **ĐẠI THẾ** — Nghĩa: **
 4. **Ôn lại:** `大学`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいがく** · Hán–Việt: **ĐẠI HỌC** — Nghĩa: **đại học; trường đại học**
+Cách đọc: **だいがく** · Hán–Việt: **ĐẠI HỌC** — Nghĩa: **đại học, trường đại học**
 </details>
 
 5. **Ôn lại:** `椅子`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いす** · Hán–Việt: **? TÍ** — Nghĩa: **ghế**
+Cách đọc: **いす** · Hán–Việt: **Ỷ TỬ** — Nghĩa: **ghế**
 </details>
 
 6. **Ôn lại:** `お母さん`
@@ -101,7 +101,7 @@ Cách đọc: **おかあさん** · Hán–Việt: **MẪU** — Nghĩa: **mẹ
 7. **Ôn lại:** `お菓子`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おかし** · Hán–Việt: **QUẢ TÍ** — Nghĩa: **bánh kẹo, đồ ngọt, đồ ăn nhẹ**
+Cách đọc: **おかし** · Hán–Việt: **QUẢ TỬ** — Nghĩa: **bánh kẹo, đồ ngọt, đồ ăn nhẹ**
 </details>
 
 8. **Ôn lại:** `伯父; 叔父さん`
@@ -142,16 +142,16 @@ Tiếng Nhật: **問題** (`もんだい`) · Hán–Việt: **VẤN ĐỀ**
 Cách đọc: **シャツ** — Nghĩa: **áo sơ mi**
 </details>
 
-6. **Việt → Nhật:** *để sử dụng*
+6. **Việt → Nhật:** *sử dụng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **使う** (`つかう`) · Hán–Việt: **SỨ**
+Tiếng Nhật: **使う** (`つかう`) · Hán–Việt: **SỬ**
 </details>
 
 7. **Nhật → Việt:** `映画`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えいが** · Hán–Việt: **ÁNH HỌA** — Nghĩa: **phim, phim**
+Cách đọc: **えいが** · Hán–Việt: **ÁNH HỌA** — Nghĩa: **phim**
 </details>
 
 8. **Việt → Nhật:** *bay, nhảy*
@@ -163,10 +163,10 @@ Tiếng Nhật: **飛ぶ** (`とぶ`) · Hán–Việt: **PHI**
 9. **Nhật → Việt:** `切る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きる** · Hán–Việt: **THIẾT** — Nghĩa: **để cắt; cúp máy (điện thoại)**
+Cách đọc: **きる** · Hán–Việt: **THIẾT** — Nghĩa: **cắt, cúp máy (điện thoại)**
 </details>
 
-10. **Việt → Nhật:** *giao (cái gì) qua (v.t.); để vượt qua*
+10. **Việt → Nhật:** *giao (cái gì) qua (v.t.), để vượt qua*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **渡す** (`わたす`) · Hán–Việt: **ĐÒ**

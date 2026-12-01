@@ -25,16 +25,16 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **ガソリンスタンド** | `ガソリンスタンド` | - | trạm xăng, trạm dịch vụ |
-| 2 | **慣れる** | `なれる` | QUEN | để phát triển quen với |
-| 3 | **間に合う** | `まにあう` | GIAN HỢP | để kịp thời cho |
+| 2 | **慣れる** | `なれる` | QUEN | phát triển quen với |
+| 3 | **間に合う** | `まにあう` | GIAN HỢP | kịp thời cho |
 | 4 | **予約** | `よやく` | DỰ ƯỚC | đặt phòng |
-| 5 | **隅** | `すみ` | - | góc |
+| 5 | **隅** | `すみ` | NGUNG | góc |
 | 6 | **髪** | `かみ` | PHÁT | tóc |
-| 7 | **丁寧** | `ていねい` | ĐINH ? | lịch sự, nhã nhặn, cẩn thận |
-| 8 | **もらう** | `もらう` | - | để nhận |
-| 9 | **なるほど** | `なるほど` | - | Tôi hiểu rồi; Bây giờ tôi đã hiểu |
-| 10 | **息子** | `むすこ` | TỨC TÍ | (khiêm tốn) con trai |
-| 11 | **下げる** | `さげる` | HẠ | xuống thấp (v.t.); treo |
+| 7 | **丁寧** | `ていねい` | ĐINH NINH | lịch sự, nhã nhặn, cẩn thận |
+| 8 | **もらう** | `もらう` | - | nhận |
+| 9 | **なるほど** | `なるほど` | - | Tôi hiểu rồi, Bây giờ tôi đã hiểu |
+| 10 | **息子** | `むすこ` | TỨC TỬ | (khiêm tốn) con trai |
+| 11 | **下げる** | `さげる` | HẠ | xuống thấp (v.t.), treo |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -47,14 +47,14 @@
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 22. ～ので (Vì... nên... - Lịch sự, khách quan)
+- **Công thức:** `V/Aい [Thể thông thường]` + `ので` | `Aな/N` + `なので`
+- **Chức năng:** Nêu nguyên nhân khách quan, sắc thái nhẹ nhàng và lịch sự hơn `から`, rất hay dùng khi xin phép, giải thích ở công sở.
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. 電車が遅れたので、会議に間に合いませんでした。
+     *(Vì tàu bị trễ nên tôi đã không kịp cuộc họp.)*
+  2. ここは静かなので、勉強するのにちょうどいいです。
+     *(Chỗ này yên tĩnh nên rất thích hợp để học bài.)*
 
 ---
 
@@ -97,7 +97,7 @@ Cách đọc: **まじめ** · Hán–Việt: **CHÂN DIỆN MỤC** — Nghĩa:
 6. **Ôn lại:** `急行`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きゅうこう** · Hán–Việt: **CẤP HÀNG** — Nghĩa: **tàu tốc hành hoặc xe buýt**
+Cách đọc: **きゅうこう** · Hán–Việt: **CẤP HÀNH** — Nghĩa: **tàu tốc hành hoặc xe buýt**
 </details>
 
 7. **Ôn lại:** `仕方`
@@ -109,7 +109,7 @@ Cách đọc: **しかた** · Hán–Việt: **SĨ PHƯƠNG** — Nghĩa: **cá
 8. **Ôn lại:** `両方`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りょうほう** · Hán–Việt: **LƯỠNG PHƯƠNG** — Nghĩa: **cả hai bên, cả hai bên**
+Cách đọc: **りょうほう** · Hán–Việt: **LƯỠNG PHƯƠNG** — Nghĩa: **cả hai bên**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -120,7 +120,7 @@ Cách đọc: **りょうほう** · Hán–Việt: **LƯỠNG PHƯƠNG** — Ng
 Cách đọc: **ガソリンスタンド** — Nghĩa: **trạm xăng, trạm dịch vụ**
 </details>
 
-2. **Việt → Nhật:** *để phát triển quen với*
+2. **Việt → Nhật:** *phát triển quen với*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **慣れる** (`なれる`) · Hán–Việt: **QUEN**
@@ -129,7 +129,7 @@ Tiếng Nhật: **慣れる** (`なれる`) · Hán–Việt: **QUEN**
 3. **Nhật → Việt:** `間に合う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **để kịp thời cho**
+Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **kịp thời cho**
 </details>
 
 4. **Việt → Nhật:** *đặt phòng*
@@ -141,7 +141,7 @@ Tiếng Nhật: **予約** (`よやく`) · Hán–Việt: **DỰ ƯỚC**
 5. **Nhật → Việt:** `隅`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すみ** — Nghĩa: **góc**
+Cách đọc: **すみ** · Hán–Việt: **NGUNG** — Nghĩa: **góc**
 </details>
 
 6. **Việt → Nhật:** *tóc*
@@ -153,10 +153,10 @@ Tiếng Nhật: **髪** (`かみ`) · Hán–Việt: **PHÁT**
 7. **Nhật → Việt:** `丁寧`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ていねい** · Hán–Việt: **ĐINH ?** — Nghĩa: **lịch sự, nhã nhặn, cẩn thận**
+Cách đọc: **ていねい** · Hán–Việt: **ĐINH NINH** — Nghĩa: **lịch sự, nhã nhặn, cẩn thận**
 </details>
 
-8. **Việt → Nhật:** *để nhận*
+8. **Việt → Nhật:** *nhận*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **もらう** (`もらう`)
@@ -165,13 +165,13 @@ Tiếng Nhật: **もらう** (`もらう`)
 9. **Nhật → Việt:** `なるほど`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なるほど** — Nghĩa: **Tôi hiểu rồi; Bây giờ tôi đã hiểu**
+Cách đọc: **なるほど** — Nghĩa: **Tôi hiểu rồi, Bây giờ tôi đã hiểu**
 </details>
 
 10. **Việt → Nhật:** *(khiêm tốn) con trai*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **息子** (`むすこ`) · Hán–Việt: **TỨC TÍ**
+Tiếng Nhật: **息子** (`むすこ`) · Hán–Việt: **TỨC TỬ**
 </details>
 
 ### Flashcard Kanji buổi này

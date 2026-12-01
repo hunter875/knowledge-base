@@ -24,20 +24,20 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **行く** | `いく; ゆく` | HÀNG | đi |
-| 2 | **去年** | `きょねん` | KHỨ NÊN | năm ngoái |
-| 3 | **銀行** | `ぎんこう` | NGÂN HÀNG | ngân hàng |
+| 1 | **行く** | `いく; ゆく` | HÀNH | đi |
+| 2 | **去年** | `きょねん` | KHỨ NIÊN | năm ngoái |
+| 3 | **銀行** | `ぎんこう` | NGÂN HÀNH | ngân hàng |
 | 4 | **来る** | `くる` | LAI | tới |
-| 5 | **今年** | `ことし` | KIM NÊN | năm nay |
-| 6 | **さ来年** | `さらいねん` | LAI NÊN | năm sau tiếp theo |
-| 7 | **年** | `とし` | NÊN | năm, tuổi |
+| 5 | **今年** | `ことし` | KIM NIÊN | năm nay |
+| 6 | **さ来年** | `さらいねん` | LAI NIÊN | năm sau tiếp theo |
+| 7 | **年** | `とし` | NIÊN | năm, tuổi |
 | 8 | **涼しい** | `すずしい` | LƯƠNG | mát mẻ, sảng khoái (liên quan đến thời tiết) |
-| 9 | **そば** | `そば` | - | gần, gần, bên cạnh; Mì kiều mạch truyền thống Nhật Bản |
-| 10 | **浴びる** | `あびる` | - | tắm, tắm |
+| 9 | **そば** | `そば` | - | gần, bên cạnh, Mì kiều mạch truyền thống Nhật Bản |
+| 10 | **浴びる** | `あびる` | DỤC | tắm |
 | 11 | **あれ** | `あれ` | - | cái đó (đằng kia) |
 | 12 | **どう** | `どう` | - | như thế nào, bằng cách nào |
-| 13 | **強い** | `つよい` | CÀNG | mạnh mẽ, mạnh mẽ |
-| 14 | **砂糖** | `さとう` | ? ĐƯỜNG | đường |
+| 13 | **強い** | `つよい` | CƯỜNG | mạnh mẽ |
+| 14 | **砂糖** | `さとう` | SA ĐƯỜNG | đường |
 | 15 | **鳥** | `とり` | ĐIỂU | gà (lit., chim) |
 | 16 | **かかる** | `かかる` | - | cần (lượng thời gian, tiền bạc) (v.i.) |
 | 17 | **晩** | `ばん` | VÃN | buổi tối |
@@ -47,9 +47,9 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **行** | **HÀNG** | 6 | `こう, ぎょう, あん` | `い.く, ゆ.く, -ゆ.き, -ゆき, -い.き, -いき, おこな.う, おこ.なう` | Đi, Hành Trình, Tiến Hành, Tiến Hành |
+| **行** | **HÀNH** | 6 | `こう, ぎょう, あん` | `い.く, ゆ.く, -ゆ.き, -ゆき, -い.き, -いき, おこな.う, おこ.なう` | Đi, Hành Trình, Tiến Hành |
 | **来** | **LAI** | 7 | `らい, たい` | `く.る, きた.る, きた.す, き.たす, き.たる, き, こ` | Đến, Đến hạn, Tiếp theo, Nguyên nhân |
-| **年** | **NÊN** | 6 | `ねん` | `とし` | Năm, Đếm Năm |
+| **年** | **NIÊN** | 6 | `ねん` | `とし` | Năm, Đếm Năm |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -78,7 +78,7 @@
 1. **Ôn lại:** `先`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai; gần đây, trước đó**
+Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai, gần đây, trước đó**
 </details>
 
 2. **Ôn lại:** `先月`
@@ -96,7 +96,7 @@ Cách đọc: **せんしゅう** · Hán–Việt: **TIÊN CHU** — Nghĩa: **
 4. **Ôn lại:** `先生`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんせい** · Hán–Việt: **TIÊN SINH** — Nghĩa: **giáo viên, giáo sư; bậc thầy; bác sĩ**
+Cách đọc: **せんせい** · Hán–Việt: **TIÊN SINH** — Nghĩa: **giáo viên, giáo sư, bậc thầy, bác sĩ**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -104,19 +104,19 @@ Cách đọc: **せんせい** · Hán–Việt: **TIÊN SINH** — Nghĩa: **gi
 1. **Nhật → Việt:** `行く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNG** — Nghĩa: **đi**
+Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNH** — Nghĩa: **đi**
 </details>
 
 2. **Việt → Nhật:** *năm ngoái*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **去年** (`きょねん`) · Hán–Việt: **KHỨ NÊN**
+Tiếng Nhật: **去年** (`きょねん`) · Hán–Việt: **KHỨ NIÊN**
 </details>
 
 3. **Nhật → Việt:** `銀行`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNG** — Nghĩa: **ngân hàng**
+Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNH** — Nghĩa: **ngân hàng**
 </details>
 
 4. **Việt → Nhật:** *tới*
@@ -128,19 +128,19 @@ Tiếng Nhật: **来る** (`くる`) · Hán–Việt: **LAI**
 5. **Nhật → Việt:** `今年`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ことし** · Hán–Việt: **KIM NÊN** — Nghĩa: **năm nay**
+Cách đọc: **ことし** · Hán–Việt: **KIM NIÊN** — Nghĩa: **năm nay**
 </details>
 
 6. **Việt → Nhật:** *năm sau tiếp theo*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **さ来年** (`さらいねん`) · Hán–Việt: **LAI NÊN**
+Tiếng Nhật: **さ来年** (`さらいねん`) · Hán–Việt: **LAI NIÊN**
 </details>
 
 7. **Nhật → Việt:** `年`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とし** · Hán–Việt: **NÊN** — Nghĩa: **năm, tuổi**
+Cách đọc: **とし** · Hán–Việt: **NIÊN** — Nghĩa: **năm, tuổi**
 </details>
 
 8. **Việt → Nhật:** *mát mẻ, sảng khoái (liên quan đến thời tiết)*
@@ -152,13 +152,13 @@ Tiếng Nhật: **涼しい** (`すずしい`) · Hán–Việt: **LƯƠNG**
 9. **Nhật → Việt:** `そば`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そば** — Nghĩa: **gần, gần, bên cạnh; Mì kiều mạch truyền thống Nhật Bản**
+Cách đọc: **そば** — Nghĩa: **gần, bên cạnh, Mì kiều mạch truyền thống Nhật Bản**
 </details>
 
-10. **Việt → Nhật:** *tắm, tắm*
+10. **Việt → Nhật:** *tắm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **浴びる** (`あびる`)
+Tiếng Nhật: **浴びる** (`あびる`) · Hán–Việt: **DỤC**
 </details>
 
 ### Flashcard Kanji buổi này
@@ -166,7 +166,7 @@ Tiếng Nhật: **浴びる** (`あびる`)
 1. Chữ **行** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HÀNG** · On: `こう, ぎょう, あん` · Kun: `い.く, ゆ.く, -ゆ.き, -ゆき, -い.き, -いき, おこな.う, おこ.なう` · Nghĩa: **Đi, Hành Trình, Tiến Hành, Tiến Hành**
+Hán–Việt: **HÀNH** · On: `こう, ぎょう, あん` · Kun: `い.く, ゆ.く, -ゆ.き, -ゆき, -い.き, -いき, おこな.う, おこ.なう` · Nghĩa: **Đi, Hành Trình, Tiến Hành**
 </details>
 
 2. Chữ **来** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
@@ -178,7 +178,7 @@ Hán–Việt: **LAI** · On: `らい, たい` · Kun: `く.る, きた.る, き
 3. Chữ **年** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NÊN** · On: `ねん` · Kun: `とし` · Nghĩa: **Năm, Đếm Năm**
+Hán–Việt: **NIÊN** · On: `ねん` · Kun: `とし` · Nghĩa: **Năm, Đếm Năm**
 </details>
 
 ---

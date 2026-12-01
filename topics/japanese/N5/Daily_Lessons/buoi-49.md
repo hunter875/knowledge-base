@@ -27,15 +27,15 @@
 | 1 | **時間** | `じかん` | THỜI GIAN | thời gian |
 | 2 | **～時間** | `～じかん` | THỜI GIAN | ~ giờ |
 | 3 | **～週間** | `～しゅうかん` | CHU GIAN | ~ tuần |
-| 4 | **美味しい** | `おいしい` | MỈ VỊ | ngon, ngon |
-| 5 | **多分** | `たぶん` | ĐA PHÂN | có lẽ, có lẽ, có lẽ |
+| 4 | **美味しい** | `おいしい` | MỈ VỊ | ngon |
+| 5 | **多分** | `たぶん` | ĐA PHÂN | có lẽ |
 | 6 | **レコード** | `レコード` | - | kỷ lục |
 | 7 | **黒** | `くろ` | HẮC | màu đen |
 | 8 | **ラジオ** | `ラジオ` | - | đài phát thanh |
 | 9 | **右** | `みぎ` | HỮU | bên tay phải |
-| 10 | **遊ぶ** | `あそぶ` | DU | để chơi; dành thời gian một cách vui vẻ; đi chơi |
-| 11 | **コピーする** | `コピーする` | - | để sao chép |
-| 12 | **隣** | `となり` | LÂN | bên cạnh, bên cạnh |
+| 10 | **遊ぶ** | `あそぶ` | DU | chơi, dành thời gian một cách vui vẻ, đi chơi |
+| 11 | **コピーする** | `コピーする` | - | sao chép |
+| 12 | **隣** | `となり` | LÂN | bên cạnh |
 | 13 | **動物** | `どうぶつ` | ĐỘNG VẬT | động vật |
 | 14 | **いくつ** | `いくつ` | - | bao nhiêu, bao nhiêu tuổi |
 
@@ -72,13 +72,13 @@ Cách đọc: **うまれる** · Hán–Việt: **SINH** — Nghĩa: **sắp đ
 2. **Ôn lại:** `生徒`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せいと** · Hán–Việt: **SINH ĐỒ** — Nghĩa: **sinh viên; học sinh**
+Cách đọc: **せいと** · Hán–Việt: **SINH ĐỒ** — Nghĩa: **sinh viên, học sinh**
 </details>
 
 3. **Ôn lại:** `誕生日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たんじょうび** · Hán–Việt: **? SINH NHẬT** — Nghĩa: **sinh nhật**
+Cách đọc: **たんじょうび** · Hán–Việt: **ĐẢN SINH NHẬT** — Nghĩa: **sinh nhật**
 </details>
 
 4. **Ôn lại:** `留学生`
@@ -107,7 +107,7 @@ Tiếng Nhật: **～時間** (`～じかん`) · Hán–Việt: **THỜI GIAN**
 Cách đọc: **～しゅうかん** · Hán–Việt: **CHU GIAN** — Nghĩa: **~ tuần**
 </details>
 
-4. **Việt → Nhật:** *ngon, ngon*
+4. **Việt → Nhật:** *ngon*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **美味しい** (`おいしい`) · Hán–Việt: **MỈ VỊ**
@@ -116,7 +116,7 @@ Tiếng Nhật: **美味しい** (`おいしい`) · Hán–Việt: **MỈ VỊ*
 5. **Nhật → Việt:** `多分`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たぶん** · Hán–Việt: **ĐA PHÂN** — Nghĩa: **có lẽ, có lẽ, có lẽ**
+Cách đọc: **たぶん** · Hán–Việt: **ĐA PHÂN** — Nghĩa: **có lẽ**
 </details>
 
 6. **Việt → Nhật:** *kỷ lục*
@@ -143,7 +143,7 @@ Tiếng Nhật: **ラジオ** (`ラジオ`)
 Cách đọc: **みぎ** · Hán–Việt: **HỮU** — Nghĩa: **bên tay phải**
 </details>
 
-10. **Việt → Nhật:** *để chơi; dành thời gian một cách vui vẻ; đi chơi*
+10. **Việt → Nhật:** *chơi, dành thời gian một cách vui vẻ, đi chơi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **遊ぶ** (`あそぶ`) · Hán–Việt: **DU**

@@ -24,24 +24,24 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **椅子** | `いす` | ? TÍ | ghế |
+| 1 | **椅子** | `いす` | Ỷ TỬ | ghế |
 | 2 | **お母さん** | `おかあさん` | MẪU | mẹ (trang trọng) |
-| 3 | **お菓子** | `おかし` | QUẢ TÍ | bánh kẹo, đồ ngọt, đồ ăn nhẹ |
+| 3 | **お菓子** | `おかし` | QUẢ TỬ | bánh kẹo, đồ ngọt, đồ ăn nhẹ |
 | 4 | **伯父; 叔父さん** | `おじさん` | BÁ PHỤ THÚC PHỤ | chú, người đàn ông trung niên |
 | 5 | **お父さん** | `おとうさん` | PHỤ | cha (trang trọng) |
-| 6 | **男の子** | `おとこのこ` | NAM TÍ | cậu bé |
+| 6 | **男の子** | `おとこのこ` | NAM TỬ | cậu bé |
 | 7 | **大人** | `おとな` | ĐẠI NHÂN | người lớn |
 | 8 | **熱い** | `あつい` | NHIỆT | nóng (vật thể) |
 | 9 | **静か** | `しずか` | TĨNH | yên tĩnh, bình tĩnh |
 | 10 | **～屋** | `～や` | ỐC | ~ cửa hàng |
 | 11 | **青** | `あお` | THANH | màu xanh |
-| 12 | **子供** | `こども` | TÍ CUNG | con |
-| 13 | **消す** | `けす` | TIÊU | xóa, xóa, tắt nguồn |
-| 14 | **豚肉** | `ぶたにく` | ? NHỤC | thịt lợn |
+| 12 | **子供** | `こども` | TỬ CUNG | con |
+| 13 | **消す** | `けす` | TIÊU | xóa, tắt nguồn |
+| 14 | **豚肉** | `ぶたにく` | ĐỒN NHỤC | thịt lợn |
 | 15 | **耳** | `みみ` | NHĨ | tai |
 | 16 | **歩く** | `あるく` | BỘ | đi bộ |
-| 17 | **終る** | `おわる` | CHUNG | kết thúc, kết thúc |
-| 18 | **うち** | `うち` | - | nhà; căn nhà; chỗ của tôi |
+| 17 | **終る** | `おわる` | CHUNG | kết thúc |
+| 18 | **うち** | `うち` | - | nhà, căn nhà, chỗ của tôi |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -50,7 +50,7 @@
 | **人** | **NHÂN** | 2 | `じん, にん` | `ひと, -り, -と` | Người |
 | **父** | **PHỤ** | 4 | `ふ` | `ちち` | Cha |
 | **母** | **MẪU** | 5 | `ぼ` | `はは, も` | Mẹ |
-| **子** | **TÍ** | 3 | `し, す, つ` | `こ, -こ, ね` | Đứa trẻ, Cung chuột, 11 giờ đêm - 1 giờ sáng, Cung hoàng đạo đầu tiên của Trung Quốc |
+| **子** | **TỬ** | 3 | `し, す, つ` | `こ, -こ, ね` | Đứa trẻ, Cung chuột, 11 giờ đêm - 1 giờ sáng, Cung hoàng đạo đầu tiên của Trung Quốc |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -84,7 +84,7 @@ Cách đọc: **はなし** · Hán–Việt: **THOẠI** — Nghĩa: **nói chu
 3. **Ôn lại:** `話す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はなす** · Hán–Việt: **THOẠI** — Nghĩa: **để nói**
+Cách đọc: **はなす** · Hán–Việt: **THOẠI** — Nghĩa: **nói**
 </details>
 
 4. **Ôn lại:** `私`
@@ -98,7 +98,7 @@ Cách đọc: **わたくし** · Hán–Việt: **TƯ** — Nghĩa: **Tôi (ch�
 1. **Nhật → Việt:** `椅子`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いす** · Hán–Việt: **? TÍ** — Nghĩa: **ghế**
+Cách đọc: **いす** · Hán–Việt: **Ỷ TỬ** — Nghĩa: **ghế**
 </details>
 
 2. **Việt → Nhật:** *mẹ (trang trọng)*
@@ -110,7 +110,7 @@ Tiếng Nhật: **お母さん** (`おかあさん`) · Hán–Việt: **MẪU**
 3. **Nhật → Việt:** `お菓子`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おかし** · Hán–Việt: **QUẢ TÍ** — Nghĩa: **bánh kẹo, đồ ngọt, đồ ăn nhẹ**
+Cách đọc: **おかし** · Hán–Việt: **QUẢ TỬ** — Nghĩa: **bánh kẹo, đồ ngọt, đồ ăn nhẹ**
 </details>
 
 4. **Việt → Nhật:** *chú, người đàn ông trung niên*
@@ -128,7 +128,7 @@ Cách đọc: **おとうさん** · Hán–Việt: **PHỤ** — Nghĩa: **cha 
 6. **Việt → Nhật:** *cậu bé*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **男の子** (`おとこのこ`) · Hán–Việt: **NAM TÍ**
+Tiếng Nhật: **男の子** (`おとこのこ`) · Hán–Việt: **NAM TỬ**
 </details>
 
 7. **Nhật → Việt:** `大人`
@@ -178,7 +178,7 @@ Hán–Việt: **MẪU** · On: `ぼ` · Kun: `はは, も` · Nghĩa: **Mẹ**
 4. Chữ **子** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TÍ** · On: `し, す, つ` · Kun: `こ, -こ, ね` · Nghĩa: **Đứa trẻ, Cung chuột, 11 giờ đêm - 1 giờ sáng, Cung hoàng đạo đầu tiên của Trung Quốc**
+Hán–Việt: **TỬ** · On: `し, す, つ` · Kun: `こ, -こ, ね` · Nghĩa: **Đứa trẻ, Cung chuột, 11 giờ đêm - 1 giờ sáng, Cung hoàng đạo đầu tiên của Trung Quốc**
 </details>
 
 ---

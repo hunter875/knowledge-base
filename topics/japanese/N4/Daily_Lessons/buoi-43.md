@@ -27,13 +27,13 @@
 | 1 | **ごちそう** | `ごちそう` | - | tiệc, chiêu đãi (ai đó) |
 | 2 | **値段** | `ねだん` | TRỊ ĐOẠN | giá |
 | 3 | **ピアノ** | `ピアノ` | - | đàn piano |
-| 4 | **火** | `ひ` | HOẢ | lửa |
+| 4 | **火** | `ひ` | HỎA | lửa |
 | 5 | **妻** | `つま` | THÊ | vợ (khiêm tốn) |
-| 6 | **遠く** | `とおく` | VIỄN | xa, xa |
+| 6 | **遠く** | `とおく` | VIỄN | xa |
 | 7 | **パソコン** | `パソコン` | - | (cá nhân) máy tính |
 | 8 | **びっくりする** | `びっくりする` | - | ngạc nhiên |
 | 9 | **苦い** | `にがい` | KHỔ | cay đắng |
-| 10 | **素晴らしい** | `すばらしい` | TỐ TẠNH | tuyệt vời; tuyệt vời |
+| 10 | **素晴らしい** | `すばらしい` | TỐ TẠNH | tuyệt vời |
 | 11 | **すっかり** | `すっかり` | - | tất cả, hoàn toàn |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -46,14 +46,14 @@
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 22. ～ので (Vì... nên... - Lịch sự, khách quan)
-- **Công thức:** `V/Aい [Thể thông thường]` + `ので` | `Aな/N` + `なので`
-- **Chức năng:** Nêu nguyên nhân khách quan, sắc thái nhẹ nhàng và lịch sự hơn `から`, rất hay dùng khi xin phép, giải thích ở công sở.
+### 27. ～ところだ / ～ばかりだ (Sắp, đang, vừa mới)
+- **Công thức:** `V-る` + `ところだ` (sắp) | `V-ている` + `ところだ` (đang đúng lúc) | `V-た` + `ところだ` (vừa mới xong tức thì) | `V-た` + `ばかりだ` (vừa mới theo cảm nhận)
+- **Chức năng:** Nhấn mạnh chính xác thời điểm của hành động (`たところ` là vừa mới tính bằng giây/phút; `たばかり` có thể lâu hơn như vài ngày/tuần theo cảm giác người nói).
 - **Ví dụ:**
-  1. 電車が遅れたので、会議に間に合いませんでした。
-     *(Vì tàu bị trễ nên tôi đã không kịp cuộc họp.)*
-  2. ここは静かなので、勉強するのにちょうどいいです。
-     *(Chỗ này yên tĩnh nên rất thích hợp để học bài.)*
+  1. 今ちょうどレポートを書き終わったところです。
+     *(Ngay lúc này tôi vừa mới viết xong báo cáo.)*
+  2. 先月日本に来たばかりなので、まだ道がよく分かりません。
+     *(Vì tôi vừa mới sang Nhật tháng trước nên vẫn chưa rành đường sá lắm.)*
 
 ---
 
@@ -84,7 +84,7 @@ Cách đọc: **うで** · Hán–Việt: **OẢN** — Nghĩa: **cánh tay (li
 4. **Ôn lại:** `あげる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** — Nghĩa: **để cho**
+Cách đọc: **あげる** — Nghĩa: **cho**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -110,7 +110,7 @@ Cách đọc: **ピアノ** — Nghĩa: **đàn piano**
 4. **Việt → Nhật:** *lửa*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **火** (`ひ`) · Hán–Việt: **HOẢ**
+Tiếng Nhật: **火** (`ひ`) · Hán–Việt: **HỎA**
 </details>
 
 5. **Nhật → Việt:** `妻`
@@ -119,7 +119,7 @@ Tiếng Nhật: **火** (`ひ`) · Hán–Việt: **HOẢ**
 Cách đọc: **つま** · Hán–Việt: **THÊ** — Nghĩa: **vợ (khiêm tốn)**
 </details>
 
-6. **Việt → Nhật:** *xa, xa*
+6. **Việt → Nhật:** *xa*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **遠く** (`とおく`) · Hán–Việt: **VIỄN**
@@ -143,7 +143,7 @@ Tiếng Nhật: **びっくりする** (`びっくりする`)
 Cách đọc: **にがい** · Hán–Việt: **KHỔ** — Nghĩa: **cay đắng**
 </details>
 
-10. **Việt → Nhật:** *tuyệt vời; tuyệt vời*
+10. **Việt → Nhật:** *tuyệt vời*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **素晴らしい** (`すばらしい`) · Hán–Việt: **TỐ TẠNH**

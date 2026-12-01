@@ -24,31 +24,31 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **外国** | `がいこく` | NGOẠI QUỐC | nước ngoài; ở nước ngoài |
+| 1 | **外国** | `がいこく` | NGOẠI QUỐC | nước ngoài, ở nước ngoài |
 | 2 | **外国人** | `がいこくじん` | NGOẠI QUỐC NHÂN | người nước ngoài |
 | 3 | **下さい** | `ください` | HẠ | (với động từ thể te) làm ơn giúp tôi |
 | 4 | **靴下** | `くつした` | NGOA HẠ | vớ |
-| 5 | **下** | `した` | HẠ | dưới, dưới, dưới |
-| 6 | **～中** | `～じゅう` | TRUNG | trong khi, trong khi |
-| 7 | **外** | `そと` | NGOẠI | bên ngoài, bên ngoài |
+| 5 | **下** | `した` | HẠ | dưới |
+| 6 | **～中** | `～じゅう` | TRUNG | trong khi |
+| 7 | **外** | `そと` | NGOẠI | bên ngoài |
 | 8 | **こんな** | `こんな` | - | như vậy, như thế này |
-| 9 | **厚い** | `あつい` | - | tốt bụng, ấm áp(có tâm), dày, sâu |
-| 10 | **バス** | `バス` | - | xe buýt; bồn tắm; âm trầm |
+| 9 | **厚い** | `あつい` | HẬU | tốt bụng, ấm áp(có tâm), dày, sâu |
+| 10 | **バス** | `バス` | - | xe buýt, bồn tắm, âm trầm |
 | 11 | **ドア** | `ドア` | - | cửa (kiểu phương Tây) |
 | 12 | **～冊** | `～さつ` | SÁCH | quầy sách |
-| 13 | **習う** | `ならう` | TẬP | để học |
+| 13 | **習う** | `ならう` | TẬP | học |
 | 14 | **弱い** | `よわい` | NHƯỢC | yếu |
 | 15 | **ポケット** | `ポケット` | - | túi |
 | 16 | **両親** | `りょうしん` | LƯỠNG THÂN | cha mẹ (lit., cả cha lẫn mẹ) |
 | 17 | **月曜日** | `げつようび` | NGUYỆT DIỆU NHẬT | Thứ hai |
-| 18 | **荷物** | `にもつ` | ? VẬT | hành lý; hành lý |
+| 18 | **荷物** | `にもつ` | HÀ VẬT | hành lý |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **下** | **HẠ** | 3 | `か, げ` | `した, しも, もと, さ.げる, さ.がる, くだ.る, くだ.り, くだ.す, -くだ.す, くだ.さる, お.ろす, お.りる` | Bên dưới, xuống, đi xuống, cho |
-| **中** | **TRUNG** | 4 | `ちゅう` | `なか, うち, あた.る` | Trong, Trong, Giữa, Trung Nghĩa |
+| **中** | **TRUNG** | 4 | `ちゅう` | `なか, うち, あた.る` | Trong, Giữa, Trung Nghĩa |
 | **外** | **NGOẠI** | 5 | `がい, げ` | `そと, ほか, はず.す, はず.れる, と-` | Bên ngoài |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
@@ -97,7 +97,7 @@ Cách đọc: **もんだい** · Hán–Việt: **VẤN ĐỀ** — Nghĩa: **m
 1. **Nhật → Việt:** `外国`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài; ở nước ngoài**
+Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài, ở nước ngoài**
 </details>
 
 2. **Việt → Nhật:** *người nước ngoài*
@@ -121,10 +121,10 @@ Tiếng Nhật: **靴下** (`くつした`) · Hán–Việt: **NGOA HẠ**
 5. **Nhật → Việt:** `下`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **した** · Hán–Việt: **HẠ** — Nghĩa: **dưới, dưới, dưới**
+Cách đọc: **した** · Hán–Việt: **HẠ** — Nghĩa: **dưới**
 </details>
 
-6. **Việt → Nhật:** *trong khi, trong khi*
+6. **Việt → Nhật:** *trong khi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **～中** (`～じゅう`) · Hán–Việt: **TRUNG**
@@ -133,7 +133,7 @@ Tiếng Nhật: **～中** (`～じゅう`) · Hán–Việt: **TRUNG**
 7. **Nhật → Việt:** `外`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そと** · Hán–Việt: **NGOẠI** — Nghĩa: **bên ngoài, bên ngoài**
+Cách đọc: **そと** · Hán–Việt: **NGOẠI** — Nghĩa: **bên ngoài**
 </details>
 
 8. **Việt → Nhật:** *như vậy, như thế này*
@@ -145,10 +145,10 @@ Tiếng Nhật: **こんな** (`こんな`)
 9. **Nhật → Việt:** `厚い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あつい** — Nghĩa: **tốt bụng, ấm áp(có tâm), dày, sâu**
+Cách đọc: **あつい** · Hán–Việt: **HẬU** — Nghĩa: **tốt bụng, ấm áp(có tâm), dày, sâu**
 </details>
 
-10. **Việt → Nhật:** *xe buýt; bồn tắm; âm trầm*
+10. **Việt → Nhật:** *xe buýt, bồn tắm, âm trầm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **バス** (`バス`)
@@ -165,7 +165,7 @@ Hán–Việt: **HẠ** · On: `か, げ` · Kun: `した, しも, もと, さ.�
 2. Chữ **中** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRUNG** · On: `ちゅう` · Kun: `なか, うち, あた.る` · Nghĩa: **Trong, Trong, Giữa, Trung Nghĩa**
+Hán–Việt: **TRUNG** · On: `ちゅう` · Kun: `なか, うち, あた.る` · Nghĩa: **Trong, Giữa, Trung Nghĩa**
 </details>
 
 3. Chữ **外** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

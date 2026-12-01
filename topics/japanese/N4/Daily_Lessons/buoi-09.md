@@ -27,20 +27,20 @@
 | 1 | **運動** | `うんどうする` | VẬN ĐỘNG | tập thể dục |
 | 2 | **大事** | `だいじ` | ĐẠI SỰ | vấn đề quan trọng, có giá trị, nghiêm túc |
 | 3 | **動物園** | `どうぶつえん` | ĐỘNG VẬT VIÊN | sở thú |
-| 4 | **用事** | `ようじ` | DỤNG SỰ | kinh doanh để chăm sóc; nhiệm vụ; việc vặt |
-| 5 | **事務所** | `じむしょ` | SỰ VỤ SỠ | văn phòng |
+| 4 | **用事** | `ようじ` | DỤNG SỰ | kinh doanh để chăm sóc, nhiệm vụ, việc vặt |
+| 5 | **事務所** | `じむしょ` | SỰ VỤ SỞ | văn phòng |
 | 6 | **事** | `こと` | SỰ | sự việc, vấn đề, sự thật |
 | 7 | **事故** | `じこ` | SỰ CỐ | tai nạn |
 | 8 | **オートバイ** | `オートバイ` | - | xe máy (lit: auto-bi(ke)) |
 | 9 | **寂しい** | `さびしい` | TỊCH | cô đơn, lẻ loi |
-| 10 | **棚** | `たな` | - | kệ, giá đỡ |
-| 11 | **飾る** | `かざる` | - | trang trí, tô điểm |
-| 12 | **～(て) しまう** | `～(て) しまう` | - | để kết thúc ~ |
+| 10 | **棚** | `たな` | BẰNG | kệ, giá đỡ |
+| 11 | **飾る** | `かざる` | SỨC | trang trí, tô điểm |
+| 12 | **～(て) しまう** | `～(て) しまう` | - | kết thúc ~ |
 | 13 | **あんな** | `あんな` | - | như vậy, như thế |
 | 14 | **消しゴム** | `けしゴム` | TIÊU | cục tẩy |
 | 15 | **塗る** | `ぬる` | ĐỒ | sơn, trát |
-| 16 | **動く** | `うごく` | ĐỘNG | để di chuyển |
-| 17 | **悲しい** | `かなしい` | BI | buồn, buồn |
+| 16 | **動く** | `うごく` | ĐỘNG | di chuyển |
+| 17 | **悲しい** | `かなしい` | BI | buồn |
 | 18 | **汚れる** | `よごれる` | Ô | trở nên bẩn thỉu |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -49,19 +49,19 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **事** | **SỰ** | 8 | `じ, ず` | `こと, つか.う, つか.える` | Vấn đề, Điều, Sự thật, Kinh doanh |
 | **動** | **ĐỘNG** | 11 | `どう` | `うご.く, うご.かす` | Di chuyển, chuyển động, thay đổi, nhầm lẫn |
-| **少** | **THIỂU** | 4 | `しょう` | `すく.ない, すこ.し` | Ít, Ít |
+| **少** | **THIỂU** | 4 | `しょう` | `すく.ない, すこ.し` | Ít |
 | **写** | **TẢ** | 5 | `しゃ, じゃ` | `うつ.す, うつ.る, うつ-, うつ.し` | Sao chép, được chụp ảnh, mô tả |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 7. ～てしまう (Hoàn thành hết / Lỡ làm điều đáng tiếc)
+- **Công thức:** `V-て` + `しまう` (Văn nói rút gọn: `～ちゃう / ～じゃう`)
+- **Chức năng:** (1) Làm xong hoàn toàn việc gì; (2) Lỡ làm việc gì ngoài ý muốn kèm cảm giác tiếc nuối.
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. この小説は面白かったので、一日で全部読んでしまいました。
+     *(Cuốn tiểu thuyết này hay quá nên tôi đã đọc hết sạch trong một ngày.)*
+  2. うっかりして、電車に傘を忘れてしまいました。
+     *(Lơ đãng quá nên tôi lỡ để quên ô trên tàu mất rồi.)*
 
 ---
 
@@ -92,7 +92,7 @@ Cách đọc: **おもう** · Hán–Việt: **TƯ** — Nghĩa: **suy nghĩ, c
 4. **Ôn lại:** `住所`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅうしょ** · Hán–Việt: **TRÚ SỠ** — Nghĩa: **địa chỉ; nơi cư trú**
+Cách đọc: **じゅうしょ** · Hán–Việt: **TRÚ SỞ** — Nghĩa: **địa chỉ, nơi cư trú**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -115,7 +115,7 @@ Tiếng Nhật: **大事** (`だいじ`) · Hán–Việt: **ĐẠI SỰ**
 Cách đọc: **どうぶつえん** · Hán–Việt: **ĐỘNG VẬT VIÊN** — Nghĩa: **sở thú**
 </details>
 
-4. **Việt → Nhật:** *kinh doanh để chăm sóc; nhiệm vụ; việc vặt*
+4. **Việt → Nhật:** *kinh doanh để chăm sóc, nhiệm vụ, việc vặt*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **用事** (`ようじ`) · Hán–Việt: **DỤNG SỰ**
@@ -124,7 +124,7 @@ Tiếng Nhật: **用事** (`ようじ`) · Hán–Việt: **DỤNG SỰ**
 5. **Nhật → Việt:** `事務所`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じむしょ** · Hán–Việt: **SỰ VỤ SỠ** — Nghĩa: **văn phòng**
+Cách đọc: **じむしょ** · Hán–Việt: **SỰ VỤ SỞ** — Nghĩa: **văn phòng**
 </details>
 
 6. **Việt → Nhật:** *sự việc, vấn đề, sự thật*
@@ -154,7 +154,7 @@ Cách đọc: **さびしい** · Hán–Việt: **TỊCH** — Nghĩa: **cô đ
 10. **Việt → Nhật:** *kệ, giá đỡ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **棚** (`たな`)
+Tiếng Nhật: **棚** (`たな`) · Hán–Việt: **BẰNG**
 </details>
 
 ### Flashcard Kanji buổi này
@@ -174,7 +174,7 @@ Hán–Việt: **ĐỘNG** · On: `どう` · Kun: `うご.く, うご.かす` �
 3. Chữ **少** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THIỂU** · On: `しょう` · Kun: `すく.ない, すこ.し` · Nghĩa: **Ít, Ít**
+Hán–Việt: **THIỂU** · On: `しょう` · Kun: `すく.ない, すこ.し` · Nghĩa: **Ít**
 </details>
 
 4. Chữ **写** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

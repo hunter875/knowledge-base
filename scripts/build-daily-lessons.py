@@ -111,26 +111,65 @@ def distribute_interleaved(items, n_buckets, seed: int):
     return buckets
 
 
-def match_grammar_for_day(desc: str, grammar_blocks, pos: int, total_study: int):
+N4_LESSON_TO_GRAMMAR = {
+    26: [0],          # ～んです
+    27: [1],          # Thể khả năng
+    28: [2, 3],       # ～ながら, ～し、～し
+    29: [6],          # ～てしまう
+    30: [4, 5],       # ～てある, ～ておく
+    31: [7, 8],       # ～(よ)うと思っている, ～つもりだ
+    32: [9, 10],      # ～たほうがいい, ～かもしれない
+    33: [26],         # Mệnh lệnh / Cấm chỉ / giải thích tình huống
+    34: [16],         # ～ように / とおりに
+    35: [11, 14],     # ～ば, ～なら
+    36: [17, 18],     # ～ようになる, ～ようにする
+    37: [19],         # Thể bị động: V-られる
+    38: [12],         # Danh từ hóa / điều kiện
+    39: [21],         # ～ので
+    40: [13],         # Câu hỏi lồng / điều kiện ～と
+    41: [27],         # Cho nhận kính ngữ
+    42: [15],         # ～ために
+    43: [23],         # ～そうだ (Trông có vẻ)
+    44: [16],         # ～すぎる / ～やすい
+    45: [22],         # ～のに
+    46: [26],         # ～ところだ / ～ばかりだ
+    47: [24, 25],     # ～そうだ (Nghe nói), ～ようだ / ～みたいだ
+    48: [20],         # Thể sai khiến: V-させる
+    49: [27],         # Tôn kính ngữ
+    50: [27],         # Khiêm nhường ngữ
+}
+
+
+def match_grammar_for_day(lvl: str, desc: str, grammar_blocks, pos: int, total_study: int):
     if not grammar_blocks:
         return ""
-    # 1. Try exact Minna lesson number match
+    # 1. Exact N4 Minna II lesson mapping
     day_lessons = [int(n) for n in re.findall(r"Bài\s*(\d+)", desc)]
+    if lvl == "N4" and day_lessons:
+        picked = []
+        for l in day_lessons:
+            for g_i in N4_LESSON_TO_GRAMMAR.get(l, []):
+                if g_i < len(grammar_blocks) and grammar_blocks[g_i]["text"] not in picked:
+                    picked.append(grammar_blocks[g_i]["text"])
+        if picked:
+            return "\n\n".join(picked[:2])
+
+    # 2. Exact N5 Minna I lesson number match
     if day_lessons:
         matched = [g["text"] for g in grammar_blocks if any(l in g["lessons"] for l in day_lessons)]
         if matched:
             return "\n\n".join(matched[:2])
 
-    # 2. Keyword match (thể て, ない, た, bị động, sai khiến, kính ngữ, điều kiện...)
+    # 3. Keyword match
     d_low = desc.lower()
-    keywords = ["て", "ない", "た", "bị động", "sai khiến", "kính ngữ", "keigo", "điều kiện", "khả năng", "ý định", "cho", "nhận", "từ điển", "rút gọn"]
+    keywords = ["bị động", "sai khiến", "kính ngữ", "keigo", "điều kiện", "khả năng", "ý định", "rút gọn", "て", "ない", "た"]
     for kw in keywords:
         if kw in d_low:
             matched = [g["text"] for g in grammar_blocks if kw in g["header"]]
             if matched:
                 return matched[0]
 
-    # 3. Fallback proportional mapping
+    # 4. Fallback proportional mapping
     g_idx = min(len(grammar_blocks) - 1, (pos * len(grammar_blocks)) // max(1, total_study))
     return grammar_blocks[g_idx]["text"]
 
@@ -228,7 +267,7 @@ def build_level_days(lvl: str, schedule_filename: str, is_weekly: bool = False):
             })
 
     study_indices = [i for i, e in enumerate(entries) if not e["is_review"]]
-    if not study_indices or is_weekly:
+    if not study_indices:
         study_indices = list(range(len(entries)))
 
     # 1. Match explicitly mentioned Kanji in day descriptions FIRST, then distribute remainder
@@ -276,7 +315,7 @@ def build_level_days(lvl: str, schedule_filename: str, is_weekly: bool = False):
     # 3. Match grammar blocks accurately by lesson number / topic keyword
     g_map = {}
     for pos, day_idx in enumerate(study_indices):
-        g_map[day_idx] = match_grammar_for_day(entries[day_idx]["desc"], grammar_blocks, pos, len(study_indices))
+        g_map[day_idx] = match_grammar_for_day(lvl, entries[day_idx]["desc"], grammar_blocks, pos, len(study_indices))
 
     level_links = {
         "N5": {

@@ -24,16 +24,16 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **読む** | `よむ` | ĐỘC | để đọc |
+| 1 | **読む** | `よむ` | ĐỘC | đọc |
 | 2 | **晴れる** | `はれる` | TẠNH | trời nắng |
 | 3 | **いつも** | `いつも` | - | luôn luôn, thường xuyên, mọi lúc, không bao giờ (với động từ phủ định) |
-| 4 | **地下鉄** | `ちかてつ` | ĐỊA HẠ THIẾT | tàu điện ngầm, tàu điện ngầm |
-| 5 | **近い** | `ちかい` | CẬN | gần, gần, ngắn |
+| 4 | **地下鉄** | `ちかてつ` | ĐỊA HẠ THIẾT | tàu điện ngầm |
+| 5 | **近い** | `ちかい` | CẬN | gần, ngắn |
 | 6 | **暗い** | `くらい` | ÁM | tối tăm, ảm đạm |
-| 7 | **写真** | `しゃしん` | TẢ CHÂN | một bức tranh; một bức ảnh |
-| 8 | **多い** | `おおい` | ĐA | nhiều; có rất nhiều |
+| 7 | **写真** | `しゃしん` | TẢ CHÂN | một bức tranh, một bức ảnh |
+| 8 | **多い** | `おおい` | ĐA | nhiều, có rất nhiều |
 | 9 | **封筒** | `ふうとう` | PHONG ĐỒNG | phong bì |
-| 10 | **二日** | `ふつか` | NHÌ NHẬT | hai ngày; ngày thứ hai của tháng |
+| 10 | **二日** | `ふつか` | NHÌ NHẬT | hai ngày, ngày thứ hai của tháng |
 | 11 | **果物** | `くだもの` | QUẢ VẬT | trái cây |
 | 12 | **花** | `はな` | HOA | hoa |
 
@@ -81,7 +81,7 @@ Cách đọc: **どようび** · Hán–Việt: **THỔ DIỆU NHẬT** — Ngh
 4. **Ôn lại:** `もう`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もう** — Nghĩa: **rồi; lại; hơn thế nữa**
+Cách đọc: **もう** — Nghĩa: **rồi, lại, hơn thế nữa**
 </details>
 
 5. **Ôn lại:** `川; 河`
@@ -93,19 +93,19 @@ Cách đọc: **かわ** · Hán–Việt: **XUYÊN HÀ** — Nghĩa: **sông**
 6. **Ôn lại:** `木`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **き** · Hán–Việt: **MỘC** — Nghĩa: **cây, gỗ, gỗ**
+Cách đọc: **き** · Hán–Việt: **MỘC** — Nghĩa: **cây, gỗ**
 </details>
 
 7. **Ôn lại:** `水曜日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すいようび** · Hán–Việt: **THUỶ DIỆU NHẬT** — Nghĩa: **Thứ tư**
+Cách đọc: **すいようび** · Hán–Việt: **THỦY DIỆU NHẬT** — Nghĩa: **Thứ tư**
 </details>
 
 8. **Ôn lại:** `沢山`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たくさん** · Hán–Việt: **TRẠCH SƠN** — Nghĩa: **nhiều, nhiều**
+Cách đọc: **たくさん** · Hán–Việt: **TRẠCH SƠN** — Nghĩa: **nhiều**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -113,7 +113,7 @@ Cách đọc: **たくさん** · Hán–Việt: **TRẠCH SƠN** — Nghĩa: **
 1. **Nhật → Việt:** `読む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よむ** · Hán–Việt: **ĐỘC** — Nghĩa: **để đọc**
+Cách đọc: **よむ** · Hán–Việt: **ĐỘC** — Nghĩa: **đọc**
 </details>
 
 2. **Việt → Nhật:** *trời nắng*
@@ -128,7 +128,7 @@ Tiếng Nhật: **晴れる** (`はれる`) · Hán–Việt: **TẠNH**
 Cách đọc: **いつも** — Nghĩa: **luôn luôn, thường xuyên, mọi lúc, không bao giờ (với động từ phủ định)**
 </details>
 
-4. **Việt → Nhật:** *tàu điện ngầm, tàu điện ngầm*
+4. **Việt → Nhật:** *tàu điện ngầm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **地下鉄** (`ちかてつ`) · Hán–Việt: **ĐỊA HẠ THIẾT**
@@ -137,7 +137,7 @@ Tiếng Nhật: **地下鉄** (`ちかてつ`) · Hán–Việt: **ĐỊA HẠ T
 5. **Nhật → Việt:** `近い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちかい** · Hán–Việt: **CẬN** — Nghĩa: **gần, gần, ngắn**
+Cách đọc: **ちかい** · Hán–Việt: **CẬN** — Nghĩa: **gần, ngắn**
 </details>
 
 6. **Việt → Nhật:** *tối tăm, ảm đạm*
@@ -149,10 +149,10 @@ Tiếng Nhật: **暗い** (`くらい`) · Hán–Việt: **ÁM**
 7. **Nhật → Việt:** `写真`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゃしん** · Hán–Việt: **TẢ CHÂN** — Nghĩa: **một bức tranh; một bức ảnh**
+Cách đọc: **しゃしん** · Hán–Việt: **TẢ CHÂN** — Nghĩa: **một bức tranh, một bức ảnh**
 </details>
 
-8. **Việt → Nhật:** *nhiều; có rất nhiều*
+8. **Việt → Nhật:** *nhiều, có rất nhiều*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **多い** (`おおい`) · Hán–Việt: **ĐA**
@@ -164,7 +164,7 @@ Tiếng Nhật: **多い** (`おおい`) · Hán–Việt: **ĐA**
 Cách đọc: **ふうとう** · Hán–Việt: **PHONG ĐỒNG** — Nghĩa: **phong bì**
 </details>
 
-10. **Việt → Nhật:** *hai ngày; ngày thứ hai của tháng*
+10. **Việt → Nhật:** *hai ngày, ngày thứ hai của tháng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **二日** (`ふつか`) · Hán–Việt: **NHÌ NHẬT**

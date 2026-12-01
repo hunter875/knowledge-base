@@ -57,7 +57,7 @@ Cách đọc: **みどり** · Hán–Việt: **LỤC** — Nghĩa: **màu xanh 
 5. **Ôn lại:** `忘れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **để quên**
+Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **quên**
 </details>
 
 6. **Ôn lại:** `戸`
@@ -69,13 +69,13 @@ Cách đọc: **と** · Hán–Việt: **HỘ** — Nghĩa: **cửa (kiểu Nh�
 7. **Ôn lại:** `広い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi; rộng; rộng rãi**
+Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi, rộng**
 </details>
 
 8. **Ôn lại:** `黒い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くろい** · Hán–Việt: **HẮC** — Nghĩa: **màu đen; tối**
+Cách đọc: **くろい** · Hán–Việt: **HẮC** — Nghĩa: **màu đen, tối**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

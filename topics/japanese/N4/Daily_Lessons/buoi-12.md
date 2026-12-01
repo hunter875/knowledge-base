@@ -45,13 +45,13 @@ Cách đọc: **しんせつ** · Hán–Việt: **THÂN THIẾT** — Nghĩa: *
 3. **Ôn lại:** `海岸`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かいがん** · Hán–Việt: **HẢI NGÀN** — Nghĩa: **bờ biển, bờ biển**
+Cách đọc: **かいがん** · Hán–Việt: **HẢI NGÀN** — Nghĩa: **bờ biển**
 </details>
 
 4. **Ôn lại:** `今夜`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こんや** · Hán–Việt: **KIM DẠ** — Nghĩa: **tối nay, tối nay**
+Cách đọc: **こんや** · Hán–Việt: **KIM DẠ** — Nghĩa: **tối nay**
 </details>
 
 5. **Ôn lại:** `運動`
@@ -75,7 +75,7 @@ Cách đọc: **どうぶつえん** · Hán–Việt: **ĐỘNG VẬT VIÊN** �
 8. **Ôn lại:** `用事`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようじ** · Hán–Việt: **DỤNG SỰ** — Nghĩa: **kinh doanh để chăm sóc; nhiệm vụ; việc vặt**
+Cách đọc: **ようじ** · Hán–Việt: **DỤNG SỰ** — Nghĩa: **kinh doanh để chăm sóc, nhiệm vụ, việc vặt**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

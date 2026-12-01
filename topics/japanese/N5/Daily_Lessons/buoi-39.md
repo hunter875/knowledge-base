@@ -25,19 +25,19 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **夏休み** | `なつやすみ` | HẠ HƯU | kỳ nghỉ hè |
-| 2 | **休み** | `やすみ` | HƯU | ngày lễ; ngày nghỉ; sự vắng mặt |
-| 3 | **休む** | `やすむ` | HƯU | nghỉ ngơi, nghỉ ngơi, nghỉ ngơi |
+| 2 | **休み** | `やすみ` | HƯU | ngày lễ, ngày nghỉ, sự vắng mặt |
+| 3 | **休む** | `やすむ` | HƯU | nghỉ ngơi |
 | 4 | **短い** | `みじかい` | ĐOẢN | ngắn (dài) |
 | 5 | **どれ** | `どれ` | - | cái nào |
-| 6 | **始まる** | `はじまる` | THUỶ | (điều gì đó) bắt đầu |
+| 6 | **始まる** | `はじまる` | THỦY | (điều gì đó) bắt đầu |
 | 7 | **遠い** | `とおい` | VIỄN | xa (xa), xa xôi |
-| 8 | **明るい** | `あかるい` | MINH | sáng (liên quan đến tính cách hoặc thời tiết); vui vẻ |
+| 8 | **明るい** | `あかるい` | MINH | sáng (liên quan đến tính cách hoặc thời tiết), vui vẻ |
 | 9 | **七つ** | `ななつ` | THẤT | bảy điều |
 | 10 | **借りる** | `かりる` | TÁ | mượn, nợ |
 | 11 | **歌** | `うた` | CA | một bài hát |
 | 12 | **この** | `この` | - | cái này |
-| 13 | **吹く** | `ふく` | XUY | để thổi (gió, v.v.) |
-| 14 | **好き** | `すき` | HÁO | thích, thích, yêu |
+| 13 | **吹く** | `ふく` | XUY | thổi (gió, v.v.) |
+| 14 | **好き** | `すき` | HẢO | thích, yêu |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -65,7 +65,7 @@
 1. **Ôn lại:** `国`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước; nơi xuất xứ**
+Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước, nơi xuất xứ**
 </details>
 
 2. **Ôn lại:** `パーティー`
@@ -94,7 +94,7 @@ Cách đọc: **あに** · Hán–Việt: **HUYNH** — Nghĩa: **(của tôi) 
 Cách đọc: **なつやすみ** · Hán–Việt: **HẠ HƯU** — Nghĩa: **kỳ nghỉ hè**
 </details>
 
-2. **Việt → Nhật:** *ngày lễ; ngày nghỉ; sự vắng mặt*
+2. **Việt → Nhật:** *ngày lễ, ngày nghỉ, sự vắng mặt*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **休み** (`やすみ`) · Hán–Việt: **HƯU**
@@ -103,7 +103,7 @@ Tiếng Nhật: **休み** (`やすみ`) · Hán–Việt: **HƯU**
 3. **Nhật → Việt:** `休む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi, nghỉ ngơi, nghỉ ngơi**
+Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi**
 </details>
 
 4. **Việt → Nhật:** *ngắn (dài)*
@@ -121,7 +121,7 @@ Cách đọc: **どれ** — Nghĩa: **cái nào**
 6. **Việt → Nhật:** *(điều gì đó) bắt đầu*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **始まる** (`はじまる`) · Hán–Việt: **THUỶ**
+Tiếng Nhật: **始まる** (`はじまる`) · Hán–Việt: **THỦY**
 </details>
 
 7. **Nhật → Việt:** `遠い`
@@ -130,7 +130,7 @@ Tiếng Nhật: **始まる** (`はじまる`) · Hán–Việt: **THUỶ**
 Cách đọc: **とおい** · Hán–Việt: **VIỄN** — Nghĩa: **xa (xa), xa xôi**
 </details>
 
-8. **Việt → Nhật:** *sáng (liên quan đến tính cách hoặc thời tiết); vui vẻ*
+8. **Việt → Nhật:** *sáng (liên quan đến tính cách hoặc thời tiết), vui vẻ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **明るい** (`あかるい`) · Hán–Việt: **MINH**

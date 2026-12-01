@@ -24,27 +24,27 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **先** | `さき` | TIÊN | tương lai; gần đây, trước đó |
+| 1 | **先** | `さき` | TIÊN | tương lai, gần đây, trước đó |
 | 2 | **先月** | `せんげつ` | TIÊN NGUYỆT | tháng trước |
 | 3 | **先週** | `せんしゅう` | TIÊN CHU | tuần trước |
-| 4 | **先生** | `せんせい` | TIÊN SINH | giáo viên, giáo sư; bậc thầy; bác sĩ |
+| 4 | **先生** | `せんせい` | TIÊN SINH | giáo viên, giáo sư, bậc thầy, bác sĩ |
 | 5 | **四つ** | `よっつ` | TỨ | bốn điều |
 | 6 | **お～** | `お～` | - | đáng kính ~ (kính trọng) |
-| 7 | **着る** | `きる` | TRỨ | mặc vào (quần áo trên thắt lưng); mặc |
+| 7 | **着る** | `きる` | TRƯỚC | mặc vào (quần áo trên thắt lưng), mặc |
 | 8 | **塩** | `しお` | DIÊM | muối |
-| 9 | **つまらない** | `つまらない` | - | nhàm chán, buồn tẻ; không đáng kể |
-| 10 | **売る** | `うる` | MẠI | để bán (v.t.) |
+| 9 | **つまらない** | `つまらない` | - | nhàm chán, buồn tẻ, không đáng kể |
+| 10 | **売る** | `うる` | MẠI | bán (v.t.) |
 | 11 | **～歳** | `～さい` | TUẾ | ~ tuổi |
-| 12 | **死ぬ** | `しぬ` | TỢ | chết |
+| 12 | **死ぬ** | `しぬ` | TỬ | chết |
 | 13 | **花瓶** | `かびん` | HOA BÌNH | (hoa) bình |
-| 14 | **コート** | `コート` | - | áo khoác; sân (ví dụ: quần vợt) |
+| 14 | **コート** | `コート` | - | áo khoác, sân (ví dụ: quần vợt) |
 | 15 | **箱** | `はこ` | RƯƠNG | hộp |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **先** | **TIÊN** | 6 | `せん` | `さき, ま.ず` | Trước, Trước, Trước, Tương Lai |
+| **先** | **TIÊN** | 6 | `せん` | `さき, ま.ず` | Trước, Tương Lai |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -109,7 +109,7 @@ Cách đọc: **く** · Hán–Việt: **CỬU** — Nghĩa: **chín**
 7. **Ôn lại:** `九日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ここのか** · Hán–Việt: **CỬU NHẬT** — Nghĩa: **chín ngày; ngày thứ chín của tháng**
+Cách đọc: **ここのか** · Hán–Việt: **CỬU NHẬT** — Nghĩa: **chín ngày, ngày thứ chín của tháng**
 </details>
 
 8. **Ôn lại:** `九つ`
@@ -123,7 +123,7 @@ Cách đọc: **ここのつ** · Hán–Việt: **CỬU** — Nghĩa: **chín �
 1. **Nhật → Việt:** `先`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai; gần đây, trước đó**
+Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai, gần đây, trước đó**
 </details>
 
 2. **Việt → Nhật:** *tháng trước*
@@ -138,7 +138,7 @@ Tiếng Nhật: **先月** (`せんげつ`) · Hán–Việt: **TIÊN NGUYỆT**
 Cách đọc: **せんしゅう** · Hán–Việt: **TIÊN CHU** — Nghĩa: **tuần trước**
 </details>
 
-4. **Việt → Nhật:** *giáo viên, giáo sư; bậc thầy; bác sĩ*
+4. **Việt → Nhật:** *giáo viên, giáo sư, bậc thầy, bác sĩ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **先生** (`せんせい`) · Hán–Việt: **TIÊN SINH**
@@ -159,7 +159,7 @@ Tiếng Nhật: **お～** (`お～`)
 7. **Nhật → Việt:** `着る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きる** · Hán–Việt: **TRỨ** — Nghĩa: **mặc vào (quần áo trên thắt lưng); mặc**
+Cách đọc: **きる** · Hán–Việt: **TRƯỚC** — Nghĩa: **mặc vào (quần áo trên thắt lưng), mặc**
 </details>
 
 8. **Việt → Nhật:** *muối*
@@ -171,10 +171,10 @@ Tiếng Nhật: **塩** (`しお`) · Hán–Việt: **DIÊM**
 9. **Nhật → Việt:** `つまらない`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つまらない** — Nghĩa: **nhàm chán, buồn tẻ; không đáng kể**
+Cách đọc: **つまらない** — Nghĩa: **nhàm chán, buồn tẻ, không đáng kể**
 </details>
 
-10. **Việt → Nhật:** *để bán (v.t.)*
+10. **Việt → Nhật:** *bán (v.t.)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **売る** (`うる`) · Hán–Việt: **MẠI**
@@ -185,7 +185,7 @@ Tiếng Nhật: **売る** (`うる`) · Hán–Việt: **MẠI**
 1. Chữ **先** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TIÊN** · On: `せん` · Kun: `さき, ま.ず` · Nghĩa: **Trước, Trước, Trước, Tương Lai**
+Hán–Việt: **TIÊN** · On: `せん` · Kun: `さき, ま.ず` · Nghĩa: **Trước, Tương Lai**
 </details>
 
 ---

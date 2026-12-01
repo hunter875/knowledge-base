@@ -24,12 +24,12 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **利用** | `りよう` | LỢI DỤNG | sử dụng, sử dụng |
+| 1 | **利用** | `りよう` | LỢI DỤNG | sử dụng |
 | 2 | **用** | `よう` | DỤNG | việc vặt, nhiệm vụ, công việc (để lo) |
-| 3 | **研究室** | `けんきゅうしつ` | NGHIÊN CỨU THẤT | văn phòng giáo sư; phòng thí nghiệm |
-| 4 | **研究** | `けんきゅう` | NGHIÊN CỨU | nghiên cứu, nghiên cứu, điều tra |
+| 3 | **研究室** | `けんきゅうしつ` | NGHIÊN CỨU THẤT | văn phòng giáo sư, phòng thí nghiệm |
+| 4 | **研究** | `けんきゅう` | NGHIÊN CỨU | nghiên cứu, điều tra |
 | 5 | **申す** | `もうす` | THÂN | -- cách diễn đạt cực kỳ khiêm tốn (khiêm tốn) của 言う (いう) -- |
-| 6 | **嘘** | `うそ` | HỜ | nói dối |
+| 6 | **嘘** | `うそ` | HƯ | nói dối |
 | 7 | **たまに** | `たまに` | - | thỉnh thoảng |
 | 8 | **だめ** | `だめ` | - | vô ích, không tốt, vô vọng |
 | 9 | **お見舞い** | `おみまい` | KIẾN VŨ | Kêu gọi người bệnh, thăm hỏi |
@@ -37,7 +37,7 @@
 | 11 | **法律** | `ほうりつ` | PHÁP LUẬT | pháp luật |
 | 12 | **参る** | `まいる` | THAM | cách diễn đạt khiêm tốn dành cho 行く và 来る |
 | 13 | **タイプ** | `タイプ` | - | loại, phong cách |
-| 14 | **噛む** | `かむ` | - | cắn, nhai |
+| 14 | **噛む** | `かむ` | GIẢO | cắn, nhai |
 | 15 | **展覧会** | `てんらんかい` | TRIỂN LÃM HỘI | triển lãm |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -46,19 +46,19 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **貸** | **THẢI** | 12 | `たい` | `か.す, か.し-, かし-` | Cho vay |
 | **究** | **CỨU** | 7 | `きゅう, く` | `きわ.める` | Nghiên cứu, học tập |
-| **用** | **DỤNG** | 5 | `よう` | `もち.いる` | Sử dụng, Kinh doanh, Dịch vụ, Sử dụng |
+| **用** | **DỤNG** | 5 | `よう` | `もち.いる` | Sử dụng, Kinh doanh, Dịch vụ |
 | **古** | **CỔ** | 5 | `こ` | `ふる.い, ふる-, -ふる.す` | Cũ |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 20. Thể bị động: V-られる (Bị / Được tác động)
+- **Công thức:** Nhóm I: `う`→`あ+れる` (`う`→`われる`) | Nhóm II: `る`→`られる` | `する`→`される`, `来る`→`こられる`
+- **Chức năng:** Diễn tả chủ ngữ chịu tác động từ người/vật khác (thường kèm sắc thái bị làm phiền, hoặc câu khách quan về sáng chế/xây dựng).
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. 満員電車で隣の人に足を踏まれました。
+     *(Tôi bị người bên cạnh giẫm lên chân trên chuyến tàu đông nghịt.)*
+  2. このお寺は500年前に建てられました。
+     *(Ngôi chùa này được xây dựng từ 500 năm trước.)*
 
 ---
 
@@ -71,7 +71,7 @@
 1. **Ôn lại:** `社長`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゃちょう** · Hán–Việt: **XÃ TRƯỜNG** — Nghĩa: **chủ tịch của một công ty**
+Cách đọc: **しゃちょう** · Hán–Việt: **XÃ TRƯỞNG** — Nghĩa: **chủ tịch của một công ty**
 </details>
 
 2. **Ôn lại:** `招待`
@@ -97,7 +97,7 @@ Cách đọc: **じんじゃ** · Hán–Việt: **THẦN XÃ** — Nghĩa: **Đ
 1. **Nhật → Việt:** `利用`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りよう** · Hán–Việt: **LỢI DỤNG** — Nghĩa: **sử dụng, sử dụng**
+Cách đọc: **りよう** · Hán–Việt: **LỢI DỤNG** — Nghĩa: **sử dụng**
 </details>
 
 2. **Việt → Nhật:** *việc vặt, nhiệm vụ, công việc (để lo)*
@@ -109,10 +109,10 @@ Tiếng Nhật: **用** (`よう`) · Hán–Việt: **DỤNG**
 3. **Nhật → Việt:** `研究室`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんきゅうしつ** · Hán–Việt: **NGHIÊN CỨU THẤT** — Nghĩa: **văn phòng giáo sư; phòng thí nghiệm**
+Cách đọc: **けんきゅうしつ** · Hán–Việt: **NGHIÊN CỨU THẤT** — Nghĩa: **văn phòng giáo sư, phòng thí nghiệm**
 </details>
 
-4. **Việt → Nhật:** *nghiên cứu, nghiên cứu, điều tra*
+4. **Việt → Nhật:** *nghiên cứu, điều tra*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **研究** (`けんきゅう`) · Hán–Việt: **NGHIÊN CỨU**
@@ -127,7 +127,7 @@ Cách đọc: **もうす** · Hán–Việt: **THÂN** — Nghĩa: **-- cách d
 6. **Việt → Nhật:** *nói dối*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **嘘** (`うそ`) · Hán–Việt: **HỜ**
+Tiếng Nhật: **嘘** (`うそ`) · Hán–Việt: **HƯ**
 </details>
 
 7. **Nhật → Việt:** `たまに`
@@ -171,7 +171,7 @@ Hán–Việt: **CỨU** · On: `きゅう, く` · Kun: `きわ.める` · Ngh�
 3. Chữ **用** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DỤNG** · On: `よう` · Kun: `もち.いる` · Nghĩa: **Sử dụng, Kinh doanh, Dịch vụ, Sử dụng**
+Hán–Việt: **DỤNG** · On: `よう` · Kun: `もち.いる` · Nghĩa: **Sử dụng, Kinh doanh, Dịch vụ**
 </details>
 
 4. Chữ **古** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

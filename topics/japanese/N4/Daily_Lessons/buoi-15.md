@@ -26,15 +26,15 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **帰り** | `かえり` | QUY | trở lại, quay trở lại |
 | 2 | **浅い** | `あさい` | THIỂN | nông cạn, hời hợt |
-| 3 | **褒める** | `ほめる` | BAO | để khen ngợi; nói những điều tốt đẹp |
+| 3 | **褒める** | `ほめる` | BAO | khen ngợi, nói những điều tốt đẹp |
 | 4 | **都** | `と` | ĐÔ | đô thị |
 | 5 | **拾う** | `ひろう` | THẬP | nhặt (cái gì đó), tìm |
-| 6 | **課長** | `かちょう` | KHOÁ TRƯỜNG | quản lý bộ phận |
+| 6 | **課長** | `かちょう` | KHÓA TRƯỞNG | quản lý bộ phận |
 | 7 | **拝見** | `はいけんする` | BÁI KIẾN | (khiêm tốn) (lịch sự) nhìn, nhìn vào |
-| 8 | **伺う** | `うかがう` | - | dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる) |
+| 8 | **伺う** | `うかがう` | TỨ | dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる) |
 | 9 | **～君** | `～くん` | QUÂN | Ngài (đàn em) ~, chủ nhân ~ |
 | 10 | **致す** | `いたす` | NHÍ | -- cách diễn đạt cực kỳ khiêm tốn của する -- |
-| 11 | **受ける** | `うける` | THỤ | đi (kiểm tra, phỏng vấn, v.v.); để nhận |
+| 11 | **受ける** | `うける` | THỤ | đi (kiểm tra, phỏng vấn, v.v.), để nhận |
 | 12 | **彼** | `かれ` | BỈ | anh, bạn trai |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -42,7 +42,7 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **元** | **NGUYÊN** | 4 | `げん, がん` | `もと` | Sự khởi đầu, thời xưa, nguồn gốc |
-| **私** | **TƯ** | 7 | `し` | `わたくし, わたし` | Riêng, Tôi, Tôi |
+| **私** | **TƯ** | 7 | `し` | `わたくし, わたし` | Riêng, Tôi |
 | **買** | **MÃI** | 12 | `ばい` | `か.う` | Mua |
 | **帰** | **QUY** | 10 | `き` | `かえ.る, かえ.す, おく.る, とつ.ぐ` | Về quê, Đến nơi, Dẫn tới, Kết quả |
 
@@ -56,6 +56,15 @@
      *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
   2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
      *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+
+### 11. ～かもしれない (Có lẽ, có khả năng)
+- **Công thức:** `V/Aい/Aな・N (bỏ だ)` + `かもしれない`
+- **Chức năng:** Phỏng đoán một khả năng có thể xảy ra (độ chắc chắn khoảng 50% hoặc thấp hơn).
+- **Ví dụ:**
+  1. 道路が混んでいるので、少し遅れるかもしれません。
+     *(Vì đường đang đông nên có lẽ tôi sẽ đến muộn một chút.)*
+  2. 田中さんは今日、風邪で休んでいるかもしれません。
+     *(Có lẽ hôm nay anh Tanaka nghỉ làm vì bị cảm rồi.)*
 
 ---
 
@@ -74,7 +83,7 @@ Cách đọc: **まんが** · Hán–Việt: **MAN HỌA** — Nghĩa: **truy�
 2. **Ôn lại:** `計画`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいかくする** · Hán–Việt: **KỂ HỌA** — Nghĩa: **kế hoạch, dự án, tiến độ**
+Cách đọc: **けいかくする** · Hán–Việt: **KẾ HỌA** — Nghĩa: **kế hoạch, dự án, tiến độ**
 </details>
 
 3. **Ôn lại:** `安心`
@@ -106,7 +115,7 @@ Tiếng Nhật: **浅い** (`あさい`) · Hán–Việt: **THIỂN**
 3. **Nhật → Việt:** `褒める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **để khen ngợi; nói những điều tốt đẹp**
+Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **khen ngợi, nói những điều tốt đẹp**
 </details>
 
 4. **Việt → Nhật:** *đô thị*
@@ -124,7 +133,7 @@ Cách đọc: **ひろう** · Hán–Việt: **THẬP** — Nghĩa: **nhặt (c
 6. **Việt → Nhật:** *quản lý bộ phận*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **課長** (`かちょう`) · Hán–Việt: **KHOÁ TRƯỜNG**
+Tiếng Nhật: **課長** (`かちょう`) · Hán–Việt: **KHÓA TRƯỞNG**
 </details>
 
 7. **Nhật → Việt:** `拝見`
@@ -136,7 +145,7 @@ Cách đọc: **はいけんする** · Hán–Việt: **BÁI KIẾN** — Nghĩ
 8. **Việt → Nhật:** *dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **伺う** (`うかがう`)
+Tiếng Nhật: **伺う** (`うかがう`) · Hán–Việt: **TỨ**
 </details>
 
 9. **Nhật → Việt:** `～君`
@@ -162,7 +171,7 @@ Hán–Việt: **NGUYÊN** · On: `げん, がん` · Kun: `もと` · Nghĩa: *
 2. Chữ **私** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TƯ** · On: `し` · Kun: `わたくし, わたし` · Nghĩa: **Riêng, Tôi, Tôi**
+Hán–Việt: **TƯ** · On: `し` · Kun: `わたくし, わたし` · Nghĩa: **Riêng, Tôi**
 </details>
 
 3. Chữ **買** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

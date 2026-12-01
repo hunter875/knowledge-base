@@ -24,22 +24,22 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **地理** | `ちり` | ĐỊA LÍ | địa lý |
-| 2 | **無理** | `むり` | VÔ LÍ | vô lý, không thể |
+| 1 | **地理** | `ちり` | ĐỊA LÝ | địa lý |
+| 2 | **無理** | `むり` | VÔ LÝ | vô lý, không thể |
 | 3 | **世界** | `せかい` | THẾ GIỚI | thế giới |
-| 4 | **楽む** | `たのしむ` | LẠC | để thưởng thức |
-| 5 | **理由** | `りゆう` | LÍ DO | lý do |
+| 4 | **楽む** | `たのしむ` | LẠC | thưởng thức |
+| 5 | **理由** | `りゆう` | LÝ DO | lý do |
 | 6 | **真中** | `まんなか` | CHÂN TRUNG | giữa, trung tâm |
-| 7 | **楽しみ** | `たのしみ` | LẠC | niềm vui, niềm vui |
-| 8 | **生きる** | `いきる` | SINH | để sống |
+| 7 | **楽しみ** | `たのしみ` | LẠC | niềm vui |
+| 8 | **生きる** | `いきる` | SINH | sống |
 | 9 | **そろそろ** | `そろそろ` | - | dần dần, sớm thôi |
 | 10 | **ガラス** | `ガラス` | - | kính, ô kính |
-| 11 | **大抵** | `たいてい` | ĐẠI ? | nói chung, thông thường |
+| 11 | **大抵** | `たいてい` | ĐẠI ĐỂ | nói chung, thông thường |
 | 12 | **叱る** | `しかる` | SỨT | la mắng |
 | 13 | **家内** | `かない` | GIA NỘI | (của chính mình) vợ |
 | 14 | **大分** | `だいぶ` | ĐẠI PHÂN | khá tốt, ở một mức độ lớn, đáng kể, khá nhiều |
 | 15 | **科学** | `かがく` | KHOA HỌC | khoa học |
-| 16 | **壊れる** | `こわれる` | HOẠI | bị phá vỡ, bị phá vỡ |
+| 16 | **壊れる** | `こわれる` | HOẠI | bị phá vỡ |
 | 17 | **できるだけ** | `できるだけ` | - | nếu có thể, càng nhiều càng tốt |
 | 18 | **回る、回す** | `まわる、まわす` | HỒI HỒI | đi vòng quanh, quay tròn |
 
@@ -48,20 +48,22 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **楽** | **LẠC** | 13 | `がく, らく, ごう` | `たの.しい, たの.しむ, この.む` | Âm nhạc, sự thoải mái, dễ dàng |
-| **理** | **LÍ** | 11 | `り` | `ことわり` | Logic, sắp xếp, lý trí, công lý |
+| **理** | **LÝ** | 11 | `り` | `ことわり` | Logic, sắp xếp, lý trí, công lý |
 | **真** | **CHÂN** | 10 | `しん` | `ま, ま-, まこと` | Chân Thật, Hiện Thực, Phật Giáo |
 | **界** | **GIỚI** | 9 | `かい` | `-` | Thế giới, ranh giới |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
-- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
-- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
+### 28. Kính ngữ nhập môn (Tôn kính ngữ & Khiêm nhường ngữ)
+- **Công thức:**
+  - **Tôn kính ngữ (nâng hành động người trên):** `お + V-ます + になる` / Dạng đặc biệt: `行く・来る・いる` → `いらっしゃる`, `言う` → `おっしゃる`, `見る` → `ご覧になる`
+  - **Khiêm nhường ngữ (hạ hành động bản thân):** `お + V-ます + する` (`ご + Danh động từ + する`) / Dạng đặc biệt: `行く・来る` → `参る`, `いる` → `おる`, `言う` → `申す`
+- **Chức năng:** Thể hiện sự tôn trọng với cấp trên, khách hàng, thầy cô trong môi trường công sở và xã giao lịch sự.
 - **Ví dụ:**
-  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
-     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
-  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
-     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+  1. 社長はもうお帰りになりましたか。(Tôn kính ngữ)
+     *(Giám đốc đã về rồi phải không ạ?)*
+  2. 重そうですね。私がお持ちしましょうか。(Khiêm nhường ngữ)
+     *(Trông nặng quá ạ. Để tôi xách giúp ngài nhé?)*
 
 ---
 
@@ -86,7 +88,7 @@ Cách đọc: **ふべん** · Hán–Việt: **BẤT TIỆN** — Nghĩa: **s�
 3. **Ôn lại:** `送る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくる** · Hán–Việt: **TỐNG** — Nghĩa: **gửi đi, gửi đi**
+Cách đọc: **おくる** · Hán–Việt: **TỐNG** — Nghĩa: **gửi đi**
 </details>
 
 4. **Ôn lại:** `放送`
@@ -100,13 +102,13 @@ Cách đọc: **ほうそうする** · Hán–Việt: **PHÓNG TỐNG** — Ngh
 1. **Nhật → Việt:** `地理`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÍ** — Nghĩa: **địa lý**
+Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÝ** — Nghĩa: **địa lý**
 </details>
 
 2. **Việt → Nhật:** *vô lý, không thể*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **無理** (`むり`) · Hán–Việt: **VÔ LÍ**
+Tiếng Nhật: **無理** (`むり`) · Hán–Việt: **VÔ LÝ**
 </details>
 
 3. **Nhật → Việt:** `世界`
@@ -115,7 +117,7 @@ Tiếng Nhật: **無理** (`むり`) · Hán–Việt: **VÔ LÍ**
 Cách đọc: **せかい** · Hán–Việt: **THẾ GIỚI** — Nghĩa: **thế giới**
 </details>
 
-4. **Việt → Nhật:** *để thưởng thức*
+4. **Việt → Nhật:** *thưởng thức*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **楽む** (`たのしむ`) · Hán–Việt: **LẠC**
@@ -124,7 +126,7 @@ Tiếng Nhật: **楽む** (`たのしむ`) · Hán–Việt: **LẠC**
 5. **Nhật → Việt:** `理由`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りゆう** · Hán–Việt: **LÍ DO** — Nghĩa: **lý do**
+Cách đọc: **りゆう** · Hán–Việt: **LÝ DO** — Nghĩa: **lý do**
 </details>
 
 6. **Việt → Nhật:** *giữa, trung tâm*
@@ -136,10 +138,10 @@ Tiếng Nhật: **真中** (`まんなか`) · Hán–Việt: **CHÂN TRUNG**
 7. **Nhật → Việt:** `楽しみ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たのしみ** · Hán–Việt: **LẠC** — Nghĩa: **niềm vui, niềm vui**
+Cách đọc: **たのしみ** · Hán–Việt: **LẠC** — Nghĩa: **niềm vui**
 </details>
 
-8. **Việt → Nhật:** *để sống*
+8. **Việt → Nhật:** *sống*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **生きる** (`いきる`) · Hán–Việt: **SINH**
@@ -168,7 +170,7 @@ Hán–Việt: **LẠC** · On: `がく, らく, ごう` · Kun: `たの.しい,
 2. Chữ **理** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **LÍ** · On: `り` · Kun: `ことわり` · Nghĩa: **Logic, sắp xếp, lý trí, công lý**
+Hán–Việt: **LÝ** · On: `り` · Kun: `ことわり` · Nghĩa: **Logic, sắp xếp, lý trí, công lý**
 </details>
 
 3. Chữ **真** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

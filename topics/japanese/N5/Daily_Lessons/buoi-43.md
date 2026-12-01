@@ -24,8 +24,8 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **出す** | `だす` | XUẤT | lấy (cái gì) ra; giao nộp (cái gì đó) |
-| 2 | **出かける** | `でかける` | XUẤT | đi ra ngoài; khởi hành |
+| 1 | **出す** | `だす` | XUẤT | lấy (cái gì) ra, giao nộp (cái gì đó) |
+| 2 | **出かける** | `でかける` | XUẤT | đi ra ngoài, khởi hành |
 | 3 | **出口** | `でぐち` | XUẤT KHẨU | một lối ra |
 | 4 | **出る** | `でる` | XUẤT | xuất hiện, rời đi |
 | 5 | **新しい** | `あたらしい` | TÂN | mới |
@@ -33,9 +33,9 @@
 | 7 | **カレー** | `カレー` | - | cà ri (viết tắt của cà ri và cơm) |
 | 8 | **八つ** | `やっつ` | BÁT | tám điều |
 | 9 | **～時** | `～じ` | THỜI | ~ giờ (thời gian) |
-| 10 | **曇り** | `くもり` | - | trời nhiều mây, nhiều mây |
+| 10 | **曇り** | `くもり` | ĐÀM | trời nhiều mây, nhiều mây |
 | 11 | **～たち** | `～たち` | - | hậu tố số nhiều |
-| 12 | **寝る** | `ねる` | TẨM | ngủ; đi ngủ; đi ngủ |
+| 12 | **寝る** | `ねる` | TẨM | ngủ, đi ngủ |
 | 13 | **～日** | `～にち` | NHẬT | ~ ngày trong tháng, trong ~ ngày |
 | 14 | **～匹** | `～ひき` | THẤT | quầy dành cho động vật nhỏ |
 | 15 | **喫茶店** | `きっさてん` | KHỊT TRÀ ĐIẾM | quán cà phê |
@@ -44,7 +44,7 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **出** | **XUẤT** | 5 | `しゅつ, すい` | `で.る, -で, だ.す, -だ.す, い.でる, い.だす` | Thoát ra, rời đi, đi ra, đi ra |
+| **出** | **XUẤT** | 5 | `しゅつ, すい` | `で.る, -で, だ.す, -だ.す, い.でる, い.だす` | Thoát ra, rời đi, đi ra |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -73,7 +73,7 @@
 1. **Ôn lại:** `つける`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つける** — Nghĩa: **để bật (ví dụ: đèn); lấy**
+Cách đọc: **つける** — Nghĩa: **bật (ví dụ: đèn), lấy**
 </details>
 
 2. **Ôn lại:** `カップ`
@@ -85,13 +85,13 @@ Cách đọc: **カップ** — Nghĩa: **cốc**
 3. **Ôn lại:** `置く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おく** · Hán–Việt: **TRÍ** — Nghĩa: **để đặt; nằm; đặt**
+Cách đọc: **おく** · Hán–Việt: **TRÍ** — Nghĩa: **đặt, nằm**
 </details>
 
 4. **Ôn lại:** `速い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はやい** · Hán–Việt: **TỐC** — Nghĩa: **nhanh, nhanh**
+Cách đọc: **はやい** · Hán–Việt: **TỐC** — Nghĩa: **nhanh**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -99,10 +99,10 @@ Cách đọc: **はやい** · Hán–Việt: **TỐC** — Nghĩa: **nhanh, nha
 1. **Nhật → Việt:** `出す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だす** · Hán–Việt: **XUẤT** — Nghĩa: **lấy (cái gì) ra; giao nộp (cái gì đó)**
+Cách đọc: **だす** · Hán–Việt: **XUẤT** — Nghĩa: **lấy (cái gì) ra, giao nộp (cái gì đó)**
 </details>
 
-2. **Việt → Nhật:** *đi ra ngoài; khởi hành*
+2. **Việt → Nhật:** *đi ra ngoài, khởi hành*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **出かける** (`でかける`) · Hán–Việt: **XUẤT**
@@ -153,7 +153,7 @@ Cách đọc: **～じ** · Hán–Việt: **THỜI** — Nghĩa: **~ giờ (th�
 10. **Việt → Nhật:** *trời nhiều mây, nhiều mây*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **曇り** (`くもり`)
+Tiếng Nhật: **曇り** (`くもり`) · Hán–Việt: **ĐÀM**
 </details>
 
 ### Flashcard Kanji buổi này
@@ -161,7 +161,7 @@ Tiếng Nhật: **曇り** (`くもり`)
 1. Chữ **出** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **XUẤT** · On: `しゅつ, すい` · Kun: `で.る, -で, だ.す, -だ.す, い.でる, い.だす` · Nghĩa: **Thoát ra, rời đi, đi ra, đi ra**
+Hán–Việt: **XUẤT** · On: `しゅつ, すい` · Kun: `で.る, -で, だ.す, -だ.す, い.でる, い.だす` · Nghĩa: **Thoát ra, rời đi, đi ra**
 </details>
 
 ---

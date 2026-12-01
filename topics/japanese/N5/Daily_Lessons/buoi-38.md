@@ -24,7 +24,7 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **国** | `くに` | QUỐC | đất nước; nơi xuất xứ |
+| 1 | **国** | `くに` | QUỐC | đất nước, nơi xuất xứ |
 | 2 | **パーティー** | `パーティー` | - | một bữa tiệc |
 | 3 | **段々** | `だんだん` | ĐOẠN | dần dần, theo mức độ |
 | 4 | **兄** | `あに` | HUYNH | (của tôi) anh trai (khiêm tốn) |
@@ -33,7 +33,7 @@
 | 7 | **服** | `ふく` | PHỤC | quần áo |
 | 8 | **駅** | `えき` | DỊCH | trạm |
 | 9 | **アパート** | `アパート` | - | căn hộ (viết tắt) |
-| 10 | **引く** | `ひく` | DẪN | kéo, kéo; trừ đi |
+| 10 | **引く** | `ひく` | DẪN | kéo, trừ đi |
 | 11 | **色** | `いろ` | SẮC | màu sắc |
 | 12 | **立つ** | `たつ` | LẬP | đứng lên |
 
@@ -82,7 +82,7 @@ Cách đọc: **がくせい** · Hán–Việt: **HỌC SINH** — Nghĩa: **si
 3. **Ôn lại:** `学校`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がっこう** · Hán–Việt: **HỌC CHÒ** — Nghĩa: **một trường học**
+Cách đọc: **がっこう** · Hán–Việt: **HỌC HIỆU** — Nghĩa: **một trường học**
 </details>
 
 4. **Ôn lại:** `～語`
@@ -100,7 +100,7 @@ Cách đọc: **まん** · Hán–Việt: **VẠN** — Nghĩa: **mười nghì
 6. **Ôn lại:** `万年筆`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まんねんひつ** · Hán–Việt: **VẠN NÊN BÚT** — Nghĩa: **bút máy**
+Cách đọc: **まんねんひつ** · Hán–Việt: **VẠN NIÊN BÚT** — Nghĩa: **bút máy**
 </details>
 
 7. **Ôn lại:** `どうして`
@@ -120,7 +120,7 @@ Cách đọc: **テープ** — Nghĩa: **băng**
 1. **Nhật → Việt:** `国`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước; nơi xuất xứ**
+Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước, nơi xuất xứ**
 </details>
 
 2. **Việt → Nhật:** *một bữa tiệc*
@@ -171,7 +171,7 @@ Tiếng Nhật: **駅** (`えき`) · Hán–Việt: **DỊCH**
 Cách đọc: **アパート** — Nghĩa: **căn hộ (viết tắt)**
 </details>
 
-10. **Việt → Nhật:** *kéo, kéo; trừ đi*
+10. **Việt → Nhật:** *kéo, trừ đi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **引く** (`ひく`) · Hán–Việt: **DẪN**

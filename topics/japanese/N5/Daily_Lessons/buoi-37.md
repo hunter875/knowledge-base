@@ -26,20 +26,20 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **英語** | `えいご` | ANH NGỮ | Tiếng Anh (ngôn ngữ) |
 | 2 | **学生** | `がくせい` | HỌC SINH | sinh viên |
-| 3 | **学校** | `がっこう` | HỌC CHÒ | một trường học |
+| 3 | **学校** | `がっこう` | HỌC HIỆU | một trường học |
 | 4 | **～語** | `～ご` | NGỮ | từ ngữ, ngôn ngữ |
 | 5 | **本** | `ほん` | BẢN | cuốn sách |
 | 6 | **～本** | `～ほん` | BẢN | quầy tính tiền cho những vật hình trụ dài |
-| 7 | **本棚** | `ほんだな` | BẢN ? | kệ sách |
-| 8 | **走る** | `はしる` | TẨU | để chạy |
-| 9 | **重い** | `おもい` | TRỌNG | nặng nề; nghiêm trọng |
+| 7 | **本棚** | `ほんだな` | BẢN BẰNG | kệ sách |
+| 8 | **走る** | `はしる` | TẨU | chạy |
+| 9 | **重い** | `おもい` | TRỌNG | nặng nề, nghiêm trọng |
 | 10 | **兄弟** | `きょうだい` | HUYNH ĐỆ | anh chị em (khiêm tốn), anh chị em |
 | 11 | **太い** | `ふとい` | THÁI | béo, dày |
 | 12 | **ページ** | `ページ` | - | một trang |
 | 13 | **降る** | `ふる` | GIÁNG | kết tủa, rơi xuống (ví dụ: mưa, tuyết, v.v.) |
 | 14 | **牛乳** | `ぎゅうにゅう` | NGƯU VÚ | sữa |
 | 15 | **眼鏡** | `めがね` | NHẢN KẺNG | kính mắt |
-| 16 | **閉める** | `しめる` | BẾ | đóng lại, đóng lại |
+| 16 | **閉める** | `しめる` | BẾ | đóng lại |
 | 17 | **昨夜** | `ゆうべ` | TẠC DẠ | đêm qua |
 | 18 | **かばん** | `かばん` | - | túi, giỏ |
 
@@ -47,8 +47,8 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **学** | **HỌC** | 8 | `がく` | `まな.ぶ` | Học tập, Học tập, Khoa học |
-| **校** | **CHÒ** | 10 | `こう, きょう` | `-` | Thi cử, Trường học, In ấn, Chứng minh |
+| **学** | **HỌC** | 8 | `がく` | `まな.ぶ` | Học tập, Khoa học |
+| **校** | **HIỆU** | 10 | `こう, きょう` | `-` | Thi cử, Trường học, In ấn, Chứng minh |
 | **本** | **BẢN** | 5 | `ほん` | `もと` | Sách, Hiện Tại, Chính, Nguồn Gốc |
 | **語** | **NGỮ** | 14 | `ご` | `かた.る, かた.らう` | Từ, Lời Nói, Ngôn Ngữ |
 
@@ -78,7 +78,7 @@ Cách đọc: **いま** · Hán–Việt: **KIM** — Nghĩa: **bây giờ**
 2. **Ôn lại:** `今朝`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けさ** · Hán–Việt: **KIM TRIỀU** — Nghĩa: **sáng nay**
+Cách đọc: **けさ** · Hán–Việt: **KIM TRIÊU** — Nghĩa: **sáng nay**
 </details>
 
 3. **Ôn lại:** `今月`
@@ -110,7 +110,7 @@ Tiếng Nhật: **学生** (`がくせい`) · Hán–Việt: **HỌC SINH**
 3. **Nhật → Việt:** `学校`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がっこう** · Hán–Việt: **HỌC CHÒ** — Nghĩa: **một trường học**
+Cách đọc: **がっこう** · Hán–Việt: **HỌC HIỆU** — Nghĩa: **một trường học**
 </details>
 
 4. **Việt → Nhật:** *từ ngữ, ngôn ngữ*
@@ -134,10 +134,10 @@ Tiếng Nhật: **～本** (`～ほん`) · Hán–Việt: **BẢN**
 7. **Nhật → Việt:** `本棚`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ほんだな** · Hán–Việt: **BẢN ?** — Nghĩa: **kệ sách**
+Cách đọc: **ほんだな** · Hán–Việt: **BẢN BẰNG** — Nghĩa: **kệ sách**
 </details>
 
-8. **Việt → Nhật:** *để chạy*
+8. **Việt → Nhật:** *chạy*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **走る** (`はしる`) · Hán–Việt: **TẨU**
@@ -146,7 +146,7 @@ Tiếng Nhật: **走る** (`はしる`) · Hán–Việt: **TẨU**
 9. **Nhật → Việt:** `重い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもい** · Hán–Việt: **TRỌNG** — Nghĩa: **nặng nề; nghiêm trọng**
+Cách đọc: **おもい** · Hán–Việt: **TRỌNG** — Nghĩa: **nặng nề, nghiêm trọng**
 </details>
 
 10. **Việt → Nhật:** *anh chị em (khiêm tốn), anh chị em*
@@ -160,13 +160,13 @@ Tiếng Nhật: **兄弟** (`きょうだい`) · Hán–Việt: **HUYNH ĐỆ**
 1. Chữ **学** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HỌC** · On: `がく` · Kun: `まな.ぶ` · Nghĩa: **Học tập, Học tập, Khoa học**
+Hán–Việt: **HỌC** · On: `がく` · Kun: `まな.ぶ` · Nghĩa: **Học tập, Khoa học**
 </details>
 
 2. Chữ **校** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHÒ** · On: `こう, きょう` · Kun: `-` · Nghĩa: **Thi cử, Trường học, In ấn, Chứng minh**
+Hán–Việt: **HIỆU** · On: `こう, きょう` · Kun: `-` · Nghĩa: **Thi cử, Trường học, In ấn, Chứng minh**
 </details>
 
 3. Chữ **本** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

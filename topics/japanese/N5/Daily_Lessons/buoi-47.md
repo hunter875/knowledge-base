@@ -28,14 +28,14 @@
 | 2 | **キロ; キロメートル** | `キロ; キロメートル` | - | (viết tắt) kilo (km) |
 | 3 | **～人** | `～じん` | NHÂN | quầy tính tiền cho người |
 | 4 | **緑** | `みどり` | LỤC | màu xanh lá cây |
-| 5 | **～だけ** | `～だけ` | - | chỉ ~, chỉ ~, như ~ |
+| 5 | **～だけ** | `～だけ` | - | chỉ ~, như ~ |
 | 6 | **貸す** | `かす` | THẢI | cho vay |
 | 7 | **欲しい** | `ほしい` | DỤC | muốn, cần |
 | 8 | **撮る** | `とる` | TOÁT | chụp (ảnh), làm (phim) |
-| 9 | **漢字** | `かんじ` | HÁN TỰ | chữ Hán; ký tự trung quốc |
+| 9 | **漢字** | `かんじ` | HÁN TỰ | chữ Hán, ký tự trung quốc |
 | 10 | **クラス** | `クラス` | - | một lớp học |
 | 11 | **あちら** | `あちら` | - | lối này (lịch sự) |
-| 12 | **分かる** | `わかる` | PHÂN | để hiểu |
+| 12 | **分かる** | `わかる` | PHÂN | hiểu |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -69,13 +69,13 @@ Cách đọc: **うまれる** · Hán–Việt: **SINH** — Nghĩa: **sắp đ
 2. **Ôn lại:** `生徒`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せいと** · Hán–Việt: **SINH ĐỒ** — Nghĩa: **sinh viên; học sinh**
+Cách đọc: **せいと** · Hán–Việt: **SINH ĐỒ** — Nghĩa: **sinh viên, học sinh**
 </details>
 
 3. **Ôn lại:** `誕生日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たんじょうび** · Hán–Việt: **? SINH NHẬT** — Nghĩa: **sinh nhật**
+Cách đọc: **たんじょうび** · Hán–Việt: **ĐẢN SINH NHẬT** — Nghĩa: **sinh nhật**
 </details>
 
 4. **Ôn lại:** `留学生`
@@ -137,7 +137,7 @@ Tiếng Nhật: **緑** (`みどり`) · Hán–Việt: **LỤC**
 5. **Nhật → Việt:** `～だけ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～だけ** — Nghĩa: **chỉ ~, chỉ ~, như ~**
+Cách đọc: **～だけ** — Nghĩa: **chỉ ~, như ~**
 </details>
 
 6. **Việt → Nhật:** *cho vay*
@@ -161,7 +161,7 @@ Tiếng Nhật: **撮る** (`とる`) · Hán–Việt: **TOÁT**
 9. **Nhật → Việt:** `漢字`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かんじ** · Hán–Việt: **HÁN TỰ** — Nghĩa: **chữ Hán; ký tự trung quốc**
+Cách đọc: **かんじ** · Hán–Việt: **HÁN TỰ** — Nghĩa: **chữ Hán, ký tự trung quốc**
 </details>
 
 10. **Việt → Nhật:** *một lớp học*

@@ -26,19 +26,19 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **美術館** | `びじゅつかん` | MỈ THUẬT QUÁN | phòng trưng bày nghệ thuật, bảo tàng nghệ thuật |
 | 2 | **旅館** | `りょかん` | LỮ QUÁN | một quán trọ Nhật Bản |
-| 3 | **大体** | `だいたい` | ĐẠI THỂ | xấp xỉ; trong hầu hết các trường hợp; nói chung; bắt đầu bằng (giống như もともと) |
-| 4 | **字** | `じ` | TỰ | thư; nhân vật |
+| 3 | **大体** | `だいたい` | ĐẠI THỂ | xấp xỉ, trong hầu hết các trường hợp, nói chung, bắt đầu bằng (giống như もともと) |
+| 4 | **字** | `じ` | TỰ | thư, nhân vật |
 | 5 | **血** | `ち` | HUYẾT | máu |
-| 6 | **女性** | `じょせい` | NỮA TÍNH | người phụ nữ |
-| 7 | **番組** | `ばんぐみ` | PHAN TỔ | chương trình phát sóng |
-| 8 | **是非** | `ぜひ` | THỊ PHI | chắc chắn rồi, bằng mọi cách; chắc chắn |
-| 9 | **うまい** | `うまい` | - | ngon; khéo léo; may mắn |
+| 6 | **女性** | `じょせい` | NỮ TÍNH | người phụ nữ |
+| 7 | **番組** | `ばんぐみ` | PHIÊN TỔ | chương trình phát sóng |
+| 8 | **是非** | `ぜひ` | THỊ PHI | chắc chắn rồi, bằng mọi cách, chắc chắn |
+| 9 | **うまい** | `うまい` | - | ngon, khéo léo, may mắn |
 | 10 | **引っ越す** | `ひっこす` | DẪN VIỆT | chuyển đến nơi ở mới |
 | 11 | **すり** | `すり` | - | kẻ móc túi |
 | 12 | **届ける** | `とどける` | GIỚI | giao hàng (v.t.) |
 | 13 | **しばらく** | `しばらく` | - | một thời gian ngắn |
-| 14 | **匂い** | `におい` | - | mùi, mùi |
-| 15 | **～区** | `～く` | KHU | ~ quận, ~ phường, ~ quận |
+| 14 | **匂い** | `におい` | QUỐC TỰ (HƯƠNG) | mùi |
+| 15 | **～区** | `～く` | KHU | ~ quận, ~ phường |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -51,14 +51,14 @@
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 27. ～ところだ / ～ばかりだ (Sắp, đang, vừa mới)
+- **Công thức:** `V-る` + `ところだ` (sắp) | `V-ている` + `ところだ` (đang đúng lúc) | `V-た` + `ところだ` (vừa mới xong tức thì) | `V-た` + `ばかりだ` (vừa mới theo cảm nhận)
+- **Chức năng:** Nhấn mạnh chính xác thời điểm của hành động (`たところ` là vừa mới tính bằng giây/phút; `たばかり` có thể lâu hơn như vài ngày/tuần theo cảm giác người nói).
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. 今ちょうどレポートを書き終わったところです。
+     *(Ngay lúc này tôi vừa mới viết xong báo cáo.)*
+  2. 先月日本に来たばかりなので、まだ道がよく分かりません。
+     *(Vì tôi vừa mới sang Nhật tháng trước nên vẫn chưa rành đường sá lắm.)*
 
 ---
 
@@ -101,7 +101,7 @@ Cách đọc: **まんが** · Hán–Việt: **MAN HỌA** — Nghĩa: **truy�
 6. **Ôn lại:** `計画`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいかくする** · Hán–Việt: **KỂ HỌA** — Nghĩa: **kế hoạch, dự án, tiến độ**
+Cách đọc: **けいかくする** · Hán–Việt: **KẾ HỌA** — Nghĩa: **kế hoạch, dự án, tiến độ**
 </details>
 
 7. **Ôn lại:** `安心`
@@ -133,10 +133,10 @@ Tiếng Nhật: **旅館** (`りょかん`) · Hán–Việt: **LỮ QUÁN**
 3. **Nhật → Việt:** `大体`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ; trong hầu hết các trường hợp; nói chung; bắt đầu bằng (giống như もともと)**
+Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ, trong hầu hết các trường hợp, nói chung, bắt đầu bằng (giống như もともと)**
 </details>
 
-4. **Việt → Nhật:** *thư; nhân vật*
+4. **Việt → Nhật:** *thư, nhân vật*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **字** (`じ`) · Hán–Việt: **TỰ**
@@ -151,16 +151,16 @@ Cách đọc: **ち** · Hán–Việt: **HUYẾT** — Nghĩa: **máu**
 6. **Việt → Nhật:** *người phụ nữ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **女性** (`じょせい`) · Hán–Việt: **NỮA TÍNH**
+Tiếng Nhật: **女性** (`じょせい`) · Hán–Việt: **NỮ TÍNH**
 </details>
 
 7. **Nhật → Việt:** `番組`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばんぐみ** · Hán–Việt: **PHAN TỔ** — Nghĩa: **chương trình phát sóng**
+Cách đọc: **ばんぐみ** · Hán–Việt: **PHIÊN TỔ** — Nghĩa: **chương trình phát sóng**
 </details>
 
-8. **Việt → Nhật:** *chắc chắn rồi, bằng mọi cách; chắc chắn*
+8. **Việt → Nhật:** *chắc chắn rồi, bằng mọi cách, chắc chắn*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **是非** (`ぜひ`) · Hán–Việt: **THỊ PHI**
@@ -169,7 +169,7 @@ Tiếng Nhật: **是非** (`ぜひ`) · Hán–Việt: **THỊ PHI**
 9. **Nhật → Việt:** `うまい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うまい** — Nghĩa: **ngon; khéo léo; may mắn**
+Cách đọc: **うまい** — Nghĩa: **ngon, khéo léo, may mắn**
 </details>
 
 10. **Việt → Nhật:** *chuyển đến nơi ở mới*

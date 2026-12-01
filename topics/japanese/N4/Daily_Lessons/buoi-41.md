@@ -27,20 +27,20 @@
 | 1 | **売り場** | `うりば` | MẠI TRƯỜNG | nơi bán đồ |
 | 2 | **～家** | `～か` | GIA | người chuyên về ~ |
 | 3 | **場合** | `ばあい` | TRƯỜNG HỢP | trường hợp, tình huống |
-| 4 | **飛行場** | `ひこうじょう` | PHI HÀNG TRƯỜNG | sân bay |
-| 5 | **場所** | `ばしょ` | TRƯỜNG SỠ | địa điểm, địa điểm |
+| 4 | **飛行場** | `ひこうじょう` | PHI HÀNH TRƯỜNG | sân bay |
+| 5 | **場所** | `ばしょ` | TRƯỜNG SỞ | địa điểm |
 | 6 | **講堂** | `こうどう` | GIẢNG ĐƯỜNG | khán phòng |
 | 7 | **駐車場** | `ちゅうしゃじょう` | TRÚ XA TRƯỜNG | bãi đậu xe |
 | 8 | **無くなる** | `なくなる` | VÔ | biến mất, lạc lối |
 | 9 | **電灯** | `でんとう` | ĐIỆN ĐĂNG | đèn điện |
-| 10 | **とうとう** | `とうとう` | - | cuối cùng, cuối cùng |
-| 11 | **倒れる** | `たおれる` | ĐẢO | sụp đổ, sụp đổ |
+| 10 | **とうとう** | `とうとう` | - | cuối cùng |
+| 11 | **倒れる** | `たおれる` | ĐẢO | sụp đổ |
 | 12 | **騒ぐ** | `さわぐ` | TAO | gây ồn ào, kêu la |
-| 13 | **いただく** | `頂く` | - | -- cách diễn đạt cực kỳ khiêm tốn của たべる và のむ; cách diễn đạt khiêm tốn dành cho もらう -- |
+| 13 | **いただく** | `頂く` | - | -- cách diễn đạt cực kỳ khiêm tốn của たべる và のむ, cách diễn đạt khiêm tốn dành cho もらう -- |
 | 14 | **眠る** | `ねむる` | MIÊN | đi ngủ |
 | 15 | **召し上がる** | `めしあがる` | CHỊU THƯỢNG | -- dạng kính ngữ của 食べる (たべる) và 飲む (のむ) -- |
 | 16 | **触る** | `さわる` | XÚC | chạm vào, cảm nhận |
-| 17 | **比べる** | `くらべる` | TỈ | để so sánh |
+| 17 | **比べる** | `くらべる` | TỶ | so sánh |
 | 18 | **光る** | `ひかる` | QUANG | tỏa sáng, lấp lánh |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -54,14 +54,14 @@
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 22. ～ので (Vì... nên... - Lịch sự, khách quan)
-- **Công thức:** `V/Aい [Thể thông thường]` + `ので` | `Aな/N` + `なので`
-- **Chức năng:** Nêu nguyên nhân khách quan, sắc thái nhẹ nhàng và lịch sự hơn `から`, rất hay dùng khi xin phép, giải thích ở công sở.
+### 23. ～のに (Mặc dù... vậy mà...)
+- **Công thức:** `V/Aい [Thể thông thường]` + `のに` | `Aな/N` + `なのに`
+- **Chức năng:** Nối hai vế trái ngược nhau, thể hiện sự ngạc nhiên, bất ngờ hoặc tiếc nuối/bất mãn của người nói.
 - **Ví dụ:**
-  1. 電車が遅れたので、会議に間に合いませんでした。
-     *(Vì tàu bị trễ nên tôi đã không kịp cuộc họp.)*
-  2. ここは静かなので、勉強するのにちょうどいいです。
-     *(Chỗ này yên tĩnh nên rất thích hợp để học bài.)*
+  1. 一生懸命勉強したのに、テストの結果がよくありませんでした。
+     *(Mặc dù đã học hành chăm chỉ thế mà kết quả bài kiểm tra lại không tốt.)*
+  2. 約束したのに、彼は時間通りに来ませんでした。
+     *(Đã hẹn rồi vậy mà anh ấy lại không đến đúng giờ.)*
 
 ---
 
@@ -92,7 +92,7 @@ Cách đọc: **うで** · Hán–Việt: **OẢN** — Nghĩa: **cánh tay (li
 4. **Ôn lại:** `あげる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** — Nghĩa: **để cho**
+Cách đọc: **あげる** — Nghĩa: **cho**
 </details>
 
 5. **Ôn lại:** `試験`
@@ -142,13 +142,13 @@ Cách đọc: **ばあい** · Hán–Việt: **TRƯỜNG HỢP** — Nghĩa: **
 4. **Việt → Nhật:** *sân bay*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **飛行場** (`ひこうじょう`) · Hán–Việt: **PHI HÀNG TRƯỜNG**
+Tiếng Nhật: **飛行場** (`ひこうじょう`) · Hán–Việt: **PHI HÀNH TRƯỜNG**
 </details>
 
 5. **Nhật → Việt:** `場所`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばしょ** · Hán–Việt: **TRƯỜNG SỠ** — Nghĩa: **địa điểm, địa điểm**
+Cách đọc: **ばしょ** · Hán–Việt: **TRƯỜNG SỞ** — Nghĩa: **địa điểm**
 </details>
 
 6. **Việt → Nhật:** *khán phòng*
@@ -175,7 +175,7 @@ Tiếng Nhật: **無くなる** (`なくなる`) · Hán–Việt: **VÔ**
 Cách đọc: **でんとう** · Hán–Việt: **ĐIỆN ĐĂNG** — Nghĩa: **đèn điện**
 </details>
 
-10. **Việt → Nhật:** *cuối cùng, cuối cùng*
+10. **Việt → Nhật:** *cuối cùng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **とうとう** (`とうとう`)

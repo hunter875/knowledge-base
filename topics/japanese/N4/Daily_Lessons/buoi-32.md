@@ -26,40 +26,40 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **昼間** | `ひるま` | TRÚ GIAN | ban ngày, trong ngày |
 | 2 | **不便** | `ふべん` | BẤT TIỆN | sự bất tiện |
-| 3 | **送る** | `おくる` | TỐNG | gửi đi, gửi đi |
+| 3 | **送る** | `おくる` | TỐNG | gửi đi |
 | 4 | **放送** | `ほうそうする` | PHÓNG TỐNG | phát sóng |
-| 5 | **昼休み** | `ひるやすみ` | TRÚ HƯU | nghỉ trưa, nghỉ trưa |
+| 5 | **昼休み** | `ひるやすみ` | TRÚ HƯU | nghỉ trưa |
 | 6 | **葉** | `は` | DIỆP | lá |
 | 7 | **押し入れ** | `おしいれ` | ÁP NHẬP | tủ quần áo |
 | 8 | **失敗** | `しっぱい` | THẤT BẠI | thất bại, sai lầm |
-| 9 | **ガソリン** | `ガソリン` | - | xăng, xăng |
-| 10 | **パパ** | `パパ` | - | bố, bố |
-| 11 | **会議** | `かいぎ` | HỘI NGHỊ | cuộc họp kinh doanh; hội nghị |
+| 9 | **ガソリン** | `ガソリン` | - | xăng |
+| 10 | **パパ** | `パパ` | - | bố |
+| 11 | **会議** | `かいぎ` | HỘI NGHỊ | cuộc họp kinh doanh, hội nghị |
 | 12 | **珍しい** | `めずらしい` | TRÂN | khác thường, hiếm có |
 | 13 | **関係** | `かんけい` | QUAN HỆ | quan hệ(tàu), kết nối |
 | 14 | **準備** | `じゅんびする` | CHUẨN BỊ | chuẩn bị |
-| 15 | **盛ん** | `さかん` | THỊNH | thịnh vượng, năng động, thịnh vượng |
-| 16 | **笑う** | `わらう` | TIẾU | cười, cười |
+| 15 | **盛ん** | `さかん` | THỊNH | thịnh vượng, năng động |
+| 16 | **笑う** | `わらう` | TIẾU | cười |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **不** | **BẤT** | 4 | `ふ, ぶ` | `-` | Tiêu cực, Không-, Xấu, Xấu |
+| **不** | **BẤT** | 4 | `ふ, ぶ` | `-` | Tiêu cực, Không-, Xấu |
 | **送** | **TỐNG** | 9 | `そう` | `おく.る` | Hộ tống, phái đi |
 | **悪** | **ÁC** | 11 | `あく, お` | `わる.い, わる-, あ.し, にく.い, -にく.い, ああ, いずくに, いずくんぞ, にく.む` | Xấu, Phó, Rascal, Sai |
 | **昼** | **TRÚ** | 9 | `ちゅう` | `ひる` | Ban ngày, buổi trưa |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 16. ～ために (Để đạt mục đích / Vì nguyên nhân)
-- **Công thức:** `V-る` / `Nの` + `ために`
-- **Chức năng:** Diễn tả mục đích rõ ràng do chính chủ ngữ chủ động thực hiện (hai vế cùng chủ ngữ).
+### 14. ～と (Hễ... thì tất yếu...)
+- **Công thức:** `V-る / V-ない` + `と`
+- **Chức năng:** Diễn tả quy luật tự nhiên, cơ chế máy móc, chỉ đường, hoặc thói quen tất yếu (vế sau không dùng ý chí, nhờ vả).
 - **Ví dụ:**
-  1. 将来自分の店を持つために、今お金を貯めています。
-     *(Để tương lai mở được cửa hàng riêng, hiện tại tôi đang tiết kiệm tiền.)*
-  2. 健康のために、毎朝30分歩くようにしています。
-     *(Vì sức khỏe, tôi cố gắng đi bộ 30 phút mỗi sáng.)*
+  1. このボタンを押すと、お釣りが出ます。
+     *(Hễ bấm nút này thì tiền thừa sẽ chạy ra.)*
+  2. まっすぐ行って右に曲がると、左側に郵便局があります。
+     *(Đi thẳng rồi rẽ phải, bạn sẽ thấy bưu điện ở bên trái.)*
 
 ---
 
@@ -102,13 +102,13 @@ Cách đọc: **ガソリンスタンド** — Nghĩa: **trạm xăng, trạm d�
 6. **Ôn lại:** `慣れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なれる** · Hán–Việt: **QUEN** — Nghĩa: **để phát triển quen với**
+Cách đọc: **なれる** · Hán–Việt: **QUEN** — Nghĩa: **phát triển quen với**
 </details>
 
 7. **Ôn lại:** `間に合う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **để kịp thời cho**
+Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **kịp thời cho**
 </details>
 
 8. **Ôn lại:** `予約`
@@ -134,7 +134,7 @@ Tiếng Nhật: **不便** (`ふべん`) · Hán–Việt: **BẤT TIỆN**
 3. **Nhật → Việt:** `送る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくる** · Hán–Việt: **TỐNG** — Nghĩa: **gửi đi, gửi đi**
+Cách đọc: **おくる** · Hán–Việt: **TỐNG** — Nghĩa: **gửi đi**
 </details>
 
 4. **Việt → Nhật:** *phát sóng*
@@ -146,7 +146,7 @@ Tiếng Nhật: **放送** (`ほうそうする`) · Hán–Việt: **PHÓNG T�
 5. **Nhật → Việt:** `昼休み`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひるやすみ** · Hán–Việt: **TRÚ HƯU** — Nghĩa: **nghỉ trưa, nghỉ trưa**
+Cách đọc: **ひるやすみ** · Hán–Việt: **TRÚ HƯU** — Nghĩa: **nghỉ trưa**
 </details>
 
 6. **Việt → Nhật:** *lá*
@@ -170,10 +170,10 @@ Tiếng Nhật: **失敗** (`しっぱい`) · Hán–Việt: **THẤT BẠI**
 9. **Nhật → Việt:** `ガソリン`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ガソリン** — Nghĩa: **xăng, xăng**
+Cách đọc: **ガソリン** — Nghĩa: **xăng**
 </details>
 
-10. **Việt → Nhật:** *bố, bố*
+10. **Việt → Nhật:** *bố*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **パパ** (`パパ`)
@@ -184,7 +184,7 @@ Tiếng Nhật: **パパ** (`パパ`)
 1. Chữ **不** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **BẤT** · On: `ふ, ぶ` · Kun: `-` · Nghĩa: **Tiêu cực, Không-, Xấu, Xấu**
+Hán–Việt: **BẤT** · On: `ふ, ぶ` · Kun: `-` · Nghĩa: **Tiêu cực, Không-, Xấu**
 </details>
 
 2. Chữ **送** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

@@ -25,20 +25,20 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **生まれる** | `うまれる` | SINH | sắp được sinh ra |
-| 2 | **生徒** | `せいと` | SINH ĐỒ | sinh viên; học sinh |
-| 3 | **誕生日** | `たんじょうび` | ? SINH NHẬT | sinh nhật |
+| 2 | **生徒** | `せいと` | SINH ĐỒ | sinh viên, học sinh |
+| 3 | **誕生日** | `たんじょうび` | ĐẢN SINH NHẬT | sinh nhật |
 | 4 | **留学生** | `りゅうがくせい` | LƯU HỌC SINH | sinh viên quốc tế |
 | 5 | **テープレコーダー** | `テープレコーダー` | - | máy ghi âm |
 | 6 | **もしもし** | `もしもし` | - | Xin chào? (dùng trên điện thoại) |
 | 7 | **頭** | `あたま` | ĐẦU | đầu |
-| 8 | **磨く** | `みがく` | MÀI | chải (răng); đánh bóng |
+| 8 | **磨く** | `みがく` | MÀI | chải (răng), đánh bóng |
 | 9 | **ハンカチ** | `ハンカチ` | - | khăn tay |
 | 10 | **大切** | `たいせつ` | ĐẠI THIẾT | quan trọng |
 | 11 | **答える** | `こたえる` | ĐÁP | trả lời, đáp lại |
 | 12 | **カレンダー** | `カレンダー` | - | lịch |
 | 13 | **伯母さん; 叔母さん** | `おばさん` | BÁ MẪU THÚC MẪU | dì |
-| 14 | **お姉さん** | `おねえさん` | CHỊ | chị gái (trang trọng) |
-| 15 | **咲く** | `さく` | - | nở hoa |
+| 14 | **お姉さん** | `おねえさん` | TỶ | chị gái (trang trọng) |
+| 15 | **咲く** | `さく` | TIẾU | nở hoa |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -66,7 +66,7 @@
 1. **Ôn lại:** `忘れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **để quên**
+Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **quên**
 </details>
 
 2. **Ôn lại:** `戸`
@@ -78,25 +78,25 @@ Cách đọc: **と** · Hán–Việt: **HỘ** — Nghĩa: **cửa (kiểu Nh�
 3. **Ôn lại:** `広い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi; rộng; rộng rãi**
+Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi, rộng**
 </details>
 
 4. **Ôn lại:** `黒い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くろい** · Hán–Việt: **HẮC** — Nghĩa: **màu đen; tối**
+Cách đọc: **くろい** · Hán–Việt: **HẮC** — Nghĩa: **màu đen, tối**
 </details>
 
 5. **Ôn lại:** `出す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だす** · Hán–Việt: **XUẤT** — Nghĩa: **lấy (cái gì) ra; giao nộp (cái gì đó)**
+Cách đọc: **だす** · Hán–Việt: **XUẤT** — Nghĩa: **lấy (cái gì) ra, giao nộp (cái gì đó)**
 </details>
 
 6. **Ôn lại:** `出かける`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でかける** · Hán–Việt: **XUẤT** — Nghĩa: **đi ra ngoài; khởi hành**
+Cách đọc: **でかける** · Hán–Việt: **XUẤT** — Nghĩa: **đi ra ngoài, khởi hành**
 </details>
 
 7. **Ôn lại:** `出口`
@@ -119,7 +119,7 @@ Cách đọc: **でる** · Hán–Việt: **XUẤT** — Nghĩa: **xuất hiệ
 Cách đọc: **うまれる** · Hán–Việt: **SINH** — Nghĩa: **sắp được sinh ra**
 </details>
 
-2. **Việt → Nhật:** *sinh viên; học sinh*
+2. **Việt → Nhật:** *sinh viên, học sinh*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **生徒** (`せいと`) · Hán–Việt: **SINH ĐỒ**
@@ -128,7 +128,7 @@ Tiếng Nhật: **生徒** (`せいと`) · Hán–Việt: **SINH ĐỒ**
 3. **Nhật → Việt:** `誕生日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たんじょうび** · Hán–Việt: **? SINH NHẬT** — Nghĩa: **sinh nhật**
+Cách đọc: **たんじょうび** · Hán–Việt: **ĐẢN SINH NHẬT** — Nghĩa: **sinh nhật**
 </details>
 
 4. **Việt → Nhật:** *sinh viên quốc tế*
@@ -155,7 +155,7 @@ Tiếng Nhật: **もしもし** (`もしもし`)
 Cách đọc: **あたま** · Hán–Việt: **ĐẦU** — Nghĩa: **đầu**
 </details>
 
-8. **Việt → Nhật:** *chải (răng); đánh bóng*
+8. **Việt → Nhật:** *chải (răng), đánh bóng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **磨く** (`みがく`) · Hán–Việt: **MÀI**

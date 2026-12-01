@@ -27,18 +27,18 @@
 | 1 | **床屋** | `とこや` | SÀNG ỐC | tiệm cắt tóc (cửa hàng) |
 | 2 | **屋上** | `おくじょう` | ỐC THƯỢNG | mái nhà |
 | 3 | **思う** | `おもう` | TƯ | suy nghĩ, cảm nhận |
-| 4 | **住所** | `じゅうしょ` | TRÚ SỠ | địa chỉ; nơi cư trú |
-| 5 | **思い出す** | `おもいだす` | TƯ XUẤT | nhớ lại, nhớ lại |
-| 6 | **植える** | `うえる` | THỰC | để trồng |
+| 4 | **住所** | `じゅうしょ` | TRÚ SỞ | địa chỉ, nơi cư trú |
+| 5 | **思い出す** | `おもいだす` | TƯ XUẤT | nhớ lại |
+| 6 | **植える** | `うえる` | THỰC | trồng |
 | 7 | **皆** | `みな` | GIAI | mọi người |
-| 8 | **砂** | `すな` | - | cát |
+| 8 | **砂** | `すな` | SA | cát |
 | 9 | **夢** | `ゆめ` | MỘNG | một giấc mơ |
 | 10 | **ビル** | `ビル` | - | (viết tắt) tòa nhà |
 | 11 | **間** | `あいだ` | GIAN | không gian, khoảng |
 | 12 | **泣く** | `なく` | KHẮP | khóc |
-| 13 | **規則** | `きそく` | QUI TẮC | quy tắc, quy định |
-| 14 | **踏む** | `ふむ` | ĐẠP | giẫm lên, giẫm lên |
-| 15 | **考える** | `かんがえる` | KHẢO | suy nghĩ (về); để xem xét |
+| 13 | **規則** | `きそく` | QUY TẮC | quy tắc, quy định |
+| 14 | **踏む** | `ふむ` | ĐẠP | giẫm lên |
+| 15 | **考える** | `かんがえる` | KHẢO | suy nghĩ (về), để xem xét |
 | 16 | **つもり** | `つもり` | - | ý định, kế hoạch |
 | 17 | **レポート; リポート** | `レポート; リポート` | - | báo cáo |
 
@@ -47,11 +47,20 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **思** | **TƯ** | 9 | `し` | `おも.う, おもえら.く, おぼ.す` | Hãy suy nghĩ |
-| **住** | **TRÚ** | 7 | `じゅう, ぢゅう, ちゅう` | `す.む, す.まう, -ず.まい` | Ở, Cư trú, Sống, Ở |
+| **住** | **TRÚ** | 7 | `じゅう, ぢゅう, ちゅう` | `す.む, す.まう, -ず.まい` | Ở, Cư trú, Sống |
 | **屋** | **ỐC** | 9 | `おく` | `や` | Mái nhà, Nhà cửa, Cửa hàng, Đại lý |
 | **質** | **CHẤT** | 15 | `しつ, しち, ち` | `たち, ただ.す, もと, わりふ` | Chất, Phẩm chất, Vật chất, Tính khí |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
+
+### 3. ～ながら (Vừa làm A vừa làm B)
+- **Công thức:** `V-ます (bỏ ます)` + `ながら` + `V2`
+- **Chức năng:** Diễn tả cùng một chủ thể thực hiện đồng thời hai hành động; hành động chính nằm ở vế sau (`V2`).
+- **Ví dụ:**
+  1. 音楽を聴きながら、ジョギングをするのが好きです。
+     *(Tôi thích vừa nghe nhạc vừa chạy bộ.)*
+  2. コーヒーを飲みながら、来週の予定について話しましょう。
+     *(Chúng ta hãy vừa uống cà phê vừa nói về lịch trình tuần sau nhé.)*
 
 ### 4. ～し、～し (Liệt kê nhiều lý do hoặc đặc điểm)
 - **Công thức:** `V/Aい/Aな・N(だ) [Thể thông thường]` + `し`
@@ -79,13 +88,13 @@ Cách đọc: **～かい** · Hán–Việt: **HỘI** — Nghĩa: **~ cuộc h
 2. **Ôn lại:** `機会`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きかい** · Hán–Việt: **CƠ HỘI** — Nghĩa: **cơ hội, cơ hội**
+Cách đọc: **きかい** · Hán–Việt: **CƠ HỘI** — Nghĩa: **cơ hội**
 </details>
 
 3. **Ôn lại:** `時代`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じだい** · Hán–Việt: **THỜI ĐẠI** — Nghĩa: **thời đại, thời kỳ, thời đại, thời đại**
+Cách đọc: **じだい** · Hán–Việt: **THỜI ĐẠI** — Nghĩa: **thời đại, thời kỳ**
 </details>
 
 4. **Ôn lại:** `会議室`
@@ -138,19 +147,19 @@ Tiếng Nhật: **屋上** (`おくじょう`) · Hán–Việt: **ỐC THƯỢN
 Cách đọc: **おもう** · Hán–Việt: **TƯ** — Nghĩa: **suy nghĩ, cảm nhận**
 </details>
 
-4. **Việt → Nhật:** *địa chỉ; nơi cư trú*
+4. **Việt → Nhật:** *địa chỉ, nơi cư trú*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **住所** (`じゅうしょ`) · Hán–Việt: **TRÚ SỠ**
+Tiếng Nhật: **住所** (`じゅうしょ`) · Hán–Việt: **TRÚ SỞ**
 </details>
 
 5. **Nhật → Việt:** `思い出す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもいだす** · Hán–Việt: **TƯ XUẤT** — Nghĩa: **nhớ lại, nhớ lại**
+Cách đọc: **おもいだす** · Hán–Việt: **TƯ XUẤT** — Nghĩa: **nhớ lại**
 </details>
 
-6. **Việt → Nhật:** *để trồng*
+6. **Việt → Nhật:** *trồng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **植える** (`うえる`) · Hán–Việt: **THỰC**
@@ -165,7 +174,7 @@ Cách đọc: **みな** · Hán–Việt: **GIAI** — Nghĩa: **mọi người
 8. **Việt → Nhật:** *cát*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **砂** (`すな`)
+Tiếng Nhật: **砂** (`すな`) · Hán–Việt: **SA**
 </details>
 
 9. **Nhật → Việt:** `夢`
@@ -191,7 +200,7 @@ Hán–Việt: **TƯ** · On: `し` · Kun: `おも.う, おもえら.く, お�
 2. Chữ **住** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRÚ** · On: `じゅう, ぢゅう, ちゅう` · Kun: `す.む, す.まう, -ず.まい` · Nghĩa: **Ở, Cư trú, Sống, Ở**
+Hán–Việt: **TRÚ** · On: `じゅう, ぢゅう, ちゅう` · Kun: `す.む, す.まう, -ず.まい` · Nghĩa: **Ở, Cư trú, Sống**
 </details>
 
 3. Chữ **屋** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

@@ -33,13 +33,13 @@
 1. **Ôn lại:** `景色`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けしき** · Hán–Việt: **CẢNH SẮC** — Nghĩa: **phong cảnh, phong cảnh**
+Cách đọc: **けしき** · Hán–Việt: **CẢNH SẮC** — Nghĩa: **phong cảnh**
 </details>
 
 2. **Ôn lại:** `焼く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やく** · Hán–Việt: **THIÊU** — Nghĩa: **nướng, nướng**
+Cách đọc: **やく** · Hán–Việt: **THIÊU** — Nghĩa: **nướng**
 </details>
 
 3. **Ôn lại:** `下宿`
@@ -51,7 +51,7 @@ Cách đọc: **げしゅく** · Hán–Việt: **HẠ TÚC** — Nghĩa: **ch�
 4. **Ôn lại:** `内`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うち** · Hán–Việt: **NỘI** — Nghĩa: **bên trong, bên trong**
+Cách đọc: **うち** · Hán–Việt: **NỘI** — Nghĩa: **bên trong**
 </details>
 
 5. **Ôn lại:** `最近`
@@ -63,13 +63,13 @@ Cách đọc: **さいきん** · Hán–Việt: **TỐI CẬN** — Nghĩa: **g
 6. **Ôn lại:** `近所`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きんじょ** · Hán–Việt: **CẬN SỠ** — Nghĩa: **khu phố**
+Cách đọc: **きんじょ** · Hán–Việt: **CẬN SỞ** — Nghĩa: **khu phố**
 </details>
 
 7. **Ôn lại:** `滑る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt, trượt**
+Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt**
 </details>
 
 8. **Ôn lại:** `残る`

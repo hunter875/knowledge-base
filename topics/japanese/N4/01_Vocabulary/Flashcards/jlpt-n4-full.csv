@@ -1,14 +1,14 @@
 ﻿expression,reading,han_viet,meaning_vi,meaning,tags
-踏む,ふむ,ĐẠP,"giẫm lên, giẫm lên","to step on, to tread on",JLPT JLPT_N4
-～区,～く,KHU,"~ quận, ~ phường, ~ quận","~ district, ~ ward, ~ borough",JLPT JLPT_N4
+踏む,ふむ,ĐẠP,giẫm lên,"to step on, to tread on",JLPT JLPT_N4
+～区,～く,KHU,"~ quận, ~ phường","~ district, ~ ward, ~ borough",JLPT JLPT_N4
 すっと,すっと,-,"thẳng, nhanh chóng","straight, quickly",JLPT JLPT_N4
-盗む,ぬすむ,ĐẠO,ăn trộm; cướp,to steal; to rob,Genki Genki_Ln.21 JLPT JLPT_N4
-大抵,たいてい,ĐẠI ?,"nói chung, thông thường","generally, usually",Genki Genki_Ln.3 JLPT JLPT_N4
-とうとう,とうとう,-,"cuối cùng, cuối cùng","finally, at last",JLPT JLPT_N4
-ガソリン,ガソリン,-,"xăng, xăng","gasoline, petrol",Genki Genki_Ln.21 JLPT JLPT_N4
+盗む,ぬすむ,ĐẠO,"ăn trộm, cướp",to steal; to rob,Genki Genki_Ln.21 JLPT JLPT_N4
+大抵,たいてい,ĐẠI ĐỂ,"nói chung, thông thường","generally, usually",Genki Genki_Ln.3 JLPT JLPT_N4
+とうとう,とうとう,-,cuối cùng,"finally, at last",JLPT JLPT_N4
+ガソリン,ガソリン,-,xăng,"gasoline, petrol",Genki Genki_Ln.21 JLPT JLPT_N4
 鳴る,なる,MINH,"vang lên, vang lên (v.i.)","to sound, to ring (v.i.)",Intermediate_Japanese_Ln.2 JLPT JLPT_N4
 しっかり,しっかり,-,"vững chắc, ổn định","firmly, steady",JLPT JLPT_N4
-生きる,いきる,SINH,để sống,to live,JLPT JLPT_N4
+生きる,いきる,SINH,sống,to live,JLPT JLPT_N4
 苦い,にがい,KHỔ,cay đắng,bitter,JLPT JLPT_N4
 沸く,わく,PHÍ,"đun sôi, làm nóng","to boil, to grow hot",JLPT JLPT_N4
 意見,いけん,Ý KIẾN,"ý kiến, quan điểm, ý tưởng","opinion, view, idea",JLPT JLPT_N4
@@ -16,214 +16,214 @@
 漫画,まんが,MAN HỌA,"truyện tranh (sách), phim hoạt hình","comic (book), cartoon",Genki Genki_Ln.14 JLPT JLPT_N4
 ステレオ,ステレオ,-,âm thanh nổi,stereo,JLPT JLPT_N4
 医学,いがく,Y HỌC,khoa học y tế,medical science,JLPT JLPT_N4
-テキスト,テキスト,-,văn bản; sách văn bản,text; text book,JLPT JLPT_N4
+テキスト,テキスト,-,"văn bản, sách văn bản",text; text book,JLPT JLPT_N4
 ～月,～つき,NGUYỆT,tháng,month,JLPT JLPT_N4
-折る,おる,CHIẾT,"bẻ gãy, bẻ gãy; uốn cong","to snap, to break; to bend",JLPT JLPT_N4
+折る,おる,CHIẾT,"bẻ gãy, uốn cong","to snap, to break; to bend",JLPT JLPT_N4
 ～会,～かい,HỘI,~ cuộc họp,~ meeting,JLPT JLPT_N4
-うかがう,うかがう,-,để hỏi,to ask,JLPT JLPT_N4
-聞こえる,きこえる,VĂN,"có thể nghe được, có thể nghe được","to be heard, to be audible",JLPT JLPT_N4
+うかがう,うかがう,-,hỏi,to ask,JLPT JLPT_N4
+聞こえる,きこえる,VĂN,có thể nghe được,"to be heard, to be audible",JLPT JLPT_N4
 僕,ぼく,BỘC,Tôi (được đàn ông sử dụng đối với những người có địa vị ngang bằng hoặc thấp hơn),I (used by men towards those of equal or lower status),Genki Genki_Ln.5 JLPT JLPT_N4
-必ず,かならず,TẤT,"chắc chắn, chắc chắn","surely, certainly",Intermediate_Japanese_Ln.8 JLPT JLPT_N4
-壊す,こわす,HOẠI,"phá vỡ, phá vỡ","to break, to break down",JLPT JLPT_N4
-怒る,おこる,NỘ,tức giận; mắng mỏ một cách giận dữ,to get angry; to scold angrily,Genki Genki_Ln.19 JLPT JLPT_N4
+必ず,かならず,TẤT,chắc chắn,"surely, certainly",Intermediate_Japanese_Ln.8 JLPT JLPT_N4
+壊す,こわす,HOẠI,phá vỡ,"to break, to break down",JLPT JLPT_N4
+怒る,おこる,NỘ,"tức giận, mắng mỏ một cách giận dữ",to get angry; to scold angrily,Genki Genki_Ln.19 JLPT JLPT_N4
 床屋,とこや,SÀNG ỐC,tiệm cắt tóc (cửa hàng),barber's (shop),Genki Genki_Ln.10 Intermediate_Japanese_Ln.6 JLPT JLPT_N4
 オートバイ,オートバイ,-,xe máy (lit: auto-bi(ke)),motorcycle (lit: auto-bi(ke)),JLPT JLPT_N4
 運動,うんどうする,VẬN ĐỘNG,tập thể dục,exercise,JLPT JLPT_N4
 止む,やむ,CHỈ,"chấm dứt, dừng lại","to cease, to stop",JLPT JLPT_N4
 もし,もし,-,nếu,if,JLPT JLPT_N4
-表,おもて,BIỂU,bề mặt; đằng trước; bên ngoài,surface; front; outside,JLPT JLPT_N4
-大学生,だいがくせい,ĐẠI HỌC SINH,"sinh viên đại học, sinh viên đại học","college student, university student",Genki Genki_Ln.1 Genki_Ln.8 JLPT JLPT_N4
+表,おもて,BIỂU,"bề mặt, đằng trước, bên ngoài",surface; front; outside,JLPT JLPT_N4
+大学生,だいがくせい,ĐẠI HỌC SINH,sinh viên đại học,"college student, university student",Genki Genki_Ln.1 Genki_Ln.8 JLPT JLPT_N4
 運転手,うんてんしゅ,VẬN CHUYỂN THỦ,lái xe (theo nghề nghiệp),driver (by occupation),Intermediate_Japanese_Ln.6 JLPT JLPT_N4
 予習,よしゅう,DỰ TẬP,chuẩn bị bài học (cho lớp),preparation of lessons (for class),Genki Genki_Ln.22 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
 心配,しんぱいする,TÂM PHỐI,"lo lắng, quan tâm","worry, concern",JLPT JLPT_N4
-別,べつ,BIẾT,"sự khác biệt, khác biệt","distinction, different",JLPT JLPT_N4
-非常に,ひじょうに,PHI THƯỜNG,vô cùng; rất,extremely; very,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
-お宅,おたく,TRẠCH,nhà (của người khác); nhà -- từ lịch sự dành cho 家 (いえ) --,(someone else's) house; home -- polite word for 家 (いえ) --,Genki Genki_Ln.13 Intermediate_Japanese_Ln.7 JLPT JLPT_N4
+別,べつ,BIỆT,"sự khác biệt, khác biệt","distinction, different",JLPT JLPT_N4
+非常に,ひじょうに,PHI THƯỜNG,"vô cùng, rất",extremely; very,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
+お宅,おたく,TRẠCH,"nhà (của người khác), nhà -- từ lịch sự dành cho 家 (いえ) --",(someone else's) house; home -- polite word for 家 (いえ) --,Genki Genki_Ln.13 Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 柔らかい,やわらかい,NHU,"mềm (liên quan đến kết cấu), dịu dàng","soft (in reference to texture), tender",JLPT JLPT_N4
 拾う,ひろう,THẬP,"nhặt (cái gì đó), tìm","to pick up (something), to find",Genki Genki_Ln.22 JLPT JLPT_N4
 ～ございます,～ございます,-,"được (lịch sự), tồn tại","to be (polite), to exist",JLPT JLPT_N4
 気,き,KHÍ,"tinh thần, tâm trạng","spirit, mood",JLPT JLPT_N4
-比べる,くらべる,TỈ,để so sánh,to compare,JLPT JLPT_N4
+比べる,くらべる,TỶ,so sánh,to compare,JLPT JLPT_N4
 ほとんど,ほとんど,-,"hầu hết, gần như","mostly, almost",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 つもり,つもり,-,"ý định, kế hoạch","intention, plan",JLPT JLPT_N4
-郊外,こうがい,? NGOẠI,"vùng ngoại ô, vùng ngoại ô","suburb, outskirts",JLPT JLPT_N4
+郊外,こうがい,GIAO NGOẠI,vùng ngoại ô,"suburb, outskirts",JLPT JLPT_N4
 だめ,だめ,-,"vô ích, không tốt, vô vọng","useless, no good, hopeless",JLPT JLPT_N4
 売り場,うりば,MẠI TRƯỜNG,nơi bán đồ,place where things are sold,JLPT JLPT_N4
 正月,しょうがつ,CHÍNH NGUYỆT,"Ngày Tết, ngày đầu năm","New Year, New Year's Day",JLPT JLPT_N4
-規則,きそく,QUI TẮC,"quy tắc, quy định","rule, regulation",JLPT JLPT_N4
+規則,きそく,QUY TẮC,"quy tắc, quy định","rule, regulation",JLPT JLPT_N4
 うん,うん,-,"vâng (thân mật), được rồi (ok)","yes (informal), all right (ok)",Genki Genki_Ln.8 JLPT JLPT_N4
 発音,はつおん,PHÁT ÂM,phát âm,pronunciation,JLPT JLPT_N4
-焼く,やく,THIÊU,"nướng, nướng","to bake, to grill",Genki Genki_Ln.21 JLPT JLPT_N4
+焼く,やく,THIÊU,nướng,"to bake, to grill",Genki Genki_Ln.21 JLPT JLPT_N4
 屋上,おくじょう,ỐC THƯỢNG,mái nhà,rooftop,JLPT JLPT_N4
-失礼,しつれい,THẤT LỄ,"bất lịch sự, bất lịch sự; Xin lỗi","discourtesy, impoliteness; Excuse me",JLPT JLPT_N4
-ごみ,ごみ,-,"rác rưởi, rác rưởi","trash, garbage",Genki Genki_Ln.16 JLPT JLPT_N4
+失礼,しつれい,THẤT LỄ,"bất lịch sự, Xin lỗi","discourtesy, impoliteness; Excuse me",JLPT JLPT_N4
+ごみ,ごみ,-,rác rưởi,"trash, garbage",Genki Genki_Ln.16 JLPT JLPT_N4
 アフリカ,アフリカ,-,Châu Phi,Africa,JLPT JLPT_N4
-点,てん,ĐIỂM,"điểm, điểm, thứ hạng; điểm, dấu chấm","mark, score, grade; point, dot",Intermediate_Japanese_Ln.5 JLPT JLPT_N4
-一生懸命,いっしょうけんめい,NHẤT SINH ? MỆNH,"rất chăm chỉ (như trong ""làm việc chăm chỉ""), với nỗ lực tối đa","very hard (as in ""to work hard""), with utmost effort",Intermediate_Japanese_Ln.5 JLPT JLPT_N4
+点,てん,ĐIỂM,"điểm, thứ hạng, dấu chấm","mark, score, grade; point, dot",Intermediate_Japanese_Ln.5 JLPT JLPT_N4
+一生懸命,いっしょうけんめい,NHẤT SINH HUYỀN MỆNH,"rất chăm chỉ (như trong ""làm việc chăm chỉ""), với nỗ lực tối đa","very hard (as in ""to work hard""), with utmost effort",Intermediate_Japanese_Ln.5 JLPT JLPT_N4
 今度,こんど,KIM ĐỘ,"bây giờ, lúc này, tương lai gần, một ngày nào đó, lần sau","now, this time, near future, one of these days, next time",Genki Genki_Ln.9 JLPT JLPT_N4
-機会,きかい,CƠ HỘI,"cơ hội, cơ hội","chance, opportunity",JLPT JLPT_N4
-建てる,たてる,KIẾN,để xây dựng,to build,JLPT JLPT_N4
-複雑,ふくざつ,? TẠP,"sự phức tạp, sự phức tạp","complexity, complication",JLPT JLPT_N4
+機会,きかい,CƠ HỘI,cơ hội,"chance, opportunity",JLPT JLPT_N4
+建てる,たてる,KIẾN,xây dựng,to build,JLPT JLPT_N4
+複雑,ふくざつ,PHỨC TẠP,sự phức tạp,"complexity, complication",JLPT JLPT_N4
 彼,かれ,BỈ,"anh, bạn trai","he, boyfriend",Genki Genki_Ln.12 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
 いらっしゃる,いらっしゃる,-,"-- cách diễn đạt kính ngữ đối với いく, くる, và いる --","-- honorific expression for いく, くる, and いる --",Genki Genki_Ln.19 JLPT JLPT_N4
 布団,ふとん,BỐ ĐOÀN,nệm,futon,JLPT JLPT_N4
 大事,だいじ,ĐẠI SỰ,"vấn đề quan trọng, có giá trị, nghiêm túc","important, valuable, serious matter",JLPT JLPT_N4
-贈り物,おくりもの,TẶNG VẬT,một món quà; một món quà,a gift; a present,Intermediate_Japanese_Ln.9 JLPT JLPT_N4
-泥棒,どろぼう,LẦY VỔNG,tên trộm; tên trộm,thief; burglar,Genki Genki_Ln.21 JLPT JLPT_N4
+贈り物,おくりもの,TẶNG VẬT,một món quà,a gift; a present,Intermediate_Japanese_Ln.9 JLPT JLPT_N4
+泥棒,どろぼう,LẦY VỔNG,tên trộm,thief; burglar,Genki Genki_Ln.21 JLPT JLPT_N4
 ～製,～せい,CHẾ,được thực hiện tại ~,made in ~,JLPT JLPT_N4
 注意,ちゅうい,CHÚ Ý,"thận trọng, chú ý","caution, attention",JLPT JLPT_N4
 台風,たいふう,ĐÀI PHONG,cơn bão,typhoon,Genki Genki_Ln.16 JLPT JLPT_N4
 日,ひ,NHẬT,"mặt trời, ánh nắng, ngày","sun, sunshine, day",Genki Genki_Ln.16 JLPT JLPT_N4
 ～軒,～けん,HIÊN,quầy tính tiền nhà ở,counter for houses,JLPT JLPT_N4
-そう,そう,-,"thực sự, (là vậy) vậy; vâng, đúng rồi","really, (is that) so; yes, right",JLPT JLPT_N4
+そう,そう,-,"thực sự, (là vậy) vậy, vâng, đúng rồi","really, (is that) so; yes, right",JLPT JLPT_N4
 通る,とおる,THÔNG,"đi ngang qua, đi qua","to pass (by), to go through",JLPT JLPT_N4
-過ぎる,すぎる,QUÁ,"vượt quá, vượt quá","to exceed, to go beyond",JLPT JLPT_N4
+過ぎる,すぎる,QUÁ,vượt quá,"to exceed, to go beyond",JLPT JLPT_N4
 レポート; リポート,レポート; リポート,-,báo cáo,report,JLPT JLPT_N4
 葉,は,DIỆP,lá,leaf,JLPT JLPT_N4
 必要,ひつよう,TẤT YẾU,cần thiết,necessary,JLPT JLPT_N4
-課長,かちょう,KHOÁ TRƯỜNG,quản lý bộ phận,section manager,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
-地震,じしん,ĐỊA ?,trận động đất,earthquake,Genki Genki_Ln.15 JLPT JLPT_N4
+課長,かちょう,KHÓA TRƯỞNG,quản lý bộ phận,section manager,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
+地震,じしん,ĐỊA CHẤN,trận động đất,earthquake,Genki Genki_Ln.15 JLPT JLPT_N4
 すると,すると,-,và sau đó,"and, then",JLPT JLPT_N4
 止める,やめる,CHỈ,"kết thúc, dừng lại","to end, to stop",JLPT JLPT_N4
 ガラス,ガラス,-,"kính, ô kính","glass, pane",JLPT JLPT_N4
 ～学部,～がくぶ,HỌC BỘ,khoa của một trường đại học,department of a university,JLPT JLPT_N4
-厳しい,きびしい,NGHIÊM,cứng; nghiêm ngặt; nghiêm khắc,hard; rigorous; strict,Genki Genki_Ln.13 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
+厳しい,きびしい,NGHIÊM,"cứng, nghiêm ngặt, nghiêm khắc",hard; rigorous; strict,Genki Genki_Ln.13 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
 エスカレーター,エスカレーター,-,thang cuốn,escalator,JLPT JLPT_N4
 人口,じんこう,NHÂN KHẨU,dân số,population,Intermediate_Japanese_Ln.4 JLPT JLPT_N4
 月,つき,NGUYỆT,mặt trăng,moon,Genki Genki_Ln.20 JLPT JLPT_N4
-絹,きぬ,-,lụa,silk,JLPT JLPT_N4
+絹,きぬ,QUYÊN,lụa,silk,JLPT JLPT_N4
 ちっとも,ちっとも,-,không hề (phủ định động từ),not at all (neg. verb),JLPT JLPT_N4
-深い,ふかい,THÂM,"sâu sắc, sâu sắc","deep, profound",JLPT JLPT_N4
-壊れる,こわれる,HOẠI,"bị phá vỡ, bị phá vỡ","to be broken, to break",JLPT JLPT_N4
-揺れる,ゆれる,DAO,"lắc lư, lắc lư","to shake, to sway",JLPT JLPT_N4
-落る,おちる,LẠC,"rơi, rơi","to fall, to drop",JLPT JLPT_N4
+深い,ふかい,THÂM,sâu sắc,"deep, profound",JLPT JLPT_N4
+壊れる,こわれる,HOẠI,bị phá vỡ,"to be broken, to break",JLPT JLPT_N4
+揺れる,ゆれる,DAO,lắc lư,"to shake, to sway",JLPT JLPT_N4
+落る,おちる,LẠC,rơi,"to fall, to drop",JLPT JLPT_N4
 できるだけ,できるだけ,-,"nếu có thể, càng nhiều càng tốt","if at all possible, as much as possible",JLPT JLPT_N4
-悲しい,かなしい,BI,"buồn, buồn","sad, sorrowful",Genki Genki_Ln.13 JLPT JLPT_N4
-中学校,ちゅうがっこう,TRUNG HỌC CHÒ,học sinh trung học cơ sở,junior high school pupil,JLPT JLPT_N4
+悲しい,かなしい,BI,buồn,"sad, sorrowful",Genki Genki_Ln.13 JLPT JLPT_N4
+中学校,ちゅうがっこう,TRUNG HỌC HIỆU,học sinh trung học cơ sở,junior high school pupil,JLPT JLPT_N4
 ガス,ガス,-,khí,gas,JLPT JLPT_N4
-祈る,いのる,KỲ,cầu nguyện; ước,to pray; to wish,JLPT JLPT_N4
-盛ん,さかん,THỊNH,"thịnh vượng, năng động, thịnh vượng","prosperous, active, thriving",JLPT JLPT_N4
+祈る,いのる,KỲ,"cầu nguyện, ước",to pray; to wish,JLPT JLPT_N4
+盛ん,さかん,THỊNH,"thịnh vượng, năng động","prosperous, active, thriving",JLPT JLPT_N4
 アルバイト,アルバイト,-,công việc bán thời gian,part-time job,Genki Genki_Ln.4 JLPT JLPT_N4
 起こす,おこす,KHỞI,đánh thức (ai đó) dậy,to wake (someone) up,Genki Genki_Ln.16 JLPT JLPT_N4
 致す,いたす,NHÍ,-- cách diễn đạt cực kỳ khiêm tốn của する --,-- extra-modest expression for する --,Genki Genki_Ln.20 JLPT JLPT_N4
-噛む,かむ,-,"cắn, nhai","to bite, to chew",JLPT JLPT_N4
+噛む,かむ,GIẢO,"cắn, nhai","to bite, to chew",JLPT JLPT_N4
 赤ちゃん,あかちゃん,XÍCH,"em bé, trẻ sơ sinh","baby, infant",Genki Genki_Ln.21 JLPT JLPT_N4
 浅い,あさい,THIỂN,"nông cạn, hời hợt","shallow, superficial",JLPT JLPT_N4
-嘘,うそ,HỜ,nói dối,lie,JLPT JLPT_N4
+嘘,うそ,HƯ,nói dối,lie,JLPT JLPT_N4
 小説,しょうせつ,TIỂU THUYẾT,tiểu thuyết,novel,Genki Genki_Ln.20 JLPT JLPT_N4
 親,おや,THÂN,cha mẹ,a parent,Genki Genki_Ln.16 Intermediate_Japanese_Ln.6 JLPT JLPT_N4
-それに,それに,-,hơn nữa; ngoài ra,moreover; besides,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
+それに,それに,-,"hơn nữa, ngoài ra",moreover; besides,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
 西洋,せいよう,TÂY DƯƠNG,"phương Tây, các nước phương Tây","the West, Western countries",JLPT JLPT_N4
 思う,おもう,TƯ,"suy nghĩ, cảm nhận","to think, to feel",Genki Genki_Ln.8 JLPT JLPT_N4
 パート (タイム),パート (タイム),-,bán thời gian (đặc biệt là nữ nhân viên bán thời gian),part time (esp. female part time employees),JLPT JLPT_N4
-時代,じだい,THỜI ĐẠI,"thời đại, thời kỳ, thời đại, thời đại","age, period, epoch, era",JLPT JLPT_N4
+時代,じだい,THỜI ĐẠI,"thời đại, thời kỳ","age, period, epoch, era",JLPT JLPT_N4
 申し上げる,もうしあげる,THÂN THƯỢNG,"(khiêm tốn)nói, kể","(humble)to say, to tell",JLPT JLPT_N4
-～式,～しき,THỨC,~ lễ; ~ phong cách,~ ceremony; ~ style,JLPT JLPT_N4
+～式,～しき,THỨC,"~ lễ, ~ phong cách",~ ceremony; ~ style,JLPT JLPT_N4
 出席,しゅっせきする,XUẤT TỊCH,tham dự,attendance,JLPT JLPT_N4
 ～家,～か,GIA,người chuyên về ~,person who is specialized in ~,JLPT JLPT_N4
-迎える,むかえる,NGHÊNH,chào đón; gặp gỡ ; chào hỏi,to welcome; to meet; to greet,JLPT JLPT_N4
+迎える,むかえる,NGHÊNH,"chào đón, gặp gỡ, chào hỏi",to welcome; to meet; to greet,JLPT JLPT_N4
 触る,さわる,XÚC,"chạm vào, cảm nhận","to touch, to feel",JLPT JLPT_N4
 建て,～だて,KIẾN,"~ nhà ở nhiều tầng, riêng biệt","~ storied, separate housing",JLPT JLPT_N4
-社長,しゃちょう,XÃ TRƯỜNG,chủ tịch của một công ty,president of a company,Genki Genki_Ln.11 JLPT JLPT_N4
+社長,しゃちょう,XÃ TRƯỞNG,chủ tịch của một công ty,president of a company,Genki Genki_Ln.11 JLPT JLPT_N4
 動物園,どうぶつえん,ĐỘNG VẬT VIÊN,sở thú,zoo,JLPT JLPT_N4
-捕まえる,つかまえる,BÕ,"bắt giữ, bắt giữ","to catch, to arrest",JLPT JLPT_N4
+捕まえる,つかまえる,BÕ,bắt giữ,"to catch, to arrest",JLPT JLPT_N4
 季節,きせつ,QUÍ TIẾT,mùa (liên quan đến thời tiết),season (in reference to weather),Genki Genki_Ln.10 Intermediate_Japanese_Ln.9 JLPT JLPT_N4
 寄る,よる,GỬI,ghé qua,to stop by,Genki Genki_Ln.19 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
-決まる,きまる,QUYẾT,được thiết lập; đã sửa (v.i.),to be set; fixed (v.i.),Intermediate_Japanese_Ln.2 JLPT JLPT_N4
-開く,ひらく,KHAI,để mở; tổ chức (một sự kiện),to open; to hold (an event),JLPT JLPT_N4
+決まる,きまる,QUYẾT,"được thiết lập, đã sửa (v.i.)",to be set; fixed (v.i.),Intermediate_Japanese_Ln.2 JLPT JLPT_N4
+開く,ひらく,KHAI,"mở, tổ chức (một sự kiện)",to open; to hold (an event),JLPT JLPT_N4
 逃げる,にげる,ĐÀO,"trốn thoát, chạy trốn","to escape, to run away",JLPT JLPT_N4
-だから,だから,-,vậy; do đó,so; therefore,Genki Genki_Ln.4 JLPT JLPT_N4
-残念,ざんねん,TÀN NIỆM,hối hận; đáng tiếc,regret; regrettable,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
+だから,だから,-,"vậy, do đó",so; therefore,Genki Genki_Ln.4 JLPT JLPT_N4
+残念,ざんねん,TÀN NIỆM,"hối hận, đáng tiếc",regret; regrettable,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 畳,たたみ,ĐIỆP,chiếu tatami (thảm rơm Nhật Bản),tatami mat (Japanese straw mat),JLPT JLPT_N4
-丁寧,ていねい,ĐINH ?,"lịch sự, nhã nhặn, cẩn thận","polite, courteous, careful",JLPT JLPT_N4
-地理,ちり,ĐỊA LÍ,địa lý,geography,JLPT JLPT_N4
+丁寧,ていねい,ĐINH NINH,"lịch sự, nhã nhặn, cẩn thận","polite, courteous, careful",JLPT JLPT_N4
+地理,ちり,ĐỊA LÝ,địa lý,geography,JLPT JLPT_N4
 さっき,さっき,-,cách đây không lâu,a little while ago,Genki Genki_Ln.4 JLPT JLPT_N4
-怖い,こわい,BỐ,"đáng sợ, đáng sợ","scary, frightening",Genki Genki_Ln.5 JLPT JLPT_N4
-包む,つつむ,BAO,"bọc, bọc","to wrap, to cover",Genki Genki_Ln.21 JLPT JLPT_N4
+怖い,こわい,BỐ,đáng sợ,"scary, frightening",Genki Genki_Ln.5 JLPT JLPT_N4
+包む,つつむ,BAO,bọc,"to wrap, to cover",Genki Genki_Ln.21 JLPT JLPT_N4
 なるべく,なるべく,-,"nếu có thể, càng nhiều càng tốt","if possible, as much as possible",Intermediate_Japanese_Ln.3 JLPT JLPT_N4
-無理,むり,VÔ LÍ,"vô lý, không thể","unreasonable, impossible",JLPT JLPT_N4
+無理,むり,VÔ LÝ,"vô lý, không thể","unreasonable, impossible",JLPT JLPT_N4
 サンドイッチ,サンドイッチ,-,bánh mì kẹp,sandwich,JLPT JLPT_N4
 会議室,かいぎしつ,HỘI NGHỊ THẤT,phòng họp,conference room,JLPT JLPT_N4
 品物,しなもの,PHẨM VẬT,hàng hóa,goods,JLPT JLPT_N4
 人形,にんぎょう,NHÂN HÌNH,"búp bê, hình","doll, figure",JLPT JLPT_N4
-利用,りよう,LỢI DỤNG,"sử dụng, sử dụng","use, utilization",JLPT JLPT_N4
-飾る,かざる,-,"trang trí, tô điểm","to decorate, to adorn",JLPT JLPT_N4
+利用,りよう,LỢI DỤNG,sử dụng,"use, utilization",JLPT JLPT_N4
+飾る,かざる,SỨC,"trang trí, tô điểm","to decorate, to adorn",JLPT JLPT_N4
 止める,とめる,CHỈ,dừng lại (cái gì đó),to stop (something),JLPT JLPT_N4
-恥ずかしい,はずかしい,SỈ,"xấu hổ, xấu hổ","ashamed, embarrassed",Genki Genki_Ln.18 JLPT JLPT_N4
+恥ずかしい,はずかしい,SỈ,xấu hổ,"ashamed, embarrassed",Genki Genki_Ln.18 JLPT JLPT_N4
 いくら～ても,いくら～ても,-,dù người ta có thể bao nhiêu ~,however much one may ~,JLPT JLPT_N4
-用事,ようじ,DỤNG SỰ,kinh doanh để chăm sóc; nhiệm vụ; việc vặt,business to take care of; tasks; errands,Genki Genki_Ln.12 JLPT JLPT_N4
+用事,ようじ,DỤNG SỰ,"kinh doanh để chăm sóc, nhiệm vụ, việc vặt",business to take care of; tasks; errands,Genki Genki_Ln.12 JLPT JLPT_N4
 ビル,ビル,-,(viết tắt) tòa nhà,(abbr.) building,JLPT JLPT_N4
 けんかする,けんかする,-,cãi nhau,quarrel,JLPT JLPT_N4
-頑張る,がんばる,NGOAN TRƯƠNG,"cố gắng hết sức, cố gắng hết sức, kiên trì","to try one's best, to try hard, to persist",Genki Genki_Ln.13 JLPT JLPT_N4
-投げる,なげる,ĐẦU,"ném đi, ném đi","to pitch, to cast away",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
+頑張る,がんばる,NGOAN TRƯƠNG,"cố gắng hết sức, kiên trì","to try one's best, to try hard, to persist",Genki Genki_Ln.13 JLPT JLPT_N4
+投げる,なげる,ĐẦU,ném đi,"to pitch, to cast away",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 故障,こしょうする,CỐ CHƯỚNG,sự cố,breakdown,JLPT JLPT_N4
 力,ちから,LỰC,"sức mạnh, quyền lực","strength, power",JLPT JLPT_N4
-受ける,うける,THỤ,"đi (kiểm tra, phỏng vấn, v.v.); để nhận","to take (an examination, interview, etc.); to receive",JLPT JLPT_N4
+受ける,うける,THỤ,"đi (kiểm tra, phỏng vấn, v.v.), để nhận","to take (an examination, interview, etc.); to receive",JLPT JLPT_N4
 気分,きぶん,KHÍ PHÂN,"cảm giác, tâm trạng","feeling, mood",JLPT JLPT_N4
 間違える,まちがえる,GIAN VI,phạm sai lầm,to make a mistake,Genki Genki_Ln.21 JLPT JLPT_N4
 そんな,そんな,-,"như vậy, như thế, như thế đó","such, like that, that sort of",JLPT JLPT_N4
 星,ほし,TINH,sao,star,JLPT JLPT_N4
 場合,ばあい,TRƯỜNG HỢP,"trường hợp, tình huống","case, situation",JLPT JLPT_N4
-やっと,やっと,-,"cuối cùng, cuối cùng","at last, finally",JLPT JLPT_N4
-足りる,たりる,TÚC,là đủ; là đủ,to be sufficient; to be enough,Genki Genki_Ln.17 Intermediate_Japanese_Ln.4 JLPT JLPT_N4
-行う,おこなう,HÀNG,thực hiện; để tiến hành (thường được sử dụng trong ngôn ngữ viết),to carry out; to conduct (typically used in written language),Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+やっと,やっと,-,cuối cùng,"at last, finally",JLPT JLPT_N4
+足りる,たりる,TÚC,là đủ,to be sufficient; to be enough,Genki Genki_Ln.17 Intermediate_Japanese_Ln.4 JLPT JLPT_N4
+行う,おこなう,HÀNH,"thực hiện, để tiến hành (thường được sử dụng trong ngôn ngữ viết)",to carry out; to conduct (typically used in written language),Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 ぶどう,ぶどう,-,nho,grapes,JLPT JLPT_N4
 無くなる,なくなる,VÔ,"biến mất, lạc lối","to disappear, to get lost",JLPT JLPT_N4
 準備,じゅんびする,CHUẨN BỊ,chuẩn bị,prepare,JLPT JLPT_N4
 世界,せかい,THẾ GIỚI,thế giới,world,Genki Genki_Ln.10 JLPT JLPT_N4
-住所,じゅうしょ,TRÚ SỠ,địa chỉ; nơi cư trú,address; place of residence,JLPT JLPT_N4
+住所,じゅうしょ,TRÚ SỞ,"địa chỉ, nơi cư trú",address; place of residence,JLPT JLPT_N4
 再来月,さらいげつ,TÁI LAI NGUYỆT,tháng sau tiếp theo,the month after next,JLPT JLPT_N4
-林,はやし,LÂM,"rừng, rừng","woods, forest",JLPT JLPT_N4
+林,はやし,LÂM,rừng,"woods, forest",JLPT JLPT_N4
 倍,ばい,BỘI,đôi,double,JLPT JLPT_N4
-痩せる,やせる,-,để giảm cân,to lose weight,Genki Genki_Ln.7 JLPT JLPT_N4
-線,せん,-,"đường dây, dây điện","line, wire",JLPT JLPT_N4
+痩せる,やせる,SẤU,giảm cân,to lose weight,Genki Genki_Ln.7 JLPT JLPT_N4
+線,せん,TUYẾN,"đường dây, dây điện","line, wire",JLPT JLPT_N4
 戦争,せんそう,CHIẾN TRANH,chiến tranh,war,JLPT JLPT_N4
 決める,きめる,QUYẾT,quyết định (v.t.),to decide (v.t.),Genki Genki_Ln.10 Intermediate_Japanese_Ln.9 JLPT JLPT_N4
-調べる,しらべる,ĐIỀU,để kiểm tra; tra cứu; để hỏi ; tìm kiếm,to check; to look up; to inquire; to search,JLPT JLPT_N4
+調べる,しらべる,ĐIỀU,"kiểm tra, tra cứu, để hỏi, tìm kiếm",to check; to look up; to inquire; to search,JLPT JLPT_N4
 寝坊,ねぼう,TẨM PHƯỜNG,ngủ muộn,sleeping in late,JLPT JLPT_N4
-パパ,パパ,-,"bố, bố","papa, daddy",JLPT JLPT_N4
+パパ,パパ,-,bố,"papa, daddy",JLPT JLPT_N4
 光る,ひかる,QUANG,"tỏa sáng, lấp lánh","to shine, to glitter",JLPT JLPT_N4
 夫,おっと,PHU,chồng,husband,JLPT JLPT_N4
 雲,くも,VÂN,đám mây,cloud,JLPT JLPT_N4
 坂,さか,PHẲNG,"sườn dốc, đồi","slope, hill",JLPT JLPT_N4
-～(て) しまう,～(て) しまう,-,để kết thúc ~,to end up ~,JLPT JLPT_N4
-飛行場,ひこうじょう,PHI HÀNG TRƯỜNG,sân bay,airport,JLPT JLPT_N4
+～(て) しまう,～(て) しまう,-,kết thúc ~,to end up ~,JLPT JLPT_N4
+飛行場,ひこうじょう,PHI HÀNH TRƯỜNG,sân bay,airport,JLPT JLPT_N4
 柔道,じゅうどう,NHU ĐẠO,judo,judo,JLPT JLPT_N4
 決して,けっして,QUYẾT,không bao giờ,never,JLPT JLPT_N4
-事務所,じむしょ,SỰ VỤ SỠ,văn phòng,office,JLPT JLPT_N4
-連絡,れんらく,LIÊN RẠC,"giao tiếp, liên lạc, kết nối","communication, contact, connection",JLPT JLPT_N4
-小学校,しょうがっこう,TIỂU HỌC CHÒ,trường tiểu học,elementary school,Genki Genki_Ln.23 JLPT JLPT_N4
+事務所,じむしょ,SỰ VỤ SỞ,văn phòng,office,JLPT JLPT_N4
+連絡,れんらく,LIÊN LẠC,"giao tiếp, liên lạc, kết nối","communication, contact, connection",JLPT JLPT_N4
+小学校,しょうがっこう,TIỂU HỌC HIỆU,trường tiểu học,elementary school,Genki Genki_Ln.23 JLPT JLPT_N4
 客,きゃく,KHÁCH,"khách, khách hàng","guest, customer",Intermediate_Japanese_Ln.2 JLPT JLPT_N4
-昔,むかし,TÍCH,ngày xưa; quá khứ,old days; past,Genki Genki_Ln.21 JLPT JLPT_N4
+昔,むかし,TÍCH,"ngày xưa, quá khứ",old days; past,Genki Genki_Ln.21 JLPT JLPT_N4
 美しい,うつくしい,MỈ,"xinh đẹp, đáng yêu","beautiful, lovely",JLPT JLPT_N4
 捨てる,すてる,XẢ,"vứt (rác), vứt, vứt đi","throw away (trash), dump, discard",Genki Genki_Ln.15 JLPT JLPT_N4
 なさる,なさる,-,-- cách biểu đạt kính trọng của する --,-- honorific expression for する --,Genki Genki_Ln.19 JLPT JLPT_N4
 事,こと,SỰ,"sự việc, vấn đề, sự thật","thing(s), matter(s), fact",Genki Genki_Ln.21 JLPT JLPT_N4
-どんどん,どんどん,-,nhanh chóng và đều đặn; với tốc độ nhanh chóng,quickly and steadily; at a rapid pace,JLPT JLPT_N4
+どんどん,どんどん,-,"nhanh chóng và đều đặn, với tốc độ nhanh chóng",quickly and steadily; at a rapid pace,JLPT JLPT_N4
 試合,しあい,THÍ HỢP,"trận đấu, trò chơi, cuộc thi","match, game, competition",Genki Genki_Ln.12 Intermediate_Japanese_Ln.7 JLPT JLPT_N4
-適当,てきとう,THÍCH ĐƯƠNG,"sự phù hợp, sự phù hợp","fitness, suitability",JLPT JLPT_N4
-素晴らしい,すばらしい,TỐ TẠNH,tuyệt vời; tuyệt vời,wonderful; terrific,Intermediate_Japanese_Ln.4 JLPT JLPT_N4
+適当,てきとう,THÍCH ĐƯƠNG,sự phù hợp,"fitness, suitability",JLPT JLPT_N4
+素晴らしい,すばらしい,TỐ TẠNH,tuyệt vời,wonderful; terrific,Intermediate_Japanese_Ln.4 JLPT JLPT_N4
 美術館,びじゅつかん,MỈ THUẬT QUÁN,"phòng trưng bày nghệ thuật, bảo tàng nghệ thuật","art gallery, art museum",Genki Genki_Ln.11 JLPT JLPT_N4
 文法,ぶんぽう,VĂN PHÁP,ngữ pháp,grammar,Genki Genki_Ln.13 JLPT JLPT_N4
 終わり,おわり,CHUNG,kết thúc,end,JLPT JLPT_N4
 壁,かべ,BÍCH,bức tường,wall,JLPT JLPT_N4
-一度,いちど,NHẤT ĐỘ,"một lần, một lần","once, one time",JLPT JLPT_N4
-お礼,おれい,LỄ,bày tỏ lòng biết ơn; cảm ơn; món quà đánh giá cao; cúi đầu,expression of gratitude; thanking; gift of appreciation; bow,Genki Genki_Ln.19 Intermediate_Japanese_Ln.9 JLPT JLPT_N4
+一度,いちど,NHẤT ĐỘ,một lần,"once, one time",JLPT JLPT_N4
+お礼,おれい,LỄ,"bày tỏ lòng biết ơn, cảm ơn, món quà đánh giá cao, cúi đầu",expression of gratitude; thanking; gift of appreciation; bow,Genki Genki_Ln.19 Intermediate_Japanese_Ln.9 JLPT JLPT_N4
 親切,しんせつ,THÂN THIẾT,lòng tốt,kindness,JLPT JLPT_N4
-知らせる,しらせる,TRI,để thông báo,to notify,JLPT JLPT_N4
+知らせる,しらせる,TRI,thông báo,to notify,JLPT JLPT_N4
 歯医者,はいしゃ,XỈ Y GIẢ,nha sĩ,dentist,JLPT JLPT_N4
 熱心,ねっしん,NHIỆT TÂM,sự nhiệt tình,enthusiasm,JLPT JLPT_N4
-始める,はじめる,THUỶ,"bắt đầu, bắt đầu","to start, to begin",Genki Genki_Ln.8 JLPT JLPT_N4
-もらう,もらう,-,để nhận,to receive,JLPT JLPT_N4
+始める,はじめる,THỦY,bắt đầu,"to start, to begin",Genki Genki_Ln.8 JLPT JLPT_N4
+もらう,もらう,-,nhận,to receive,JLPT JLPT_N4
 泣く,なく,KHẮP,khóc,to cry,Genki Genki_Ln.13 JLPT JLPT_N4
-治る,なおる,TRỊ,để trở nên tốt hơn; khỏi bệnh (v.i.),to get better; to recover from illness (v.i.),JLPT JLPT_N4
+治る,なおる,TRỊ,"trở nên tốt hơn, khỏi bệnh (v.i.)",to get better; to recover from illness (v.i.),JLPT JLPT_N4
 熱,ねつ,NHIỆT,"sốt, nhiệt độ","fever, temperature",Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 お祭り,おまつり,TẾ,lễ hội,festival,JLPT JLPT_N4
-水道,すいどう,THUỶ ĐẠO,"dịch vụ cấp nước, đường nước","water service, water line",JLPT JLPT_N4
-匂い,におい,-,"mùi, mùi","odor, smell",JLPT JLPT_N4
+水道,すいどう,THỦY ĐẠO,"dịch vụ cấp nước, đường nước","water service, water line",JLPT JLPT_N4
+匂い,におい,QUỐC TỰ (HƯƠNG),mùi,"odor, smell",JLPT JLPT_N4
 ベル,ベル,-,chuông,bell,JLPT JLPT_N4
 赤ん坊,あかんぼう,XÍCH PHƯỜNG,em bé,baby,JLPT JLPT_N4
-おかしい,おかしい,-,kỳ lạ; số lẻ; buồn cười,strange; odd; funny,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
+おかしい,おかしい,-,"kỳ lạ, số lẻ, buồn cười",strange; odd; funny,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
 事故,じこ,SỰ CỐ,tai nạn,accident,JLPT JLPT_N4
 変,へん,BIẾN,"kỳ lạ, kỳ quặc","strange, odd",JLPT JLPT_N4
 辞典,じてん,TỪ ĐIỂN,"bách khoa toàn thư, sách tham khảo","encyclopedia, reference book",JLPT JLPT_N4
@@ -231,49 +231,49 @@
 立てる,たてる,LẬP,"đứng (cái gì) lên, dựng lên (cái gì)","to stand (something) up, to erect (something)",JLPT JLPT_N4
 くれる,くれる,-,"cho, làm cho","to give, to do for",JLPT JLPT_N4
 ～員,～いん,VIÊN,thành viên của ~,member of ~,JLPT JLPT_N4
-原因,げんいん,NGUYÊN NHÂN,"nguyên nhân, nguồn gốc, nguồn gốc","cause, origin, source",JLPT JLPT_N4
-驚く,おどろく,KINH,"ngạc nhiên, ngạc nhiên","to be surprised, to be astonished",Intermediate_Japanese_Ln.8 JLPT JLPT_N4
-いただく,頂く,-,-- cách diễn đạt cực kỳ khiêm tốn của たべる và のむ; cách diễn đạt khiêm tốn dành cho もらう --,-- extra-modest expression for たべる and のむ; humble expression for もらう --,Genki Genki_Ln.20 JLPT JLPT_N4
+原因,げんいん,NGUYÊN NHÂN,"nguyên nhân, nguồn gốc","cause, origin, source",JLPT JLPT_N4
+驚く,おどろく,KINH,ngạc nhiên,"to be surprised, to be astonished",Intermediate_Japanese_Ln.8 JLPT JLPT_N4
+いただく,頂く,-,"-- cách diễn đạt cực kỳ khiêm tốn của たべる và のむ, cách diễn đạt khiêm tốn dành cho もらう --",-- extra-modest expression for たべる and のむ; humble expression for もらう --,Genki Genki_Ln.20 JLPT JLPT_N4
 祖母,そぼ,TỔ MẪU,bà ngoại,grandmother,JLPT JLPT_N4
-場所,ばしょ,TRƯỜNG SỠ,"địa điểm, địa điểm","place, location",Genki Genki_Ln.23 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
+場所,ばしょ,TRƯỜNG SỞ,địa điểm,"place, location",Genki Genki_Ln.23 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
 答,こたえ,ĐÁP,"trả lời, đáp lại","answer, response",JLPT JLPT_N4
 もちろん,もちろん,-,tất nhiên rồi,"certainly, of course",Genki Genki_Ln.7 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
-漬ける,つける,-,"ngâm, làm ẩm, ngâm","to soak, to moisten, to pickle",JLPT JLPT_N4
+漬ける,つける,TÍ,"ngâm, làm ẩm","to soak, to moisten, to pickle",JLPT JLPT_N4
 受付,うけつけ,THỤ PHÓ,bàn tiếp tân,reception(ist) desk,Genki Genki_Ln.22 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
-内,うち,NỘI,"bên trong, bên trong","within, inside",JLPT JLPT_N4
+内,うち,NỘI,bên trong,"within, inside",JLPT JLPT_N4
 スクリーン,スクリーン,-,màn hình,screen,JLPT JLPT_N4
 増える,ふえる,TĂNG,"tăng lên, nhân lên","to increase, to multiply",JLPT JLPT_N4
 または,または,-,"hoặc, nếu không thì","or, otherwise",JLPT JLPT_N4
 けがする,けがする,-,"chấn thương (làm vật thể sinh động), tổn thương","injury (to animate object), hurt",JLPT JLPT_N4
 以下,いか,DĨ HẠ,"ít hơn, dưới đây","less than, below",JLPT JLPT_N4
-選ぶ,えらぶ,TUYỂN,để lựa chọn; để chọn,to choose; to select,Genki Genki_Ln.17 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+選ぶ,えらぶ,TUYỂN,"lựa chọn, để chọn",to choose; to select,Genki Genki_Ln.17 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 ～ばかり,～ばかり,-,"vừa làm ~, chỉ","just did ~, only",JLPT JLPT_N4
 心,こころ,TÂM,"trái tim, tâm trí","heart, mind",JLPT JLPT_N4
-～だす,～だす,-,để bắt đầu làm ~,to start doing ~,JLPT JLPT_N4
+～だす,～だす,-,bắt đầu làm ~,to start doing ~,JLPT JLPT_N4
 サラダ,サラダ,-,xà lách,salad,JLPT JLPT_N4
 届ける,とどける,GIỚI,giao hàng (v.t.),to deliver (v.t.),Intermediate_Japanese_Ln.9 JLPT JLPT_N4
-挨拶,あいさつする,-,chào (ing),greet(ing),JLPT JLPT_N4
-景色,けしき,CẢNH SẮC,"phong cảnh, phong cảnh","scenery, landscape",JLPT JLPT_N4
-確か,たしか,XÁC,"nếu tôi nhớ không lầm; chắc chắn, xác định","if I remember correctly; certain, definite",Intermediate_Japanese_Ln.4 JLPT JLPT_N4
+挨拶,あいさつする,AI TẠT,chào (ing),greet(ing),JLPT JLPT_N4
+景色,けしき,CẢNH SẮC,phong cảnh,"scenery, landscape",JLPT JLPT_N4
+確か,たしか,XÁC,"nếu tôi nhớ không lầm, chắc chắn, xác định","if I remember correctly; certain, definite",Intermediate_Japanese_Ln.4 JLPT JLPT_N4
 ステーキ,ステーキ,-,bít tết,steak,JLPT JLPT_N4
 食料品,しょくりょうひん,THỰC LIỆU PHẨM,"thực phẩm, hàng tạp hóa","foodstuff, groceries",JLPT JLPT_N4
-森,もり,CHÙM,rừng,forest,JLPT JLPT_N4
+森,もり,SÂM,rừng,forest,JLPT JLPT_N4
 以内,いない,DĨ NỘI,"bên trong, ít hơn (không nhiều hơn)","within, less (no more) than",JLPT JLPT_N4
 予定,よてい,DỰ ĐỊNH,"kế hoạch, sự sắp xếp, lịch trình","plans, arrangement, schedule",Genki Genki_Ln.15 Intermediate_Japanese_Ln.15 JLPT JLPT_N4
-オーバー,オーバー,-,"áo khoác ngoài; quá, vượt quá, cường điệu","overcoat; over, exceeding, exaggeration",JLPT JLPT_N4
-乾く,かわく,KIỀN,để có được khô,to get dry,JLPT JLPT_N4
+オーバー,オーバー,-,"áo khoác ngoài, quá, vượt quá, cường điệu","overcoat; over, exceeding, exaggeration",JLPT JLPT_N4
+乾く,かわく,KIỀN,có được khô,to get dry,JLPT JLPT_N4
 石,いし,THẠCH,đá,stone,JLPT JLPT_N4
-思い出す,おもいだす,TƯ XUẤT,"nhớ lại, nhớ lại","to recall, to remember",Intermediate_Japanese_Ln.8 JLPT JLPT_N4
-踊る,おどる,-,để khiêu vũ,to dance,Genki Genki_Ln.9 JLPT JLPT_N4
-細かい,こまかい,TỚI,"nhỏ; được rồi, phút thôi","small; fine, minute",JLPT JLPT_N4
+思い出す,おもいだす,TƯ XUẤT,nhớ lại,"to recall, to remember",Intermediate_Japanese_Ln.8 JLPT JLPT_N4
+踊る,おどる,DŨNG,khiêu vũ,to dance,Genki Genki_Ln.9 JLPT JLPT_N4
+細かい,こまかい,TỚI,"nhỏ, được rồi, phút thôi","small; fine, minute",JLPT JLPT_N4
 塗る,ぬる,ĐỒ,"sơn, trát","to paint, to plaster",JLPT JLPT_N4
-ご主人,ごしゅじん,CHÚA NHÂN,"chồng (của bạn, cô ấy)","(your, her) husband",Genki Genki_Ln.14 JLPT JLPT_N4
+ご主人,ごしゅじん,CHỦ NHÂN,"chồng (của bạn, cô ấy)","(your, her) husband",Genki Genki_Ln.14 JLPT JLPT_N4
 珍しい,めずらしい,TRÂN,"khác thường, hiếm có","unusual, rare",Intermediate_Japanese_Ln.4 JLPT JLPT_N4
 用,よう,DỤNG,"việc vặt, nhiệm vụ, công việc (để lo)","errand, task, business (to take care of)",Intermediate_Japanese_Ln.9 JLPT JLPT_N4
 公務員,こうむいん,CÔNG VỤ VIÊN,"nhân viên chính phủ, công chức","government worker, public servant",JLPT JLPT_N4
 お嬢さん,おじょうさん,NƯƠNG,con gái (của ai đó) (lịch sự),(someone's) daughter (polite),Genki Genki_Ln.22 JLPT JLPT_N4
 用意,ようい,DỤNG Ý,chuẩn bị,preparation,JLPT JLPT_N4
-探す,さがす,THÁM,"tìm kiếm, tìm kiếm, tìm kiếm","to search, to seek, to look for",Genki Genki_Ln.15 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
+探す,さがす,THÁM,tìm kiếm,"to search, to seek, to look for",Genki Genki_Ln.15 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
 形,かたち,HÌNH,hình dạng,shape,JLPT JLPT_N4
 運転,うんてんする,VẬN CHUYỂN,lái xe,driving,JLPT JLPT_N4
 すっかり,すっかり,-,"tất cả, hoàn toàn","all, completely",JLPT JLPT_N4
@@ -281,15 +281,15 @@
 お土産,おみやげ,THỔ SẢN,quà lưu niệm,souvenir,Genki Genki_Ln.4 JLPT JLPT_N4
 消しゴム,けしゴム,TIÊU,cục tẩy,eraser,JLPT JLPT_N4
 旅館,りょかん,LỮ QUÁN,một quán trọ Nhật Bản,a Japanese inn,Genki Genki_Ln.15 Intermediate_Japanese_Ln.6 JLPT JLPT_N4
-海岸,かいがん,HẢI NGÀN,"bờ biển, bờ biển","coast, seashore",JLPT JLPT_N4
+海岸,かいがん,HẢI NGÀN,bờ biển,"coast, seashore",JLPT JLPT_N4
 寂しい,さびしい,TỊCH,"cô đơn, lẻ loi","lonely, lonesome",Genki Genki_Ln.9 JLPT JLPT_N4
-火,ひ,HOẢ,lửa,fire,JLPT JLPT_N4
-育てる,そだてる,DỤC,nâng cao (v.t.); để đưa lên,to raise (v.t.); to bring up,Genki Genki_Ln.22 JLPT JLPT_N4
-味噌,みそ,VỊ ?,"miso, tương đậu","miso, bean paste",JLPT JLPT_N4
+火,ひ,HỎA,lửa,fire,JLPT JLPT_N4
+育てる,そだてる,DỤC,"nâng cao (v.t.), để đưa lên",to raise (v.t.); to bring up,Genki Genki_Ln.22 JLPT JLPT_N4
+味噌,みそ,VỊ TĂNG,"miso, tương đậu","miso, bean paste",JLPT JLPT_N4
 お祝い,おいわい,CHÚC,"chúc mừng, lễ kỷ niệm","congratulation, celebration",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 乗り物,のりもの,THỪA VẬT,xe cộ,vehicle,JLPT JLPT_N4
 案内,あんないする,AN NỘI,"thông tin, hướng dẫn","information, guidance",JLPT JLPT_N4
-通う,かよう,THÔNG,đi tới đi lui; đi lại,to go back and forth; to commute,JLPT JLPT_N4
+通う,かよう,THÔNG,"đi tới đi lui, đi lại",to go back and forth; to commute,JLPT JLPT_N4
 連れる,つれる,LIÊN,"dẫn dắt, dẫn dắt (một người)","to lead, to take (a person)",JLPT JLPT_N4
 技術,ぎじゅつ,KĨ THUẬT,"kỹ thuật, công nghệ, kỹ năng","technique, technology, skill",JLPT JLPT_N4
 小鳥,ことり,TIỂU ĐIỂU,con chim nhỏ,small bird,JLPT JLPT_N4
@@ -300,33 +300,33 @@
 はず,はず,-,lẽ ra phải như vậy,it should be so,JLPT JLPT_N4
 法律,ほうりつ,PHÁP LUẬT,pháp luật,law,JLPT JLPT_N4
 進む,すすむ,TIẾN,"tiến lên, tiến tới","to advance, to proceed",JLPT JLPT_N4
-楽む,たのしむ,LẠC,để thưởng thức,to enjoy,JLPT JLPT_N4
-貿易,ぼうえき,? DỊCH,thương mại,trade,JLPT JLPT_N4
-反対,はんたい,PHẢN ĐỐI,"phản đối, phản đối, phản kháng","oppose, opposition, resistance",JLPT JLPT_N4
+楽む,たのしむ,LẠC,thưởng thức,to enjoy,JLPT JLPT_N4
+貿易,ぼうえき,MẬU DỊCH,thương mại,trade,JLPT JLPT_N4
+反対,はんたい,PHẢN ĐỐI,"phản đối, phản kháng","oppose, opposition, resistance",JLPT JLPT_N4
 おる,おる,-,-- cách diễn đạt cực kỳ khiêm tốn của いる --,-- extra-modest expression for いる --,Genki Genki_Ln.20 JLPT JLPT_N4
 申す,もうす,THÂN,-- cách diễn đạt cực kỳ khiêm tốn (khiêm tốn) của 言う (いう) --,-- extra-modest (humble) expression for 言う (いう) --,Genki Genki_Ln.20 JLPT JLPT_N4
 試験,しけん,THÍ NGHIỆM,một kỳ thi,an exam,Genki Genki_Ln.9 JLPT JLPT_N4
 真面目,まじめ,CHÂN DIỆN MỤC,"siêng năng, nghiêm túc","diligent, serious",JLPT JLPT_N4
 ごらんになる,,-,-- cách biểu đạt kính trọng của みる --,-- honorific expression for みる --,Genki Genki_Ln.19 JLPT JLPT_N4
-店員,てんいん,ĐIẾM VIÊN,thư ký; nhân viên cửa hàng,clerk; shop-employee,Intermediate_Japanese_Ln.6 JLPT JLPT_N4
+店員,てんいん,ĐIẾM VIÊN,"thư ký, nhân viên cửa hàng",clerk; shop-employee,Intermediate_Japanese_Ln.6 JLPT JLPT_N4
 泊まる,とまる,BẠC,ở lại (qua đêm) (v.i.),to stay (over night) (v.i.),JLPT JLPT_N4
-よろしい,よろしい,-,"(hon.) tốt, được rồi, được rồi","(hon.) good, OK, all right",JLPT JLPT_N4
-今夜,こんや,KIM DẠ,"tối nay, tối nay","this evening, tonight",JLPT JLPT_N4
-おつり,おつり,-,thay đổi; số tiền còn lại được trả lại cho người mua,change; balance of money returned to the purchaser,JLPT JLPT_N4
+よろしい,よろしい,-,"(hon.) tốt, được rồi","(hon.) good, OK, all right",JLPT JLPT_N4
+今夜,こんや,KIM DẠ,tối nay,"this evening, tonight",JLPT JLPT_N4
+おつり,おつり,-,"thay đổi, số tiền còn lại được trả lại cho người mua",change; balance of money returned to the purchaser,JLPT JLPT_N4
 チェックする,チェックする,-,kiểm tra,check,JLPT JLPT_N4
 会話,かいわ,HỘI THOẠI,cuộc trò chuyện,conversation,JLPT JLPT_N4
 空気,くうき,KHÔNG KHÍ,"không khí, khí quyển","air, atmosphere",Genki Genki_Ln.8 JLPT JLPT_N4
 交通,こうつう,GIAO THÔNG,"giao thông, vận tải","traffic, transportation",JLPT JLPT_N4
 ワープロ,ワープロ,-,trình xử lý văn bản,word processor,JLPT JLPT_N4
-喜ぶ,よろこぶ,HỈ,"vui mừng, vui mừng, vui mừng","to rejoice, to be delighted, to be glad",JLPT JLPT_N4
-急行,きゅうこう,CẤP HÀNG,tàu tốc hành hoặc xe buýt,express train or bus,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
+喜ぶ,よろこぶ,HỈ,vui mừng,"to rejoice, to be delighted, to be glad",JLPT JLPT_N4
+急行,きゅうこう,CẤP HÀNH,tàu tốc hành hoặc xe buýt,express train or bus,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 皆,みな,GIAI,mọi người,everyone,JLPT JLPT_N4
-味,あじ,VỊ,"hương vị, hương vị","flavor, taste",JLPT JLPT_N4
+味,あじ,VỊ,hương vị,"flavor, taste",JLPT JLPT_N4
 空港,くうこう,KHÔNG CẢNG,sân bay,airport,Genki Genki_Ln.20 JLPT JLPT_N4
 手袋,てぶくろ,THỦ ĐÃY,găng tay,glove(s),Genki Genki_Ln.10 JLPT JLPT_N4
-校長,こうちょう,CHÒ TRƯỜNG,"hiệu trưởng, hiệu trưởng","principal, headmaster",JLPT JLPT_N4
+校長,こうちょう,HIỆU TRƯỞNG,hiệu trưởng,"principal, headmaster",JLPT JLPT_N4
 ごちそう,ごちそう,-,"tiệc, chiêu đãi (ai đó)","feast, treating (someone)",JLPT JLPT_N4
-踊り,おどり,-,khiêu vũ,dance,JLPT JLPT_N4
+踊り,おどり,DŨNG,khiêu vũ,dance,JLPT JLPT_N4
 興味,きょうみ,HƯNG VỊ,quan tâm (trong cái gì đó),interest (in something),JLPT JLPT_N4
 引っ越す,ひっこす,DẪN VIỆT,chuyển đến nơi ở mới,to move to a new place of residence,JLPT JLPT_N4
 冷房,れいぼう,LẠNH PHÒNG,"làm mát, điều hòa không khí","cooling, air conditioning",JLPT JLPT_N4
@@ -334,43 +334,43 @@
 遠慮,えんりょする,VIỄN LỰ,"kiềm chế, dự trữ, do dự","restraint, reserve, hesitate",JLPT JLPT_N4
 亡くなる,なくなる,VONG,qua đời,to pass away,JLPT JLPT_N4
 科学,かがく,KHOA HỌC,khoa học,science,Genki Genki_Ln.1 JLPT JLPT_N4
-はっきり,はっきり,-,"rõ ràng, rõ ràng","clearly, distinctly",JLPT JLPT_N4
+はっきり,はっきり,-,rõ ràng,"clearly, distinctly",JLPT JLPT_N4
 差し上げる,さしあげる,SAI THƯỢNG,-- cách diễn đạt khiêm tốn của あげる --,-- humble expression for あげる --,Genki Genki_Ln.20 JLPT JLPT_N4
-気持ち,きもち,KHÍ TRÌ,"cảm giác, cảm giác, tâm trạng","feeling, sensation, mood",JLPT JLPT_N4
+気持ち,きもち,KHÍ TRÌ,"cảm giác, tâm trạng","feeling, sensation, mood",JLPT JLPT_N4
 祖父,そふ,TỔ PHỤ,ông nội,grandfather,JLPT JLPT_N4
-港,みなと,CẢNG,"bến cảng, bến cảng","harbor, port",JLPT JLPT_N4
+港,みなと,CẢNG,bến cảng,"harbor, port",JLPT JLPT_N4
 予約,よやく,DỰ ƯỚC,đặt phòng,reservation,Genki Genki_Ln.10 JLPT JLPT_N4
-凄い,すごい,THÊ,"tuyệt vời, tuyệt vời","terrific, great",JLPT JLPT_N4
+凄い,すごい,THÊ,tuyệt vời,"terrific, great",JLPT JLPT_N4
 入学,にゅうがくする,NHẬP HỌC,nhập học vào trường học hoặc đại học,entry to school or university,JLPT JLPT_N4
 片付ける,かたづける,PHIẾN PHÓ,"đến (dọn dẹp) dọn dẹp (v.t.), cất đi","to (clean) tidy up (v.t.), to put away",JLPT JLPT_N4
-写す,うつす,TẢ,sao chép (v.t.); chụp ảnh,to copy (v.t.); to photograph,JLPT JLPT_N4
+写す,うつす,TẢ,"sao chép (v.t.), chụp ảnh",to copy (v.t.); to photograph,JLPT JLPT_N4
 パソコン,パソコン,-,(cá nhân) máy tính,(personal) computer,JLPT JLPT_N4
-部長,ぶちょう,BỘ TRƯỜNG,trưởng phòng (bộ phận) quản lý,department (division) manager,Genki Genki_Ln.19 Intermediate_Japanese_Ln.15 JLPT JLPT_N4
-火事,かじ,HOẢ SỰ,lửa,fire,JLPT JLPT_N4
-足す,たす,TÚC,để cộng (số),to add (numbers),JLPT JLPT_N4
+部長,ぶちょう,BỘ TRƯỞNG,trưởng phòng (bộ phận) quản lý,department (division) manager,Genki Genki_Ln.19 Intermediate_Japanese_Ln.15 JLPT JLPT_N4
+火事,かじ,HỎA SỰ,lửa,fire,JLPT JLPT_N4
+足す,たす,TÚC,cộng (số),to add (numbers),JLPT JLPT_N4
 教会,きょうかい,GIÁO HỘI,nhà thờ,church,Intermediate_Japanese_Ln.9 JLPT JLPT_N4
 彼ら,かれら,BỈ,họ (thường là nam giới),they (usually male),JLPT JLPT_N4
 一杯,いっぱい,NHẤT BÔI,"đầy đủ, đến mức tối đa","full, to the utmost",JLPT JLPT_N4
 アメリカ,アメリカ,-,"Châu Mỹ, Hoa Kỳ","America, U.S.A.",Genki Genki_Ln.1 Genki_Ln.2 JLPT JLPT_N4
-男性,だんせい,NAM TÍNH,người đàn ông; nam giới,man; male,JLPT JLPT_N4
-理由,りゆう,LÍ DO,lý do,reason,JLPT JLPT_N4
-生産,せいさんする,SINH SẢN,sản xuất; để sản xuất,production; to produce,JLPT JLPT_N4
-着物,きもの,TRỨ VẬT,kimono; Trang phục truyền thống Nhật Bản,kimono; Japanese traditional dress,Genki Genki_Ln.13 JLPT JLPT_N4
+男性,だんせい,NAM TÍNH,"người đàn ông, nam giới",man; male,JLPT JLPT_N4
+理由,りゆう,LÝ DO,lý do,reason,JLPT JLPT_N4
+生産,せいさんする,SINH SẢN,"sản xuất, để sản xuất",production; to produce,JLPT JLPT_N4
+着物,きもの,TRƯỚC VẬT,"kimono, Trang phục truyền thống Nhật Bản",kimono; Japanese traditional dress,Genki Genki_Ln.13 JLPT JLPT_N4
 おもちゃ,おもちゃ,-,một món đồ chơi,a toy,Genki Genki_Ln.11 JLPT JLPT_N4
 暮れる,くれる,MỘ,"tối tăm, đi đến hồi kết","to get dark, to come to an end",JLPT JLPT_N4
-釣る,つる,-,để câu cá,to fish,JLPT JLPT_N4
+釣る,つる,ĐIẾU,câu cá,to fish,JLPT JLPT_N4
 ～ちゃん,～ちゃん,-,hậu tố chỉ người quen (nữ),suffix for familiar (female) person,JLPT JLPT_N4
-打つ,うつ,ĐẢ,"đánh, đánh","to hit, to strike",JLPT JLPT_N4
+打つ,うつ,ĐẢ,đánh,"to hit, to strike",JLPT JLPT_N4
 あんな,あんな,-,"như vậy, như thế","such, like that",JLPT JLPT_N4
 謝る,あやまる,TẠ,xin lỗi,to apologize,JLPT JLPT_N4
 昼間,ひるま,TRÚ GIAN,"ban ngày, trong ngày","daytime, during the day",JLPT JLPT_N4
 教育,きょういく,GIÁO DỤC,giáo dục,education,JLPT JLPT_N4
-女性,じょせい,NỮA TÍNH,người phụ nữ,woman,JLPT JLPT_N4
+女性,じょせい,NỮ TÍNH,người phụ nữ,woman,JLPT JLPT_N4
 米,こめ,MỄ,cơm chưa nấu chín,uncooked rice,JLPT JLPT_N4
 邪魔,じゃま,TÀ MA,"trở ngại, xâm nhập","hindrance, intrusion",JLPT JLPT_N4
 国際,こくさい,QUỐC TẾ,quốc tế,international,JLPT JLPT_N4
-隅,すみ,-,góc,corner,JLPT JLPT_N4
-伺う,うかがう,-,"dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる)","humble form of 行く (いく), 聞く (きく) and 来る (くる)",JLPT JLPT_N4
+隅,すみ,NGUNG,góc,corner,JLPT JLPT_N4
+伺う,うかがう,TỨ,"dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる)","humble form of 行く (いく), 聞く (きく) and 来る (くる)",JLPT JLPT_N4
 再来週,さらいしゅう,TÁI LAI CHU,tuần sau tiếp theo,the week after next,JLPT JLPT_N4
 夢,ゆめ,MỘNG,một giấc mơ,a dream,Genki Genki_Ln.11 JLPT JLPT_N4
 喉,のど,HẦU,cổ họng,throat,JLPT JLPT_N4
@@ -379,10 +379,10 @@
 歴史,れきし,LỊCH SỬ,lịch sử,history,Genki Genki_Ln.1 Genki_Ln.2 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 不便,ふべん,BẤT TIỆN,sự bất tiện,inconvenience,JLPT JLPT_N4
 血,ち,HUYẾT,máu,blood,JLPT JLPT_N4
-～続ける,～つづける,TỤC,để tiếp tục làm ~,to continue doing ~,JLPT JLPT_N4
+～続ける,～つづける,TỤC,tiếp tục làm ~,to continue doing ~,JLPT JLPT_N4
 毛,け,MAO,"tóc, lông thú","hair, fur",JLPT JLPT_N4
-ひどい,ひどい,-,"khủng khiếp, khủng khiếp, bất công, tàn nhẫn","terrible, awful, unfair, cruel",Genki Genki_Ln.21 Intermediate_Japanese_Ln.4 JLPT JLPT_N4
-例えば,たとえば,LỀ,"chẳng hạn, ví dụ:","for example, e.g.",Genki Genki_Ln.17 Intermediate_Japanese_Ln.2 JLPT JLPT_N4
+ひどい,ひどい,-,"khủng khiếp, bất công, tàn nhẫn","terrible, awful, unfair, cruel",Genki Genki_Ln.21 Intermediate_Japanese_Ln.4 JLPT JLPT_N4
+例えば,たとえば,LỆ,"chẳng hạn, ví dụ:","for example, e.g.",Genki Genki_Ln.17 Intermediate_Japanese_Ln.2 JLPT JLPT_N4
 中々,なかなか,TRUNG,"rất, đáng kể, khá","very, considerably, quite",JLPT JLPT_N4
 随分,ずいぶん,TÙY PHÂN,cực kỳ,extremely,JLPT JLPT_N4
 ～やすい,～やすい,-,dễ làm ~,easy to do ~,JLPT JLPT_N4
@@ -391,76 +391,76 @@
 叱る,しかる,SỨT,la mắng,to scold,JLPT JLPT_N4
 サンダル,サンダル,-,dép,sandal,JLPT JLPT_N4
 びっくりする,びっくりする,-,ngạc nhiên,to be surprised,Genki Genki_Ln.21 JLPT JLPT_N4
-うまい,うまい,-,ngon; khéo léo; may mắn,delicious; skillful; fortunate,JLPT JLPT_N4
-変える,かえる,BIẾN,"thay đổi, thay đổi, thay đổi","to change, to alter, to vary",JLPT JLPT_N4
+うまい,うまい,-,"ngon, khéo léo, may mắn",delicious; skillful; fortunate,JLPT JLPT_N4
+変える,かえる,BIẾN,thay đổi,"to change, to alter, to vary",JLPT JLPT_N4
 講堂,こうどう,GIẢNG ĐƯỜNG,khán phòng,auditorium,JLPT JLPT_N4
-子,こ,TÍ,đứa trẻ,child,JLPT JLPT_N4
+子,こ,TỬ,đứa trẻ,child,JLPT JLPT_N4
 沸かす,わかす,PHÍ,đun sôi,to boil,JLPT JLPT_N4
 レジ,レジ,-,đăng ký,register,JLPT JLPT_N4
 しばらく,しばらく,-,một thời gian ngắn,little while,JLPT JLPT_N4
 特に,とくに,ĐẶC,đặc biệt,particularly,Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 空く,あく,KHÔNG,"mở ra, trở nên trống rỗng (trống)","to open, to become empty (vacant)",JLPT JLPT_N4
-計画,けいかくする,KỂ HỌA,"kế hoạch, dự án, tiến độ","plan, project, schedule",JLPT JLPT_N4
+計画,けいかくする,KẾ HỌA,"kế hoạch, dự án, tiến độ","plan, project, schedule",JLPT JLPT_N4
 通り,とおり,THÔNG,"~ Đường, ~ Đại lộ","~ Street, ~ Avenue",JLPT JLPT_N4
-下着,したぎ,HẠ TRỨ,đồ lót,underwear,JLPT JLPT_N4
-経済,けいざい,KINH TẾ,"kinh tế, tài chính, kinh tế","economics, finance, economy",JLPT JLPT_N4
+下着,したぎ,HẠ TRƯỚC,đồ lót,underwear,JLPT JLPT_N4
+経済,けいざい,KINH TẾ,"kinh tế, tài chính","economics, finance, economy",JLPT JLPT_N4
 こう,こう,-,"như thế này, thế này","like this, this way",JLPT JLPT_N4
-是非,ぜひ,THỊ PHI,"chắc chắn rồi, bằng mọi cách; chắc chắn","certainly, by all means; without fail",Genki Genki_Ln.9 Intermediate_Japanese_Ln.15 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
-裏,うら,-,"mặt sau, mặt sau","reverse side, back",JLPT JLPT_N4
+是非,ぜひ,THỊ PHI,"chắc chắn rồi, bằng mọi cách, chắc chắn","certainly, by all means; without fail",Genki Genki_Ln.9 Intermediate_Japanese_Ln.15 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
+裏,うら,LÝ,mặt sau,"reverse side, back",JLPT JLPT_N4
 為,ため,VI,"tốt, lợi thế, để","good, advantage, in order to",JLPT JLPT_N4
 おいでになる,おいでになる,-,(hon.) được,(hon.) to be,JLPT JLPT_N4
 変わる,かわる,BIẾN,"thay đổi (v.i.), bị biến đổi, biến đổi","to change (v.i.), to be transformed, to vary",Intermediate_Japanese_Ln.4 JLPT JLPT_N4
-以外,いがい,DĨ NGOẠI,"ngoại trừ, ngoại trừ, ngoại trừ","other than, with the exception of, excepting",Intermediate_Japanese_Ln.3 JLPT JLPT_N4
-済む,すむ,TẾ,"kết thúc, kết thúc","to finish, to end",JLPT JLPT_N4
+以外,いがい,DĨ NGOẠI,ngoại trừ,"other than, with the exception of, excepting",Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+済む,すむ,TẾ,kết thúc,"to finish, to end",JLPT JLPT_N4
 ハンバーグ,ハンバーグ,-,bít tết hamburger,hamburger steak,JLPT JLPT_N4
 市,し,THỊ,thành phố,city,JLPT JLPT_N4
 引き出し,ひきだし,DẪN XUẤT,ngăn kéo,drawer,JLPT JLPT_N4
 遊び,あそび,DU,chơi,play,JLPT JLPT_N4
 支度,したくする,CHI ĐỘ,chuẩn bị,preparation,JLPT JLPT_N4
-～始める,～はじめる,THUỶ,để bắt đầu làm ~,to start doing ~,JLPT JLPT_N4
-見える,みえる,KIẾN,được nhìn thấy; -- ý nghĩa động từ lịch sự 来る (くる) --,to be visible; -- polite verb meaning 来る (くる) --,Genki Genki_Ln.15 JLPT JLPT_N4
+～始める,～はじめる,THỦY,bắt đầu làm ~,to start doing ~,JLPT JLPT_N4
+見える,みえる,KIẾN,"được nhìn thấy, -- ý nghĩa động từ lịch sự 来る (くる) --",to be visible; -- polite verb meaning 来る (くる) --,Genki Genki_Ln.15 JLPT JLPT_N4
 十分,じゅうぶん,THẬP PHÂN,đủ rồi,enough,JLPT JLPT_N4
 音,おと,ÂM,"âm thanh, nốt nhạc","sound, note",Genki Genki_Ln.20 JLPT JLPT_N4
-きっと,きっと,-,"chắc chắn, chắc chắn, chắc chắn, chắc chắn","surely, definitely, undoubtedly, certainly",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
+きっと,きっと,-,chắc chắn,"surely, definitely, undoubtedly, certainly",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 まず,まず,-,"đầu tiên (trong tất cả), bắt đầu với","first (of all), to start with",Genki Genki_Ln.18 JLPT JLPT_N4
-遠く,とおく,VIỄN,"xa, xa","far away, distant",JLPT JLPT_N4
-大体,だいたい,ĐẠI THỂ,xấp xỉ; trong hầu hết các trường hợp; nói chung; bắt đầu bằng (giống như もともと),approximately; in most cases; in general; to begin with (same as もともと),Intermediate_Japanese_Ln.15 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
-折れる,おれる,CHIẾT,"bẻ gãy, gấp lại, nhượng bộ; rẽ (một góc)","to break, to be folded, to give in; to turn (a corner)",JLPT JLPT_N4
+遠く,とおく,VIỄN,xa,"far away, distant",JLPT JLPT_N4
+大体,だいたい,ĐẠI THỂ,"xấp xỉ, trong hầu hết các trường hợp, nói chung, bắt đầu bằng (giống như もともと)",approximately; in most cases; in general; to begin with (same as もともと),Intermediate_Japanese_Ln.15 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+折れる,おれる,CHIẾT,"bẻ gãy, gấp lại, nhượng bộ, rẽ (một góc)","to break, to be folded, to give in; to turn (a corner)",JLPT JLPT_N4
 正しい,ただしい,CHÍNH,đúng,correct,JLPT JLPT_N4
 輸入,ゆにゅう,THÂU NHẬP,nhập khẩu,import,JLPT JLPT_N4
-返事,へんじ,PHẢN SỰ,"trả lời, trả lời","reply, answer",JLPT JLPT_N4
+返事,へんじ,PHẢN SỰ,trả lời,"reply, answer",JLPT JLPT_N4
 都,と,ĐÔ,đô thị,metropolitan,JLPT JLPT_N4
 産業,さんぎょう,SẢN NGHIỆP,ngành công nghiệp,industry,JLPT JLPT_N4
-伝える,つたえる,TRUYỀN,"để truyền đạt (một thông điệp); kể, báo cáo","to convey (a message); to tell, to report",Genki Genki_Ln.20 Intermediate_Japanese_Ln.15 JLPT JLPT_N4
+伝える,つたえる,TRUYỀN,"truyền đạt (một thông điệp), kể, báo cáo","to convey (a message); to tell, to report",Genki Genki_Ln.20 Intermediate_Japanese_Ln.15 JLPT JLPT_N4
 お金持ち,かねもち; おかねもち,KIM TRÌ,người giàu,rich person,JLPT JLPT_N4
 説明,せつめい,THUYẾT MINH,giải thích,explanation,JLPT JLPT_N4
 島,しま,ĐẢO,đảo,island,Intermediate_Japanese_Ln.5 JLPT JLPT_N4
 道具,どうぐ,ĐẠO CỤ,công cụ,tool,JLPT JLPT_N4
-滑る,すべる,GỘT,"trượt, trượt","to slide, to slip",JLPT JLPT_N4
-それほど,それほど,-,đến mức độ đó; phạm vi,to that degree; extent,JLPT JLPT_N4
-以上,いじょう,DĨ THƯỢNG,hơn; đây là tất cả,more than; this is all,JLPT JLPT_N4
+滑る,すべる,GỘT,trượt,"to slide, to slip",JLPT JLPT_N4
+それほど,それほど,-,"đến mức độ đó, phạm vi",to that degree; extent,JLPT JLPT_N4
+以上,いじょう,DĨ THƯỢNG,"hơn, đây là tất cả",more than; this is all,JLPT JLPT_N4
 ～まま,～まま,-,như vậy,as it is,JLPT JLPT_N4
 特急,とっきゅう,ĐẶC CẤP,Limited Express (tàu nhanh hơn Express),limited express (train faster than an express),JLPT JLPT_N4
 プレゼント,プレゼント,-,"hiện tại, quà tặng","present, gift",Genki Genki_Ln.12 JLPT JLPT_N4
 ～(に) よると,～(に) よると,-,theo ~,according to ~,JLPT JLPT_N4
 妻,つま,THÊ,vợ (khiêm tốn),wife (humble),JLPT JLPT_N4
 帰り,かえり,QUY,"trở lại, quay trở lại","return, coming back",JLPT JLPT_N4
-具合,ぐあい,CỤ HỢP,"tình trạng, tình trạng, sức khỏe","condition, state, health",JLPT JLPT_N4
+具合,ぐあい,CỤ HỢP,"tình trạng, sức khỏe","condition, state, health",JLPT JLPT_N4
 堅; 硬; 固い,かたい,KIÊN NGẠNH CỐ,"rắn chắc, cứng rắn, chắc chắn","solid, hard, firm",JLPT JLPT_N4
 駐車場,ちゅうしゃじょう,TRÚ XA TRƯỜNG,bãi đậu xe,parking lot,JLPT JLPT_N4
 スーツ,スーツ,-,bộ đồ,suit,JLPT JLPT_N4
-危険,きけん,NGUY HIỂM,"nguy hiểm, rủi ro, nguy hiểm","danger, risk, hazard",Intermediate_Japanese_Ln.15 JLPT JLPT_N4
+危険,きけん,NGUY HIỂM,"nguy hiểm, rủi ro","danger, risk, hazard",Intermediate_Japanese_Ln.15 JLPT JLPT_N4
 髪,かみ,PHÁT,tóc,hair,Genki Genki_Ln.7 JLPT JLPT_N4
 天気予報,てんきよほう,THIÊN KHÍ DỰ BÁO,dự báo thời tiết,weather forecast,Genki Genki_Ln.8 JLPT JLPT_N4
-彼女,かのじょ,BỈ NỮA,bạn gái; cô ấy,girlfriend; she,Genki Genki_Ln.12 JLPT JLPT_N4
+彼女,かのじょ,BỈ NỮ,"bạn gái, cô ấy",girlfriend; she,Genki Genki_Ln.12 JLPT JLPT_N4
 間,あいだ,GIAN,"không gian, khoảng","space, interval",JLPT JLPT_N4
 卒業,そつぎょう,TỐT NGHIỆP,tốt nghiệp,graduation,JLPT JLPT_N4
 それで,それで,-,"và (conj.), do đó, vì thế","and (conj.), thereupon, because of that",JLPT JLPT_N4
-枝,えだ,CHI,"cành, cành","branch, twig",JLPT JLPT_N4
-専門,せんもん,CHUYÊN MÔN,chính; đặc sản,major; speciality,Genki Genki_Ln.1 JLPT JLPT_N4
+枝,えだ,CHI,cành,"branch, twig",JLPT JLPT_N4
+専門,せんもん,CHUYÊN MÔN,"chính, đặc sản",major; speciality,Genki Genki_Ln.1 JLPT JLPT_N4
 そろそろ,そろそろ,-,"dần dần, sớm thôi","gradually, soon",JLPT JLPT_N4
-送る,おくる,TỐNG,"gửi đi, gửi đi","to send, to dispatch",Genki Genki_Ln.14 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
-あげる,あげる,-,để cho,to give,JLPT JLPT_N4
+送る,おくる,TỐNG,gửi đi,"to send, to dispatch",Genki Genki_Ln.14 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+あげる,あげる,-,cho,to give,JLPT JLPT_N4
 騒ぐ,さわぐ,TAO,"gây ồn ào, kêu la","to make noise, to clamor",JLPT JLPT_N4
 尋ねる,たずねる,TẦM,hỏi thăm (giống như 質問する),to inquire (same as 質問する),JLPT JLPT_N4
 放送,ほうそうする,PHÓNG TỐNG,phát sóng,broadcasting,JLPT JLPT_N4
@@ -469,160 +469,160 @@
 ファックス,ファックス,-,fax,fax,JLPT JLPT_N4
 負ける,まける,PHỤ,"thua (một trò chơi) (v.i.), bị đánh bại","to lose (a game) (v.i.), to be defeated",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 指輪,ゆびわ,CHỈ LUÂN,(ngón tay) nhẫn,(finger) ring,Genki Genki_Ln.14 JLPT JLPT_N4
-田舎,いなか,ĐIỀN ?,"nông thôn, nông thôn","rural, countryside",JLPT JLPT_N4
+田舎,いなか,ĐIỀN XÁ,nông thôn,"rural, countryside",JLPT JLPT_N4
 見つける,みつける,KIẾN,"khám phá, tìm thấy (v.t.)","to discover, to find (v.t.)",Genki Genki_Ln.21 JLPT JLPT_N4
-高校生,こうこうせい,CAO CHÒ SINH,học sinh trung học,high school student,Genki Genki_Ln.1 JLPT JLPT_N4
+高校生,こうこうせい,CAO HIỆU SINH,học sinh trung học,high school student,Genki Genki_Ln.1 JLPT JLPT_N4
 講義,こうぎ,GIẢNG NGHĨA,một bài giảng,a lecture,Intermediate_Japanese_Ln.5 JLPT JLPT_N4
 そんなに,そんなに,-,"rất nhiều, như thế","so much, like that",JLPT JLPT_N4
-昼休み,ひるやすみ,TRÚ HƯU,"nghỉ trưa, nghỉ trưa","lunch break, noon recess",JLPT JLPT_N4
+昼休み,ひるやすみ,TRÚ HƯU,nghỉ trưa,"lunch break, noon recess",JLPT JLPT_N4
 忘れ物,わすれもの,VONG VẬT,"Bài viết bị mất, điều gì đó bị lãng quên","lost article, something forgotten",JLPT JLPT_N4
-下りる,おりる,HẠ,"xuống, đi; đi xuống","to get down, to go; come down",JLPT JLPT_N4
+下りる,おりる,HẠ,"xuống, đi, đi xuống","to get down, to go; come down",JLPT JLPT_N4
 腕,うで,OẢN,cánh tay (liên quan đến cơ thể),arm (in reference to body),Intermediate_Japanese_Ln.7 JLPT JLPT_N4
-訳,わけ,DỊCH,lý do; lời giải thích,reason; explanation,JLPT JLPT_N4
+訳,わけ,DỊCH,"lý do, lời giải thích",reason; explanation,JLPT JLPT_N4
 承知,しょうちする,THỪA TRI,"sự đồng ý, chấp nhận","consent, acceptance",JLPT JLPT_N4
-日記,にっき,NHẬT KÍ,"nhật ký, tạp chí","diary, journal",Genki Genki_Ln.18 JLPT JLPT_N4
-高校; 高等学校,こうこう; こうとうがっこう,CAO CHÒ CAO ĐẲNG HỌC CHÒ,trung học; trường trung học phổ thông,high school; senior high school,JLPT JLPT_N4
+日記,にっき,NHẬT KÝ,"nhật ký, tạp chí","diary, journal",Genki Genki_Ln.18 JLPT JLPT_N4
+高校; 高等学校,こうこう; こうとうがっこう,CAO HIỆU CAO ĐẲNG HỌC HIỆU,"trung học, trường trung học phổ thông",high school; senior high school,JLPT JLPT_N4
 似る,にる,TỰ,"giống, giống như","to resemble, to be similar",JLPT JLPT_N4
-～おわる,～おわる,-,để làm xong ~,to finish doing ~,JLPT JLPT_N4
-暖房,だんぼう,? PHÒNG,sưởi ấm,heating,JLPT JLPT_N4
-留守,るす,LƯU THÚ,vắng mặt; không ở nhà,absence; not at home,Genki Genki_Ln.21 JLPT JLPT_N4
-割合,わりあい,CẮT HỢP,"tỷ lệ, tỷ lệ, tỷ lệ","rate, ratio, percentage",JLPT JLPT_N4
-寺,てら,-,Chùa Phật giáo,Buddhist temple,JLPT JLPT_N4
-慣れる,なれる,QUEN,để phát triển quen với,to grow accustomed to,JLPT JLPT_N4
-普通,ふつう,PHỔ THÔNG,phổ biến; thông thường,common; usual,Intermediate_Japanese_Ln.2 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
-手伝う,てつだう,THỦ TRUYỀN,để giúp đỡ,to help,JLPT JLPT_N4
-なるほど,なるほど,-,Tôi hiểu rồi; Bây giờ tôi đã hiểu,I see; I now understand,Intermediate_Japanese_Ln.6 JLPT JLPT_N4
+～おわる,～おわる,-,làm xong ~,to finish doing ~,JLPT JLPT_N4
+暖房,だんぼう,NOÃN PHÒNG,sưởi ấm,heating,JLPT JLPT_N4
+留守,るす,LƯU THÚ,"vắng mặt, không ở nhà",absence; not at home,Genki Genki_Ln.21 JLPT JLPT_N4
+割合,わりあい,CÁT HỢP,tỷ lệ,"rate, ratio, percentage",JLPT JLPT_N4
+寺,てら,TỰ,Chùa Phật giáo,Buddhist temple,JLPT JLPT_N4
+慣れる,なれる,QUEN,phát triển quen với,to grow accustomed to,JLPT JLPT_N4
+普通,ふつう,PHỔ THÔNG,"phổ biến, thông thường",common; usual,Intermediate_Japanese_Ln.2 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+手伝う,てつだう,THỦ TRUYỀN,giúp đỡ,to help,JLPT JLPT_N4
+なるほど,なるほど,-,"Tôi hiểu rồi, Bây giờ tôi đã hiểu",I see; I now understand,Intermediate_Japanese_Ln.6 JLPT JLPT_N4
 くださる,くださる,-,"(hon.) trao, trao","(hon.) to give, to confer",JLPT JLPT_N4
-息子,むすこ,TỨC TÍ,(khiêm tốn) con trai,(humble) son,JLPT JLPT_N4
-お子さん,おこさん,TÍ,con (của người khác) (lịch sự),(someone else's) child (polite),Genki Genki_Ln.19 JLPT JLPT_N4
+息子,むすこ,TỨC TỬ,(khiêm tốn) con trai,(humble) son,JLPT JLPT_N4
+お子さん,おこさん,TỬ,con (của người khác) (lịch sự),(someone else's) child (polite),Genki Genki_Ln.19 JLPT JLPT_N4
 会場,かいじょう,HỘI TRƯỜNG,"địa điểm, nơi gặp gỡ","venue, meeting place",JLPT JLPT_N4
-笑う,わらう,TIẾU,"cười, cười","to laugh, to smile",JLPT JLPT_N4
-運ぶ,はこぶ,VẬN,"vận chuyển, vận chuyển","to transport, to carry",Genki Genki_Ln.22 Intermediate_Japanese_Ln.6 JLPT JLPT_N4
+笑う,わらう,TIẾU,cười,"to laugh, to smile",JLPT JLPT_N4
+運ぶ,はこぶ,VẬN,vận chuyển,"to transport, to carry",Genki Genki_Ln.22 Intermediate_Japanese_Ln.6 JLPT JLPT_N4
 文学,ぶんがく,VĂN HỌC,văn học,literature,Genki Genki_Ln.1 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 光,ひかり,QUANG,ánh sáng,light,JLPT JLPT_N4
 お見舞い,おみまい,KIẾN VŨ,"Kêu gọi người bệnh, thăm hỏi","calling on someone who is ill, visit",JLPT JLPT_N4
 席,せき,TỊCH,một chỗ ngồi,a seat,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 ～様,～さま,DẠNG,"Ông, bà, bà.","Mr., Mrs., Ms.",JLPT JLPT_N4
 ご存じ,ごぞんじ,TỒN,"biết, quen biết","knowing, acquaintance",JLPT JLPT_N4
-下る,さがる,HẠ,"rơi xuống, rơi xuống, rơi xuống","to descend, to drop, to fall",JLPT JLPT_N4
-字,じ,TỰ,thư; nhân vật,letter; character,Genki Genki_Ln.20 JLPT JLPT_N4
+下る,さがる,HẠ,rơi xuống,"to descend, to drop, to fall",JLPT JLPT_N4
+字,じ,TỰ,"thư, nhân vật",letter; character,Genki Genki_Ln.20 JLPT JLPT_N4
 アジア,アジア,-,Châu Á,Asia,JLPT JLPT_N4
-褒める,ほめる,BAO,để khen ngợi; nói những điều tốt đẹp,to praise; to say nice things,Genki Genki_Ln.21 JLPT JLPT_N4
+褒める,ほめる,BAO,"khen ngợi, nói những điều tốt đẹp",to praise; to say nice things,Genki Genki_Ln.21 JLPT JLPT_N4
 空く,すく,KHÔNG,"vắng vẻ (liên quan đến mọi người), ít đông đúc hơn","to be empty (in reference to people), to be less crowded",JLPT JLPT_N4
 あ,あ,-,À,Ah,JLPT JLPT_N4
 最も,もっとも,TỐI,nhất,most,JLPT JLPT_N4
-合う,あう,HỢP,"khớp, khớp","to fit, to match",JLPT JLPT_N4
-～代,～だい,ĐẠI,~ tuổi; thời kỳ,~ age; period,JLPT JLPT_N4
+合う,あう,HỢP,khớp,"to fit, to match",JLPT JLPT_N4
+～代,～だい,ĐẠI,"~ tuổi, thời kỳ",~ age; period,JLPT JLPT_N4
 最後,さいご,TỐI HẬU,"cuối cùng, kết thúc","last, end",JLPT JLPT_N4
 値段,ねだん,TRỊ ĐOẠN,giá,price,JLPT JLPT_N4
 退院,たいいんする,THOÁI VIỆN,rời bệnh viện,leaving hospital,JLPT JLPT_N4
 展覧会,てんらんかい,TRIỂN LÃM HỘI,triển lãm,exhibition,JLPT JLPT_N4
-久しぶり,ひさしぶり,CỬU,đã lâu lắm rồi; lần đầu tiên sau một thời gian dài,it has been a long time; for the first time in a long time,Genki Genki_Ln.11 Intermediate_Japanese_Ln.4 JLPT JLPT_N4
+久しぶり,ひさしぶり,CỬU,"đã lâu lắm rồi, lần đầu tiên sau một thời gian dài",it has been a long time; for the first time in a long time,Genki Genki_Ln.11 Intermediate_Japanese_Ln.4 JLPT JLPT_N4
 カーテン,カーテン,-,rèm,curtain,Genki Genki_Ln.18 JLPT JLPT_N4
-汽車,きしゃ,? XA,tàu (hơi nước),train (steam),JLPT JLPT_N4
+汽車,きしゃ,KHÍ XA,tàu (hơi nước),train (steam),JLPT JLPT_N4
 遅れる,おくれる,TRÌ,trở nên muộn màng,to (be) become late,Genki Genki_Ln.19 Intermediate_Japanese_Ln.2 JLPT JLPT_N4
 見つかる,みつかる,KIẾN,"được tìm thấy (v.i.), được khám phá","to be found (v.i.), to be discovered",JLPT JLPT_N4
 召し上がる,めしあがる,CHỊU THƯỢNG,-- dạng kính ngữ của 食べる (たべる) và 飲む (のむ) --,-- honorific form of 食べる (たべる) and 飲む (のむ) --,Genki Genki_Ln.19 Intermediate_Japanese_Ln.6 JLPT JLPT_N4
-太る,ふとる,THÁI,để tăng cân,to gain weight,Genki Genki_Ln.7 JLPT JLPT_N4
+太る,ふとる,THÁI,tăng cân,to gain weight,Genki Genki_Ln.7 JLPT JLPT_N4
 注射,ちゅうしゃ,CHÚ XẠ,tiêm,injection,JLPT JLPT_N4
-様,よう,DẠNG,"cách, cách, loại","way, manner, kind",JLPT JLPT_N4
+様,よう,DẠNG,"cách, loại","way, manner, kind",JLPT JLPT_N4
 ～おき,～おき,-,sau mỗi ~,after every ~,JLPT JLPT_N4
 最初,さいしょ,TỐI SƠ,"bắt đầu, đầu tiên","beginning, first",JLPT JLPT_N4
 御～,ご～,NGỰ,vinh dự ~,honorable ~,JLPT JLPT_N4
 安心,あんしん,AN TÂM,"an tâm, nhẹ nhõm","peace of mind, relief",JLPT JLPT_N4
 直る,なおる,TRỰC,cần được sửa chữa,to be fixed,JLPT JLPT_N4
 集める,あつめる,TẬP,"thu thập, tập hợp (v.t.), tập hợp","to collect, to gather (v.t.), to assemble",Genki Genki_Ln.16 Intermediate_Japanese_Ln.7 JLPT JLPT_N4
-直す,なおす,TRỰC,để sửa (v.t.); sửa chữa,to correct (v.t.); to fix,Genki Genki_Ln.16 JLPT JLPT_N4
+直す,なおす,TRỰC,"sửa (v.t.), sửa chữa",to correct (v.t.); to fix,Genki Genki_Ln.16 JLPT JLPT_N4
 続く,つづく,TỤC,còn tiếp tục,to be continued,JLPT JLPT_N4
 先輩,せんぱい,TIÊN BỐI,thành viên cao cấp của một nhóm,senior members of a group,Genki Genki_Ln.22 JLPT JLPT_N4
 約束,やくそく,ƯỚC THÚT,"sự sắp xếp, sự hẹn, lời hứa","arrangement, appointment, promise",Genki Genki_Ln.13 JLPT JLPT_N4
-世話,せわする,THẾ THOẠI,chăm sóc; để chăm sóc,looking after; to look after,JLPT JLPT_N4
-近所,きんじょ,CẬN SỠ,khu phố,neighborhood,JLPT JLPT_N4
-将来,しょうらい,TƯƠNG LAI,(trong) tương lai; triển vọng,(in the) future; prospects,Genki Genki_Ln.11 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
+世話,せわする,THẾ THOẠI,"chăm sóc, để chăm sóc",looking after; to look after,JLPT JLPT_N4
+近所,きんじょ,CẬN SỞ,khu phố,neighborhood,JLPT JLPT_N4
+将来,しょうらい,TƯƠNG LAI,"(trong) tương lai, triển vọng",(in the) future; prospects,Genki Genki_Ln.11 Intermediate_Japanese_Ln.5 JLPT JLPT_N4
 億,おく,ỨC,trăm triệu,hundred million,JLPT JLPT_N4
 数学,すうがく,SỐ HỌC,toán học,mathematics,JLPT JLPT_N4
-文化,ぶんか,VĂN HOÁ,văn hóa,culture,Genki Genki_Ln.19 JLPT JLPT_N4
-払う,はらう,PHẤT,để trả tiền,to pay,Genki Genki_Ln.10 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+文化,ぶんか,VĂN HÓA,văn hóa,culture,Genki Genki_Ln.19 JLPT JLPT_N4
+払う,はらう,PHẤT,trả tiền,to pay,Genki Genki_Ln.10 Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 習慣,しゅうかん,TẬP QUEN,phong tục (liên quan đến văn hóa),custom (in reference to culture),JLPT JLPT_N4
 焼ける,やける,THIÊU,"đốt, nướng","to burn, to be roasted",JLPT JLPT_N4
 君,きみ,QUÂN,bạn (không chính thức dành cho nam giới),you (informal for men),JLPT JLPT_N4
 冷える,ひえる,LẠNH,"trở nên lạnh lẽo, nguội đi","to grow cold, to cool down",JLPT JLPT_N4
 点く,つく,ĐIỂM,"được bắt đầu, được bật lên","to be started, to be switched on",JLPT JLPT_N4
 この間,このあいだ,GIAN,"ngày nọ, gần đây","the other day, recently",Genki Genki_Ln.16 JLPT JLPT_N4
-格好,かっこう,CÁCH HÁO,"dáng vẻ, dáng vẻ, dáng vẻ, dáng vẻ, tư thế","appearance, manner, shape, form, posture",JLPT JLPT_N4
-かまう,,-,"quan tâm đến, quan tâm đến, quan tâm tới","to mind, to care about, to be concerned about",JLPT JLPT_N4
+格好,かっこう,CÁCH HẢO,"dáng vẻ, tư thế","appearance, manner, shape, form, posture",JLPT JLPT_N4
+かまう,,-,"quan tâm đến, quan tâm tới","to mind, to care about, to be concerned about",JLPT JLPT_N4
 続ける,つづける,TỤC,"tiếp tục, theo kịp","to continue, to keep up",Genki Genki_Ln.21 JLPT JLPT_N4
 落す,おとす,LẠC,"đánh rơi, đánh mất","to drop, to lose",JLPT JLPT_N4
 明日,あす,MINH NHẬT,ngày mai,tomorrow,JLPT JLPT_N4
 出発,しゅっぱつする,XUẤT PHÁT,khởi hành,departure,JLPT JLPT_N4
 拝見,はいけんする,BÁI KIẾN,"(khiêm tốn) (lịch sự) nhìn, nhìn vào","(humble) (polite) seeing, look at",JLPT JLPT_N4
-割れる,われる,CẮT,để phá vỡ,to break,JLPT JLPT_N4
+割れる,われる,CÁT,phá vỡ,to break,JLPT JLPT_N4
 背中,せなか,BỐI TRUNG,lưng (của cơ thể),back (of body),JLPT JLPT_N4
 新聞社,しんぶんしゃ,TÂN VĂN XÃ,công ty báo chí,newspaper company,JLPT JLPT_N4
 いじめる,いじめる,-,"ức hiếp, hành hạ","to bully, to torment",Genki Genki_Ln.21 JLPT JLPT_N4
 回る、回す,まわる、まわす,HỒI HỒI,"đi vòng quanh, quay tròn","to go around, to revolve",JLPT JLPT_N4
 ～君,～くん,QUÂN,"Ngài (đàn em) ~, chủ nhân ~","Mr. (junior) ~, master ~",JLPT JLPT_N4
 おっしゃる,おっしゃる,-,-- cách biểu đạt kính ngữ của いう --,-- honorific expression for いう --,Genki Genki_Ln.19 JLPT JLPT_N4
-眠い,ねむい,MIÊN,"buồn ngủ, buồn ngủ","sleepy, drowsy",Genki Genki_Ln.10 JLPT JLPT_N4
+眠い,ねむい,MIÊN,buồn ngủ,"sleepy, drowsy",Genki Genki_Ln.10 JLPT JLPT_N4
 濡れる,ぬれる,NHỤA,bị ướt,to get wet,JLPT JLPT_N4
-倒れる,たおれる,ĐẢO,"sụp đổ, sụp đổ","to collapse, to break down",JLPT JLPT_N4
+倒れる,たおれる,ĐẢO,sụp đổ,"to collapse, to break down",JLPT JLPT_N4
 スーパー (マーケット),スーパー (マーケット),-,siêu thị,supermarket,JLPT JLPT_N4
 アクセサリー,アクセサリー,-,phụ kiện,accessory,JLPT JLPT_N4
-考える,かんがえる,KHẢO,suy nghĩ (về); để xem xét,to think (about); to consider,Genki Genki_Ln.18 JLPT JLPT_N4
+考える,かんがえる,KHẢO,"suy nghĩ (về), để xem xét",to think (about); to consider,Genki Genki_Ln.18 JLPT JLPT_N4
 向かう,むかう,HƯỚNG,"đối mặt, đi về phía","to face, to go towards",JLPT JLPT_N4
 自由,じゆう,TỰ DO,tự do,freedom,Genki Genki_Ln.22 JLPT JLPT_N4
 仕方,しかた,SĨ PHƯƠNG,cách (làm việc gì đó),way (of doing something),JLPT JLPT_N4
 首,くび,THỦ,cổ,neck,JLPT JLPT_N4
-程,ほど,TRÌNH,"mức độ, mức độ","degree, extent",JLPT JLPT_N4
-代わり,かわり,ĐẠI,"thay thế, thay thế","substitute, replacement",JLPT JLPT_N4
+程,ほど,TRÌNH,mức độ,"degree, extent",JLPT JLPT_N4
+代わり,かわり,ĐẠI,thay thế,"substitute, replacement",JLPT JLPT_N4
 失敗,しっぱい,THẤT BẠI,"thất bại, sai lầm","failure, mistake",JLPT JLPT_N4
 工業,こうぎょう,CÔNG NGHIỆP,(sản xuất) ngành công nghiệp,(manufacturing) industry,JLPT JLPT_N4
-移る,うつる,DỜI,chuyển đi (từ một ngôi nhà); chuyển (từ một bộ phận); thay đổi,to move (from a house); to transfer (from a department); to shift,JLPT JLPT_N4
+移る,うつる,DỜI,"chuyển đi (từ một ngôi nhà), chuyển (từ một bộ phận), thay đổi",to move (from a house); to transfer (from a department); to shift,JLPT JLPT_N4
 スーツケース,スーツケース,-,vali,suitcase,JLPT JLPT_N4
 ひげ,ひげ,-,râu,beard,Genki Genki_Ln.17 JLPT JLPT_N4
-研究室,けんきゅうしつ,NGHIÊN CỨU THẤT,văn phòng giáo sư; phòng thí nghiệm,the professor's office; laboratory,Intermediate_Japanese_Ln.3 JLPT JLPT_N4
+研究室,けんきゅうしつ,NGHIÊN CỨU THẤT,"văn phòng giáo sư, phòng thí nghiệm",the professor's office; laboratory,Intermediate_Japanese_Ln.3 JLPT JLPT_N4
 工場,こうじょう,CÔNG TRƯỜNG,nhà máy,factory,Genki Genki_Ln.21 Intermediate_Japanese_Ln.15 JLPT JLPT_N4
 紹介,しょうかい,THIỆU GIỚI,giới thiệu,an introduction,JLPT JLPT_N4
 けれど; けれども,けれど; けれども,-,"nhưng, mặc dù","but, although",JLPT JLPT_N4
-舟,ふね,-,"tàu, thuyền","ship, boat",JLPT JLPT_N4
-動く,うごく,ĐỘNG,để di chuyển,to move,JLPT JLPT_N4
+舟,ふね,CHU,"tàu, thuyền","ship, boat",JLPT JLPT_N4
+動く,うごく,ĐỘNG,di chuyển,to move,JLPT JLPT_N4
 ～(に) ついて,～(に) ついて,-,"về, liên quan đến","about, concerning",JLPT JLPT_N4
 コンサート,コンサート,-,buổi hòa nhạc,concert,Genki Genki_Ln.9 JLPT JLPT_N4
 虫,むし,TRÙNG,côn trùng,insect,JLPT JLPT_N4
 優しい,やさしい,ƯU,"tử tế (người), dịu dàng (người), dễ dàng (vấn đề)","kind (person), gentle (person), easy (problem)",Genki Genki_Ln.5 JLPT JLPT_N4
 コンピュータ; コンピューター,コンピュータ; コンピューター,-,máy tính,computer,JLPT JLPT_N4
-植える,うえる,THỰC,để trồng,to plant,JLPT JLPT_N4
-両方,りょうほう,LƯỠNG PHƯƠNG,"cả hai bên, cả hai bên","both sides, both parties",JLPT JLPT_N4
+植える,うえる,THỰC,trồng,to plant,JLPT JLPT_N4
+両方,りょうほう,LƯỠNG PHƯƠNG,cả hai bên,"both sides, both parties",JLPT JLPT_N4
 汚れる,よごれる,Ô,trở nên bẩn thỉu,to become dirty,JLPT JLPT_N4
-水泳,すいえい,THUỶ VỊNH,bơi lội,swimming,JLPT JLPT_N4
+水泳,すいえい,THỦY VỊNH,bơi lội,swimming,JLPT JLPT_N4
 経験,けいけんする,KINH NGHIỆM,kinh nghiệm,experience,JLPT JLPT_N4
-勝つ,かつ,THẮNG,để giành chiến thắng,to win,JLPT JLPT_N4
-砂,すな,-,cát,sand,JLPT JLPT_N4
-警察,けいさつ,KHỂNH SÁT,cảnh sát; đồn cảnh sát,police; police station,Genki Genki_Ln.21 JLPT JLPT_N4
+勝つ,かつ,THẮNG,giành chiến thắng,to win,JLPT JLPT_N4
+砂,すな,SA,cát,sand,JLPT JLPT_N4
+警察,けいさつ,CẢNH SÁT,"cảnh sát, đồn cảnh sát",police; police station,Genki Genki_Ln.21 JLPT JLPT_N4
 取り替える,とりかえる,THỦ THẾ,"trao đổi, thay thế","to exchange, to replace",JLPT JLPT_N4
-急ぐ,いそぐ,CẤP,"vội vàng, vội vàng, vội vã","to hurry, to be in a hurry, to rush",Genki Genki_Ln.6 Intermediate_Japanese_Ln.2 JLPT JLPT_N4
+急ぐ,いそぐ,CẤP,"vội vàng, vội vã","to hurry, to be in a hurry, to rush",Genki Genki_Ln.6 Intermediate_Japanese_Ln.2 JLPT JLPT_N4
 簡単,かんたん,GIẢN ĐƠN,đơn giản,simple,JLPT JLPT_N4
 参る,まいる,THAM,cách diễn đạt khiêm tốn dành cho 行く và 来る,humble expression for 行く and 来る,Genki Genki_Ln.20 Intermediate_Japanese_Ln.6 JLPT JLPT_N4
-全然,ぜんぜん,TOÀN NHIÊN,"hoàn toàn không; toàn bộ, hoàn toàn","not at all; wholly, entirely",JLPT JLPT_N4
-特別,とくべつ,ĐẶC BIẾT,đặc biệt,special,JLPT JLPT_N4
-復習,ふくしゅう,? TẬP,"xem lại (bài học), ôn tập","review (of lessons), revision",JLPT JLPT_N4
-間に合う,まにあう,GIAN HỢP,để kịp thời cho,to be in time for,JLPT JLPT_N4
-役に立つ,やくにたつ,DỊCH LẬP,"có ích, có ích","to be helpful, to be useful",Intermediate_Japanese_Ln.4 JLPT JLPT_N4
-もうすぐ,もうすぐ,-,rất sớm; trong chốc lát; ngày,very soon; in a few moments; days,Genki Genki_Ln.12 JLPT JLPT_N4
+全然,ぜんぜん,TOÀN NHIÊN,"hoàn toàn không, toàn bộ, hoàn toàn","not at all; wholly, entirely",JLPT JLPT_N4
+特別,とくべつ,ĐẶC BIỆT,đặc biệt,special,JLPT JLPT_N4
+復習,ふくしゅう,PHỤC TẬP,"xem lại (bài học), ôn tập","review (of lessons), revision",JLPT JLPT_N4
+間に合う,まにあう,GIAN HỢP,kịp thời cho,to be in time for,JLPT JLPT_N4
+役に立つ,やくにたつ,DỊCH LẬP,có ích,"to be helpful, to be useful",Intermediate_Japanese_Ln.4 JLPT JLPT_N4
+もうすぐ,もうすぐ,-,"rất sớm, trong chốc lát, ngày",very soon; in a few moments; days,Genki Genki_Ln.12 JLPT JLPT_N4
 真中,まんなか,CHÂN TRUNG,"giữa, trung tâm","middle, center",JLPT JLPT_N4
-戻る,もどる,LỆ,trở về (v.i.); quay lại,to return (v.i.); to come back,Genki Genki_Ln.20 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
-研究,けんきゅう,NGHIÊN CỨU,"nghiên cứu, nghiên cứu, điều tra","study, research, investigation",JLPT JLPT_N4
+戻る,もどる,LỆ,"trở về (v.i.), quay lại",to return (v.i.); to come back,Genki Genki_Ln.20 Intermediate_Japanese_Ln.8 JLPT JLPT_N4
+研究,けんきゅう,NGHIÊN CỨU,"nghiên cứu, điều tra","study, research, investigation",JLPT JLPT_N4
 ケーキ,ケーキ,-,bánh,cake,Genki Genki_Ln.13 JLPT JLPT_N4
 草,くさ,THẢO,cỏ,grass,JLPT JLPT_N4
 込む,こむ,QUỐC TỰ (NHẬP),đông đúc,to be crowded,JLPT JLPT_N4
-この頃,このごろ,KHOẢNH,"ngày nay, ngày nay","these days, nowadays",Genki Genki_Ln.10 JLPT JLPT_N4
+この頃,このごろ,KHOẢNH,ngày nay,"these days, nowadays",Genki Genki_Ln.10 JLPT JLPT_N4
 訪ねる,たずねる,PHỎNG,đến thăm,to visit,JLPT JLPT_N4
-下げる,さげる,HẠ,xuống thấp (v.t.); treo,to lower (v.t.); to hang,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
+下げる,さげる,HẠ,"xuống thấp (v.t.), treo",to lower (v.t.); to hang,Intermediate_Japanese_Ln.2 JLPT JLPT_N4
 花見,はなみ,HOA KIẾN,ngắm hoa anh đào,cherry-blossom viewing,JLPT JLPT_N4
 途中,とちゅう,ĐỒ TRUNG,"trên đường, giữa chừng","on the way, midway",JLPT JLPT_N4
 入院,にゅういんする,NHẬP VIỆN,nhập viện,hospitalization,JLPT JLPT_N4
-乗り換える,のりかえる,THỪA ?,"chuyển (xe lửa), đổi (xe buýt, xe lửa, v.v.)","to transfer (trains), to change (bus, train, etc.)",JLPT JLPT_N4
-別れる,わかれる,BIẾT,"chia tay, tách ra","to part from, to separate",JLPT JLPT_N4
+乗り換える,のりかえる,THỪA HOÁN,"chuyển (xe lửa), đổi (xe buýt, xe lửa, v.v.)","to transfer (trains), to change (bus, train, etc.)",JLPT JLPT_N4
+別れる,わかれる,BIỆT,"chia tay, tách ra","to part from, to separate",JLPT JLPT_N4
 ～町,～ちょう,ĐINH,thị trấn ~,the town of ~,JLPT JLPT_N4
 安全,あんぜん,AN TOÀN,"an toàn, an ninh","safety, security",JLPT JLPT_N4
 看護婦,かんごふ,KHAN HỘ PHỤ,(nữ) y tá,(female) nurse,JLPT JLPT_N4
@@ -631,36 +631,36 @@
 ガソリンスタンド,ガソリンスタンド,-,"trạm xăng, trạm dịch vụ","gas station, service station",JLPT JLPT_N4
 テニス,テニス,-,quần vợt,tennis,Genki Genki_Ln.3 JLPT JLPT_N4
 眠る,ねむる,MIÊN,đi ngủ,to sleep,JLPT JLPT_N4
-上がる,あがる,THƯỢNG,"đi lên, đi lên","to rise, to go up",JLPT JLPT_N4
+上がる,あがる,THƯỢNG,đi lên,"to rise, to go up",JLPT JLPT_N4
 翻訳,ほんやく,PHIÊN DỊCH,bản dịch,translation,Intermediate_Japanese_Ln.8 JLPT JLPT_N4
 食事,しょくじする,THỰC SỰ,bữa ăn,meal,JLPT JLPT_N4
 お陰,おかげ,ÂM,nhờ hoặc nhờ,thanks or owing to,JLPT JLPT_N4
 娘,むすめ,NƯƠNG,con gái (khiêm tốn),daughter (humble),JLPT JLPT_N4
 湯,ゆ,THANG,nước nóng,hot water,JLPT JLPT_N4
-競争,きょうそう,? TRANH,"cuộc thi, cuộc thi","competition, contest",JLPT JLPT_N4
-会議,かいぎ,HỘI NGHỊ,cuộc họp kinh doanh; hội nghị,business meeting; conference,Genki Genki_Ln.21 JLPT JLPT_N4
+競争,きょうそう,CẠNH TRANH,cuộc thi,"competition, contest",JLPT JLPT_N4
+会議,かいぎ,HỘI NGHỊ,"cuộc họp kinh doanh, hội nghị",business meeting; conference,Genki Genki_Ln.21 JLPT JLPT_N4
 湖,みずうみ,HỒ,hồ,lake,Genki Genki_Ln.11 Intermediate_Japanese_Ln.4 JLPT JLPT_N4
 集まる,あつまる,TẬP,"thu thập (v.i.), thu thập","to gather (v.i.), to collect",Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 ～にくい,～にくい,-,khó thực hiện ~,difficult to do ~,JLPT JLPT_N4
-生活,せいかつする,SINH HOẠT,"sinh hoạt, cuộc sống; sống","living, life; to live",JLPT JLPT_N4
+生活,せいかつする,SINH HOẠT,"sinh hoạt, cuộc sống, sống","living, life; to live",JLPT JLPT_N4
 糸,いと,MỊCH,chủ đề,thread,JLPT JLPT_N4
 関係,かんけい,QUAN HỆ,"quan hệ(tàu), kết nối","relation(ship), connection",JLPT JLPT_N4
 ピアノ,ピアノ,-,đàn piano,piano,Genki Genki_Ln.9 JLPT JLPT_N4
-～目,～め,MỤC,"số ~ dãy, ~nd; ~th","number ~ sequence, ~nd; ~th",JLPT JLPT_N4
-番組,ばんぐみ,PHAN TỔ,chương trình phát sóng,broadcast program,Genki Genki_Ln.15 JLPT JLPT_N4
-急,きゅう,CẤP,"cấp bách, đột ngột; dốc","urgent, sudden; steep",JLPT JLPT_N4
-棚,たな,-,"kệ, giá đỡ","shelves, rack",JLPT JLPT_N4
+～目,～め,MỤC,"số ~ dãy, ~nd, ~th","number ~ sequence, ~nd; ~th",JLPT JLPT_N4
+番組,ばんぐみ,PHIÊN TỔ,chương trình phát sóng,broadcast program,Genki Genki_Ln.15 JLPT JLPT_N4
+急,きゅう,CẤP,"cấp bách, đột ngột, dốc","urgent, sudden; steep",JLPT JLPT_N4
+棚,たな,BẰNG,"kệ, giá đỡ","shelves, rack",JLPT JLPT_N4
 木綿,もめん,MỘC MIÊN,bông,cotton,JLPT JLPT_N4
 輸出,ゆしゅつする,THÂU XUẤT,xuất khẩu,export,JLPT JLPT_N4
 タイプ,タイプ,-,"loại, phong cách","type, style",JLPT JLPT_N4
 すり,すり,-,kẻ móc túi,pickpocket,JLPT JLPT_N4
-嬉しい,うれしい,-,được hạnh phúc; vui mừng,to be happy; to be glad,Genki Genki_Ln.13 JLPT JLPT_N4
+嬉しい,うれしい,HI,"được hạnh phúc, vui mừng",to be happy; to be glad,Genki Genki_Ln.13 JLPT JLPT_N4
 アルコール,アルコール,-,rượu,alcohol,JLPT JLPT_N4
-ソフト,ソフト,-,mềm mại; mũ mềm; phần mềm,soft; soft hat; software,JLPT JLPT_N4
+ソフト,ソフト,-,"mềm mại, mũ mềm, phần mềm",soft; soft hat; software,JLPT JLPT_N4
 神社,じんじゃ,THẦN XÃ,Đền thờ Thần đạo,Shinto shrine,JLPT JLPT_N4
 大分,だいぶ,ĐẠI PHÂN,"khá tốt, ở một mức độ lớn, đáng kể, khá nhiều","fairly well, to a large extent, considerably, pretty much",Intermediate_Japanese_Ln.4 JLPT JLPT_N4
-楽しみ,たのしみ,LẠC,"niềm vui, niềm vui","pleasure, joy",JLPT JLPT_N4
-趣味,しゅみ,THÚ VỊ,sở thích; trò tiêu khiển,hobby; pastime,Genki Genki_Ln.20 JLPT JLPT_N4
+楽しみ,たのしみ,LẠC,niềm vui,"pleasure, joy",JLPT JLPT_N4
+趣味,しゅみ,THÚ VỊ,"sở thích, trò tiêu khiển",hobby; pastime,Genki Genki_Ln.20 JLPT JLPT_N4
 電報,でんぽう,ĐIỆN BÁO,điện tín,telegram,JLPT JLPT_N4
 家内,かない,GIA NỘI,(của chính mình) vợ,(one's own) wife,Intermediate_Japanese_Ln.7 JLPT JLPT_N4
 指,ゆび,CHỈ,ngón tay,finger,JLPT JLPT_N4

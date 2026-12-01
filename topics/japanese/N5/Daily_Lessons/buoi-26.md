@@ -29,15 +29,15 @@
 | 3 | **自動車** | `じどうしゃ` | TỰ ĐỘNG XA | ô tô |
 | 4 | **電車** | `でんしゃ` | ĐIỆN XA | tàu điện |
 | 5 | **時々** | `ときどき` | THỜI | đôi khi |
-| 6 | **茶碗** | `ちゃわん` | TRÀ ? | bát cơm |
-| 7 | **道** | `みち` | ĐẠO | đường, phố; đường đi, hướng dẫn |
-| 8 | **無くす** | `なくす` | VÔ | để mất một cái gì đó |
+| 6 | **茶碗** | `ちゃわん` | TRÀ OẢN | bát cơm |
+| 7 | **道** | `みち` | ĐẠO | đường, phố, đường đi, hướng dẫn |
+| 8 | **無くす** | `なくす` | VÔ | mất một cái gì đó |
 | 9 | **その** | `その` | - | đó |
-| 10 | **～すぎ** | `～すぎ` | - | quá khứ; vượt quá, ~ quá nhiều |
+| 10 | **～すぎ** | `～すぎ` | - | quá khứ, vượt quá, ~ quá nhiều |
 | 11 | **母** | `はは` | MẪU | (của tôi) mẹ |
 | 12 | **～階** | `～かい` | GIAI | quầy đếm tầng (tầng) của một tòa nhà |
-| 13 | **並べる** | `ならべる` | TỊNH | đặt (đồ vật) cạnh nhau; xếp hàng |
-| 14 | **かける** | `かける` | - | để quay số/gọi (ví dụ: điện thoại); ngồi xuống |
+| 13 | **並べる** | `ならべる` | TỊNH | đặt (đồ vật) cạnh nhau, xếp hàng |
+| 14 | **かける** | `かける` | - | quay số/gọi (ví dụ: điện thoại), ngồi xuống |
 | 15 | **どなた** | `どなた` | - | ai |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -73,7 +73,7 @@
 1. **Ôn lại:** `外国`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài; ở nước ngoài**
+Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài, ở nước ngoài**
 </details>
 
 2. **Ôn lại:** `外国人`
@@ -97,7 +97,7 @@ Cách đọc: **くつした** · Hán–Việt: **NGOA HẠ** — Nghĩa: **v�
 5. **Ôn lại:** `上げる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên, nâng lên**
+Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên**
 </details>
 
 6. **Ôn lại:** `上`
@@ -109,7 +109,7 @@ Cách đọc: **うえ** · Hán–Việt: **THƯỢNG** — Nghĩa: **ở trên
 7. **Ôn lại:** `上着`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRỨ** — Nghĩa: **áo khoác, áo khoác**
+Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRƯỚC** — Nghĩa: **áo khoác**
 </details>
 
 8. **Ôn lại:** `上手`
@@ -153,16 +153,16 @@ Cách đọc: **ときどき** · Hán–Việt: **THỜI** — Nghĩa: **đôi 
 6. **Việt → Nhật:** *bát cơm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **茶碗** (`ちゃわん`) · Hán–Việt: **TRÀ ?**
+Tiếng Nhật: **茶碗** (`ちゃわん`) · Hán–Việt: **TRÀ OẢN**
 </details>
 
 7. **Nhật → Việt:** `道`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みち** · Hán–Việt: **ĐẠO** — Nghĩa: **đường, phố; đường đi, hướng dẫn**
+Cách đọc: **みち** · Hán–Việt: **ĐẠO** — Nghĩa: **đường, phố, đường đi, hướng dẫn**
 </details>
 
-8. **Việt → Nhật:** *để mất một cái gì đó*
+8. **Việt → Nhật:** *mất một cái gì đó*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **無くす** (`なくす`) · Hán–Việt: **VÔ**
@@ -174,7 +174,7 @@ Tiếng Nhật: **無くす** (`なくす`) · Hán–Việt: **VÔ**
 Cách đọc: **その** — Nghĩa: **đó**
 </details>
 
-10. **Việt → Nhật:** *quá khứ; vượt quá, ~ quá nhiều*
+10. **Việt → Nhật:** *quá khứ, vượt quá, ~ quá nhiều*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **～すぎ** (`～すぎ`)

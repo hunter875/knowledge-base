@@ -25,36 +25,36 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **熱** | `ねつ` | NHIỆT | sốt, nhiệt độ |
-| 2 | **表** | `おもて` | BIỂU | bề mặt; đằng trước; bên ngoài |
+| 2 | **表** | `おもて` | BIỂU | bề mặt, đằng trước, bên ngoài |
 | 3 | **～様** | `～さま` | DẠNG | Ông, bà, bà. |
 | 4 | **沸かす** | `わかす` | PHÍ | đun sôi |
-| 5 | **嬉しい** | `うれしい` | - | được hạnh phúc; vui mừng |
-| 6 | **育てる** | `そだてる` | DỤC | nâng cao (v.t.); để đưa lên |
-| 7 | **彼女** | `かのじょ` | BỈ NỮA | bạn gái; cô ấy |
-| 8 | **～代** | `～だい` | ĐẠI | ~ tuổi; thời kỳ |
+| 5 | **嬉しい** | `うれしい` | HI | được hạnh phúc, vui mừng |
+| 6 | **育てる** | `そだてる` | DỤC | nâng cao (v.t.), để đưa lên |
+| 7 | **彼女** | `かのじょ` | BỈ NỮ | bạn gái, cô ấy |
+| 8 | **～代** | `～だい` | ĐẠI | ~ tuổi, thời kỳ |
 | 9 | **再来月** | `さらいげつ` | TÁI LAI NGUYỆT | tháng sau tiếp theo |
-| 10 | **落る** | `おちる` | LẠC | rơi, rơi |
-| 11 | **きっと** | `きっと` | - | chắc chắn, chắc chắn, chắc chắn, chắc chắn |
+| 10 | **落る** | `おちる` | LẠC | rơi |
+| 11 | **きっと** | `きっと` | - | chắc chắn |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **公** | **CÔNG** | 4 | `こう, く` | `おおやけ` | Công, Hoàng tử, Quan chức, Chính phủ |
-| **切** | **THIẾT** | 4 | `せつ, さい` | `き.る, -き.る, き.り, -き.り, -ぎ.り, き.れる, -き.れる, き.れ, -き.れ, -ぎ.れ` | Cắt, Cắt, Sắc Nét |
+| **切** | **THIẾT** | 4 | `せつ, さい` | `き.る, -き.る, き.り, -き.り, -ぎ.り, き.れる, -き.れる, き.れ, -き.れ, -ぎ.れ` | Cắt, Sắc Nét |
 | **肉** | **NHỤC** | 6 | `にく` | `しし` | Thịt |
 | **紙** | **CHỈ** | 10 | `し` | `かみ` | Giấy |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 14. ～と (Hễ... thì tất yếu...)
-- **Công thức:** `V-る / V-ない` + `と`
-- **Chức năng:** Diễn tả quy luật tự nhiên, cơ chế máy móc, chỉ đường, hoặc thói quen tất yếu (vế sau không dùng ý chí, nhờ vả).
+### 13. ～たら (Nếu / Sau khi...)
+- **Công thức:** `V/Aい/Aな・N [Thể quá khứ た]` + `ら`
+- **Chức năng:** Mẫu điều kiện linh hoạt nhất: dùng cho giả định một lần cụ thể, hoặc hành động xảy ra ngay sau khi điều kiện hoàn tất (dùng được với câu mệnh lệnh, nhờ vả ở vế sau).
 - **Ví dụ:**
-  1. このボタンを押すと、お釣りが出ます。
-     *(Hễ bấm nút này thì tiền thừa sẽ chạy ra.)*
-  2. まっすぐ行って右に曲がると、左側に郵便局があります。
-     *(Đi thẳng rồi rẽ phải, bạn sẽ thấy bưu điện ở bên trái.)*
+  1. 仕事が終わったら、一緒に飲みに行きませんか。
+     *(Sau khi xong việc, chúng ta cùng đi uống không?)*
+  2. もし雨が降ったら、明日のバーベキューは中止にします。
+     *(Nếu trời mưa thì buổi tiệc nướng ngày mai sẽ hủy.)*
 
 ---
 
@@ -73,7 +73,7 @@ Cách đọc: **まじめ** · Hán–Việt: **CHÂN DIỆN MỤC** — Nghĩa:
 2. **Ôn lại:** `急行`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きゅうこう** · Hán–Việt: **CẤP HÀNG** — Nghĩa: **tàu tốc hành hoặc xe buýt**
+Cách đọc: **きゅうこう** · Hán–Việt: **CẤP HÀNH** — Nghĩa: **tàu tốc hành hoặc xe buýt**
 </details>
 
 3. **Ôn lại:** `仕方`
@@ -85,7 +85,7 @@ Cách đọc: **しかた** · Hán–Việt: **SĨ PHƯƠNG** — Nghĩa: **cá
 4. **Ôn lại:** `両方`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りょうほう** · Hán–Việt: **LƯỠNG PHƯƠNG** — Nghĩa: **cả hai bên, cả hai bên**
+Cách đọc: **りょうほう** · Hán–Việt: **LƯỠNG PHƯƠNG** — Nghĩa: **cả hai bên**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -96,7 +96,7 @@ Cách đọc: **りょうほう** · Hán–Việt: **LƯỠNG PHƯƠNG** — Ng
 Cách đọc: **ねつ** · Hán–Việt: **NHIỆT** — Nghĩa: **sốt, nhiệt độ**
 </details>
 
-2. **Việt → Nhật:** *bề mặt; đằng trước; bên ngoài*
+2. **Việt → Nhật:** *bề mặt, đằng trước, bên ngoài*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **表** (`おもて`) · Hán–Việt: **BIỂU**
@@ -117,10 +117,10 @@ Tiếng Nhật: **沸かす** (`わかす`) · Hán–Việt: **PHÍ**
 5. **Nhật → Việt:** `嬉しい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うれしい** — Nghĩa: **được hạnh phúc; vui mừng**
+Cách đọc: **うれしい** · Hán–Việt: **HI** — Nghĩa: **được hạnh phúc, vui mừng**
 </details>
 
-6. **Việt → Nhật:** *nâng cao (v.t.); để đưa lên*
+6. **Việt → Nhật:** *nâng cao (v.t.), để đưa lên*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **育てる** (`そだてる`) · Hán–Việt: **DỤC**
@@ -129,10 +129,10 @@ Tiếng Nhật: **育てる** (`そだてる`) · Hán–Việt: **DỤC**
 7. **Nhật → Việt:** `彼女`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かのじょ** · Hán–Việt: **BỈ NỮA** — Nghĩa: **bạn gái; cô ấy**
+Cách đọc: **かのじょ** · Hán–Việt: **BỈ NỮ** — Nghĩa: **bạn gái, cô ấy**
 </details>
 
-8. **Việt → Nhật:** *~ tuổi; thời kỳ*
+8. **Việt → Nhật:** *~ tuổi, thời kỳ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **～代** (`～だい`) · Hán–Việt: **ĐẠI**
@@ -144,7 +144,7 @@ Tiếng Nhật: **～代** (`～だい`) · Hán–Việt: **ĐẠI**
 Cách đọc: **さらいげつ** · Hán–Việt: **TÁI LAI NGUYỆT** — Nghĩa: **tháng sau tiếp theo**
 </details>
 
-10. **Việt → Nhật:** *rơi, rơi*
+10. **Việt → Nhật:** *rơi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **落る** (`おちる`) · Hán–Việt: **LẠC**
@@ -161,7 +161,7 @@ Hán–Việt: **CÔNG** · On: `こう, く` · Kun: `おおやけ` · Nghĩa: 
 2. Chữ **切** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THIẾT** · On: `せつ, さい` · Kun: `き.る, -き.る, き.り, -き.り, -ぎ.り, き.れる, -き.れる, き.れ, -き.れ, -ぎ.れ` · Nghĩa: **Cắt, Cắt, Sắc Nét**
+Hán–Việt: **THIẾT** · On: `せつ, さい` · Kun: `き.る, -き.る, き.り, -き.り, -ぎ.り, き.れる, -き.れる, き.れ, -き.れ, -ぎ.れ` · Nghĩa: **Cắt, Sắc Nét**
 </details>
 
 3. Chữ **肉** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

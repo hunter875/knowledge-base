@@ -25,14 +25,14 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **低い** | `ひくい` | ĐÂY | ngắn, thấp |
-| 2 | **番号** | `ばんごう` | PHAN HIỆU | số, dãy chữ số |
-| 3 | **こちら** | `こちら` | - | người này (lịch sự); lối này (lịch sự) |
-| 4 | **ちょっと** | `ちょっと` | - | một chút, phần nào; chỉ một chút, một chút |
+| 2 | **番号** | `ばんごう` | PHIÊN HIỆU | số, dãy chữ số |
+| 3 | **こちら** | `こちら` | - | người này (lịch sự), lối này (lịch sự) |
+| 4 | **ちょっと** | `ちょっと` | - | một chút, phần nào, chỉ một chút |
 | 5 | **カメラ** | `カメラ` | - | máy ảnh |
-| 6 | **買う** | `かう` | MÃI | để mua |
+| 6 | **買う** | `かう` | MÃI | mua |
 | 7 | **丈夫** | `じょうぶ` | TRƯỢNG PHU | mạnh mẽ, vững chắc, bền bỉ |
 | 8 | **池** | `いけ` | TRÌ | ao |
-| 9 | **姉** | `あね` | CHỊ | (của tôi) chị gái (khiêm tốn) |
+| 9 | **姉** | `あね` | TỶ | (của tôi) chị gái (khiêm tốn) |
 | 10 | **シャワー** | `シャワー` | - | tắm |
 | 11 | **軽い** | `かるい` | KHINH | nhẹ, không nghiêm trọng, thứ yếu |
 
@@ -62,19 +62,19 @@ Cách đọc: **～まい** · Hán–Việt: **MAI** — Nghĩa: **quầy đự
 2. **Ôn lại:** `渡る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わたる** · Hán–Việt: **ĐÒ** — Nghĩa: **băng qua, băng qua**
+Cách đọc: **わたる** · Hán–Việt: **ĐÒ** — Nghĩa: **băng qua**
 </details>
 
 3. **Ôn lại:** `小さい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ, nhỏ**
+Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ**
 </details>
 
 4. **Ôn lại:** `洗濯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんたく** · Hán–Việt: **TẨY ?** — Nghĩa: **giặt giũ, giặt giũ**
+Cách đọc: **せんたく** · Hán–Việt: **TẨY TRẠC** — Nghĩa: **giặt giũ**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -88,16 +88,16 @@ Cách đọc: **ひくい** · Hán–Việt: **ĐÂY** — Nghĩa: **ngắn, th
 2. **Việt → Nhật:** *số, dãy chữ số*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **番号** (`ばんごう`) · Hán–Việt: **PHAN HIỆU**
+Tiếng Nhật: **番号** (`ばんごう`) · Hán–Việt: **PHIÊN HIỆU**
 </details>
 
 3. **Nhật → Việt:** `こちら`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こちら** — Nghĩa: **người này (lịch sự); lối này (lịch sự)**
+Cách đọc: **こちら** — Nghĩa: **người này (lịch sự), lối này (lịch sự)**
 </details>
 
-4. **Việt → Nhật:** *một chút, phần nào; chỉ một chút, một chút*
+4. **Việt → Nhật:** *một chút, phần nào, chỉ một chút*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **ちょっと** (`ちょっと`)
@@ -109,7 +109,7 @@ Tiếng Nhật: **ちょっと** (`ちょっと`)
 Cách đọc: **カメラ** — Nghĩa: **máy ảnh**
 </details>
 
-6. **Việt → Nhật:** *để mua*
+6. **Việt → Nhật:** *mua*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **買う** (`かう`) · Hán–Việt: **MÃI**
@@ -130,7 +130,7 @@ Tiếng Nhật: **池** (`いけ`) · Hán–Việt: **TRÌ**
 9. **Nhật → Việt:** `姉`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あね** · Hán–Việt: **CHỊ** — Nghĩa: **(của tôi) chị gái (khiêm tốn)**
+Cách đọc: **あね** · Hán–Việt: **TỶ** — Nghĩa: **(của tôi) chị gái (khiêm tốn)**
 </details>
 
 10. **Việt → Nhật:** *tắm*

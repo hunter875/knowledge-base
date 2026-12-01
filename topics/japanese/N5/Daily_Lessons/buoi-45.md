@@ -24,17 +24,17 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **忘れる** | `わすれる` | VONG | để quên |
+| 1 | **忘れる** | `わすれる` | VONG | quên |
 | 2 | **戸** | `と` | HỘ | cửa (kiểu Nhật) |
-| 3 | **広い** | `ひろい` | QUẢNG | rộng rãi; rộng; rộng rãi |
-| 4 | **黒い** | `くろい` | HẮC | màu đen; tối |
-| 5 | **映画館** | `えいがかん` | ÁNH HỌA QUÁN | rạp chiếu phim, rạp chiếu phim |
+| 3 | **広い** | `ひろい` | QUẢNG | rộng rãi, rộng |
+| 4 | **黒い** | `くろい` | HẮC | màu đen, tối |
+| 5 | **映画館** | `えいがかん` | ÁNH HỌA QUÁN | rạp chiếu phim |
 | 6 | **玄関** | `げんかん` | HUYỀN QUAN | lối vào (vào một ngôi nhà hoặc một tòa nhà) |
 | 7 | **座る** | `すわる` | TOÀ | ngồi |
-| 8 | **取る** | `とる` | THỦ | đi học (một lớp học); để có được (một điểm) |
+| 8 | **取る** | `とる` | THỦ | đi học (một lớp học), để có được (một điểm) |
 | 9 | **どこ** | `どこ` | - | ở đâu, nơi nào |
-| 10 | **所** | `ところ` | SỠ | địa điểm |
-| 11 | **トイレ** | `トイレ` | - | phòng tắm; nhà vệ sinh |
+| 10 | **所** | `ところ` | SỞ | địa điểm |
+| 11 | **トイレ** | `トイレ` | - | phòng tắm, nhà vệ sinh |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -88,7 +88,7 @@ Cách đọc: **じびき** · Hán–Việt: **TỰ DẪN** — Nghĩa: **từ 
 1. **Nhật → Việt:** `忘れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **để quên**
+Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **quên**
 </details>
 
 2. **Việt → Nhật:** *cửa (kiểu Nhật)*
@@ -100,10 +100,10 @@ Tiếng Nhật: **戸** (`と`) · Hán–Việt: **HỘ**
 3. **Nhật → Việt:** `広い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi; rộng; rộng rãi**
+Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi, rộng**
 </details>
 
-4. **Việt → Nhật:** *màu đen; tối*
+4. **Việt → Nhật:** *màu đen, tối*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **黒い** (`くろい`) · Hán–Việt: **HẮC**
@@ -112,7 +112,7 @@ Tiếng Nhật: **黒い** (`くろい`) · Hán–Việt: **HẮC**
 5. **Nhật → Việt:** `映画館`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えいがかん** · Hán–Việt: **ÁNH HỌA QUÁN** — Nghĩa: **rạp chiếu phim, rạp chiếu phim**
+Cách đọc: **えいがかん** · Hán–Việt: **ÁNH HỌA QUÁN** — Nghĩa: **rạp chiếu phim**
 </details>
 
 6. **Việt → Nhật:** *lối vào (vào một ngôi nhà hoặc một tòa nhà)*
@@ -127,7 +127,7 @@ Tiếng Nhật: **玄関** (`げんかん`) · Hán–Việt: **HUYỀN QUAN**
 Cách đọc: **すわる** · Hán–Việt: **TOÀ** — Nghĩa: **ngồi**
 </details>
 
-8. **Việt → Nhật:** *đi học (một lớp học); để có được (một điểm)*
+8. **Việt → Nhật:** *đi học (một lớp học), để có được (một điểm)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **取る** (`とる`) · Hán–Việt: **THỦ**
@@ -142,7 +142,7 @@ Cách đọc: **どこ** — Nghĩa: **ở đâu, nơi nào**
 10. **Việt → Nhật:** *địa điểm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **所** (`ところ`) · Hán–Việt: **SỠ**
+Tiếng Nhật: **所** (`ところ`) · Hán–Việt: **SỞ**
 </details>
 
 ### Flashcard Kanji buổi này

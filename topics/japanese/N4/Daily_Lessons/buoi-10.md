@@ -24,14 +24,14 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **下りる** | `おりる` | HẠ | xuống, đi; đi xuống |
-| 2 | **部長** | `ぶちょう` | BỘ TRƯỜNG | trưởng phòng (bộ phận) quản lý |
+| 1 | **下りる** | `おりる` | HẠ | xuống, đi, đi xuống |
+| 2 | **部長** | `ぶちょう` | BỘ TRƯỞNG | trưởng phòng (bộ phận) quản lý |
 | 3 | **さっき** | `さっき` | - | cách đây không lâu |
 | 4 | **予定** | `よてい` | DỰ ĐỊNH | kế hoạch, sự sắp xếp, lịch trình |
 | 5 | **テニス** | `テニス` | - | quần vợt |
-| 6 | **校長** | `こうちょう` | CHÒ TRƯỜNG | hiệu trưởng, hiệu trưởng |
+| 6 | **校長** | `こうちょう` | HIỆU TRƯỞNG | hiệu trưởng |
 | 7 | **客** | `きゃく` | KHÁCH | khách, khách hàng |
-| 8 | **生活** | `せいかつする` | SINH HOẠT | sinh hoạt, cuộc sống; sống |
+| 8 | **生活** | `せいかつする` | SINH HOẠT | sinh hoạt, cuộc sống, sống |
 | 9 | **夫** | `おっと` | PHU | chồng |
 | 10 | **向かう** | `むかう` | HƯỚNG | đối mặt, đi về phía |
 | 11 | **先輩** | `せんぱい` | TIÊN BỐI | thành viên cao cấp của một nhóm |
@@ -40,21 +40,21 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **朝** | **TRIỀU** | 12 | `ちょう` | `あさ` | Buổi sáng, Triều đại, Chế độ, Kỷ nguyên |
+| **朝** | **TRIÊU** | 12 | `ちょう` | `あさ` | Buổi sáng, Triều đại, Chế độ, Kỷ nguyên |
 | **犬** | **KHUYỂN** | 4 | `けん` | `いぬ, いぬ-` | Con chó |
-| **兄** | **HUYNH** | 5 | `けい, きょう` | `あに` | Anh Cả, Anh Cả |
+| **兄** | **HUYNH** | 5 | `けい, きょう` | `あに` | Anh Cả |
 | **曜** | **DIỆU** | 18 | `よう` | `-` | Ngày thường |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 7. ～てしまう (Hoàn thành hết / Lỡ làm điều đáng tiếc)
+- **Công thức:** `V-て` + `しまう` (Văn nói rút gọn: `～ちゃう / ～じゃう`)
+- **Chức năng:** (1) Làm xong hoàn toàn việc gì; (2) Lỡ làm việc gì ngoài ý muốn kèm cảm giác tiếc nuối.
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. この小説は面白かったので、一日で全部読んでしまいました。
+     *(Cuốn tiểu thuyết này hay quá nên tôi đã đọc hết sạch trong một ngày.)*
+  2. うっかりして、電車に傘を忘れてしまいました。
+     *(Lơ đãng quá nên tôi lỡ để quên ô trên tàu mất rồi.)*
 
 ---
 
@@ -85,7 +85,7 @@ Cách đọc: **どうぶつえん** · Hán–Việt: **ĐỘNG VẬT VIÊN** �
 4. **Ôn lại:** `用事`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようじ** · Hán–Việt: **DỤNG SỰ** — Nghĩa: **kinh doanh để chăm sóc; nhiệm vụ; việc vặt**
+Cách đọc: **ようじ** · Hán–Việt: **DỤNG SỰ** — Nghĩa: **kinh doanh để chăm sóc, nhiệm vụ, việc vặt**
 </details>
 
 5. **Ôn lại:** `～会`
@@ -97,13 +97,13 @@ Cách đọc: **～かい** · Hán–Việt: **HỘI** — Nghĩa: **~ cuộc h
 6. **Ôn lại:** `機会`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きかい** · Hán–Việt: **CƠ HỘI** — Nghĩa: **cơ hội, cơ hội**
+Cách đọc: **きかい** · Hán–Việt: **CƠ HỘI** — Nghĩa: **cơ hội**
 </details>
 
 7. **Ôn lại:** `時代`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じだい** · Hán–Việt: **THỜI ĐẠI** — Nghĩa: **thời đại, thời kỳ, thời đại, thời đại**
+Cách đọc: **じだい** · Hán–Việt: **THỜI ĐẠI** — Nghĩa: **thời đại, thời kỳ**
 </details>
 
 8. **Ôn lại:** `会議室`
@@ -117,13 +117,13 @@ Cách đọc: **かいぎしつ** · Hán–Việt: **HỘI NGHỊ THẤT** — 
 1. **Nhật → Việt:** `下りる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi; đi xuống**
+Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi, đi xuống**
 </details>
 
 2. **Việt → Nhật:** *trưởng phòng (bộ phận) quản lý*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **部長** (`ぶちょう`) · Hán–Việt: **BỘ TRƯỜNG**
+Tiếng Nhật: **部長** (`ぶちょう`) · Hán–Việt: **BỘ TRƯỞNG**
 </details>
 
 3. **Nhật → Việt:** `さっき`
@@ -144,10 +144,10 @@ Tiếng Nhật: **予定** (`よてい`) · Hán–Việt: **DỰ ĐỊNH**
 Cách đọc: **テニス** — Nghĩa: **quần vợt**
 </details>
 
-6. **Việt → Nhật:** *hiệu trưởng, hiệu trưởng*
+6. **Việt → Nhật:** *hiệu trưởng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **校長** (`こうちょう`) · Hán–Việt: **CHÒ TRƯỜNG**
+Tiếng Nhật: **校長** (`こうちょう`) · Hán–Việt: **HIỆU TRƯỞNG**
 </details>
 
 7. **Nhật → Việt:** `客`
@@ -156,7 +156,7 @@ Tiếng Nhật: **校長** (`こうちょう`) · Hán–Việt: **CHÒ TRƯỜN
 Cách đọc: **きゃく** · Hán–Việt: **KHÁCH** — Nghĩa: **khách, khách hàng**
 </details>
 
-8. **Việt → Nhật:** *sinh hoạt, cuộc sống; sống*
+8. **Việt → Nhật:** *sinh hoạt, cuộc sống, sống*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **生活** (`せいかつする`) · Hán–Việt: **SINH HOẠT**
@@ -179,7 +179,7 @@ Tiếng Nhật: **向かう** (`むかう`) · Hán–Việt: **HƯỚNG**
 1. Chữ **朝** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRIỀU** · On: `ちょう` · Kun: `あさ` · Nghĩa: **Buổi sáng, Triều đại, Chế độ, Kỷ nguyên**
+Hán–Việt: **TRIÊU** · On: `ちょう` · Kun: `あさ` · Nghĩa: **Buổi sáng, Triều đại, Chế độ, Kỷ nguyên**
 </details>
 
 2. Chữ **犬** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
@@ -191,7 +191,7 @@ Hán–Việt: **KHUYỂN** · On: `けん` · Kun: `いぬ, いぬ-` · Nghĩa:
 3. Chữ **兄** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HUYNH** · On: `けい, きょう` · Kun: `あに` · Nghĩa: **Anh Cả, Anh Cả**
+Hán–Việt: **HUYNH** · On: `けい, きょう` · Kun: `あに` · Nghĩa: **Anh Cả**
 </details>
 
 4. Chữ **曜** (18 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

@@ -26,20 +26,20 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **予習** | `よしゅう` | DỰ TẬP | chuẩn bị bài học (cho lớp) |
 | 2 | **台風** | `たいふう` | ĐÀI PHONG | cơn bão |
-| 3 | **始める** | `はじめる` | THUỶ | bắt đầu, bắt đầu |
-| 4 | **～始める** | `～はじめる` | THUỶ | để bắt đầu làm ~ |
+| 3 | **始める** | `はじめる` | THỦY | bắt đầu |
+| 4 | **～始める** | `～はじめる` | THỦY | bắt đầu làm ~ |
 | 5 | **習慣** | `しゅうかん` | TẬP QUEN | phong tục (liên quan đến văn hóa) |
-| 6 | **復習** | `ふくしゅう` | ? TẬP | xem lại (bài học), ôn tập |
-| 7 | **貿易** | `ぼうえき` | ? DỊCH | thương mại |
-| 8 | **済む** | `すむ` | TẾ | kết thúc, kết thúc |
+| 6 | **復習** | `ふくしゅう` | PHỤC TẬP | xem lại (bài học), ôn tập |
+| 7 | **貿易** | `ぼうえき` | MẬU DỊCH | thương mại |
+| 8 | **済む** | `すむ` | TẾ | kết thúc |
 | 9 | **焼ける** | `やける` | THIÊU | đốt, nướng |
 | 10 | **湖** | `みずうみ` | HỒ | hồ |
-| 11 | **打つ** | `うつ` | ĐẢ | đánh, đánh |
+| 11 | **打つ** | `うつ` | ĐẢ | đánh |
 | 12 | **冷房** | `れいぼう` | LẠNH PHÒNG | làm mát, điều hòa không khí |
 | 13 | **工場** | `こうじょう` | CÔNG TRƯỜNG | nhà máy |
 | 14 | **または** | `または` | - | hoặc, nếu không thì |
 | 15 | **寝坊** | `ねぼう` | TẨM PHƯỜNG | ngủ muộn |
-| 16 | **例えば** | `たとえば` | LỀ | chẳng hạn, ví dụ: |
+| 16 | **例えば** | `たとえば` | LỆ | chẳng hạn, ví dụ: |
 | 17 | **～軒** | `～けん` | HIÊN | quầy tính tiền nhà ở |
 | 18 | **指** | `ゆび` | CHỈ | ngón tay |
 
@@ -48,7 +48,7 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **習** | **TẬP** | 11 | `しゅう, じゅ` | `なら.う, なら.い` | Tìm hiểu |
-| **始** | **THUỶ** | 8 | `し` | `はじ.める, -はじ.める, はじ.まる` | Bắt đầu, bắt đầu |
+| **始** | **THỦY** | 8 | `し` | `はじ.める, -はじ.める, はじ.まる` | Bắt đầu |
 | **作** | **TÁC** | 7 | `さく, さ` | `つく.る, つく.り, -づく.り` | Chế tạo, Sản xuất, Chuẩn bị, Xây dựng |
 | **風** | **PHONG** | 9 | `ふう, ふ` | `かぜ, かざ-, -かぜ` | Gió, Khí, Phong, Cách |
 
@@ -74,7 +74,7 @@
 1. **Ôn lại:** `足りる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たりる** · Hán–Việt: **TÚC** — Nghĩa: **là đủ; là đủ**
+Cách đọc: **たりる** · Hán–Việt: **TÚC** — Nghĩa: **là đủ**
 </details>
 
 2. **Ôn lại:** `～員`
@@ -92,7 +92,7 @@ Cách đọc: **こうむいん** · Hán–Việt: **CÔNG VỤ VIÊN** — Ngh
 4. **Ôn lại:** `店員`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てんいん** · Hán–Việt: **ĐIẾM VIÊN** — Nghĩa: **thư ký; nhân viên cửa hàng**
+Cách đọc: **てんいん** · Hán–Việt: **ĐIẾM VIÊN** — Nghĩa: **thư ký, nhân viên cửa hàng**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -112,13 +112,13 @@ Tiếng Nhật: **台風** (`たいふう`) · Hán–Việt: **ĐÀI PHONG**
 3. **Nhật → Việt:** `始める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はじめる** · Hán–Việt: **THUỶ** — Nghĩa: **bắt đầu, bắt đầu**
+Cách đọc: **はじめる** · Hán–Việt: **THỦY** — Nghĩa: **bắt đầu**
 </details>
 
-4. **Việt → Nhật:** *để bắt đầu làm ~*
+4. **Việt → Nhật:** *bắt đầu làm ~*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～始める** (`～はじめる`) · Hán–Việt: **THUỶ**
+Tiếng Nhật: **～始める** (`～はじめる`) · Hán–Việt: **THỦY**
 </details>
 
 5. **Nhật → Việt:** `習慣`
@@ -130,16 +130,16 @@ Cách đọc: **しゅうかん** · Hán–Việt: **TẬP QUEN** — Nghĩa: *
 6. **Việt → Nhật:** *xem lại (bài học), ôn tập*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **復習** (`ふくしゅう`) · Hán–Việt: **? TẬP**
+Tiếng Nhật: **復習** (`ふくしゅう`) · Hán–Việt: **PHỤC TẬP**
 </details>
 
 7. **Nhật → Việt:** `貿易`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぼうえき** · Hán–Việt: **? DỊCH** — Nghĩa: **thương mại**
+Cách đọc: **ぼうえき** · Hán–Việt: **MẬU DỊCH** — Nghĩa: **thương mại**
 </details>
 
-8. **Việt → Nhật:** *kết thúc, kết thúc*
+8. **Việt → Nhật:** *kết thúc*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **済む** (`すむ`) · Hán–Việt: **TẾ**
@@ -168,7 +168,7 @@ Hán–Việt: **TẬP** · On: `しゅう, じゅ` · Kun: `なら.う, なら.
 2. Chữ **始** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THUỶ** · On: `し` · Kun: `はじ.める, -はじ.める, はじ.まる` · Nghĩa: **Bắt đầu, bắt đầu**
+Hán–Việt: **THỦY** · On: `し` · Kun: `はじ.める, -はじ.める, はじ.まる` · Nghĩa: **Bắt đầu**
 </details>
 
 3. Chữ **作** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

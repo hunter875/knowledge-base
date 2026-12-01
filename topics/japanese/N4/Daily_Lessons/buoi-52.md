@@ -25,21 +25,21 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **柔道** | `じゅうどう` | NHU ĐẠO | judo |
-| 2 | **水道** | `すいどう` | THUỶ ĐẠO | dịch vụ cấp nước, đường nước |
-| 3 | **気持ち** | `きもち` | KHÍ TRÌ | cảm giác, cảm giác, tâm trạng |
+| 2 | **水道** | `すいどう` | THỦY ĐẠO | dịch vụ cấp nước, đường nước |
+| 3 | **気持ち** | `きもち` | KHÍ TRÌ | cảm giác, tâm trạng |
 | 4 | **お金持ち** | `かねもち; おかねもち` | KIM TRÌ | người giàu |
 | 5 | **道具** | `どうぐ` | ĐẠO CỤ | công cụ |
 | 6 | **すると** | `すると` | - | và sau đó |
-| 7 | **日記** | `にっき` | NHẬT KÍ | nhật ký, tạp chí |
-| 8 | **もうすぐ** | `もうすぐ` | - | rất sớm; trong chốc lát; ngày |
+| 7 | **日記** | `にっき` | NHẬT KÝ | nhật ký, tạp chí |
+| 8 | **もうすぐ** | `もうすぐ` | - | rất sớm, trong chốc lát, ngày |
 | 9 | **増える** | `ふえる` | TĂNG | tăng lên, nhân lên |
-| 10 | **乗り換える** | `のりかえる` | THỪA ? | chuyển (xe lửa), đổi (xe buýt, xe lửa, v.v.) |
+| 10 | **乗り換える** | `のりかえる` | THỪA HOÁN | chuyển (xe lửa), đổi (xe buýt, xe lửa, v.v.) |
 | 11 | **差し上げる** | `さしあげる` | SAI THƯỢNG | -- cách diễn đạt khiêm tốn của あげる -- |
 | 12 | **形** | `かたち` | HÌNH | hình dạng |
 | 13 | **ファックス** | `ファックス` | - | fax |
 | 14 | **～学部** | `～がくぶ` | HỌC BỘ | khoa của một trường đại học |
 | 15 | **遅れる** | `おくれる` | TRÌ | trở nên muộn màng |
-| 16 | **返事** | `へんじ` | PHẢN SỰ | trả lời, trả lời |
+| 16 | **返事** | `へんじ` | PHẢN SỰ | trả lời |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -47,18 +47,20 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **持** | **TRÌ** | 9 | `じ` | `も.つ, -も.ち, も.てる` | Giữ, Có |
 | **道** | **ĐẠO** | 12 | `どう, とう` | `みち, いう` | Đường bộ, đường phố, quận, hành trình |
-| **計** | **KỂ** | 9 | `けい` | `はか.る, はか.らう` | Âm mưu, kế hoạch, sơ đồ, biện pháp |
+| **計** | **KẾ** | 9 | `けい` | `はか.る, はか.らう` | Âm mưu, kế hoạch, sơ đồ, biện pháp |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 27. ～ところだ / ～ばかりだ (Sắp, đang, vừa mới)
-- **Công thức:** `V-る` + `ところだ` (sắp) | `V-ている` + `ところだ` (đang đúng lúc) | `V-た` + `ところだ` (vừa mới xong tức thì) | `V-た` + `ばかりだ` (vừa mới theo cảm nhận)
-- **Chức năng:** Nhấn mạnh chính xác thời điểm của hành động (`たところ` là vừa mới tính bằng giây/phút; `たばかり` có thể lâu hơn như vài ngày/tuần theo cảm giác người nói).
+### 28. Kính ngữ nhập môn (Tôn kính ngữ & Khiêm nhường ngữ)
+- **Công thức:**
+  - **Tôn kính ngữ (nâng hành động người trên):** `お + V-ます + になる` / Dạng đặc biệt: `行く・来る・いる` → `いらっしゃる`, `言う` → `おっしゃる`, `見る` → `ご覧になる`
+  - **Khiêm nhường ngữ (hạ hành động bản thân):** `お + V-ます + する` (`ご + Danh động từ + する`) / Dạng đặc biệt: `行く・来る` → `参る`, `いる` → `おる`, `言う` → `申す`
+- **Chức năng:** Thể hiện sự tôn trọng với cấp trên, khách hàng, thầy cô trong môi trường công sở và xã giao lịch sự.
 - **Ví dụ:**
-  1. 今ちょうどレポートを書き終わったところです。
-     *(Ngay lúc này tôi vừa mới viết xong báo cáo.)*
-  2. 先月日本に来たばかりなので、まだ道がよく分かりません。
-     *(Vì tôi vừa mới sang Nhật tháng trước nên vẫn chưa rành đường sá lắm.)*
+  1. 社長はもうお帰りになりましたか。(Tôn kính ngữ)
+     *(Giám đốc đã về rồi phải không ạ?)*
+  2. 重そうですね。私がお持ちしましょうか。(Khiêm nhường ngữ)
+     *(Trông nặng quá ạ. Để tôi xách giúp ngài nhé?)*
 
 ---
 
@@ -83,7 +85,7 @@ Cách đọc: **せいよう** · Hán–Việt: **TÂY DƯƠNG** — Nghĩa: **
 3. **Ôn lại:** `通う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かよう** · Hán–Việt: **THÔNG** — Nghĩa: **đi tới đi lui; đi lại**
+Cách đọc: **かよう** · Hán–Việt: **THÔNG** — Nghĩa: **đi tới đi lui, đi lại**
 </details>
 
 4. **Ôn lại:** `交通`
@@ -95,19 +97,19 @@ Cách đọc: **こうつう** · Hán–Việt: **GIAO THÔNG** — Nghĩa: **g
 5. **Ôn lại:** `地震`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じしん** · Hán–Việt: **ĐỊA ?** — Nghĩa: **trận động đất**
+Cách đọc: **じしん** · Hán–Việt: **ĐỊA CHẤN** — Nghĩa: **trận động đất**
 </details>
 
 6. **Ôn lại:** `点`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てん** · Hán–Việt: **ĐIỂM** — Nghĩa: **điểm, điểm, thứ hạng; điểm, dấu chấm**
+Cách đọc: **てん** · Hán–Việt: **ĐIỂM** — Nghĩa: **điểm, thứ hạng, dấu chấm**
 </details>
 
 7. **Ôn lại:** `痩せる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やせる** — Nghĩa: **để giảm cân**
+Cách đọc: **やせる** · Hán–Việt: **SẤU** — Nghĩa: **giảm cân**
 </details>
 
 8. **Ôn lại:** `～(に) よると`
@@ -127,13 +129,13 @@ Cách đọc: **じゅうどう** · Hán–Việt: **NHU ĐẠO** — Nghĩa: *
 2. **Việt → Nhật:** *dịch vụ cấp nước, đường nước*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **水道** (`すいどう`) · Hán–Việt: **THUỶ ĐẠO**
+Tiếng Nhật: **水道** (`すいどう`) · Hán–Việt: **THỦY ĐẠO**
 </details>
 
 3. **Nhật → Việt:** `気持ち`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, cảm giác, tâm trạng**
+Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, tâm trạng**
 </details>
 
 4. **Việt → Nhật:** *người giàu*
@@ -157,10 +159,10 @@ Tiếng Nhật: **すると** (`すると`)
 7. **Nhật → Việt:** `日記`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にっき** · Hán–Việt: **NHẬT KÍ** — Nghĩa: **nhật ký, tạp chí**
+Cách đọc: **にっき** · Hán–Việt: **NHẬT KÝ** — Nghĩa: **nhật ký, tạp chí**
 </details>
 
-8. **Việt → Nhật:** *rất sớm; trong chốc lát; ngày*
+8. **Việt → Nhật:** *rất sớm, trong chốc lát, ngày*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **もうすぐ** (`もうすぐ`)
@@ -175,7 +177,7 @@ Cách đọc: **ふえる** · Hán–Việt: **TĂNG** — Nghĩa: **tăng lên
 10. **Việt → Nhật:** *chuyển (xe lửa), đổi (xe buýt, xe lửa, v.v.)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **乗り換える** (`のりかえる`) · Hán–Việt: **THỪA ?**
+Tiếng Nhật: **乗り換える** (`のりかえる`) · Hán–Việt: **THỪA HOÁN**
 </details>
 
 ### Flashcard Kanji buổi này
@@ -195,7 +197,7 @@ Hán–Việt: **ĐẠO** · On: `どう, とう` · Kun: `みち, いう` · Ng
 3. Chữ **計** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KỂ** · On: `けい` · Kun: `はか.る, はか.らう` · Nghĩa: **Âm mưu, kế hoạch, sơ đồ, biện pháp**
+Hán–Việt: **KẾ** · On: `けい` · Kun: `はか.る, はか.らう` · Nghĩa: **Âm mưu, kế hoạch, sơ đồ, biện pháp**
 </details>
 
 ---

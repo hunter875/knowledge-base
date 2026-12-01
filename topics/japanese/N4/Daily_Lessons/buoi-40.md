@@ -27,14 +27,14 @@
 | 1 | **試合** | `しあい` | THÍ HỢP | trận đấu, trò chơi, cuộc thi |
 | 2 | **小鳥** | `ことり` | TIỂU ĐIỂU | con chim nhỏ |
 | 3 | **腕** | `うで` | OẢN | cánh tay (liên quan đến cơ thể) |
-| 4 | **あげる** | `あげる` | - | để cho |
+| 4 | **あげる** | `あげる` | - | cho |
 | 5 | **アフリカ** | `アフリカ` | - | Châu Phi |
 | 6 | **ハンバーグ** | `ハンバーグ` | - | bít tết hamburger |
 | 7 | **アルバイト** | `アルバイト` | - | công việc bán thời gian |
 | 8 | **アナウンサー** | `アナウンサー` | - | phát thanh viên |
 | 9 | **そんな** | `そんな` | - | như vậy, như thế, như thế đó |
-| 10 | **投げる** | `なげる` | ĐẦU | ném đi, ném đi |
-| 11 | **具合** | `ぐあい` | CỤ HỢP | tình trạng, tình trạng, sức khỏe |
+| 10 | **投げる** | `なげる` | ĐẦU | ném đi |
+| 11 | **具合** | `ぐあい` | CỤ HỢP | tình trạng, sức khỏe |
 | 12 | **ぶどう** | `ぶどう` | - | nho |
 | 13 | **こう** | `こう` | - | như thế này, thế này |
 
@@ -42,20 +42,20 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **試** | **THÍ** | 13 | `し` | `こころ.みる, ため.す` | Thử nghiệm, thử, thử, thử nghiệm |
+| **試** | **THÍ** | 13 | `し` | `こころ.みる, ため.す` | Thử nghiệm, thử |
 | **鳥** | **ĐIỂU** | 11 | `ちょう` | `とり` | Chim, Gà |
 | **牛** | **NGƯU** | 4 | `ぎゅう` | `うし` | Bò |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 21. Thể sai khiến: V-させる (Bắt / Cho phép ai làm gì)
-- **Công thức:** Nhóm I: `う`→`あ+せる` (`う`→`わせる`) | Nhóm II: `る`→`させる` | `する`→`させる`, `来る`→`こさせる`
-- **Chức năng:** Cấp trên/cha mẹ bắt buộc hoặc cho phép cấp dưới/con cái làm việc gì.
+### 17. ～ように (Để đạt trạng thái / khả năng)
+- **Công thức:** `V-khả năng / V-ない / Tự động từ` + `ように`
+- **Chức năng:** Diễn tả mục đích là một trạng thái hoặc năng lực không thể dùng ý chí thực hiện ngay lập tức (thường đi với động từ khả năng, phủ định).
 - **Ví dụ:**
-  1. 部長は新入社員に会議の資料を作らせました。
-     *(Trưởng phòng bảo nhân viên mới làm tài liệu cuộc họp.)*
-  2. 気分が悪いので、今日は早めに帰らせていただけませんか。
-     *(Vì thấy trong người không khỏe, xin cho phép tôi về sớm hôm nay được không ạ?)*
+  1. 後ろの席の人にも聞こえるように、大きい声で話しました。
+     *(Tôi đã nói giọng to để người ngồi hàng ghế sau cũng có thể nghe thấy.)*
+  2. 忘れないように、スマホにメモしておきます。
+     *(Tôi sẽ ghi chú vào điện thoại để không bị quên.)*
 
 ---
 
@@ -98,7 +98,7 @@ Cách đọc: **うんてんする** · Hán–Việt: **VẬN CHUYỂN** — Ng
 6. **Ôn lại:** `運ぶ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はこぶ** · Hán–Việt: **VẬN** — Nghĩa: **vận chuyển, vận chuyển**
+Cách đọc: **はこぶ** · Hán–Việt: **VẬN** — Nghĩa: **vận chuyển**
 </details>
 
 7. **Ôn lại:** `集める`
@@ -133,7 +133,7 @@ Tiếng Nhật: **小鳥** (`ことり`) · Hán–Việt: **TIỂU ĐIỂU**
 Cách đọc: **うで** · Hán–Việt: **OẢN** — Nghĩa: **cánh tay (liên quan đến cơ thể)**
 </details>
 
-4. **Việt → Nhật:** *để cho*
+4. **Việt → Nhật:** *cho*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **あげる** (`あげる`)
@@ -169,7 +169,7 @@ Tiếng Nhật: **アナウンサー** (`アナウンサー`)
 Cách đọc: **そんな** — Nghĩa: **như vậy, như thế, như thế đó**
 </details>
 
-10. **Việt → Nhật:** *ném đi, ném đi*
+10. **Việt → Nhật:** *ném đi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **投げる** (`なげる`) · Hán–Việt: **ĐẦU**
@@ -180,7 +180,7 @@ Tiếng Nhật: **投げる** (`なげる`) · Hán–Việt: **ĐẦU**
 1. Chữ **試** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THÍ** · On: `し` · Kun: `こころ.みる, ため.す` · Nghĩa: **Thử nghiệm, thử, thử, thử nghiệm**
+Hán–Việt: **THÍ** · On: `し` · Kun: `こころ.みる, ため.す` · Nghĩa: **Thử nghiệm, thử**
 </details>
 
 2. Chữ **鳥** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

@@ -24,22 +24,22 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **大きい** | `おおきい` | ĐẠI | lớn, lớn |
+| 1 | **大きい** | `おおきい` | ĐẠI | lớn |
 | 2 | **大きな** | `おおきな` | ĐẠI | lớn |
 | 3 | **大勢** | `おおぜい` | ĐẠI THẾ | số lượng lớn người |
-| 4 | **大学** | `だいがく` | ĐẠI HỌC | đại học; trường đại học |
-| 5 | **大使館** | `たいしかん` | ĐẠI SỨ QUÁN | đại sứ quán |
-| 6 | **大丈夫** | `だいじょうぶ` | ĐẠI TRƯỢNG PHU | Không sao đâu (được rồi); Không cần phải lo lắng; Mọi thứ đều trong tầm kiểm soát |
-| 7 | **大好き** | `だいすき` | ĐẠI HÁO | rất thích-có thể, thích rất nhiều |
+| 4 | **大学** | `だいがく` | ĐẠI HỌC | đại học, trường đại học |
+| 5 | **大使館** | `たいしかん` | ĐẠI SỬ QUÁN | đại sứ quán |
+| 6 | **大丈夫** | `だいじょうぶ` | ĐẠI TRƯỢNG PHU | Không sao đâu (được rồi), Không cần phải lo lắng, Mọi thứ đều trong tầm kiểm soát |
+| 7 | **大好き** | `だいすき` | ĐẠI HẢO | rất thích-có thể, thích rất nhiều |
 | 8 | **ペン** | `ペン` | - | bút |
 | 9 | **ラジオカセ** | `ラジオカセ` | - | máy nghe băng radio |
-| 10 | **ない** | `ない` | - | không có, không có |
-| 11 | **野菜** | `やさい` | DÃ ? | rau |
+| 10 | **ない** | `ない` | - | không có |
+| 11 | **野菜** | `やさい` | DÃ THÁI | rau |
 | 12 | **はい** | `はい` | - | vâng |
 | 13 | **どうぞ** | `どうぞ` | - | làm ơn, vui lòng, bằng mọi cách |
 | 14 | **甘い** | `あまい` | CAM | hào phóng, ngọt ngào |
 | 15 | **差す** | `さす` | SAI | giơ (duỗi) tay, giơ (ví dụ: ô) |
-| 16 | **薄い** | `うすい` | - | gầy, yếu |
+| 16 | **薄い** | `うすい` | BẠC | gầy, yếu |
 | 17 | **エレベーター** | `エレベーター` | - | thang máy |
 | 18 | **パン** | `パン` | - | bánh mì |
 
@@ -47,8 +47,8 @@
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **大** | **ĐẠI** | 3 | `だい, たい` | `おお-, おお.きい, -おお.いに` | Lớn, lớn |
-| **小** | **TIỂU** | 3 | `しょう` | `ちい.さい, こ-, お-, さ-` | Nhỏ, Nhỏ |
+| **大** | **ĐẠI** | 3 | `だい, たい` | `おお-, おお.きい, -おお.いに` | Lớn |
+| **小** | **TIỂU** | 3 | `しょう` | `ちい.さい, こ-, お-, さ-` | Nhỏ |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -84,13 +84,13 @@ Cách đọc: **やおや** · Hán–Việt: **BÁT BÁ ỐC** — Nghĩa: **ng
 3. **Ôn lại:** `しかし`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しかし** — Nghĩa: **tuy nhiên; nhưng**
+Cách đọc: **しかし** — Nghĩa: **tuy nhiên, nhưng**
 </details>
 
 4. **Ôn lại:** `全部`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất cả, toàn bộ, toàn bộ**
+Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất cả, toàn bộ**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -98,7 +98,7 @@ Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất
 1. **Nhật → Việt:** `大きい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おおきい** · Hán–Việt: **ĐẠI** — Nghĩa: **lớn, lớn**
+Cách đọc: **おおきい** · Hán–Việt: **ĐẠI** — Nghĩa: **lớn**
 </details>
 
 2. **Việt → Nhật:** *lớn*
@@ -113,7 +113,7 @@ Tiếng Nhật: **大きな** (`おおきな`) · Hán–Việt: **ĐẠI**
 Cách đọc: **おおぜい** · Hán–Việt: **ĐẠI THẾ** — Nghĩa: **số lượng lớn người**
 </details>
 
-4. **Việt → Nhật:** *đại học; trường đại học*
+4. **Việt → Nhật:** *đại học, trường đại học*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **大学** (`だいがく`) · Hán–Việt: **ĐẠI HỌC**
@@ -122,10 +122,10 @@ Tiếng Nhật: **大学** (`だいがく`) · Hán–Việt: **ĐẠI HỌC**
 5. **Nhật → Việt:** `大使館`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たいしかん** · Hán–Việt: **ĐẠI SỨ QUÁN** — Nghĩa: **đại sứ quán**
+Cách đọc: **たいしかん** · Hán–Việt: **ĐẠI SỬ QUÁN** — Nghĩa: **đại sứ quán**
 </details>
 
-6. **Việt → Nhật:** *Không sao đâu (được rồi); Không cần phải lo lắng; Mọi thứ đều trong tầm kiểm soát*
+6. **Việt → Nhật:** *Không sao đâu (được rồi), Không cần phải lo lắng, Mọi thứ đều trong tầm kiểm soát*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **大丈夫** (`だいじょうぶ`) · Hán–Việt: **ĐẠI TRƯỢNG PHU**
@@ -134,7 +134,7 @@ Tiếng Nhật: **大丈夫** (`だいじょうぶ`) · Hán–Việt: **ĐẠI 
 7. **Nhật → Việt:** `大好き`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいすき** · Hán–Việt: **ĐẠI HÁO** — Nghĩa: **rất thích-có thể, thích rất nhiều**
+Cách đọc: **だいすき** · Hán–Việt: **ĐẠI HẢO** — Nghĩa: **rất thích-có thể, thích rất nhiều**
 </details>
 
 8. **Việt → Nhật:** *bút*
@@ -149,7 +149,7 @@ Tiếng Nhật: **ペン** (`ペン`)
 Cách đọc: **ラジオカセ** — Nghĩa: **máy nghe băng radio**
 </details>
 
-10. **Việt → Nhật:** *không có, không có*
+10. **Việt → Nhật:** *không có*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **ない** (`ない`)
@@ -160,13 +160,13 @@ Tiếng Nhật: **ない** (`ない`)
 1. Chữ **大** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐẠI** · On: `だい, たい` · Kun: `おお-, おお.きい, -おお.いに` · Nghĩa: **Lớn, lớn**
+Hán–Việt: **ĐẠI** · On: `だい, たい` · Kun: `おお-, おお.きい, -おお.いに` · Nghĩa: **Lớn**
 </details>
 
 2. Chữ **小** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TIỂU** · On: `しょう` · Kun: `ちい.さい, こ-, お-, さ-` · Nghĩa: **Nhỏ, Nhỏ**
+Hán–Việt: **TIỂU** · On: `しょう` · Kun: `ちい.さい, こ-, お-, さ-` · Nghĩa: **Nhỏ**
 </details>
 
 ---

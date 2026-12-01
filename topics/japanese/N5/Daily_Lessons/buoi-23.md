@@ -24,21 +24,21 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **上げる** | `あげる` | THƯỢNG | nâng lên, nâng lên |
+| 1 | **上げる** | `あげる` | THƯỢNG | nâng lên |
 | 2 | **上** | `うえ` | THƯỢNG | ở trên (lên, trên cùng, v.v.), trên, trên đỉnh |
-| 3 | **上着** | `うわぎ` | THƯỢNG TRỨ | áo khoác, áo khoác |
+| 3 | **上着** | `うわぎ` | THƯỢNG TRƯỚC | áo khoác |
 | 4 | **上手** | `じょうず` | THƯỢNG THỦ | giỏi, khéo léo |
-| 5 | **高い** | `たかい` | CAO | cao, cao; đắt tiền |
-| 6 | **よく** | `よく` | - | thường xuyên, thường xuyên (nhiều); ừ thì khéo léo |
+| 5 | **高い** | `たかい` | CAO | cao, đắt tiền |
+| 6 | **よく** | `よく` | - | thường xuyên, thường xuyên (nhiều), ừ thì khéo léo |
 | 7 | **魚** | `さかな` | NGƯ | cá |
 | 8 | **楽しい** | `たのしい` | LẠC | thú vị, vui vẻ |
-| 9 | **鍵** | `かぎ` | - | một ổ khóa; một chiếc chìa khóa |
+| 9 | **鍵** | `かぎ` | KIỆN | một ổ khóa, một chiếc chìa khóa |
 | 10 | **忙しい** | `いそがしい` | MANG | bận rộn (người, ngày) |
 | 11 | **それでは** | `それでは` | - | Trong tình huống đó thì... |
-| 12 | **お手洗い** | `おてあらい` | THỦ TẨY | nhà vệ sinh, nhà vệ sinh, phòng tắm (đèn sáng, nơi rửa tay) |
+| 12 | **お手洗い** | `おてあらい` | THỦ TẨY | nhà vệ sinh, phòng tắm (đèn sáng, nơi rửa tay) |
 | 13 | **夏** | `なつ` | HẠ | mùa hè |
-| 14 | **帰る** | `かえる` | QUY | trở về, về nhà, trở về |
-| 15 | **起きる** | `おきる` | KHỞI | thức dậy (ví dụ: sau khi ngủ); xảy ra |
+| 14 | **帰る** | `かえる` | QUY | trở về, về nhà |
+| 15 | **起きる** | `おきる` | KHỞI | thức dậy (ví dụ: sau khi ngủ), xảy ra |
 | 16 | **窓** | `まど` | SONG | cửa sổ |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -46,7 +46,7 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **上** | **THƯỢNG** | 3 | `じょう, しょう, しゃん` | `うえ, -うえ, うわ-, かみ, あ.げる, -あ.げる, あ.がる, -あ.がる, あ.がり, -あ.がり, のぼ.る, のぼ.り, のぼ.せる, のぼ.す, たてまつ.る` | Trên, Lên |
-| **高** | **CAO** | 10 | `こう` | `たか.い, たか, -だか, たか.まる, たか.める` | Cao, Cao, Đắt |
+| **高** | **CAO** | 10 | `こう` | `たか.い, たか, -だか, たか.まる, たか.める` | Cao, Đắt |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -111,13 +111,13 @@ Cách đọc: **やおや** · Hán–Việt: **BÁT BÁ ỐC** — Nghĩa: **ng
 7. **Ôn lại:** `しかし`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しかし** — Nghĩa: **tuy nhiên; nhưng**
+Cách đọc: **しかし** — Nghĩa: **tuy nhiên, nhưng**
 </details>
 
 8. **Ôn lại:** `全部`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất cả, toàn bộ, toàn bộ**
+Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất cả, toàn bộ**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -125,7 +125,7 @@ Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất
 1. **Nhật → Việt:** `上げる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên, nâng lên**
+Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên**
 </details>
 
 2. **Việt → Nhật:** *ở trên (lên, trên cùng, v.v.), trên, trên đỉnh*
@@ -137,7 +137,7 @@ Tiếng Nhật: **上** (`うえ`) · Hán–Việt: **THƯỢNG**
 3. **Nhật → Việt:** `上着`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRỨ** — Nghĩa: **áo khoác, áo khoác**
+Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRƯỚC** — Nghĩa: **áo khoác**
 </details>
 
 4. **Việt → Nhật:** *giỏi, khéo léo*
@@ -149,10 +149,10 @@ Tiếng Nhật: **上手** (`じょうず`) · Hán–Việt: **THƯỢNG THỦ*
 5. **Nhật → Việt:** `高い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たかい** · Hán–Việt: **CAO** — Nghĩa: **cao, cao; đắt tiền**
+Cách đọc: **たかい** · Hán–Việt: **CAO** — Nghĩa: **cao, đắt tiền**
 </details>
 
-6. **Việt → Nhật:** *thường xuyên, thường xuyên (nhiều); ừ thì khéo léo*
+6. **Việt → Nhật:** *thường xuyên, thường xuyên (nhiều), ừ thì khéo léo*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **よく** (`よく`)
@@ -173,7 +173,7 @@ Tiếng Nhật: **楽しい** (`たのしい`) · Hán–Việt: **LẠC**
 9. **Nhật → Việt:** `鍵`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かぎ** — Nghĩa: **một ổ khóa; một chiếc chìa khóa**
+Cách đọc: **かぎ** · Hán–Việt: **KIỆN** — Nghĩa: **một ổ khóa, một chiếc chìa khóa**
 </details>
 
 10. **Việt → Nhật:** *bận rộn (người, ngày)*
@@ -193,7 +193,7 @@ Hán–Việt: **THƯỢNG** · On: `じょう, しょう, しゃん` · Kun: `�
 2. Chữ **高** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CAO** · On: `こう` · Kun: `たか.い, たか, -だか, たか.まる, たか.める` · Nghĩa: **Cao, Cao, Đắt**
+Hán–Việt: **CAO** · On: `こう` · Kun: `たか.い, たか, -だか, たか.まる, たか.める` · Nghĩa: **Cao, Đắt**
 </details>
 
 ---

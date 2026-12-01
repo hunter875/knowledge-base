@@ -24,13 +24,13 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **書く** | `かく` | THƯ | để viết |
+| 1 | **書く** | `かく` | THƯ | viết |
 | 2 | **辞書** | `じしょ` | TỪ THƯ | từ điển |
 | 3 | **図書館** | `としょかん` | ĐỒ THƯ QUÁN | thư viện |
 | 4 | **葉書** | `はがき` | DIỆP THƯ | bưu thiếp |
 | 5 | **半** | `はん` | BÁN | một nửa (ví dụ, にじはん \| hai giờ rưỡi) |
 | 6 | **半分** | `はんぶん` | BÁN PHÂN | một nửa |
-| 7 | **勉強** | `べんきょう (する)` | MIỄN CÀNG | nghiên cứu |
+| 7 | **勉強** | `べんきょう (する)` | MIỄN CƯỜNG | nghiên cứu |
 | 8 | **鶏肉** | `とりにく` | KÊ NHỤC | thịt gà |
 | 9 | **ホテル** | `ホテル` | - | khách sạn |
 | 10 | **吸う** | `すう` | CỘP | hít vào, hút |
@@ -38,9 +38,9 @@
 | 12 | **鉛筆** | `えんぴつ` | DUYÊN BÚT | bút chì |
 | 13 | **夕方** | `ゆうがた` | TỊCH PHƯƠNG | chiều muộn (thường ngay trước giờ ăn tối), buổi tối |
 | 14 | **グラム** | `グラム` | - | gam |
-| 15 | **醤油** | `しょうゆ` | ? DẦU | nước tương |
-| 16 | **着く** | `つく` | TRỨ | đến nơi, tới được |
-| 17 | **作文** | `さくぶん` | TÁC VĂN | tiểu luận; thành phần |
+| 15 | **醤油** | `しょうゆ` | TƯƠNG DẦU | nước tương |
+| 16 | **着く** | `つく` | TRƯỚC | đến nơi, tới được |
+| 17 | **作文** | `さくぶん` | TÁC VĂN | tiểu luận, thành phần |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -69,7 +69,7 @@
 1. **Ôn lại:** `つける`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つける** — Nghĩa: **để bật (ví dụ: đèn); lấy**
+Cách đọc: **つける** — Nghĩa: **bật (ví dụ: đèn), lấy**
 </details>
 
 2. **Ôn lại:** `カップ`
@@ -81,19 +81,19 @@ Cách đọc: **カップ** — Nghĩa: **cốc**
 3. **Ôn lại:** `置く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おく** · Hán–Việt: **TRÍ** — Nghĩa: **để đặt; nằm; đặt**
+Cách đọc: **おく** · Hán–Việt: **TRÍ** — Nghĩa: **đặt, nằm**
 </details>
 
 4. **Ôn lại:** `速い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はやい** · Hán–Việt: **TỐC** — Nghĩa: **nhanh, nhanh**
+Cách đọc: **はやい** · Hán–Việt: **TỐC** — Nghĩa: **nhanh**
 </details>
 
 5. **Ôn lại:** `国`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước; nơi xuất xứ**
+Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước, nơi xuất xứ**
 </details>
 
 6. **Ôn lại:** `パーティー`
@@ -119,7 +119,7 @@ Cách đọc: **あに** · Hán–Việt: **HUYNH** — Nghĩa: **(của tôi) 
 1. **Nhật → Việt:** `書く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **để viết**
+Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **viết**
 </details>
 
 2. **Việt → Nhật:** *từ điển*
@@ -155,7 +155,7 @@ Tiếng Nhật: **半分** (`はんぶん`) · Hán–Việt: **BÁN PHÂN**
 7. **Nhật → Việt:** `勉強`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **べんきょう (する)** · Hán–Việt: **MIỄN CÀNG** — Nghĩa: **nghiên cứu**
+Cách đọc: **べんきょう (する)** · Hán–Việt: **MIỄN CƯỜNG** — Nghĩa: **nghiên cứu**
 </details>
 
 8. **Việt → Nhật:** *thịt gà*

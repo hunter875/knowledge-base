@@ -27,15 +27,15 @@
 | 1 | **雨** | `あめ` | VŨ | mưa |
 | 2 | **冬** | `ふゆ` | ĐÔNG | mùa đông |
 | 3 | **教室** | `きょうしつ` | GIÁO THẤT | lớp học |
-| 4 | **どうも** | `どうも` | - | Cảm ơn bạn; bằng cách nào đó; cho dù người ta có thể cố gắng thế nào |
+| 4 | **どうも** | `どうも` | - | Cảm ơn bạn, bằng cách nào đó, cho dù người ta có thể cố gắng thế nào |
 | 5 | **～くらい; ぐらい** | `～くらい; ぐらい` | - | xấp xỉ (số lượng) |
 | 6 | **あっち** | `あっち` | - | đằng kia |
 | 7 | **初めて** | `はじめて` | SƠ | lần đầu tiên |
 | 8 | **まだ** | `まだ` | - | tuy nhiên, vẫn còn, bên cạnh đó |
-| 9 | **同じ** | `おなじ` | ĐỒNG | giống nhau, giống nhau |
-| 10 | **洗う** | `あらう` | TẨY | để rửa |
+| 9 | **同じ** | `おなじ` | ĐỒNG | giống nhau |
+| 10 | **洗う** | `あらう` | TẨY | rửa |
 | 11 | **部屋** | `へや` | BỘ ỐC | một căn phòng |
-| 12 | **登る** | `のぼる` | ĐĂNG | để leo lên |
+| 12 | **登る** | `のぼる` | ĐĂNG | leo lên |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -75,7 +75,7 @@ Cách đọc: **おくさん** · Hán–Việt: **ÁO** — Nghĩa: **vợ (c�
 3. **Ôn lại:** `八日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようか** · Hán–Việt: **BÁT NHẬT** — Nghĩa: **tám ngày; ngày thứ tám của tháng**
+Cách đọc: **ようか** · Hán–Việt: **BÁT NHẬT** — Nghĩa: **tám ngày, ngày thứ tám của tháng**
 </details>
 
 4. **Ôn lại:** `傘`
@@ -104,7 +104,7 @@ Tiếng Nhật: **冬** (`ふゆ`) · Hán–Việt: **ĐÔNG**
 Cách đọc: **きょうしつ** · Hán–Việt: **GIÁO THẤT** — Nghĩa: **lớp học**
 </details>
 
-4. **Việt → Nhật:** *Cảm ơn bạn; bằng cách nào đó; cho dù người ta có thể cố gắng thế nào*
+4. **Việt → Nhật:** *Cảm ơn bạn, bằng cách nào đó, cho dù người ta có thể cố gắng thế nào*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **どうも** (`どうも`)
@@ -137,10 +137,10 @@ Tiếng Nhật: **まだ** (`まだ`)
 9. **Nhật → Việt:** `同じ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おなじ** · Hán–Việt: **ĐỒNG** — Nghĩa: **giống nhau, giống nhau**
+Cách đọc: **おなじ** · Hán–Việt: **ĐỒNG** — Nghĩa: **giống nhau**
 </details>
 
-10. **Việt → Nhật:** *để rửa*
+10. **Việt → Nhật:** *rửa*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **洗う** (`あらう`) · Hán–Việt: **TẨY**

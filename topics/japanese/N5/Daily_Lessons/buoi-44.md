@@ -70,13 +70,13 @@
 1. **Ôn lại:** `出す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だす** · Hán–Việt: **XUẤT** — Nghĩa: **lấy (cái gì) ra; giao nộp (cái gì đó)**
+Cách đọc: **だす** · Hán–Việt: **XUẤT** — Nghĩa: **lấy (cái gì) ra, giao nộp (cái gì đó)**
 </details>
 
 2. **Ôn lại:** `出かける`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でかける** · Hán–Việt: **XUẤT** — Nghĩa: **đi ra ngoài; khởi hành**
+Cách đọc: **でかける** · Hán–Việt: **XUẤT** — Nghĩa: **đi ra ngoài, khởi hành**
 </details>
 
 3. **Ôn lại:** `出口`
@@ -94,7 +94,7 @@ Cách đọc: **でる** · Hán–Việt: **XUẤT** — Nghĩa: **xuất hiệ
 5. **Ôn lại:** `書く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **để viết**
+Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **viết**
 </details>
 
 6. **Ôn lại:** `辞書`

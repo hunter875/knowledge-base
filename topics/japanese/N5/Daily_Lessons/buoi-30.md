@@ -39,31 +39,31 @@ Cách đọc: **かわ** · Hán–Việt: **XUYÊN HÀ** — Nghĩa: **sông**
 2. **Ôn lại:** `木`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **き** · Hán–Việt: **MỘC** — Nghĩa: **cây, gỗ, gỗ**
+Cách đọc: **き** · Hán–Việt: **MỘC** — Nghĩa: **cây, gỗ**
 </details>
 
 3. **Ôn lại:** `水曜日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すいようび** · Hán–Việt: **THUỶ DIỆU NHẬT** — Nghĩa: **Thứ tư**
+Cách đọc: **すいようび** · Hán–Việt: **THỦY DIỆU NHẬT** — Nghĩa: **Thứ tư**
 </details>
 
 4. **Ôn lại:** `沢山`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たくさん** · Hán–Việt: **TRẠCH SƠN** — Nghĩa: **nhiều, nhiều**
+Cách đọc: **たくさん** · Hán–Việt: **TRẠCH SƠN** — Nghĩa: **nhiều**
 </details>
 
 5. **Ôn lại:** `後`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này); trong tương lai; phần còn lại; kể từ đó**
+Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này), trong tương lai, phần còn lại, kể từ đó**
 </details>
 
 6. **Ôn lại:** `後ろ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うしろ** · Hán–Việt: **HẬU** — Nghĩa: **phía sau, phía sau, phía sau**
+Cách đọc: **うしろ** · Hán–Việt: **HẬU** — Nghĩa: **phía sau**
 </details>
 
 7. **Ôn lại:** `午後`

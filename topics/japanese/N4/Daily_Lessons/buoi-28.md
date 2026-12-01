@@ -30,16 +30,16 @@
 | 4 | **空く** | `あく` | KHÔNG | mở ra, trở nên trống rỗng (trống) |
 | 5 | **空く** | `すく` | KHÔNG | vắng vẻ (liên quan đến mọi người), ít đông đúc hơn |
 | 6 | **ステレオ** | `ステレオ` | - | âm thanh nổi |
-| 7 | **挨拶** | `あいさつする` | - | chào (ing) |
-| 8 | **様** | `よう` | DẠNG | cách, cách, loại |
-| 9 | **包む** | `つつむ` | BAO | bọc, bọc |
+| 7 | **挨拶** | `あいさつする` | AI TẠT | chào (ing) |
+| 8 | **様** | `よう` | DẠNG | cách, loại |
+| 9 | **包む** | `つつむ` | BAO | bọc |
 | 10 | **ひげ** | `ひげ` | - | râu |
-| 11 | **行う** | `おこなう` | HÀNG | thực hiện; để tiến hành (thường được sử dụng trong ngôn ngữ viết) |
-| 12 | **港** | `みなと` | CẢNG | bến cảng, bến cảng |
+| 11 | **行う** | `おこなう` | HÀNH | thực hiện, để tiến hành (thường được sử dụng trong ngôn ngữ viết) |
+| 12 | **港** | `みなと` | CẢNG | bến cảng |
 | 13 | **光** | `ひかり` | QUANG | ánh sáng |
 | 14 | **捨てる** | `すてる` | XẢ | vứt (rác), vứt, vứt đi |
-| 15 | **どんどん** | `どんどん` | - | nhanh chóng và đều đặn; với tốc độ nhanh chóng |
-| 16 | **確か** | `たしか` | XÁC | nếu tôi nhớ không lầm; chắc chắn, xác định |
+| 15 | **どんどん** | `どんどん` | - | nhanh chóng và đều đặn, với tốc độ nhanh chóng |
+| 16 | **確か** | `たしか` | XÁC | nếu tôi nhớ không lầm, chắc chắn, xác định |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -48,18 +48,18 @@
 | **教** | **GIÁO** | 11 | `きょう` | `おし.える, おそ.わる` | Dạy dỗ, đức tin, giáo lý |
 | **京** | **KINH** | 8 | `きょう, けい, きん` | `みやこ` | Vốn, 10**16 |
 | **服** | **PHỤC** | 8 | `ふく` | `-` | Mặc, Thừa, Tuân, Xả |
-| **空** | **KHÔNG** | 8 | `くう` | `そら, あ.く, あ.き, あ.ける, から, す.く, す.かす, むな.しい` | Trống rỗng, Bầu trời, Trống rỗng, Trống rỗng |
+| **空** | **KHÔNG** | 8 | `くう` | `そら, あ.く, あ.き, あ.ける, から, す.く, す.かす, むな.しい` | Trống rỗng, Bầu trời |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 15. ～なら (Nếu là... thì...)
-- **Công thức:** `V/Aい/Aな・N [Thể thông thường, bỏ だ]` + `なら`
-- **Chức năng:** Tiếp nhận thông tin hoặc chủ đề đối phương vừa nêu để đưa ra lời khuyên, đề xuất phù hợp.
+### 13. ～たら (Nếu / Sau khi...)
+- **Công thức:** `V/Aい/Aな・N [Thể quá khứ た]` + `ら`
+- **Chức năng:** Mẫu điều kiện linh hoạt nhất: dùng cho giả định một lần cụ thể, hoặc hành động xảy ra ngay sau khi điều kiện hoàn tất (dùng được với câu mệnh lệnh, nhờ vả ở vế sau).
 - **Ví dụ:**
-  1. 京都へ行くなら、秋が一番きれいですよ。
-     *(Nếu bạn đi Kyoto thì mùa thu là đẹp nhất đấy.)*
-  2. 部長なら、さっき会議室へ行きましたよ。
-     *(Nếu bạn tìm trưởng phòng thì lúc nãy ông ấy vừa sang phòng họp rồi.)*
+  1. 仕事が終わったら、一緒に飲みに行きませんか。
+     *(Sau khi xong việc, chúng ta cùng đi uống không?)*
+  2. もし雨が降ったら、明日のバーベキューは中止にします。
+     *(Nếu trời mưa thì buổi tiệc nướng ngày mai sẽ hủy.)*
 
 ---
 
@@ -78,7 +78,7 @@ Cách đọc: **ねつ** · Hán–Việt: **NHIỆT** — Nghĩa: **sốt, nhi�
 2. **Ôn lại:** `表`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもて** · Hán–Việt: **BIỂU** — Nghĩa: **bề mặt; đằng trước; bên ngoài**
+Cách đọc: **おもて** · Hán–Việt: **BIỂU** — Nghĩa: **bề mặt, đằng trước, bên ngoài**
 </details>
 
 3. **Ôn lại:** `～様`
@@ -96,7 +96,7 @@ Cách đọc: **わかす** · Hán–Việt: **PHÍ** — Nghĩa: **đun sôi**
 5. **Ôn lại:** `利用`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りよう** · Hán–Việt: **LỢI DỤNG** — Nghĩa: **sử dụng, sử dụng**
+Cách đọc: **りよう** · Hán–Việt: **LỢI DỤNG** — Nghĩa: **sử dụng**
 </details>
 
 6. **Ôn lại:** `用`
@@ -108,13 +108,13 @@ Cách đọc: **よう** · Hán–Việt: **DỤNG** — Nghĩa: **việc vặt
 7. **Ôn lại:** `研究室`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんきゅうしつ** · Hán–Việt: **NGHIÊN CỨU THẤT** — Nghĩa: **văn phòng giáo sư; phòng thí nghiệm**
+Cách đọc: **けんきゅうしつ** · Hán–Việt: **NGHIÊN CỨU THẤT** — Nghĩa: **văn phòng giáo sư, phòng thí nghiệm**
 </details>
 
 8. **Ôn lại:** `研究`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんきゅう** · Hán–Việt: **NGHIÊN CỨU** — Nghĩa: **nghiên cứu, nghiên cứu, điều tra**
+Cách đọc: **けんきゅう** · Hán–Việt: **NGHIÊN CỨU** — Nghĩa: **nghiên cứu, điều tra**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -158,10 +158,10 @@ Tiếng Nhật: **ステレオ** (`ステレオ`)
 7. **Nhật → Việt:** `挨拶`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あいさつする** — Nghĩa: **chào (ing)**
+Cách đọc: **あいさつする** · Hán–Việt: **AI TẠT** — Nghĩa: **chào (ing)**
 </details>
 
-8. **Việt → Nhật:** *cách, cách, loại*
+8. **Việt → Nhật:** *cách, loại*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **様** (`よう`) · Hán–Việt: **DẠNG**
@@ -170,7 +170,7 @@ Tiếng Nhật: **様** (`よう`) · Hán–Việt: **DẠNG**
 9. **Nhật → Việt:** `包む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つつむ** · Hán–Việt: **BAO** — Nghĩa: **bọc, bọc**
+Cách đọc: **つつむ** · Hán–Việt: **BAO** — Nghĩa: **bọc**
 </details>
 
 10. **Việt → Nhật:** *râu*
@@ -202,7 +202,7 @@ Hán–Việt: **PHỤC** · On: `ふく` · Kun: `-` · Nghĩa: **Mặc, Thừa
 4. Chữ **空** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHÔNG** · On: `くう` · Kun: `そら, あ.く, あ.き, あ.ける, から, す.く, す.かす, むな.しい` · Nghĩa: **Trống rỗng, Bầu trời, Trống rỗng, Trống rỗng**
+Hán–Việt: **KHÔNG** · On: `くう` · Kun: `そら, あ.く, あ.き, あ.ける, から, す.く, す.かす, むな.しい` · Nghĩa: **Trống rỗng, Bầu trời**
 </details>
 
 ---

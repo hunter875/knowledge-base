@@ -26,12 +26,12 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **茶色** | `ちゃいろ` | TRÀ SẮC | màu nâu |
 | 2 | **奥さん** | `おくさん` | ÁO | vợ (của người khác) (hon.) |
-| 3 | **八日** | `ようか` | BÁT NHẬT | tám ngày; ngày thứ tám của tháng |
+| 3 | **八日** | `ようか` | BÁT NHẬT | tám ngày, ngày thứ tám của tháng |
 | 4 | **傘** | `かさ` | TÀN | ô, dù che nắng |
 | 5 | **顔** | `かお` | NHAN | khuôn mặt (bộ phận cơ thể) |
 | 6 | **テスト** | `テスト` | - | kiểm tra |
 | 7 | **若い** | `わかい` | NHƯỢC | trẻ |
-| 8 | **小さな** | `ちいさな` | TIỂU | nhỏ, nhỏ |
+| 8 | **小さな** | `ちいさな` | TIỂU | nhỏ |
 | 9 | **家族** | `かぞく` | GIA TỘC | gia đình, các thành viên trong một gia đình |
 | 10 | **たて** | `たて` | - | chiều dài, chiều cao |
 | 11 | **赤い** | `あかい` | XÍCH | màu đỏ |
@@ -81,7 +81,7 @@ Cách đọc: **～しゅうかん** · Hán–Việt: **CHU GIAN** — Nghĩa: 
 4. **Ôn lại:** `美味しい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おいしい** · Hán–Việt: **MỈ VỊ** — Nghĩa: **ngon, ngon**
+Cách đọc: **おいしい** · Hán–Việt: **MỈ VỊ** — Nghĩa: **ngon**
 </details>
 
 5. **Ôn lại:** `友達`
@@ -125,7 +125,7 @@ Tiếng Nhật: **奥さん** (`おくさん`) · Hán–Việt: **ÁO**
 3. **Nhật → Việt:** `八日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようか** · Hán–Việt: **BÁT NHẬT** — Nghĩa: **tám ngày; ngày thứ tám của tháng**
+Cách đọc: **ようか** · Hán–Việt: **BÁT NHẬT** — Nghĩa: **tám ngày, ngày thứ tám của tháng**
 </details>
 
 4. **Việt → Nhật:** *ô, dù che nắng*
@@ -152,7 +152,7 @@ Tiếng Nhật: **テスト** (`テスト`)
 Cách đọc: **わかい** · Hán–Việt: **NHƯỢC** — Nghĩa: **trẻ**
 </details>
 
-8. **Việt → Nhật:** *nhỏ, nhỏ*
+8. **Việt → Nhật:** *nhỏ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **小さな** (`ちいさな`) · Hán–Việt: **TIỂU**

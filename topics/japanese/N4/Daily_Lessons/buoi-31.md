@@ -29,15 +29,15 @@
 | 3 | **音** | `おと` | ÂM | âm thanh, nốt nhạc |
 | 4 | **この間** | `このあいだ` | GIAN | ngày nọ, gần đây |
 | 5 | **ワープロ** | `ワープロ` | - | trình xử lý văn bản |
-| 6 | **格好** | `かっこう` | CÁCH HÁO | dáng vẻ, dáng vẻ, dáng vẻ, dáng vẻ, tư thế |
+| 6 | **格好** | `かっこう` | CÁCH HẢO | dáng vẻ, tư thế |
 | 7 | **倍** | `ばい` | BỘI | đôi |
 | 8 | **糸** | `いと` | MỊCH | chủ đề |
 | 9 | **もし** | `もし` | - | nếu |
 | 10 | **サラダ** | `サラダ` | - | xà lách |
 | 11 | **市民** | `しみん` | THỊ DÂN | công dân |
-| 12 | **留守** | `るす` | LƯU THÚ | vắng mặt; không ở nhà |
-| 13 | **揺れる** | `ゆれる` | DAO | lắc lư, lắc lư |
-| 14 | **大学生** | `だいがくせい` | ĐẠI HỌC SINH | sinh viên đại học, sinh viên đại học |
+| 12 | **留守** | `るす` | LƯU THÚ | vắng mặt, không ở nhà |
+| 13 | **揺れる** | `ゆれる` | DAO | lắc lư |
+| 14 | **大学生** | `だいがくせい` | ĐẠI HỌC SINH | sinh viên đại học |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -50,14 +50,14 @@
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 14. ～と (Hễ... thì tất yếu...)
+- **Công thức:** `V-る / V-ない` + `と`
+- **Chức năng:** Diễn tả quy luật tự nhiên, cơ chế máy móc, chỉ đường, hoặc thói quen tất yếu (vế sau không dùng ý chí, nhờ vả).
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. このボタンを押すと、お釣りが出ます。
+     *(Hễ bấm nút này thì tiền thừa sẽ chạy ra.)*
+  2. まっすぐ行って右に曲がると、左側に郵便局があります。
+     *(Đi thẳng rồi rẽ phải, bạn sẽ thấy bưu điện ở bên trái.)*
 
 ---
 
@@ -123,10 +123,10 @@ Tiếng Nhật: **この間** (`このあいだ`) · Hán–Việt: **GIAN**
 Cách đọc: **ワープロ** — Nghĩa: **trình xử lý văn bản**
 </details>
 
-6. **Việt → Nhật:** *dáng vẻ, dáng vẻ, dáng vẻ, dáng vẻ, tư thế*
+6. **Việt → Nhật:** *dáng vẻ, tư thế*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **格好** (`かっこう`) · Hán–Việt: **CÁCH HÁO**
+Tiếng Nhật: **格好** (`かっこう`) · Hán–Việt: **CÁCH HẢO**
 </details>
 
 7. **Nhật → Việt:** `倍`

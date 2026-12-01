@@ -24,20 +24,20 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **知らせる** | `しらせる` | TRI | để thông báo |
+| 1 | **知らせる** | `しらせる` | TRI | thông báo |
 | 2 | **承知** | `しょうちする` | THỪA TRI | sự đồng ý, chấp nhận |
 | 3 | **注射** | `ちゅうしゃ` | CHÚ XẠ | tiêm |
 | 4 | **布団** | `ふとん` | BỐ ĐOÀN | nệm |
-| 5 | **～だす** | `～だす` | - | để bắt đầu làm ~ |
-| 6 | **程** | `ほど` | TRÌNH | mức độ, mức độ |
+| 5 | **～だす** | `～だす` | - | bắt đầu làm ~ |
+| 6 | **程** | `ほど` | TRÌNH | mức độ |
 | 7 | **～製** | `～せい` | CHẾ | được thực hiện tại ~ |
 | 8 | **戦争** | `せんそう` | CHIẾN TRANH | chiến tranh |
 | 9 | **国際** | `こくさい` | QUỐC TẾ | quốc tế |
 | 10 | **おる** | `おる` | - | -- cách diễn đạt cực kỳ khiêm tốn của いる -- |
 | 11 | **娘** | `むすめ` | NƯƠNG | con gái (khiêm tốn) |
-| 12 | **中学校** | `ちゅうがっこう` | TRUNG HỌC CHÒ | học sinh trung học cơ sở |
-| 13 | **火事** | `かじ` | HOẢ SỰ | lửa |
-| 14 | **壊す** | `こわす` | HOẠI | phá vỡ, phá vỡ |
+| 12 | **中学校** | `ちゅうがっこう` | TRUNG HỌC HIỆU | học sinh trung học cơ sở |
+| 13 | **火事** | `かじ` | HỎA SỰ | lửa |
+| 14 | **壊す** | `こわす` | HOẠI | phá vỡ |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -45,18 +45,27 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **注** | **CHÚ** | 8 | `ちゅう` | `そそ.ぐ, さ.す, つ.ぐ` | Đổ, tưới, đổ (nước mắt), chảy vào |
 | **知** | **TRI** | 8 | `ち` | `し.る, し.らせる` | Biết, Trí Tuệ |
-| **去** | **KHỨ** | 5 | `きょ, こ` | `さ.る, -さ.る` | Ra đi, Quá khứ, Bỏ cuộc, Ra đi |
+| **去** | **KHỨ** | 5 | `きょ, こ` | `さ.る, -さ.る` | Ra đi, Quá khứ, Bỏ cuộc |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 23. ～のに (Mặc dù... vậy mà...)
-- **Công thức:** `V/Aい [Thể thông thường]` + `のに` | `Aな/N` + `なのに`
-- **Chức năng:** Nối hai vế trái ngược nhau, thể hiện sự ngạc nhiên, bất ngờ hoặc tiếc nuối/bất mãn của người nói.
+### 25. ～そうだ (Nghe nói - Truyền đạt thông tin)
+- **Công thức:** `V/Aい/Aな・N [Thể thông thường]` + `そうだ` (thường đi với `～によると`)
+- **Chức năng:** Truyền đạt lại thông tin nghe được từ người khác, báo đài, dự báo thời tiết.
 - **Ví dụ:**
-  1. 一生懸命勉強したのに、テストの結果がよくありませんでした。
-     *(Mặc dù đã học hành chăm chỉ thế mà kết quả bài kiểm tra lại không tốt.)*
-  2. 約束したのに、彼は時間通りに来ませんでした。
-     *(Đã hẹn rồi vậy mà anh ấy lại không đến đúng giờ.)*
+  1. 天気予報によると、明日は台風が来るそうです。
+     *(Theo dự báo thời tiết thì nghe nói ngày mai bão sẽ đến.)*
+  2. 田中さんは来月、結婚するそうですよ。
+     *(Nghe nói tháng sau anh Tanaka sẽ kết hôn đấy.)*
+
+### 26. ～ようだ / ～みたいだ (Hình như, có vẻ như)
+- **Công thức:** `V/Aい [Thể thông thường]` + `ようだ` (`Aな+な / N+の`) | `みたいだ` ghép trực tiếp (bỏ `だ` với `Aな/N`).
+- **Chức năng:** Suy đoán chủ quan dựa trên giác quan/tình huống (`みたいだ` dùng nhiều trong văn nói thân mật).
+- **Ví dụ:**
+  1. 部屋の電気が消えていますね。誰もいないようです。
+     *(Đèn phòng đang tắt nhỉ. Hình như không có ai ở trong.)*
+  2. 外で声がしますね。誰か来たみたいです。
+     *(Ngoài kia có tiếng nói kìa. Hình như có ai đó đến rồi.)*
 
 ---
 
@@ -69,7 +78,7 @@
 1. **Ôn lại:** `世話`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せわする** · Hán–Việt: **THẾ THOẠI** — Nghĩa: **chăm sóc; để chăm sóc**
+Cách đọc: **せわする** · Hán–Việt: **THẾ THOẠI** — Nghĩa: **chăm sóc, để chăm sóc**
 </details>
 
 2. **Ôn lại:** `アクセサリー`
@@ -95,7 +104,7 @@ Cách đọc: **おく** · Hán–Việt: **ỨC** — Nghĩa: **trăm triệu*
 1. **Nhật → Việt:** `知らせる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しらせる** · Hán–Việt: **TRI** — Nghĩa: **để thông báo**
+Cách đọc: **しらせる** · Hán–Việt: **TRI** — Nghĩa: **thông báo**
 </details>
 
 2. **Việt → Nhật:** *sự đồng ý, chấp nhận*
@@ -119,10 +128,10 @@ Tiếng Nhật: **布団** (`ふとん`) · Hán–Việt: **BỐ ĐOÀN**
 5. **Nhật → Việt:** `～だす`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～だす** — Nghĩa: **để bắt đầu làm ~**
+Cách đọc: **～だす** — Nghĩa: **bắt đầu làm ~**
 </details>
 
-6. **Việt → Nhật:** *mức độ, mức độ*
+6. **Việt → Nhật:** *mức độ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **程** (`ほど`) · Hán–Việt: **TRÌNH**
@@ -169,7 +178,7 @@ Hán–Việt: **TRI** · On: `ち` · Kun: `し.る, し.らせる` · Nghĩa: 
 3. Chữ **去** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHỨ** · On: `きょ, こ` · Kun: `さ.る, -さ.る` · Nghĩa: **Ra đi, Quá khứ, Bỏ cuộc, Ra đi**
+Hán–Việt: **KHỨ** · On: `きょ, こ` · Kun: `さ.る, -さ.る` · Nghĩa: **Ra đi, Quá khứ, Bỏ cuộc**
 </details>
 
 ---

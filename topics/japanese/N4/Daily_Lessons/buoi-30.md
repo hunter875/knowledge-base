@@ -39,13 +39,13 @@ Cách đọc: **ガソリンスタンド** — Nghĩa: **trạm xăng, trạm d�
 2. **Ôn lại:** `慣れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なれる** · Hán–Việt: **QUEN** — Nghĩa: **để phát triển quen với**
+Cách đọc: **なれる** · Hán–Việt: **QUEN** — Nghĩa: **phát triển quen với**
 </details>
 
 3. **Ôn lại:** `間に合う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **để kịp thời cho**
+Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **kịp thời cho**
 </details>
 
 4. **Ôn lại:** `予約`
@@ -63,7 +63,7 @@ Cách đọc: **ねつ** · Hán–Việt: **NHIỆT** — Nghĩa: **sốt, nhi�
 6. **Ôn lại:** `表`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもて** · Hán–Việt: **BIỂU** — Nghĩa: **bề mặt; đằng trước; bên ngoài**
+Cách đọc: **おもて** · Hán–Việt: **BIỂU** — Nghĩa: **bề mặt, đằng trước, bên ngoài**
 </details>
 
 7. **Ôn lại:** `～様`

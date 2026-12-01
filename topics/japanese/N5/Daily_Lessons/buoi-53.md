@@ -26,17 +26,17 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **何** | `なん; なに` | HÀ | cái gì |
 | 2 | **何～** | `なん～` | HÀ | cái gì vậy ~ |
-| 3 | **郵便局** | `ゆうびんきょく` | ? TIỆN CỤC | bưu điện |
+| 3 | **郵便局** | `ゆうびんきょく` | BƯU TIỆN CỤC | bưu điện |
 | 4 | **これ** | `これ` | - | cái này |
-| 5 | **七日** | `なのか` | THẤT NHẬT | bảy ngày; ngày thứ bảy (trong tháng) |
-| 6 | **痛い** | `いたい` | THỐNG | bị tổn thương; đau đớn; đau |
+| 5 | **七日** | `なのか` | THẤT NHẬT | bảy ngày, ngày thứ bảy (trong tháng) |
+| 6 | **痛い** | `いたい` | THỐNG | bị tổn thương, đau đớn, đau |
 | 7 | **箸** | `はし` | GIẠ | đũa |
-| 8 | **はく** | `はく` | - | để mặc (đồ dưới thắt lưng của bạn) |
-| 9 | **横** | `よこ` | HOÀNH | bên cạnh; bên; chiều rộng |
-| 10 | **悪い** | `わるい` | ÁC | xấu, tội lỗi; kém cỏi |
+| 8 | **はく** | `はく` | - | mặc (đồ dưới thắt lưng của bạn) |
+| 9 | **横** | `よこ` | HOÀNH | bên cạnh, bên, chiều rộng |
+| 10 | **悪い** | `わるい` | ÁC | xấu, tội lỗi, kém cỏi |
 | 11 | **海** | `うみ` | HẢI | biển, bãi biển |
-| 12 | **とても** | `とても` | - | rất (nhiều), vô cùng, vô cùng |
-| 13 | **する** | `する` | - | làm, cố gắng; đeo những món đồ nhỏ (ví dụ: cà vạt, đồng hồ, v.v.) |
+| 12 | **とても** | `とても` | - | rất (nhiều), vô cùng |
+| 13 | **する** | `する` | - | làm, cố gắng, đeo những món đồ nhỏ (ví dụ: cà vạt, đồng hồ, v.v.) |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -70,13 +70,13 @@ Cách đọc: **～えん** · Hán–Việt: **VIÊN** — Nghĩa: **Yên**
 2. **Ôn lại:** `丸い; 円い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まるい** · Hán–Việt: **HOÀN VIÊN** — Nghĩa: **hình tròn, hình tròn**
+Cách đọc: **まるい** · Hán–Việt: **HOÀN VIÊN** — Nghĩa: **hình tròn**
 </details>
 
 3. **Ôn lại:** `夕飯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうはん** · Hán–Việt: **TỊCH PHẠN** — Nghĩa: **bữa tối, bữa tối, bữa tối**
+Cách đọc: **ゆうはん** · Hán–Việt: **TỊCH PHẠN** — Nghĩa: **bữa tối**
 </details>
 
 4. **Ôn lại:** `練習`
@@ -100,7 +100,7 @@ Cách đọc: **おくさん** · Hán–Việt: **ÁO** — Nghĩa: **vợ (c�
 7. **Ôn lại:** `八日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようか** · Hán–Việt: **BÁT NHẬT** — Nghĩa: **tám ngày; ngày thứ tám của tháng**
+Cách đọc: **ようか** · Hán–Việt: **BÁT NHẬT** — Nghĩa: **tám ngày, ngày thứ tám của tháng**
 </details>
 
 8. **Ôn lại:** `傘`
@@ -126,7 +126,7 @@ Tiếng Nhật: **何～** (`なん～`) · Hán–Việt: **HÀ**
 3. **Nhật → Việt:** `郵便局`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうびんきょく** · Hán–Việt: **? TIỆN CỤC** — Nghĩa: **bưu điện**
+Cách đọc: **ゆうびんきょく** · Hán–Việt: **BƯU TIỆN CỤC** — Nghĩa: **bưu điện**
 </details>
 
 4. **Việt → Nhật:** *cái này*
@@ -138,10 +138,10 @@ Tiếng Nhật: **これ** (`これ`)
 5. **Nhật → Việt:** `七日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なのか** · Hán–Việt: **THẤT NHẬT** — Nghĩa: **bảy ngày; ngày thứ bảy (trong tháng)**
+Cách đọc: **なのか** · Hán–Việt: **THẤT NHẬT** — Nghĩa: **bảy ngày, ngày thứ bảy (trong tháng)**
 </details>
 
-6. **Việt → Nhật:** *bị tổn thương; đau đớn; đau*
+6. **Việt → Nhật:** *bị tổn thương, đau đớn, đau*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **痛い** (`いたい`) · Hán–Việt: **THỐNG**
@@ -153,7 +153,7 @@ Tiếng Nhật: **痛い** (`いたい`) · Hán–Việt: **THỐNG**
 Cách đọc: **はし** · Hán–Việt: **GIẠ** — Nghĩa: **đũa**
 </details>
 
-8. **Việt → Nhật:** *để mặc (đồ dưới thắt lưng của bạn)*
+8. **Việt → Nhật:** *mặc (đồ dưới thắt lưng của bạn)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **はく** (`はく`)
@@ -162,10 +162,10 @@ Tiếng Nhật: **はく** (`はく`)
 9. **Nhật → Việt:** `横`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よこ** · Hán–Việt: **HOÀNH** — Nghĩa: **bên cạnh; bên; chiều rộng**
+Cách đọc: **よこ** · Hán–Việt: **HOÀNH** — Nghĩa: **bên cạnh, bên, chiều rộng**
 </details>
 
-10. **Việt → Nhật:** *xấu, tội lỗi; kém cỏi*
+10. **Việt → Nhật:** *xấu, tội lỗi, kém cỏi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **悪い** (`わるい`) · Hán–Việt: **ÁC**

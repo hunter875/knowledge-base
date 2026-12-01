@@ -33,7 +33,7 @@
 1. **Ôn lại:** `聞く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, nghe, hỏi**
+Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, hỏi**
 </details>
 
 2. **Ôn lại:** `食堂`
@@ -57,19 +57,19 @@ Cách đọc: **たべもの** · Hán–Việt: **THỰC VẬT** — Nghĩa: **
 5. **Ôn lại:** `行く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNG** — Nghĩa: **đi**
+Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNH** — Nghĩa: **đi**
 </details>
 
 6. **Ôn lại:** `去年`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょねん** · Hán–Việt: **KHỨ NÊN** — Nghĩa: **năm ngoái**
+Cách đọc: **きょねん** · Hán–Việt: **KHỨ NIÊN** — Nghĩa: **năm ngoái**
 </details>
 
 7. **Ôn lại:** `銀行`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNG** — Nghĩa: **ngân hàng**
+Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNH** — Nghĩa: **ngân hàng**
 </details>
 
 8. **Ôn lại:** `来る`

@@ -25,13 +25,13 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **入口** | `いりぐち` | NHẬP KHẨU | lối vào |
-| 2 | **入れる** | `いれる` | NHẬP | để đưa vào |
+| 2 | **入れる** | `いれる` | NHẬP | đưa vào |
 | 3 | **入る** | `はいる` | NHẬP | đi vào, chứa đựng, giữ lại |
 | 4 | **犬** | `いぬ` | KHUYỂN | con chó |
 | 5 | **洋服** | `ようふく` | DƯƠNG PHỤC | Quần áo kiểu phương Tây |
 | 6 | **紙** | `かみ` | CHỈ | giấy |
 | 7 | **そちら** | `そちら` | - | đằng kia |
-| 8 | **仕事** | `しごと` | SĨ SỰ | công việc, việc làm, nghề nghiệp, việc làm |
+| 8 | **仕事** | `しごと` | SĨ SỰ | công việc, việc làm, nghề nghiệp |
 | 9 | **～がる** | `～がる` | - | cảm thấy |
 | 10 | **牛肉** | `ぎゅうにく` | NGƯU NHỤC | thịt bò |
 | 11 | **村** | `むら` | THÔN | làng |
@@ -72,25 +72,25 @@
 1. **Ôn lại:** `長い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ながい** · Hán–Việt: **TRƯỜNG** — Nghĩa: **dài, dài**
+Cách đọc: **ながい** · Hán–Việt: **TRƯỞNG** — Nghĩa: **dài**
 </details>
 
 2. **Ôn lại:** `綺麗`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きれい** · Hán–Việt: **? LỆ** — Nghĩa: **xinh xắn, sạch sẽ, ngăn nắp**
+Cách đọc: **きれい** · Hán–Việt: **KHỈ LỆ** — Nghĩa: **xinh xắn, sạch sẽ, ngăn nắp**
 </details>
 
 3. **Ôn lại:** `医者`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いしゃ** · Hán–Việt: **Y GIẢ** — Nghĩa: **bác sĩ; bác sĩ**
+Cách đọc: **いしゃ** · Hán–Việt: **Y GIẢ** — Nghĩa: **bác sĩ**
 </details>
 
 4. **Ôn lại:** `晩御飯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばんごはん** · Hán–Việt: **VÃN NGỰ PHẠN** — Nghĩa: **bữa tối, bữa tối**
+Cách đọc: **ばんごはん** · Hán–Việt: **VÃN NGỰ PHẠN** — Nghĩa: **bữa tối**
 </details>
 
 5. **Ôn lại:** `何`
@@ -108,7 +108,7 @@ Cách đọc: **なん～** · Hán–Việt: **HÀ** — Nghĩa: **cái gì v�
 7. **Ôn lại:** `郵便局`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうびんきょく** · Hán–Việt: **? TIỆN CỤC** — Nghĩa: **bưu điện**
+Cách đọc: **ゆうびんきょく** · Hán–Việt: **BƯU TIỆN CỤC** — Nghĩa: **bưu điện**
 </details>
 
 8. **Ôn lại:** `これ`
@@ -125,7 +125,7 @@ Cách đọc: **これ** — Nghĩa: **cái này**
 Cách đọc: **いりぐち** · Hán–Việt: **NHẬP KHẨU** — Nghĩa: **lối vào**
 </details>
 
-2. **Việt → Nhật:** *để đưa vào*
+2. **Việt → Nhật:** *đưa vào*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **入れる** (`いれる`) · Hán–Việt: **NHẬP**
@@ -161,7 +161,7 @@ Tiếng Nhật: **紙** (`かみ`) · Hán–Việt: **CHỈ**
 Cách đọc: **そちら** — Nghĩa: **đằng kia**
 </details>
 
-8. **Việt → Nhật:** *công việc, việc làm, nghề nghiệp, việc làm*
+8. **Việt → Nhật:** *công việc, việc làm, nghề nghiệp*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **仕事** (`しごと`) · Hán–Việt: **SĨ SỰ**

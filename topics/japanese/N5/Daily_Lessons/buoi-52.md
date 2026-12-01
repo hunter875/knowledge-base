@@ -25,8 +25,8 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **～円** | `～えん` | VIÊN | Yên |
-| 2 | **丸い; 円い** | `まるい` | HOÀN VIÊN | hình tròn, hình tròn |
-| 3 | **夕飯** | `ゆうはん` | TỊCH PHẠN | bữa tối, bữa tối, bữa tối |
+| 2 | **丸い; 円い** | `まるい` | HOÀN VIÊN | hình tròn |
+| 3 | **夕飯** | `ゆうはん` | TỊCH PHẠN | bữa tối |
 | 4 | **練習** | `れんしゅう (する)` | LUYỆN TẬP | (để) thực hành |
 | 5 | **ニュース** | `ニュース` | - | tin tức |
 | 6 | **りっぱ** | `りっぱ` | - | lộng lẫy, tốt đẹp |
@@ -36,7 +36,7 @@
 | 10 | **机** | `つくえ` | CƠ | bàn |
 | 11 | **スプーン** | `スプーン` | - | cái thìa |
 | 12 | **頼む** | `たのむ` | LẠI | yêu cầu, yêu cầu (một ân huệ) |
-| 13 | **朝** | `あさ` | TRIỀU | buổi sáng |
+| 13 | **朝** | `あさ` | TRIÊU | buổi sáng |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -82,7 +82,7 @@ Cách đọc: **きょうしつ** · Hán–Việt: **GIÁO THẤT** — Nghĩa:
 4. **Ôn lại:** `どうも`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうも** — Nghĩa: **Cảm ơn bạn; bằng cách nào đó; cho dù người ta có thể cố gắng thế nào**
+Cách đọc: **どうも** — Nghĩa: **Cảm ơn bạn, bằng cách nào đó, cho dù người ta có thể cố gắng thế nào**
 </details>
 
 5. **Ôn lại:** `時間`
@@ -106,7 +106,7 @@ Cách đọc: **～しゅうかん** · Hán–Việt: **CHU GIAN** — Nghĩa: 
 8. **Ôn lại:** `美味しい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おいしい** · Hán–Việt: **MỈ VỊ** — Nghĩa: **ngon, ngon**
+Cách đọc: **おいしい** · Hán–Việt: **MỈ VỊ** — Nghĩa: **ngon**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -117,7 +117,7 @@ Cách đọc: **おいしい** · Hán–Việt: **MỈ VỊ** — Nghĩa: **ngo
 Cách đọc: **～えん** · Hán–Việt: **VIÊN** — Nghĩa: **Yên**
 </details>
 
-2. **Việt → Nhật:** *hình tròn, hình tròn*
+2. **Việt → Nhật:** *hình tròn*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **丸い; 円い** (`まるい`) · Hán–Việt: **HOÀN VIÊN**
@@ -126,7 +126,7 @@ Tiếng Nhật: **丸い; 円い** (`まるい`) · Hán–Việt: **HOÀN VIÊN
 3. **Nhật → Việt:** `夕飯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうはん** · Hán–Việt: **TỊCH PHẠN** — Nghĩa: **bữa tối, bữa tối, bữa tối**
+Cách đọc: **ゆうはん** · Hán–Việt: **TỊCH PHẠN** — Nghĩa: **bữa tối**
 </details>
 
 4. **Việt → Nhật:** *(để) thực hành*

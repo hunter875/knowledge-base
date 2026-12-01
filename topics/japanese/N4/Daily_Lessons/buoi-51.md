@@ -26,22 +26,22 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **通る** | `とおる` | THÔNG | đi ngang qua, đi qua |
 | 2 | **西洋** | `せいよう` | TÂY DƯƠNG | phương Tây, các nước phương Tây |
-| 3 | **通う** | `かよう` | THÔNG | đi tới đi lui; đi lại |
+| 3 | **通う** | `かよう` | THÔNG | đi tới đi lui, đi lại |
 | 4 | **交通** | `こうつう` | GIAO THÔNG | giao thông, vận tải |
 | 5 | **通り** | `とおり` | THÔNG | ~ Đường, ~ Đại lộ |
-| 6 | **田舎** | `いなか` | ĐIỀN ? | nông thôn, nông thôn |
-| 7 | **普通** | `ふつう` | PHỔ THÔNG | phổ biến; thông thường |
-| 8 | **手伝う** | `てつだう` | THỦ TRUYỀN | để giúp đỡ |
-| 9 | **そう** | `そう` | - | thực sự, (là vậy) vậy; vâng, đúng rồi |
+| 6 | **田舎** | `いなか` | ĐIỀN XÁ | nông thôn |
+| 7 | **普通** | `ふつう` | PHỔ THÔNG | phổ biến, thông thường |
+| 8 | **手伝う** | `てつだう` | THỦ TRUYỀN | giúp đỡ |
+| 9 | **そう** | `そう` | - | thực sự, (là vậy) vậy, vâng, đúng rồi |
 | 10 | **気分** | `きぶん` | KHÍ PHÂN | cảm giác, tâm trạng |
-| 11 | **怒る** | `おこる` | NỘ | tức giận; mắng mỏ một cách giận dữ |
+| 11 | **怒る** | `おこる` | NỘ | tức giận, mắng mỏ một cách giận dữ |
 | 12 | **やはり; やっぱり** | `やはり; やっぱり` | - | đúng như tôi nghĩ, hoàn toàn |
 | 13 | **スーツケース** | `スーツケース` | - | vali |
 | 14 | **引き出し** | `ひきだし` | DẪN XUẤT | ngăn kéo |
 | 15 | **故障** | `こしょうする` | CỐ CHƯỚNG | sự cố |
 | 16 | **ちっとも** | `ちっとも` | - | không hề (phủ định động từ) |
-| 17 | **ごみ** | `ごみ` | - | rác rưởi, rác rưởi |
-| 18 | **男性** | `だんせい` | NAM TÍNH | người đàn ông; nam giới |
+| 17 | **ごみ** | `ごみ` | - | rác rưởi |
+| 18 | **男性** | `だんせい` | NAM TÍNH | người đàn ông, nam giới |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -49,18 +49,20 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **通** | **THÔNG** | 10 | `つう, つ` | `とお.る, とお.り, -とお.り, -どお.り, とお.す, とお.し, -どお.し, かよ.う` | Giao thông, Đi qua, Đại lộ, Đi làm |
 | **洋** | **DƯƠNG** | 9 | `よう` | `-` | Đại Dương, Biển, Nước Ngoài, Phong Cách Phương Tây |
-| **田** | **ĐIỀN** | 5 | `でん` | `た` | Cánh đồng lúa, cánh đồng lúa |
+| **田** | **ĐIỀN** | 5 | `でん` | `た` | Cánh đồng lúa |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
-- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
-- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
+### 28. Kính ngữ nhập môn (Tôn kính ngữ & Khiêm nhường ngữ)
+- **Công thức:**
+  - **Tôn kính ngữ (nâng hành động người trên):** `お + V-ます + になる` / Dạng đặc biệt: `行く・来る・いる` → `いらっしゃる`, `言う` → `おっしゃる`, `見る` → `ご覧になる`
+  - **Khiêm nhường ngữ (hạ hành động bản thân):** `お + V-ます + する` (`ご + Danh động từ + する`) / Dạng đặc biệt: `行く・来る` → `参る`, `いる` → `おる`, `言う` → `申す`
+- **Chức năng:** Thể hiện sự tôn trọng với cấp trên, khách hàng, thầy cô trong môi trường công sở và xã giao lịch sự.
 - **Ví dụ:**
-  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
-     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
-  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
-     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+  1. 社長はもうお帰りになりましたか。(Tôn kính ngữ)
+     *(Giám đốc đã về rồi phải không ạ?)*
+  2. 重そうですね。私がお持ちしましょうか。(Khiêm nhường ngữ)
+     *(Trông nặng quá ạ. Để tôi xách giúp ngài nhé?)*
 
 ---
 
@@ -73,13 +75,13 @@
 1. **Ôn lại:** `味噌`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みそ** · Hán–Việt: **VỊ ?** — Nghĩa: **miso, tương đậu**
+Cách đọc: **みそ** · Hán–Việt: **VỊ TĂNG** — Nghĩa: **miso, tương đậu**
 </details>
 
 2. **Ôn lại:** `味`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あじ** · Hán–Việt: **VỊ** — Nghĩa: **hương vị, hương vị**
+Cách đọc: **あじ** · Hán–Việt: **VỊ** — Nghĩa: **hương vị**
 </details>
 
 3. **Ôn lại:** `興味`
@@ -111,7 +113,7 @@ Tiếng Nhật: **西洋** (`せいよう`) · Hán–Việt: **TÂY DƯƠNG**
 3. **Nhật → Việt:** `通う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かよう** · Hán–Việt: **THÔNG** — Nghĩa: **đi tới đi lui; đi lại**
+Cách đọc: **かよう** · Hán–Việt: **THÔNG** — Nghĩa: **đi tới đi lui, đi lại**
 </details>
 
 4. **Việt → Nhật:** *giao thông, vận tải*
@@ -126,19 +128,19 @@ Tiếng Nhật: **交通** (`こうつう`) · Hán–Việt: **GIAO THÔNG**
 Cách đọc: **とおり** · Hán–Việt: **THÔNG** — Nghĩa: **~ Đường, ~ Đại lộ**
 </details>
 
-6. **Việt → Nhật:** *nông thôn, nông thôn*
+6. **Việt → Nhật:** *nông thôn*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **田舎** (`いなか`) · Hán–Việt: **ĐIỀN ?**
+Tiếng Nhật: **田舎** (`いなか`) · Hán–Việt: **ĐIỀN XÁ**
 </details>
 
 7. **Nhật → Việt:** `普通`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ふつう** · Hán–Việt: **PHỔ THÔNG** — Nghĩa: **phổ biến; thông thường**
+Cách đọc: **ふつう** · Hán–Việt: **PHỔ THÔNG** — Nghĩa: **phổ biến, thông thường**
 </details>
 
-8. **Việt → Nhật:** *để giúp đỡ*
+8. **Việt → Nhật:** *giúp đỡ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **手伝う** (`てつだう`) · Hán–Việt: **THỦ TRUYỀN**
@@ -147,7 +149,7 @@ Tiếng Nhật: **手伝う** (`てつだう`) · Hán–Việt: **THỦ TRUYỀ
 9. **Nhật → Việt:** `そう`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そう** — Nghĩa: **thực sự, (là vậy) vậy; vâng, đúng rồi**
+Cách đọc: **そう** — Nghĩa: **thực sự, (là vậy) vậy, vâng, đúng rồi**
 </details>
 
 10. **Việt → Nhật:** *cảm giác, tâm trạng*
@@ -173,7 +175,7 @@ Hán–Việt: **DƯƠNG** · On: `よう` · Kun: `-` · Nghĩa: **Đại Dươ
 3. Chữ **田** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐIỀN** · On: `でん` · Kun: `た` · Nghĩa: **Cánh đồng lúa, cánh đồng lúa**
+Hán–Việt: **ĐIỀN** · On: `でん` · Kun: `た` · Nghĩa: **Cánh đồng lúa**
 </details>
 
 ---

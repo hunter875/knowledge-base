@@ -24,19 +24,19 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **聞く** | `きく` | VĂN | nghe, nghe, hỏi |
+| 1 | **聞く** | `きく` | VĂN | nghe, hỏi |
 | 2 | **食堂** | `しょくどう` | THỰC ĐƯỜNG | nhà ăn, phòng ăn |
 | 3 | **新聞** | `しんぶん` | TÂN VĂN | báo |
 | 4 | **食べ物** | `たべもの` | THỰC VẬT | thực phẩm |
-| 5 | **食べる** | `たべる` | THỰC | để ăn |
-| 6 | **見せる** | `みせる` | KIẾN | hiển thị, hiển thị |
-| 7 | **見る** | `みる` | KIẾN | nhìn, nhìn |
+| 5 | **食べる** | `たべる` | THỰC | ăn |
+| 6 | **見せる** | `みせる` | KIẾN | hiển thị |
+| 7 | **見る** | `みる` | KIẾN | nhìn |
 | 8 | **有る** | `ある` | HỮU | được, có |
-| 9 | **卵** | `たまご` | - | trứng |
+| 9 | **卵** | `たまご` | NOÃN | trứng |
 | 10 | **風邪** | `かぜ` | PHONG TÀ | cảm lạnh, cúm |
 | 11 | **人** | `ひと` | NHÂN | người đàn ông, người |
 | 12 | **買い物** | `かいもの` | MÃI VẬT | mua sắm |
-| 13 | **また** | `また` | - | và; hơn nữa |
+| 13 | **また** | `また` | - | và, hơn nữa |
 | 14 | **レストラン** | `レストラン` | - | nhà hàng |
 | 15 | **二十歳** | `はたち` | NHÌ THẬP TUẾ | 20 tuổi |
 | 16 | **肉** | `にく` | NHỤC | thịt |
@@ -49,7 +49,7 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **食** | **THỰC** | 9 | `しょく, じき` | `く.う, く.らう, た.べる, は.む` | Ăn, Thức ăn |
 | **見** | **KIẾN** | 7 | `けん` | `み.る, み.える, み.せる` | Xem, Hy vọng, Cơ hội, Ý tưởng |
-| **聞** | **VĂN** | 14 | `ぶん, もん` | `き.く, き.こえる` | Nghe, Hỏi, Nghe |
+| **聞** | **VĂN** | 14 | `ぶん, もん` | `き.く, き.こえる` | Nghe, Hỏi |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -90,7 +90,7 @@ Cách đọc: **はなし** · Hán–Việt: **THOẠI** — Nghĩa: **nói chu
 3. **Ôn lại:** `話す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はなす** · Hán–Việt: **THOẠI** — Nghĩa: **để nói**
+Cách đọc: **はなす** · Hán–Việt: **THOẠI** — Nghĩa: **nói**
 </details>
 
 4. **Ôn lại:** `私`
@@ -102,7 +102,7 @@ Cách đọc: **わたくし** · Hán–Việt: **TƯ** — Nghĩa: **Tôi (ch�
 5. **Ôn lại:** `先`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai; gần đây, trước đó**
+Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai, gần đây, trước đó**
 </details>
 
 6. **Ôn lại:** `先月`
@@ -120,7 +120,7 @@ Cách đọc: **せんしゅう** · Hán–Việt: **TIÊN CHU** — Nghĩa: **
 8. **Ôn lại:** `先生`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんせい** · Hán–Việt: **TIÊN SINH** — Nghĩa: **giáo viên, giáo sư; bậc thầy; bác sĩ**
+Cách đọc: **せんせい** · Hán–Việt: **TIÊN SINH** — Nghĩa: **giáo viên, giáo sư, bậc thầy, bác sĩ**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -128,7 +128,7 @@ Cách đọc: **せんせい** · Hán–Việt: **TIÊN SINH** — Nghĩa: **gi
 1. **Nhật → Việt:** `聞く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, nghe, hỏi**
+Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, hỏi**
 </details>
 
 2. **Việt → Nhật:** *nhà ăn, phòng ăn*
@@ -152,10 +152,10 @@ Tiếng Nhật: **食べ物** (`たべもの`) · Hán–Việt: **THỰC VẬT*
 5. **Nhật → Việt:** `食べる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たべる** · Hán–Việt: **THỰC** — Nghĩa: **để ăn**
+Cách đọc: **たべる** · Hán–Việt: **THỰC** — Nghĩa: **ăn**
 </details>
 
-6. **Việt → Nhật:** *hiển thị, hiển thị*
+6. **Việt → Nhật:** *hiển thị*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **見せる** (`みせる`) · Hán–Việt: **KIẾN**
@@ -164,7 +164,7 @@ Tiếng Nhật: **見せる** (`みせる`) · Hán–Việt: **KIẾN**
 7. **Nhật → Việt:** `見る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みる** · Hán–Việt: **KIẾN** — Nghĩa: **nhìn, nhìn**
+Cách đọc: **みる** · Hán–Việt: **KIẾN** — Nghĩa: **nhìn**
 </details>
 
 8. **Việt → Nhật:** *được, có*
@@ -176,7 +176,7 @@ Tiếng Nhật: **有る** (`ある`) · Hán–Việt: **HỮU**
 9. **Nhật → Việt:** `卵`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たまご** — Nghĩa: **trứng**
+Cách đọc: **たまご** · Hán–Việt: **NOÃN** — Nghĩa: **trứng**
 </details>
 
 10. **Việt → Nhật:** *cảm lạnh, cúm*
@@ -202,7 +202,7 @@ Hán–Việt: **KIẾN** · On: `けん` · Kun: `み.る, み.える, み.せ�
 3. Chữ **聞** (14 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VĂN** · On: `ぶん, もん` · Kun: `き.く, き.こえる` · Nghĩa: **Nghe, Hỏi, Nghe**
+Hán–Việt: **VĂN** · On: `ぶん, もん` · Kun: `き.く, き.こえる` · Nghĩa: **Nghe, Hỏi**
 </details>
 
 ---

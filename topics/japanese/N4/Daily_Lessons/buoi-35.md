@@ -27,11 +27,11 @@
 | 1 | **力** | `ちから` | LỰC | sức mạnh, quyền lực |
 | 2 | **文法** | `ぶんぽう` | VĂN PHÁP | ngữ pháp |
 | 3 | **文学** | `ぶんがく` | VĂN HỌC | văn học |
-| 4 | **文化** | `ぶんか` | VĂN HOÁ | văn hóa |
+| 4 | **文化** | `ぶんか` | VĂN HÓA | văn hóa |
 | 5 | **政治** | `せいじ` | CHÍNH TRỊ | chính trị |
 | 6 | **なさる** | `なさる` | - | -- cách biểu đạt kính trọng của する -- |
-| 7 | **適当** | `てきとう` | THÍCH ĐƯƠNG | sự phù hợp, sự phù hợp |
-| 8 | **よろしい** | `よろしい` | - | (hon.) tốt, được rồi, được rồi |
+| 7 | **適当** | `てきとう` | THÍCH ĐƯƠNG | sự phù hợp |
+| 8 | **よろしい** | `よろしい` | - | (hon.) tốt, được rồi |
 | 9 | **はず** | `はず` | - | lẽ ra phải như vậy |
 | 10 | **小説** | `しょうせつ` | TIỂU THUYẾT | tiểu thuyết |
 | 11 | **スーツ** | `スーツ` | - | bộ đồ |
@@ -47,18 +47,18 @@
 | **妹** | **MUỘI** | 8 | `まい` | `いもうと` | Em gái |
 | **新** | **TÂN** | 13 | `しん` | `あたら.しい, あら.た, あら-, にい-` | Mới |
 | **文** | **VĂN** | 4 | `ぶん, もん` | `ふみ, あや` | Câu văn, Văn học, Văn phong, Nghệ thuật |
-| **力** | **LỰC** | 2 | `りょく, りき, りい` | `ちから` | Sức mạnh, Sức mạnh, Mạnh mẽ, Căng thẳng |
+| **力** | **LỰC** | 2 | `りょく, りき, りい` | `ちから` | Sức mạnh, Mạnh mẽ, Căng thẳng |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
-- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
-- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
+### 16. ～ために (Để đạt mục đích / Vì nguyên nhân)
+- **Công thức:** `V-る` / `Nの` + `ために`
+- **Chức năng:** Diễn tả mục đích rõ ràng do chính chủ ngữ chủ động thực hiện (hai vế cùng chủ ngữ).
 - **Ví dụ:**
-  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
-     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
-  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
-     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+  1. 将来自分の店を持つために、今お金を貯めています。
+     *(Để tương lai mở được cửa hàng riêng, hiện tại tôi đang tiết kiệm tiền.)*
+  2. 健康のために、毎朝30分歩くようにしています。
+     *(Vì sức khỏe, tôi cố gắng đi bộ 30 phút mỗi sáng.)*
 
 ---
 
@@ -71,7 +71,7 @@
 1. **Ôn lại:** `建てる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たてる** · Hán–Việt: **KIẾN** — Nghĩa: **để xây dựng**
+Cách đọc: **たてる** · Hán–Việt: **KIẾN** — Nghĩa: **xây dựng**
 </details>
 
 2. **Ôn lại:** `建て`
@@ -107,7 +107,7 @@ Cách đọc: **ふべん** · Hán–Việt: **BẤT TIỆN** — Nghĩa: **s�
 7. **Ôn lại:** `送る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくる** · Hán–Việt: **TỐNG** — Nghĩa: **gửi đi, gửi đi**
+Cách đọc: **おくる** · Hán–Việt: **TỐNG** — Nghĩa: **gửi đi**
 </details>
 
 8. **Ôn lại:** `放送`
@@ -139,7 +139,7 @@ Cách đọc: **ぶんがく** · Hán–Việt: **VĂN HỌC** — Nghĩa: **v�
 4. **Việt → Nhật:** *văn hóa*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **文化** (`ぶんか`) · Hán–Việt: **VĂN HOÁ**
+Tiếng Nhật: **文化** (`ぶんか`) · Hán–Việt: **VĂN HÓA**
 </details>
 
 5. **Nhật → Việt:** `政治`
@@ -157,10 +157,10 @@ Tiếng Nhật: **なさる** (`なさる`)
 7. **Nhật → Việt:** `適当`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てきとう** · Hán–Việt: **THÍCH ĐƯƠNG** — Nghĩa: **sự phù hợp, sự phù hợp**
+Cách đọc: **てきとう** · Hán–Việt: **THÍCH ĐƯƠNG** — Nghĩa: **sự phù hợp**
 </details>
 
-8. **Việt → Nhật:** *(hon.) tốt, được rồi, được rồi*
+8. **Việt → Nhật:** *(hon.) tốt, được rồi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **よろしい** (`よろしい`)
@@ -201,7 +201,7 @@ Hán–Việt: **VĂN** · On: `ぶん, もん` · Kun: `ふみ, あや` · Ngh�
 4. Chữ **力** (2 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **LỰC** · On: `りょく, りき, りい` · Kun: `ちから` · Nghĩa: **Sức mạnh, Sức mạnh, Mạnh mẽ, Căng thẳng**
+Hán–Việt: **LỰC** · On: `りょく, りき, りい` · Kun: `ちから` · Nghĩa: **Sức mạnh, Mạnh mẽ, Căng thẳng**
 </details>
 
 ---

@@ -9,7 +9,7 @@
 ## 1. Checklist Thực hành 6 Ngày Trong Tuần (4 tiếng/ngày — Chủ Nhật nghỉ/ôn nhẹ)
 
 - [ ] **Phiên 1 — 00–20p/ngày:** Ôn hết thẻ **Anki** đến hạn + làm mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~12 từ + 2 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 73 từ · 13 Kanji)*.
+- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~19 từ + 4 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 115 từ · 23 Kanji)*.
 - [ ] **Phiên 1 — 75–120p/ngày:** Học ngữ pháp trọng tâm ở Mục 2.3 & mở rộng tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 - [ ] **Phiên 2 — 00–45p/ngày:** Tự đặt 15 câu ứng dụng + Đọc 1 bài *NHK News Web Easy* (kể lại miệng).
 - [ ] **Phiên 2 — 45–80p/ngày:** Luyện Nghe + Shadowing theo hướng dẫn Mục 4.
@@ -18,141 +18,193 @@
 
 ---
 
-## 2. Kiến thức Trọng tâm (73 từ · 13 Kanji)
+## 2. Kiến thức Trọng tâm (115 từ · 23 Kanji)
 
 ### 2.1. Danh sách Từ vựng (Chia sẵn 6 ngày Thứ 2 → Thứ 7, chống quá tải)
 
-#### Thứ 2 (13 từ)
+#### Thứ 2 (20 từ)
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **事件** | `じけん` | SỰ KIỆN | sự việc, sự việc, sự việc |
-| 2 | **条件** | `じょうけん` | ĐIỀU KIỆN | điều kiện, điều khoản |
-| 3 | **女優** | `じょゆう` | NỮA ƯU | nữ diễn viên |
-| 4 | **数** | `すう` | SỐ | con số, hình vẽ |
-| 5 | **数字** | `すうじ` | SỐ TỰ | chữ số, hình vẽ |
-| 6 | **優れる** | `すぐれる` | ƯU | vượt trội, vượt xa, vượt trội |
-| 7 | **政府** | `せいふ` | CHÍNH PHỦ | chính quyền, hành chính |
-| 8 | **数** | `かず` | SỐ | con số, con số, số lượng |
-| 9 | **数える** | `かぞえる` | SỐ | để đếm |
-| 10 | **過程** | `かてい` | QUÁ TRÌNH | quá trình |
-| 11 | **課程** | `かてい` | KHOÁ TRÌNH | khóa học, chương trình giảng dạy |
-| 12 | **完了** | `かんりょう` | HOÀN LIỄU | hoàn thành, kết luận |
-| 13 | **景気** | `けいき` | CẢNH KHÍ | điều kiện, trạng thái, kinh doanh (điều kiện) |
+| 1 | **作法** | `さほう` | TÁC PHÁP | cách cư xử, phép lịch sự, phép tắc |
+| 2 | **幸せ** | `しあわせ` | HẠNH | hạnh phúc, phước lành |
+| 3 | **就職** | `しゅうしょく` | TỰU CHỨC | tìm việc làm |
+| 4 | **手術** | `しゅじゅつ` | THỦ THUẬT | phẫu thuật |
+| 5 | **順番** | `じゅんばん` | THUẬN PHIÊN | lần lượt (theo hàng), thứ tự sự việc |
+| 6 | **職** | `しょく` | CHỨC | việc làm |
+| 7 | **職業** | `しょくぎょう` | CHỨC NGHIỆP | nghề nghiệp, kinh doanh |
+| 8 | **処理** | `しょり` | XỬ LÝ | xử lý |
+| 9 | **引退** | `いんたい` | DẪN THOÁI | nghỉ hưu |
+| 10 | **係** | `かかり` | HỆ | người phụ trách |
+| 11 | **義務** | `ぎむ` | NGHĨA VỤ | nghĩa vụ, trách nhiệm |
+| 12 | **芸術** | `げいじゅつ` | NGHỆ THUẬT | (mỹ thuật) nghệ thuật, nghệ thuật |
+| 13 | **憲法** | `けんぽう` | HIẾN PHÁP | hiến pháp |
+| 14 | **幸運** | `こううん` | HẠNH VẬN | chúc may mắn, tài lộc |
+| 15 | **混雑** | `こんざつ` | HỔN TẠP | sự nhầm lẫn, tắc nghẽn |
+| 16 | **幸い** | `さいわい` | HẠNH | may mắn thay |
+| 17 | **昨** | `さく` | TẠC | năm ngoái (năm), hôm qua |
+| 18 | **～観** | `かん` | QUAN | cảm giác, quan điểm |
+| 19 | **装置** | `そうち` | TRANG TRÍ | thiết bị, lắp đặt, bộ máy |
+| 20 | **退屈** | `たいくつ` | THOÁI KHUẤT | tẻ nhạt, nhàm chán |
 
-#### Thứ 3 (13 từ)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 14 | **広告** | `こうこく` | QUẢNG CÁO | quảng cáo |
-| 15 | **未来** | `みらい` | MÙI LAI | tương lai (căng thẳng cuộc sống) |
-| 16 | **優秀** | `ゆうしゅう` | ƯU TÚ | sự ưu việt, sự xuất sắc |
-| 17 | **列** | `れつ` | LIỆT | xếp hàng, hàng, hàng |
-| 18 | **列車** | `れっしゃ` | LIỆT XA | tàu (bình thường) |
-| 19 | **件** | `けん` | KIỆN | sự việc, vụ việc, mục |
-| 20 | **程度** | `ていど` | TRÌNH ĐỘ | mức độ, số lượng, mức độ |
-| 21 | **俳優** | `はいゆう` | ? ƯU | diễn viên, nữ diễn viên, người biểu diễn |
-| 22 | **風景** | `ふうけい` | PHONG CẢNH | phong cảnh |
-| 23 | **夫人** | `ふじん` | PHU NHÂN | vợ, bà, bà |
-| 24 | **申告** | `しんこく` | THÂN CÁO | báo cáo, tuyên bố |
-| 25 | **優** | `ゆう` | ƯU | ưu việt, cao cấp |
-| 26 | **旗** | `はた` | CỜ | lá cờ |
-
-#### Thứ 4 (13 từ)
+#### Thứ 3 (20 từ)
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 27 | **製造** | `せいぞう` | CHẾ TẠO | chế tạo, sản xuất |
-| 28 | **畑** | `はたけ` | ĐÈN | trường, bản vá |
-| 29 | **裁く** | `さばく` | TRÀI | để phán xét |
-| 30 | **推薦** | `すいせん` | SUY ? | khuyến nghị |
-| 31 | **柄** | `がら` | BÍNH | mẫu; xây dựng; nhân vật |
-| 32 | **金銭** | `きんせん` | KIM TIỀN | tiền, tiền mặt |
-| 33 | **波** | `なみ` | BA | làn sóng |
-| 34 | **上司** | `じょうし` | THƯỢNG TI | cấp trên của một người |
-| 35 | **唯** | `ただ` | DÕI | đơn thuần, duy nhất, đơn giản |
-| 36 | **量る** | `はかる` | - | đo, cân, khảo sát |
-| 37 | **セット** | `セット` | - | bộ |
-| 38 | **暖める** | `あたためる` | - | sưởi ấm (đối với ai/cái gì), làm nóng (đối với ai/cái gì) |
-| 39 | **駆ける** | `かける` | KHU | để chạy |
+| 21 | **務め** | `つとめ` | VỤ | nhiệm vụ |
+| 22 | **退く** | `どく` | THOÁI | rút lui |
+| 23 | **取り上げる** | `とりあげる` | THỦ THƯỢNG | cầm lên, nhặt lên, tịch thu |
+| 24 | **取れる** | `とれる` | THỦ | đi ra, được cởi ra |
+| 25 | **願い** | `ねがい` | NGUYỆN | mong muốn, yêu cầu |
+| 26 | **願う** | `ねがう` | NGUYỆN | mong muốn, yêu cầu |
+| 27 | **働き** | `はたらき` | ĐỘNG | công việc, lao động |
+| 28 | **不幸** | `ふこう` | BẤT HẠNH | bất hạnh, phiền muộn |
+| 29 | **法** | `ほう` | PHÁP | Đạo luật (luật: Đạo luật X) |
+| 30 | **方法** | `ほうほう` | PHƯƠNG PHÁP | phương pháp, phương tiện, kỹ thuật |
+| 31 | **正規** | `せいき` | CHÍNH QUY | thường xuyên, hợp pháp |
+| 32 | **退学** | `たいがく` | THOÁI HỌC | bỏ học |
+| 33 | **載る** | `のる` | TẢI | xuất hiện (trong bản in), được ghi lại |
+| 34 | **文** | `ぶん` | VĂN | câu |
+| 35 | **切れ** | `きれ` | THIẾT | vải, mảnh, cắt |
+| 36 | **ダイヤ** | `ダイヤ` | - | (đường sắt) lịch trình, kim cương |
+| 37 | **脂** | `あぶら` | CHI | chất béo |
+| 38 | **間隔** | `かんかく` | GIAN CÁCH | không gian, khoảng, SPC |
+| 39 | **ゲーム** | `ゲーム` | - | trò chơi |
+| 40 | **基** | `もと` | CƠ | cơ sở |
 
-#### Thứ 5 (13 từ)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 40 | **年齢** | `ねんれい` | NÊN LINH | tuổi, năm |
-| 41 | **検討** | `けんとう` | KIỂM THẢO | xem xét, kiểm tra, điều tra |
-| 42 | **厄介** | `やっかい` | ÁCH GIỚI | rắc rối, gánh nặng, sự quan tâm |
-| 43 | **酌む** | `くむ` | CHƯỚC | để phục vụ rượu sake |
-| 44 | **監督** | `かんとく` | GIÁM ĐỐC | giám sát, kiểm soát, đạo diễn (phim) |
-| 45 | **炎** | `ほのお` | VIÊM | ngọn lửa |
-| 46 | **きつい** | `きつい` | - | chặt chẽ, chặt chẽ, mãnh liệt |
-| 47 | **穀物** | `こくもつ` | CỐC VẬT | ngũ cốc, ngũ cốc, ngô |
-| 48 | **にっこり** | `にっこり` | - | mỉm cười ngọt ngào, mỉm cười, cười toe toét |
-| 49 | **哲学** | `てつがく` | TRIẾT HỌC | triết học |
-| 50 | **象** | `ぞう` | TƯỢNG | con voi |
-| 51 | **うがい** | `うがい` | - | súc miệng |
-| 52 | **振り** | `ふり` | CHẤN | phong cách, cách thức |
-
-#### Thứ 6 (13 từ)
+#### Thứ 4 (20 từ)
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 53 | **接ぐ** | `つぐ` | TIẾP | tham gia; ghép lại với nhau; để đặt (xương); ghép (cây) |
-| 54 | **出会い** | `であい` | XUẤT HỘI | cuộc gặp gỡ, cuộc gặp gỡ, cuộc gặp gỡ |
-| 55 | **少女** | `しょうじょ` | THIỂU NỮA | cô gái trẻ |
-| 56 | **癖** | `くせ` | - | một thói quen (thường là một thói quen xấu), tính đặc thù |
-| 57 | **賭ける** | `かける` | ĐỔ | đánh cược, mạo hiểm, đánh bạc |
-| 58 | **学者** | `がくしゃ` | HỌC GIẢ | học giả |
-| 59 | **挿す** | `さす` | SÁP | chèn vào, ghép vào |
-| 60 | **載る** | `のる` | TẢI | xuất hiện (trong bản in), được ghi lại |
-| 61 | **移動** | `いどう` | DỜI ĐỘNG | di cư, phong trào |
-| 62 | **肺** | `はい` | - | phổi |
-| 63 | **膳** | `ぜん` | - | (nhỏ) bàn, khay, bữa ăn |
-| 64 | **何とか** | `なんとか` | HÀ | bằng cách nào đó, dù thế nào đi nữa, bằng cách này hay cách khác |
-| 65 | **真剣** | `しんけん` | CHÂN KIẾM | sự nghiêm túc, sự nghiêm túc |
+| 41 | **スピーチ** | `スピーチ` | - | bài phát biểu |
+| 42 | **歌手** | `かしゅ` | CA THỦ | ca sĩ |
+| 43 | **譲る** | `ゆずる` | NHƯỢNG | chuyển giao, giao lại |
+| 44 | **器用** | `きよう` | KHÍ DỤNG | khéo léo |
+| 45 | **筋肉** | `きんにく` | GÂN NHỤC | cơ, gân |
+| 46 | **章** | `しょう` | CHƯƠNG | chương, mục, huy chương |
+| 47 | **豆** | `まめ` | ĐẬU | đậu, đậu Hà Lan |
+| 48 | **挿す** | `さす` | SÁP | chèn vào, ghép vào |
+| 49 | **訳** | `やく` | DỊCH | bản dịch |
+| 50 | **愉快** | `ゆかい` | RỦ KHOÁI | dễ chịu, hạnh phúc |
+| 51 | **がっかり** | `がっかり` | - | cảm thấy thất vọng, chán nản, mất lòng |
+| 52 | **動詞** | `どうし` | ĐỘNG TỪ | động từ |
+| 53 | **酢** | `す` | TẠC | giấm |
+| 54 | **そのうえ** | `そのうえ` | - | ngoài ra, hơn nữa |
+| 55 | **集団** | `しゅうだん` | TẬP ĐOÀN | nhóm, khối lượng |
+| 56 | **運転** | `うんてん` | VẬN CHUYỂN | vận hành, lái xe |
+| 57 | **独立** | `どくりつ` | ĐỘC LẬP | độc lập (ví dụ: Ngày Ind.), tự hỗ trợ |
+| 58 | **起源** | `きげん` | KHỞI NGUỒN | nguồn gốc, sự khởi đầu, sự trỗi dậy |
+| 59 | **チーズ** | `チーズ` | - | phô mai |
+| 60 | **ボーイ** | `ボーイ` | - | người khuân vác, cậu bé |
 
-#### Thứ 7 (8 từ)
+#### Thứ 5 (20 từ)
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 66 | **派手** | `はで` | PHÁI THỦ | lòe loẹt, lòe loẹt, lòe loẹt |
-| 67 | **粉** | `こな` | PHẤN | bột, bột |
-| 68 | **版** | `はん` | BẢN | ấn bản |
-| 69 | **批評** | `ひひょう` | PHÊ BÌNH | phê bình, phê bình, bình luận |
-| 70 | **話題** | `わだい` | THOẠI ĐỀ | chủ đề, chủ đề |
-| 71 | **借り** | `かり` | TÁ | vay, nợ, cho vay |
-| 72 | **視覚** | `しかく` | THỊ GIÁC | thị giác, thị giác |
-| 73 | **訓** | `くん` | HUẤN | cách đọc tiếng Nhật bản địa của một ký tự Trung Quốc |
+| 61 | **意志** | `いし` | Ý CHÍ | ý chí |
+| 62 | **訓練** | `くんれん` | HUẤN LUYỆN | luyện tập, rèn luyện |
+| 63 | **缶** | `かん` | PHẪU | lon, thiếc |
+| 64 | **それぞれ** | `それぞれ` | - | mỗi, tương ứng |
+| 65 | **飽きる** | `あきる` | BÃO | chán, mất hứng thú với |
+| 66 | **詳しい** | `くわしい` | TƯỜNG | chi tiết, đầy, chính xác |
+| 67 | **映る** | `うつる` | ÁNH | được phản ánh, đi ra (ảnh) |
+| 68 | **湿気** | `しっけ` | THẤP KHÍ | độ ẩm |
+| 69 | **釣** | `つり` | ĐIẾU | câu cá |
+| 70 | **ライター** | `ライター` | - | nhẹ hơn, nhà văn |
+| 71 | **影** | `かげ` | ẢNH | bóng râm, bóng tối, phía bên kia |
+| 72 | **率** | `りつ` | SUẤT | tỷ lệ |
+| 73 | **エネルギー** | `エネルギー` | - | năng lượng (GER: năng lượng) |
+| 74 | **大半** | `たいはん` | ĐẠI BÁN | hầu hết, đa số |
+| 75 | **ケース** | `ケース` | - | trường hợp |
+| 76 | **濠** | `ほり` | HÀO | hào nước |
+| 77 | **宗教** | `しゅうきょう` | TÔNG GIÁO | tôn giáo |
+| 78 | **弱まる** | `よわまる` | NHƯỢC | suy yếu, hốc hác, chán nản |
+| 79 | **ブレーキ** | `ブレーキ` | - | một phanh |
+| 80 | **馴らす** | `ならす` | THUẦN | thuần hóa |
+
+#### Thứ 6 (20 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 81 | **扱う** | `あつかう` | GẮP | xử lý, giải quyết |
+| 82 | **やがて** | `やがて` | - | trước đó không lâu, sớm, ở độ dài |
+| 83 | **図書** | `としょ` | ĐỒ THƯ | cuốn sách |
+| 84 | **辛い** | `つらい` | TÂN | đau đớn, tan nát cõi lòng |
+| 85 | **今に** | `いまに` | KIM | Chẳng bao lâu, chẳng bao lâu nữa |
+| 86 | **悔しい** | `くやしい` | HỐI | đáng tiếc |
+| 87 | **こんにちは** | `こんにちは` | - | xin chào, chúc một ngày tốt lành (chào ban ngày) |
+| 88 | **換える** | `かえる` | HOÁN | trao đổi, thay thế |
+| 89 | **国語** | `こくご` | QUỐC NGỮ | ngôn ngữ quốc gia |
+| 90 | **目的** | `もくてき` | MỤC ĐÍCH | mục đích, mục tiêu |
+| 91 | **翼** | `つばさ` | DỰC | cánh |
+| 92 | **型** | `かた` | HÌNH | khuôn mẫu, kiểu dáng |
+| 93 | **ラケット** | `ラケット` | - | vợt |
+| 94 | **クリスマス** | `クリスマス` | - | Giáng sinh |
+| 95 | **著者** | `ちょしゃ` | TRỨ GIẢ | tác giả, nhà văn |
+| 96 | **剥く** | `むく` | BÓC | lột da |
+| 97 | **帰す** | `かえす` | QUY | gửi lại |
+| 98 | **自己** | `じこ` | TỰ KỈ | bản thân, chính mình |
+| 99 | **床** | `ゆか` | SÀNG | tầng |
+| 100 | **同時** | `どうじ` | ĐỒNG THỜI | đồng thời(ly), cùng lúc |
+
+#### Thứ 7 (15 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 101 | **行儀** | `ぎょうぎ` | HÀNH NGHI | cách cư xử |
+| 102 | **まるで** | `まるで` | - | giống như |
+| 103 | **旧** | `きゅう` | CỰU | cựu |
+| 104 | **逆** | `ぎゃく` | NGHỊCH | ngược lại |
+| 105 | **まあ** | `まあ` | - | well (dùng khi đưa ra lời phát biểu khiêm tốn hoặc do dự) |
+| 106 | **蒸す** | `むす` | CHƯNG | hấp, làm thuốc đắp, làm oi bức |
+| 107 | **枠** | `わく` | QUỐC TỰ (KHUNG) | khung, trượt |
+| 108 | **皮** | `かわ` | BÌ | da |
+| 109 | **オフィス** | `オフィス` | - | văn phòng |
+| 110 | **アップ** | `アップ` | - | lên |
+| 111 | **小包** | `こづつみ` | TIỂU BAO | bưu kiện, gói hàng |
+| 112 | **刺激** | `しげき` | THÍCH KHÍCH | sự kích thích, sự thúc đẩy, sự khuyến khích |
+| 113 | **近視** | `きんし` | CẬN THỊ | cận thị |
+| 114 | **板** | `いた` | VÁN | tấm ván |
+| 115 | **凍る** | `こおる` | ĐÔNG | đông lại |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **景** | **CẢNH** | 12 | `けい` | `-` | Phong cảnh, Quang cảnh |
-| **件** | **KIỆN** | 6 | `けん` | `くだん` | Vụ, Vụ, Vụ, Vụ |
-| **薬** | **DƯỢC** | 16 | `やく` | `くすり` | Thuốc, Hóa chất, Men, Thuốc súng |
-| **首** | **THỦ** | 9 | `しゅ` | `くび` | Cổ, Bộ đếm bài hát và bài thơ |
-| **夫** | **PHU** | 4 | `ふ, ふう, ぶ` | `おっと, それ` | Chồng, Đàn Ông |
-| **数** | **SỐ** | 13 | `すう, す, さく, そく, しゅ` | `かず, かぞ.える, しばしば, せ.める, わずらわ.しい` | Số lượng, Sức mạnh, Vận mệnh, Quy luật |
-| **程** | **TRÌNH** | 12 | `てい` | `ほど, -ほど` | Mức độ, mức độ, luật, công thức |
-| **優** | **ƯU** | 17 | `ゆう, う` | `やさ.しい, すぐ.れる, まさ.る` | Dịu dàng, Excel, Vượt trội, Diễn viên |
-| **告** | **CÁO** | 7 | `こく` | `つ.げる` | Mặc khải, Kể, Thông báo, Thông báo |
-| **完** | **HOÀN** | 7 | `かん` | `-` | Hoàn hảo, Hoàn thành, Kết thúc |
-| **未** | **MÙI** | 5 | `み, び` | `いま.だ, ま.だ, ひつじ` | Un-, Chưa, Cho đến nay, Vẫn |
-| **政** | **CHÍNH** | 9 | `せい, しょう` | `まつりごと, まん` | Chính trị, Chính phủ |
-| **列** | **LIỆT** | 6 | `れつ, れ` | `-` | Tệp, Hàng, Xếp hạng, Cấp |
+| **務** | **VỤ** | 11 | `む` | `つと.める` | Nhiệm vụ |
+| **規** | **QUY** | 11 | `き` | `-` | Tiêu chuẩn, thước đo |
+| **処** | **XỬ** | 5 | `しょ` | `ところ, -こ, お.る` | Vứt bỏ, quản lý, xử lý, tuyên án |
+| **働** | **ĐỘNG** | 13 | `どう` | `はたら.く` | Công việc, (kokuji) |
+| **耳** | **NHĨ** | 6 | `じ` | `みみ` | Tai |
+| **職** | **CHỨC** | 18 | `しょく, そく` | `-` | Chức vụ, Việc làm, Công việc |
+| **法** | **PHÁP** | 8 | `ほう, はっ, ほっ, ふらん` | `のり` | Phương pháp, Luật, Quy tắc, Nguyên tắc |
+| **退** | **THOÁI** | 9 | `たい` | `しりぞ.く, しりぞ.ける, ひ.く, の.く, の.ける, ど.く` | Rút lui, từ chức |
+| **昔** | **TÍCH** | 8 | `せき, しゃく` | `むかし` | Ngày xửa ngày xưa, Cổ xưa, Ngày xưa |
+| **雑** | **TẠP** | 14 | `ざつ, ぞう` | `まじ.える, まじ.る` | Linh tinh |
+| **術** | **THUẬT** | 11 | `じゅつ` | `すべ` | Nghệ thuật, Kỹ thuật, Kỹ năng, Phương tiện |
+| **箱** | **RƯƠNG** | 15 | `そう` | `はこ` | Hộp, Rương, Thùng |
+| **彼** | **BỈ** | 8 | `ひ` | `かれ, かの, か.の` | Anh, Cái Đó, Cái |
+| **願** | **NGUYỆN** | 19 | `がん` | `ねが.う, -ねがい` | Lời thỉnh cầu, yêu cầu, lời thề, mong muốn |
+| **恥** | **SỈ** | 10 | `ち` | `は.じる, はじ, は.じらう, は.ずかしい` | Nhục nhã |
+| **幸** | **HẠNH** | 8 | `こう` | `さいわ.い, さち, しあわ.せ` | Hạnh phúc, phước lành, may mắn |
+| **係** | **HỆ** | 9 | `けい` | `かか.る, かかり, -がかり, かか.わる` | Người phụ trách, người kết nối, nghĩa vụ, mối quan tâm của bản thân |
+| **取** | **THỦ** | 8 | `しゅ` | `と.る, と.り, と.り-, とり, -ど.り` | Lấy |
+| **番** | **PHIÊN** | 12 | `ばん` | `つが.い` | Lần lượt, số trong dãy A |
+| **置** | **TRÍ** | 13 | `ち` | `お.く, -お.き` | Đặt, Đặt cọc |
+| **観** | **QUAN** | 18 | `かん` | `み.る, しめ.す` | Ngoại hình, diện mạo, tình trạng |
+| **港** | **CẢNG** | 12 | `こう` | `みなと` | Bến cảng |
+| **昨** | **TẠC** | 9 | `さく` | `-` | Hôm qua, trước đó |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 21. ～かもしれない (Có lẽ là / Biết đâu...)
-- **Cấu trúc:** `Thể thường (bỏ だ) + かもしれない`
-- **Sắc thái:** Khả năng xảy ra khoảng 50%, không chắc chắn.
+### 27. ～について (Về chủ đề...)
+- **Cấu trúc:** `N + について（は / の + N）`
+- **Sắc thái:** Nêu chủ đề trung tâm khi nói, viết, suy nghĩ hoặc điều tra.
 - **Ví dụ:**
-  1. 渋滞しているので、約束の時間に少し遅れる**かもしれない**。
-     *(Vì đang tắc đường nên có lẽ tôi sẽ trễ giờ hẹn một chút.)*
-  2. この方法は一見難しそうだが、慣れれば簡単**かもしれない**。
-     *(Cách này nhìn qua có vẻ khó, nhưng quen rồi biết đâu lại dễ.)*
+  1. 今日の会議では、来期の販売戦略**について**話し合います。
+     *(Trong cuộc họp hôm nay, chúng ta sẽ bàn về chiến lược bán hàng kỳ tới.)*
+  2. 日本の働き方**について**のレポートを書いている。
+     *(Tôi đang viết báo cáo về phong cách làm việc của Nhật Bản.)*
 
 ---
 
@@ -162,152 +214,128 @@
 
 ### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
 
-1. **Ôn lại:** `参加`
+1. **Ôn lại:** `酸性`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さんか** · Hán–Việt: **THAM GIA** — Nghĩa: **sự tham gia**
+Cách đọc: **さんせい** · Hán–Việt: **TOAN TÍNH** — Nghĩa: **độ axit**
 </details>
 
-2. **Ôn lại:** `ジェット機`
+2. **Ôn lại:** `住民`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ジェットき** · Hán–Việt: **CƠ** — Nghĩa: **máy bay phản lực**
+Cách đọc: **じゅうみん** · Hán–Việt: **TRÚ DÂN** — Nghĩa: **cư dân**
 </details>
 
-3. **Ôn lại:** `支給`
+3. **Ôn lại:** `障害`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しきゅう** · Hán–Việt: **CHI CẤP** — Nghĩa: **sự thanh toán, trợ cấp**
+Cách đọc: **しょうがい** · Hán–Việt: **CHƯỚNG HẠI** — Nghĩa: **trở ngại**
 </details>
 
-4. **Ôn lại:** `自殺`
+4. **Ôn lại:** `上達`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じさつ** · Hán–Việt: **TỰ SÁT** — Nghĩa: **tự tử**
-</details>
-
-5. **Ôn lại:** `済ませる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すませる** · Hán–Việt: **TẾ** — Nghĩa: **sắp hoàn thành**
-</details>
-
-6. **Ôn lại:** `積極的`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せっきょくてき** · Hán–Việt: **TÍCH CỰC ĐÍCH** — Nghĩa: **tích cực, tích cực, chủ động**
-</details>
-
-7. **Ôn lại:** `医師`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いし** · Hán–Việt: **Y SƯ** — Nghĩa: **bác sĩ, bác sĩ**
-</details>
-
-8. **Ôn lại:** `受け取る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うけとる** · Hán–Việt: **THỤ THỦ** — Nghĩa: **nhận, nhận, chấp nhận**
+Cách đọc: **じょうたつ** · Hán–Việt: **THƯỢNG ĐẠT** — Nghĩa: **cải tiến, tiến bộ**
 </details>
 
 ### Flashcard Từ mới buổi này
 
-1. **Nhật → Việt:** `事件`
+1. **Nhật → Việt:** `作法`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じけん** · Hán–Việt: **SỰ KIỆN** — Nghĩa: **sự việc, sự việc, sự việc**
+Cách đọc: **さほう** · Hán–Việt: **TÁC PHÁP** — Nghĩa: **cách cư xử, phép lịch sự, phép tắc**
 </details>
 
-2. **Việt → Nhật:** *điều kiện, điều khoản*
+2. **Việt → Nhật:** *hạnh phúc, phước lành*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **条件** (`じょうけん`) · Hán–Việt: **ĐIỀU KIỆN**
+Tiếng Nhật: **幸せ** (`しあわせ`) · Hán–Việt: **HẠNH**
 </details>
 
-3. **Nhật → Việt:** `女優`
+3. **Nhật → Việt:** `就職`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じょゆう** · Hán–Việt: **NỮA ƯU** — Nghĩa: **nữ diễn viên**
+Cách đọc: **しゅうしょく** · Hán–Việt: **TỰU CHỨC** — Nghĩa: **tìm việc làm**
 </details>
 
-4. **Việt → Nhật:** *con số, hình vẽ*
+4. **Việt → Nhật:** *phẫu thuật*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **数** (`すう`) · Hán–Việt: **SỐ**
+Tiếng Nhật: **手術** (`しゅじゅつ`) · Hán–Việt: **THỦ THUẬT**
 </details>
 
-5. **Nhật → Việt:** `数字`
+5. **Nhật → Việt:** `順番`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すうじ** · Hán–Việt: **SỐ TỰ** — Nghĩa: **chữ số, hình vẽ**
+Cách đọc: **じゅんばん** · Hán–Việt: **THUẬN PHIÊN** — Nghĩa: **lần lượt (theo hàng), thứ tự sự việc**
 </details>
 
-6. **Việt → Nhật:** *vượt trội, vượt xa, vượt trội*
+6. **Việt → Nhật:** *việc làm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **優れる** (`すぐれる`) · Hán–Việt: **ƯU**
+Tiếng Nhật: **職** (`しょく`) · Hán–Việt: **CHỨC**
 </details>
 
-7. **Nhật → Việt:** `政府`
+7. **Nhật → Việt:** `職業`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せいふ** · Hán–Việt: **CHÍNH PHỦ** — Nghĩa: **chính quyền, hành chính**
+Cách đọc: **しょくぎょう** · Hán–Việt: **CHỨC NGHIỆP** — Nghĩa: **nghề nghiệp, kinh doanh**
 </details>
 
-8. **Việt → Nhật:** *con số, con số, số lượng*
+8. **Việt → Nhật:** *xử lý*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **数** (`かず`) · Hán–Việt: **SỐ**
+Tiếng Nhật: **処理** (`しょり`) · Hán–Việt: **XỬ LÝ**
 </details>
 
-9. **Nhật → Việt:** `数える`
+9. **Nhật → Việt:** `引退`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かぞえる** · Hán–Việt: **SỐ** — Nghĩa: **để đếm**
+Cách đọc: **いんたい** · Hán–Việt: **DẪN THOÁI** — Nghĩa: **nghỉ hưu**
 </details>
 
-10. **Việt → Nhật:** *quá trình*
+10. **Việt → Nhật:** *người phụ trách*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **過程** (`かてい`) · Hán–Việt: **QUÁ TRÌNH**
+Tiếng Nhật: **係** (`かかり`) · Hán–Việt: **HỆ**
 </details>
 
 ### Flashcard Kanji buổi này
 
-1. Chữ **景** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+1. Chữ **務** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CẢNH** · On: `けい` · Kun: `-` · Nghĩa: **Phong cảnh, Quang cảnh**
+Hán–Việt: **VỤ** · On: `む` · Kun: `つと.める` · Nghĩa: **Nhiệm vụ**
 </details>
 
-2. Chữ **件** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+2. Chữ **規** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KIỆN** · On: `けん` · Kun: `くだん` · Nghĩa: **Vụ, Vụ, Vụ, Vụ**
+Hán–Việt: **QUY** · On: `き` · Kun: `-` · Nghĩa: **Tiêu chuẩn, thước đo**
 </details>
 
-3. Chữ **薬** (16 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+3. Chữ **処** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DƯỢC** · On: `やく` · Kun: `くすり` · Nghĩa: **Thuốc, Hóa chất, Men, Thuốc súng**
+Hán–Việt: **XỬ** · On: `しょ` · Kun: `ところ, -こ, お.る` · Nghĩa: **Vứt bỏ, quản lý, xử lý, tuyên án**
 </details>
 
-4. Chữ **首** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+4. Chữ **働** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THỦ** · On: `しゅ` · Kun: `くび` · Nghĩa: **Cổ, Bộ đếm bài hát và bài thơ**
+Hán–Việt: **ĐỘNG** · On: `どう` · Kun: `はたら.く` · Nghĩa: **Công việc, (kokuji)**
 </details>
 
-5. Chữ **夫** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+5. Chữ **耳** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **PHU** · On: `ふ, ふう, ぶ` · Kun: `おっと, それ` · Nghĩa: **Chồng, Đàn Ông**
+Hán–Việt: **NHĨ** · On: `じ` · Kun: `みみ` · Nghĩa: **Tai**
 </details>
 
-6. Chữ **数** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+6. Chữ **職** (18 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **SỐ** · On: `すう, す, さく, そく, しゅ` · Kun: `かず, かぞ.える, しばしば, せ.める, わずらわ.しい` · Nghĩa: **Số lượng, Sức mạnh, Vận mệnh, Quy luật**
+Hán–Việt: **CHỨC** · On: `しょく, そく` · Kun: `-` · Nghĩa: **Chức vụ, Việc làm, Công việc**
 </details>
 
 ---

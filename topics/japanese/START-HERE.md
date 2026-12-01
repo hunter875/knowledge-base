@@ -68,7 +68,7 @@
 | **Chữ cái & Số đếm** | [Kana, Phát âm & Trọng âm](./N5/00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](./N5/01_Vocabulary/Word_List/luong-tu-va-so-dem.md) |
 | **Từ vựng & Kanji (VI + Hán–Việt)** | [**Full 718 Từ N5**](./N5/01_Vocabulary/Word_List/full-tu-vung-n5.md) · [**Full 79 Kanji N5**](./N5/02_Kanji/full-kanji-n5.md) · [Ôn nhanh 160 Từ](./N5/01_Vocabulary/Word_List/tu-vung-n5-cot-loi.md) · [Ôn nhanh 100 Kanji](./N5/02_Kanji/100-kanji-n5-cot-loi.md) |
 | **Ngữ pháp & Trợ từ** | [25 Mẫu câu N5](./N5/03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](./N5/03_Grammar/Grammar_List/tro-tu-n5.md) |
-| **Nói, Viết & Luyện tập** | [6 Hội thoại N5](./N5/07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](./N5/08_Writing/bai-tap-viet-n5.md) · [25 Câu Tự kiểm tra](./N5/09_Exercises/bai-tap-tu-kiem-tra-n5.md) |
+| **Đọc, Nói, Viết & Luyện tập** | [5 Bài Đọc N5](./N5/05_Reading/doc-hieu-n5-5-doan-ngan.md) · [6 Hội thoại N5](./N5/07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](./N5/08_Writing/bai-tap-viet-n5.md) · [25 Câu Tự kiểm tra](./N5/09_Exercises/bai-tap-tu-kiem-tra-n5.md) |
 | **Thi thử & Sổ lỗi** | [**Kho 10 Đề Thi thử N5 (Có Audio MP3)**](./N5/10_Mock_Exams/_index.md) · [Sổ Lỗi Sai N5](./N5/11_Error_Log/error-log.md) |
 
 ### C. Kho N4 (Giao tiếp & Chia thể — Tháng 3–5)

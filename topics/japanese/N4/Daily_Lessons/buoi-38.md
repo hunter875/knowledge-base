@@ -38,28 +38,28 @@
 | 12 | **数学** | `すうがく` | SỐ HỌC | toán học |
 | 13 | **中々** | `なかなか` | TRUNG | rất, đáng kể, khá |
 | 14 | **星** | `ほし` | TINH | sao |
-| 15 | **この頃** | `このごろ` | KHOẢNH | ngày nay, ngày nay |
-| 16 | **連絡** | `れんらく` | LIÊN RẠC | giao tiếp, liên lạc, kết nối |
+| 15 | **この頃** | `このごろ` | KHOẢNH | ngày nay |
+| 16 | **連絡** | `れんらく` | LIÊN LẠC | giao tiếp, liên lạc, kết nối |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **験** | **NGHIỆM** | 18 | `けん, げん` | `あかし, しるし, ため.す, ためし` | Xác minh, Hiệu lực, Thử nghiệm |
-| **強** | **CÀNG** | 11 | `きょう, ごう` | `つよ.い, つよ.まる, つよ.める, し.いる, こわ.い` | Mạnh mẽ |
+| **強** | **CƯỜNG** | 11 | `きょう, ごう` | `つよ.い, つよ.まる, つよ.める, し.いる, こわ.い` | Mạnh mẽ |
 | **町** | **ĐINH** | 7 | `ちょう` | `まち` | Thị trấn, làng, khu phố, đường phố |
-| **院** | **VIỆN** | 10 | `いん` | `-` | Viện, viện, chùa, dinh thự |
+| **院** | **VIỆN** | 10 | `いん` | `-` | Viện, chùa, dinh thự |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 20. Thể bị động: V-られる (Bị / Được tác động)
-- **Công thức:** Nhóm I: `う`→`あ+れる` (`う`→`われる`) | Nhóm II: `る`→`られる` | `する`→`される`, `来る`→`こられる`
-- **Chức năng:** Diễn tả chủ ngữ chịu tác động từ người/vật khác (thường kèm sắc thái bị làm phiền, hoặc câu khách quan về sáng chế/xây dựng).
+### 24. ～そうだ (Trông có vẻ - Phỏng đoán trực quan)
+- **Công thức:** `V-ます (bỏ ます)` / `Aい (bỏ い)` / `Aな (bỏ な)` + `そうだ` *(Ngoại lệ: `いい` → `よさそうだ`, `ない` → `なさそうだ`)*
+- **Chức năng:** Dự đoán điều sắp xảy ra hoặc nhận xét tính chất dựa trên những gì mắt thấy tai nghe ngay trước mắt.
 - **Ví dụ:**
-  1. 満員電車で隣の人に足を踏まれました。
-     *(Tôi bị người bên cạnh giẫm lên chân trên chuyến tàu đông nghịt.)*
-  2. このお寺は500年前に建てられました。
-     *(Ngôi chùa này được xây dựng từ 500 năm trước.)*
+  1. 空が暗くなってきましたね。今にも雨が降りそうです。
+     *(Trời tối sầm lại rồi nhỉ. Trông như sắp mưa đến nơi rồi.)*
+  2. このケーキ、とても美味しそうですね。
+     *(Cái bánh kem này trông có vẻ ngon quá nhỉ.)*
 
 ---
 
@@ -78,7 +78,7 @@ Cách đọc: **うんてんする** · Hán–Việt: **VẬN CHUYỂN** — Ng
 2. **Ôn lại:** `運ぶ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はこぶ** · Hán–Việt: **VẬN** — Nghĩa: **vận chuyển, vận chuyển**
+Cách đọc: **はこぶ** · Hán–Việt: **VẬN** — Nghĩa: **vận chuyển**
 </details>
 
 3. **Ôn lại:** `集める`
@@ -114,7 +114,7 @@ Cách đọc: **ぶんがく** · Hán–Việt: **VĂN HỌC** — Nghĩa: **v�
 8. **Ôn lại:** `文化`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんか** · Hán–Việt: **VĂN HOÁ** — Nghĩa: **văn hóa**
+Cách đọc: **ぶんか** · Hán–Việt: **VĂN HÓA** — Nghĩa: **văn hóa**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -190,7 +190,7 @@ Hán–Việt: **NGHIỆM** · On: `けん, げん` · Kun: `あかし, しる�
 2. Chữ **強** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CÀNG** · On: `きょう, ごう` · Kun: `つよ.い, つよ.まる, つよ.める, し.いる, こわ.い` · Nghĩa: **Mạnh mẽ**
+Hán–Việt: **CƯỜNG** · On: `きょう, ごう` · Kun: `つよ.い, つよ.まる, つよ.める, し.いる, こわ.い` · Nghĩa: **Mạnh mẽ**
 </details>
 
 3. Chữ **町** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
@@ -202,7 +202,7 @@ Hán–Việt: **ĐINH** · On: `ちょう` · Kun: `まち` · Nghĩa: **Thị 
 4. Chữ **院** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VIỆN** · On: `いん` · Kun: `-` · Nghĩa: **Viện, viện, chùa, dinh thự**
+Hán–Việt: **VIỆN** · On: `いん` · Kun: `-` · Nghĩa: **Viện, chùa, dinh thự**
 </details>
 
 ---

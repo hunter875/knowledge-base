@@ -25,41 +25,41 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **運転** | `うんてんする` | VẬN CHUYỂN | lái xe |
-| 2 | **運ぶ** | `はこぶ` | VẬN | vận chuyển, vận chuyển |
+| 2 | **運ぶ** | `はこぶ` | VẬN | vận chuyển |
 | 3 | **集める** | `あつめる` | TẬP | thu thập, tập hợp (v.t.), tập hợp |
 | 4 | **出発** | `しゅっぱつする` | XUẤT PHÁT | khởi hành |
 | 5 | **集まる** | `あつまる` | TẬP | thu thập (v.i.), thu thập |
 | 6 | **天気予報** | `てんきよほう` | THIÊN KHÍ DỰ BÁO | dự báo thời tiết |
 | 7 | **受付** | `うけつけ` | THỤ PHÓ | bàn tiếp tân |
-| 8 | **深い** | `ふかい` | THÂM | sâu sắc, sâu sắc |
-| 9 | **選ぶ** | `えらぶ` | TUYỂN | để lựa chọn; để chọn |
+| 8 | **深い** | `ふかい` | THÂM | sâu sắc |
+| 9 | **選ぶ** | `えらぶ` | TUYỂN | lựa chọn, để chọn |
 | 10 | **アメリカ** | `アメリカ` | - | Châu Mỹ, Hoa Kỳ |
 | 11 | **それで** | `それで` | - | và (conj.), do đó, vì thế |
 | 12 | **～まま** | `～まま` | - | như vậy |
-| 13 | **折る** | `おる` | CHIẾT | bẻ gãy, bẻ gãy; uốn cong |
+| 13 | **折る** | `おる` | CHIẾT | bẻ gãy, uốn cong |
 | 14 | **御～** | `ご～` | NGỰ | vinh dự ~ |
 | 15 | **毛** | `け` | MAO | tóc, lông thú |
-| 16 | **オーバー** | `オーバー` | - | áo khoác ngoài; quá, vượt quá, cường điệu |
+| 16 | **オーバー** | `オーバー` | - | áo khoác ngoài, quá, vượt quá, cường điệu |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **運** | **VẬN** | 12 | `うん` | `はこ.ぶ` | Mang theo, May mắn, Định mệnh, Định mệnh |
-| **集** | **TẬP** | 12 | `しゅう` | `あつ.まる, あつ.める, つど.う` | Tập hợp, Gặp gỡ, Tập hợp, Bầy đàn |
-| **店** | **ĐIẾM** | 8 | `てん` | `みせ, たな` | Cửa hàng, cửa hàng |
+| **運** | **VẬN** | 12 | `うん` | `はこ.ぶ` | Mang theo, May mắn, Định mệnh |
+| **集** | **TẬP** | 12 | `しゅう` | `あつ.まる, あつ.める, つど.う` | Tập hợp, Gặp gỡ, Bầy đàn |
+| **店** | **ĐIẾM** | 8 | `てん` | `みせ, たな` | Cửa hàng |
 | **発** | **PHÁT** | 9 | `はつ, ほつ` | `た.つ, あば.く, おこ.る, つか.わす, はな.つ` | Khởi hành, Giải ngũ, Xuất bản, Phát hành |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
+### 24. ～そうだ (Trông có vẻ - Phỏng đoán trực quan)
+- **Công thức:** `V-ます (bỏ ます)` / `Aい (bỏ い)` / `Aな (bỏ な)` + `そうだ` *(Ngoại lệ: `いい` → `よさそうだ`, `ない` → `なさそうだ`)*
+- **Chức năng:** Dự đoán điều sắp xảy ra hoặc nhận xét tính chất dựa trên những gì mắt thấy tai nghe ngay trước mắt.
 - **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
+  1. 空が暗くなってきましたね。今にも雨が降りそうです。
+     *(Trời tối sầm lại rồi nhỉ. Trông như sắp mưa đến nơi rồi.)*
+  2. このケーキ、とても美味しそうですね。
+     *(Cái bánh kem này trông có vẻ ngon quá nhỉ.)*
 
 ---
 
@@ -72,7 +72,7 @@
 1. **Ôn lại:** `建てる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たてる** · Hán–Việt: **KIẾN** — Nghĩa: **để xây dựng**
+Cách đọc: **たてる** · Hán–Việt: **KIẾN** — Nghĩa: **xây dựng**
 </details>
 
 2. **Ôn lại:** `建て`
@@ -101,7 +101,7 @@ Cách đọc: **いない** · Hán–Việt: **DĨ NỘI** — Nghĩa: **bên t
 Cách đọc: **うんてんする** · Hán–Việt: **VẬN CHUYỂN** — Nghĩa: **lái xe**
 </details>
 
-2. **Việt → Nhật:** *vận chuyển, vận chuyển*
+2. **Việt → Nhật:** *vận chuyển*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **運ぶ** (`はこぶ`) · Hán–Việt: **VẬN**
@@ -137,7 +137,7 @@ Tiếng Nhật: **天気予報** (`てんきよほう`) · Hán–Việt: **THI�
 Cách đọc: **うけつけ** · Hán–Việt: **THỤ PHÓ** — Nghĩa: **bàn tiếp tân**
 </details>
 
-8. **Việt → Nhật:** *sâu sắc, sâu sắc*
+8. **Việt → Nhật:** *sâu sắc*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **深い** (`ふかい`) · Hán–Việt: **THÂM**
@@ -146,7 +146,7 @@ Tiếng Nhật: **深い** (`ふかい`) · Hán–Việt: **THÂM**
 9. **Nhật → Việt:** `選ぶ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えらぶ** · Hán–Việt: **TUYỂN** — Nghĩa: **để lựa chọn; để chọn**
+Cách đọc: **えらぶ** · Hán–Việt: **TUYỂN** — Nghĩa: **lựa chọn, để chọn**
 </details>
 
 10. **Việt → Nhật:** *Châu Mỹ, Hoa Kỳ*
@@ -160,19 +160,19 @@ Tiếng Nhật: **アメリカ** (`アメリカ`)
 1. Chữ **運** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VẬN** · On: `うん` · Kun: `はこ.ぶ` · Nghĩa: **Mang theo, May mắn, Định mệnh, Định mệnh**
+Hán–Việt: **VẬN** · On: `うん` · Kun: `はこ.ぶ` · Nghĩa: **Mang theo, May mắn, Định mệnh**
 </details>
 
 2. Chữ **集** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TẬP** · On: `しゅう` · Kun: `あつ.まる, あつ.める, つど.う` · Nghĩa: **Tập hợp, Gặp gỡ, Tập hợp, Bầy đàn**
+Hán–Việt: **TẬP** · On: `しゅう` · Kun: `あつ.まる, あつ.める, つど.う` · Nghĩa: **Tập hợp, Gặp gỡ, Bầy đàn**
 </details>
 
 3. Chữ **店** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐIẾM** · On: `てん` · Kun: `みせ, たな` · Nghĩa: **Cửa hàng, cửa hàng**
+Hán–Việt: **ĐIẾM** · On: `てん` · Kun: `みせ, たな` · Nghĩa: **Cửa hàng**
 </details>
 
 4. Chữ **発** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

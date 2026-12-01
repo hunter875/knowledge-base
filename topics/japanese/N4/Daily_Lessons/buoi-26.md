@@ -25,20 +25,20 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **真面目** | `まじめ` | CHÂN DIỆN MỤC | siêng năng, nghiêm túc |
-| 2 | **急行** | `きゅうこう` | CẤP HÀNG | tàu tốc hành hoặc xe buýt |
+| 2 | **急行** | `きゅうこう` | CẤP HÀNH | tàu tốc hành hoặc xe buýt |
 | 3 | **仕方** | `しかた` | SĨ PHƯƠNG | cách (làm việc gì đó) |
-| 4 | **両方** | `りょうほう` | LƯỠNG PHƯƠNG | cả hai bên, cả hai bên |
-| 5 | **急ぐ** | `いそぐ` | CẤP | vội vàng, vội vàng, vội vã |
-| 6 | **～目** | `～め` | MỤC | số ~ dãy, ~nd; ~th |
-| 7 | **急** | `きゅう` | CẤP | cấp bách, đột ngột; dốc |
+| 4 | **両方** | `りょうほう` | LƯỠNG PHƯƠNG | cả hai bên |
+| 5 | **急ぐ** | `いそぐ` | CẤP | vội vàng, vội vã |
+| 6 | **～目** | `～め` | MỤC | số ~ dãy, ~nd, ~th |
+| 7 | **急** | `きゅう` | CẤP | cấp bách, đột ngột, dốc |
 | 8 | **輸入** | `ゆにゅう` | THÂU NHẬP | nhập khẩu |
-| 9 | **非常に** | `ひじょうに` | PHI THƯỜNG | vô cùng; rất |
+| 9 | **非常に** | `ひじょうに` | PHI THƯỜNG | vô cùng, rất |
 | 10 | **～ございます** | `～ございます` | - | được (lịch sự), tồn tại |
-| 11 | **泥棒** | `どろぼう` | LẦY VỔNG | tên trộm; tên trộm |
-| 12 | **それに** | `それに` | - | hơn nữa; ngoài ra |
-| 13 | **だから** | `だから` | - | vậy; do đó |
+| 11 | **泥棒** | `どろぼう` | LẦY VỔNG | tên trộm |
+| 12 | **それに** | `それに` | - | hơn nữa, ngoài ra |
+| 13 | **だから** | `だから` | - | vậy, do đó |
 | 14 | **米** | `こめ` | MỄ | cơm chưa nấu chín |
-| 15 | **捕まえる** | `つかまえる` | BÕ | bắt giữ, bắt giữ |
+| 15 | **捕まえる** | `つかまえる` | BÕ | bắt giữ |
 | 16 | **～にくい** | `～にくい` | - | khó thực hiện ~ |
 | 17 | **堅; 硬; 固い** | `かたい` | KIÊN NGẠNH CỐ | rắn chắc, cứng rắn, chắc chắn |
 | 18 | **変わる** | `かわる` | BIẾN | thay đổi (v.i.), bị biến đổi, biến đổi |
@@ -48,20 +48,20 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **目** | **MỤC** | 5 | `もく, ぼく` | `め, -め, ま-` | Con mắt, đẳng cấp, cái nhìn, cái nhìn sâu sắc |
-| **室** | **THẤT** | 9 | `しつ` | `むろ` | Phòng, Căn hộ, Phòng, Nhà kính |
+| **室** | **THẤT** | 9 | `しつ` | `むろ` | Phòng, Căn hộ, Nhà kính |
 | **方** | **PHƯƠNG** | 4 | `ほう` | `かた, -かた, -がた` | Phương hướng, con người, phương án |
 | **急** | **CẤP** | 9 | `きゅう` | `いそ.ぐ, いそ.ぎ, せ.く` | Nhanh lên, khẩn cấp, đột ngột, dốc |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 13. ～たら (Nếu / Sau khi...)
-- **Công thức:** `V/Aい/Aな・N [Thể quá khứ た]` + `ら`
-- **Chức năng:** Mẫu điều kiện linh hoạt nhất: dùng cho giả định một lần cụ thể, hoặc hành động xảy ra ngay sau khi điều kiện hoàn tất (dùng được với câu mệnh lệnh, nhờ vả ở vế sau).
+### 20. Thể bị động: V-られる (Bị / Được tác động)
+- **Công thức:** Nhóm I: `う`→`あ+れる` (`う`→`われる`) | Nhóm II: `る`→`られる` | `する`→`される`, `来る`→`こられる`
+- **Chức năng:** Diễn tả chủ ngữ chịu tác động từ người/vật khác (thường kèm sắc thái bị làm phiền, hoặc câu khách quan về sáng chế/xây dựng).
 - **Ví dụ:**
-  1. 仕事が終わったら、一緒に飲みに行きませんか。
-     *(Sau khi xong việc, chúng ta cùng đi uống không?)*
-  2. もし雨が降ったら、明日のバーベキューは中止にします。
-     *(Nếu trời mưa thì buổi tiệc nướng ngày mai sẽ hủy.)*
+  1. 満員電車で隣の人に足を踏まれました。
+     *(Tôi bị người bên cạnh giẫm lên chân trên chuyến tàu đông nghịt.)*
+  2. このお寺は500年前に建てられました。
+     *(Ngôi chùa này được xây dựng từ 500 năm trước.)*
 
 ---
 
@@ -74,7 +74,7 @@
 1. **Ôn lại:** `利用`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りよう** · Hán–Việt: **LỢI DỤNG** — Nghĩa: **sử dụng, sử dụng**
+Cách đọc: **りよう** · Hán–Việt: **LỢI DỤNG** — Nghĩa: **sử dụng**
 </details>
 
 2. **Ôn lại:** `用`
@@ -86,25 +86,25 @@ Cách đọc: **よう** · Hán–Việt: **DỤNG** — Nghĩa: **việc vặt
 3. **Ôn lại:** `研究室`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんきゅうしつ** · Hán–Việt: **NGHIÊN CỨU THẤT** — Nghĩa: **văn phòng giáo sư; phòng thí nghiệm**
+Cách đọc: **けんきゅうしつ** · Hán–Việt: **NGHIÊN CỨU THẤT** — Nghĩa: **văn phòng giáo sư, phòng thí nghiệm**
 </details>
 
 4. **Ôn lại:** `研究`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんきゅう** · Hán–Việt: **NGHIÊN CỨU** — Nghĩa: **nghiên cứu, nghiên cứu, điều tra**
+Cách đọc: **けんきゅう** · Hán–Việt: **NGHIÊN CỨU** — Nghĩa: **nghiên cứu, điều tra**
 </details>
 
 5. **Ôn lại:** `景色`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けしき** · Hán–Việt: **CẢNH SẮC** — Nghĩa: **phong cảnh, phong cảnh**
+Cách đọc: **けしき** · Hán–Việt: **CẢNH SẮC** — Nghĩa: **phong cảnh**
 </details>
 
 6. **Ôn lại:** `焼く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やく** · Hán–Việt: **THIÊU** — Nghĩa: **nướng, nướng**
+Cách đọc: **やく** · Hán–Việt: **THIÊU** — Nghĩa: **nướng**
 </details>
 
 7. **Ôn lại:** `下宿`
@@ -116,7 +116,7 @@ Cách đọc: **げしゅく** · Hán–Việt: **HẠ TÚC** — Nghĩa: **ch�
 8. **Ôn lại:** `内`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うち** · Hán–Việt: **NỘI** — Nghĩa: **bên trong, bên trong**
+Cách đọc: **うち** · Hán–Việt: **NỘI** — Nghĩa: **bên trong**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -130,7 +130,7 @@ Cách đọc: **まじめ** · Hán–Việt: **CHÂN DIỆN MỤC** — Nghĩa:
 2. **Việt → Nhật:** *tàu tốc hành hoặc xe buýt*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **急行** (`きゅうこう`) · Hán–Việt: **CẤP HÀNG**
+Tiếng Nhật: **急行** (`きゅうこう`) · Hán–Việt: **CẤP HÀNH**
 </details>
 
 3. **Nhật → Việt:** `仕方`
@@ -139,7 +139,7 @@ Tiếng Nhật: **急行** (`きゅうこう`) · Hán–Việt: **CẤP HÀNG**
 Cách đọc: **しかた** · Hán–Việt: **SĨ PHƯƠNG** — Nghĩa: **cách (làm việc gì đó)**
 </details>
 
-4. **Việt → Nhật:** *cả hai bên, cả hai bên*
+4. **Việt → Nhật:** *cả hai bên*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **両方** (`りょうほう`) · Hán–Việt: **LƯỠNG PHƯƠNG**
@@ -148,10 +148,10 @@ Tiếng Nhật: **両方** (`りょうほう`) · Hán–Việt: **LƯỠNG PHƯ
 5. **Nhật → Việt:** `急ぐ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いそぐ** · Hán–Việt: **CẤP** — Nghĩa: **vội vàng, vội vàng, vội vã**
+Cách đọc: **いそぐ** · Hán–Việt: **CẤP** — Nghĩa: **vội vàng, vội vã**
 </details>
 
-6. **Việt → Nhật:** *số ~ dãy, ~nd; ~th*
+6. **Việt → Nhật:** *số ~ dãy, ~nd, ~th*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **～目** (`～め`) · Hán–Việt: **MỤC**
@@ -160,7 +160,7 @@ Tiếng Nhật: **～目** (`～め`) · Hán–Việt: **MỤC**
 7. **Nhật → Việt:** `急`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きゅう** · Hán–Việt: **CẤP** — Nghĩa: **cấp bách, đột ngột; dốc**
+Cách đọc: **きゅう** · Hán–Việt: **CẤP** — Nghĩa: **cấp bách, đột ngột, dốc**
 </details>
 
 8. **Việt → Nhật:** *nhập khẩu*
@@ -172,7 +172,7 @@ Tiếng Nhật: **輸入** (`ゆにゅう`) · Hán–Việt: **THÂU NHẬP**
 9. **Nhật → Việt:** `非常に`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひじょうに** · Hán–Việt: **PHI THƯỜNG** — Nghĩa: **vô cùng; rất**
+Cách đọc: **ひじょうに** · Hán–Việt: **PHI THƯỜNG** — Nghĩa: **vô cùng, rất**
 </details>
 
 10. **Việt → Nhật:** *được (lịch sự), tồn tại*
@@ -192,7 +192,7 @@ Hán–Việt: **MỤC** · On: `もく, ぼく` · Kun: `め, -め, ま-` · Ng
 2. Chữ **室** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THẤT** · On: `しつ` · Kun: `むろ` · Nghĩa: **Phòng, Căn hộ, Phòng, Nhà kính**
+Hán–Việt: **THẤT** · On: `しつ` · Kun: `むろ` · Nghĩa: **Phòng, Căn hộ, Nhà kính**
 </details>
 
 3. Chữ **方** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

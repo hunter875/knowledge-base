@@ -25,21 +25,21 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **今** | `いま` | KIM | bây giờ |
-| 2 | **今朝** | `けさ` | KIM TRIỀU | sáng nay |
+| 2 | **今朝** | `けさ` | KIM TRIÊU | sáng nay |
 | 3 | **今月** | `こんげつ` | KIM NGUYỆT | tháng này |
 | 4 | **今週** | `こんしゅう` | KIM CHU | tuần này |
-| 5 | **今晩** | `こんばん` | KIM VÃN | tối nay, tối nay |
-| 6 | **本当** | `ほんとう` | BẢN ĐƯƠNG | có thật, có thật |
+| 5 | **今晩** | `こんばん` | KIM VÃN | tối nay |
+| 6 | **本当** | `ほんとう` | BẢN ĐƯƠNG | có thật |
 | 7 | **春** | `はる` | XUÂN | mùa xuân |
-| 8 | **朝御飯** | `あさごはん` | TRIỀU NGỰ PHẠN | bữa sáng |
+| 8 | **朝御飯** | `あさごはん` | TRIÊU NGỰ PHẠN | bữa sáng |
 | 9 | **目** | `め` | MỤC | mắt |
 | 10 | **黄色い** | `きいろい` | HOÀNG SẮC | màu vàng |
 | 11 | **バター** | `バター` | - | bơ |
-| 12 | **飲み物** | `のみもの` | ẨM VẬT | đồ uống, đồ uống |
+| 12 | **飲み物** | `のみもの` | ẨM VẬT | đồ uống |
 | 13 | **スカート** | `スカート` | - | váy |
-| 14 | **少し** | `すこし` | THIỂU | ít, ít |
+| 14 | **少し** | `すこし` | THIỂU | ít |
 | 15 | **文章** | `ぶんしょう` | VĂN CHƯƠNG | câu, văn bản |
-| 16 | **汚い** | `きたない` | Ô | bẩn thỉu, ô uế, bẩn thỉu |
+| 16 | **汚い** | `きたない` | Ô | bẩn thỉu, ô uế |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -116,7 +116,7 @@ Cách đọc: **どようび** · Hán–Việt: **THỔ DIỆU NHẬT** — Ngh
 8. **Ôn lại:** `もう`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もう** — Nghĩa: **rồi; lại; hơn thế nữa**
+Cách đọc: **もう** — Nghĩa: **rồi, lại, hơn thế nữa**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -130,7 +130,7 @@ Cách đọc: **いま** · Hán–Việt: **KIM** — Nghĩa: **bây giờ**
 2. **Việt → Nhật:** *sáng nay*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **今朝** (`けさ`) · Hán–Việt: **KIM TRIỀU**
+Tiếng Nhật: **今朝** (`けさ`) · Hán–Việt: **KIM TRIÊU**
 </details>
 
 3. **Nhật → Việt:** `今月`
@@ -148,10 +148,10 @@ Tiếng Nhật: **今週** (`こんしゅう`) · Hán–Việt: **KIM CHU**
 5. **Nhật → Việt:** `今晩`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こんばん** · Hán–Việt: **KIM VÃN** — Nghĩa: **tối nay, tối nay**
+Cách đọc: **こんばん** · Hán–Việt: **KIM VÃN** — Nghĩa: **tối nay**
 </details>
 
-6. **Việt → Nhật:** *có thật, có thật*
+6. **Việt → Nhật:** *có thật*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **本当** (`ほんとう`) · Hán–Việt: **BẢN ĐƯƠNG**
@@ -166,7 +166,7 @@ Cách đọc: **はる** · Hán–Việt: **XUÂN** — Nghĩa: **mùa xuân**
 8. **Việt → Nhật:** *bữa sáng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **朝御飯** (`あさごはん`) · Hán–Việt: **TRIỀU NGỰ PHẠN**
+Tiếng Nhật: **朝御飯** (`あさごはん`) · Hán–Việt: **TRIÊU NGỰ PHẠN**
 </details>
 
 9. **Nhật → Việt:** `目`

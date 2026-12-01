@@ -33,25 +33,25 @@
 1. **Ôn lại:** `長い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ながい** · Hán–Việt: **TRƯỜNG** — Nghĩa: **dài, dài**
+Cách đọc: **ながい** · Hán–Việt: **TRƯỞNG** — Nghĩa: **dài**
 </details>
 
 2. **Ôn lại:** `綺麗`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きれい** · Hán–Việt: **? LỆ** — Nghĩa: **xinh xắn, sạch sẽ, ngăn nắp**
+Cách đọc: **きれい** · Hán–Việt: **KHỈ LỆ** — Nghĩa: **xinh xắn, sạch sẽ, ngăn nắp**
 </details>
 
 3. **Ôn lại:** `医者`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いしゃ** · Hán–Việt: **Y GIẢ** — Nghĩa: **bác sĩ; bác sĩ**
+Cách đọc: **いしゃ** · Hán–Việt: **Y GIẢ** — Nghĩa: **bác sĩ**
 </details>
 
 4. **Ôn lại:** `晩御飯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばんごはん** · Hán–Việt: **VÃN NGỰ PHẠN** — Nghĩa: **bữa tối, bữa tối**
+Cách đọc: **ばんごはん** · Hán–Việt: **VÃN NGỰ PHẠN** — Nghĩa: **bữa tối**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

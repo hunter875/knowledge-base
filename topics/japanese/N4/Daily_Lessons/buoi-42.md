@@ -51,7 +51,7 @@ Cách đọc: **ばあい** · Hán–Việt: **TRƯỜNG HỢP** — Nghĩa: **
 4. **Ôn lại:** `飛行場`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひこうじょう** · Hán–Việt: **PHI HÀNG TRƯỜNG** — Nghĩa: **sân bay**
+Cách đọc: **ひこうじょう** · Hán–Việt: **PHI HÀNH TRƯỜNG** — Nghĩa: **sân bay**
 </details>
 
 5. **Ôn lại:** `心配`

@@ -39,19 +39,19 @@ Cách đọc: **～まい** · Hán–Việt: **MAI** — Nghĩa: **quầy đự
 2. **Ôn lại:** `渡る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わたる** · Hán–Việt: **ĐÒ** — Nghĩa: **băng qua, băng qua**
+Cách đọc: **わたる** · Hán–Việt: **ĐÒ** — Nghĩa: **băng qua**
 </details>
 
 3. **Ôn lại:** `小さい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ, nhỏ**
+Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ**
 </details>
 
 4. **Ôn lại:** `洗濯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんたく** · Hán–Việt: **TẨY ?** — Nghĩa: **giặt giũ, giặt giũ**
+Cách đọc: **せんたく** · Hán–Việt: **TẨY TRẠC** — Nghĩa: **giặt giũ**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

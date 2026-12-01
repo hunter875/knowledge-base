@@ -24,23 +24,23 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **贈り物** | `おくりもの` | TẶNG VẬT | một món quà; một món quà |
-| 2 | **ご主人** | `ごしゅじん` | CHÚA NHÂN | chồng (của bạn, cô ấy) |
+| 1 | **贈り物** | `おくりもの` | TẶNG VẬT | một món quà |
+| 2 | **ご主人** | `ごしゅじん` | CHỦ NHÂN | chồng (của bạn, cô ấy) |
 | 3 | **乗り物** | `のりもの` | THỪA VẬT | xe cộ |
-| 4 | **着物** | `きもの` | TRỨ VẬT | kimono; Trang phục truyền thống Nhật Bản |
-| 5 | **下着** | `したぎ` | HẠ TRỨ | đồ lót |
+| 4 | **着物** | `きもの` | TRƯỚC VẬT | kimono, Trang phục truyền thống Nhật Bản |
+| 5 | **下着** | `したぎ` | HẠ TRƯỚC | đồ lót |
 | 6 | **忘れ物** | `わすれもの` | VONG VẬT | Bài viết bị mất, điều gì đó bị lãng quên |
 | 7 | **見物** | `けんぶつ` | KIẾN VẬT | tham quan |
 | 8 | **沸く** | `わく` | PHÍ | đun sôi, làm nóng |
-| 9 | **おつり** | `おつり` | - | thay đổi; số tiền còn lại được trả lại cho người mua |
-| 10 | **暖房** | `だんぼう` | ? PHÒNG | sưởi ấm |
+| 9 | **おつり** | `おつり` | - | thay đổi, số tiền còn lại được trả lại cho người mua |
+| 10 | **暖房** | `だんぼう` | NOÃN PHÒNG | sưởi ấm |
 | 11 | **エスカレーター** | `エスカレーター` | - | thang cuốn |
 | 12 | **ジャム** | `ジャム` | - | mứt |
-| 13 | **汽車** | `きしゃ` | ? XA | tàu (hơi nước) |
-| 14 | **森** | `もり` | CHÙM | rừng |
+| 13 | **汽車** | `きしゃ` | KHÍ XA | tàu (hơi nước) |
+| 14 | **森** | `もり` | SÂM | rừng |
 | 15 | **サンダル** | `サンダル` | - | dép |
 | 16 | **いくら～ても** | `いくら～ても` | - | dù người ta có thể bao nhiêu ~ |
-| 17 | **迎える** | `むかえる` | NGHÊNH | chào đón; gặp gỡ ; chào hỏi |
+| 17 | **迎える** | `むかえる` | NGHÊNH | chào đón, gặp gỡ, chào hỏi |
 | 18 | **彼ら** | `かれら` | BỈ | họ (thường là nam giới) |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -48,20 +48,20 @@
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **野** | **DÃ** | 11 | `や, しょ` | `の, の-` | Đồng bằng, cánh đồng, mộc mạc, cuộc sống dân sự |
-| **物** | **VẬT** | 8 | `ぶつ, もつ` | `もの, もの-` | Vật, vật, vật chất |
-| **着** | **TRỨ** | 12 | `ちゃく, じゃく` | `き.る, -ぎ, き.せる, -き.せ, つ.く, つ.ける` | Don, Đến, Mặc, Quầy Mua Quần Áo |
-| **主** | **CHÚA** | 5 | `しゅ, す, しゅう` | `ぬし, おも, あるじ` | Chủ, Chủ, Chủ, Chính |
+| **物** | **VẬT** | 8 | `ぶつ, もつ` | `もの, もの-` | Vật, vật chất |
+| **着** | **TRƯỚC** | 12 | `ちゃく, じゃく` | `き.る, -ぎ, き.せる, -き.せ, つ.く, つ.ける` | Don, Đến, Mặc, Quầy Mua Quần Áo |
+| **主** | **CHỦ** | 5 | `しゅ, す, しゅう` | `ぬし, おも, あるじ` | Chủ, Chính |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
-- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
-- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
+### 17. ～ように (Để đạt trạng thái / khả năng)
+- **Công thức:** `V-khả năng / V-ない / Tự động từ` + `ように`
+- **Chức năng:** Diễn tả mục đích là một trạng thái hoặc năng lực không thể dùng ý chí thực hiện ngay lập tức (thường đi với động từ khả năng, phủ định).
 - **Ví dụ:**
-  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
-     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
-  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
-     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
+  1. 後ろの席の人にも聞こえるように、大きい声で話しました。
+     *(Tôi đã nói giọng to để người ngồi hàng ghế sau cũng có thể nghe thấy.)*
+  2. 忘れないように、スマホにメモしておきます。
+     *(Tôi sẽ ghi chú vào điện thoại để không bị quên.)*
 
 ---
 
@@ -80,13 +80,13 @@ Cách đọc: **おこす** · Hán–Việt: **KHỞI** — Nghĩa: **đánh th
 2. **Ôn lại:** `開く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひらく** · Hán–Việt: **KHAI** — Nghĩa: **để mở; tổ chức (một sự kiện)**
+Cách đọc: **ひらく** · Hán–Việt: **KHAI** — Nghĩa: **mở, tổ chức (một sự kiện)**
 </details>
 
 3. **Ôn lại:** `決まる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập; đã sửa (v.i.)**
+Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập, đã sửa (v.i.)**
 </details>
 
 4. **Ôn lại:** `食事`
@@ -110,13 +110,13 @@ Cách đọc: **りょかん** · Hán–Việt: **LỮ QUÁN** — Nghĩa: **m�
 7. **Ôn lại:** `大体`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ; trong hầu hết các trường hợp; nói chung; bắt đầu bằng (giống như もともと)**
+Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ, trong hầu hết các trường hợp, nói chung, bắt đầu bằng (giống như もともと)**
 </details>
 
 8. **Ôn lại:** `字`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じ** · Hán–Việt: **TỰ** — Nghĩa: **thư; nhân vật**
+Cách đọc: **じ** · Hán–Việt: **TỰ** — Nghĩa: **thư, nhân vật**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -124,13 +124,13 @@ Cách đọc: **じ** · Hán–Việt: **TỰ** — Nghĩa: **thư; nhân vật
 1. **Nhật → Việt:** `贈り物`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà; một món quà**
+Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà**
 </details>
 
 2. **Việt → Nhật:** *chồng (của bạn, cô ấy)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ご主人** (`ごしゅじん`) · Hán–Việt: **CHÚA NHÂN**
+Tiếng Nhật: **ご主人** (`ごしゅじん`) · Hán–Việt: **CHỦ NHÂN**
 </details>
 
 3. **Nhật → Việt:** `乗り物`
@@ -139,16 +139,16 @@ Tiếng Nhật: **ご主人** (`ごしゅじん`) · Hán–Việt: **CHÚA NHÂ
 Cách đọc: **のりもの** · Hán–Việt: **THỪA VẬT** — Nghĩa: **xe cộ**
 </details>
 
-4. **Việt → Nhật:** *kimono; Trang phục truyền thống Nhật Bản*
+4. **Việt → Nhật:** *kimono, Trang phục truyền thống Nhật Bản*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **着物** (`きもの`) · Hán–Việt: **TRỨ VẬT**
+Tiếng Nhật: **着物** (`きもの`) · Hán–Việt: **TRƯỚC VẬT**
 </details>
 
 5. **Nhật → Việt:** `下着`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **したぎ** · Hán–Việt: **HẠ TRỨ** — Nghĩa: **đồ lót**
+Cách đọc: **したぎ** · Hán–Việt: **HẠ TRƯỚC** — Nghĩa: **đồ lót**
 </details>
 
 6. **Việt → Nhật:** *Bài viết bị mất, điều gì đó bị lãng quên*
@@ -172,13 +172,13 @@ Tiếng Nhật: **沸く** (`わく`) · Hán–Việt: **PHÍ**
 9. **Nhật → Việt:** `おつり`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おつり** — Nghĩa: **thay đổi; số tiền còn lại được trả lại cho người mua**
+Cách đọc: **おつり** — Nghĩa: **thay đổi, số tiền còn lại được trả lại cho người mua**
 </details>
 
 10. **Việt → Nhật:** *sưởi ấm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **暖房** (`だんぼう`) · Hán–Việt: **? PHÒNG**
+Tiếng Nhật: **暖房** (`だんぼう`) · Hán–Việt: **NOÃN PHÒNG**
 </details>
 
 ### Flashcard Kanji buổi này
@@ -192,19 +192,19 @@ Hán–Việt: **DÃ** · On: `や, しょ` · Kun: `の, の-` · Nghĩa: **Đ�
 2. Chữ **物** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VẬT** · On: `ぶつ, もつ` · Kun: `もの, もの-` · Nghĩa: **Vật, vật, vật chất**
+Hán–Việt: **VẬT** · On: `ぶつ, もつ` · Kun: `もの, もの-` · Nghĩa: **Vật, vật chất**
 </details>
 
 3. Chữ **着** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRỨ** · On: `ちゃく, じゃく` · Kun: `き.る, -ぎ, き.せる, -き.せ, つ.く, つ.ける` · Nghĩa: **Don, Đến, Mặc, Quầy Mua Quần Áo**
+Hán–Việt: **TRƯỚC** · On: `ちゃく, じゃく` · Kun: `き.る, -ぎ, き.せる, -き.せ, つ.く, つ.ける` · Nghĩa: **Don, Đến, Mặc, Quầy Mua Quần Áo**
 </details>
 
 4. Chữ **主** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHÚA** · On: `しゅ, す, しゅう` · Kun: `ぬし, おも, あるじ` · Nghĩa: **Chủ, Chủ, Chủ, Chính**
+Hán–Việt: **CHỦ** · On: `しゅ, す, しゅう` · Kun: `ぬし, おも, あるじ` · Nghĩa: **Chủ, Chính**
 </details>
 
 ---

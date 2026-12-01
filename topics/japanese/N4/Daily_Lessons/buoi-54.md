@@ -24,9 +24,9 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **競争** | `きょうそう` | ? TRANH | cuộc thi, cuộc thi |
+| 1 | **競争** | `きょうそう` | CẠNH TRANH | cuộc thi |
 | 2 | **うん** | `うん` | - | vâng (thân mật), được rồi (ok) |
-| 3 | **寺** | `てら` | - | Chùa Phật giáo |
+| 3 | **寺** | `てら` | TỰ | Chùa Phật giáo |
 | 4 | **けんかする** | `けんかする` | - | cãi nhau |
 | 5 | **首** | `くび` | THỦ | cổ |
 | 6 | **カーテン** | `カーテン` | - | rèm |
@@ -34,7 +34,7 @@
 | 8 | **あ** | `あ` | - | À |
 | 9 | **輸出** | `ゆしゅつする` | THÂU XUẤT | xuất khẩu |
 | 10 | **亡くなる** | `なくなる` | VONG | qua đời |
-| 11 | **下る** | `さがる` | HẠ | rơi xuống, rơi xuống, rơi xuống |
+| 11 | **下る** | `さがる` | HẠ | rơi xuống |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
@@ -42,7 +42,7 @@
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **台** | **ĐÀI** | 5 | `だい, たい` | `うてな, われ, つかさ` | Bệ, Chân Đế, Quầy Cho Máy Và Phương Tiện |
 | **者** | **GIẢ** | 8 | `しゃ` | `もの` | Ai đó, Người |
-| **題** | **ĐỀ** | 18 | `だい` | `-` | Chủ đề, chủ đề |
+| **題** | **ĐỀ** | 18 | `だい` | `-` | Chủ đề |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -80,7 +80,7 @@ Cách đọc: **せいよう** · Hán–Việt: **TÂY DƯƠNG** — Nghĩa: **
 3. **Ôn lại:** `通う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かよう** · Hán–Việt: **THÔNG** — Nghĩa: **đi tới đi lui; đi lại**
+Cách đọc: **かよう** · Hán–Việt: **THÔNG** — Nghĩa: **đi tới đi lui, đi lại**
 </details>
 
 4. **Ôn lại:** `交通`
@@ -94,7 +94,7 @@ Cách đọc: **こうつう** · Hán–Việt: **GIAO THÔNG** — Nghĩa: **g
 1. **Nhật → Việt:** `競争`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょうそう** · Hán–Việt: **? TRANH** — Nghĩa: **cuộc thi, cuộc thi**
+Cách đọc: **きょうそう** · Hán–Việt: **CẠNH TRANH** — Nghĩa: **cuộc thi**
 </details>
 
 2. **Việt → Nhật:** *vâng (thân mật), được rồi (ok)*
@@ -106,7 +106,7 @@ Tiếng Nhật: **うん** (`うん`)
 3. **Nhật → Việt:** `寺`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てら** — Nghĩa: **Chùa Phật giáo**
+Cách đọc: **てら** · Hán–Việt: **TỰ** — Nghĩa: **Chùa Phật giáo**
 </details>
 
 4. **Việt → Nhật:** *cãi nhau*
@@ -168,7 +168,7 @@ Hán–Việt: **GIẢ** · On: `しゃ` · Kun: `もの` · Nghĩa: **Ai đó, 
 3. Chữ **題** (18 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐỀ** · On: `だい` · Kun: `-` · Nghĩa: **Chủ đề, chủ đề**
+Hán–Việt: **ĐỀ** · On: `だい` · Kun: `-` · Nghĩa: **Chủ đề**
 </details>
 
 ---

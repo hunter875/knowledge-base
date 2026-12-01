@@ -28,13 +28,13 @@
 | 2 | **居る** | `いる` | CƯ | (khiêm tốn) được (sống), tồn tại |
 | 3 | **難しい** | `むずかしい` | NAN | khó khăn |
 | 4 | **降りる** | `おりる` | GIÁNG | xuống xe |
-| 5 | **～年** | `～ねん` | NÊN | ~ năm |
+| 5 | **～年** | `～ねん` | NIÊN | ~ năm |
 | 6 | **～など** | `～など` | - | vân vân |
-| 7 | **テレビ** | `テレビ` | - | truyền hình, truyền hình |
-| 8 | **初め; 始め** | `はじめ` | SƠ THUỶ | bắt đầu, bắt đầu |
-| 9 | **ポスト** | `ポスト` | - | hộp thư; chức vụ, vị trí |
+| 7 | **テレビ** | `テレビ` | - | truyền hình |
+| 8 | **初め; 始め** | `はじめ` | SƠ THỦY | bắt đầu |
+| 9 | **ポスト** | `ポスト` | - | hộp thư, chức vụ, vị trí |
 | 10 | **便利** | `べんり` | TIỆN LỢI | thuận tiện, tiện dụng |
-| 11 | **易しい** | `やさしい` | DỊCH | dễ dàng, đơn giản, đơn giản |
+| 11 | **易しい** | `やさしい` | DỊCH | dễ dàng, đơn giản |
 | 12 | **それ** | `それ` | - | cái đó |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -70,7 +70,7 @@
 1. **Ôn lại:** `読む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よむ** · Hán–Việt: **ĐỘC** — Nghĩa: **để đọc**
+Cách đọc: **よむ** · Hán–Việt: **ĐỘC** — Nghĩa: **đọc**
 </details>
 
 2. **Ôn lại:** `晴れる`
@@ -88,7 +88,7 @@ Cách đọc: **いつも** — Nghĩa: **luôn luôn, thường xuyên, mọi l
 4. **Ôn lại:** `地下鉄`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちかてつ** · Hán–Việt: **ĐỊA HẠ THIẾT** — Nghĩa: **tàu điện ngầm, tàu điện ngầm**
+Cách đọc: **ちかてつ** · Hán–Việt: **ĐỊA HẠ THIẾT** — Nghĩa: **tàu điện ngầm**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -120,7 +120,7 @@ Tiếng Nhật: **降りる** (`おりる`) · Hán–Việt: **GIÁNG**
 5. **Nhật → Việt:** `～年`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～ねん** · Hán–Việt: **NÊN** — Nghĩa: **~ năm**
+Cách đọc: **～ねん** · Hán–Việt: **NIÊN** — Nghĩa: **~ năm**
 </details>
 
 6. **Việt → Nhật:** *vân vân*
@@ -132,19 +132,19 @@ Tiếng Nhật: **～など** (`～など`)
 7. **Nhật → Việt:** `テレビ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **テレビ** — Nghĩa: **truyền hình, truyền hình**
+Cách đọc: **テレビ** — Nghĩa: **truyền hình**
 </details>
 
-8. **Việt → Nhật:** *bắt đầu, bắt đầu*
+8. **Việt → Nhật:** *bắt đầu*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **初め; 始め** (`はじめ`) · Hán–Việt: **SƠ THUỶ**
+Tiếng Nhật: **初め; 始め** (`はじめ`) · Hán–Việt: **SƠ THỦY**
 </details>
 
 9. **Nhật → Việt:** `ポスト`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ポスト** — Nghĩa: **hộp thư; chức vụ, vị trí**
+Cách đọc: **ポスト** — Nghĩa: **hộp thư, chức vụ, vị trí**
 </details>
 
 10. **Việt → Nhật:** *thuận tiện, tiện dụng*

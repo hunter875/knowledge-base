@@ -28,19 +28,19 @@
 | 2 | **明日** | `あした` | MINH NHẬT | ngày mai |
 | 3 | **～か月** | `～かげつ` | NGUYỆT | (số) tháng |
 | 4 | **～月** | `～がつ` | NGUYỆT | tháng trong năm |
-| 5 | **火曜日** | `かようび` | HOẢ DIỆU NHẬT | Thứ ba |
+| 5 | **火曜日** | `かようび` | HỎA DIỆU NHẬT | Thứ ba |
 | 6 | **昨日** | `きのう` | TẠC NHẬT | ngày hôm qua |
 | 7 | **今日** | `きょう` | KIM NHẬT | hôm nay, ngày này |
-| 8 | **お風呂** | `おふろ` | PHONG LÃ | một bồn tắm |
+| 8 | **お風呂** | `おふろ` | PHONG LÃ | bồn tắm, tắm bồn |
 | 9 | **雪** | `ゆき` | TUYẾT | tuyết |
 | 10 | **会社** | `かいしゃ` | HỘI XÃ | công ty, tập đoàn |
-| 11 | **料理** | `りょうり` | LIỆU LÍ | nấu ăn; ẩm thực |
-| 12 | **～ずつ** | `～ずつ` | - | tại một thời điểm |
-| 13 | **来年** | `らいねん` | LAI NÊN | năm tới |
-| 14 | **マッチ** | `マッチ` | - | trận đấu |
-| 15 | **泳ぐ** | `およぐ` | VỊNH | để bơi |
+| 11 | **料理** | `りょうり` | LIỆU LÝ | nấu ăn, ẩm thực |
+| 12 | **～ずつ** | `～ずつ` | - | mỗi lần, từng chút một (～ずつ) |
+| 13 | **来年** | `らいねん` | LAI NIÊN | năm tới |
+| 14 | **マッチ** | `マッチ` | - | que diêm |
+| 15 | **泳ぐ** | `およぐ` | VỊNH | bơi lội |
 | 16 | **病院** | `びょういん` | BỆNH VIỆN | bệnh viện |
-| 17 | **近く** | `ちかく` | CẬN | gần đó; trong khu phố |
+| 17 | **近く** | `ちかく` | CẬN | gần đó, trong khu phố |
 | 18 | **乗る** | `のる` | THỪA | lên, đi vào, lên xe |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
@@ -145,7 +145,7 @@ Tiếng Nhật: **～月** (`～がつ`) · Hán–Việt: **NGUYỆT**
 5. **Nhật → Việt:** `火曜日`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かようび** · Hán–Việt: **HOẢ DIỆU NHẬT** — Nghĩa: **Thứ ba**
+Cách đọc: **かようび** · Hán–Việt: **HỎA DIỆU NHẬT** — Nghĩa: **Thứ ba**
 </details>
 
 6. **Việt → Nhật:** *ngày hôm qua*
@@ -160,7 +160,7 @@ Tiếng Nhật: **昨日** (`きのう`) · Hán–Việt: **TẠC NHẬT**
 Cách đọc: **きょう** · Hán–Việt: **KIM NHẬT** — Nghĩa: **hôm nay, ngày này**
 </details>
 
-8. **Việt → Nhật:** *một bồn tắm*
+8. **Việt → Nhật:** *bồn tắm, tắm bồn*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **お風呂** (`おふろ`) · Hán–Việt: **PHONG LÃ**

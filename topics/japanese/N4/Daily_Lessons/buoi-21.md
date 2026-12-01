@@ -25,16 +25,16 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **最近** | `さいきん` | TỐI CẬN | gần đây, hiện nay, trong những năm gần đây, gần đây nhất, mới nhất |
-| 2 | **近所** | `きんじょ` | CẬN SỠ | khu phố |
-| 3 | **滑る** | `すべる` | GỘT | trượt, trượt |
+| 2 | **近所** | `きんじょ` | CẬN SỞ | khu phố |
+| 3 | **滑る** | `すべる` | GỘT | trượt |
 | 4 | **残る** | `のこる` | TÀN | ở lại (v.i.), bị bỏ lại |
-| 5 | **枝** | `えだ` | CHI | cành, cành |
-| 6 | **盗む** | `ぬすむ` | ĐẠO | ăn trộm; cướp |
+| 5 | **枝** | `えだ` | CHI | cành |
+| 6 | **盗む** | `ぬすむ` | ĐẠO | ăn trộm, cướp |
 | 7 | **人形** | `にんぎょう` | NHÂN HÌNH | búp bê, hình |
-| 8 | **失礼** | `しつれい` | THẤT LỄ | bất lịch sự, bất lịch sự; Xin lỗi |
-| 9 | **林** | `はやし` | LÂM | rừng, rừng |
-| 10 | **郊外** | `こうがい` | ? NGOẠI | vùng ngoại ô, vùng ngoại ô |
-| 11 | **喜ぶ** | `よろこぶ` | HỈ | vui mừng, vui mừng, vui mừng |
+| 8 | **失礼** | `しつれい` | THẤT LỄ | bất lịch sự, Xin lỗi |
+| 9 | **林** | `はやし` | LÂM | rừng |
+| 10 | **郊外** | `こうがい` | GIAO NGOẠI | vùng ngoại ô |
+| 11 | **喜ぶ** | `よろこぶ` | HỈ | vui mừng |
 | 12 | **しっかり** | `しっかり` | - | vững chắc, ổn định |
 | 13 | **支度** | `したくする` | CHI ĐỘ | chuẩn bị |
 
@@ -58,6 +58,15 @@
   2. 駅までどうやって行けばいいですか。
      *(Tôi nên đi đến nhà ga bằng cách nào thì được ạ?)*
 
+### 15. ～なら (Nếu là... thì...)
+- **Công thức:** `V/Aい/Aな・N [Thể thông thường, bỏ だ]` + `なら`
+- **Chức năng:** Tiếp nhận thông tin hoặc chủ đề đối phương vừa nêu để đưa ra lời khuyên, đề xuất phù hợp.
+- **Ví dụ:**
+  1. 京都へ行くなら、秋が一番きれいですよ。
+     *(Nếu bạn đi Kyoto thì mùa thu là đẹp nhất đấy.)*
+  2. 部長なら、さっき会議室へ行きましたよ。
+     *(Nếu bạn tìm trưởng phòng thì lúc nãy ông ấy vừa sang phòng họp rồi.)*
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
@@ -69,13 +78,13 @@
 1. **Ôn lại:** `贈り物`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà; một món quà**
+Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà**
 </details>
 
 2. **Ôn lại:** `ご主人`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごしゅじん** · Hán–Việt: **CHÚA NHÂN** — Nghĩa: **chồng (của bạn, cô ấy)**
+Cách đọc: **ごしゅじん** · Hán–Việt: **CHỦ NHÂN** — Nghĩa: **chồng (của bạn, cô ấy)**
 </details>
 
 3. **Ôn lại:** `乗り物`
@@ -87,7 +96,7 @@ Cách đọc: **のりもの** · Hán–Việt: **THỪA VẬT** — Nghĩa: **
 4. **Ôn lại:** `着物`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもの** · Hán–Việt: **TRỨ VẬT** — Nghĩa: **kimono; Trang phục truyền thống Nhật Bản**
+Cách đọc: **きもの** · Hán–Việt: **TRƯỚC VẬT** — Nghĩa: **kimono, Trang phục truyền thống Nhật Bản**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -101,13 +110,13 @@ Cách đọc: **さいきん** · Hán–Việt: **TỐI CẬN** — Nghĩa: **g
 2. **Việt → Nhật:** *khu phố*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **近所** (`きんじょ`) · Hán–Việt: **CẬN SỠ**
+Tiếng Nhật: **近所** (`きんじょ`) · Hán–Việt: **CẬN SỞ**
 </details>
 
 3. **Nhật → Việt:** `滑る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt, trượt**
+Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt**
 </details>
 
 4. **Việt → Nhật:** *ở lại (v.i.), bị bỏ lại*
@@ -119,10 +128,10 @@ Tiếng Nhật: **残る** (`のこる`) · Hán–Việt: **TÀN**
 5. **Nhật → Việt:** `枝`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えだ** · Hán–Việt: **CHI** — Nghĩa: **cành, cành**
+Cách đọc: **えだ** · Hán–Việt: **CHI** — Nghĩa: **cành**
 </details>
 
-6. **Việt → Nhật:** *ăn trộm; cướp*
+6. **Việt → Nhật:** *ăn trộm, cướp*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **盗む** (`ぬすむ`) · Hán–Việt: **ĐẠO**
@@ -134,7 +143,7 @@ Tiếng Nhật: **盗む** (`ぬすむ`) · Hán–Việt: **ĐẠO**
 Cách đọc: **にんぎょう** · Hán–Việt: **NHÂN HÌNH** — Nghĩa: **búp bê, hình**
 </details>
 
-8. **Việt → Nhật:** *bất lịch sự, bất lịch sự; Xin lỗi*
+8. **Việt → Nhật:** *bất lịch sự, Xin lỗi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **失礼** (`しつれい`) · Hán–Việt: **THẤT LỄ**
@@ -143,13 +152,13 @@ Tiếng Nhật: **失礼** (`しつれい`) · Hán–Việt: **THẤT LỄ**
 9. **Nhật → Việt:** `林`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はやし** · Hán–Việt: **LÂM** — Nghĩa: **rừng, rừng**
+Cách đọc: **はやし** · Hán–Việt: **LÂM** — Nghĩa: **rừng**
 </details>
 
-10. **Việt → Nhật:** *vùng ngoại ô, vùng ngoại ô*
+10. **Việt → Nhật:** *vùng ngoại ô*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **郊外** (`こうがい`) · Hán–Việt: **? NGOẠI**
+Tiếng Nhật: **郊外** (`こうがい`) · Hán–Việt: **GIAO NGOẠI**
 </details>
 
 ### Flashcard Kanji buổi này

@@ -29,25 +29,25 @@
 | 3 | **今度** | `こんど` | KIM ĐỘ | bây giờ, lúc này, tương lai gần, một ngày nào đó, lần sau |
 | 4 | **注意** | `ちゅうい` | CHÚ Ý | thận trọng, chú ý |
 | 5 | **人口** | `じんこう` | NHÂN KHẨU | dân số |
-| 6 | **一度** | `いちど` | NHẤT ĐỘ | một lần, một lần |
+| 6 | **一度** | `いちど` | NHẤT ĐỘ | một lần |
 | 7 | **用意** | `ようい` | DỤNG Ý | chuẩn bị |
 | 8 | **決める** | `きめる` | QUYẾT | quyết định (v.t.) |
 | 9 | **尋ねる** | `たずねる` | TẦM | hỏi thăm (giống như 質問する) |
-| 10 | **おかしい** | `おかしい` | - | kỳ lạ; số lẻ; buồn cười |
-| 11 | **割合** | `わりあい` | CẮT HỢP | tỷ lệ, tỷ lệ, tỷ lệ |
+| 10 | **おかしい** | `おかしい` | - | kỳ lạ, số lẻ, buồn cười |
+| 11 | **割合** | `わりあい` | CÁT HỢP | tỷ lệ |
 | 12 | **変** | `へん` | BIẾN | kỳ lạ, kỳ quặc |
 | 13 | **紹介** | `しょうかい` | THIỆU GIỚI | giới thiệu |
 | 14 | **最後** | `さいご` | TỐI HẬU | cuối cùng, kết thúc |
-| 15 | **ひどい** | `ひどい` | - | khủng khiếp, khủng khiếp, bất công, tàn nhẫn |
+| 15 | **ひどい** | `ひどい` | - | khủng khiếp, bất công, tàn nhẫn |
 | 16 | **ケーキ** | `ケーキ` | - | bánh |
-| 17 | **凄い** | `すごい` | THÊ | tuyệt vời, tuyệt vời |
+| 17 | **凄い** | `すごい` | THÊ | tuyệt vời |
 | 18 | **君** | `きみ` | QUÂN | bạn (không chính thức dành cho nam giới) |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **意** | **Ý** | 13 | `い` | `-` | Ý, Tâm, Tâm, Vị |
+| **意** | **Ý** | 13 | `い` | `-` | Ý, Tâm, Vị |
 | **度** | **ĐỘ** | 9 | `ど, と, たく` | `たび, -た.い` | Độ, Sự xuất hiện, Thời gian, Bộ đếm sự xuất hiện |
 | **口** | **KHẨU** | 3 | `こう, く` | `くち` | Miệng |
 | **手** | **THỦ** | 4 | `しゅ, ず` | `て, て-, -て, た-` | Tay |
@@ -55,14 +55,23 @@
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 6. ～ておく (Làm sẵn trước để chuẩn bị)
-- **Công thức:** `V-て` + `おく` (Văn nói rút gọn: `～とく`)
-- **Chức năng:** Làm trước một việc để chuẩn bị cho sự kiện sắp tới, hoặc giữ nguyên trạng thái hiện tại.
+### 8. ～(よ)うと思っている (Đang dự định làm gì)
+- **Công thức:** `V-ý chí (～おう / ～よう)` + `と思っている`
+- **Chức năng:** Diễn tả dự định cá nhân đã có từ trước và hiện vẫn đang ấp ủ thực hiện.
 - **Ví dụ:**
-  1. 明日のお客さんのために、部屋を掃除しておきます。
-     *(Tôi sẽ dọn sẵn phòng cho vị khách ngày mai.)*
-  2. 資料は後で使うので、そのまま置いておいてください。
-     *(Tài liệu lát nữa sẽ dùng nên cứ để nguyên ở đó nhé.)*
+  1. 来年の夏休みに、友達と北海道へ旅行しようと思っています。
+     *(Kỳ nghỉ hè năm sau tôi đang dự định đi du lịch Hokkaido cùng bạn.)*
+  2. もっと日本語が上手になりたいので、毎日日記を書こうと思っています。
+     *(Vì muốn giỏi tiếng Nhật hơn nên tôi dự định sẽ viết nhật ký mỗi ngày.)*
+
+### 9. ～つもりだ / ～予定だ (Dự định chắc chắn / Lịch trình đã định)
+- **Công thức:** `V-る / V-ない` + `つもりだ` | `V-る / Nの` + `予定だ`
+- **Chức năng:** `つもりだ` dùng cho ý định quyết tâm cá nhân; `予定だ` dùng cho lịch trình, kế hoạch mang tính khách quan (công việc, tàu xe, sự kiện).
+- **Ví dụ:**
+  1. 大学を卒業したら、日本のIT企業で働くつもりです。
+     *(Sau khi tốt nghiệp đại học, tôi dự định sẽ làm việc tại công ty IT của Nhật.)*
+  2. 会議は午後3時に終わる予定です。
+     *(Cuộc họp dự kiến sẽ kết thúc lúc 3 giờ chiều.)*
 
 ---
 
@@ -75,13 +84,13 @@
 1. **Ôn lại:** `下りる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi; đi xuống**
+Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi, đi xuống**
 </details>
 
 2. **Ôn lại:** `部長`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶちょう** · Hán–Việt: **BỘ TRƯỜNG** — Nghĩa: **trưởng phòng (bộ phận) quản lý**
+Cách đọc: **ぶちょう** · Hán–Việt: **BỘ TRƯỞNG** — Nghĩa: **trưởng phòng (bộ phận) quản lý**
 </details>
 
 3. **Ôn lại:** `さっき`
@@ -128,7 +137,7 @@ Tiếng Nhật: **注意** (`ちゅうい`) · Hán–Việt: **CHÚ Ý**
 Cách đọc: **じんこう** · Hán–Việt: **NHÂN KHẨU** — Nghĩa: **dân số**
 </details>
 
-6. **Việt → Nhật:** *một lần, một lần*
+6. **Việt → Nhật:** *một lần*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **一度** (`いちど`) · Hán–Việt: **NHẤT ĐỘ**
@@ -152,7 +161,7 @@ Tiếng Nhật: **決める** (`きめる`) · Hán–Việt: **QUYẾT**
 Cách đọc: **たずねる** · Hán–Việt: **TẦM** — Nghĩa: **hỏi thăm (giống như 質問する)**
 </details>
 
-10. **Việt → Nhật:** *kỳ lạ; số lẻ; buồn cười*
+10. **Việt → Nhật:** *kỳ lạ, số lẻ, buồn cười*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **おかしい** (`おかしい`)
@@ -163,7 +172,7 @@ Tiếng Nhật: **おかしい** (`おかしい`)
 1. Chữ **意** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **Ý** · On: `い` · Kun: `-` · Nghĩa: **Ý, Tâm, Tâm, Vị**
+Hán–Việt: **Ý** · On: `い` · Kun: `-` · Nghĩa: **Ý, Tâm, Vị**
 </details>
 
 2. Chữ **度** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?

@@ -33,7 +33,7 @@
 1. **Ôn lại:** `別`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **べつ** · Hán–Việt: **BIẾT** — Nghĩa: **sự khác biệt, khác biệt**
+Cách đọc: **べつ** · Hán–Việt: **BIỆT** — Nghĩa: **sự khác biệt, khác biệt**
 </details>
 
 2. **Ôn lại:** `赤ちゃん`
@@ -51,13 +51,13 @@ Cách đọc: **あかんぼう** · Hán–Việt: **XÍCH PHƯỜNG** — Ngh�
 4. **Ôn lại:** `別れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わかれる** · Hán–Việt: **BIẾT** — Nghĩa: **chia tay, tách ra**
+Cách đọc: **わかれる** · Hán–Việt: **BIỆT** — Nghĩa: **chia tay, tách ra**
 </details>
 
 5. **Ôn lại:** `知らせる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しらせる** · Hán–Việt: **TRI** — Nghĩa: **để thông báo**
+Cách đọc: **しらせる** · Hán–Việt: **TRI** — Nghĩa: **thông báo**
 </details>
 
 6. **Ôn lại:** `承知`

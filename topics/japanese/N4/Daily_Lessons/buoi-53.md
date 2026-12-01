@@ -39,13 +39,13 @@ Cách đọc: **じゅうどう** · Hán–Việt: **NHU ĐẠO** — Nghĩa: *
 2. **Ôn lại:** `水道`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すいどう** · Hán–Việt: **THUỶ ĐẠO** — Nghĩa: **dịch vụ cấp nước, đường nước**
+Cách đọc: **すいどう** · Hán–Việt: **THỦY ĐẠO** — Nghĩa: **dịch vụ cấp nước, đường nước**
 </details>
 
 3. **Ôn lại:** `気持ち`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, cảm giác, tâm trạng**
+Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, tâm trạng**
 </details>
 
 4. **Ôn lại:** `お金持ち`
@@ -57,13 +57,13 @@ Cách đọc: **かねもち; おかねもち** · Hán–Việt: **KIM TRÌ** �
 5. **Ôn lại:** `味噌`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みそ** · Hán–Việt: **VỊ ?** — Nghĩa: **miso, tương đậu**
+Cách đọc: **みそ** · Hán–Việt: **VỊ TĂNG** — Nghĩa: **miso, tương đậu**
 </details>
 
 6. **Ôn lại:** `味`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あじ** · Hán–Việt: **VỊ** — Nghĩa: **hương vị, hương vị**
+Cách đọc: **あじ** · Hán–Việt: **VỊ** — Nghĩa: **hương vị**
 </details>
 
 7. **Ôn lại:** `興味`

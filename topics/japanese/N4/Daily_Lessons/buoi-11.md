@@ -26,12 +26,12 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **親** | `おや` | THÂN | cha mẹ |
 | 2 | **親切** | `しんせつ` | THÂN THIẾT | lòng tốt |
-| 3 | **海岸** | `かいがん` | HẢI NGÀN | bờ biển, bờ biển |
-| 4 | **今夜** | `こんや` | KIM DẠ | tối nay, tối nay |
+| 3 | **海岸** | `かいがん` | HẢI NGÀN | bờ biển |
+| 4 | **今夜** | `こんや` | KIM DẠ | tối nay |
 | 5 | **自由** | `じゆう` | TỰ DO | tự do |
 | 6 | **お土産** | `おみやげ` | THỔ SẢN | quà lưu niệm |
 | 7 | **片付ける** | `かたづける` | PHIẾN PHÓ | đến (dọn dẹp) dọn dẹp (v.t.), cất đi |
-| 8 | **上がる** | `あがる` | THƯỢNG | đi lên, đi lên |
+| 8 | **上がる** | `あがる` | THƯỢNG | đi lên |
 | 9 | **冷える** | `ひえる` | LẠNH | trở nên lạnh lẽo, nguội đi |
 | 10 | **スーパー (マーケット)** | `スーパー (マーケット)` | - | siêu thị |
 | 11 | **チェックする** | `チェックする` | - | kiểm tra |
@@ -61,6 +61,15 @@
   2. カレンダーに今月の予定が書いてありますよ。
      *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
 
+### 6. ～ておく (Làm sẵn trước để chuẩn bị)
+- **Công thức:** `V-て` + `おく` (Văn nói rút gọn: `～とく`)
+- **Chức năng:** Làm trước một việc để chuẩn bị cho sự kiện sắp tới, hoặc giữ nguyên trạng thái hiện tại.
+- **Ví dụ:**
+  1. 明日のお客さんのために、部屋を掃除しておきます。
+     *(Tôi sẽ dọn sẵn phòng cho vị khách ngày mai.)*
+  2. 資料は後で使うので、そのまま置いておいてください。
+     *(Tài liệu lát nữa sẽ dùng nên cứ để nguyên ở đó nhé.)*
+
 ---
 
 ## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
@@ -72,13 +81,13 @@
 1. **Ôn lại:** `下りる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi; đi xuống**
+Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi, đi xuống**
 </details>
 
 2. **Ôn lại:** `部長`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶちょう** · Hán–Việt: **BỘ TRƯỜNG** — Nghĩa: **trưởng phòng (bộ phận) quản lý**
+Cách đọc: **ぶちょう** · Hán–Việt: **BỘ TRƯỞNG** — Nghĩa: **trưởng phòng (bộ phận) quản lý**
 </details>
 
 3. **Ôn lại:** `さっき`
@@ -114,7 +123,7 @@ Cách đọc: **おもう** · Hán–Việt: **TƯ** — Nghĩa: **suy nghĩ, c
 8. **Ôn lại:** `住所`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅうしょ** · Hán–Việt: **TRÚ SỠ** — Nghĩa: **địa chỉ; nơi cư trú**
+Cách đọc: **じゅうしょ** · Hán–Việt: **TRÚ SỞ** — Nghĩa: **địa chỉ, nơi cư trú**
 </details>
 
 ### Flashcard Từ mới buổi này
@@ -134,10 +143,10 @@ Tiếng Nhật: **親切** (`しんせつ`) · Hán–Việt: **THÂN THIẾT**
 3. **Nhật → Việt:** `海岸`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かいがん** · Hán–Việt: **HẢI NGÀN** — Nghĩa: **bờ biển, bờ biển**
+Cách đọc: **かいがん** · Hán–Việt: **HẢI NGÀN** — Nghĩa: **bờ biển**
 </details>
 
-4. **Việt → Nhật:** *tối nay, tối nay*
+4. **Việt → Nhật:** *tối nay*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **今夜** (`こんや`) · Hán–Việt: **KIM DẠ**
@@ -161,7 +170,7 @@ Tiếng Nhật: **お土産** (`おみやげ`) · Hán–Việt: **THỔ SẢN**
 Cách đọc: **かたづける** · Hán–Việt: **PHIẾN PHÓ** — Nghĩa: **đến (dọn dẹp) dọn dẹp (v.t.), cất đi**
 </details>
 
-8. **Việt → Nhật:** *đi lên, đi lên*
+8. **Việt → Nhật:** *đi lên*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **上がる** (`あがる`) · Hán–Việt: **THƯỢNG**

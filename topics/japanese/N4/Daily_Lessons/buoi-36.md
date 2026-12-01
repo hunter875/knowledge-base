@@ -51,19 +51,19 @@ Cách đọc: **ぶんがく** · Hán–Việt: **VĂN HỌC** — Nghĩa: **v�
 4. **Ôn lại:** `文化`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんか** · Hán–Việt: **VĂN HOÁ** — Nghĩa: **văn hóa**
+Cách đọc: **ぶんか** · Hán–Việt: **VĂN HÓA** — Nghĩa: **văn hóa**
 </details>
 
 5. **Ôn lại:** `地理`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÍ** — Nghĩa: **địa lý**
+Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÝ** — Nghĩa: **địa lý**
 </details>
 
 6. **Ôn lại:** `無理`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むり** · Hán–Việt: **VÔ LÍ** — Nghĩa: **vô lý, không thể**
+Cách đọc: **むり** · Hán–Việt: **VÔ LÝ** — Nghĩa: **vô lý, không thể**
 </details>
 
 7. **Ôn lại:** `世界`
@@ -75,7 +75,7 @@ Cách đọc: **せかい** · Hán–Việt: **THẾ GIỚI** — Nghĩa: **th�
 8. **Ôn lại:** `楽む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たのしむ** · Hán–Việt: **LẠC** — Nghĩa: **để thưởng thức**
+Cách đọc: **たのしむ** · Hán–Việt: **LẠC** — Nghĩa: **thưởng thức**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

@@ -26,14 +26,14 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **百** | `ひゃく` | BÁ | trăm |
 | 2 | **八百屋** | `やおや` | BÁT BÁ ỐC | người bán rau |
-| 3 | **しかし** | `しかし` | - | tuy nhiên; nhưng |
-| 4 | **全部** | `ぜんぶ` | TOÀN BỘ | tất cả, toàn bộ, toàn bộ |
+| 3 | **しかし** | `しかし` | - | tuy nhiên, nhưng |
+| 4 | **全部** | `ぜんぶ` | TOÀN BỘ | tất cả, toàn bộ |
 | 5 | **ボールペン** | `ボールペン` | - | bút bi |
-| 6 | **余り** | `あまり` | DƯ | không nhiều lắm; dư thừa |
+| 6 | **余り** | `あまり` | DƯ | không nhiều lắm, dư thừa |
 | 7 | **掃除** | `そうじ (する)` | TẢO TRỪ | lau chùi, quét dọn |
-| 8 | **足; 脚** | `あし` | TÚC ? | chân; chân |
+| 8 | **足; 脚** | `あし` | TÚC CƯỚC | chân |
 | 9 | **地図** | `ちず` | ĐỊA ĐỒ | một bản đồ |
-| 10 | **そこ** | `そこ` | - | chỗ đó, chỗ đó; đáy, đế |
+| 10 | **そこ** | `そこ` | - | chỗ đó, đáy, đế |
 | 11 | **おじいさん** | `おじいさん` | - | ông nội, nam công dân cao tuổi |
 | 12 | **可愛い** | `かわいい` | KHẢ ÁI | dễ thương, đáng yêu |
 | 13 | **皆さん** | `みなさん` | GIAI | tất cả các bạn, mọi người |
@@ -64,7 +64,7 @@
 1. **Ôn lại:** `椅子`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いす** · Hán–Việt: **? TÍ** — Nghĩa: **ghế**
+Cách đọc: **いす** · Hán–Việt: **Ỷ TỬ** — Nghĩa: **ghế**
 </details>
 
 2. **Ôn lại:** `お母さん`
@@ -76,7 +76,7 @@ Cách đọc: **おかあさん** · Hán–Việt: **MẪU** — Nghĩa: **mẹ
 3. **Ôn lại:** `お菓子`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おかし** · Hán–Việt: **QUẢ TÍ** — Nghĩa: **bánh kẹo, đồ ngọt, đồ ăn nhẹ**
+Cách đọc: **おかし** · Hán–Việt: **QUẢ TỬ** — Nghĩa: **bánh kẹo, đồ ngọt, đồ ăn nhẹ**
 </details>
 
 4. **Ôn lại:** `伯父; 叔父さん`
@@ -88,7 +88,7 @@ Cách đọc: **おじさん** · Hán–Việt: **BÁ PHỤ THÚC PHỤ** — N
 5. **Ôn lại:** `聞く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, nghe, hỏi**
+Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, hỏi**
 </details>
 
 6. **Ôn lại:** `食堂`
@@ -126,10 +126,10 @@ Tiếng Nhật: **八百屋** (`やおや`) · Hán–Việt: **BÁT BÁ ỐC**
 3. **Nhật → Việt:** `しかし`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しかし** — Nghĩa: **tuy nhiên; nhưng**
+Cách đọc: **しかし** — Nghĩa: **tuy nhiên, nhưng**
 </details>
 
-4. **Việt → Nhật:** *tất cả, toàn bộ, toàn bộ*
+4. **Việt → Nhật:** *tất cả, toàn bộ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **全部** (`ぜんぶ`) · Hán–Việt: **TOÀN BỘ**
@@ -141,7 +141,7 @@ Tiếng Nhật: **全部** (`ぜんぶ`) · Hán–Việt: **TOÀN BỘ**
 Cách đọc: **ボールペン** — Nghĩa: **bút bi**
 </details>
 
-6. **Việt → Nhật:** *không nhiều lắm; dư thừa*
+6. **Việt → Nhật:** *không nhiều lắm, dư thừa*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **余り** (`あまり`) · Hán–Việt: **DƯ**
@@ -153,10 +153,10 @@ Tiếng Nhật: **余り** (`あまり`) · Hán–Việt: **DƯ**
 Cách đọc: **そうじ (する)** · Hán–Việt: **TẢO TRỪ** — Nghĩa: **lau chùi, quét dọn**
 </details>
 
-8. **Việt → Nhật:** *chân; chân*
+8. **Việt → Nhật:** *chân*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **足; 脚** (`あし`) · Hán–Việt: **TÚC ?**
+Tiếng Nhật: **足; 脚** (`あし`) · Hán–Việt: **TÚC CƯỚC**
 </details>
 
 9. **Nhật → Việt:** `地図`
@@ -165,7 +165,7 @@ Tiếng Nhật: **足; 脚** (`あし`) · Hán–Việt: **TÚC ?**
 Cách đọc: **ちず** · Hán–Việt: **ĐỊA ĐỒ** — Nghĩa: **một bản đồ**
 </details>
 
-10. **Việt → Nhật:** *chỗ đó, chỗ đó; đáy, đế*
+10. **Việt → Nhật:** *chỗ đó, đáy, đế*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **そこ** (`そこ`)

@@ -31,12 +31,12 @@
 | 5 | **為** | `ため` | VI | tốt, lợi thế, để |
 | 6 | **出席** | `しゅっせきする` | XUẤT TỊCH | tham dự |
 | 7 | **木綿** | `もめん` | MỘC MIÊN | bông |
-| 8 | **勝つ** | `かつ` | THẮNG | để giành chiến thắng |
+| 8 | **勝つ** | `かつ` | THẮNG | giành chiến thắng |
 | 9 | **いじめる** | `いじめる` | - | ức hiếp, hành hạ |
 | 10 | **日** | `ひ` | NHẬT | mặt trời, ánh nắng, ngày |
 | 11 | **湯** | `ゆ` | THANG | nước nóng |
 | 12 | **随分** | `ずいぶん` | TÙY PHÂN | cực kỳ |
-| 13 | **調べる** | `しらべる` | ĐIỀU | để kiểm tra; tra cứu; để hỏi ; tìm kiếm |
+| 13 | **調べる** | `しらべる` | ĐIỀU | kiểm tra, tra cứu, để hỏi, tìm kiếm |
 | 14 | **落す** | `おとす` | LẠC | đánh rơi, đánh mất |
 | 15 | **優しい** | `やさしい` | ƯU | tử tế (người), dịu dàng (người), dễ dàng (vấn đề) |
 | 16 | **スクリーン** | `スクリーン` | - | màn hình |
@@ -84,13 +84,13 @@ Cách đọc: **たいふう** · Hán–Việt: **ĐÀI PHONG** — Nghĩa: **c
 3. **Ôn lại:** `始める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はじめる** · Hán–Việt: **THUỶ** — Nghĩa: **bắt đầu, bắt đầu**
+Cách đọc: **はじめる** · Hán–Việt: **THỦY** — Nghĩa: **bắt đầu**
 </details>
 
 4. **Ôn lại:** `～始める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～はじめる** · Hán–Việt: **THUỶ** — Nghĩa: **để bắt đầu làm ~**
+Cách đọc: **～はじめる** · Hán–Việt: **THỦY** — Nghĩa: **bắt đầu làm ~**
 </details>
 
 5. **Ôn lại:** `医学`
@@ -161,7 +161,7 @@ Tiếng Nhật: **出席** (`しゅっせきする`) · Hán–Việt: **XUẤT 
 Cách đọc: **もめん** · Hán–Việt: **MỘC MIÊN** — Nghĩa: **bông**
 </details>
 
-8. **Việt → Nhật:** *để giành chiến thắng*
+8. **Việt → Nhật:** *giành chiến thắng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **勝つ** (`かつ`) · Hán–Việt: **THẮNG**

@@ -33,7 +33,7 @@
 1. **Ôn lại:** `書く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **để viết**
+Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **viết**
 </details>
 
 2. **Ôn lại:** `辞書`
@@ -63,13 +63,13 @@ Cách đọc: **なつやすみ** · Hán–Việt: **HẠ HƯU** — Nghĩa: **
 6. **Ôn lại:** `休み`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすみ** · Hán–Việt: **HƯU** — Nghĩa: **ngày lễ; ngày nghỉ; sự vắng mặt**
+Cách đọc: **やすみ** · Hán–Việt: **HƯU** — Nghĩa: **ngày lễ, ngày nghỉ, sự vắng mặt**
 </details>
 
 7. **Ôn lại:** `休む`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi, nghỉ ngơi, nghỉ ngơi**
+Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi**
 </details>
 
 8. **Ôn lại:** `短い`

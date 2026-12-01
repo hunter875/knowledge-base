@@ -28,37 +28,37 @@
 | 2 | **熱心** | `ねっしん` | NHIỆT TÂM | sự nhiệt tình |
 | 3 | **立てる** | `たてる` | LẬP | đứng (cái gì) lên, dựng lên (cái gì) |
 | 4 | **心** | `こころ` | TÂM | trái tim, tâm trí |
-| 5 | **役に立つ** | `やくにたつ` | DỊCH LẬP | có ích, có ích |
+| 5 | **役に立つ** | `やくにたつ` | DỊCH LẬP | có ích |
 | 6 | **祖母** | `そぼ` | TỔ MẪU | bà ngoại |
-| 7 | **聞こえる** | `きこえる` | VĂN | có thể nghe được, có thể nghe được |
-| 8 | **高校; 高等学校** | `こうこう; こうとうがっこう` | CAO CHÒ CAO ĐẲNG HỌC CHÒ | trung học; trường trung học phổ thông |
+| 7 | **聞こえる** | `きこえる` | VĂN | có thể nghe được |
+| 8 | **高校; 高等学校** | `こうこう; こうとうがっこう` | CAO HIỆU CAO ĐẲNG HỌC HIỆU | trung học, trường trung học phổ thông |
 | 9 | **おっしゃる** | `おっしゃる` | - | -- cách biểu đạt kính ngữ của いう -- |
-| 10 | **変える** | `かえる` | BIẾN | thay đổi, thay đổi, thay đổi |
-| 11 | **一生懸命** | `いっしょうけんめい` | NHẤT SINH ? MỆNH | rất chăm chỉ (như trong "làm việc chăm chỉ"), với nỗ lực tối đa |
-| 12 | **漬ける** | `つける` | - | ngâm, làm ẩm, ngâm |
+| 10 | **変える** | `かえる` | BIẾN | thay đổi |
+| 11 | **一生懸命** | `いっしょうけんめい` | NHẤT SINH HUYỀN MỆNH | rất chăm chỉ (như trong "làm việc chăm chỉ"), với nỗ lực tối đa |
+| 12 | **漬ける** | `つける` | TÍ | ngâm, làm ẩm |
 | 13 | **遠慮** | `えんりょする` | VIỄN LỰ | kiềm chế, dự trữ, do dự |
 | 14 | **直る** | `なおる` | TRỰC | cần được sửa chữa |
-| 15 | **テキスト** | `テキスト` | - | văn bản; sách văn bản |
-| 16 | **探す** | `さがす` | THÁM | tìm kiếm, tìm kiếm, tìm kiếm |
+| 15 | **テキスト** | `テキスト` | - | văn bản, sách văn bản |
+| 16 | **探す** | `さがす` | THÁM | tìm kiếm |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
 | **秋** | **THU** | 9 | `しゅう` | `あき, とき` | Mùa thu |
-| **心** | **TÂM** | 4 | `しん` | `こころ, -ごころ` | Tâm, Trí, Tâm, Tâm Cấp Tiến (số 61) |
-| **立** | **LẬP** | 5 | `りつ, りゅう, りっとる` | `た.つ, -た.つ, た.ち-, た.てる, -た.てる, た.て-, たて-, -た.て, -だ.て, -だ.てる` | Đứng lên, đứng lên, dựng lên, dựng đứng |
+| **心** | **TÂM** | 4 | `しん` | `こころ, -ごころ` | Tâm, Trí, Tâm Cấp Tiến (số 61) |
+| **立** | **LẬP** | 5 | `りつ, りゅう, りっとる` | `た.つ, -た.つ, た.ち-, た.てる, -た.てる, た.て-, たて-, -た.て, -だ.て, -だ.てる` | Đứng lên, dựng lên, dựng đứng |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 20. Thể bị động: V-られる (Bị / Được tác động)
-- **Công thức:** Nhóm I: `う`→`あ+れる` (`う`→`われる`) | Nhóm II: `る`→`られる` | `する`→`される`, `来る`→`こられる`
-- **Chức năng:** Diễn tả chủ ngữ chịu tác động từ người/vật khác (thường kèm sắc thái bị làm phiền, hoặc câu khách quan về sáng chế/xây dựng).
+### 17. ～ように (Để đạt trạng thái / khả năng)
+- **Công thức:** `V-khả năng / V-ない / Tự động từ` + `ように`
+- **Chức năng:** Diễn tả mục đích là một trạng thái hoặc năng lực không thể dùng ý chí thực hiện ngay lập tức (thường đi với động từ khả năng, phủ định).
 - **Ví dụ:**
-  1. 満員電車で隣の人に足を踏まれました。
-     *(Tôi bị người bên cạnh giẫm lên chân trên chuyến tàu đông nghịt.)*
-  2. このお寺は500年前に建てられました。
-     *(Ngôi chùa này được xây dựng từ 500 năm trước.)*
+  1. 後ろの席の人にも聞こえるように、大きい声で話しました。
+     *(Tôi đã nói giọng to để người ngồi hàng ghế sau cũng có thể nghe thấy.)*
+  2. 忘れないように、スマホにメモしておきます。
+     *(Tôi sẽ ghi chú vào điện thoại để không bị quên.)*
 
 ---
 
@@ -121,7 +121,7 @@ Tiếng Nhật: **心** (`こころ`) · Hán–Việt: **TÂM**
 5. **Nhật → Việt:** `役に立つ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やくにたつ** · Hán–Việt: **DỊCH LẬP** — Nghĩa: **có ích, có ích**
+Cách đọc: **やくにたつ** · Hán–Việt: **DỊCH LẬP** — Nghĩa: **có ích**
 </details>
 
 6. **Việt → Nhật:** *bà ngoại*
@@ -133,13 +133,13 @@ Tiếng Nhật: **祖母** (`そぼ`) · Hán–Việt: **TỔ MẪU**
 7. **Nhật → Việt:** `聞こえる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きこえる** · Hán–Việt: **VĂN** — Nghĩa: **có thể nghe được, có thể nghe được**
+Cách đọc: **きこえる** · Hán–Việt: **VĂN** — Nghĩa: **có thể nghe được**
 </details>
 
-8. **Việt → Nhật:** *trung học; trường trung học phổ thông*
+8. **Việt → Nhật:** *trung học, trường trung học phổ thông*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **高校; 高等学校** (`こうこう; こうとうがっこう`) · Hán–Việt: **CAO CHÒ CAO ĐẲNG HỌC CHÒ**
+Tiếng Nhật: **高校; 高等学校** (`こうこう; こうとうがっこう`) · Hán–Việt: **CAO HIỆU CAO ĐẲNG HỌC HIỆU**
 </details>
 
 9. **Nhật → Việt:** `おっしゃる`
@@ -148,7 +148,7 @@ Tiếng Nhật: **高校; 高等学校** (`こうこう; こうとうがっこ�
 Cách đọc: **おっしゃる** — Nghĩa: **-- cách biểu đạt kính ngữ của いう --**
 </details>
 
-10. **Việt → Nhật:** *thay đổi, thay đổi, thay đổi*
+10. **Việt → Nhật:** *thay đổi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **変える** (`かえる`) · Hán–Việt: **BIẾN**
@@ -165,13 +165,13 @@ Hán–Việt: **THU** · On: `しゅう` · Kun: `あき, とき` · Nghĩa: **
 2. Chữ **心** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TÂM** · On: `しん` · Kun: `こころ, -ごころ` · Nghĩa: **Tâm, Trí, Tâm, Tâm Cấp Tiến (số 61)**
+Hán–Việt: **TÂM** · On: `しん` · Kun: `こころ, -ごころ` · Nghĩa: **Tâm, Trí, Tâm Cấp Tiến (số 61)**
 </details>
 
 3. Chữ **立** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **LẬP** · On: `りつ, りゅう, りっとる` · Kun: `た.つ, -た.つ, た.ち-, た.てる, -た.てる, た.て-, たて-, -た.て, -だ.て, -だ.てる` · Nghĩa: **Đứng lên, đứng lên, dựng lên, dựng đứng**
+Hán–Việt: **LẬP** · On: `りつ, りゅう, りっとる` · Kun: `た.つ, -た.つ, た.ち-, た.てる, -た.てる, た.て-, たて-, -た.て, -だ.て, -だ.てる` · Nghĩa: **Đứng lên, dựng lên, dựng đứng**
 </details>
 
 ---

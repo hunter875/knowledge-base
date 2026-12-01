@@ -33,7 +33,7 @@
 1. **Ôn lại:** `遅い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おそい** · Hán–Việt: **TRÌ** — Nghĩa: **chậm; (đến) muộn**
+Cách đọc: **おそい** · Hán–Việt: **TRÌ** — Nghĩa: **chậm, (đến) muộn**
 </details>
 
 2. **Ôn lại:** `もっと`
@@ -45,7 +45,7 @@ Cách đọc: **もっと** — Nghĩa: **thêm**
 3. **Ôn lại:** `方`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かた** · Hán–Việt: **PHƯƠNG** — Nghĩa: **-- dạng kính ngữ của 人 (ひと) --; cách làm**
+Cách đọc: **かた** · Hán–Việt: **PHƯƠNG** — Nghĩa: **-- dạng kính ngữ của 人 (ひと) --, cách làm**
 </details>
 
 4. **Ôn lại:** `止まる`

@@ -57,7 +57,7 @@ Cách đọc: **はなみ** · Hán–Việt: **HOA KIẾN** — Nghĩa: **ngắ
 5. **Ôn lại:** `足りる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たりる** · Hán–Việt: **TÚC** — Nghĩa: **là đủ; là đủ**
+Cách đọc: **たりる** · Hán–Việt: **TÚC** — Nghĩa: **là đủ**
 </details>
 
 6. **Ôn lại:** `～員`
@@ -75,7 +75,7 @@ Cách đọc: **こうむいん** · Hán–Việt: **CÔNG VỤ VIÊN** — Ngh
 8. **Ôn lại:** `店員`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てんいん** · Hán–Việt: **ĐIẾM VIÊN** — Nghĩa: **thư ký; nhân viên cửa hàng**
+Cách đọc: **てんいん** · Hán–Việt: **ĐIẾM VIÊN** — Nghĩa: **thư ký, nhân viên cửa hàng**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

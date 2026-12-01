@@ -24,24 +24,24 @@
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **長い** | `ながい` | TRƯỜNG | dài, dài |
-| 2 | **綺麗** | `きれい` | ? LỆ | xinh xắn, sạch sẽ, ngăn nắp |
-| 3 | **医者** | `いしゃ` | Y GIẢ | bác sĩ; bác sĩ |
-| 4 | **晩御飯** | `ばんごはん` | VÃN NGỰ PHẠN | bữa tối, bữa tối |
+| 1 | **長い** | `ながい` | TRƯỞNG | dài |
+| 2 | **綺麗** | `きれい` | KHỈ LỆ | xinh xắn, sạch sẽ, ngăn nắp |
+| 3 | **医者** | `いしゃ` | Y GIẢ | bác sĩ |
+| 4 | **晩御飯** | `ばんごはん` | VÃN NGỰ PHẠN | bữa tối |
 | 5 | **なぜ** | `なぜ` | - | tại sao (giống như どうして) |
-| 6 | **時計** | `とけい` | THỜI KỂ | một chiếc đồng hồ; một chiếc đồng hồ |
-| 7 | **～番** | `～ばん` | PHAN | ~st; ~tốt nhất |
+| 6 | **時計** | `とけい` | THỜI KẾ | một chiếc đồng hồ |
+| 7 | **～番** | `～ばん` | PHIÊN | ~st, ~tốt nhất |
 | 8 | **暇** | `ひま` | HẠ | thời gian rảnh rỗi, giải trí |
 | 9 | **いつ** | `いつ` | - | khi |
 | 10 | **公園** | `こうえん` | CÔNG VIÊN | một công viên |
-| 11 | **安い** | `やすい` | AN | không tốn kém; (đồ vật) rẻ tiền |
+| 11 | **安い** | `やすい` | AN | không tốn kém, (đồ vật) rẻ tiền |
 | 12 | **ズボン** | `ズボン` | - | quần |
 
 ### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
 | Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **長** | **TRƯỜNG** | 8 | `ちょう` | `なが.い, おさ` | Long, Lãnh đạo, Cấp trên, Cấp trên |
+| **長** | **TRƯỞNG** | 8 | `ちょう` | `なが.い, おさ` | Long, Lãnh đạo, Cấp trên |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -69,13 +69,13 @@ Cách đọc: **～えん** · Hán–Việt: **VIÊN** — Nghĩa: **Yên**
 2. **Ôn lại:** `丸い; 円い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まるい** · Hán–Việt: **HOÀN VIÊN** — Nghĩa: **hình tròn, hình tròn**
+Cách đọc: **まるい** · Hán–Việt: **HOÀN VIÊN** — Nghĩa: **hình tròn**
 </details>
 
 3. **Ôn lại:** `夕飯`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうはん** · Hán–Việt: **TỊCH PHẠN** — Nghĩa: **bữa tối, bữa tối, bữa tối**
+Cách đọc: **ゆうはん** · Hán–Việt: **TỊCH PHẠN** — Nghĩa: **bữa tối**
 </details>
 
 4. **Ôn lại:** `練習`
@@ -89,22 +89,22 @@ Cách đọc: **れんしゅう (する)** · Hán–Việt: **LUYỆN TẬP** �
 1. **Nhật → Việt:** `長い`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ながい** · Hán–Việt: **TRƯỜNG** — Nghĩa: **dài, dài**
+Cách đọc: **ながい** · Hán–Việt: **TRƯỞNG** — Nghĩa: **dài**
 </details>
 
 2. **Việt → Nhật:** *xinh xắn, sạch sẽ, ngăn nắp*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **綺麗** (`きれい`) · Hán–Việt: **? LỆ**
+Tiếng Nhật: **綺麗** (`きれい`) · Hán–Việt: **KHỈ LỆ**
 </details>
 
 3. **Nhật → Việt:** `医者`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いしゃ** · Hán–Việt: **Y GIẢ** — Nghĩa: **bác sĩ; bác sĩ**
+Cách đọc: **いしゃ** · Hán–Việt: **Y GIẢ** — Nghĩa: **bác sĩ**
 </details>
 
-4. **Việt → Nhật:** *bữa tối, bữa tối*
+4. **Việt → Nhật:** *bữa tối*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **晩御飯** (`ばんごはん`) · Hán–Việt: **VÃN NGỰ PHẠN**
@@ -116,16 +116,16 @@ Tiếng Nhật: **晩御飯** (`ばんごはん`) · Hán–Việt: **VÃN NGỰ
 Cách đọc: **なぜ** — Nghĩa: **tại sao (giống như どうして)**
 </details>
 
-6. **Việt → Nhật:** *một chiếc đồng hồ; một chiếc đồng hồ*
+6. **Việt → Nhật:** *một chiếc đồng hồ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **時計** (`とけい`) · Hán–Việt: **THỜI KỂ**
+Tiếng Nhật: **時計** (`とけい`) · Hán–Việt: **THỜI KẾ**
 </details>
 
 7. **Nhật → Việt:** `～番`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～ばん** · Hán–Việt: **PHAN** — Nghĩa: **~st; ~tốt nhất**
+Cách đọc: **～ばん** · Hán–Việt: **PHIÊN** — Nghĩa: **~st, ~tốt nhất**
 </details>
 
 8. **Việt → Nhật:** *thời gian rảnh rỗi, giải trí*
@@ -151,7 +151,7 @@ Tiếng Nhật: **公園** (`こうえん`) · Hán–Việt: **CÔNG VIÊN**
 1. Chữ **長** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRƯỜNG** · On: `ちょう` · Kun: `なが.い, おさ` · Nghĩa: **Long, Lãnh đạo, Cấp trên, Cấp trên**
+Hán–Việt: **TRƯỞNG** · On: `ちょう` · Kun: `なが.い, おさ` · Nghĩa: **Long, Lãnh đạo, Cấp trên**
 </details>
 
 ---

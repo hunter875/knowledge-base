@@ -25,15 +25,15 @@
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **～枚** | `～まい` | MAI | quầy đựng đồ vật bằng phẳng |
-| 2 | **渡る** | `わたる` | ĐÒ | băng qua, băng qua |
-| 3 | **小さい** | `ちいさい` | TIỂU | nhỏ, nhỏ |
-| 4 | **洗濯** | `せんたく` | TẨY ? | giặt giũ, giặt giũ |
+| 2 | **渡る** | `わたる` | ĐÒ | băng qua |
+| 3 | **小さい** | `ちいさい` | TIỂU | nhỏ |
+| 4 | **洗濯** | `せんたく` | TẨY TRẠC | giặt giũ |
 | 5 | **三つ** | `みっつ` | TAM | ba điều |
-| 6 | **締める** | `しめる` | RẾ | buộc, thắt chặt, thắt chặt |
-| 7 | **雑誌** | `ざっし` | TẠP CHÍ | tạp chí, tạp chí |
+| 6 | **締める** | `しめる` | RẾ | buộc, thắt chặt |
+| 7 | **雑誌** | `ざっし` | TẠP CHÍ | tạp chí |
 | 8 | **温い** | `ぬるい` | ÔN | ấm áp |
 | 9 | **おととし** | `おととし` | - | năm trước |
-| 10 | **狭い** | `せまい` | HIỆP | hẹp; không rộng rãi |
+| 10 | **狭い** | `せまい` | HIỆP | hẹp, không rộng rãi |
 | 11 | **知る** | `しる` | TRI | biết, hiểu |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
@@ -63,7 +63,7 @@ Cách đọc: **いりぐち** · Hán–Việt: **NHẬP KHẨU** — Nghĩa: *
 2. **Ôn lại:** `入れる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いれる** · Hán–Việt: **NHẬP** — Nghĩa: **để đưa vào**
+Cách đọc: **いれる** · Hán–Việt: **NHẬP** — Nghĩa: **đưa vào**
 </details>
 
 3. **Ôn lại:** `入る`
@@ -86,7 +86,7 @@ Cách đọc: **いぬ** · Hán–Việt: **KHUYỂN** — Nghĩa: **con chó**
 Cách đọc: **～まい** · Hán–Việt: **MAI** — Nghĩa: **quầy đựng đồ vật bằng phẳng**
 </details>
 
-2. **Việt → Nhật:** *băng qua, băng qua*
+2. **Việt → Nhật:** *băng qua*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **渡る** (`わたる`) · Hán–Việt: **ĐÒ**
@@ -95,13 +95,13 @@ Tiếng Nhật: **渡る** (`わたる`) · Hán–Việt: **ĐÒ**
 3. **Nhật → Việt:** `小さい`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ, nhỏ**
+Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ**
 </details>
 
-4. **Việt → Nhật:** *giặt giũ, giặt giũ*
+4. **Việt → Nhật:** *giặt giũ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **洗濯** (`せんたく`) · Hán–Việt: **TẨY ?**
+Tiếng Nhật: **洗濯** (`せんたく`) · Hán–Việt: **TẨY TRẠC**
 </details>
 
 5. **Nhật → Việt:** `三つ`
@@ -110,7 +110,7 @@ Tiếng Nhật: **洗濯** (`せんたく`) · Hán–Việt: **TẨY ?**
 Cách đọc: **みっつ** · Hán–Việt: **TAM** — Nghĩa: **ba điều**
 </details>
 
-6. **Việt → Nhật:** *buộc, thắt chặt, thắt chặt*
+6. **Việt → Nhật:** *buộc, thắt chặt*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **締める** (`しめる`) · Hán–Việt: **RẾ**
@@ -119,7 +119,7 @@ Tiếng Nhật: **締める** (`しめる`) · Hán–Việt: **RẾ**
 7. **Nhật → Việt:** `雑誌`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ざっし** · Hán–Việt: **TẠP CHÍ** — Nghĩa: **tạp chí, tạp chí**
+Cách đọc: **ざっし** · Hán–Việt: **TẠP CHÍ** — Nghĩa: **tạp chí**
 </details>
 
 8. **Việt → Nhật:** *ấm áp*
@@ -134,7 +134,7 @@ Tiếng Nhật: **温い** (`ぬるい`) · Hán–Việt: **ÔN**
 Cách đọc: **おととし** — Nghĩa: **năm trước**
 </details>
 
-10. **Việt → Nhật:** *hẹp; không rộng rãi*
+10. **Việt → Nhật:** *hẹp, không rộng rãi*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
 Tiếng Nhật: **狭い** (`せまい`) · Hán–Việt: **HIỆP**

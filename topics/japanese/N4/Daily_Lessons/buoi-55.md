@@ -33,7 +33,7 @@
 1. **Ôn lại:** `競争`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょうそう** · Hán–Việt: **? TRANH** — Nghĩa: **cuộc thi, cuộc thi**
+Cách đọc: **きょうそう** · Hán–Việt: **CẠNH TRANH** — Nghĩa: **cuộc thi**
 </details>
 
 2. **Ôn lại:** `うん`
@@ -45,7 +45,7 @@ Cách đọc: **うん** — Nghĩa: **vâng (thân mật), được rồi (ok)*
 3. **Ôn lại:** `寺`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てら** — Nghĩa: **Chùa Phật giáo**
+Cách đọc: **てら** · Hán–Việt: **TỰ** — Nghĩa: **Chùa Phật giáo**
 </details>
 
 4. **Ôn lại:** `けんかする`
@@ -63,13 +63,13 @@ Cách đọc: **じゅうどう** · Hán–Việt: **NHU ĐẠO** — Nghĩa: *
 6. **Ôn lại:** `水道`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すいどう** · Hán–Việt: **THUỶ ĐẠO** — Nghĩa: **dịch vụ cấp nước, đường nước**
+Cách đọc: **すいどう** · Hán–Việt: **THỦY ĐẠO** — Nghĩa: **dịch vụ cấp nước, đường nước**
 </details>
 
 7. **Ôn lại:** `気持ち`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, cảm giác, tâm trạng**
+Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, tâm trạng**
 </details>
 
 8. **Ôn lại:** `お金持ち`
