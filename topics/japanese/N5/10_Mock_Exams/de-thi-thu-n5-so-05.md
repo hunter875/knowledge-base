@@ -198,16 +198,23 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-05.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-05.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おんなの ひとの おねえさんは どの ひとですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：わあ、すてきな かぞくの しゃしん ですね。おねえさんは どの ひとですか。  
 > 女：ははの となりに たって いる ひとです。  
 > 男：めがねを かけて いる ひとですか。  
 > 女：いいえ、めがねを かけて いるのは いもうとです。かみが ながくて、しろい ワンピースの ひとが あねです。
+
+</details>
 
 1. めがねを かけて いる ひと  
 2. かみが みじかい ひと  
@@ -217,10 +224,15 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 ---
 
 **Câu 24.** おんなの ひとの いまの しゅみは なんですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：マリアさんは やすみの ひ、なにを して いますか。  
 > 女：まえは よく テニスを して いましたが、さいきんは こうえんで はなの しゃしんを とるのに はまって います。  
 > 男：へえ、しゃしんですか。いいですね。わたしは まいしゅう テニスを して いますよ。
+
+</details>
 
 1. テニス  
 2. はなの しゃしんを とること  
@@ -230,9 +242,14 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 ---
 
 **Câu 25.** おとこの ひとは にほんの まちの なかで、どこが いちばん すきですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：ナムさんは とうきょうと おおさかと きょうとへ いった ことが ありますね。どこが いちばん すきですか。  
 > 男：とうきょうは とても にぎやかで べんりでした。おおさかは たべものが おいしかったです。でも、ふるい おてらが おおくて しずかな きょうとが いちばん すきです。
+
+</details>
 
 1. とうきょう  
 2. おおさか  
@@ -242,10 +259,15 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 ---
 
 **Câu 26.** おとこの ひとには いもうとが なんにん いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：ケンさんは きょうだいが いますか。  
 > 男：はい、あにが ひとりと、いもうとが ふたり います。  
 > 女：へえ、にぎやかで いいですね。わたしは ひとりっこですから、うらやましいです。
+
+</details>
 
 1. 1にん  
 2. 2にん  
@@ -255,11 +277,16 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 ---
 
 **Câu 27.** ふたりは こんしゅうの にちようびに なにを しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：こんしゅうの にちようび、やまへ のぼりに いきませんか。  
 > 女：やまは ちょっと つかれますね。びじゅつかんか えいがは どうですか。  
 > 男：いいですね。あたらしい アニメの えいがが みたいと おもって いました。  
 > 女：わたしも みたいです！ じゃ、えいがに しましょう。
+
+</details>
 
 1. やまへ のぼる  
 2. びじゅつかんへ いく  
@@ -269,9 +296,14 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 ---
 
 **Câu 28.** おんなの ひとは どの カメラを かいますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：こちらの Aの カメラは やすくて かるいですよ。Bの カメラは すこし おもいですが、もっと きれいな しゃしんが とれます。  
 > 女：うーん、わたしは りょこうが すきで、よく もちあるきますから、かるい ほうが いいですね。Aに します。
+
+</details>
 
 1. Aの カメラ（やすくて かるい）  
 2. Bの カメラ（おもいが きれい）  
@@ -283,9 +315,14 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：タオさんの しゅみは なんですか。  
 > 女：（　）
+
+</details>
 
 1. ベトナムから きました。  
 2. えいがを みることです。  
@@ -295,9 +332,14 @@ tags: [japanese, jlpt, n5, mock-exam, family, hobbies, comparison]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：ごかぞくは なんにんですか。  
 > 男：（　）
+
+</details>
 
 1. 4にんです。  
 2. 4つです。  

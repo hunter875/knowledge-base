@@ -213,16 +213,23 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-07.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-07.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おんなの ひとは この あと まず 何を しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Văn phòng]**  
 > 女：すみません、課長。今度の 出張の ホテルなんですが、もう 予約しましたか。  
 > 男：あ、まだなんだ。駅前の ビジネスホテルに 空きが あるか どうか、調べて もらえる？  
 > 女：わかりました。空きが あったら、そのまま 予約しても よろしいですか。  
 > 男：うん、1泊 1万円 以下なら 予約して おいて。
+
+</details>
 
 1. すぐ ホテルを 予約する。  
 2. 駅前の ホテルに 空きが あるか どうか 調べる。  
@@ -232,11 +239,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** おとこの ひとは どうして 新しい ジーンズを 買いませんでしたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Cửa hàng quần áo]**  
 > 女：あれ、さっき 見ていた ジーンズ、買わなかったの？ かっこよかったのに。  
 > 男：うん、デザインは すごく 気に入って、試着室で はいて みたんだけどね…。  
 > 女：サイズが 小さかった？  
 > 男：いや、サイズは ぴったりだったんだけど、値段を 見たら 2万円も したんだ。さすがに ちょっと 高くて…。
+
+</details>
 
 1. デザインが 気に入らなかったから。  
 2. サイズが 小さすぎたから。  
@@ -246,11 +258,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** おんなの ひとは だれに パソコンを 直して もらいましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Đời sống]**  
 > 男：あ、パソコン、直ったんだね。修理に 出したの？  
 > 女：ううん、お店に 持って 行こうと 思ったんだけど、同じ 会社の 情報システム部の 吉田さんに 聞いて みたら、昼休みに 直して くれたの。  
 > 男：へえ、親切だね！ お礼を しなきゃね。  
 > 女：うん、明日 お菓子を 買って 渡そうと 思って いるの。
+
+</details>
 
 1. パソコンの 修理店  
 2. 同じ 会社の 吉田さん  
@@ -260,11 +277,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** おとこの ひとは パーティーに 行くか どうか、いつ 返事しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Mời dự tiệc]**  
 > 女：来週の 土曜日、わたしの 家で ホームパーティーを するんだけど、来られる？  
 > 男：楽しそうだね！ でも、来週は 仕事の 予定が まだ はっきり 決まって いないんだ。  
 > 女：そっか。料理の 準備が あるから、木曜日までに 教えて くれると 助かるな。  
 > 男：わかった。水曜日に 予定が わかるから、その日の 夜に 連絡するよ。
+
+</details>
 
 1. 今日  
 2. 水曜日の 夜  
@@ -274,11 +296,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** おんなの ひとは 日本の 納豆（なっとう）を 食べて どう 思いましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Ẩm thực]**  
 > 男：マリアさん、納豆、初めて 食べて みて どうでしたか。  
 > 女：最初は においが 強くて、食べられるか どうか 心配だったんです。  
 > 男：ああ、外国の 人は 苦手な 人が 多いですよね。  
 > 女：でも、しょうゆを かけて ご飯と 一緒に 食べて みたら、意外に おいしくて、好きに なりました！
+
+</details>
 
 1. においが 強くて 食べられなかった。  
 2. 食べて みたが、やはり 苦手だった。  
@@ -288,11 +315,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** おんなの ひとは おとこの ひとに 何を 頼みましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Trước chuyến đi]**  
 > 女：ねえ、来週 3日間 出張で 家を 留守に するんだけど、お願いが あるの。  
 > 男：何？ 駅まで 車で 送って ほしいの？  
 > 女：ううん、それは タクシーで 行くから 大丈夫。ベランダの 花に 毎日 水を やって もらえる？  
 > 男：いいよ、任せて！
+
+</details>
 
 1. 駅まで 車で 送る こと。  
 2. タクシーを 呼ぶ こと。  
@@ -304,9 +336,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 先生：この 漢字の 読み方が わからなければ、いつでも 聞いて くださいね。  
 > 学生：（　）
+
+</details>
 
 1. はい、ありがとうございます。わからない ときは お願いします。  
 2. いいえ、自分で 教えて あげます。  
@@ -316,9 +353,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：こちら、新しい 味の コーヒーです。よろしければ、一口 飲んで みませんか。  
 > 客：（　）
+
+</details>
 
 1. はい、飲んで あげます。  
 2. わあ、ありがとうございます。いただいて みます。  

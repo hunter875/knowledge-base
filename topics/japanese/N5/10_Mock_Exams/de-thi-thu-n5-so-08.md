@@ -200,16 +200,23 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-08.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-08.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おんなの ひとは にほんの りょうりの なかで、なにを たべた ことが ありますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：アンさんは すきやきを たべた ことが ありますか。  
 > 女：いいえ、まだ ありません。でも、てんぷらと ラーメンは たべた ことが ありますよ。  
 > 男：そうですか。おすしは どうですか。  
 > 女：おすしも まだです。こんど たべて みたいです。
+
+</details>
 
 1. すきやきと てんぷら  
 2. てんぷらと ラーメン  
@@ -219,11 +226,16 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 ---
 
 **Câu 24.** おとこの ひとは にちようびに なにを しましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：たかしさん、にちようびは どこへ いきましたか。  
 > 男：あめが ふって いましたから、どこへも いきませんでした。  
 > 女：そうですか。いえで なにを しましたか。  
 > 男：へやを そうじしたり、にほんごの マンガを よんだり しました。
+
+</details>
 
 1. あめの なか、こうえんへ いきました。  
 2. ともだちと えいがを みに いきました。  
@@ -233,11 +245,16 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 ---
 
 **Câu 25.** おんなの ひとは あたらしい レストランに ついて どう おもって いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：えきの まえの あたらしい レストランへ いきましたか。  
 > 女：ええ、きのう いきましたよ。  
 > 男：どうでしたか。  
 > 女：りょうりは とても おいしいと おもいますが、ねだんが ちょっと たかいですね。
+
+</details>
 
 1. おいしくて、やすいと おもって います。  
 2. おいしいけれど、ちょっと たかいと おもって います。  
@@ -247,11 +264,16 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 ---
 
 **Câu 26.** せんせいは なんと いいましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あ、けんじさん、さっき せんせいが なにか いって いましたよ。  
 > 男：えっ、なんて いいましたか。  
 > 女：「らいしゅうの すいようびは じゅぎょうが やすみだ」と いいました。  
 > 男：ほんとうですか。やったあ！
+
+</details>
 
 1. きょうの じゅぎょうは やすみです。  
 2. らいしゅうの すいようびは テストが あります。  
@@ -261,11 +283,16 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 ---
 
 **Câu 27.** おとこの ひとは しごとが おわった あとで、なにを しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：きょう、しごとが おわった あとで、みんなで のみに いきませんか。  
 > 男：あ、いいですね。でも、わたしは 7じに びょういんへ いかなければ なりません。  
 > 女：そうですか。ざんねんですね。  
 > 男：すみません。また こんど おねがいします。
+
+</details>
 
 1. みんなで のみに いきます。  
 2. びょういんへ いきます。  
@@ -275,11 +302,16 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 ---
 
 **Câu 28.** おんなの ひとの にほんごは いま どうですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：マイさん、にほんごが とても じょうずに なりましたね。  
 > 女：いいえ、まだまだです。でも、まえより かんじが よめる ように なりました。  
 > 男：すごいですね。まいにち べんきょうして いるんですか。  
 > 女：ええ、ねる まえに 20ぷんぐらい かんじを れんしゅうして います。
+
+</details>
 
 1. まえより かんじが よめる ように なりました。  
 2. かんじが ぜんぜん よめません。  
@@ -291,9 +323,14 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：あしたは てんきが いいと おもいますか。  
 > 女：（　）
+
+</details>
 
 1. はい、そう おもいます。  
 2. はい、てんきを おもいます。  
@@ -303,9 +340,14 @@ tags: [japanese, jlpt, n5, mock-exam, ta-form, plain-form]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あした、いっしょに カラオケへ いかない？（Thể thông thường）  
 > 男：（　）
+
+</details>
 
 1. ええ、いきましょうでした。  
 2. うん、いいよ！ いこう。  

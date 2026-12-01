@@ -1,7 +1,9 @@
 # Đọc Hiểu Tiếng Nhật N3 — Trung Văn (3 Bài Thực Chiến)
 
 > **Mục tiêu:** Rèn kỹ năng đọc hiểu trung văn chuẩn JLPT N3 (350–500 ký tự/bài, phong cách NHK News Web Easy & đề thi Dokkai thực tế).
-> **Hướng dẫn tự luyện:** Đọc lướt câu hỏi trước -> Đọc toàn bộ đoạn văn không tra từ điển -> Tự chọn đáp án -> Bấm mở hộp **`Xem đáp án & giải thích`** để kiểm tra.
+> **Hướng dẫn tự luyện:** Đọc lướt câu hỏi trước → Đọc toàn bộ đoạn văn không tra từ điển → Tự chọn đáp án → Bấm mở hộp **`Xem đáp án & giải thích`** để kiểm tra.
+>
+> 💡 **Mẹo hỗ trợ Furigana khi chuyển giao N4 → N3:** Trên máy tính dùng extension **Yomitan** (di chuột hiện Furigana + nghĩa ngay tại chỗ); trên điện thoại nếu vướng nhiều Kanji, copy đoạn văn dán cho AI kèm lệnh: *"Gắn Furigana `漢字(かんじ)` cho các từ Kanji N3 trở lên và giải thích mạch logic các từ nối (`ところが`, `一方で`, `それでも`)"*.
 
 ---
 

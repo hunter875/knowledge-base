@@ -1,6 +1,8 @@
 # Đọc hiểu JLPT N4: 5 đoạn văn thực tế kèm đáp án chi tiết
 
 > 5 bài đọc hiểu mô phỏng đúng cấu trúc đề thi JLPT N4 (Email công sở, Nhật ký du lịch, Thông báo nội quy, So sánh lựa chọn, Câu chuyện vượt qua khó khăn). Mỗi bài có chú thích từ mới, 3 câu hỏi trắc nghiệm và phần đáp án thu gọn để tự luyện trên điện thoại.
+>
+> 💡 **Mẹo đọc không bị đứt mạch khi gặp Kanji lạ:** Đọc 1 lượt trước bằng Kanji trần để rèn phản xạ đi thi. Trên máy tính hãy cài extension **Yomitan** (di chuột hiện ngay cách đọc + nghĩa); trên điện thoại nếu cần bản có Furigana đầy đủ, copy đoạn văn dán cho AI kèm câu: *"Thêm Furigana trong ngoặc đơn `漢字(かんじ)` cho đoạn văn sau và tách cấu trúc câu khó nhất"*.
 
 ---
 

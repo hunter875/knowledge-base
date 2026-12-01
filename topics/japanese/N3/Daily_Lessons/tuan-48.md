@@ -6,120 +6,149 @@
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## 1. Checklist Thực hành 6 Ngày Trong Tuần (4 tiếng/ngày — Chủ Nhật nghỉ/ôn nhẹ)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **76 từ vựng** + **13 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md).
+- [ ] **Phiên 1 — 00–20p/ngày:** Ôn hết thẻ **Anki** đến hạn + làm mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~13 từ + 2 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 78 từ · 13 Kanji)*.
+- [ ] **Phiên 1 — 75–120p/ngày:** Học ngữ pháp trọng tâm ở Mục 2.3 & mở rộng tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
+- [ ] **Phiên 2 — 00–45p/ngày:** Tự đặt 15 câu ứng dụng + Đọc 1 bài *NHK News Web Easy* (kể lại miệng).
+- [ ] **Phiên 2 — 45–80p/ngày:** Luyện Nghe + Shadowing theo hướng dẫn Mục 4.
+- [ ] **Phiên 2 — 80–110p/ngày:** Luyện Nói trình bày quan điểm / Viết 8–10 câu ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
+- [ ] **Phiên 2 — 110–120p/ngày:** Ghi lỗi sai vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) & nhờ AI chấm lỗi bằng Prompt ở Mục 5.
 
 ---
 
-## 2. Kiến thức Trọng tâm Của Buổi (76 từ · 13 Kanji)
+## 2. Kiến thức Trọng tâm (78 từ · 13 Kanji)
 
-### 2.1. Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng (Chia sẵn 6 ngày Thứ 2 → Thứ 7, chống quá tải)
 
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **破産** | `はさん` | (personal) bankruptcy |
-| 2 | **端** | `はし` | end (e.g., of street), edge, margin |
-| 3 | **始まり** | `はじまり` | origin, beginning |
-| 4 | **パス** | `パス` | path, pass (in games) |
-| 5 | **外す** | `はずす` | to unfasten, to remove |
-| 6 | **パスポート** | `パスポート` | passport |
-| 7 | **外れる** | `はずれる` | to be disconnected, to be out (e.g., of gear) |
-| 8 | **旗** | `はた` | flag |
-| 9 | **肌** | `はだ` | skin |
-| 10 | **裸** | `はだか` | naked, nude |
-| 11 | **畑** | `はたけ` | field, patch |
-| 12 | **働き** | `はたらき` | work, labor |
-| 13 | **バッグ** | `バッグ` | bag |
-| 14 | **発見** | `はっけん` | discovery, detection, finding |
-| 15 | **発行** | `はっこう` | issue (publications) |
-| 16 | **発車** | `はっしゃ` | departure of a vehicle |
-| 17 | **発射** | `はっしゃ` | firing, shooting, discharge |
-| 18 | **罰する** | `ばっする` | to punish, to penalize |
-| 19 | **発達** | `はったつ` | development, growth |
-| 20 | **ばったり** | `ばったり` | (to meet) by chance |
-| 21 | **発展** | `はってん` | development, growth, progress |
-| 22 | **発表** | `はっぴょう` | announcement; publication; presentation |
-| 23 | **発明** | `はつめい` | invention |
-| 24 | **派手** | `はで` | showy, flashy, gaudy |
-| 25 | **話し合う** | `はなしあう` | to discuss, to talk together |
-| 26 | **離す** | `はなす` | to part, to separate |
-| 27 | **放す** | `はなす` | to separate, to set free |
-| 28 | **離れる** | `はなれる` | (something, someone) separates; parts from; to be apart |
-| 29 | **放れる** | `はなれる` | to leave, to get free, to cut oneself off |
-| 30 | **羽** | `はね` | wing |
-| 31 | **羽根** | `はね` | feather |
-| 32 | **幅** | `はば` | width, breadth |
-| 33 | **母親** | `ははおや` | mother |
-| 34 | **省く** | `はぶく` | to omit, to eliminate |
-| 35 | **場面** | `ばめん` | scene, setting (e.g., of novel) |
-| 36 | **流行る** | `はやる` | to be popular, to come into fashion |
-| 37 | **腹** | `はら` | abdomen, belly, stomach |
-| 38 | **原** | `はら` | field, plain |
-| 39 | **バランス** | `バランス` | balance |
-| 40 | **針** | `はり` | needle, hand (e.g., clock) |
-| 41 | **範囲** | `はんい` | extent, scope, range |
-| 42 | **反抗** | `はんこう` | opposition, resistance |
-| 43 | **犯罪** | `はんざい` | crime |
-| 44 | **ハンサム** | `ハンサム` | handsome |
-| 45 | **反省** | `はんせい` | reflection, reconsideration, regret |
-| 46 | **判断** | `はんだん` | judgment, decision |
-| 47 | **犯人** | `はんにん` | offender, criminal |
-| 48 | **販売** | `はんばい` | sale, selling, marketing |
-| 49 | **灯** | `ひ` | light |
-| 50 | **ビール** | `ビール` | beer |
-| 51 | **被害** | `ひがい` | damage |
-| 52 | **比較** | `ひかく` | comparison |
-| 53 | **ピクニック** | `ピクニック` | picnic |
-| 54 | **悲劇** | `ひげき` | tragedy |
-| 55 | **飛行** | `ひこう` | aviation, flight |
-| 56 | **膝** | `ひざ` | knee, lap |
-| 57 | **非常** | `ひじょう` | emergency, extraordinary, unusual |
-| 58 | **美人** | `びじん` | beautiful person (woman) |
-| 59 | **額** | `ひたい` | forehead, brow |
-| 60 | **日付** | `ひづけ` | date, dating |
-| 61 | **引越し** | `ひっこし` | moving, changing residence |
-| 62 | **必死** | `ひっし` | desperation, frantic, inevitable result |
-| 63 | **ぴったり** | `ぴったり` | exactly, neatly, sharp |
-| 64 | **引っ張る** | `ひっぱる` | to pull, to stretch, to drag |
-| 65 | **否定** | `ひてい` | negation, denial |
-| 66 | **ビデオ** | `ビデオ` | video tape; VCR |
-| 67 | **一言** | `ひとこと` | one word |
-| 68 | **人込み** | `ひとごみ` | crowd of people |
-| 69 | **等しい** | `ひとしい` | equal |
-| 70 | **独り** | `ひとり` | alone, unmarried |
-| 71 | **一人一人** | `ひとりひとり` | one by one, each |
-| 72 | **批判** | `ひはん` | criticism |
-| 73 | **批評** | `ひひょう` | criticism, review, commentary |
-| 74 | **秘密** | `ひみつ` | secret, secrecy |
-| 75 | **微妙** | `びみょう` | delicate, subtle |
-| 76 | **紐** | `ひも` | string, cord |
+#### Thứ 2 (13 từ)
 
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **時期** | `じき` | THỜI KÌ | thời gian, mùa, thời kỳ |
+| 2 | **順調** | `じゅんちょう` | THUẬN ĐIỀU | làm tốt |
+| 3 | **息** | `いき` | TỨC | hơi thở |
+| 4 | **延期** | `えんき` | DANG KÌ | sự hoãn lại, sự hoãn lại |
+| 5 | **学期** | `がっき` | HỌC KÌ | học kỳ (trường học) |
+| 6 | **期間** | `きかん` | KÌ GIAN | kỳ, kỳ |
+| 7 | **期待** | `きたい` | KÌ ĐÃI | mong đợi, mong đợi, hy vọng |
+| 8 | **球** | `きゅう` | CẦU | quả địa cầu, quả cầu, quả bóng |
+| 9 | **休息** | `きゅうそく` | HƯU TỨC | nghỉ ngơi, nhẹ nhõm, thư giãn |
+| 10 | **強調** | `きょうちょう` | CÀNG ĐIỀU | sự nhấn mạnh, nhấn mạnh, điểm nhấn mạnh |
+| 11 | **結果** | `けっか` | KẾT QUẢ | kết quả, hậu quả |
+| 12 | **効果** | `こうか` | HIỆU QUẢ | tác dụng, kết quả |
+| 13 | **強盗** | `ごうとう` | CÀNG ĐẠO | vụ cướp, vụ trộm |
 
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **痛** | 12 | `つう` | `いた.い, いた.む, いた.ましい, いた.める` | Pain, Hurt, Damage, Bruise |
-| **笑** | 10 | `しょう` | `わら.う, え.む` | Laugh |
-| **互** | 4 | `ご` | `たが.い, かたみ.に` | Mutually, Reciprocally, Together |
-| **束** | 7 | `そく` | `たば, たば.ねる, つか, つか.ねる` | Bundle, Sheaf, Ream, Tie In Bundles |
-| **似** | 7 | `じ` | `に.る, ひ.る` | Becoming, Resemble, Counterfeit, Imitate |
-| **列** | 6 | `れつ, れ` | `-` | File, Row, Rank, Tier |
-| **探** | 11 | `たん` | `さぐ.る, さが.す` | Grope, Search, Look For |
-| **逃** | 9 | `とう` | `に.げる, に.がす, のが.す, のが.れる` | Escape, Flee, Shirk, Evade |
-| **遊** | 12 | `ゆう, ゆ` | `あそ.ぶ, あそ.ばす` | Play |
-| **迷** | 9 | `めい` | `まよ.う` | Astray, Be Perplexed, In Doubt, Lost |
-| **夢** | 13 | `む, ぼう` | `ゆめ, ゆめ.みる, くら.い` | Dream, Vision, Illusion |
-| **君** | 7 | `くん` | `きみ, -ぎみ` | Mister, You, Ruler, Male Name Suffix |
-| **閉** | 11 | `へい` | `と.じる, と.ざす, し.める, し.まる, た.てる` | Closed, Shut |
+#### Thứ 3 (13 từ)
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 14 | **土産** | `みやげ` | THỔ SẢN | quà lưu niệm |
+| 15 | **産む** | `うむ` | SẢN | sinh ra (v.t.), sinh ra, sinh ra |
+| 16 | **歓声** | `かんせい` | HOAN THANH | cổ vũ, hét lên niềm vui |
+| 17 | **協調** | `きょうちょう` | HIẾP ĐIỀU | hợp tác, hòa giải, hòa hợp |
+| 18 | **球** | `たま` | CẦU | quả địa cầu, quả cầu, quả bóng |
+| 19 | **地球** | `ちきゅう` | ĐỊA CẦU | trái đất |
+| 20 | **長期** | `ちょうき` | TRƯỜNG KÌ | khoảng thời gian dài |
+| 21 | **調査** | `ちょうさ` | ĐIỀU TRA | khảo sát; điều tra |
+| 22 | **調子** | `ちょうし` | ĐIỀU TÍ | trạng thái, trạng thái, giai điệu, giai điệu |
+| 23 | **通勤** | `つうきん` | THÔNG CẦN | đi làm |
+| 24 | **勤め** | `つとめ` | CẦN | công việc, việc làm |
+| 25 | **残す** | `のこす` | TÀN | để lại (phía sau, trên), để dành, để dành |
+| 26 | **残り** | `のこり` | TÀN | còn sót lại, còn sót lại |
+
+#### Thứ 4 (13 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 27 | **腹** | `はら` | PHỤC | bụng, bụng, bụng |
+| 28 | **深まる** | `ふかまる` | THÂM | để làm sâu sắc thêm |
+| 29 | **声明** | `せいめい` | THANH MINH | tuyên bố, tuyên bố, tuyên bố |
+| 30 | **深める** | `ふかめる` | THÂM | làm sâu sắc thêm, nâng cao, tăng cường |
+| 31 | **生き物** | `いきもの` | SINH VẬT | sinh vật, sinh vật |
+| 32 | **誕生** | `たんじょう` | ? SINH | sinh |
+| 33 | **アンケート** | `アンケート` | - | bảng câu hỏi (FRE: enquete), khảo sát |
+| 34 | **国家** | `こっか` | QUỐC GIA | bang, quốc gia, quốc gia |
+| 35 | **芝生** | `しばふ` | CHI SINH | bãi cỏ |
+| 36 | **ただ** | `ただ` | - | miễn phí; chỉ (~); chỉ (~) |
+| 37 | **音** | `おん` | ÂM | âm thanh, nốt nhạc |
+| 38 | **殴る** | `なぐる` | ẨU | đình công; đánh ; đấm |
+| 39 | **描く** | `えがく` | MIÊU | vẽ, miêu tả, mô tả |
+
+#### Thứ 5 (13 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 40 | **賞** | `しょう` | THƯỞNG | giải thưởng, giải thưởng |
+| 41 | **異なる** | `ことなる` | - | khác nhau, khác nhau |
+| 42 | **ストレス** | `ストレス` | - | căng thẳng |
+| 43 | **訳す** | `やくす` | DỊCH | để dịch |
+| 44 | **転校** | `てんこう` | CHUYỂN CHÒ | chuyển trường |
+| 45 | **より** | `より` | - | xoắn, xếp |
+| 46 | **トレーニング** | `トレーニング` | - | đào tạo |
+| 47 | **おめでとう** | `おめでとう` | - | Xin chúc mừng!, một dịp tốt lành! |
+| 48 | **診る** | `みる` | CHẨN | khám bệnh (bệnh nhân) |
+| 49 | **無視** | `むし` | VÔ THỊ | coi thường, phớt lờ |
+| 50 | **いつか** | `いつか` | - | một ngày nào đó, một ngày nào đó |
+| 51 | **頬** | `ほほ` | - | má (của khuôn mặt) |
+| 52 | **あんなに** | `あんなに` | - | đến mức độ đó, đến mức độ đó |
+
+#### Thứ 6 (13 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 53 | **招く** | `まねく` | CHIÊU | để mời |
+| 54 | **勇気** | `ゆうき` | DŨNG KHÍ | lòng can đảm, lòng dũng cảm, sự táo bạo |
+| 55 | **唯一** | `ゆいいつ` | DÕI NHẤT | duy nhất, duy nhất, duy nhất |
+| 56 | **貯金** | `ちょきん` | TRỮ KIM | (ngân hàng) tiết kiệm |
+| 57 | **丘** | `おか` | KHÂU | đồi, độ cao |
+| 58 | **ごめんなさい** | `ごめんなさい` | - | Tôi xin lỗi, xin lỗi, tôi xin lỗi |
+| 59 | **抵抗** | `ていこう` | ? KHÁNG | sự phản kháng, sự phản đối |
+| 60 | **もったいない** | `もったいない` | - | lãng phí; nhiều hơn một người xứng đáng, không xứng đáng |
+| 61 | **ずれる** | `ずれる` | - | di chuyển, ra khỏi điểm |
+| 62 | **いただきます** | `いただきます` | - | bày tỏ lòng biết ơn trước bữa ăn |
+| 63 | **印象** | `いんしょう` | ẤN TƯỢNG | ấn tượng |
+| 64 | **革** | `かわ` | - | da |
+| 65 | **夜明け** | `よあけ` | DẠ MINH | bình minh, bình minh |
+
+#### Thứ 7 (13 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 66 | **故人** | `こじん` | CỐ NHÂN | người quá cố |
+| 67 | **渦** | `うず` | - | xoáy |
+| 68 | **ママ** | `ママ` | - | Mẹ ơi |
+| 69 | **振興** | `しんこう` | CHẤN HƯNG | thăng tiến, khuyến khích |
+| 70 | **軍隊** | `ぐんたい` | QUÂN ĐỘI | quân đội, binh lính |
+| 71 | **行き** | `ゆき` | HÀNG | đi |
+| 72 | **ハイキング** | `ハイキング` | - | đi bộ đường dài |
+| 73 | **学問** | `がくもん` | HỌC VẤN | học bổng, nghiên cứu, học tập |
+| 74 | **有無** | `うむ` | HỮU VÔ | có hay không, có hay vắng |
+| 75 | **重視** | `じゅうし` | TRỌNG THỊ | tầm quan trọng, căng thẳng |
+| 76 | **名** | `な` | DANH | tên tuổi, danh tiếng |
+| 77 | **材料** | `ざいりょう` | ? LIỆU | thành phần, nguyên liệu |
+| 78 | **分野** | `ぶんや` | PHÂN DÃ | lĩnh vực, hình cầu |
+
+### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| **盗** | **ĐẠO** | 11 | `とう` | `ぬす.む, ぬす.み` | Ăn trộm, cướp, ăn trộm |
+| **産** | **SẢN** | 11 | `さん` | `う.む, う.まれる, うぶ-, む.す` | Sản phẩm, Gấu, Sinh con, Năng suất |
+| **腹** | **PHỤC** | 13 | `ふく` | `はら` | Bụng, bụng, dạ dày |
+| **緒** | **TỰ** | 14 | `しょ, ちょ` | `お, いとぐち` | Thông, Bắt đầu, Khởi đầu, Kết thúc |
+| **残** | **TÀN** | 10 | `ざん, さん` | `のこ.る, のこ.す, そこな.う, のこ.り` | Số dư, số dư, số dư |
+| **球** | **CẦU** | 11 | `きゅう` | `たま` | Quả bóng, quả cầu |
+| **調** | **ĐIỀU** | 15 | `ちょう` | `しら.べる, しら.べ, ととの.う, ととの.える` | Điều chỉnh, Giai điệu, Đồng hồ đo, Phím (âm nhạc) |
+| **期** | **KÌ** | 12 | `き, ご` | `-` | Thời gian, thời gian, ngày tháng, thời hạn |
+| **果** | **QUẢ** | 8 | `か` | `は.たす, はた.す, -は.たす, は.てる, -は.てる, は.て` | Quả, Khen thưởng, Thực hiện, Đạt được |
+| **息** | **TỨC** | 10 | `そく` | `いき` | Hơi thở, Hơi thở, Con trai, Tiền lãi (trên Tiền) |
+| **深** | **THÂM** | 11 | `しん` | `ふか.い, -ぶか.い, ふか.まる, ふか.める, み-` | Sâu, nâng cao, tăng cường, tăng cường |
+| **声** | **THANH** | 7 | `せい, しょう` | `こえ, こわ-` | Giọng nói |
+| **勤** | **CẦN** | 12 | `きん, ごん` | `つと.める, -づと.め, つと.まる, いそ.しむ` | Cần cù, được việc, được phục vụ |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
 ### 29. ～をめぐって (Xoay quanh [vấn đề gây tranh cãi/cạnh tranh])
 - **Cấu trúc:** `N + をめぐって / をめぐる + N`
@@ -138,176 +167,179 @@
 
 ### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
 
-1. **Ôn lại:** `にっこり`
+1. **Ôn lại:** `幸せ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にっこり** — Nghĩa: **smile sweetly, smile, grin**
+Cách đọc: **しあわせ** · Hán–Việt: **HÃNH** — Nghĩa: **hạnh phúc, phước lành**
 </details>
 
-2. **Ôn lại:** `日本`
+2. **Ôn lại:** `順番`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にっぽん** — Nghĩa: **Japan**
+Cách đọc: **じゅんばん** · Hán–Việt: **THUẬN PHAN** — Nghĩa: **lần lượt (theo hàng), thứ tự sự việc**
 </details>
 
-3. **Ôn lại:** `日本`
+3. **Ôn lại:** `泳ぎ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にほん** — Nghĩa: **Japan**
+Cách đọc: **およぎ** · Hán–Việt: **VỊNH** — Nghĩa: **bơi lội**
 </details>
 
-4. **Ôn lại:** `入場`
+4. **Ôn lại:** `係`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にゅうじょう** — Nghĩa: **entrance, admission, entering**
+Cách đọc: **かかり** · Hán–Việt: **HỆ** — Nghĩa: **người phụ trách**
 </details>
 
-5. **Ôn lại:** `煮る`
+5. **Ôn lại:** `消防`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にる** — Nghĩa: **to boil, to cook**
+Cách đọc: **しょうぼう** · Hán–Việt: **TIÊU PHÒNG** — Nghĩa: **chữa cháy, sở cứu hỏa**
 </details>
 
-6. **Ôn lại:** `辛い`
+6. **Ôn lại:** `説`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つらい** — Nghĩa: **painful, heart-breaking**
+Cách đọc: **せつ** · Hán–Việt: **THUYẾT** — Nghĩa: **lý thuyết**
 </details>
 
-7. **Ôn lại:** `釣`
+7. **Ôn lại:** `愛`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つり** — Nghĩa: **fishing**
+Cách đọc: **あい** · Hán–Việt: **ÁI** — Nghĩa: **tình yêu**
 </details>
 
-8. **Ôn lại:** `連れ`
+8. **Ôn lại:** `愛する`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つれ** — Nghĩa: **companion, company**
-</details>
-
-9. **Ôn lại:** `出`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **で** — Nghĩa: **outflow, coming (going) out, graduate (of)**
-</details>
-
-10. **Ôn lại:** `出会い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **であい** — Nghĩa: **meeting, rendezvous, encounter**
+Cách đọc: **あいする** · Hán–Việt: **ÁI** — Nghĩa: **để yêu**
 </details>
 
 ### Flashcard Từ mới buổi này
 
-1. **Nhật → Nghĩa:** `破産`
+1. **Nhật → Việt:** `時期`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はさん** — Nghĩa: **(personal) bankruptcy**
+Cách đọc: **じき** · Hán–Việt: **THỜI KÌ** — Nghĩa: **thời gian, mùa, thời kỳ**
 </details>
 
-2. **Nghĩa → Nhật:** *end (e.g., of street), edge, margin*
+2. **Việt → Nhật:** *làm tốt*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **端** (`はし`)
+Tiếng Nhật: **順調** (`じゅんちょう`) · Hán–Việt: **THUẬN ĐIỀU**
 </details>
 
-3. **Nhật → Nghĩa:** `始まり`
+3. **Nhật → Việt:** `息`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はじまり** — Nghĩa: **origin, beginning**
+Cách đọc: **いき** · Hán–Việt: **TỨC** — Nghĩa: **hơi thở**
 </details>
 
-4. **Nghĩa → Nhật:** *path, pass (in games)*
+4. **Việt → Nhật:** *sự hoãn lại, sự hoãn lại*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **パス** (`パス`)
+Tiếng Nhật: **延期** (`えんき`) · Hán–Việt: **DANG KÌ**
 </details>
 
-5. **Nhật → Nghĩa:** `外す`
+5. **Nhật → Việt:** `学期`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はずす** — Nghĩa: **to unfasten, to remove**
+Cách đọc: **がっき** · Hán–Việt: **HỌC KÌ** — Nghĩa: **học kỳ (trường học)**
 </details>
 
-6. **Nghĩa → Nhật:** *passport*
+6. **Việt → Nhật:** *kỳ, kỳ*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **パスポート** (`パスポート`)
+Tiếng Nhật: **期間** (`きかん`) · Hán–Việt: **KÌ GIAN**
 </details>
 
-7. **Nhật → Nghĩa:** `外れる`
+7. **Nhật → Việt:** `期待`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はずれる** — Nghĩa: **to be disconnected, to be out (e.g., of gear)**
+Cách đọc: **きたい** · Hán–Việt: **KÌ ĐÃI** — Nghĩa: **mong đợi, mong đợi, hy vọng**
 </details>
 
-8. **Nghĩa → Nhật:** *flag*
+8. **Việt → Nhật:** *quả địa cầu, quả cầu, quả bóng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **旗** (`はた`)
+Tiếng Nhật: **球** (`きゅう`) · Hán–Việt: **CẦU**
 </details>
 
-9. **Nhật → Nghĩa:** `肌`
+9. **Nhật → Việt:** `休息`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はだ** — Nghĩa: **skin**
+Cách đọc: **きゅうそく** · Hán–Việt: **HƯU TỨC** — Nghĩa: **nghỉ ngơi, nhẹ nhõm, thư giãn**
 </details>
 
-10. **Nghĩa → Nhật:** *naked, nude*
+10. **Việt → Nhật:** *sự nhấn mạnh, nhấn mạnh, điểm nhấn mạnh*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **裸** (`はだか`)
+Tiếng Nhật: **強調** (`きょうちょう`) · Hán–Việt: **CÀNG ĐIỀU**
 </details>
 
 ### Flashcard Kanji buổi này
 
-1. Chữ **痛** (12 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **盗** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `つう` · Kun: `いた.い, いた.む, いた.ましい, いた.める` · Nghĩa: **Pain, Hurt, Damage, Bruise**
+Hán–Việt: **ĐẠO** · On: `とう` · Kun: `ぬす.む, ぬす.み` · Nghĩa: **Ăn trộm, cướp, ăn trộm**
 </details>
 
-2. Chữ **笑** (10 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **産** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `しょう` · Kun: `わら.う, え.む` · Nghĩa: **Laugh**
+Hán–Việt: **SẢN** · On: `さん` · Kun: `う.む, う.まれる, うぶ-, む.す` · Nghĩa: **Sản phẩm, Gấu, Sinh con, Năng suất**
 </details>
 
-3. Chữ **互** (4 nét) có âm On/Kun và nghĩa gì?
+3. Chữ **腹** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `ご` · Kun: `たが.い, かたみ.に` · Nghĩa: **Mutually, Reciprocally, Together**
+Hán–Việt: **PHỤC** · On: `ふく` · Kun: `はら` · Nghĩa: **Bụng, bụng, dạ dày**
 </details>
 
-4. Chữ **束** (7 nét) có âm On/Kun và nghĩa gì?
+4. Chữ **緒** (14 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `そく` · Kun: `たば, たば.ねる, つか, つか.ねる` · Nghĩa: **Bundle, Sheaf, Ream, Tie In Bundles**
+Hán–Việt: **TỰ** · On: `しょ, ちょ` · Kun: `お, いとぐち` · Nghĩa: **Thông, Bắt đầu, Khởi đầu, Kết thúc**
 </details>
 
-5. Chữ **似** (7 nét) có âm On/Kun và nghĩa gì?
+5. Chữ **残** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `じ` · Kun: `に.る, ひ.る` · Nghĩa: **Becoming, Resemble, Counterfeit, Imitate**
+Hán–Việt: **TÀN** · On: `ざん, さん` · Kun: `のこ.る, のこ.す, そこな.う, のこ.り` · Nghĩa: **Số dư, số dư, số dư**
 </details>
 
-6. Chữ **列** (6 nét) có âm On/Kun và nghĩa gì?
+6. Chữ **球** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `れつ, れ` · Kun: `-` · Nghĩa: **File, Row, Rank, Tier**
+Hán–Việt: **CẦU** · On: `きゅう` · Kun: `たま` · Nghĩa: **Quả bóng, quả cầu**
 </details>
 
 ---
 
 ## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
 
-- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / *Shinkanzen Master N3 Choukai* kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
+- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / Audio MP3 trong [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md) kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
 - **Tài liệu Ngữ pháp:** [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)
 - **Tài liệu Nói, Đọc & Viết:** [5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md)
+- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md)
+
+## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+
+```text
+Bạn là giáo viên tiếng Nhật JLPT N3. Hôm nay mình học mục tiêu: Tuần 48.
+Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
+1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
+2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
+3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
+[Dán các câu bạn vừa viết vào đây]
+```
+</details>
 
 ---
 
-[← Tuần 47](./tuan-47.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [Tuần 49 →](./tuan-49.md)
+[← Tuần 47](./tuan-47.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 49 →](./tuan-49.md)

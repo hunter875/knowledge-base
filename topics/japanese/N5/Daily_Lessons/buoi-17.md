@@ -9,46 +9,56 @@
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
 - [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **3 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
+- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
+- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
 
 ---
 
-## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 3 Kanji)
+## 2. Kiến thức Trọng tâm (18 từ · 3 Kanji)
 
-### 2.1. Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
 
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **綺麗** | `きれい` | pretty, clean, tidy |
-| 2 | **キロ; キログラム** | `キロ; キログラム` | (abbr.) kilo (kilogram) |
-| 3 | **キロ; キロメートル** | `キロ; キロメートル` | (abbr.) kilo (kilometer) |
-| 4 | **銀行** | `ぎんこう` | bank |
-| 5 | **金曜日** | `きんようび` | Friday |
-| 6 | **九** | `く` | nine |
-| 7 | **薬** | `くすり` | medicine |
-| 8 | **下さい** | `ください` | (with te-form verb) please do for me |
-| 9 | **果物** | `くだもの` | fruit |
-| 10 | **口** | `くち` | job opening; mouth |
-| 11 | **靴** | `くつ` | shoes, footwear |
-| 12 | **靴下** | `くつした` | socks |
-| 13 | **国** | `くに` | country; place of origin |
-| 14 | **曇り** | `くもり` | cloudiness, cloudy weather |
-| 15 | **曇る** | `くもる` | to become cloudy, to become dim |
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **聞く** | `きく` | VĂN | nghe, nghe, hỏi |
+| 2 | **食堂** | `しょくどう` | THỰC ĐƯỜNG | nhà ăn, phòng ăn |
+| 3 | **新聞** | `しんぶん` | TÂN VĂN | báo |
+| 4 | **食べ物** | `たべもの` | THỰC VẬT | thực phẩm |
+| 5 | **食べる** | `たべる` | THỰC | để ăn |
+| 6 | **見せる** | `みせる` | KIẾN | hiển thị, hiển thị |
+| 7 | **見る** | `みる` | KIẾN | nhìn, nhìn |
+| 8 | **有る** | `ある` | HỮU | được, có |
+| 9 | **卵** | `たまご` | - | trứng |
+| 10 | **風邪** | `かぜ` | PHONG TÀ | cảm lạnh, cúm |
+| 11 | **人** | `ひと` | NHÂN | người đàn ông, người |
+| 12 | **買い物** | `かいもの` | MÃI VẬT | mua sắm |
+| 13 | **また** | `また` | - | và; hơn nữa |
+| 14 | **レストラン** | `レストラン` | - | nhà hàng |
+| 15 | **二十歳** | `はたち` | NHÌ THẬP TUẾ | 20 tuổi |
+| 16 | **肉** | `にく` | NHỤC | thịt |
+| 17 | **作る** | `つくる` | TÁC | làm, tạo ra |
+| 18 | **早い** | `はやい` | TẢO | sớm |
 
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
+### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **食** | 9 | `しょく, じき` | `く.う, く.らう, た.べる, は.む` | Eat, Food |
-| **見** | 7 | `けん` | `み.る, み.える, み.せる` | See, Hopes, Chances, Idea |
-| **聞** | 14 | `ぶん, もん` | `き.く, き.こえる` | Hear, Ask, Listen |
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| **食** | **THỰC** | 9 | `しょく, じき` | `く.う, く.らう, た.べる, は.む` | Ăn, Thức ăn |
+| **見** | **KIẾN** | 7 | `けん` | `み.る, み.える, み.せる` | Xem, Hy vọng, Cơ hội, Ý tưởng |
+| **聞** | **VĂN** | 14 | `ぶん, もん` | `き.く, き.こえる` | Nghe, Hỏi, Nghe |
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
+
+### 7. Địa điểm で V ます (Bài 6)
+- **Chức năng:** Chỉ địa điểm nơi hành động diễn ra.
+- **Ví dụ:**
+  1. 図書館（としょかん）で日本語を勉強（べんきょう）します。 → Tôi học tiếng Nhật ở thư viện.
+  2. 駅（えき）のレストランで昼（ひる）ごはんを食べました。 → Tôi đã ăn trưa ở nhà hàng trong ga.
+- **Lỗi thường gặp:** Nhầm **で** (nơi diễn ra hành động) với **に** (nơi tồn tại: います/あります/住んでいます).
 
 ### 8. V ませんか / V ましょう (Bài 6)
 - **Chức năng:** **V ませんか** dùng để rủ rê lịch sự ("Bạn có muốn... cùng không?"); **V ましょう** dùng để đề nghị / đồng ý ("Cùng... nhé!").
@@ -56,7 +66,6 @@
   1. いっしょにコーヒーを飲（の）みませんか。 → Cùng đi uống cà phê không?
   2. ええ、飲みましょう。 → Ừ, cùng uống nhé!
 - **Lỗi thường gặp:** Dịch máy móc V ませんか thành câu hỏi "Bạn không uống à?".
----
 
 ---
 
@@ -66,158 +75,161 @@
 
 ### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
 
-1. **Ôn lại:** `汚い`
+1. **Ôn lại:** `電話`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きたない** — Nghĩa: **dirty, unclean, filthy**
+Cách đọc: **でんわ** · Hán–Việt: **ĐIỆN THOẠI** — Nghĩa: **một chiếc điện thoại**
 </details>
 
-2. **Ôn lại:** `喫茶店`
+2. **Ôn lại:** `話`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きっさてん** — Nghĩa: **café**
+Cách đọc: **はなし** · Hán–Việt: **THOẠI** — Nghĩa: **nói chuyện (trò chuyện), câu chuyện**
 </details>
 
-3. **Ôn lại:** `切手`
+3. **Ôn lại:** `話す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きって** — Nghĩa: **postal (postage) stamps**
+Cách đọc: **はなす** · Hán–Việt: **THOẠI** — Nghĩa: **để nói**
 </details>
 
-4. **Ôn lại:** `切符`
+4. **Ôn lại:** `私`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きっぷ** — Nghĩa: **a ticket**
+Cách đọc: **わたくし** · Hán–Việt: **TƯ** — Nghĩa: **Tôi (chính thức), bản thân tôi, việc riêng**
 </details>
 
-5. **Ôn lại:** `昨日`
+5. **Ôn lại:** `先`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きのう** — Nghĩa: **yesterday**
+Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai; gần đây, trước đó**
 </details>
 
-6. **Ôn lại:** `片仮名`
+6. **Ôn lại:** `先月`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かたかな** — Nghĩa: **katakana**
+Cách đọc: **せんげつ** · Hán–Việt: **TIÊN NGUYỆT** — Nghĩa: **tháng trước**
 </details>
 
-7. **Ôn lại:** `～月`
+7. **Ôn lại:** `先週`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～がつ** — Nghĩa: **month of year**
+Cách đọc: **せんしゅう** · Hán–Việt: **TIÊN CHU** — Nghĩa: **tuần trước**
 </details>
 
-8. **Ôn lại:** `学校`
+8. **Ôn lại:** `先生`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がっこう** — Nghĩa: **a school**
-</details>
-
-9. **Ôn lại:** `カップ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **カップ** — Nghĩa: **cup**
-</details>
-
-10. **Ôn lại:** `家庭`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かてい** — Nghĩa: **home; family**
+Cách đọc: **せんせい** · Hán–Việt: **TIÊN SINH** — Nghĩa: **giáo viên, giáo sư; bậc thầy; bác sĩ**
 </details>
 
 ### Flashcard Từ mới buổi này
 
-1. **Nhật → Nghĩa:** `綺麗`
+1. **Nhật → Việt:** `聞く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きれい** — Nghĩa: **pretty, clean, tidy**
+Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, nghe, hỏi**
 </details>
 
-2. **Nghĩa → Nhật:** *(abbr.) kilo (kilogram)*
+2. **Việt → Nhật:** *nhà ăn, phòng ăn*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **キロ; キログラム** (`キロ; キログラム`)
+Tiếng Nhật: **食堂** (`しょくどう`) · Hán–Việt: **THỰC ĐƯỜNG**
 </details>
 
-3. **Nhật → Nghĩa:** `キロ; キロメートル`
+3. **Nhật → Việt:** `新聞`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **キロ; キロメートル** — Nghĩa: **(abbr.) kilo (kilometer)**
+Cách đọc: **しんぶん** · Hán–Việt: **TÂN VĂN** — Nghĩa: **báo**
 </details>
 
-4. **Nghĩa → Nhật:** *bank*
+4. **Việt → Nhật:** *thực phẩm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **銀行** (`ぎんこう`)
+Tiếng Nhật: **食べ物** (`たべもの`) · Hán–Việt: **THỰC VẬT**
 </details>
 
-5. **Nhật → Nghĩa:** `金曜日`
+5. **Nhật → Việt:** `食べる`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きんようび** — Nghĩa: **Friday**
+Cách đọc: **たべる** · Hán–Việt: **THỰC** — Nghĩa: **để ăn**
 </details>
 
-6. **Nghĩa → Nhật:** *nine*
+6. **Việt → Nhật:** *hiển thị, hiển thị*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **九** (`く`)
+Tiếng Nhật: **見せる** (`みせる`) · Hán–Việt: **KIẾN**
 </details>
 
-7. **Nhật → Nghĩa:** `薬`
+7. **Nhật → Việt:** `見る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くすり** — Nghĩa: **medicine**
+Cách đọc: **みる** · Hán–Việt: **KIẾN** — Nghĩa: **nhìn, nhìn**
 </details>
 
-8. **Nghĩa → Nhật:** *(with te-form verb) please do for me*
+8. **Việt → Nhật:** *được, có*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **下さい** (`ください`)
+Tiếng Nhật: **有る** (`ある`) · Hán–Việt: **HỮU**
 </details>
 
-9. **Nhật → Nghĩa:** `果物`
+9. **Nhật → Việt:** `卵`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くだもの** — Nghĩa: **fruit**
+Cách đọc: **たまご** — Nghĩa: **trứng**
 </details>
 
-10. **Nghĩa → Nhật:** *job opening; mouth*
+10. **Việt → Nhật:** *cảm lạnh, cúm*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **口** (`くち`)
+Tiếng Nhật: **風邪** (`かぜ`) · Hán–Việt: **PHONG TÀ**
 </details>
 
 ### Flashcard Kanji buổi này
 
-1. Chữ **食** (9 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **食** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `しょく, じき` · Kun: `く.う, く.らう, た.べる, は.む` · Nghĩa: **Eat, Food**
+Hán–Việt: **THỰC** · On: `しょく, じき` · Kun: `く.う, く.らう, た.べる, は.む` · Nghĩa: **Ăn, Thức ăn**
 </details>
 
-2. Chữ **見** (7 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **見** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `けん` · Kun: `み.る, み.える, み.せる` · Nghĩa: **See, Hopes, Chances, Idea**
+Hán–Việt: **KIẾN** · On: `けん` · Kun: `み.る, み.える, み.せる` · Nghĩa: **Xem, Hy vọng, Cơ hội, Ý tưởng**
 </details>
 
-3. Chữ **聞** (14 nét) có âm On/Kun và nghĩa gì?
+3. Chữ **聞** (14 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `ぶん, もん` · Kun: `き.く, き.こえる` · Nghĩa: **Hear, Ask, Listen**
+Hán–Việt: **VĂN** · On: `ぶん, もん` · Kun: `き.く, き.こえる` · Nghĩa: **Nghe, Hỏi, Nghe**
 </details>
 
 ---
 
 ## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (hoặc Audio Minna I bài tương ứng). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** lặp từng câu (10p) → **Shadowing** bám nhịp (5p) → **Retelling** tự kể lại (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
+- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
+- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
 - **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)
+- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+
+## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+
+```text
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 17.
+Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
+1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
+2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
+3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
+[Dán các câu bạn vừa viết vào đây]
+```
+</details>
 
 ---
 
-[← Ngày 16](./buoi-16.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [Ngày 18 (Tổng ôn Tuần 3) →](./buoi-18.md)
+[← Ngày 16](./buoi-16.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 18 (Tổng ôn Tuần 3) →](./buoi-18.md)

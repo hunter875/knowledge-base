@@ -153,9 +153,21 @@ Tiếng Nhật không dùng thanh điệu như tiếng Việt, mà dùng **độ
 | **Nakadaka (中高 - Cao giữa)** | L-H-L-(L) | たまご (L-H-L) | trứng |
 | **Odaka (尾高 - Cao cuối)** | L-H-H-(L) | はな (L-H) + が (L) | hoa |
 
-> **Cặp tối thiểu kinh điển:**
-> - **はし** (H-L): đũa ↔ **はし** (L-H + L): cây cầu
-> - **あめ** (H-L): mưa ↔ **あめ** (L-H + H): kẹo
+> **10 Cặp tối thiểu kinh điển dễ nói nhầm nghĩa nhất (N5 → N3):**
+> | Cách đọc | Cao đầu (H-L) | Lên cuối (L-H) |
+> | :--- | :--- | :--- |
+> | **あめ** | 雨 (mưa) | 飴 (kẹo) |
+> | **はし** | 箸 (đũa) | 橋 (cây cầu) |
+> | **かみ** | 神 (thần linh) | 紙 (giấy) / 髪 (tóc) |
+> | **かき** | 牡蠣 (hàu) | 柿 (quả hồng) |
+> | **さけ** | 鮭 (cá hồi) | 酒 (rượu) |
+> | **あつい** | 熱い・暑い (nóng) — L-H-L | 厚い (dày) — L-H-H |
+> | **かえる** | 帰る (về nhà) — H-L-L | 変える (thay đổi) — L-H-H |
+> | **きる** | 切る (cắt) — H-L | 着る (mặc) — L-H |
+> | **ふる** | 降る (rơi/mưa) — H-L | 振る (vẫy/lắc) — L-H |
+> | **はな** | 花 (hoa) — L-H + が(L) | 鼻 (mũi) — L-H + が(H) |
+>
+> **Công cụ tự kiểm tra Trọng âm miễn phí:** Cài extension **Yomitan** (kèm từ điển Pitch Accent) trên máy tính hoặc tra trực tiếp trên **[OJAD (Đại học Tokyo)](https://www.gavo.t.u-tokyo.ac.jp/ojad/)** để xem đường cao độ và nghe mẫu chuẩn.
 
 ---
 

@@ -9,57 +9,53 @@
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
 - [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **4 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
+- [ ] **Phiên 1 — 20–75p:** Học **12 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
 
 ---
 
-## 2. Kiến thức Trọng tâm Của Buổi (15 từ · 4 Kanji)
+## 2. Kiến thức Trọng tâm (12 từ · 4 Kanji)
 
-### 2.1. Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
 
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **再来月** | `さらいげつ` | the month after next |
-| 2 | **林** | `はやし` | woods, forest |
-| 3 | **倍** | `ばい` | double |
-| 4 | **痩せる** | `やせる` | to lose weight |
-| 5 | **線** | `せん` | line, wire |
-| 6 | **戦争** | `せんそう` | war |
-| 7 | **決める** | `きめる` | to decide (v.t.) |
-| 8 | **調べる** | `しらべる` | to check; to look up; to inquire; to search |
-| 9 | **寝坊** | `ねぼう` | sleeping in late |
-| 10 | **パパ** | `パパ` | papa, daddy |
-| 11 | **光る** | `ひかる` | to shine, to glitter |
-| 12 | **夫** | `おっと` | husband |
-| 13 | **雲** | `くも` | cloud |
-| 14 | **坂** | `さか` | slope, hill |
-| 15 | **～(て) しまう** | `～(て) しまう` | to end up ~ |
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **帰り** | `かえり` | QUY | trở lại, quay trở lại |
+| 2 | **浅い** | `あさい` | THIỂN | nông cạn, hời hợt |
+| 3 | **褒める** | `ほめる` | BAO | để khen ngợi; nói những điều tốt đẹp |
+| 4 | **都** | `と` | ĐÔ | đô thị |
+| 5 | **拾う** | `ひろう` | THẬP | nhặt (cái gì đó), tìm |
+| 6 | **課長** | `かちょう` | KHOÁ TRƯỜNG | quản lý bộ phận |
+| 7 | **拝見** | `はいけんする` | BÁI KIẾN | (khiêm tốn) (lịch sự) nhìn, nhìn vào |
+| 8 | **伺う** | `うかがう` | - | dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる) |
+| 9 | **～君** | `～くん` | QUÂN | Ngài (đàn em) ~, chủ nhân ~ |
+| 10 | **致す** | `いたす` | NHÍ | -- cách diễn đạt cực kỳ khiêm tốn của する -- |
+| 11 | **受ける** | `うける` | THỤ | đi (kiểm tra, phỏng vấn, v.v.); để nhận |
+| 12 | **彼** | `かれ` | BỈ | anh, bạn trai |
 
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
+### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
 
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **院** | 10 | `いん` | `-` | Inst., Institution, Temple, Mansion |
-| **心** | 4 | `しん` | `こころ, -ごころ` | Heart, Mind, Spirit, Heart Radical (no. 61) |
-| **界** | 9 | `かい` | `-` | World, Boundary |
-| **教** | 11 | `きょう` | `おし.える, おそ.わる` | Teach, Faith, Doctrine |
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| **元** | **NGUYÊN** | 4 | `げん, がん` | `もと` | Sự khởi đầu, thời xưa, nguồn gốc |
+| **私** | **TƯ** | 7 | `し` | `わたくし, わたし` | Riêng, Tôi, Tôi |
+| **買** | **MÃI** | 12 | `ばい` | `か.う` | Mua |
+| **帰** | **QUY** | 10 | `き` | `かえ.る, かえ.す, おく.る, とつ.ぐ` | Về quê, Đến nơi, Dẫn tới, Kết quả |
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
-### 8. ～(よ)うと思っている (Đang dự định làm gì)
-- **Công thức:** `V-ý chí (～おう / ～よう)` + `と思っている`
-- **Chức năng:** Diễn tả dự định cá nhân đã có từ trước và hiện vẫn đang ấp ủ thực hiện.
+### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
+- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
+- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
 - **Ví dụ:**
-  1. 来年の夏休みに、友達と北海道へ旅行しようと思っています。
-     *(Kỳ nghỉ hè năm sau tôi đang dự định đi du lịch Hokkaido cùng bạn.)*
-  2. もっと日本語が上手になりたいので、毎日日記を書こうと思っています。
-     *(Vì muốn giỏi tiếng Nhật hơn nên tôi dự định sẽ viết nhật ký mỗi ngày.)*
----
+  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
+     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
+  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
+     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
 
 ---
 
@@ -69,134 +65,143 @@
 
 ### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
 
-1. **Ôn lại:** `力`
+1. **Ôn lại:** `漫画`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちから** — Nghĩa: **strength, power**
+Cách đọc: **まんが** · Hán–Việt: **MAN HỌA** — Nghĩa: **truyện tranh (sách), phim hoạt hình**
 </details>
 
-2. **Ôn lại:** `受ける`
+2. **Ôn lại:** `計画`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うける** — Nghĩa: **to take (an examination, interview, etc.); to receive**
+Cách đọc: **けいかくする** · Hán–Việt: **KỂ HỌA** — Nghĩa: **kế hoạch, dự án, tiến độ**
 </details>
 
-3. **Ôn lại:** `気分`
+3. **Ôn lại:** `安心`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きぶん** — Nghĩa: **feeling, mood**
+Cách đọc: **あんしん** · Hán–Việt: **AN TÂM** — Nghĩa: **an tâm, nhẹ nhõm**
 </details>
 
-4. **Ôn lại:** `間違える`
+4. **Ôn lại:** `安全`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まちがえる** — Nghĩa: **to make a mistake**
-</details>
-
-5. **Ôn lại:** `そんな`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そんな** — Nghĩa: **such, like that, that sort of**
+Cách đọc: **あんぜん** · Hán–Việt: **AN TOÀN** — Nghĩa: **an toàn, an ninh**
 </details>
 
 ### Flashcard Từ mới buổi này
 
-1. **Nhật → Nghĩa:** `再来月`
+1. **Nhật → Việt:** `帰り`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さらいげつ** — Nghĩa: **the month after next**
+Cách đọc: **かえり** · Hán–Việt: **QUY** — Nghĩa: **trở lại, quay trở lại**
 </details>
 
-2. **Nghĩa → Nhật:** *woods, forest*
+2. **Việt → Nhật:** *nông cạn, hời hợt*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **林** (`はやし`)
+Tiếng Nhật: **浅い** (`あさい`) · Hán–Việt: **THIỂN**
 </details>
 
-3. **Nhật → Nghĩa:** `倍`
+3. **Nhật → Việt:** `褒める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばい** — Nghĩa: **double**
+Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **để khen ngợi; nói những điều tốt đẹp**
 </details>
 
-4. **Nghĩa → Nhật:** *to lose weight*
+4. **Việt → Nhật:** *đô thị*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **痩せる** (`やせる`)
+Tiếng Nhật: **都** (`と`) · Hán–Việt: **ĐÔ**
 </details>
 
-5. **Nhật → Nghĩa:** `線`
+5. **Nhật → Việt:** `拾う`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せん** — Nghĩa: **line, wire**
+Cách đọc: **ひろう** · Hán–Việt: **THẬP** — Nghĩa: **nhặt (cái gì đó), tìm**
 </details>
 
-6. **Nghĩa → Nhật:** *war*
+6. **Việt → Nhật:** *quản lý bộ phận*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **戦争** (`せんそう`)
+Tiếng Nhật: **課長** (`かちょう`) · Hán–Việt: **KHOÁ TRƯỜNG**
 </details>
 
-7. **Nhật → Nghĩa:** `決める`
+7. **Nhật → Việt:** `拝見`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きめる** — Nghĩa: **to decide (v.t.)**
+Cách đọc: **はいけんする** · Hán–Việt: **BÁI KIẾN** — Nghĩa: **(khiêm tốn) (lịch sự) nhìn, nhìn vào**
 </details>
 
-8. **Nghĩa → Nhật:** *to check; to look up; to inquire; to search*
+8. **Việt → Nhật:** *dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる)*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **調べる** (`しらべる`)
+Tiếng Nhật: **伺う** (`うかがう`)
 </details>
 
-9. **Nhật → Nghĩa:** `寝坊`
+9. **Nhật → Việt:** `～君`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねぼう** — Nghĩa: **sleeping in late**
+Cách đọc: **～くん** · Hán–Việt: **QUÂN** — Nghĩa: **Ngài (đàn em) ~, chủ nhân ~**
 </details>
 
-10. **Nghĩa → Nhật:** *papa, daddy*
+10. **Việt → Nhật:** *-- cách diễn đạt cực kỳ khiêm tốn của する --*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **パパ** (`パパ`)
+Tiếng Nhật: **致す** (`いたす`) · Hán–Việt: **NHÍ**
 </details>
 
 ### Flashcard Kanji buổi này
 
-1. Chữ **院** (10 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **元** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `いん` · Kun: `-` · Nghĩa: **Inst., Institution, Temple, Mansion**
+Hán–Việt: **NGUYÊN** · On: `げん, がん` · Kun: `もと` · Nghĩa: **Sự khởi đầu, thời xưa, nguồn gốc**
 </details>
 
-2. Chữ **心** (4 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **私** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `しん` · Kun: `こころ, -ごころ` · Nghĩa: **Heart, Mind, Spirit, Heart Radical (no. 61)**
+Hán–Việt: **TƯ** · On: `し` · Kun: `わたくし, わたし` · Nghĩa: **Riêng, Tôi, Tôi**
 </details>
 
-3. Chữ **界** (9 nét) có âm On/Kun và nghĩa gì?
+3. Chữ **買** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `かい` · Kun: `-` · Nghĩa: **World, Boundary**
+Hán–Việt: **MÃI** · On: `ばい` · Kun: `か.う` · Nghĩa: **Mua**
 </details>
 
-4. Chữ **教** (11 nét) có âm On/Kun và nghĩa gì?
+4. Chữ **帰** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `きょう` · Kun: `おし.える, おそ.わる` · Nghĩa: **Teach, Faith, Doctrine**
+Hán–Việt: **QUY** · On: `き` · Kun: `かえ.る, かえ.す, おく.る, とつ.ぐ` · Nghĩa: **Về quê, Đến nơi, Dẫn tới, Kết quả**
 </details>
 
 ---
 
 ## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Elementary 1 & 2** tại `D:\knowledge-base\local_oversized\irodori-audio\` (hoặc Audio Minna II + *Shadowing: Let's Speak Japanese*). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
+- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
 - **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
 - **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md)
+- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+
+## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+
+```text
+Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 87.
+Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
+1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
+2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
+3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
+[Dán các câu bạn vừa viết vào đây]
+```
+</details>
 
 ---
 
-[← Ngày 86](./buoi-14.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [Ngày 88 →](./buoi-16.md)
+[← Ngày 86](./buoi-14.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 88 →](./buoi-16.md)

@@ -203,15 +203,22 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-04.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-04.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おとこの ひとは なんばんせんから でんしゃに のりますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、きょうとへ いく でんしゃは なんばんせんですか。  
 > 駅員：ふつうでんしゃは 2ばんせんですが、きょうとまで 1じかん かかりますよ。4ばんせんの きゅうこうなら 30ぷんで つきます。  
 > 男：じゃ、はやい ほうが いいです。4ばんせんに します。ありがとうございます。
+
+</details>
 
 1. 1ばんせん  
 2. 2ばんせん  
@@ -221,11 +228,16 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 ---
 
 **Câu 24.** トイレは どこに ありますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、トイレは どこですか。  
 > 店員：いま ここは 2かいですね。すみません、2かいには トイレが ありません。  
 > 女：そうですか。  
 > 店員：3かいの エレベーターの となりに ありますよ。
+
+</details>
 
 1. 1かいの いりぐちの となり  
 2. 2かいの エレベーターの となり  
@@ -235,11 +247,16 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 ---
 
 **Câu 25.** おんなの ひとは あした なんで くうこうへ いきますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：あした くうこうへ バスで いきますか。  
 > 女：バスに する つもりでしたが、にもつが おもくて たいへんです。  
 > 男：じゃ、タクシーは どうですか。  
 > 女：タクシーは たかいから……くうこうまで いく はやい でんしゃに します。
+
+</details>
 
 1. バス  
 2. タクシー  
@@ -249,11 +266,16 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 ---
 
 **Câu 26.** ほんやは どこに ありますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、この ちかくに ほんやは ありますか。  
 > 女：はい、ありますよ。この みちを まっすぐ いって、こうさてんを ひだりへ まがってください。  
 > 男：こうさてんを ひだりですね。  
 > 女：はい。まがって、みぎがわの ふたつめの ビルが ほんやです。
+
+</details>
 
 1. こうさてんを ひだりへ まがって、みぎがわの ひとつめの ビル  
 2. こうさてんを ひだりへ まがって、みぎがわの ふたつめの ビル  
@@ -263,11 +285,16 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 ---
 
 **Câu 27.** おとこの ひとの かさは どこに ありましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あれ、かさは どうしましたか。  
 > 男：さっき でんしゃの なかに わすれたと おもって、えきに でんわしたんです。でも、ありませんでした。  
 > 女：えっ、そうなんですか。  
 > 男：それから ひるごはんを たべた きっさてんに きいたら、そこに ありましたよ。よかった！
+
+</details>
 
 1. でんしゃの なか  
 2. えきの じむしょ  
@@ -277,10 +304,15 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 ---
 
 **Câu 28.** おんなの ひとは なんばんの バスに のりますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、びじゅつかんへ いきたいんですが、5ばんの バスで いいですか。  
 > 男：いいえ、5ばんは どうぶつえんへ いく バスですよ。びじゅつかんへ いくのは 8ばんです。  
 > 女：あ、8ばんですか。おしえて くれて ありがとうございます。
+
+</details>
 
 1. 3ばん  
 2. 5ばん  
@@ -292,9 +324,14 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、この でんしゃは しんじゅくに とまりますか。  
 > 男：（　）
+
+</details>
 
 1. はい、つぎの えきですよ。  
 2. いいえ、しんじゅくです。  
@@ -304,9 +341,14 @@ tags: [japanese, jlpt, n5, mock-exam, transport, directions]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、ちかてつの いりぐちは どちらですか。  
 > 女：（　）
+
+</details>
 
 1. あしたの あさ 9じです。  
 2. あの ビルの よこに あります。  

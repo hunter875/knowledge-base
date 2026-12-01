@@ -200,16 +200,23 @@ tags: [japanese, jlpt, n5, mock-exam]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-01.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-01.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おとこの ひとは これから なにを かいますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、スーパーへ いきますか。  
 > 男：ええ、いきますよ。なにか かいますか。  
 > 女：ぎゅうにゅうと たまごを おねがいします。あ、たまごは いえに ありました。パンを おねがいします。  
 > 男：わかりました。
+
+</details>
 
 1. ぎゅうにゅうと たまご  
 2. ぎゅうにゅうと パン  
@@ -219,11 +226,16 @@ tags: [japanese, jlpt, n5, mock-exam]
 ---
 
 **Câu 24.** ゆうびんきょくは どこに ありますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、ゆうびんきょくは どこですか。  
 > 男：この みちを まっすぐ いって、ふたつめの かどを みぎへ まがってください。  
 > 女：ふたつめの かどを みぎですね。  
 > 男：はい。すると、ひだりがわに あります。ぎんこうの となりです。
+
+</details>
 
 1. ひとつめの かどを みぎへ まがった ところ  
 2. ふたつめの かどを ひだりへ まがった ところ  
@@ -233,11 +245,16 @@ tags: [japanese, jlpt, n5, mock-exam]
 ---
 
 **Câu 25.** ふたりは なんじに あいますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：あしたの えいが、なんじからですか。  
 > 女：10じ はんからです。10じに えきで あいましょうか。  
 > 男：10じは ちょっと はやいですね。10じ 15ふんは どうですか。  
 > 女：いいですよ。じゃ、10じ 15ふんに しましょう。
+
+</details>
 
 1. 10じ  
 2. 10じ 15ふん  
@@ -247,12 +264,17 @@ tags: [japanese, jlpt, n5, mock-exam]
 ---
 
 **Câu 26.** おんなの ひとは なにを ちゅうもんしましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：いらっしゃいませ。ごちゅうもんは？  
 > 女：コーヒーを ひとつ ください。  
 > 店員：ホットですか、アイスですか。  
 > 女：きょうは あついので、アイスで おねがいします。あと、チーズケーキも ひとつ。  
 > 店員：かしこまりました。
+
+</details>
 
 1. ホットコーヒーと チーズケーキ  
 2. アイスコーヒーだけ  
@@ -262,11 +284,16 @@ tags: [japanese, jlpt, n5, mock-exam]
 ---
 
 **Câu 27.** おとこの ひとは きのう なにを しましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：きのうは てんきが よかったですね。どこへ いきましたか。  
 > 男：こうえんへ いく つもりでしたが、あたまが いたくて、ずっと いえで ねて いました。  
 > 女：そうですか。いまは だいじょうぶですか。  
 > 男：ええ、もう げんきです。
+
+</details>
 
 1. こうえんへ いきました。  
 2. びょういんへ いきました。  
@@ -276,10 +303,15 @@ tags: [japanese, jlpt, n5, mock-exam]
 ---
 
 **Câu 28.** おんなの ひとの へやは なんがいですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：ワンさんの アパートは なんがいですか。  
 > 女：5かいです。でも、エレベーターが ないので たいへんです。  
 > 男：へえ、5かいですか。わたしの へやは 3かいですよ。
+
+</details>
 
 1. 1かい  
 2. 3かい  
@@ -291,9 +323,14 @@ tags: [japanese, jlpt, n5, mock-exam]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：あ、あめが ふって きましたよ。かさ、もって いますか。  
 > 女：（　）
+
+</details>
 
 1. いいえ、もちませんでした。  
 2. いいえ、もって いません。  
@@ -303,9 +340,14 @@ tags: [japanese, jlpt, n5, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、この ペンを かりても いいですか。  
 > 男：（　）
+
+</details>
 
 1. ええ、どうぞ。  
 2. ええ、おねがいします。  

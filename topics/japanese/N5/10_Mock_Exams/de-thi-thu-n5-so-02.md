@@ -204,16 +204,23 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-02.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-02.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おとこの ひとは あした なんじに おきますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あしたも いつもと おなじ 7じに おきますか。  
 > 男：ううん、あしたは かいぎが はやいから、6じに おきる つもりだよ。  
 > 女：えっ、6じは はやすぎない？ かいぎは なんじから？  
 > 男：8じはんから。でんしゃは 30ぷんかかるから……あっ、それなら 6じはんで だいじょうぶだね。そうするよ。
+
+</details>
 
 1. 6じ  
 2. 6じはん  
@@ -223,11 +230,16 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 ---
 
 **Câu 24.** おんなの ひとは いつ はいしゃへ いきますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：はい、さくらしかです。  
 > 女：すみません、よやくを おねがいしたいんですが。げつようびは あいて いますか。  
 > 店員：もうしわけありません。げつようびは いっぱいです。かようびの ごぜんか、すいようびの ごごなら あいて います。  
 > 女：かようびは しごとが ありますから、すいようびの ごごに おねがいします。
+
+</details>
 
 1. げつようびの ごぜん  
 2. かようびの ごぜん  
@@ -237,11 +249,16 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 ---
 
 **Câu 25.** おんなの ひとは きょうの よる、なにを しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：さとうさんは まいばん どんな ことを して いますか。  
 > 女：いつもは テレビを みたり、ほんを よんだり します。  
 > 男：きょうも テレビを みますか。  
 > 女：いいえ、あした かんじの テストが ありますから、こんやは テレビを みないで、10じまで べんきょうします。
+
+</details>
 
 1. テレビを みます。  
 2. ほんを よみます。  
@@ -251,11 +268,16 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 ---
 
 **Câu 26.** おとこの ひとの いえから かいしゃまで、ぜんぶで どのくらい かかりますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：たなかさんの いえは かいしゃから ちかいですか。  
 > 男：まあまあですね。いえから えきまで あるいて 10ぷんです。  
 > 女：それから でんしゃで どのくらいですか。  
 > 男：でんしゃで 25ふんです。えきの すぐ まえが かいしゃですから、べんりですよ。
+
+</details>
 
 1. 10ぷん  
 2. 25ふん  
@@ -265,10 +287,15 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 ---
 
 **Câu 27.** きょう、としょかんは なんじに しまりますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、としょかんは なんじまで あいて いますか。  
 > 女：いつもは ごご 8じまでですが、きょうは にちようびですから、ごご 5じに しまります。  
 > 男：そうですか。いま 3じですから、あと 2じかん ありますね。ありがとうございます。
+
+</details>
 
 1. ごご 3じ  
 2. ごご 5じ  
@@ -278,11 +305,16 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 ---
 
 **Câu 28.** おとこの ひとは いつ レポートを だしますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：スミスさん、レポートは もう おわりましたか。  
 > 男：いいえ、まだです。しめきりは きんようびですよね。  
 > 女：ええ、そうですよ。  
 > 男：あしたの もくようびの ごぜんに おわらせて、ごごに だします。
+
+</details>
 
 1. きょうの ごご  
 2. もくようびの ごぜん  
@@ -294,9 +326,14 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：おはようございます。きのうは よく ねられましたか。  
 > 男：（　）
+
+</details>
 
 1. はい、とても よく ねました。  
 2. いいえ、おきました。  
@@ -306,9 +343,14 @@ tags: [japanese, jlpt, n5, mock-exam, daily-life, time]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：もう 6じですね。そろそろ かえりましょうか。  
 > 女：（　）
+
+</details>
 
 1. ええ、かえりました。  
 2. ええ、そう しましょう。  

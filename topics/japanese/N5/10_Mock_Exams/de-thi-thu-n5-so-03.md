@@ -204,16 +204,23 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-03.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-03.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おんなの ひとは ぜんぶで いくら はらいますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、この りんごは ひとつ いくらですか。  
 > 店員：150えんです。  
 > 女：じゃ、りんごを ふたつと、バナナを ひとつ ください。  
 > 店員：バナナは 200えんですから、ぜんぶで 500えんに なります。
+
+</details>
 
 1. 300えん  
 2. 350えん  
@@ -223,11 +230,16 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 ---
 
 **Câu 24.** おとこの ひとは なにを ちゅうもんしましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：ごちゅうもんは おきまりですか。  
 > 男：みそラーメンを ひとつ おねがいします。あ、わたしは ねぎが きらいですから、ねぎは いれないで ください。  
 > 店員：かしこまりました。ほかに なにか ございますか。  
 > 男：ぎょうざも ひとつ おねがいします。
+
+</details>
 
 1. みそラーメンだけ  
 2. ねぎが はいった みそラーメンと ぎょうざ  
@@ -237,10 +249,15 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 ---
 
 **Câu 25.** おんなの ひとは どの セーターを かいますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：この あかい セーター、かわいいですね。でも、ちょっと ちいさいです。  
 > 店員：あおい セーターなら、おおきい サイズが ありますよ。くろいのも あります。  
 > 女：くろいのは ちょっと たかいですね。あおいのは ちょうど いい サイズです。これに します。
+
+</details>
 
 1. あかい セーター  
 2. あおい セーター  
@@ -250,11 +267,16 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 ---
 
 **Câu 26.** ふたりは ひるごはんに なにを たべますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：ひるごはん、なにを たべましょうか。すしは どうですか。  
 > 女：すしやは いま ひとが おおくて、こんで いますよ。パスタの みせに しませんか。  
 > 男：あ、パスタの みせは きょう やすみですよ。となりの うどんやへ いきましょう。  
 > 女：いいですね。そう しましょう。
+
+</details>
 
 1. すし  
 2. パスタ  
@@ -264,11 +286,16 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 ---
 
 **Câu 27.** おとこの ひとは 店員（てんいん）に なにを おねがいしましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：おべんとう、あたためますか。  
 > 男：はい、おねがいします。  
 > 店員：ふくろは いりますか。  
 > 男：いえ、じぶんの バッグが ありますから、だいじょうぶです。
+
+</details>
 
 1. おべんとうを あたためて、ふくろも もらう。  
 2. おべんとうを あたためて、ふくろは もらわない。  
@@ -278,11 +305,16 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 ---
 
 **Câu 28.** おんなの ひとは ともだちに なにを かいますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：アンさんへの プレゼント、なにに しますか。  
 > 女：コーヒーは どうですか。  
 > 男：アンさんは コーヒーを のみませんよ。でも、おちゃと あまい おかしが すきです。  
 > 女：そうですか。おかしは まえに あげましたから、こんかいは おいしい おちゃに しましょう。
+
+</details>
 
 1. コーヒー  
 2. おかし  
@@ -294,9 +326,14 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：いらっしゃいませ。なんめいさまですか。  
 > 男：（　）
+
+</details>
 
 1. ふたりです。  
 2. ふたつです。  
@@ -306,9 +343,14 @@ tags: [japanese, jlpt, n5, mock-exam, food, shopping]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：この ケーキ、ひとつ いくらですか。  
 > 店員：（　）
+
+</details>
 
 1. みっつです。  
 2. 400えんです。  

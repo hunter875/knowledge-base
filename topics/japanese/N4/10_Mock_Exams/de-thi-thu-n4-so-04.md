@@ -208,15 +208,22 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-04.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-04.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おんなの ひとは 今年の 夏休み、何を する つもりですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Kế hoạch nghỉ hè]**  
 > 男：佐藤さん、今年の 夏休みは どこかへ 旅行に 行きますか。  
 > 女：ええ、最初は 北海道へ 行く つもりだったんですが、航空券が 高くて やめました。それで、実家に 帰って 家族と ゆっくり 過ごす ことに したんです。  
 > 男：それも いいですね。
+
+</details>
 
 1. 北海道へ 旅行に 行く。  
 2. 沖縄へ 海を 見に 行く。  
@@ -226,11 +233,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** おとこの ひとは これから どう しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Tư vấn sức khỏe]**  
 > 女：あれ、山田さん、さっきから 咳が ひどいですね。風邪ですか。  
 > 男：ええ、熱は ないんですが、喉が 痛くて…。市販の 薬を 飲んで 様子を 見ようと 思って います。  
 > 女：でも、明日から 大切な プレゼンが あるんでしょう？ こじらせないうちに、今日 病院へ 行って 診て もらった ほうが いいですよ。  
 > 男：そうですね…。じゃあ、午後は 早退して 病院へ 行く ことに します。
+
+</details>
 
 1. 市販の 薬を 飲んで 仕事を 続ける。  
 2. 午後は 早退して 病院へ 行く。  
@@ -240,11 +252,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** 鈴木さんは 今 どこに いる はずですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Tìm đồng nghiệp]**  
 > 女：あれ、鈴木さんの 席が 空いて いますね。もう 帰ったんですか。  
 > 男：いえ、まだ 帰って いない はずですよ。ほら、パソコンの 電源が ついた ままだし、カバンも 置いて ありますから。  
 > 女：あ、本当だ。じゃあ、会議室か 休憩室に いるのかもしれませんね。  
 > 男：さっき コーヒーカップを 持って 出て 行きましたから、休憩室に いるでしょう。
+
+</details>
 
 1. もう 家へ 帰った。  
 2. 取引先へ 出かけた。  
@@ -254,8 +271,13 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** 明日の 天気は どう なるでしょう。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Dự báo thời tiết]**  
 > アナウンサー：明日の 天気予報です。午前中は よく 晴れて、気温も 25度くらいまで 上がるでしょう。しかし、夕方からは 西の ほうから 雲が 広がって、夜遅くには 雨が 降り出す かもしれません。帰りが 遅く なる 方は、折り畳み傘を 持って 出かけた ほうが 安心です。
+
+</details>
 
 1. 一日中 雨が 降るでしょう。  
 2. 午前中は 晴れるが、夜遅く 雨が 降る かもしれない。  
@@ -265,10 +287,15 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** 新しい 会議の 開始時間は 何時の 予定ですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Lịch trình văn phòng]**  
 > 男：あしたの 営業会議ですが、10時から 始める 予定でしたよね。  
 > 女：あ、さっき 部長から 連絡が あって、飛行機の 到着が 遅れる かもしれないそうなんです。それで、開始を 1時間 遅らせる 予定に なりました。  
 > 男：わかりました。じゃあ、準備も 少し 余裕が できますね。
+
+</details>
 
 1. 午前9時  
 2. 午前10時  
@@ -278,11 +305,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** おんなの ひとは レストランに ついて 何と 言って いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Gợi ý nhà hàng]**  
 > 男：今度の 土曜日、駅前の 新しい イタリアンレストランへ 行って みたいんだ。  
 > 女：あそこ、テレビで 紹介されたばかりだから、週末は すごく 混む はずだよ。予約なしで 行くと、1時間くらい 待つ かもしれないよ。  
 > 男：えっ、そんなに 人気なんだ。  
 > 女：うん、明日までに 電話で 予約した ほうが いいよ。
+
+</details>
 
 1. 週末でも あまり 混まない はずだ。  
 2. 料理が あまり 美味しくない かもしれない。  
@@ -294,9 +326,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 友達：最近、夜 なかなか 眠れないんだよね。  
 > あなた：（　）
+
+</details>
 
 1. 寝る 前に スマホを 見ない ほうが いいよ。  
 2. 寝る 前に スマホを 見なかった ほうが いいよ。  
@@ -306,9 +343,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 同僚：すみません、課長は 今日 会社に いらっしゃいますか。  
 > あなた：（　）
+
+</details>
 
 1. 午前中は 外出の 予定ですが、午後2時には 戻る はずです。  
 2. 午前中は 外出の つもりですが、午後2時には 戻らない ほうが いいです。  

@@ -10,7 +10,7 @@ tags: [japanese, jlpt, n4, mock-exam, index]
 > **Cấu trúc chuẩn mỗi đề:** 30 câu trắc nghiệm (100 điểm) — **55 phút**  
 > - **Phần 1 — Kanji & Từ vựng N4:** 10 câu (30 điểm | gợi ý 12 phút)  
 > - **Phần 2 — Ngữ pháp N4 & Đọc hiểu:** 12 câu, gồm 2 câu sắp xếp `★` & 2 bài đọc hiểu (40 điểm | gợi ý 28 phút)  
-> - **Phần 3 — Kịch bản Nghe hiểu N4:** 8 câu hội thoại & phản xạ lịch sự (30 điểm | gợi ý 15 phút)  
+> - **Phần 3 — Nghe hiểu N4 (🎧 Có sẵn Audio MP3 Nam/Nữ):** 8 câu hội thoại & phản xạ lịch sự (30 điểm | gợi ý 15 phút) *(Kịch bản đã ẩn sẵn để bạn nghe bằng tai trước!)*  
 > **Ngưỡng đạt mục tiêu:** ≥ 60/100 điểm và không phần nào dưới 40% số câu đúng.
 
 ---

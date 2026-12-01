@@ -10,7 +10,7 @@ tags: [japanese, jlpt, n3, mock-exam, index]
 > **Cấu trúc mỗi đề:** 30 câu trắc nghiệm (100 điểm) | **Thời gian:** 65 phút  
 > - **Phần 1 — Kanji & Từ vựng N3:** 10 câu (30 điểm) — *Gợi ý: 15 phút*  
 > - **Phần 2 — Ngữ pháp, Sắp xếp `★`, Điền đoạn & Trung văn:** 12 câu (40 điểm) — *Gợi ý: 32 phút*  
-> - **Phần 3 — Kịch bản Nghe hiểu có bẫy:** 8 câu (30 điểm) — *Gợi ý: 18 phút*  
+> - **Phần 3 — Nghe hiểu có bẫy (🎧 Có sẵn Audio MP3 Nam/Nữ):** 8 câu (30 điểm) — *Gợi ý: 18 phút* *(Kịch bản đã ẩn sẵn để bạn luyện phản xạ nghe thật!)*  
 > **Điều kiện đạt mục tiêu:** Tổng điểm **≥ 60/100** và không phần nào dưới **40%** số câu đúng.
 
 ---

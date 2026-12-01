@@ -203,16 +203,23 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-10.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-10.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おんなの ひとは どの シャツを かいますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、この しろい シャツは いくらですか。  
 > 店員：3,000えんです。こちらの あおい シャツは いま やすくなって いて、2,000えんですよ。  
 > 女：へえ、あおいのも いいですね。でも、かいしゃで きますから、しろい ほうが いいです。これ、ください。  
 > 店員：ありがとうございます。
+
+</details>
 
 1. 2,000えんの あおい シャツ  
 2. 3,000えんの しろい シャツ  
@@ -222,11 +229,16 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 ---
 
 **Câu 24.** ふたりは どこで ひるごはんを たべますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：おなかが すきましたね。えきの ちかくの ラーメンやへ いきませんか。  
 > 女：きのうの よる、ラーメンを たべたんです。きょうは カレーか パスタが たべたいです。  
 > 男：じゃあ、ぎんこうの となりの カレーやは どうですか。とても おいしいですよ。  
 > 女：いいですね！ そこに しましょう。
+
+</details>
 
 1. えきの ちかくの ラーメンや  
 2. パスタの みせ  
@@ -236,12 +248,17 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 ---
 
 **Câu 25.** おとこの ひとの でんわばんごうは どれですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：たなかさん、でんわばんごうを おしえて ください。  
 > 男：はい、090 の 4821 の 3579 です。  
 > 女：えっと、090 の 4821 の 3597 ですね。  
 > 男：いいえ、さいごは 97 じゃなくて、79 です。3579 です。  
 > 女：あ、すみません。わかりました。
+
+</details>
 
 1. 090-4821-3597  
 2. 090-4812-3579  
@@ -251,11 +268,16 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 ---
 
 **Câu 26.** おんなの ひとは きょう、どうやって がっこうへ きましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：ゆみさん、いつも じてんしゃで がっこうへ きますよね。  
 > 女：ええ。でも、けさは あめが ふって いましたから、ちちの くるまで おくって もらおうと おもいました。  
 > 男：じゃ、くるまで きたんですか。  
 > 女：いいえ、ちちは はやく かいしゃへ いって しまいましたから、バスで きました。
+
+</details>
 
 1. じてんしゃ  
 2. ちちの くるま  
@@ -265,12 +287,17 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 ---
 
 **Câu 27.** パーティーは なんにん きますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：どようびの パーティー、いまの ところ なんにん きますか。  
 > 男：わたしたち ふたりと、やまださん、リーさん、アンさん、それから ケンさんも きます。  
 > 女：じゃあ、ぜんぶで 6にんですね。  
 > 男：あ、さっき ケンさんから メールが きて、しごとが いそがしくて こられないそうです。  
 > 女：そうですか。ざんねんですね。
+
+</details>
 
 1. 4にん  
 2. 5にん  
@@ -280,11 +307,16 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 ---
 
 **Câu 28.** おとこの ひとは これから まず なにを しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：もうすぐ おきゃくさんが きますよ。かいぎしつの じゅんびは おわりましたか。  
 > 男：いすは ならべました。いまから コーヒーを 6つ いれます。  
 > 女：あ、コーヒーは わたしが いれますから、この しりょうを テーブルに おいて ください。  
 > 男：わかりました。すぐ やります。
+
+</details>
 
 1. いすを ならべます。  
 2. コーヒーを 6つ いれます。  
@@ -296,9 +328,14 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：おさきに しつれいします。（Khi về trước đồng nghiệp）  
 > 女：（　）
+
+</details>
 
 1. いらっしゃいませ。  
 2. おつかれさまでした。  
@@ -308,9 +345,14 @@ tags: [japanese, jlpt, n5, mock-exam, comprehensive, final-simulation]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、えきまで どのぐらい かかりますか。  
 > 男：（　）
+
+</details>
 
 1. あるいて 10ぷんぐらいです。  
 2. 300えんぐらいです。  

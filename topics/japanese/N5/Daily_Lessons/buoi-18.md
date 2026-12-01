@@ -9,16 +9,16 @@
 ## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
 
 - [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
+- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
+- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
+- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
 - [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
 - [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
 
 ---
 
-## 2. Kiến thức Trọng tâm Của Buổi (0 từ · 0 Kanji)
+## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
 
 *(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
 
@@ -30,64 +30,52 @@
 
 ### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
 
-1. **Ôn lại:** `綺麗`
+1. **Ôn lại:** `聞く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きれい** — Nghĩa: **pretty, clean, tidy**
+Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, nghe, hỏi**
 </details>
 
-2. **Ôn lại:** `キロ; キログラム`
+2. **Ôn lại:** `食堂`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **キロ; キログラム** — Nghĩa: **(abbr.) kilo (kilogram)**
+Cách đọc: **しょくどう** · Hán–Việt: **THỰC ĐƯỜNG** — Nghĩa: **nhà ăn, phòng ăn**
 </details>
 
-3. **Ôn lại:** `キロ; キロメートル`
+3. **Ôn lại:** `新聞`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **キロ; キロメートル** — Nghĩa: **(abbr.) kilo (kilometer)**
+Cách đọc: **しんぶん** · Hán–Việt: **TÂN VĂN** — Nghĩa: **báo**
 </details>
 
-4. **Ôn lại:** `銀行`
+4. **Ôn lại:** `食べ物`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぎんこう** — Nghĩa: **bank**
+Cách đọc: **たべもの** · Hán–Việt: **THỰC VẬT** — Nghĩa: **thực phẩm**
 </details>
 
-5. **Ôn lại:** `金曜日`
+5. **Ôn lại:** `行く`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きんようび** — Nghĩa: **Friday**
+Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNG** — Nghĩa: **đi**
 </details>
 
-6. **Ôn lại:** `～がる`
+6. **Ôn lại:** `去年`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～がる** — Nghĩa: **feel**
+Cách đọc: **きょねん** · Hán–Việt: **KHỨ NÊN** — Nghĩa: **năm ngoái**
 </details>
 
-7. **Ôn lại:** `軽い`
+7. **Ôn lại:** `銀行`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かるい** — Nghĩa: **light, non-serious, minor**
+Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNG** — Nghĩa: **ngân hàng**
 </details>
 
-8. **Ôn lại:** `カレー`
+8. **Ôn lại:** `来る`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **カレー** — Nghĩa: **curry (abbr. for curry and rice)**
-</details>
-
-9. **Ôn lại:** `カレンダー`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **カレンダー** — Nghĩa: **calendar**
-</details>
-
-10. **Ôn lại:** `川; 河`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かわ** — Nghĩa: **river**
+Cách đọc: **くる** · Hán–Việt: **LAI** — Nghĩa: **tới**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
@@ -95,12 +83,27 @@ Cách đọc: **かわ** — Nghĩa: **river**
 
 ## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
 
-- **Luyện Nghe & Shadowing:** Mở bộ MP3 **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (hoặc Audio Minna I bài tương ứng). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** lặp từng câu (10p) → **Shadowing** bám nhịp (5p) → **Retelling** tự kể lại (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Phát âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
+- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
+- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
 - **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)
+- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+
+## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+
+```text
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 18 (Tổng ôn Tuần 3).
+Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
+1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
+2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
+3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
+[Dán các câu bạn vừa viết vào đây]
+```
+</details>
 
 ---
 
-[← Ngày 17](./buoi-17.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [Ngày 19 →](./buoi-19.md)
+[← Ngày 17](./buoi-17.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 19 →](./buoi-19.md)

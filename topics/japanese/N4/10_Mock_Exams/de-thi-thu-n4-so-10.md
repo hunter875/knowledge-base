@@ -211,16 +211,23 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-10.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-10.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おとこの ひとは これから 何を しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Văn phòng]**  
 > 女：課長、今度の 金曜日の 歓迎会ですが、駅の 近くの 居酒屋を 予約して おきました。  
 > 男：ありがとう。何人 くらい 参加する ことに なったの？  
 > 女：15人です。あ、まだ みんなに 場所と 時間の 連絡を して いないんですが…。  
 > 男：じゃあ、それは わたしが 今から グループチャットに 送って おくよ。林さんは 領収書の 準備を お願いね。
+
+</details>
 
 1. 駅の 近くの 居酒屋を 予約する。  
 2. グループチャットに 場所と 時間を 連絡する。  
@@ -230,11 +237,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** おんなの ひとは どの かばんを 買いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Cửa hàng túi xách]**  
 > 店員：いらっしゃいませ。どのような かばんを お探しですか。  
 > 女：通勤に 使える かばんが 欲しいんです。パソコンが 入る 大きさで、できれば 軽い のが いいんですが…。  
 > 店員：こちらの 黒い 革の かばんは パソコンも 入りますよ。ただ、少し 重いです。こちらの 紺色の ナイロン製なら、軽くて 雨にも 強いですよ。  
 > 女：わあ、本当に 軽いですね！ 値段も ちょうど いいし、これに します。
+
+</details>
 
 1. 黒い 革の かばん  
 2. 紺色の ナイロン製の かばん  
@@ -244,12 +256,17 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** ふたりは 何時に 映画館の 前で 会いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Hẹn đi xem phim]**  
 > 男：明日の 映画、午後3時から だよね。2時半に 映画館の 前で 会おうか。  
 > 女：うーん、その 前に どこか で 軽く お昼を 食べない？  
 > 男：いいね！ じゃあ、1時に 会って ランチしてから 行こう。  
 > 女：ごめん、1時は まだ 美容院が 終わって ないんだ。1時半なら 大丈夫だけど。  
 > 男：オッケー、じゃあ 1時半に 映画館の 前に しよう。
+
+</details>
 
 1. 午後 1時  
 2. 午後 1時半  
@@ -259,11 +276,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** おとこの ひとは どうして 自転車で 通勤する ように なりましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Sức khỏe & đi lại]**  
 > 女：あれ、鈴木さん、最近 自転車で 会社に 来て いるんですね。電車は やめたんですか。  
 > 男：ええ、先月から 始めたんです。電車賃を 節約したい のも ありますが、一番の 理由は 運動不足を 解消したかった からなんです。  
 > 女：なるほど！ どのくらい かかりますか。  
 > 男：片道 25分 くらいです。いい 運動に なって いますよ。
+
+</details>
 
 1. 電車が 毎日 混んで いて 嫌だったから。  
 2. 会社が 家の すぐ 近くに 引っ越したから。  
@@ -273,11 +295,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** おんなの ひとは 来週の テストに ついて どう 思って いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Học tập]**  
 > 男：来週の 日本語の テスト、自信 ある？  
 > 女：うーん、文法と 漢字は 毎日 復習した から、たぶん 大丈夫な はずなんだけど…。  
 > 男：聴解（ちょうかい）は？  
 > 女：それが 一番 心配なんだ。速く 話されると、まだ 聞き取れない ことが 多くて…。今週は リスニングを 重点的に 練習する つもりだよ。
+
+</details>
 
 1. 文法と 漢字が 一番 心配だ。  
 2. 全科目 自信が あって 全く 心配して いない。  
@@ -287,11 +314,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** おとこの ひとは 電話で 何を 伝えましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Điện thoại báo muộn]**  
 > 男：もしもし、山本です。すみません、今 乗って いる 電車が 急病人の 救護で 止まって しまいまして…。  
 > 女：そうですか、大丈夫ですか。  
 > 男：はい。あと 10分 ほどで 動き出す そうですが、約束の 2時には 15分 くらい 遅れそうなんです。本当に 申し訳ありません。  
 > 女：わかりました。お気をつけて お越しください。お待ちして おります。
+
+</details>
 
 1. 体調が 悪く なった ので、今日の 約束を キャンセルしたい こと。  
 2. 電車が 止まって しまい、約束の 時間に 15分 ほど 遅れそうな こと。  
@@ -303,9 +335,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 上司：佐藤さん、ちょっと 相談が あるんだけど、今 いい？  
 > 佐藤：（　）
+
+</details>
 
 1. はい、大丈夫です。どのような ご用件でしょうか。  
 2. いいえ、相談して あげますよ。  
@@ -315,9 +352,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 受付：お待たせいたしました。ただいま 会議室へ ご案内いたします。  
 > 客：（　）
+
+</details>
 
 1. いいえ、どういたしまして。  
 2. はい、よろしく お願いします。  

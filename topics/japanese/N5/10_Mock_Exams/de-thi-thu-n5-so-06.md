@@ -202,16 +202,23 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-06.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-06.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おんなの ひとは まず なにを しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、この しりょうを コピーして ください。  
 > 女：はい、なんまい コピーしますか。  
 > 男：10まい おねがいします。あ、その まえに、この ページを なおして ください。まちがいが あります。  
 > 女：わかりました。すぐ やります。
+
+</details>
 
 1. しりょうを 10まい コピーします。  
 2. ページの まちがいを なおします。  
@@ -221,11 +228,16 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 ---
 
 **Câu 24.** おとこの ひとは へやで なにを しても いいですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、ここで しゃしんを とっても いいですか。  
 > 女：すみません、しゃしんは だめです。  
 > 男：そうですか。じゃあ、メモを かいても いいですか。  
 > 女：はい、メモは だいじょうぶですよ。でも、ボールペンは つかわないで、えんぴつで かいて ください。
+
+</details>
 
 1. しゃしんを とる こと  
 2. ボールペンで メモを かく こと  
@@ -235,10 +247,15 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 ---
 
 **Câu 25.** おんなの ひとは いま どこに すんで いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：リーさんは ずっと とうきょうに すんで いますか。  
 > 女：いいえ、きょねんまで きょうとに すんで いました。ことしの 4がつに とうきょうへ きました。  
 > 男：そうですか。わたしも まえは おおさかに すんで いましたよ。
+
+</details>
 
 1. きょうと  
 2. とうきょう  
@@ -248,10 +265,15 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 ---
 
 **Câu 26.** おとこの ひとは この あと どう しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あついですね。エアコンを つけましょうか。  
 > 男：すみません、ちょっと かぜを ひいて いますから、エアコンは つけないで ください。まどを あけて もらっても いいですか。  
 > 女：あ、そうなんですか。わかりました。いま あけますね。
+
+</details>
 
 1. エアコンを つけます。  
 2. まどを しめます。  
@@ -261,10 +283,15 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 ---
 
 **Câu 27.** おんなの ひとは きのうの よる、どんな じゅんばんで しましたか。（Thứ tự làm việc）
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：きのうの よるは いそがしかったですか。  
 > 女：ええ。7じに ばんごはんを たべてから、おふろに はいりました。その あとで、レポートを かきました。  
 > 男：たいへんでしたね。
+
+</details>
 
 1. おふろ → ばんごはん → レポート  
 2. ばんごはん → レポート → おふろ  
@@ -274,11 +301,16 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 ---
 
 **Câu 28.** たなかさんは どの ひとですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あのう、たなかさんは どの ひとですか。  
 > 男：あそこで めがねを かけて、しろい シャツを きて いる ひとです。  
 > 女：あ、くろい かばんを もって いる ひとですか。  
 > 男：いいえ、その となりの、しんぶんを よんで いる ひとですよ。
+
+</details>
 
 1. めがねを かけて、くろい かばんを もって いる ひと  
 2. めがねを かけて、しろい シャツを きて、しんぶんを よんで いる ひと  
@@ -290,9 +322,14 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、ここに かばんを おいても いいですか。  
 > 女：（　）
+
+</details>
 
 1. はい、おきました。  
 2. すみません、ここは ちょっと……。  
@@ -302,9 +339,14 @@ tags: [japanese, jlpt, n5, mock-exam, te-form]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：にもつ、おもそうですね。もちましょうか。  
 > 男：（　）
+
+</details>
 
 1. ええ、もって ください。  
 2. いいえ、おもいです。  

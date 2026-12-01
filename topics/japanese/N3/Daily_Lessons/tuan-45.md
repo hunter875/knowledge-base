@@ -6,120 +6,147 @@
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## 1. Checklist Thực hành 6 Ngày Trong Tuần (4 tiếng/ngày — Chủ Nhật nghỉ/ôn nhẹ)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **76 từ vựng** + **13 Kanji** bên dưới (đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng thêm tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md).
+- [ ] **Phiên 1 — 00–20p/ngày:** Ôn hết thẻ **Anki** đến hạn + làm mục **Spaced Review** bên dưới.
+- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~13 từ + 2 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 76 từ · 13 Kanji)*.
+- [ ] **Phiên 1 — 75–120p/ngày:** Học ngữ pháp trọng tâm ở Mục 2.3 & mở rộng tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
+- [ ] **Phiên 2 — 00–45p/ngày:** Tự đặt 15 câu ứng dụng + Đọc 1 bài *NHK News Web Easy* (kể lại miệng).
+- [ ] **Phiên 2 — 45–80p/ngày:** Luyện Nghe + Shadowing theo hướng dẫn Mục 4.
+- [ ] **Phiên 2 — 80–110p/ngày:** Luyện Nói trình bày quan điểm / Viết 8–10 câu ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
+- [ ] **Phiên 2 — 110–120p/ngày:** Ghi lỗi sai vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) & nhờ AI chấm lỗi bằng Prompt ở Mục 5.
 
 ---
 
-## 2. Kiến thức Trọng tâm Của Buổi (76 từ · 13 Kanji)
+## 2. Kiến thức Trọng tâm (76 từ · 13 Kanji)
 
-### 2.1. Danh sách Từ vựng
+### 2.1. Danh sách Từ vựng (Chia sẵn 6 ngày Thứ 2 → Thứ 7, chống quá tải)
 
-| STT | Từ vựng | Cách đọc (Kana) | Nghĩa (EN) |
-| :---: | :--- | :--- | :--- |
-| 1 | **辛い** | `つらい` | painful, heart-breaking |
-| 2 | **釣** | `つり` | fishing |
-| 3 | **連れ** | `つれ` | companion, company |
-| 4 | **出** | `で` | outflow, coming (going) out, graduate (of) |
-| 5 | **出会い** | `であい` | meeting, rendezvous, encounter |
-| 6 | **出合い** | `であい` | an encounter |
-| 7 | **出会う** | `であう` | to meet by chance, to come across, to happen to encounter |
-| 8 | **提案** | `ていあん` | proposal, proposition, suggestion |
-| 9 | **定期** | `ていき` | fixed term |
-| 10 | **抵抗** | `ていこう` | resistance, opposition |
-| 11 | **提出** | `ていしゅつ` | presentation, submission, filing |
-| 12 | **停電** | `ていでん` | failure of electricity |
-| 13 | **程度** | `ていど` | degree, amount, level |
-| 14 | **停留所** | `ていりゅうじょ` | bus or tram stop |
-| 15 | **デート** | `デート` | date (in the sense of 'social engagement' only) |
-| 16 | **敵** | `てき` | enemy, rival |
-| 17 | **出来事** | `できごと` | incident happening, event |
-| 18 | **適する** | `てきする` | to fit, to suit |
-| 19 | **適切** | `てきせつ` | appropriate, adequate, relevance |
-| 20 | **適度** | `てきど` | moderate |
-| 21 | **適用** | `てきよう` | applying |
-| 22 | **できれば** | `できれば` | if possible… |
-| 23 | **手品** | `てじな` | conjuring trick, magic |
-| 24 | **ですから** | `ですから` | therefore |
-| 25 | **鉄** | `てつ` | iron |
-| 26 | **哲学** | `てつがく` | philosophy |
-| 27 | **手伝い** | `てつだい` | help, helper, assistant |
-| 28 | **徹底** | `てってい` | thoroughness, completeness |
-| 29 | **鉄道** | `てつどう` | railway; railroad |
-| 30 | **徹夜** | `てつや` | staying up all night, sleepless night |
-| 31 | **手間** | `てま` | time, labor |
-| 32 | **デモ** | `デモ` | demo, demonstration |
-| 33 | **典型** | `てんけい` | type, pattern, archetypal |
-| 34 | **天候** | `てんこう` | weather |
-| 35 | **電子** | `でんし` | electron; electronic |
-| 36 | **テント** | `テント` | tent |
-| 37 | **伝統** | `でんとう` | tradition, convention |
-| 38 | **天然** | `てんねん` | nature, spontaneity |
-| 39 | **問い** | `とい` | question, query |
-| 40 | **党** | `とう` | party (political) |
-| 41 | **塔** | `とう` | tower, pagoda |
-| 42 | **答案** | `とうあん` | examination paper, examination script |
-| 43 | **同一** | `どういつ` | identity, sameness, similarity |
-| 44 | **銅貨** | `どうか` | copper coin |
-| 45 | **当時** | `とうじ` | at that time, in those days (same as そのころ) |
-| 46 | **動詞** | `どうし` | verb |
-| 47 | **同時** | `どうじ` | simultaneous(ly), same time |
-| 48 | **どうしても** | `どうしても` | at any cost, no matter what, no matter how hard one tries |
-| 49 | **どうぞよろしく** | `どうぞよろしく` | pleased to meet you |
-| 50 | **到着** | `とうちゃく` | arrival |
-| 51 | **道徳** | `どうとく` | morals |
-| 52 | **投票** | `とうひょう` | voting, poll |
-| 53 | **東洋** | `とうよう` | Orient |
-| 54 | **同様** | `どうよう` | identical, same (kind), like |
-| 55 | **童謡** | `どうよう` | children's song, nursery rhyme |
-| 56 | **同僚** | `どうりょう` | colleague; co-worker |
-| 57 | **道路** | `どうろ` | road |
-| 58 | **通す** | `とおす` | to let pass, to overlook, to continue |
-| 59 | **通り過ぎる** | `とおりすぎる` | to pass, to pass through |
-| 60 | **都会** | `とかい` | city |
-| 61 | **溶く** | `とく` | to dissolve (paint) |
-| 62 | **解く** | `とく` | to unfasten; answer, solve |
-| 63 | **退く** | `どく` | to retreat, to recede, to withdraw |
-| 64 | **毒** | `どく` | poison, toxicant |
-| 65 | **得意** | `とくい` | pride, triumph, prosperity |
-| 66 | **読書** | `どくしょ` | reading |
-| 67 | **独身** | `どくしん` | single, unmarried |
-| 68 | **特徴** | `とくちょう` | characteristic(s); feature(s); trait(s) |
-| 69 | **特長** | `とくちょう` | forte, merit |
-| 70 | **独特** | `どくとく` | peculiarity, uniqueness, characteristic |
-| 71 | **独立** | `どくりつ` | independence (e.g., Ind. Day), self-support |
-| 72 | **溶ける** | `とける` | to melt, to thaw, to dissolve |
-| 73 | **解ける** | `とける` | to come untied, to come apart |
-| 74 | **どこか** | `どこか` | somewhere, anywhere |
-| 75 | **ところが** | `ところが` | however, while, even if |
-| 76 | **ところで** | `ところで` | by the way; even if |
+#### Thứ 2 (13 từ)
 
-### 2.2. Danh sách Kanji (Ưu tiên đúng chữ mục tiêu buổi học)
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **消防** | `しょうぼう` | TIÊU PHÒNG | chữa cháy, sở cứu hỏa |
+| 2 | **説** | `せつ` | THUYẾT | lý thuyết |
+| 3 | **愛** | `あい` | ÁI | tình yêu |
+| 4 | **愛する** | `あいする` | ÁI | để yêu |
+| 5 | **演説** | `えんぜつ` | DIỄN THUYẾT | bài phát biểu, địa chỉ |
+| 6 | **科目** | `かもく` | KHOA MỤC | (trường) môn học, giáo trình, môn học |
+| 7 | **可愛そう** | `かわいそう` | KHẢ ÁI | đáng thương, đáng thương, đáng thương |
+| 8 | **可愛らしい** | `かわいらしい` | KHẢ ÁI | đáng yêu, ngọt ngào |
+| 9 | **教科書** | `きょうかしょ` | GIÁO KHOA THƯ | sách giáo khoa |
+| 10 | **組** | `くみ` | TỔ | lớp, đội, tập hợp |
+| 11 | **組む** | `くむ` | TỔ | để tập hợp lại với nhau |
+| 12 | **破る** | `やぶる` | PHÁ | xé; vi phạm; đánh bại |
+| 13 | **破れる** | `やぶれる` | PHÁ | bị rách, bị mòn |
 
-| Kanji | Nét | Âm On | Âm Kun | Nghĩa |
-| :---: | :---: | :--- | :--- | :--- |
-| **留** | 10 | `りゅう, る` | `と.める, と.まる, とど.める, とど.まる, るうぶる` | Detain, Fasten, Halt, Stop |
-| **罪** | 13 | `ざい` | `つみ` | Guilt, Sin, Crime, Fault |
-| **努** | 7 | `ど` | `つと.める` | Toil, Diligent, As Much As Possible |
-| **精** | 14 | `せい, しょう` | `しら.げる, くわ.しい` | Refined, Ghost, Fairy, Energy |
-| **散** | 12 | `さん` | `ち.る, ち.らす, -ち.らす, ち.らかす, ち.らかる, ち.らばる, ばら, ばら.ける` | Scatter, Disperse, Spend, Squander |
-| **静** | 14 | `せい, じょう` | `しず-, しず.か, しず.まる, しず.める` | Quiet |
-| **婚** | 11 | `こん` | `-` | Marriage |
-| **喜** | 12 | `き` | `よろこ.ぶ, よろこ.ばす` | Rejoice, Take Pleasure In |
-| **浮** | 10 | `ふ` | `う.く, う.かれる, う.かぶ, む, う.かべる` | Floating, Float, Rise To Surface |
-| **絶** | 12 | `ぜつ` | `た.える, た.やす, た.つ` | Discontinue, Sever, Cut Off, Abstain |
-| **幸** | 8 | `こう` | `さいわ.い, さち, しあわ.せ` | Happiness, Blessing, Fortune |
-| **押** | 8 | `おう` | `お.す, お.し-, お.っ-, お.さえる, おさ.える` | Push, Stop, Check, Subdue |
-| **倒** | 10 | `とう` | `たお.れる, -だお.れ, たお.す, さかさま, さかさ, さかしま` | Overthrow, Fall, Collapse, Drop |
+#### Thứ 3 (13 từ)
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Học ngay tại trang)
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 14 | **流行** | `りゅうこう` | LƯU HÀNG | thời thượng, mốt nhất thời, thịnh hành |
+| 15 | **怒り** | `いかり` | NỘ | sự tức giận |
+| 16 | **組織** | `そしき` | TỔ CHỨC | tổ chức; kết cấu; mô |
+| 17 | **他** | `た` | THA | khác (đặc biệt là địa điểm và sự vật) |
+| 18 | **倒す** | `たおす` | ĐẢO | ném xuống, đánh đập |
+| 19 | **他人** | `たにん` | THA NHÂN | người không liên quan, người lạ |
+| 20 | **流す** | `ながす` | LƯU | chảy ra, trôi đi, chảy ra (ví dụ: máu, nước mắt) |
+| 21 | **流れ** | `ながれ` | LƯU | dòng chảy, dòng chảy |
+| 22 | **流れる** | `ながれる` | LƯU | chảy đi, bị cuốn đi |
+| 23 | **破産** | `はさん` | PHÁ SẢN | (cá nhân) phá sản |
+| 24 | **流行る** | `はやる` | LƯU HÀNG | được phổ biến, trở thành thời trang |
+| 25 | **冒険** | `ぼうけん` | MẠO HIỂM | rủi ro, mạo hiểm, phiêu lưu |
+| 26 | **他** | `ほか` | THA | khác (đặc biệt là địa điểm và sự vật) |
+
+#### Thứ 4 (13 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 27 | **倒産** | `とうさん` | ĐẢO SẢN | (doanh nghiệp) phá sản, mất khả năng thanh toán |
+| 28 | **説く** | `とく` | THUYẾT | giải thích, bào chữa |
+| 29 | **死** | `し` | TỢ | cái chết, cái chết |
+| 30 | **ぴったり** | `ぴったり` | - | chính xác, gọn gàng, sắc nét |
+| 31 | **碁** | `ご` | CỜ | Cờ vây (board game chiếm lãnh thổ) |
+| 32 | **語学** | `ごがく` | NGỮ HỌC | nghiên cứu ngôn ngữ |
+| 33 | **祭** | `まつり` | TẾ | lễ hội, bữa tiệc |
+| 34 | **脂** | `あぶら` | - | chất béo |
+| 35 | **劇場** | `げきじょう` | KỊCH TRƯỜNG | nhà hát, nhà hát |
+| 36 | **無** | `ぶ` | VÔ | không có gì, không, không, không |
+| 37 | **金** | `かね` | KIM | vàng, kim loại; tiền bạc |
+| 38 | **地区** | `ちく` | ĐỊA KHU | huyện, khu vực |
+| 39 | **年間** | `ねんかん` | NÊN GIAN | năm |
+
+#### Thứ 5 (13 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 40 | **アイスクリーム** | `アイスクリーム` | - | kem |
+| 41 | **孫** | `まご` | TÔN | cháu |
+| 42 | **独身** | `どくしん` | ĐỘC THÂN | độc thân, chưa lập gia đình |
+| 43 | **考慮** | `こうりょ` | KHẢO LỰ | xem xét, tính đến |
+| 44 | **荒廃** | `こうはい` | HOANG PHẾ | hủy hoại |
+| 45 | **外出** | `がいしゅつ` | NGOẠI XUẤT | đi chơi, đi chơi |
+| 46 | **建つ** | `たつ` | KIẾN | đứng; được xây dựng (v.i.), dựng lên, được dựng lên |
+| 47 | **親しい** | `したしい` | THÂN | thân thiết, thân thiết (ví dụ: bạn bè) |
+| 48 | **男の人** | `おとこのひと` | NAM NHÂN | người đàn ông |
+| 49 | **よろしく (かん)** | `よろしく (かん)` | - | Trân trọng, xin hãy nhớ đến tôi |
+| 50 | **鼠** | `ねずみ` | - | chuột, chuột |
+| 51 | **蕎麦** | `そば` | KIỀU MẠCH | soba (mì kiều mạch) |
+| 52 | **刀** | `かたな` | ĐAO | thanh kiếm, thanh kiếm |
+
+#### Thứ 6 (13 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 53 | **デザート** | `デザート` | - | món tráng miệng |
+| 54 | **生地** | `きじ` | SINH ĐỊA | vải; bột |
+| 55 | **切り** | `きり` | THIẾT | giới hạn, nơi để rời đi |
+| 56 | **ざっと** | `ざっと` | - | đại khái, theo số tròn |
+| 57 | **修正** | `しゅうせい` | TU CHÍNH | sửa đổi, đính chính |
+| 58 | **稼ぐ** | `かせぐ` | - | để kiếm thu nhập, lao động |
+| 59 | **堀** | `ほり` | - | hào, kênh |
+| 60 | **震える** | `ふるえる` | - | rung chuyển, rung chuyển, rung chuyển |
+| 61 | **軒** | `のき` | HIÊN | mái hiên |
+| 62 | **幼い** | `おさない` | ẤU | rất trẻ, trẻ con |
+| 63 | **建設** | `けんせつ` | KIẾN THẾT | xây dựng, nền móng |
+| 64 | **作物** | `さくもつ` | TÁC VẬT | sản phẩm (ví dụ: nông nghiệp), cây trồng |
+| 65 | **別れ** | `わかれ` | BIẾT | chia tay, chia tay, chia tay |
+
+#### Thứ 7 (11 từ)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| :---: | :--- | :--- | :--- | :--- |
+| 66 | **田** | `た` | ĐIỀN | ruộng lúa |
+| 67 | **真理** | `しんり` | CHÂN LÍ | sự thật |
+| 68 | **ボート** | `ボート` | - | chèo thuyền |
+| 69 | **密** | `みつ` | MẬT | dày, gần gũi |
+| 70 | **悩む** | `なやむ` | NÃO | đau khổ, bối rối |
+| 71 | **ドライブ** | `ドライブ` | - | lái xe, lái xe |
+| 72 | **データ** | `データ` | - | dữ liệu |
+| 73 | **胃** | `い` | - | dạ dày |
+| 74 | **態度** | `たいど` | THÁI ĐỘ | thái độ, cách cư xử |
+| 75 | **棒** | `ぼう` | VỔNG | cây sào, cây gậy, cây gậy |
+| 76 | **桜** | `さくら` | ANH | hoa anh đào, cây anh đào |
+
+### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| **他** | **THA** | 5 | `た` | `ほか` | Khác, Khác, Những Khác |
+| **破** | **PHÁ** | 10 | `は` | `やぶ.る, やぶ.れる, わ.れる` | Xé, Xé, Xé, Phá vỡ |
+| **消** | **TIÊU** | 10 | `しょう` | `き.える, け.す` | Dập tắt, thổi tắt, tắt, trung hòa |
+| **説** | **THUYẾT** | 14 | `せつ, ぜい` | `と.く` | Ý kiến, lý thuyết, giải thích, tin đồn |
+| **才** | **TÀI** | 3 | `さい` | `-` | Thiên tài, tuổi già, khối Shaku |
+| **晴** | **TẠNH** | 12 | `せい` | `は.れる, は.れ, は.れ-, -ば.れ, は.らす` | Dọn dẹp |
+| **組** | **TỔ** | 11 | `そ` | `く.む, くみ, -ぐみ` | Hiệp hội, Bện, Tết, Xây dựng |
+| **愛** | **ÁI** | 13 | `あい` | `いと.しい, かな.しい, め.でる, お.しむ, まな` | Tình yêu, tình cảm, yêu thích |
+| **科** | **KHOA** | 9 | `か` | `-` | Khoa, Khóa, Mục |
+| **険** | **HIỂM** | 11 | `けん` | `けわ.しい` | Nơi dốc đứng, không thể tiếp cận, vị trí bất khả xâm phạm, nơi dốc |
+| **倒** | **ĐẢO** | 10 | `とう` | `たお.れる, -だお.れ, たお.す, さかさま, さかさ, さかしま` | Lật đổ, Sụp đổ, Sụp đổ, Đánh rơi |
+| **怒** | **NỘ** | 9 | `ど, ぬ` | `いか.る, おこ.る` | Giận dữ, bị xúc phạm |
+| **流** | **LƯU** | 10 | `りゅう, る` | `なが.れる, なが.れ, なが.す, -なが.す` | Hiện Tại, Một Chìm, Dòng Chảy, Bị Mất |
+
+### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
 ### 26. ～にとって (Đối với... [xét từ lập trường của])
 - **Cấu trúc:** `N (người / tổ chức) + にとって（は / の + N）`
@@ -138,176 +165,179 @@
 
 ### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
 
-1. **Ôn lại:** `地下`
+1. **Ôn lại:** `芝居`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちか** — Nghĩa: **basement, underground**
+Cách đọc: **しばい** · Hán–Việt: **CHI CƯ** — Nghĩa: **vở kịch, vở kịch**
 </details>
 
-2. **Ôn lại:** `違い`
+2. **Ôn lại:** `承認`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちがい** — Nghĩa: **difference, discrepancy**
+Cách đọc: **しょうにん** · Hán–Việt: **THỪA NHẬN** — Nghĩa: **công nhận, phê duyệt**
 </details>
 
-3. **Ôn lại:** `違いない`
+3. **Ôn lại:** `居眠り`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちがいない** — Nghĩa: **(phrase) sure, no mistaking it, for certain**
+Cách đọc: **いねむり** · Hán–Việt: **CƯ MIÊN** — Nghĩa: **ngủ gật, gật đầu**
 </details>
 
-4. **Ôn lại:** `近頃`
+4. **Ôn lại:** `居間`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちかごろ** — Nghĩa: **lately, recently, nowadays**
+Cách đọc: **いま** · Hán–Việt: **CƯ GIAN** — Nghĩa: **phòng khách**
 </details>
 
-5. **Ôn lại:** `地球`
+5. **Ôn lại:** `酸性`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちきゅう** — Nghĩa: **the earth**
+Cách đọc: **さんせい** · Hán–Việt: **? TÍNH** — Nghĩa: **độ axit**
 </details>
 
-6. **Ôn lại:** `洗剤`
+6. **Ôn lại:** `宿泊`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんざい** — Nghĩa: **detergent**
+Cách đọc: **しゅくはく** · Hán–Việt: **TÚC BẠC** — Nghĩa: **chỗ ở**
 </details>
 
-7. **Ôn lại:** `先日`
+7. **Ôn lại:** `上達`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんじつ** — Nghĩa: **the other day, a few days ago**
+Cách đọc: **じょうたつ** · Hán–Việt: **THƯỢNG ĐẠT** — Nghĩa: **cải tiến, tiến bộ**
 </details>
 
-8. **Ôn lại:** `前者`
+8. **Ôn lại:** `性`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぜんしゃ** — Nghĩa: **the former**
-</details>
-
-9. **Ôn lại:** `選手`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんしゅ** — Nghĩa: **player selected for a team (usually athletic)**
-</details>
-
-10. **Ôn lại:** `全身`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぜんしん** — Nghĩa: **the whole body, full-length (portrait)**
+Cách đọc: **せい** · Hán–Việt: **TÍNH** — Nghĩa: **giới tính, giới tính**
 </details>
 
 ### Flashcard Từ mới buổi này
 
-1. **Nhật → Nghĩa:** `辛い`
+1. **Nhật → Việt:** `消防`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つらい** — Nghĩa: **painful, heart-breaking**
+Cách đọc: **しょうぼう** · Hán–Việt: **TIÊU PHÒNG** — Nghĩa: **chữa cháy, sở cứu hỏa**
 </details>
 
-2. **Nghĩa → Nhật:** *fishing*
+2. **Việt → Nhật:** *lý thuyết*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **釣** (`つり`)
+Tiếng Nhật: **説** (`せつ`) · Hán–Việt: **THUYẾT**
 </details>
 
-3. **Nhật → Nghĩa:** `連れ`
+3. **Nhật → Việt:** `愛`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つれ** — Nghĩa: **companion, company**
+Cách đọc: **あい** · Hán–Việt: **ÁI** — Nghĩa: **tình yêu**
 </details>
 
-4. **Nghĩa → Nhật:** *outflow, coming (going) out, graduate (of)*
+4. **Việt → Nhật:** *để yêu*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **出** (`で`)
+Tiếng Nhật: **愛する** (`あいする`) · Hán–Việt: **ÁI**
 </details>
 
-5. **Nhật → Nghĩa:** `出会い`
+5. **Nhật → Việt:** `演説`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **であい** — Nghĩa: **meeting, rendezvous, encounter**
+Cách đọc: **えんぜつ** · Hán–Việt: **DIỄN THUYẾT** — Nghĩa: **bài phát biểu, địa chỉ**
 </details>
 
-6. **Nghĩa → Nhật:** *an encounter*
+6. **Việt → Nhật:** *(trường) môn học, giáo trình, môn học*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **出合い** (`であい`)
+Tiếng Nhật: **科目** (`かもく`) · Hán–Việt: **KHOA MỤC**
 </details>
 
-7. **Nhật → Nghĩa:** `出会う`
+7. **Nhật → Việt:** `可愛そう`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **であう** — Nghĩa: **to meet by chance, to come across, to happen to encounter**
+Cách đọc: **かわいそう** · Hán–Việt: **KHẢ ÁI** — Nghĩa: **đáng thương, đáng thương, đáng thương**
 </details>
 
-8. **Nghĩa → Nhật:** *proposal, proposition, suggestion*
+8. **Việt → Nhật:** *đáng yêu, ngọt ngào*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **提案** (`ていあん`)
+Tiếng Nhật: **可愛らしい** (`かわいらしい`) · Hán–Việt: **KHẢ ÁI**
 </details>
 
-9. **Nhật → Nghĩa:** `定期`
+9. **Nhật → Việt:** `教科書`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ていき** — Nghĩa: **fixed term**
+Cách đọc: **きょうかしょ** · Hán–Việt: **GIÁO KHOA THƯ** — Nghĩa: **sách giáo khoa**
 </details>
 
-10. **Nghĩa → Nhật:** *resistance, opposition*
+10. **Việt → Nhật:** *lớp, đội, tập hợp*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **抵抗** (`ていこう`)
+Tiếng Nhật: **組** (`くみ`) · Hán–Việt: **TỔ**
 </details>
 
 ### Flashcard Kanji buổi này
 
-1. Chữ **留** (10 nét) có âm On/Kun và nghĩa gì?
+1. Chữ **他** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `りゅう, る` · Kun: `と.める, と.まる, とど.める, とど.まる, るうぶる` · Nghĩa: **Detain, Fasten, Halt, Stop**
+Hán–Việt: **THA** · On: `た` · Kun: `ほか` · Nghĩa: **Khác, Khác, Những Khác**
 </details>
 
-2. Chữ **罪** (13 nét) có âm On/Kun và nghĩa gì?
+2. Chữ **破** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `ざい` · Kun: `つみ` · Nghĩa: **Guilt, Sin, Crime, Fault**
+Hán–Việt: **PHÁ** · On: `は` · Kun: `やぶ.る, やぶ.れる, わ.れる` · Nghĩa: **Xé, Xé, Xé, Phá vỡ**
 </details>
 
-3. Chữ **努** (7 nét) có âm On/Kun và nghĩa gì?
+3. Chữ **消** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `ど` · Kun: `つと.める` · Nghĩa: **Toil, Diligent, As Much As Possible**
+Hán–Việt: **TIÊU** · On: `しょう` · Kun: `き.える, け.す` · Nghĩa: **Dập tắt, thổi tắt, tắt, trung hòa**
 </details>
 
-4. Chữ **精** (14 nét) có âm On/Kun và nghĩa gì?
+4. Chữ **説** (14 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `せい, しょう` · Kun: `しら.げる, くわ.しい` · Nghĩa: **Refined, Ghost, Fairy, Energy**
+Hán–Việt: **THUYẾT** · On: `せつ, ぜい` · Kun: `と.く` · Nghĩa: **Ý kiến, lý thuyết, giải thích, tin đồn**
 </details>
 
-5. Chữ **散** (12 nét) có âm On/Kun và nghĩa gì?
+5. Chữ **才** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `さん` · Kun: `ち.る, ち.らす, -ち.らす, ち.らかす, ち.らかる, ち.らばる, ばら, ばら.ける` · Nghĩa: **Scatter, Disperse, Spend, Squander**
+Hán–Việt: **TÀI** · On: `さい` · Kun: `-` · Nghĩa: **Thiên tài, tuổi già, khối Shaku**
 </details>
 
-6. Chữ **静** (14 nét) có âm On/Kun và nghĩa gì?
+6. Chữ **晴** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-On: `せい, じょう` · Kun: `しず-, しず.か, しず.まる, しず.める` · Nghĩa: **Quiet**
+Hán–Việt: **TẠNH** · On: `せい` · Kun: `は.れる, は.れ, は.れ-, -ば.れ, は.らす` · Nghĩa: **Dọn dẹp**
 </details>
 
 ---
 
 ## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
 
-- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / *Shinkanzen Master N3 Choukai* kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
+- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / Audio MP3 trong [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md) kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
 - **Tài liệu Ngữ pháp:** [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)
 - **Tài liệu Nói, Đọc & Viết:** [5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md)
+- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md)
+
+## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+
+```text
+Bạn là giáo viên tiếng Nhật JLPT N3. Hôm nay mình học mục tiêu: Tuần 45.
+Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
+1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
+2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
+3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
+[Dán các câu bạn vừa viết vào đây]
+```
+</details>
 
 ---
 
-[← Tuần 44 (Kiểm tra Tháng 10)](./tuan-44.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [Tuần 46 →](./tuan-46.md)
+[← Tuần 44 (Kiểm tra Tháng 10)](./tuan-44.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 46 →](./tuan-46.md)

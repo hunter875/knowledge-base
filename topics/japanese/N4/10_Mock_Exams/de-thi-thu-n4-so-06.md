@@ -209,16 +209,23 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-06.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-06.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おんなの ひとは どうして 会社に 遅れましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Văn phòng]**  
 > 男：森さん、おはよう。めずらしいね、遅刻する なんて。寝坊したの？  
 > 女：すみません。今朝は ちゃんと 6時に 起きたんですが、乗っていた バスが 事故で 止まって しまって…。  
 > 男：それは 大変だったね。雨も 降っていたしね。  
 > 女：はい、本当に 困りました。
+
+</details>
 
 1. 朝 寝坊したから。  
 2. 雨が 強くて 傘を 買いに 行ったから。  
@@ -228,11 +235,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** おとこの ひとは どうして ケーキを 食べられませんでしたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Gia đình]**  
 > 男：あれ？ 冷蔵庫に 入れて おいた チーズケーキ、どこに 行った？  
 > 女：あ、ごめん！ お兄ちゃんが もう 要らないと 思って、さっき 弟に 食べられちゃったよ。  
 > 男：ええっ！ 名前を 書いて おいた のに！ 楽しみにして いたのになあ。  
 > 女：ごめんね、あとで 新しいのを 買って くるから。
+
+</details>
 
 1. お兄ちゃんが 買うのを 忘れたから。  
 2. 賞味期限が 切れて 捨てられたから。  
@@ -242,11 +254,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** ふたりは どこで 昼ご飯を 食べますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Giờ nghỉ trưa]**  
 > 女：お昼、どこへ 行きますか。駅前の カレー屋さんは どうですか。  
 > 男：あそこは 12時過ぎると すごく 混む ので、並ぶ ことに なりますよ。今日は 午後1時から 会議が あるから、早い ほうが いいなあ。  
 > 女：じゃあ、会社の 隣の そば屋さんに しましょうか。あそこなら すぐ 出て きますよ。  
 > 男：いいですね、そうしましょう。
+
+</details>
 
 1. 駅前の カレー屋さん  
 2. 会社の 隣の そば屋さん  
@@ -256,11 +273,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** おとこの ひとは どうして カメラを 買い替えたいですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Cửa hàng điện máy]**  
 > 女：新しい カメラを 買うんですか。今の カメラ、壊れたんですか。  
 > 男：いえ、まだ 使えるんですが、とても 重い ので、旅行に 持って 行く のが 大変なんですよ。  
 > 女：ああ、たしかに 軽い ほうが 楽ですね。  
 > 男：ええ、ポケットに 入る くらい 小さい のが 欲しいんです。
+
+</details>
 
 1. 今の カメラが 壊れて しまったから。  
 2. 今の カメラは 重くて、旅行に 持って 行く のが 大変だから。  
@@ -270,11 +292,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** おんなの ひとは きのう どんな 嫌な ことが ありましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Nói chuyện với bạn]**  
 > 男：あれ、川村さん、元気がないね。どうしたの？  
 > 女：きのう、映画館で ずっと 楽しみにして いた 映画を 見たんだけど…。  
 > 男：面白くなかったの？  
 > 女：映画は よかったんだけど、前の 席の 人に ずっと スマホを 見られて、全然 集中できなかったの。
+
+</details>
 
 1. 楽しみにして いた 映画が 満席で 見られなかった。  
 2. 映画の 内容が つまらなかった。  
@@ -284,11 +311,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** おんなの ひとは これから 何を しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Văn phòng]**  
 > 男：田中さん、この 書類、コピー 10部 お願いできる？  
 > 女：あ、すみません、今 お客さまに 送る メールを 書いている ところ なので、5分だけ 待って いただけますか。  
 > 男：うん、全然 急がないから、メールが 終わってからで いいよ。  
 > 女：ありがとうございます。終わったら すぐ コピーします。
+
+</details>
 
 1. すぐ 書類を 10部 コピーする。  
 2. お客さまに 送る メールを 書き終える。  
@@ -300,9 +332,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 部長：山下くん、きのうの プレゼン、とても わかりやすかったよ。よく 準備したね。  
 > 山下：（　）
+
+</details>
 
 1. いいえ、まだまだです。ありがとうございます。  
 2. はい、わたしも そう 思います。  
@@ -312,9 +349,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 同僚：すみません、窓を 閉めても いいですか。ちょっと 寒い ので…。  
 > あなた：（　）
+
+</details>
 
 1. いいえ、閉めないで ください。  
 2. あ、すみません。どうぞ、閉めて ください。  

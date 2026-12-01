@@ -205,16 +205,23 @@ tags: [japanese, jlpt, n3, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N3 — BẪY ĐỔI Ý & VĂN NÓI RÚT GỌN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n3-so-01.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-01.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Chú ý các dạng rút gọn (`～ちゃう`, `～とく`, `～なきゃ`, `～って`) và các cú "quay xe" vào cuối hội thoại. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 10：Nghe hiểu hội thoại có bẫy đổi ý.
 
 **Câu 23.** おとこの ひとは このあと まず 何を しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：ねえ、来週の 出張の ホテル、もう 取った？  
 > 男：あ、やばい、すっかり 忘れちゃってた！ 今すぐ 予約サイトで 探すよ。  
 > 女：あ、ちょっと 待って。さっき 部長が、出張の 日程 1日 ずらすかもって 言ってたよ。先に 部長に 確認しといた ほうが いいんじゃない？  
 > 男：本当？ 教えてくれて ありがとう。じゃ、まず そっちを 聞いてくるよ。
+
+</details>
 
 1. 予約サイトで ホテルを 予約する。  
 2. 部長に 出張の 日程を 確認する。  
@@ -224,12 +231,17 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 24.** ふたりは 結局 どこで 昼ごはんを 食べますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：お昼、駅前の 新しい ラーメン屋に 行ってみない？  
 > 女：いいね！ でも、今日 雨 降ってるし、あそこ 行列 できてるんじゃ ないかな。  
 > 男：確かに。並ぶのは ちょっと きついね。じゃあ、ビルの 地下の カレー屋は？  
 > 女：あ、あそこ 水曜日は 定休日だよ。仕方ない、今日は 社員食堂に しとく？  
 > 男：うん、それが 一番 早くて 確実だね。
+
+</details>
 
 1. 駅前の ラーメン屋  
 2. ビルの 地下の カレー屋  
@@ -239,11 +251,16 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 25.** おんなの ひとは どうして 遅刻しましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：ごめん、遅れちゃった！  
 > 男：大丈夫だよ。また 寝坊したんでしょ？  
 > 女：違うよ！ 今日は ちゃんと 早く 起きたんだって。でも、家 出る 直前に カギが 見つからなくて 探し回ってたら、乗るはずの 電車 逃しちゃって…。  
 > 男：あはは、それは ついてなかったね。
+
+</details>
 
 1. 朝 寝坊したから。  
 2. 電車が 事故で 止まったから。  
@@ -253,12 +270,17 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 26.** おとこの ひとは 週末の パーティーに 参加しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：土曜日の 送別会、田中くんも 来るよね？  
 > 男：それがさ、実家から 親が 来る 予定に なってて、最初は 無理かなって 思ってたんだよ。  
 > 女：えー、残念…。  
 > 男：でも、親が 来るの 日曜日に 変わったから、顔だけは 出せそうに なったよ。途中で 帰らなきゃ いけないかも しれないけど。  
 > 女：よかった！ 待ってるね。
+
+</details>
 
 1. 親が 来るので 参加しない。  
 2. 最後まで 参加する。  
@@ -268,11 +290,16 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 27.** おんなの ひとは これから レポートを どうしますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：レポート、もう 書き終わったの？  
 > 女：うん、一応 最後まで 書いたんだけど、なんか 結論が 弱い 気が してさ。全部 書き直そうかなと 思ってる。  
 > 男：えっ、締め切り 明日の 朝だよ？ 全部は 間に合わないって。結論の 段落だけ 整理し直せば 十分だよ。  
 > 女：そうかなあ…。たしかに 時間 ないもんね。じゃ、そうする。
+
+</details>
 
 1. このまま 提出する。  
 2. 最初から 全部 書き直す。  
@@ -282,11 +309,16 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 28.** おとこの ひとは どの パソコンを 買う ことに しましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 店員：こちらの A社のは 画面が 大きくて 作業しやすいですが、少し 重いです。B社のは 軽くて 持ち運びに 便利ですが、値段が 3万円ほど 高くなります。  
 > 男：うーん、予算は 抑えたいんですよね。でも、毎日 大学に 持って 行くから、重いと 肩が 痛くなっちゃうなあ。  
 > 店員：学生さんでしたら、軽さを 重視される 方が 多いですよ。  
 > 男：そうですよね。長く 使う ものだし、ちょっと 高いけど 軽い ほうに します。
+
+</details>
 
 1. 画面が 大きくて 安い A社の パソコン  
 2. 軽くて 値段が 高い B社の パソコン  
@@ -298,9 +330,14 @@ tags: [japanese, jlpt, n3, mock-exam]
 ### 問題 11：Nghe hiểu văn nói rút gọn — Chọn cách hiểu đúng nhất.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：あ、もう こんな 時間！ そろそろ 帰んないと 終電 逃しちゃうよ。  
 > 質問：おとこの ひとは 何と 言って いますか。
+
+</details>
 
 1. そろそろ 帰らないと、最終電車に 乗り遅れて しまう。  
 2. もう 帰らなくても いいので、最終電車を 待とう。  
@@ -310,9 +347,14 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：その 書類、机の 上に 出しっぱなしに しないで、ちゃんと しまっといてよ。  
 > 質問：おんなの ひとは 何を 頼んで いますか。
+
+</details>
 
 1. 書類を 机の 上に 出して おいて ほしい。  
 2. 書類を 机の 上に 置いたままに せず、片づけて おいて ほしい。  

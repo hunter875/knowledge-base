@@ -207,17 +207,24 @@ tags: [japanese, jlpt, n3, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N3 — BẪY SỐ LIỆU, THỜI GIAN & PHỦ ĐỊNH KÉP (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n3-so-09.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-09.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Ghi nhanh con số, điều kiện loại trừ và chú ý những thay đổi ở 2 câu cuối cùng của mỗi hội thoại. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 10：Nghe hiểu hội thoại có bẫy tổng hợp.
 
 **Câu 23.** ふたりは 何時に どこで 待ち合わせしますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：もしもし、今 電車に 乗ったんだけど、信号トラブルで 少し 遅れてるんだ。6時に 東口で 待ち合わせの 約束だったよね。  
 > 女：うん。どれくらい 遅れそう？  
 > 男：20分くらい 遅れそうだから、6時半なら 確実に 着くよ。  
 > 女：分かった。あ、東口は 今 工事中で すごく 混んでるから、西口の 改札の 前に 変えない？  
 > 男：オッケー！ じゃあ 6時半に 西口ね。
+
+</details>
 
 1. 6時に 東口  
 2. 6時半に 東口  
@@ -227,12 +234,17 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 24.** おんなの ひとは チケット代を いくら 払いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、今日の 特別展の チケットを 1枚 お願いします。  
 > 店員：当日券は 1,500円と なります。オンラインで 前日までに ご予約いただくと 300円引きなのですが、ご予約は されて いますか。  
 > 女：あ、してないです…。でも、学生証を 持って いるんですけど、割引は ありますか。  
 > 店員：はい、学生証を ご提示いただければ 200円引きに なります。  
 > 女：よかった！ では、こちら お願いします。
+
+</details>
 
 1. 1,200円  
 2. 1,300円  
@@ -242,12 +254,17 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 25.** おとこの ひとは パーティーの 準備で 何を 担当しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：土曜日の 誕生日パーティー、僕が ケーキの 予約と 飲み物の 買い出しを やろうか。  
 > 女：ありがとう！ でも、ケーキは 昨日 もう 駅前の 店で 予約しちゃったんだ。  
 > 男：あ、そうなんだ！ じゃあ、飲み物だけで いいかな。  
 > 女：うん、あと 紙皿と 紙コップも 足りなさそうだから、飲み物と 一緒に 買ってきてもらえる？  
 > 男：了解！ 任せて。
+
+</details>
 
 1. 飲み物と 紙皿・紙コップを 買う。  
 2. ケーキの 予約と 飲み物の 買い出しを する。  
@@ -257,12 +274,17 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 26.** おんなの ひとの 忘れ物の 傘は どれですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：すみません、昨日 この 店に 傘を 忘れてしまった みたいなんですが…。  
 > 店員：どのような 傘でしょうか。黒い 長い 傘が 1本 届いて おりますが。  
 > 女：いえ、長い 傘じゃなくて、折りたたみ傘なんです。色は 濃い 紺色で、持ち手が 木で できている ものです。  
 > 店員：あ、ございますよ！ こちらで お間違いないでしょうか。  
 > 女：はい、これです！ ありがとうございます。
+
+</details>
 
 1. 黒い 長い 傘  
 2. 黒い 折りたたみ傘  
@@ -272,8 +294,13 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 27.** D駅へ 行く 乗客は、どう すれば よいですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > アナウンス：お客様に ご案内いたします。ただいま 信号機の 点検の ため、急行電車は B駅で 一時 運転を 見合わせて おります。C駅、および D駅へ お急ぎの お客様は、向かい側の 3番ホームから 発車いたします 普通電車に お乗り換えください。なお、1番ホームの 電車は 回送電車ですので ご乗車に なれません。
+
+</details>
 
 1. 急行電車に 乗ったまま B駅で 待つ。  
 2. 3番ホームの 普通電車に 乗り換える。  
@@ -283,12 +310,17 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 28.** おんなの ひとは セミナーの 参加費を いくら 払いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：来週の 語学セミナーに 参加したいのですが、参加費は かかりますか。  
 > 男：会員の 方は 無料ですが、非会員の 方は 資料代として 1,000円 いただいております。  
 > 女：会員に なるのに お金は かかりますか。  
 > 男：いいえ、会員登録は 無料で、今日 ここで 登録して いただければ、そのまま 無料で セミナーに 参加できますよ。  
 > 女：本当ですか！ じゃあ、今日 会員登録します。
+
+</details>
 
 1. 1,000円  
 2. 500円  
@@ -300,9 +332,14 @@ tags: [japanese, jlpt, n3, mock-exam]
 ### 問題 11：Nghe hiểu bẫy ngữ khí & phủ định kép — Chọn cách hiểu đúng nhất.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：週末の キャンプ、行かない わけじゃ ないんだけど、今 ちょっと 仕事が 立て込んでて さあ…。  
 > 質問：おとこの ひとは どういう 気持ちですか。
+
+</details>
 
 1. 絶対に 行く つもりは ないと はっきり 断っている。  
 2. 仕事が 暇なので、必ず 参加すると 約束している。  
@@ -312,9 +349,14 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：こんなに 混むなら、昨日 ネットから 申し込み やっといた ほうが よかったなあ。  
 > 質問：おんなの ひとは 今 どう 思って いますか。
+
+</details>
 
 1. 昨日 ネットで 申し込んで おけば よかったと 後悔している。  
 2. 昨日 ネットで 申し込んで おいたので、並ばずに 済んで 安心している。  

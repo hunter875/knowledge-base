@@ -11,7 +11,7 @@ tags: [japanese, jlpt, n5, mock-exam, index]
 > **Cấu trúc chuẩn mỗi đề:** 45 phút | 30 câu trắc nghiệm | Thang 100 điểm  
 > - **Phần 1 — Chữ Hán & Từ vựng:** 10 câu (30 điểm) — Kanji → Hiragana, Hiragana → Kanji, Điền từ  
 > - **Phần 2 — Ngữ pháp & Đọc hiểu:** 12 câu (40 điểm) — Ngữ pháp, Sắp xếp dấu sao `★`, 2 đoạn đọc hiểu ngắn  
-> - **Phần 3 — Luyện nghe hiểu (Kịch bản):** 8 câu (30 điểm) — 6 hội thoại tình huống + 2 phản xạ nhanh  
+> - **Phần 3 — Nghe hiểu (🎧 Có sẵn Audio MP3 Nam/Nữ):** 8 câu (30 điểm) — 6 hội thoại tình huống + 2 phản xạ nhanh *(Kịch bản đã được ẩn trong hộp thu gọn để bạn nghe bằng tai trước!)*  
 > - **Ngưỡng đạt mục tiêu:** ≥ **60/100 điểm** (và không phần nào dưới 40% số câu đúng)
 
 ---

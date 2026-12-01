@@ -207,16 +207,23 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-01.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-01.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おんなの ひとは まず 何を しなければ なりませんか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Văn phòng]**  
 > 男：佐藤さん、さっきの 会議の 資料、もう 課長に 送りましたか。  
 > 女：いいえ、これから メールで 送る ところです。  
 > 男：あ、ちょっと 待って。3ページの 数字に 間違いが あったから、それを 直してから 送って くれる？  
 > 女：わかりました。すぐ 確認して 直します。
+
+</details>
 
 1. 課長に すぐ メールを 送る。  
 2. 資料の 3ページの 数字を 直す。  
@@ -226,11 +233,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** 会議の 時間は いつに なりましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Đổi lịch họp]**  
 > 女：もしもし、鈴木です。明日の 午後2時からの 打ち合わせですが、急用が 入って しまいまして…。  
 > 男：そうですか。では、午後4時は いかがですか。  
 > 女：すみません、4時は 別の 予定が あるんです。明後日の 午前10時は 空いて いますか。  
 > 男：はい、大丈夫です。では、そうしましょう。
+
+</details>
 
 1. 明日の 午後2時  
 2. 明日の 午後4時  
@@ -240,10 +252,15 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** おんなの ひとは どうして コピーが できませんでしたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Máy photocopy]**  
 > 女：すみません、コピー機が 動かないんですが…。紙は 入って いるみたいなんですけど。  
 > 男：ちょっと 見せて ください。あ、ほら、ここに「紙詰まり」って 書いて ありますよ。中で 紙が 引っかかって いるんですね。  
 > 女：本当だ。気が つきませんでした。
+
+</details>
 
 1. 電源が 入って いなかったから。  
 2. 紙が なくなって いたから。  
@@ -253,12 +270,17 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** おとこの ひとは どの きっぷを 買いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Nhà ga]**  
 > 男：すみません、京都まで 行きたいんですが、新幹線は いくらですか。  
 > 駅員：自由席が 13,000円、指定席が 14,000円です。  
 > 男：うーん、今日は 連休で 混んで いますよね。座れないと 困るなあ。  
 > 駅員：はい、自由席は 立ち乗りに なる 可能性が 高いです。  
 > 男：じゃあ、少し 高いけど、そちらに します。
+
+</details>
 
 1. 自由席の きっぷ  
 2. 指定席の きっぷ  
@@ -268,11 +290,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** おんなの ひとは 週末 何を しましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Sinh hoạt]**  
 > 男：林さん、週末 どこかへ 行きましたか。山に 登るって 言って いましたよね。  
 > 女：ええ、その 予定だったんですが、土曜日 雨が 降ったでしょう？ それで 中止に なって、代わりに 美術館へ 行きました。  
 > 男：へえ、どうでしたか。  
 > 女：すごく 面白かったですよ。
+
+</details>
 
 1. 山に 登った。  
 2. 家で ずっと 休んだ。  
@@ -282,11 +309,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** おとこの ひとは これから どこへ 行きますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Hẹn gặp]**  
 > 女：もしもし、今 どこ？ もう レストランの 前に 着いたよ。  
 > 男：ごめん、今 駅を 出た ところなんだ。あと 5分で 着くよ。あ、そうだ、プレゼントを 買うのを 忘れて いた！  
 > 女：えっ、じゃあ 先に 店に 入って 待って いるから、駅の 近くの 花屋に 寄って から 来て。  
 > 男：わかった、すぐ 行く！
+
+</details>
 
 1. 直接 レストランへ 行く。  
 2. 駅の 近くの 花屋へ 行く。  
@@ -298,9 +330,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 上司：山田さん、この 仕事、急ぎなので 手伝って もらえる？  
 > 山田：（　）
+
+</details>
 
 1. はい、かしこまりました。すぐ いたします。  
 2. はい、手伝って あげますよ。  
@@ -310,9 +347,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 友達：遅くなって ごめん！ だいぶ 待った？  
 > あなた：（　）
+
+</details>
 
 1. ううん、わたしも 今 来た ばかりだよ。  
 2. ううん、これから 行く ところだよ。  

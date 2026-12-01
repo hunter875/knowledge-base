@@ -203,16 +203,23 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-07.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-07.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** がくせいは あした なにを もって こなければ なりませんか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 先生：あしたは テストです。えんぴつと けしゴムを わすれないで ください。  
 > 学生：せんせい、じしょは もって こなければ なりませんか。  
 > 先生：いいえ、じしょは つかえませんから、もって こなくても いいです。でも、がくせいしょうは かならず もって きて ください。  
 > 学生：わかりました。
+
+</details>
 
 1. えんぴつと けしゴムと じしょ  
 2. えんぴつと けしゴムと がくせいしょう  
@@ -222,11 +229,16 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 ---
 
 **Câu 24.** おとこの ひとは なんの りょうりを つくる ことが できますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：マリオさんは りょうりが じょうずですね。なにを つくる ことが できますか。  
 > 男：パスタと ピザは つくる ことが できますよ。  
 > 女：すごいですね。にほんの りょうりも つくれますか。  
 > 男：うーん、まだ できません。これから カレーを ならいたいです。
+
+</details>
 
 1. パスタと カレー  
 2. ピザと カレー  
@@ -236,10 +248,15 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 ---
 
 **Câu 25.** おんなの ひとは きょう、なにを しなくても いいですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：きょうは やる ことが たくさん ありますね。まず、へやを そうじしなければ なりません。  
 > 男：あ、そうじは わたしが やりますから、しなくても いいですよ。  
 > 女：ほんとうですか。ありがとうございます。じゃあ、わたしは せんたくと かいものを します。
+
+</details>
 
 1. へやの そうじ  
 2. せんたく  
@@ -249,11 +266,16 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 ---
 
 **Câu 26.** おとこの ひとの しゅみは なんですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：けんじさんの しゅみは なんですか。サッカーですか。  
 > 男：サッカーは みる のが すきですが、しゅみは しゃしんを とる ことです。  
 > 女：へえ、どんな しゃしんを とりますか。  
 > 男：おもに やまや はなの しゃしんです。
+
+</details>
 
 1. サッカーを する こと  
 2. やまに のぼる こと  
@@ -263,10 +285,15 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 ---
 
 **Câu 27.** おんなの ひとは なんじまでに レポートを ださなければ なりませんか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：せんせい、レポートは あしたの 5じまでに だせば いいですか。  
 > 男：あ、あしたは かいぎが ありますから、ごご 3じまでに だして ください。  
 > 女：ごご 3じですね。わかりました。きょうの よる じゅんびします。
+
+</details>
 
 1. きょうの よる  
 2. あしたの ごぜん 3じ  
@@ -276,11 +303,16 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 ---
 
 **Câu 28.** おとこの ひとは これから どこへ いきますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あ、もう 12じですね。ひるごはんを たべに いきませんか。  
 > 男：いいですね。でも、ごはんを たべる まえに、ぎんこうへ いって おかねを おろさなければ なりません。  
 > 女：じゃあ、ぎんこうの ちかくの レストランで まって いますね。  
 > 男：ありがとう。10ぷんぐらいで いきます。
+
+</details>
 
 1. レストラン  
 2. ぎんこう  
@@ -292,9 +324,14 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すみません、ここで くつを ぬがなければ なりませんか。  
 > 女：（　）
+
+</details>
 
 1. いいえ、ぬがなくても いいです。  
 2. いいえ、ぬぎませんでした。  
@@ -304,9 +341,14 @@ tags: [japanese, jlpt, n5, mock-exam, nai-form, dictionary-form]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あ、あしたの しあい、がんばって くださいね。  
 > 男：（　）
+
+</details>
 
 1. どういたしまして。  
 2. はい、ありがとうございます。がんばります。  

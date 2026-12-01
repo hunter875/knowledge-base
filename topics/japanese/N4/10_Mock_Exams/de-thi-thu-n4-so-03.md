@@ -211,16 +211,23 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-03.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-03.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おんなの ひとは 会議室で 何を しなければ なりませんか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Chuẩn bị họp]**  
 > 男：森さん、午後2時からの 会議の 準備、進んで いますか。  
 > 女：はい、資料は もう 人数分 コピーして テーブルに 並べて あります。エアコンも つけて おきました。  
 > 男：ありがとう。あ、プロジェクターは つないで ありますか。  
 > 女：あ、すみません、まだです。すぐ 準備して おきます！
+
+</details>
 
 1. 資料を コピーする。  
 2. テーブルに 資料を 並べる。  
@@ -230,11 +237,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** おとこの ひとは どうして 困って いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Văn phòng]**  
 > 女：山本さん、何か 探して いるんですか。  
 > 男：ええ、今朝 作った データを 間違えて 消して しまったみたいなんです。  
 > 女：えっ、それは 大変！ ごみ箱の 中には 残って いませんか。  
 > 男：見て みたんですが、そこにも なくて…。もう一度 作り直すしか ないですね。
+
+</details>
 
 1. パソコンが 故障して 動かなくなったから。  
 2. 今朝 作った データを 間違えて 消して しまったから。  
@@ -244,11 +256,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** 冷蔵庫の ケーキは 今 どう なって いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Ở nhà]**  
 > 女：ねえ、冷蔵庫に 入れて おいた チーズケーキ、知らない？  
 > 男：あ、ごめん！ きのうの 夜 おなかが すいて、食べて しまったんだ。  
 > 女：えーっ！ 名前を 書いて 貼って おいたのに！  
 > 男：本当だ、気が つかなかった。帰りに 新しいのを 買って 来るよ。
+
+</details>
 
 1. 冷蔵庫に まだ 残って いる。  
 2. 女の 人が もう 食べて しまった。  
@@ -258,10 +275,15 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** おんなの ひとは テーブルの 上を どう しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Dọn dẹp văn phòng]**  
 > 女：課長、会議が 終わりましたが、テーブルの 上の お茶の コップは 片づけて おきましょうか。  
 > 男：うん、ありがとう。コップは 洗って おいて くれる？ でも、ホワイトボードに 書いて ある 図は 午後の 会議でも 使うから、そのままに して おいてね。  
 > 女：わかりました。ホワイトボードは 消さないように します。
+
+</details>
 
 1. コップを 片づけて、ホワイトボードも 消す。  
 2. コップを 洗って、ホワイトボードは そのままに する。  
@@ -271,11 +293,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** おとこの ひとは どうして ボタンが とれたのに 気が つきましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Trên đường đi làm]**  
 > 女：あ、高橋さん、コートの 一番 下の ボタン、とれて いますよ。  
 > 男：えっ、本当ですか？ 今朝 家を 出る ときは ちゃんと ついて いたのに…。  
 > 女：満員電車で 引っかかって とれて しまったのかもしれませんね。  
 > 男：ああ、さっき 降りる とき ドアに ちょっと 挟まったんです。その ときですね。
+
+</details>
 
 1. 家を 出る 前に 鏡で 見たから。  
 2. 自分で ボタンを 触って 気が ついたから。  
@@ -285,11 +312,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** ふたりは チケットを いつ 買いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Đi xem hòa nhạc]**  
 > 男：来月の コンサート、楽しみだね。チケットは 当日 会場で 買えば いいかな。  
 > 女：うーん、人気の 歌手だから、当日だと 売り切れて しまうかもよ。インターネットで 今週中に 予約して おいた ほうが 安心じゃない？  
 > 男：そうだね。じゃあ、今日の 夜 わたしが 2人分 予約して おくよ。  
 > 女：ありがとう、助かる！
+
+</details>
 
 1. コンサートの 当日  
 2. 今日の 夜  
@@ -301,9 +333,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 友達：ごめん、借りて いた ペン、なくして しまったんだ。新しいのを 買って 返すね。  
 > あなた：（　）
+
+</details>
 
 1. いいよ、気に しないで。安かったから 大丈夫だよ。  
 2. はい、なくして しまって ありがとう。  
@@ -313,9 +350,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 上司：あしたの 出張の 新幹線、もう 予約して ある？  
 > 部下：（　）
+
+</details>
 
 1. はい、きのうのうちに 予約して おきました。  
 2. はい、きのう 予約して しまいました。  

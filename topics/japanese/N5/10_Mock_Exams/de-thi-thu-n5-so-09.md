@@ -201,15 +201,22 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 
 # PHẦN 3: LUYỆN NGHE HIỂU DẠNG KỊCH BẢN (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n5-so-09.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-09.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Cách làm:** Đọc hoặc phát audio phần **[Kịch bản]** (chỉ 1 lần), sau đó trả lời câu hỏi. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 7：Nghe hội thoại tình huống đời sống và chọn đáp án đúng.
 
 **Câu 23.** おんなの ひとは その かばんを だれから もらいましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：すてきな かばんですね。デパートで かったんですか。  
 > 女：いいえ、たんじょうびに あねが くれたんです。  
 > 男：へえ、やさしい おねえさんですね。わたしも おとうとに なにか あげたいです。
+
+</details>
 
 1. デパートで じぶんで かいました。  
 2. おねえさんから もらいました。  
@@ -219,11 +226,16 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 ---
 
 **Câu 24.** おとこの ひとは やすみに なったら、なにを しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：もうすぐ なつやすみですね。なつやすみに なったら、どこかへ いきますか。  
 > 男：おきなわへ いきたいですが、ひこうきの チケットが たかいですからね。  
 > 女：じゃあ、どう しますか。  
 > 男：いなかへ かえって、かぞくと ゆっくり すごします。
+
+</details>
 
 1. おきなわへ いきます。  
 2. いなかへ かえります。  
@@ -233,11 +245,16 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 ---
 
 **Câu 25.** おんなの ひとの さがして いる ほんは どれですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：なにを さがして いるんですか。  
 > 女：きのう としょかんで かりた ほんです。  
 > 男：あ、つくえの うえに ある あおい ほんですか。  
 > 女：いいえ、わたしが かりた ほんは しろくて、おおきい ほんです。あ、ソファーの うえに ありました！
+
+</details>
 
 1. つくえの うえに ある あおい ほん  
 2. ソファーの うえに ある あおい ほん  
@@ -247,11 +264,16 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 ---
 
 **Câu 26.** おとこの ひとは おんなの ひとに なにを して もらいましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：さとうさん、きのうは ありがとうございました。  
 > 女：いいえ、どういたしまして。パソコンは もう だいじょうぶですか。  
 > 男：はい、さとうさんが なおして くれた おかげで、きょうは しごとが はやく おわりました。  
 > 女：よかったですね。
+
+</details>
 
 1. あたらしい パソコンを かって もらいました。  
 2. パソコンを なおして もらいました。  
@@ -261,10 +283,15 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 ---
 
 **Câu 27.** おんなの ひとは じかんが あったら、なにを したいですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：まいにち いそがしいですね。もし 1しゅうかん やすみが あったら、なにを したいですか。  
 > 女：そうですね…… まえは りょこうしたいと おもって いましたが、いまは いえで たくさん ねたいです。  
 > 男：わかります。ほんとうに つかれましたね。
+
+</details>
 
 1. がいこくへ りょこうしたいです。  
 2. いえで たくさん ねたいです。  
@@ -274,11 +301,16 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 ---
 
 **Câu 28.** おとこの ひとは いつ にほんへ きましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：ナムさんは いつ にほんへ きましたか。  
 > 男：20さいの ときに きました。いま 23さいですから、もう 3ねんになります。  
 > 女：じゃあ、にほんの せいかつには もう なれましたね。  
 > 男：ええ、おかげさまで。
+
+</details>
 
 1. 18さいの とき  
 2. 20さいの とき  
@@ -290,9 +322,14 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 ### 問題 8：Phản xạ nhanh — Chọn câu trả lời phù hợp nhất với lời nói sau.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：これ、きょうとの おみやげです。どうぞ。  
 > 男：（　）
+
+</details>
 
 1. どういたしまして。  
 2. わあ、ありがとうございます。いただきます。  
@@ -302,9 +339,14 @@ tags: [japanese, jlpt, n5, mock-exam, modifying-clause, ageru-morau-kureru, tara
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：えきに ついたら、でんわして くださいね。  
 > 女：（　）
+
+</details>
 
 1. はい、わかりました。ついたら すぐ でんわします。  
 2. いいえ、つきませんでした。  

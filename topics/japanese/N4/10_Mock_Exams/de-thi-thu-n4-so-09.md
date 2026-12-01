@@ -213,16 +213,23 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-09.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-09.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おとこの ひとは 今、何を して いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Điện thoại văn phòng]**  
 > 女：もしもし、山本さん？ 今 大丈夫？  
 > 男：あ、中村さん。ちょうど 今、お客さまに 送る 見積書を 作って いる ところ なんだ。あと 10分 くらいで 終わるよ。  
 > 女：そう、忙しい ところに ごめんね。終わったら、会議室に 来て くれる？  
 > 男：わかった、すぐ 行くよ。
+
+</details>
 
 1. 会議室で 打ち合わせを して いる。  
 2. 見積書を 作り終わった ばかりだ。  
@@ -232,11 +239,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** 社長は 今、どこに いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Quầy lễ tân]**  
 > 客：すみません、青木社長に お約束が あって 参りました、木村と 申します。  
 > 受付：木村様ですね。お待ちして おりました。ただいま 社長は 別の お客さまと 応接室に おります ので、少々 お待ち いただけますか。  
 > 客：はい、わかりました。  
 > 受付：恐れ入りますが、こちらの ソファに お掛けに なって お待ちください。
+
+</details>
 
 1. 自分の 部屋  
 2. 応接室  
@@ -246,11 +258,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** おんなの ひとは どうして 会社を 早退（そうたい）したいですか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Xin phép cấp trên]**  
 > 女：課長、すみません。今日、午後3時に 帰らせて いただけないでしょうか。  
 > 男：どうか したの？ 体調が 悪いの？  
 > 女：いえ、わたしは 元気なんですが、保育園から 連絡が あって、子どもが 熱を 出した そうです。  
 > 男：それは 心配だね。仕事は 大丈夫だから、すぐ 迎えに 行って あげて。
+
+</details>
 
 1. 自分の 体調が 悪いから。  
 2. 子どもが 熱を 出して、保育園へ 迎えに 行かなければ ならないから。  
@@ -260,11 +277,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** おとこの ひとは どうして 疲れて いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Tan làm]**  
 > 女：佐藤くん、なんだか すごく 疲れて いる みたいだね。  
 > 男：ええ、きのうの 夜、部長に 呼ばれて、新しい 企画の プレゼンを 何度も 練習させられた んです。  
 > 女：うわあ、大変だったね。何時まで やったの？  
 > 男：夜 11時まで です。おかげで 今日は 1日中 眠くて…。
+
+</details>
 
 1. きのう 友達と 遅くまで 遊んだから。  
 2. 部長に 夜遅くまで プレゼンの 練習を させられたから。  
@@ -274,11 +296,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** おんなの ひとは いつ 新しい マンションに 引っ越しましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Nói chuyện với đồng nghiệp]**  
 > 男：小林さん、引っ越し、もう 落ち着いた？  
 > 女：ううん、先週の 日曜日に 引っ越した ばかり だから、部屋中 まだ 段ボールだらけなの。  
 > 男：そうか、片付けは 大変だよね。  
 > 女：うん、今度の 週末に ようやく 全部 片付けられそうだよ。
+
+</details>
 
 1. きのう  
 2. 先週の 日曜日  
@@ -288,11 +315,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** 受付の 人は お客さまに 何を お願いしましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Công ty]**  
 > 客：すみません、総務部の 田中様を お願いします。  
 > 受付：かしこまりました。ただいま お呼びいたします ので、恐れ入りますが、こちらの 紙に お名前と 会社名を お書き いただけますか。  
 > 客：はい、わかりました。  
 > 受付：ありがとうございます。お掛けに なって 少々 お待ちください。
+
+</details>
 
 1. 田中さんに 直接 電話する こと。  
 2. 紙に 名前と 会社名を 書く こと。  
@@ -304,9 +336,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 客：本日は お忙しい ところ、お時間を いただき ありがとうございます。  
 > あなた（社員）：（　）
+
+</details>
 
 1. こちらこそ、わざわざ お越しいただき ありがとうございます。  
 2. うん、いいよ、気にして ないよ。  
@@ -316,9 +353,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 上司：あ、今 ちょうど 出かける ところ？ 少し 話しても いい？  
 > あなた：（　）
+
+</details>
 
 1. はい、もう 帰った ばかりです。  
 2. はい、まだ 時間が あります ので、どうぞ。  

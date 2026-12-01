@@ -205,16 +205,23 @@ tags: [japanese, jlpt, n3, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N3 — KÍNH NGỮ & TỪ CHỐI GIÁN TIẾP (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n3-so-08.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-08.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đừng chỉ nghe nghĩa đen! Chú ý ngữ điệu ngập ngừng (`ちょっと…`, `うーん…`) và các câu từ chối khéo trong giao tiếp công sở Nhật Bản. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 10：Nghe hiểu hội thoại công sở & từ chối gián tiếp.
 
 **Câu 23.** おんなの ひとは 今夜の 飲み会に 行きますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：佐藤さん、今日 仕事 終わったら、チームの みんなで 軽く 飲みに行くんだけど、一緒に どう？  
 > 女：あ、お誘い ありがとうございます。すごく 行きたいんですけど、今日は ちょっと 外せない 用事が ありまして…。  
 > 男：あ、そうなんだ。残念だなあ。  
 > 女：すみません。次回は ぜひ 参加させて ください！
+
+</details>
 
 1. 仕事が 終わったら すぐ 行く。  
 2. 少し 遅れて 参加する。  
@@ -224,10 +231,15 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 24.** おとこの ひとは 値引きの 依頼に 対して どう 返事しましたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：こちらの 見積もりなんですが、あと 2割ほど お安く していただく ことは できないでしょうか。  
 > 男：うーん、いつも お世話に なって おりますので、できるだけ ご期待に 応えたい ところなのですが…、今回は 材料費も 上がって おりまして、2割は ちょっと 厳しいですね。  
 > 女：そうですか…、分かりました。では この 金額で 社内に 相談してみます。
+
+</details>
 
 1. 2割 値引きする ことを すぐに 約束した。  
 2. 材料費の 上昇を 理由に、2割の 値引きを 遠回しに 断った。  
@@ -237,10 +249,15 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 25.** おとこの ひとは このあと まず 何を しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：先輩、大変です！ さっき 発送した 荷物、商品の 数が 1箱 足りなかったみたいです。すぐ お客様に お詫びの 電話を して、追加で 送ります！  
 > 女：ちょっと 待って。慌てないで。お客様に 連絡する 前に、まず 課長に 状況を 報告して 指示を 仰いだ ほうが いいよ。  
 > 男：あ、そうでした！ 勝手な 判断は だめですね。すぐ 課長に 報告してきます。
+
+</details>
 
 1. 課長に 状況を 報告する。  
 2. すぐ お客様に お詫びの 電話を する。  
@@ -250,11 +267,16 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 26.** おんなの ひとは これから どうしますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：もしもし、ABC商事の 鈴木と 申します。営業部の 田中様を お願いいたします。  
 > 男：いつも お世話に なっております。あいにく 田中は ただいま 席を 外して おりまして、30分ほどで 戻る 予定です。  
 > 女：左様ですか。では、お戻りに なりましたら お電話を いただけますでしょうか。  
 > 男：承知いたしました。戻り次第、折り返し ご連絡 いたします。
+
+</details>
 
 1. 30分後に もう一度 自分から 電話を かける。  
 2. 別の 担当者に 代わってもらう。  
@@ -264,10 +286,15 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 27.** おとこの ひとは 今週の 土曜日の シフトを 代わりますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：あの、山田さん、今週の 土曜日の シフトなんですけど、もし よろしければ 代わっていただけませんか。  
 > 男：あー、土曜日ですか…。せっかく なのですが、その日は 親戚の 結婚式が 入って いまして…。  
 > 女：ああ、そうでしたか！ お忙しい ところ すみませんでした。他の 人に 聞いてみますね。
+
+</details>
 
 1. 喜んで シフトを 代わる。  
 2. 予定が あるため、シフト交代を 断った。  
@@ -277,12 +304,17 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 28.** おんなの ひとは お客様との 打ち合わせに どの 部屋を 予約しますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：明日の 午後、お客様 2名と 合わせて 4人で 打ち合わせが あるんですが、大会議室は 使えますか。  
 > 男：すみません、大会議室は 明日 エアコンの 修理が 入って いるんです。中会議室は 他の 部署が 予約済みで、空いて いるのは 小会議室だけですね。  
 > 女：小会議室は 何人まで 入れますか。  
 > 男：6人掛けなので、4人なら ちょうど いいと 思いますよ。  
 > 女：よかった！ じゃあ、小会議室を 押さえて、お茶の 準備も お願いします。
+
+</details>
 
 1. 大会議室  
 2. 中会議室  
@@ -294,9 +326,14 @@ tags: [japanese, jlpt, n3, mock-exam]
 ### 問題 11：Nghe hiểu kính ngữ & ngụ ý — Chọn cách hiểu đúng nhất.
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 女：恐れ入りますが、もう一度 お名前を 伺っても よろしいでしょうか。  
 > 質問：おんなの ひとは 何を 言って いますか。
+
+</details>
 
 1. 申し訳ないが、もう一度 相手の 名前を 教えて ほしい。  
 2. 自分の 名前を もう一度 伝えたい。  
@@ -306,9 +343,14 @@ tags: [japanese, jlpt, n3, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 男：本日は 貴重な ご提案を いただき ありがとうございました。今回は 見送らせて いただきますが、またの 機会に ぜひ お願いいたします。  
 > 質問：おとこの ひとは 相手の 提案を どう する つもりですか。
+
+</details>
 
 1. 今回 すぐ 採用する つもりだ。  
 2. 金額を 下げれば 契約する つもりだ。  

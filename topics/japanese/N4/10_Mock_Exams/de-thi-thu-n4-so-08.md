@@ -209,16 +209,23 @@ tags: [japanese, jlpt, n4, mock-exam]
 
 # PHẦN 3: KỊCH BẢN NGHE HIỂU N4 (8 câu — 30 điểm)
 
+> 🎧 **Audio Nghe hiểu MP3 (Giọng Nhật Nam/Nữ tự nhiên):** [▶️ Mở file Audio de-thi-thu-n4-so-08.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-08.mp3) *(Bấm nghe trước — KHÔNG mở kịch bản bên dưới cho tới khi chọn xong đáp án!)*
+
 > **Hướng dẫn:** Đọc/nghe kịch bản 1 lần rồi chọn đáp án. Câu 23–28: 4 điểm/câu; Câu 29–30: 3 điểm/câu.
 
 ### 問題 9：Hội thoại công sở & sinh hoạt.
 
 **Câu 23.** おんなの ひとは 今、どうして 困って いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Văn phòng]**  
 > 男：あれ、高橋さん、パソコンの 前で 難しい 顔を して どうしたの？  
 > 女：さっきまで ずっと 会議の 資料を 作って いた のに、急に パソコンが 止まって しまって…。  
 > 男：えっ、保存して なかったの？  
 > 女：はい、途中で 保存するのを 忘れて いた んです。全部 消えて しまった みたいです。
+
+</details>
 
 1. 会議の 時間が わからなく なったから。  
 2. 保存して いなかった 資料が 消えて しまった みたいだから。  
@@ -228,11 +235,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 24.** おとこの ひとは どうして 昼ご飯を あまり 食べられませんでしたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Quán ăn]**  
 > 女：森田さん、もう 終わりですか。半分 くらい 残って いますよ。口に 合いませんでしたか。  
 > 男：いえ、味は とても おいしいんですが、量が 多すぎて…。  
 > 女：ああ、ここは 大盛りじゃなくても ご飯が 多いですものね。  
 > 男：それに、朝ご飯も 食べすぎた ので、もう お腹が いっぱいです。
+
+</details>
 
 1. 料理が 辛すぎて 食べられなかったから。  
 2. 味が 口に 合わなかったから。  
@@ -242,11 +254,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 25.** ふたりは あしたの ハイキングに ついて どう 話して いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Kế hoạch cuối tuần]**  
 > 女：ねえ、あしたの ハイキング、大丈夫かな。さっき 天気予報を 見たら、午前中は 雨が 降る そうだ よ。  
 > 男：えっ、そうなの？ 楽しみにして いた のに、残念だなあ。  
 > 女：でも、午後からは 晴れる みたいだから、出発を 少し 遅らせようか。  
 > 男：うん、じゃあ 朝 8時じゃなくて、11時に 駅で 待ち合わせしよう。
+
+</details>
 
 1. 雨だから ハイキングは 中止する。  
 2. 予定どおり 朝 8時に 出発する。  
@@ -256,11 +273,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 26.** おとこの ひとは 隣に 引っ越して 来た 人に ついて どう 思って いますか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Hàng xóm]**  
 > 女：隣の 部屋、きのう 新しい 人が 引っ越して 来た みたいですね。  
 > 男：ええ、さっき 廊下で 会って 挨拶しましたよ。若い 大学生の ようでした。  
 > 女：どんな 感じの 人でしたか。  
 > 男：笑顔で 元気に 挨拶して くれて、とても 親切そうな 人でしたよ。
+
+</details>
 
 1. 静かで まじめそうな 会社員  
 2. 親切そうな 若い 大学生  
@@ -270,11 +292,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 27.** おんなの ひとは どうして 傘を 買いませんでしたか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Trước cửa hàng]**  
 > 男：あ、雨が 降って 来たね。コンビニで ビニール傘、買う？  
 > 女：ううん、さっき 見た ときは どしゃ降りだった のに、今は もう 弱く なって きたよ。  
 > 男：本当だ。雲も 薄く なって いる みたいだね。  
 > 女：もうすぐ やみそうだから、ここで 5分 くらい 待って から 行こう。
+
+</details>
 
 1. 財布を 忘れて お金が なかったから。  
 2. コンビニに 傘が 売って いなかったから。  
@@ -284,11 +311,16 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 28.** おとこの ひとは 新しい アパートの どこが 気に 入って いませんか。
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản — Chuyển nhà]**  
 > 女：新しい アパート、どう？ 駅に 近くて 便利でしょう？  
 > 男：うん、駅まで 歩いて 3分だし、部屋も 広くて きれいなんだよ。  
 > 女：じゃあ、最高じゃない！  
 > 男：それがね、大通りに 面して いる ので、夜でも 車が うるさすぎて よく 眠れないんだ。
+
+</details>
 
 1. 駅から 遠すぎる ところ。  
 2. 部屋が 狭すぎる ところ。  
@@ -300,9 +332,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ### 問題 10：Phản xạ giao tiếp lịch sự (N4).
 
 **Câu 29.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 同僚：あ、大変！ コピー用紙が もうすぐ なくなりそうだよ。  
 > あなた：（　）
+
+</details>
 
 1. じゃ、倉庫から 新しいのを 持って くるね。  
 2. よかったね、もう 終わったんだね。  
@@ -312,9 +349,14 @@ tags: [japanese, jlpt, n4, mock-exam]
 ---
 
 **Câu 30.**
+<details>
+<summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
+
 > **[Kịch bản]**  
 > 友達：顔色が 悪いよ。風邪を ひいた みたいだね。大丈夫？  
 > あなた：（　）
+
+</details>
 
 1. ありがとう。ちょっと 熱が ある みたいなんだ。  
 2. うん、とても 元気そうだよ。  
