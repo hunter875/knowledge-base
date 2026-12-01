@@ -2,413 +2,208 @@
 
 [← Tuần 41](./tuan-41.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 43 →](./tuan-43.md)
 
-> **Mục tiêu trọng tâm:** *Shinkanzen N3 Choukai* (Dạng 3: Khái quát & Dạng 4: Phản xạ nhanh) · 20 Kanji mới.
+> **Mục tiêu trọng tâm:** *Shinkanzen N3 Choukai* — **Dạng 3 (Hiểu khái quát `概要理解`: nắm ý chính/mục đích toàn bài khi KHÔNG có đáp án in sẵn)** & **Dạng 4 (Phát ngôn tình huống `発話表現`: nhìn tranh mũi tên chọn lời mở đầu, xin phép, nhờ vả, từ chối tinh tế)**.
 
 ---
 
-## 1. Checklist Thực hành 6 Ngày Trong Tuần (4 tiếng/ngày — Chủ Nhật nghỉ/ôn nhẹ)
+## Lịch phân bổ 6 ngày trong tuần (Thứ 2 – Thứ 7 · 4 tiếng/ngày)
 
-- [ ] **Phiên 1 — 00–20p/ngày:** Ôn hết thẻ **Anki** đến hạn + làm mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~23 từ + 4 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 137 từ · 23 Kanji)*.
-- [ ] **Phiên 1 — 75–120p/ngày:** Học ngữ pháp trọng tâm ở Mục 2.3 & mở rộng tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
-- [ ] **Phiên 2 — 00–45p/ngày:** Tự đặt 15 câu ứng dụng + Đọc 1 bài *NHK News Web Easy* (kể lại miệng).
-- [ ] **Phiên 2 — 45–80p/ngày:** Luyện Nghe + Shadowing theo hướng dẫn Mục 4.
-- [ ] **Phiên 2 — 80–110p/ngày:** Luyện Nói trình bày quan điểm / Viết 8–10 câu ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
-- [ ] **Phiên 2 — 110–120p/ngày:** Ghi lỗi sai vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) & nhờ AI chấm lỗi bằng Prompt ở Mục 5.
-
----
-
-## 2. Kiến thức Trọng tâm (137 từ · 23 Kanji)
-
-### 2.1. Danh sách Từ vựng (Chia sẵn 6 ngày Thứ 2 → Thứ 7, chống quá tải)
-
-#### Thứ 2 (23 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **時期** | `じき` | `ji-ki` | thời gian, mùa, thời kỳ |
-| 2 | **順調** | `じゅんちょう` | `jưn-chô:` | làm tốt |
-| 3 | **現す** | `あらわす` | `a-ra-wa-sư` | lộ ra |
-| 4 | **現れ** | `あらわれ` | `a-ra-wa-rê` | biểu thức, chỉ dẫn, dấu hiệu |
-| 5 | **現れる** | `あらわれる` | `a-ra-wa-rê-rư` | xuất hiện (v.i.), trở nên hữu hình, để bày tỏ |
-| 6 | **息** | `いき` | `i-ki` | hơi thở |
-| 7 | **延期** | `えんき` | `ên-ki` | sự hoãn lại |
-| 8 | **押える** | `おさえる` | `ô-sa-ê-rư` | dừng lại, kiềm chế, đè xuống |
-| 9 | **泳ぎ** | `およぎ` | `ô-yô-gi` | bơi lội |
-| 10 | **学期** | `がっき` | `gak-ki` | học kỳ (trường học) |
-| 11 | **神** | `かみ` | `ka-mi` | thần |
-| 12 | **期間** | `きかん` | `ki-kan` | kỳ |
-| 13 | **期待** | `きたい` | `ki-ta-i` | mong đợi, hy vọng |
-| 14 | **球** | `きゅう` | `kiư:` | quả địa cầu, quả cầu, quả bóng |
-| 15 | **休息** | `きゅうそく` | `kiư:-sô-kư` | nghỉ ngơi, nhẹ nhõm, thư giãn |
-| 16 | **強調** | `きょうちょう` | `kiô:-chô:` | sự nhấn mạnh, nhấn mạnh, điểm nhấn mạnh |
-| 17 | **傾向** | `けいこう` | `kê:-kô:` | khuynh hướng |
-| 18 | **結果** | `けっか` | `kêk-ka` | kết quả, hậu quả |
-| 19 | **現金** | `げんきん` | `gên-kin` | tiền mặt |
-| 20 | **現象** | `げんしょう` | `gên-shô:` | hiện tượng |
-| 21 | **現代** | `げんだい` | `gên-da-i` | ngày nay |
-| 22 | **現場** | `げんば` | `gên-ba` | địa điểm, hiện trường |
-| 23 | **効果** | `こうか` | `kô:-ka` | tác dụng, kết quả |
-
-#### Thứ 3 (23 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 24 | **強盗** | `ごうとう` | `gô:-tô:` | vụ cướp, vụ trộm |
-| 25 | **公平** | `こうへい` | `kô:-hê:` | sự công bằng, vô tư, công bằng |
-| 26 | **土産** | `みやげ` | `mi-ya-gê` | quà lưu niệm |
-| 27 | **向かい** | `むかい` | `mư-ka-i` | đối diện, ngang qua |
-| 28 | **向く** | `むく` | `mư-kư` | đối mặt |
-| 29 | **向ける** | `むける` | `mư-kê-rư` | quay về phía, chỉ vào |
-| 30 | **申し訳** | `もうしわけ` | `mô:-shi-wa-kê` | lời xin lỗi, xin lỗi |
-| 31 | **因る** | `よる` | `yô-rư` | đến từ |
-| 32 | **産む** | `うむ` | `ư-mư` | sinh ra (v.t.), sinh ra |
-| 33 | **歓声** | `かんせい` | `kan-sê:` | cổ vũ, hét lên niềm vui |
-| 34 | **協調** | `きょうちょう` | `kiô:-chô:` | hợp tác, hòa giải, hòa hợp |
-| 35 | **平ら** | `たいら` | `ta-i-ra` | sự bằng phẳng, bằng phẳng |
-| 36 | **球** | `たま` | `ta-ma` | quả địa cầu, quả cầu, quả bóng |
-| 37 | **地球** | `ちきゅう` | `chi-kiư:` | trái đất |
-| 38 | **地平線** | `ちへいせん` | `chi-hê:-sên` | chân trời |
-| 39 | **長期** | `ちょうき` | `chô:-ki` | khoảng thời gian dài |
-| 40 | **調査** | `ちょうさ` | `chô:-sa` | khảo sát, điều tra |
-| 41 | **調子** | `ちょうし` | `chô:-shi` | trạng thái, giai điệu |
-| 42 | **通勤** | `つうきん` | `tsư:-kin` | đi làm |
-| 43 | **勤め** | `つとめ` | `tsư-tô-mê` | công việc, việc làm |
-| 44 | **残す** | `のこす` | `nô-kô-sư` | lại (phía sau, trên), để dành |
-| 45 | **残り** | `のこり` | `nô-kô-ri` | còn sót lại |
-| 46 | **腹** | `はら` | `ha-ra` | bụng |
-
-#### Thứ 4 (23 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 47 | **深まる** | `ふかまる` | `phư-ka-ma-rư` | làm sâu sắc thêm |
-| 48 | **不平** | `ふへい` | `phư-hê:` | phàn nàn, bất mãn |
-| 49 | **平均** | `へいきん` | `hê:-kin` | sự cân bằng, trung bình |
-| 50 | **方向** | `ほうこう` | `hô:-kô:` | phương hướng, lộ trình, con đường |
-| 51 | **豊富** | `ほうふ` | `hô:-phư` | dồi dào |
-| 52 | **声明** | `せいめい` | `sê:-mê:` | tuyên bố |
-| 53 | **深める** | `ふかめる` | `phư-ka-mê-rư` | làm sâu sắc thêm, nâng cao, tăng cường |
-| 54 | **良い** | `よい` | `yô-i` | tốt, tốt đẹp |
-| 55 | **夜中** | `よなか` | `yô-na-ka` | nửa đêm, đêm khuya |
-| 56 | **沿う** | `そう` | `sô:` | chạy theo, đi theo |
-| 57 | **叫ぶ** | `さけぶ` | `sa-kê-bư` | hét lên, khóc |
-| 58 | **学歴** | `がくれき` | `ga-kư-rê-ki` | nền tảng học vấn |
-| 59 | **上** | `かみ` | `ka-mi` | tập đầu tiên, chất lượng vượt trội, chính phủ |
-| 60 | **含める** | `ふくめる` | `phư-kư-mê-rư` | bao gồm |
-| 61 | **マイナス** | `マイナス` | `ma-i-na-sư` | trừ |
-| 62 | **知らせ** | `しらせ` | `shi-ra-sê` | thông báo |
-| 63 | **対** | `つい` | `tsư-i` | cặp, bộ |
-| 64 | **一家** | `いっか` | `ik-ka` | gia đình, dòng họ |
-| 65 | **粋** | `いき` | `i-ki` | sang trọng, phong cách, tinh khiết |
-| 66 | **個人** | `こじん` | `kô-jin` | cá nhân |
-| 67 | **生き物** | `いきもの` | `i-ki-mô-nô` | sinh vật |
-| 68 | **近頃** | `ちかごろ` | `chi-ka-gô-rô` | gần đây |
-| 69 | **アンケート** | `アンケート` | `an-kê:-tô` | bảng câu hỏi (FRE: enquete), khảo sát |
-
-#### Thứ 5 (23 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 70 | **国家** | `こっか` | `kôk-ka` | bang, quốc gia |
-| 71 | **芝生** | `しばふ` | `shi-ba-phư` | bãi cỏ |
-| 72 | **たとえ** | `たとえ` | `ta-tô-ê` | ngay cả khi, không có vấn đề, mặc dù |
-| 73 | **音** | `おん` | `ôn` | âm thanh, nốt nhạc |
-| 74 | **なにも** | `なにも` | `na-ni-mô` | không có gì |
-| 75 | **描く** | `えがく` | `ê-ga-kư` | vẽ, miêu tả, mô tả |
-| 76 | **賞** | `しょう` | `shô:` | giải thưởng |
-| 77 | **異なる** | `ことなる` | `kô-tô-na-rư` | khác nhau |
-| 78 | **振興** | `しんこう` | `shin-kô:` | thăng tiến, khuyến khích |
-| 79 | **訳す** | `やくす` | `ya-kư-sư` | dịch |
-| 80 | **デザイン** | `デザイン` | `dê-za-in` | thiết kế |
-| 81 | **より** | `より` | `yô-ri` | xoắn, xếp |
-| 82 | **どんなに** | `どんなに` | `dôn-na-ni` | thế nào, bao nhiêu |
-| 83 | **おめでとう** | `おめでとう` | `ô-mê-dê-tô:` | Xin chúc mừng!, một dịp tốt lành! |
-| 84 | **診る** | `みる` | `mi-rư` | khám bệnh (bệnh nhân) |
-| 85 | **無視** | `むし` | `mư-shi` | coi thường, phớt lờ |
-| 86 | **いつか** | `いつか` | `i-tsư-ka` | một ngày nào đó |
-| 87 | **骨** | `ほね` | `hô-nê` | xương |
-| 88 | **あんなに** | `あんなに` | `an-na-ni` | đến mức độ đó |
-| 89 | **まとまる** | `まとまる` | `ma-tô-ma-rư` | được thu thập, được giải quyết, được sắp xếp |
-| 90 | **勇気** | `ゆうき` | `yư:-ki` | lòng can đảm, lòng dũng cảm, sự táo bạo |
-| 91 | **唯一** | `ゆいいつ` | `yư-i-i-tsư` | duy nhất |
-| 92 | **次々** | `つぎつぎ` | `tsư-gi-tsư-gi` | liên tiếp, từng cái một |
-
-#### Thứ 6 (23 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 93 | **丘** | `おか` | `ô-ka` | đồi, độ cao |
-| 94 | **ごめんなさい** | `ごめんなさい` | `gô-mên-na-sa-i` | Tôi xin lỗi, xin lỗi |
-| 95 | **できれば** | `できれば` | `dê-ki-rê-ba` | nếu có thể… |
-| 96 | **もったいない** | `もったいない` | `môt-ta-i-na-i` | lãng phí, nhiều hơn một người xứng đáng, không xứng đáng |
-| 97 | **ずれる** | `ずれる` | `zư-rê-rư` | di chuyển, ra khỏi điểm |
-| 98 | **いただきます** | `いただきます` | `i-ta-da-ki-ma-sư` | bày tỏ lòng biết ơn trước bữa ăn |
-| 99 | **印象** | `いんしょう` | `in-shô:` | ấn tượng |
-| 100 | **革** | `かわ` | `ka-wa` | da |
-| 101 | **夜明け** | `よあけ` | `yô-a-kê` | bình minh |
-| 102 | **小銭** | `こぜに` | `kô-zê-ni` | tiền xu, tiền lẻ |
-| 103 | **渦** | `うず` | `ư-zư` | xoáy |
-| 104 | **ママ** | `ママ` | `ma-ma` | Mẹ ơi |
-| 105 | **ショック** | `ショック` | `shôk-kư` | cú sốc |
-| 106 | **軍隊** | `ぐんたい` | `gưn-ta-i` | quân đội, binh lính |
-| 107 | **行き** | `ゆき` | `yư-ki` | đi |
-| 108 | **博士** | `はかせ` | `ha-ka-sê` | tiến sĩ, bác sĩ |
-| 109 | **学問** | `がくもん` | `ga-kư-môn` | học bổng, nghiên cứu, học tập |
-| 110 | **有無** | `うむ` | `ư-mư` | có hay không, có hay vắng |
-| 111 | **重視** | `じゅうし` | `jư:-shi` | tầm quan trọng, căng thẳng |
-| 112 | **中身** | `なかみ` | `na-ka-mi` | nội dung, chất |
-| 113 | **材料** | `ざいりょう` | `za-i-riô:` | thành phần, nguyên liệu |
-| 114 | **雰囲気** | `ふんいき` | `phưn-i-ki` | bầu không khí (ví dụ: âm nhạc), tâm trạng, bầu không khí |
-| 115 | **題名** | `だいめい` | `da-i-mê:` | tiêu đề |
-
-#### Thứ 7 (22 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 116 | **党** | `とう` | `tô:` | đảng (chính trị) |
-| 117 | **特長** | `とくちょう` | `tô-kư-chô:` | sở trường, công đức |
-| 118 | **汗** | `あせ` | `a-sê` | mồ hôi, đổ mồ hôi |
-| 119 | **避ける** | `さける` | `sa-kê-rư` | tránh (tiếp xúc cơ thể), để tránh, ngăn chặn |
-| 120 | **述べる** | `のべる` | `nô-bê-rư` | phát biểu, bày tỏ, đề cập đến |
-| 121 | **誘う** | `さそう` | `sa-sô:` | mời (ai đó làm việc gì cùng bạn), để cám dỗ, để thu hút |
-| 122 | **異動** | `いどう` | `i-dô:` | một sự thay đổi, chuyển giao |
-| 123 | **保護** | `ほご` | `hô-gô` | chăm sóc, bảo vệ, che chở |
-| 124 | **止す** | `よす` | `yô-sư` | chấm dứt, từ bỏ |
-| 125 | **ぐっすり** | `ぐっすり` | `gưs-sư-ri` | ngủ say |
-| 126 | **通す** | `とおす` | `tô:-sư` | cho qua, bỏ qua, tiếp tục |
-| 127 | **上る** | `のぼる` | `nô-bô-rư` | đi lên, leo lên |
-| 128 | **たっぷり** | `たっぷり` | `tap-pư-ri` | đầy đủ, dồi dào |
-| 129 | **かゆい** | `かゆい` | `ka-yư-i` | ngứa |
-| 130 | **魅力** | `みりょく` | `mi-riô-kư` | sự quyến rũ, sự mê hoặc, sự hấp dẫn |
-| 131 | **泊める** | `とめる` | `tô-mê-rư` | có ai đó ở lại (qua đêm) (v.t.) |
-| 132 | **振り** | `ふり` | `phư-ri` | phong cách, cách thức |
-| 133 | **票** | `ひょう` | `hiô:` | nhãn, lá phiếu, ký tên |
-| 134 | **油** | `あぶら` | `a-bư-ra` | dầu |
-| 135 | **注目** | `ちゅうもく` | `chư:-mô-kư` | chú ý, quan sát |
-| 136 | **振る** | `ふる` | `phư-rư` | vẫy tay, lắc lư, rắc, tuyển diễn viên (diễn viên) |
-| 137 | **蹴る** | `ける` | `kê-rư` | đá |
-
-### 2.2. Danh sách Kanji (Phiên âm Việt + Âm On/Kun)
-
-| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **申** | `shin / mô:-sư` | 5 | `しん` | `もう.す, もう.し-, さる` | Vinh dự, con khỉ, 3-5 giờ chiều, Cung hoàng đạo thứ chín của Trung Quốc |
-| **因** | `in / yô-rư` | 6 | `いん` | `よ.る, ちな.む` | Nguyên nhân, nhân tố, liên quan, tùy thuộc |
-| **泳** | `ê: / ô-yô-gư` | 8 | `えい` | `およ.ぐ` | Bơi |
-| **盗** | `tô: / nư-sư-mư` | 11 | `とう` | `ぬす.む, ぬす.み` | Ăn trộm, cướp |
-| **産** | `san / ư-mư` | 11 | `さん` | `う.む, う.まれる, うぶ-, む.す` | Sản phẩm, Gấu, Sinh con, Năng suất |
-| **腹** | `phư-kư / ha-ra` | 13 | `ふく` | `はら` | Bụng, dạ dày |
-| **緒** | `shô / ô` | 14 | `しょ, ちょ` | `お, いとぐち` | Thông, Bắt đầu, Khởi đầu, Kết thúc |
-| **残** | `zan / nô-kô-rư` | 10 | `ざん, さん` | `のこ.る, のこ.す, そこな.う, のこ.り` | Số dư |
-| **球** | `kiư: / ta-ma` | 11 | `きゅう` | `たま` | Quả bóng, quả cầu |
-| **調** | `chô: / shi-ra-bê-rư` | 15 | `ちょう` | `しら.べる, しら.べ, ととの.う, ととの.える` | Điều chỉnh, Giai điệu, Đồng hồ đo, Phím (âm nhạc) |
-| **期** | `ki` | 12 | `き, ご` | `-` | Thời gian, ngày tháng, thời hạn |
-| **果** | `ka / ha-ta-sư` | 8 | `か` | `は.たす, はた.す, -は.たす, は.てる, -は.てる, は.て` | Quả, Khen thưởng, Thực hiện, Đạt được |
-| **息** | `sô-kư / i-ki` | 10 | `そく` | `いき` | Hơi thở, Con trai, Tiền lãi (trên Tiền) |
-| **深** | `shin / phư-ka-i` | 11 | `しん` | `ふか.い, -ぶか.い, ふか.まる, ふか.める, み-` | Sâu, nâng cao, tăng cường |
-| **声** | `sê: / kô-ê` | 7 | `せい, しょう` | `こえ, こわ-` | Giọng nói |
-| **勤** | `kin / tsư-tô-mê-rư` | 12 | `きん, ごん` | `つと.める, -づと.め, つと.まる, いそ.しむ` | Cần cù, được việc, được phục vụ |
-| **平** | `hê: / ta-i-ra` | 5 | `へい, びょう, ひょう` | `たい.ら, -だいら, ひら, ひら-` | Chẵn, Bằng, Bình |
-| **良** | `riô: / yô-i` | 7 | `りょう` | `よ.い, -よ.い, い.い, -い.い` | Tốt, vừa lòng, khéo léo |
-| **向** | `kô: / mư-kư` | 6 | `こう` | `む.く, む.い, -む.き, む.ける, -む.け, む.かう, む.かい, む.こう, む.こう-, むこ, むか.い` | Đằng kia, đối mặt, vượt ra ngoài, đối đầu |
-| **押** | `ô: / ô-sư` | 8 | `おう` | `お.す, お.し-, お.っ-, お.さえる, おさ.える` | Đẩy, dừng, kiểm tra, khuất phục |
-| **富** | `phư / tô-mư` | 12 | `ふ, ふう` | `と.む, とみ` | Giàu sang, phú quý, dồi dào |
-| **現** | `gên / a-ra-wa-rê-rư` | 11 | `げん` | `あらわ.れる, あらわ.す, うつつ, うつ.つ` | Hiện Tại, Hiện Hữu |
-| **神** | `shin / ka-mi` | 9 | `しん, じん` | `かみ, かん-, こう-` | Thần, Trí, Linh hồn |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 29. ～をめぐって (Xoay quanh [vấn đề gây tranh cãi/cạnh tranh])
-- **Cấu trúc:** `N + をめぐって / をめぐる + N`
-- **Sắc thái:** Dùng khi nhiều người/nhiều bên tranh luận, đối lập hoặc cạnh tranh xoay quanh một chủ đề nóng.
-- **Ví dụ:**
-  1. AIの著作権**をめぐって**、世界中で活発な議論が続いている。
-     *(Xoay quanh bản quyền của AI, các cuộc tranh luận sôi nổi vẫn đang tiếp diễn trên toàn thế giới.)*
-  2. 予算の配分**をめぐる**意見の対立がなかなか解決しない。
-     *(Mâu thuẫn ý kiến xoay quanh việc phân bổ ngân sách mãi không giải quyết được.)*
+| Ngày | Phiên 1 (2 tiếng — Chiến thuật & Nạp cấu trúc) | Phiên 2 (2 tiếng — Luyện Nghe & Phản xạ) |
+| :--- | :--- | :--- |
+| **Thứ 2** | Bước 0 + Bước 1 (Mổ xẻ bài độc thoại Dạng 3 `概要理解` & kỹ thuật ghi chú 3 dòng) | Luyện nghe 4 bài Dạng 3 trong *Shinkanzen Choukai* + tóm tắt lại bằng 1 câu tiếng Nhật |
+| **Thứ 3** | Bước 0 + Bước 2 (Bảng 18 mẫu câu mở đầu, xin phép, nhờ vả & xin lỗi cho Dạng 4 `発話表現`) | Làm 3 câu đầu Bước 3 (Guided Drill) + luyện nói thành tiếng từng câu Dạng 4 |
+| **Thứ 4** | Bước 0 + Bước 2 (Phân biệt ranh giới Kính ngữ vs Thân mật theo quan hệ nhân vật trong tranh) | Làm 3 câu cuối Bước 3 + đọc lại [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) |
+| **Thứ 5** | Bước 0 + Rèn kỹ năng nghe đoạn kết bài độc thoại (`つまり`, `要するに`, `～と思います`) | Luyện nghe 6 câu Dạng 4 + Shadowing ngữ điệu lịch sự (lên giọng cuối câu hỏi) |
+| **Thứ 6** | Bước 0 + Ôn 5 nhóm câu hỏi quen thuộc của Dạng 3 (Chủ đề, Mục đích, Đánh giá, Quan điểm) | Làm trọn vẹn Bước 4 (Mini-test 5 câu Dạng 3 & Dạng 4) |
+| **Thứ 7** | Bước 0 + Ghi lỗi sai phân biệt `～ていただけませんか` vs `～てもいいですか` vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) | Bước 5: Dùng Prompt AI luyện nhập vai 5 tình huống Dạng 4 & tóm tắt Dạng 3 |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 0: Khởi động & Kéo lại trí nhớ (20p/ngày)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+1. **Xả 100% thẻ Anki đến hạn** (tập trung các động từ ghép & cặp Tự động từ / Tha động từ hay xuất hiện trong miêu tả tranh Dạng 4).
+2. **Phản xạ nhanh 5 câu Việt → Nhật** (tình huống giao tiếp thực tế cực hay ra ở Dạng 4):
+   1. Xin lỗi, tôi có thể mượn chiếc ghế trống này được không?
+   2. Vì hành lý nặng quá, bạn có thể giữ hộ tôi cửa thang máy một chút được không?
+   3. Xin lỗi, máy điều hòa hơi lạnh, anh/chị có thể tăng nhiệt độ lên một chút giúp tôi không?
+   4. Nói tóm lại, điều quan trọng nhất khi học ngoại ngữ là tiếp xúc với nó mỗi ngày.
+   5. Nếu anh/chị không phiền, tôi có thể chụp ảnh ở đây được không ạ?
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `作法`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さほう** · Phiên âm: `sa-hô:` — Nghĩa: **cách cư xử, phép lịch sự, phép tắc**
-</details>
+<summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-2. **Ôn lại:** `幸せ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しあわせ** · Phiên âm: `shi-a-wa-sê` — Nghĩa: **hạnh phúc, phước lành**
-</details>
+1. すみません、この空いている椅子、お借りしてもいいですか。(`sư-mi-ma-sên, kô-nô a-i-tê i-rư i-sư, ô-ka-ri shi-tê mô i: dê-sư ka`)
+2. 荷物が重いので、エレベーターのドアをちょっと押さえていてもらえますか。(`ni-mô-tsư ga ô-mô-i nô dê, ê-rê-bê:-ta: nô dô-a ô chôt-tô ô-sa-ê-tê i-tê mô-ra-ê-ma-sư ka`)
+3. すみません、エアコンが少し寒いんですが、温度を上げていただけませんか。(`sư-mi-ma-sên, ê-a-kôn ga sư-kô-shi sa-mư-i n dê-sư ga, ôn-dô ô a-gê-tê i-ta-da-kê-ma-sên ka`)
+4. **要するに**、外国語の勉強で一番大切なのは、毎日触れることだと思います。(`yô:-sư-rư ni, ga-i-kô-kư-gô nô bên-kiô: dê i-chi-ban ta-i-sê-tsư na nô wa, ma-i-ni-chi phư-rê-rư kô-tô da tô ô-mô-i-ma-sư`)
+5. よろしければ、ここで写真を撮ってもよろしいでしょうか。(`yô-rô-shi-kê-rê-ba, kô-kô dê sha-shin ô tôt-tê mô yô-rô-shi-i dê-shô:-ka`)
 
-3. **Ôn lại:** `就職`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅうしょく** · Phiên âm: `shư:-shô-kư` — Nghĩa: **tìm việc làm**
-</details>
-
-4. **Ôn lại:** `手術`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅじゅつ** · Phiên âm: `shư-jư-tsư` — Nghĩa: **phẫu thuật**
-</details>
-
-5. **Ôn lại:** `芝居`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しばい** · Phiên âm: `shi-ba-i` — Nghĩa: **vở kịch**
-</details>
-
-6. **Ôn lại:** `承認`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうにん** · Phiên âm: `shô:-nin` — Nghĩa: **công nhận, phê duyệt**
-</details>
-
-7. **Ôn lại:** `消防`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうぼう** · Phiên âm: `shô:-bô:` — Nghĩa: **chữa cháy, sở cứu hỏa**
-</details>
-
-8. **Ôn lại:** `説`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せつ** · Phiên âm: `sê-tsư` — Nghĩa: **lý thuyết**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `時期`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じき** · Phiên âm: `ji-ki` — Nghĩa: **thời gian, mùa, thời kỳ**
-</details>
-
-2. **Việt → Nhật:** *làm tốt*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **順調** (`じゅんちょう`) · Phiên âm: `jưn-chô:`
-</details>
-
-3. **Nhật → Việt:** `現す`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あらわす** · Phiên âm: `a-ra-wa-sư` — Nghĩa: **lộ ra**
-</details>
-
-4. **Việt → Nhật:** *biểu thức, chỉ dẫn, dấu hiệu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **現れ** (`あらわれ`) · Phiên âm: `a-ra-wa-rê`
-</details>
-
-5. **Nhật → Việt:** `現れる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あらわれる** · Phiên âm: `a-ra-wa-rê-rư` — Nghĩa: **xuất hiện (v.i.), trở nên hữu hình, để bày tỏ**
-</details>
-
-6. **Việt → Nhật:** *hơi thở*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **息** (`いき`) · Phiên âm: `i-ki`
-</details>
-
-7. **Nhật → Việt:** `延期`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えんき** · Phiên âm: `ên-ki` — Nghĩa: **sự hoãn lại**
-</details>
-
-8. **Việt → Nhật:** *dừng lại, kiềm chế, đè xuống*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **押える** (`おさえる`) · Phiên âm: `ô-sa-ê-rư`
-</details>
-
-9. **Nhật → Việt:** `泳ぎ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **およぎ** · Phiên âm: `ô-yô-gi` — Nghĩa: **bơi lội**
-</details>
-
-10. **Việt → Nhật:** *học kỳ (trường học)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **学期** (`がっき`) · Phiên âm: `gak-ki`
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **申** (5 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `shin / mô:-sư` · On: `しん` · Kun: `もう.す, もう.し-, さる` · Nghĩa: **Vinh dự, con khỉ, 3-5 giờ chiều, Cung hoàng đạo thứ chín của Trung Quốc**
-</details>
-
-2. Chữ **因** (6 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `in / yô-rư` · On: `いん` · Kun: `よ.る, ちな.む` · Nghĩa: **Nguyên nhân, nhân tố, liên quan, tùy thuộc**
-</details>
-
-3. Chữ **泳** (8 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `ê: / ô-yô-gư` · On: `えい` · Kun: `およ.ぐ` · Nghĩa: **Bơi**
-</details>
-
-4. Chữ **盗** (11 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `tô: / nư-sư-mư` · On: `とう` · Kun: `ぬす.む, ぬす.み` · Nghĩa: **Ăn trộm, cướp**
-</details>
-
-5. Chữ **産** (11 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `san / ư-mư` · On: `さん` · Kun: `う.む, う.まれる, うぶ-, む.す` · Nghĩa: **Sản phẩm, Gấu, Sinh con, Năng suất**
-</details>
-
-6. Chữ **腹** (13 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `phư-kư / ha-ra` · On: `ふく` · Kun: `はら` · Nghĩa: **Bụng, dạ dày**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thực tế — Kịch bản Dạng 3 (`概要理解`) & Tình huống Dạng 4 (`発話表現`)
 
-- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / Audio MP3 trong [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md) kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
-- **Tài liệu Ngữ pháp:** [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md)
+### 1.1. Mẫu Dạng 3 (`概要理解` — Không in sẵn đáp án, nghe cả bài rồi mới nghe câu hỏi!)
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **Tình huống:** Một người dẫn chương trình radio đang giới thiệu về một cuốn sách mới. *(Ghi chú nhanh 3 dòng ra nháp: Chủ đề là gì? Có điểm gì đặc biệt? Người nói đánh giá/khuyên gì?)*
+>
+> **アナウンサー：** 今日ご紹介するのは、「1日5分で片づく部屋」という本です。部屋をきれいにしたいけれど、忙しくて時間がないという人は多いですよね。この本には、休日にまとめて大掃除をするのではなく、毎日たった5分だけ「机の上だけ」「玄関だけ」と場所を決めて片づける方法が書かれています。私自身も片づけが苦手だったんですが、この方法を始めてから、不思議と部屋が散らからなくなりました。無理なく続けられるので、掃除が苦手な方にこそ、ぜひ読んでいただきたい一冊です。
+>
+> **Câu hỏi (chỉ đọc ở cuối băng):** この人はこの本について、何と言っていますか。
+> 1. 休日にまとめて大掃除をする方法が役に立つと言っている。
+> 2. 掃除が得意な人向けに書かれた専門的な本だと言っている。
+> 3. 毎日少しずつ続けられるので、片づけが苦手な人におすすめだと言っている。
+> 4. 部屋を片づけるには、毎日1時間以上かける必要があると言っている。
+
+**Cách chốt đáp án trong 5 giây:**
+- Đừng cố nhớ mọi chi tiết nhỏ! Tập trung vào **câu mở đầu** (Chủ đề: sách dọn phòng 5 phút/ngày) và **câu kết** (`無理なく続けられるので、掃除が苦手な方にこそ、ぜひ読んでいただきたい` → Khuyên người kém dọn dẹp nên đọc vì dễ duy trì mỗi ngày) → **Chọn 3**!
+
+### 1.2. Mẫu Dạng 4 (`発話表現` — Nhìn mũi tên & Chọn 1 câu mở lời)
+
+> **Mô tả tranh:** Bạn đang ở thư viện (người lạ ngồi đối diện). Bạn muốn mượn bút của nhân viên quầy lễ tân? Không — trong tranh có một người khách lạ đang đứng che mất bảng giờ tàu (`時刻表`), mũi tên chỉ vào **BẠN** muốn xem bảng giờ tàu đó.
+>
+> **3 phương án băng đọc:**
+> 1. すみません、ちょっとそこをどいてください。(Nói thẳng "tránh ra đi" → **Quá thô lỗ, LOẠI**)
+> 2. すみません、時刻表が見たいんですが。(Nói gián tiếp lịch sự "Xin lỗi, tôi muốn xem bảng giờ tàu ạ..." → **CHUẨN NHẬT, CHỌN!**)
+> 3. すみません、時刻表を見ていただけませんか。(Nhờ người ta xem hộ mình → **Sai đối tượng hành động, LOẠI**)
+
+---
+
+## Bước 2: Bóc tách từ khóa & Chiến thuật tránh bẫy Dạng 3 & Dạng 4
+
+### 2.1. 18 mẫu câu & tín hiệu "ăn điểm tuyệt đối" cho Dạng 3 & Dạng 4
+
+| STT | Cụm từ / Mẫu câu | Cách đọc | Phiên âm Việt | Dùng cho Dạng & Sắc thái chuẩn |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **要するに / つまり** | `ようするに / つまり` | `yô:-sư-rư ni / tsư-ma-ri` | **Dạng 3:** Nói tóm lại là... (ngay sau đây là ĐÁP ÁN!) |
+| 2 | **～と言われているが、実は…** | `～といわれているが、じつは` | `tô i-wa-rê-tê i-rư ga, ji-tsư wa` | **Dạng 3:** Người ta hay nói ~, nhưng thực ra... (đảo ý!) |
+| 3 | **～ではなく、～だ** | `～ではなく、～だ` | `dê wa na-kư, ... da` | **Dạng 3:** Không phải A, mà là B (chốt vế B) |
+| 4 | **～にこそおすすめ** | `～にこそおすすめ` | `ni kô-sô ô-sư-sư-mê` | **Dạng 3:** Chính người ~ mới càng nên dùng/đọc |
+| 5 | **～ていただけませんか** | `～ていただけませんか` | `tê i-ta-da-kê-ma-sên ka` | **Dạng 4:** Nhờ cấp trên / người lạ làm giúp (lịch sự cao) |
+| 6 | **～てもらえませんか** | `～てもらえませんか` | `tê mô-ra-ê-ma-sên ka` | **Dạng 4:** Nhờ bạn bè / đồng nghiệp làm giúp |
+| 7 | **～てもよろしいでしょうか** | `～てもよろしいでしょうか` | `tê mô yô-rô-shi-i dê-shô:-ka` | **Dạng 4:** Xin phép cấp trên / người lạ cho **MÌNH** làm |
+| 8 | **～させていただきたいんですが** | `～させていただきたいんですが` | `sa-sê-tê i-ta-da-ki-ta-i n dê-sư ga` | **Dạng 4:** Tôi xin phép được làm ~ (công sở, lịch sự cao) |
+| 9 | **～んですが…（bỏ lửng）** | `～んですが` | `n dê-sư ga` | **Dạng 4:** Trình bày hoàn cảnh để nhờ ngầm cực tự nhiên |
+| 10 | **お先に失礼します** | `おさきにしつれいします` | `ô-sa-ki ni shi-tsư-rê: shi-ma-sư` | **Dạng 4:** Xin phép về trước (nói với đồng nghiệp/sếp) |
+| 11 | **お疲れ様でした** | `おつかれさまでした` | `ô-tsư-ka-rê-sa-ma dê-shi-ta` | **Dạng 4:** Chào người cùng công ty khi xong việc |
+| 12 | **お邪魔します** | `おじゃまします` | `ô-ja-ma shi-ma-sư` | **Dạng 4:** Xin phép vào nhà / phòng người khác |
+| 13 | **お待たせしました** | `おまたせしました` | `ô-ma-ta-sê shi-ma-shi-ta` | **Dạng 4:** Xin lỗi đã để anh/chị phải chờ lâu |
+| 14 | **恐れ入りますが** | `おそれいりますが` | `ô-sô-rê-i-ri-ma-sư ga` | **Dạng 4:** Xin lỗi làm phiền (mở đầu câu nhờ người lạ/khách) |
+| 15 | **ちょっとよろしいでしょうか** | `ちょっとよろしいでしょうか` | `chôt-tô yô-rô-shi-i dê-shô:-ka` | **Dạng 4:** Anh/chị có rảnh một chút không ạ? (gọi sếp) |
+| 16 | **あいにく～まして** | `あいにく～まして` | `a-i-ni-kư ... ma-shi-tê` | **Dạng 4:** Tiếc là / thật không may... (từ chối lịch sự) |
+| 17 | **せっかくですが** | `せっかくですが` | `sêk-ka-kư dê-sư ga` | **Dạng 4:** Đã cất công mời/đề nghị nhưng... (từ chối khéo) |
+| 18 | **お気になさらないでください** | `おきになさらないでください` | `ô-ki ni na-sa-ra-na-i dê kư-da-sa-i` | **Dạng 4:** Anh/chị đừng để tâm nhé (đáp lại lời xin lỗi) |
+
+### 2.2. Chiến thuật vàng cho Dạng 3 & Dạng 4
+
+- **Dạng 3 (`概要理解`):**
+  - Vì trên giấy **trắng trơn không có chữ**, tuyệt đối không cố dịch từng câu! Hãy chia tờ nháp làm 3 mục ngắn: **`[Chủ đề]` — `[Bác bỏ / Đối lập]` — `[Câu chốt cuối]`**.
+  - Khi nghe thấy 4 đáp án băng đọc, dùng ngón tay gập loại trừ ngay các đáp án có chứa chi tiết **đã bị bác bỏ** (`～ではなく`).
+- **Dạng 4 (`発話表現`):**
+  - **Quy tắc 3 bước nhìn tranh trong 5 giây:** (1) Mũi tên chỉ vào **AI**? (2) Đối phương là **bạn bè**, **sếp**, hay **người lạ**? (3) Ai là người **THỰC HIỆN** hành động?
+  - **Cạm bẫy chết người của Dạng 4:** Nhầm giữa **mình xin phép làm** (`～てもいいですか`) và **nhờ đối phương làm** (`～てもらえませんか`). Ví dụ: Tranh vẽ bạn muốn *tự mình* mở cửa sổ → `開けてもいいですか`. Tranh vẽ bạn đang bận tay muốn *người kia* mở hộ → `開けてもらえますか`.
+
+---
+
+## Bước 3: Luyện tập có hướng dẫn (Guided Drill — 6 câu)
+
+Chọn đáp án đúng nhất cho từng tình huống (bấm giờ **5 phút**):
+
+1. **(Dạng 4)** Bạn đến nhà sếp chơi. Trước khi bước qua cửa vào trong nhà, bạn nói câu nào?
+   - A. 失礼しました。 | B. お邪魔します。 | C. いらっしゃいませ。
+2. **(Dạng 4)** Trong phòng họp có 1 chiếc ghế trống cạnh một người đồng nghiệp. Bạn muốn **tự mình** ngồi vào đó. Bạn nói gì?
+   - A. ここに座っていただけませんか。 | B. ここに座ってもいいですか。 | C. ここに座ってください。
+3. **(Dạng 4)** Bạn lỡ làm đổ cà phê lên bàn của trưởng phòng. Bạn xin lỗi ngay lập tức như thế nào?
+   - A. 申し訳ございません。すぐ拭きます。 | B. ごめんね、今すぐ拭くよ。 | C. お構いなく、拭いてください。
+4. **(Dạng 4)** Trên tàu đông người, bạn muốn xuống ga tiếp theo nhưng có người lạ đứng chắn trước cửa. Bạn nói thế nào cho lịch sự và tự nhiên?
+   - A. 邪魔ですから、降りさせてください。 | B. すみません、次、降ります。 | C. すみません、降りていただけませんか。
+5. **(Dạng 3 — Đọc nhanh 1 lần):**
+   > 最近は、紙の本ではなく電子書籍を読む人が増えている。軽くて持ち運びが便利だからだ。確かに移動中には電子書籍が便利だが、勉強や研究をするときは、ページをめくりながら全体を見渡せる紙の本の方が頭に入りやすいと感じる。だから私は、場面によって両方を使い分けるのが一番いいと思う。
+   - Ý kiến của người nói là gì?
+   - A. Nên chuyển hoàn toàn sang sách điện tử vì tiện mang theo.
+   - B. Sách giấy luôn tốt hơn sách điện tử trong mọi tình huống.
+   - C. Tốt nhất là dùng linh hoạt cả sách giấy và sách điện tử tùy theo hoàn cảnh.
+   - D. Sách điện tử giúp dễ nhớ bài hơn khi học tập và nghiên cứu.
+6. **(Dạng 4)** Sếp mời bạn đi uống rượu tối nay nhưng bạn có việc gia đình không đi được. Cách từ chối tinh tế nào đúng chuẩn công sở Nhật?
+   - A. 今夜は用事があるので、行けません。
+   - B. せっかくのお誘いですが、今夜はちょっと用事がありまして…。
+   - C. 行きたくないわけじゃないんですが、無理です。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary><b>Xem đáp án & giải thích chi tiết (Bước 3)</b></summary>
+
+1. **B (`お邪魔します`)** — Câu cố định khi bước vào nhà/phòng người khác. (`失礼しました` dùng khi ra về hoặc xin lỗi việc đã làm).
+2. **B (`ここに座ってもいいですか`)** — Hành động **mình** tự ngồi → dùng xin phép `～てもいいですか`. A sai vì thành nhờ người kia ngồi hộ!
+3. **A** — Với trưởng phòng bắt buộc dùng kính ngữ (`申し訳ございません`). B quá suồng sã; C sai nghĩa.
+4. **B (`すみません、次、降ります`)** — Cách nói cực chuẩn của người Nhật khi muốn xin đường xuống tàu. A thô lỗ; C sai nghĩa (nhờ người ta xuống hộ!).
+5. **C** — Câu chốt cuối sau `だから私は`: `場面によって両方を使い分けるのが一番いい` (dùng phân chia cả hai tùy tình huống).
+6. **B** — Mở đầu cảm ơn lời mời (`せっかくのお誘いですが`) + nêu lý do bỏ lửng (`用事がありまして…`) là chuẩn mực từ chối lịch sự bậc nhất.
+
+</details>
+
+---
+
+## Bước 4: Thực hành độc lập — Mini-test 5 câu (Dạng 3 & Dạng 4)
+
+1. **(Dạng 3 — Bài phát biểu ngắn):**
+   > 会社の会議が長引く原因の多くは、目的がはっきりしないまま話し合いを始めてしまうことにある。参加者全員が「今日、何を決めるのか」を事前に共有しておけば、無駄な議論が減り、短い時間でも質の高い結論が出せるはずだ。会議の時間を減らすには、まず事前の準備を見直す必要がある。
+   *Câu hỏi:* この人が一番言いたいことは何ですか。
+   - A. Nên hủy bỏ toàn bộ các cuộc họp dài trong công ty.
+   - B. Cần xem xét lại khâu chuẩn bị và chia sẻ rõ mục tiêu trước cuộc họp để giảm thời gian họp.
+   - C. Càng nhiều người tham gia họp thì kết luận càng chất lượng.
+   - D. Thời gian họp dài là điều không thể tránh khỏi.
+
+2. **(Dạng 3 — Hội thoại đánh giá):**
+   > **男：** 駅前に新しくできたカフェ、行ってみた？
+   > **女：** うん、昨日行ってきたよ。店内はおしゃれで落ち着くし、Wi-Fiも速くて作業しやすかった。ただ、コーヒー1杯700円は毎日通うにはちょっと高いかな。特別な日にゆっくりしたいときならいいかもね。
+   *Câu hỏi:* 女の人は新しいカフェについて、どう思っていますか。
+   - A. Giá rất rẻ nên muốn đến làm việc mỗi ngày.
+   - B. Không gian đẹp và tiện làm việc, nhưng giá hơi cao nên chỉ hợp đi vào dịp đặc biệt.
+   - C. Wi-Fi quá chậm nên sẽ không quay lại nữa.
+   - D. Cà phê không ngon nhưng đồ ăn rất rẻ.
+
+3. **(Dạng 4)** Bạn làm rơi bút xuống gần chân một người lạ trong quán cà phê và không với tới được. Bạn nhờ người đó nhặt giúp thế nào?
+   - A. すみません、そのペンを取っていただけませんか。
+   - B. すみません、そのペンを取ってもいいですか。
+   - C. すみません、そのペンを取ってあげましょうか。
+
+4. **(Dạng 4)** Bạn thấy một cụ già đang xách 2 túi đồ rất nặng lên cầu thang. Bạn muốn chủ động xách giúp cụ. Bạn nói gì?
+   - A. お荷物、お持ちしましょうか。
+   - B. お荷物、持っていただけませんか。
+   - C. お荷物、持ってくださいませんか。
+
+5. **(Dạng 4)** Bạn muốn về nhà sớm hơn thường lệ 1 tiếng vì bị đau đầu. Bạn xin phép trưởng phòng thế nào?
+   - A. 頭が痛いので、早く帰りますね。
+   - B. 申し訳ないんですが、少し体調が悪いので、早退させていただいてもよろしいでしょうか。
+   - C. 体調が悪いので、早く帰っていただけませんか。
+
+<details>
+<summary><b>Xem đáp án & phân tích bẫy (Mini-test Bước 4)</b></summary>
+
+1. **B** — Chốt ở câu cuối: `まず事前の準備を見直す必要がある` (trước tiên cần xem lại khâu chuẩn bị trước họp).
+2. **B** — Khen không gian & Wi-Fi (`おしゃれ`, `Wi-Fiも速い`), chê giá cao (`ちょっと高い`), chốt bằng `特別な日に～ならいいかも`.
+3. **A** — Nhờ người lạ làm hộ → `～ていただけませんか`. B là mình tự nhặt; C là mình nhặt hộ họ!
+4. **A (`お荷物、お持ちしましょうか`)** — Đề nghị mình làm giúp người trên (`お＋Vます＋しましょうか`). B và C là nhờ cụ già xách hộ mình!
+5. **B** — `早退させていただいてもよろしいでしょうか` (Tôi xin phép được về sớm có được không ạ?). A quá cộc lốc; C sai chủ thể hành động.
+
+</details>
+
+---
+
+## Bước 5: Kiểm tra, Ghi sổ lỗi sai & Prompt AI luyện Dạng 3 & 4
+
+- [ ] Đạt **≥ 4/5 câu** ở Mini-test Bước 4, không bị nhầm chủ thể giữa `～てもいいですか` (mình làm), `～ましょうか` (mình giúp) và `～ていただけませんか` (nhờ họ làm).
+- [ ] Ghi lại các mẫu câu phát ngôn tình huống hay nhầm vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md).
+
+<details>
+<summary><b>Prompt AI: Luyện 5 tình huống Dạng 4 (発話表現) & 1 bài độc thoại Dạng 3 (概要理解)</b></summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N3. Hôm nay mình học mục tiêu: Tuần 42.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Hãy đóng vai giám khảo JLPT N3 kiểm tra tôi kỹ năng Nghe hiểu Dạng 3 và Dạng 4:
+1. Tạo 1 đoạn độc thoại tiếng Nhật dài khoảng 5–6 câu về chủ đề đời sống/công việc (chưa đưa câu hỏi). Sau khi tôi tóm tắt ý chính bằng 1 câu tiếng Nhật, hãy nhận xét độ chính xác.
+2. Mô tả 4 tình huống giao tiếp thực tế (ghi rõ quan hệ: bạn bè / sếp / khách hàng / người lạ) để tôi tự gõ ra 1 câu phát ngôn tiếng Nhật phù hợp nhất theo chuẩn Dạng 4 (発話表現).
+3. Chấm điểm từng câu tôi viết, sửa thành câu tự nhiên nhất theo chuẩn JLPT N3 và kèm phiên âm đọc theo tiếng Việt cho các cụm từ mới (không dùng Hán-Việt, không dùng Romaji).
 ```
+
 </details>
-
----
-
-[← Tuần 41](./tuan-41.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 43 →](./tuan-43.md)

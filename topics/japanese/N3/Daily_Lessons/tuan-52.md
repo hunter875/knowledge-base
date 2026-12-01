@@ -1,59 +1,204 @@
 # N3 — Tuần 52 (Chốt cổng N3)
 
-[← Tuần 51](./tuan-51.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành cấp độ!)*
+[← Tuần 51](./tuan-51.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành trọn lộ trình 12 tháng: 0 → N3!)*
 
-> **Mục tiêu trọng tâm:** Thi thử tổng kết cuối cùng → **Đạt chuẩn N3 toàn diện (Thi đỗ + Giao tiếp vững)!**
-
----
-
-## 1. Checklist Thực hành 6 Ngày Trong Tuần (4 tiếng/ngày — Chủ Nhật nghỉ/ôn nhẹ)
-
-- [ ] **Phiên 1 — 00–20p/ngày:** Ôn hết thẻ **Anki** đến hạn + làm mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~1 từ + 1 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 0 từ · 0 Kanji)*.
-- [ ] **Phiên 1 — 75–120p/ngày:** Học ngữ pháp trọng tâm ở Mục 2.3 & mở rộng tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
-- [ ] **Phiên 2 — 00–45p/ngày:** Tự đặt 15 câu ứng dụng + Đọc 1 bài *NHK News Web Easy* (kể lại miệng).
-- [ ] **Phiên 2 — 45–80p/ngày:** Luyện Nghe + Shadowing theo hướng dẫn Mục 4.
-- [ ] **Phiên 2 — 80–110p/ngày:** Luyện Nói trình bày quan điểm / Viết 8–10 câu ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
-- [ ] **Phiên 2 — 110–120p/ngày:** Ghi lỗi sai vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) & nhờ AI chấm lỗi bằng Prompt ở Mục 5.
+> **Mục tiêu trọng tâm:** **0 từ mới — thuần luyện đề, vá lỗi & tăng phản xạ!** **Thi thử tổng kết Đề thi thử N3 số 10** (Audio MP3 — chuẩn 140 phút) + **Kiểm tra đầu ra giao tiếp 15 phút** + hoàn tất **Checklist 10 tiêu chí tốt nghiệp N3** → **Đạt chuẩn JLPT N3 toàn diện (Nghe – Nói – Đọc – Viết)!**
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Lịch trình Tuần Chốt cổng 52 (Tối ưu phong độ — Không quá tải)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+| Ngày | Phiên 1 (Sáng/Trưa) | Phiên 2 (Tối) |
+| :---: | :--- | :--- |
+| **Thứ 2** | Xả Anki (20p) + Đọc lại tờ A4 "Tử huyệt cá nhân" (40p) + Nghe Podcast 1.0x thư giãn (30p) | Nghỉ ngơi nhẹ, kiểm tra lại đồng hồ bấm giờ, tai nghe và phiếu tô đáp án cho ngày mai |
+| **Thứ 3** | **THI THỬ TỔNG KẾT ĐỀ SỐ 10** (Đủ 140 phút chuẩn phòng thi JLPT) | Chấm điểm Đề 10 + Điền Bảng tổng kết 10 đề + Tự thưởng cho bản thân! |
+| **Thứ 4** | Xả Anki (20p) + Mổ xẻ kỹ từng câu sai cuối cùng của Đề 10 + Đóng sổ `Error Log` (90p) | Chuẩn bị tâm thế cho bài Kiểm tra đầu ra giao tiếp 15 phút ngày mai |
+| **Thứ 5** | Xả Anki (20p) + **KIỂM TRA ĐẦU RA GIAO TIẾP 15 PHÚT** với AI Giám khảo (Hội thoại + Quan điểm + Keigo) | Nhận điểm chấm đầu ra, xem lại bản ghi hội thoại và ghi nhận sự tiến bộ sau 12 tháng |
+| **Thứ 6** | Xả Anki (20p) + Viết bài tổng kết 150–200 chữ tiếng Nhật kể hành trình học tiếng Nhật 1 năm qua | Làm 5 câu "tử huyệt" cuối cùng Bước 5 + Rà soát **Checklist 10 tiêu chí tốt nghiệp N3** |
+| **Thứ 7** | Hoàn tất Checklist tốt nghiệp N3 + Lập kế hoạch duy trì / bước lên **JLPT N2** | **Lễ Tốt nghiệp N3 cá nhân — Nghỉ ngơi trọn vẹn!** |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 0: Khởi động & Xả Anki + 5 Câu Phản xạ "Chốt hạ" N3
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+> **Quy tắc Tuần 52:** Giữ đầu óc nhẹ nhàng, tự tin. Xả sạch thẻ Anki đến hạn trong 15–20 phút, sau đó trả lời miệng 5 câu phản xạ tổng hợp dưới đây (mỗi câu 4 giây):
 
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
+1. **Phản xạ 1 (Đọc hiểu):** Trong bài đọc N3, cụm `～といっても過言ではない` hoặc `～に違いない` thể hiện mức độ chắc chắn của tác giả như thế nào?
+<details>
+<summary>Xem đáp án</summary>
+
+- **Mức độ chắc chắn rất cao:** `～に違いない` (`ni chi-ga-i na-i` — chắc chắn không sai vào đâu được); `～といっても過言ではない` (`tô it-tê mô ka-gôn đê-wa na-i` — nói là ~ cũng không hề quá lời).
+</details>
+
+2. **Phản xạ 2 (Keigo công sở):** Khi muốn xin phép sếp về trước vì đã xong việc, nói câu chuẩn người Nhật như thế nào?
+<details>
+<summary>Xem đáp án</summary>
+
+- **Câu chuẩn:** `お先に失礼いたします。` (`ô-sa-ki ni shi-tsư-rê-i i-ta-shi-ma-sư` — Tôi xin phép về trước ạ).
+</details>
+
+3. **Phản xạ 3 (Nghe hiểu):** Nghe thấy `せっかく誘ってくれたのに、ごめんね。`, kết quả lời mời là gì?
+<details>
+<summary>Xem đáp án</summary>
+
+- **Từ chối lời mời** (`sêk-ka-kư sa-sôt-tê kư-rê-ta nô-ni, gô-mên-nê` — Đã mất công rủ mình thế mà xin lỗi nhé [mình không đi được]).
+</details>
+
+4. **Phản xạ 4 (Phản xạ quan điểm):** Dịch nhanh: *"Dù học ngoại ngữ rất vất vả, nhưng nhờ kiên trì mỗi ngày mà tôi đã có thể tự tin hơn."*
+<details>
+<summary>Xem đáp án</summary>
+
+- **Câu chuẩn:** `外国語の勉強は大変ですが、毎日続けたおかげで、自信がつきました。`
+- **Phiên âm Việt:** `ga-i-kô-kư-gô nô bên-kiô:-wa ta-i-hên đê-sư-ga, ma-i-ni-chi tsư-zư-kê-ta ô-ka-gê-đê, ji-shin ga tsư-ki-ma-shi-ta.`
+</details>
+
+5. **Phản xạ 5 (Chữ Hán dễ nhầm):** Đọc nhanh 2 từ: `確認` và `確率`?
+<details>
+<summary>Xem đáp án</summary>
+
+- `確認` (`かくにん` — `ka-kư-nin`): xác nhận.
+- `確率` (`かくりつ` — `ka-kư-ri-tsư`): xác suất.
+</details>
+
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Thi thử Tổng kết Chuẩn JLPT N3 — Đề số 10 (Final Mock Exam)
 
-- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / Audio MP3 trong [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md) kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
-- **Tài liệu Ngữ pháp:** [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md)
+> **Bài thi quyết định:** Làm trọn vẹn **Đề thi thử N3 số 10** trong đúng **140 phút** không gián đoạn, nghe Audio MP3 đúng 1 lượt duy nhất. Đây là thước đo chính xác nhất năng lực thực chiến của bạn trước kỳ thi JLPT N3 chính thức.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Đề thi Tổng kết Thứ 3:** [Đề thi thử N3 số 10](../10_Mock_Exams/de-thi-thu-n3-so-10.md) *(kèm Audio MP3)*
+- **Đối chiếu toàn bộ hành trình 10 đề:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+
+---
+
+## Bước 2: Bảng Tổng kết Điểm Đề 10 & Đánh giá Năng lực Sau 10 Đề
+
+| Kỹ năng | Điểm Đề 10 (/60) | Chuẩn đỗ JLPT | Chuẩn tốt nghiệp xuất sắc | Trạng thái |
+| :--- | :---: | :---: | :---: | :---: |
+| **Từ vựng & Kanji** | `___ / 60` | ≥ 19 | ≥ 42 | `[ ] Đạt` |
+| **Ngữ pháp & Đọc hiểu** | `___ / 60` | ≥ 19 | ≥ 40 | `[ ] Đạt` |
+| **Nghe hiểu** | `___ / 60` | ≥ 19 | ≥ 40 | `[ ] Đạt` |
+| **TỔNG ĐIỂM ĐỀ 10** | **`___ / 180`** | **≥ 95 / 180** | **≥ 122 / 180** | **`[ ] TỐT NGHIỆP N3`** |
+
+> **Cách đọc kết quả Đề 10:**
+> - **≥ 125/180 (không phần nào < 38):** Bạn đã **vượt chuẩn N3 vững chắc**, hoàn toàn tự tin đi thi thật và sẵn sàng chuyển tiếp lên N2.
+> - **105 – 124/180:** Đã **đạt chuẩn đỗ N3 an toàn**. Dành thêm 1 tuần ôn lại riêng kỹ năng có điểm thấp nhất trước ngày thi thật.
+> - **< 105/180 hoặc có kỹ năng < 28:** Đừng vội nhảy lên N2! Hãy quay lại mổ xẻ kỹ `Error Log` và làm lại 2 đề điểm thấp nhất để vá chắc nền tảng.
+
+---
+
+## Bước 3: Kiểm tra Đầu ra Giao tiếp 15 Phút & Viết Tổng kết
+
+Bài thi giấy JLPT không chấm Nói và Viết, nhưng chuẩn tốt nghiệp của lộ trình này yêu cầu bạn **dùng được tiếng Nhật thực sự trong công việc và đời sống**:
+
+1. **Kiểm tra Nói 15 phút (Thứ 5):** Gồm 3 phần liên tiếp (5 phút/phần) chạy trực tiếp với AI Giám khảo ở Bước 4:
+   - *Phần A (5 phút):* Tự giới thiệu & kể về công việc / mục tiêu học tiếng Nhật (dùng lịch sự thể `です・ます` kết hợp Keigo cơ bản — tham chiếu [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md)).
+   - *Phần B (5 phút):* Trình bày quan điểm 1 chủ đề xã hội/công nghệ bất kỳ và trả lời 2 câu hỏi phản biện (tham chiếu [5 Bài Trình bày Quan điểm N3](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md)).
+   - *Phần C (5 phút):* Đóng vai tình huống công sở Horenso (báo cáo sự cố, xin xác nhận hoặc từ chối lịch sự).
+2. **Bài Viết tốt nghiệp (Thứ 6):** Viết 1 bài ngắn 150–200 chữ theo phong cách [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md) với chủ đề *"Điều tôi đã học được sau 1 năm chinh phục tiếng Nhật N3"*, soát lại chữ Hán theo [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
+
+---
+
+## Bước 4: Prompt AI Giám khảo — Kỳ thi Đầu ra Giao tiếp N3 Toàn diện (15 Phút)
+
+Đóng dấu hoàn tất [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) và dùng Prompt dưới đây để thực hiện bài kiểm tra đầu ra cuối cùng:
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI Giám khảo — Thi Đầu ra Giao tiếp N3 (15 phút)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N3. Hôm nay mình học mục tiêu: Tuần 52 (Chốt cổng N3).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là Giám khảo chấm thi đầu ra Giao tiếp tiếng Nhật chuẩn JLPT N3 (tương đương B1). Hôm nay là Tuần 52 — buổi kiểm tra tốt nghiệp lộ trình 12 tháng (0 → N3) của mình.
+
+Hãy phỏng vấn mình 100% bằng tiếng Nhật qua 3 phần (mỗi phần 3-4 lượt hỏi đáp, chỉ hỏi từng câu một và chờ mình trả lời):
+- Phần 1: Giới thiệu bản thân, công việc và lý do học tiếng Nhật.
+- Phần 2: Đưa ra 1 chủ đề xã hội hoặc công nghệ (VD: Làm việc từ xa / AI / Cân bằng công việc - cuộc sống), yêu cầu mình nêu quan điểm và hỏi thêm 2 câu phản biện.
+- Phần 3: Tình huống công sở (bạn đóng vai sếp/khách hàng người Nhật, yêu cầu mình báo cáo tiến độ hoặc xử lý lịch hẹn bằng Keigo phù hợp).
+
+Sau khi kết thúc Phần 3, hãy chấm điểm tốt nghiệp cho mình theo 4 tiêu chí (thang 10):
+1. Độ trôi chảy & phản xạ
+2. Độ chính xác ngữ pháp N3 & trợ từ
+3. Khả năng dùng Kính ngữ (Keigo) & sắc thái tự nhiên
+4. Khả năng lập luận & xử lý tình huống
+Kèm theo nhận xét tổng kết: Mình đã ĐẠT chuẩn tốt nghiệp N3 chưa, và 3 điểm nên tập trung nhất khi bước lên N2.
+
+Hãy bắt đầu Phần 1 ngay nhé!
 ```
 </details>
 
 ---
 
-[← Tuần 51](./tuan-51.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành cấp độ!)*
+## Bước 5: Cổng Chốt N3 — 5 Câu "Tử huyệt" Cuối cùng & Checklist 10 Tiêu chí Tốt nghiệp N3
+
+### 5.1. 5 Câu "Tử huyệt" Tổng hợp Cuối cùng
+
+1. **Tử huyệt 1 (Ngữ pháp):** 何度注意しても、彼は同じミスを繰り返す（　　　）。
+   - A. ばかりだ　B. わけがない　C. はずがない　D. ことにしている
+<details>
+<summary>Xem đáp án</summary>
+
+- **Đáp án đúng:** **A. ばかりだ** (`ba-ka-ri đa` — cứ lặp đi lặp lại mãi cùng một lỗi dù nhắc bao nhiêu lần).
+</details>
+
+2. **Tử huyệt 2 (Từ vựng):** 会議の時間が変更になったことを、全員に（　　　）しておいてください。
+   - A. 連絡　B. 連続　C. 関係　D. 関心
+<details>
+<summary>Xem đáp án</summary>
+
+- **Đáp án đúng:** **A. 連絡** (`れんらく` — `rên-ra-kư` — liên lạc/thông báo trước cho tất cả mọi người).
+</details>
+
+3. **Tử huyệt 3 (Kính ngữ):** お忙しいところ、お時間を（　　　）ありがとうございます。
+   - A. いただき　B. くださり　C. なさり　D. 申し上げ
+<details>
+<summary>Xem đáp án</summary>
+
+- **Đáp án đúng:** **A. いただき** (`ô-ji-kan ô i-ta-đa-ki a-ri-ga-tô: gô-za-i-ma-sư` — Cảm ơn ngài đã dành thời gian giữa lúc bận rộn ạ).
+</details>
+
+4. **Tử huyệt 4 (Đọc hiểu kết nối):** この方法はコストが低い。（　　　）、時間がかかりすぎるという欠点がある。
+   - A. 一方　B. つまり　C. したがって　D. そのため
+<details>
+<summary>Xem đáp án</summary>
+
+- **Đáp án đúng:** **A. 一方** (`いっぽう` — `ip-pô:` — mặt khác, tuy nhiên — nối giữa ưu điểm và nhược điểm).
+</details>
+
+5. **Tử huyệt 5 (Phản xạ Nghe/Nói):** Khi sếp khen công việc mình làm tốt: `よく頑張ってくれたね。ありがとう。` — Câu đáp công sở chuẩn mực nhất là?
+   - A. どういたしまして。　B. とんでもないです。ありがとうございます。　C. こちらこそ、お願いします。　D. 気にしないでください。
+<details>
+<summary>Xem đáp án</summary>
+
+- **Đáp án đúng:** **B. とんでもないです。ありがとうございます。** (`tôn-đê-mô-na-i đê-sư. A-ri-ga-tô: gô-za-i-ma-sư` — Không có gì đâu ạ [khiêm tốn], em cảm ơn sếp ạ).
+</details>
+
+---
+
+### 5.2. Checklist 10 Tiêu chí Tốt nghiệp JLPT N3 Toàn diện
+
+Đánh dấu `[x]` từng tiêu chí. Khi đạt tối thiểu **8/10 tiêu chí** (bắt buộc có tiêu chí #1, #2, #3), chúc mừng bạn đã **chính thức tốt nghiệp N3**!
+
+- [ ] **1. Điểm thi thử Đề số 10 đạt ≥ 115/180** (và không kỹ năng nào dưới 32/60) trong điều kiện bấm giờ chuẩn 140 phút.
+- [ ] **2. Trung bình 5 đề gần nhất (Đề 06 → Đề 10) đạt ≥ 110/180**, phong độ ổn định, không phụ thuộc may mắn.
+- [ ] **3. Quản trị thời gian chuẩn:** Hoàn thành trọn vẹn Phần 2 (Ngữ pháp + Đọc hiểu) trong 70 phút, không phải khoanh bừa nguyên bài đọc vì hết giờ.
+- [ ] **4. Anki sạch tồn đọng:** Duy trì `Review = 0`, thuộc chắc bộ từ vựng & ~650 Kanji cốt lõi từ N5 → N3, phân biệt rõ 35 cặp Kanji dễ nhầm.
+- [ ] **5. Làm chủ 35 mẫu Ngữ pháp N3 cốt lõi:** Không còn nhầm các cặp kinh điển (`わけだ/わけではない`, `によって/にとって`, `うちに/間に`, `おかげで/せいで`).
+- [ ] **6. Nghe hiểu tốc độ thực tế 1.0x:** Nghe hiểu ≥ 75% nội dung hội thoại tự nhiên (bao gồm văn nói rút gọn `～ちゃう・～てる・～なきゃ` và bẫy từ chối gián tiếp).
+- [ ] **7. Đọc hiểu độc lập:** Đọc hiểu tin tức *NHK News Web Easy* và bài Trung văn N3 mà không cần dịch từng chữ sang tiếng Việt.
+- [ ] **8. Giao tiếp liên tục 15 phút:** Hoàn thành bài phỏng vấn đầu ra 15 phút với AI Giám khảo đạt điểm trung bình **≥ 7.5/10**.
+- [ ] **9. Ứng dụng Keigo – Horenso công sở:** Biết cách báo cáo tiến độ/sự cố, viết email xác nhận/xin lỗi và phân biệt đúng Tôn kính ngữ – Khiêm nhường ngữ.
+- [ ] **10. Sở hữu "Sổ Lỗi Sai N3" đã được vá sạch:** Đã làm lại đúng ≥ 90% các câu từng sai trong 10 đề thi thử.
+
+---
+
+### Lời khuyên Bước tiếp lên JLPT N2 (Chặng đường Tiếp theo)
+
+Chúc mừng bạn đã đi trọn hành trình **52 tuần (12 tháng) từ con số 0 đến JLPT N3** — đây là cột mốc chuyển mình khó nhất của người học tiếng Nhật (từ sơ cấp bước vào thế giới tiếng Nhật thực dụng)! Khi sẵn sàng bước lên **N2**, hãy ghi nhớ 4 nguyên tắc vàng:
+
+1. **Nghỉ ngơi 1–2 tuần trước khi vào N2:** Duy trì xả Anki 15 phút/ngày và xem 1 video/podcast tiếng Nhật giải trí để não bộ tiêu hóa toàn bộ kiến thức N3.
+2. **Đổi nguyên liệu đầu vào sang tiếng Nhật "thật" (Native Input):** Bắt đầu chuyển từ *NHK News Web Easy* sang báo Nhật gốc (*Yahoo! Japan News*, *NHK News*), YouTube/Podcast người Nhật nói tốc độ tự nhiên (1.0x) về lĩnh vực bạn thích (IT, kinh tế, đời sống).
+3. **Thay đổi cách học Ngữ pháp & Từ vựng lên N2:** Từ vựng N2 nhiều từ đồng nghĩa Hán–Nhật (Kango) và ngữ pháp văn viết trang trọng (`～に伴って`, `～に際して`, `～ざるを得ない`). Hãy học qua **ngữ cảnh câu chuyện & bài đọc dài** thay vì học vẹt từng từ rời rạc.
+4. **Nâng cấp phản xạ công việc:** Nếu mục tiêu là IT/BrSE hoặc làm việc tại Nhật, hãy kết hợp luyện **đọc tài liệu kỹ thuật/email thực tế** và duy trì **Shadowing 15–20 phút/ngày** — đó là đòn bẩy giúp bạn chinh phục N2 trong 6–9 tháng tiếp theo!
+
+---
+
+[← Tuần 51](./tuan-51.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành trọn lộ trình 12 tháng: 0 → N3!)*

@@ -2,56 +2,179 @@
 
 [← Tuần 49](./tuan-49.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 51 →](./tuan-51.md)
 
-> **Mục tiêu trọng tâm:** Đề thi thử N3 số 6 + rà soát toàn bộ Kanji hay nhầm mặt chữ.
+> **Mục tiêu trọng tâm:** **0 từ mới — thuần luyện đề, vá lỗi & tăng phản xạ!** Thi thử bấm giờ chuẩn JLPT **Đề thi thử N3 số 09** (Audio MP3) + rà soát toàn bộ **35 Cặp Kanji dễ nhầm** để khóa chặt điểm tuyệt đối phần Từ vựng – Chữ Hán.
 
 ---
 
-## 1. Checklist Thực hành 6 Ngày Trong Tuần (4 tiếng/ngày — Chủ Nhật nghỉ/ôn nhẹ)
+## Lịch trình Thực chiến Tuần 50 (4 tiếng/ngày · Thứ 2 → Thứ 7 · Chủ Nhật nghỉ phục hồi)
 
-- [ ] **Phiên 1 — 00–20p/ngày:** Ôn hết thẻ **Anki** đến hạn + làm mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~1 từ + 1 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 0 từ · 0 Kanji)*.
-- [ ] **Phiên 1 — 75–120p/ngày:** Học ngữ pháp trọng tâm ở Mục 2.3 & mở rộng tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
-- [ ] **Phiên 2 — 00–45p/ngày:** Tự đặt 15 câu ứng dụng + Đọc 1 bài *NHK News Web Easy* (kể lại miệng).
-- [ ] **Phiên 2 — 45–80p/ngày:** Luyện Nghe + Shadowing theo hướng dẫn Mục 4.
-- [ ] **Phiên 2 — 80–110p/ngày:** Luyện Nói trình bày quan điểm / Viết 8–10 câu ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
-- [ ] **Phiên 2 — 110–120p/ngày:** Ghi lỗi sai vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) & nhờ AI chấm lỗi bằng Prompt ở Mục 5.
-
----
-
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
-
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+| Ngày | Phiên 1 (120 phút — Sáng/Trưa) | Phiên 2 (120 phút — Tối) |
+| :---: | :--- | :--- |
+| **Thứ 2** | Xả Anki (25p) + Rà soát Cặp Kanji #01 → #12 (phân biệt bộ thủ & cách đọc) (95p) | Đọc lướt 2 bài Trung văn N3 bắt chữ Hán nhanh (60p) + Shadowing 30p + Ôn nhanh (30p) |
+| **Thứ 3** | Xả Anki (25p) + Rà soát Cặp Kanji #13 → #24 + Tự kiểm tra viết tay/nhận mặt (95p) | Luyện Đọc – Nghe các câu từng mất điểm vì nhầm chữ Hán/âm gần giống (120p) |
+| **Thứ 4** | **THI THỬ BẤM GIỜ ĐỀ SỐ 09** (140 phút chuẩn phòng thi) | Chấm điểm Đề 09 + Điền Ma trận điểm + Mổ xẻ lỗi sai (100p) |
+| **Thứ 5** | Xả Anki (25p) + Rà soát Cặp Kanji #25 → #35 (hoàn tất 35/35 cặp) (95p) | Mổ xẻ lỗi Đọc & Nghe Đề 09 + Cập nhật `Error Log` (120p) |
+| **Thứ 6** | Xả Anki (25p) + Kiểm tra nhanh ngẫu nhiên 35 cặp Kanji (tốc độ 3 giây/cặp) (95p) | Luyện nói trình bày quan điểm 5 phút + Viết 1 đoạn 10 câu (120p) |
+| **Thứ 7** | Xả Anki (25p) + Làm lại toàn bộ câu sai của Đề 09 (95p) | Làm 5 câu "tử huyệt" Kanji Bước 5 + Chấm phản xạ với AI Giám khảo (120p) |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 0: Khởi động & Xả Anki + 5 Câu Phản xạ Kanji "Sinh đôi" Tốc độ cao
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+> **Quy tắc 0 từ mới:** Xả sạch 100% thẻ Anki đến hạn trong 20–25 phút. Kiểm tra phản xạ nhận mặt chữ Hán giống nhau (nhìn mặt chữ, đọc ngay trong **3 giây**):
 
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
+1. **Phản xạ 1:** Phân biệt `待つ` và `持つ`?
+<details>
+<summary>Xem đáp án</summary>
+
+- `待つ` (`まつ` — `ma-tsư`): **chờ đợi** (bộ Xích `彳` — bước chân).
+- `持つ` (`もつ` — `mô-tsư`): **cầm, nắm, mang** (bộ Thủ `扌` — bàn tay).
+</details>
+
+2. **Phản xạ 2:** Phân biệt `特` và `持` trong `特別` và `気持ち`?
+<details>
+<summary>Xem đáp án</summary>
+
+- `特別` (`とくべつ` — `tô-kư-bê-tsư`): **đặc biệt** (bộ Ngưu `牜`).
+- `気持ち` (`きもち` — `ki-mô-chi`): **tâm trạng, cảm giác** (bộ Thủ `扌`).
+</details>
+
+3. **Phản xạ 3:** Phân biệt `未` và `末` trong `未来` và `週末`?
+<details>
+<summary>Xem đáp án</summary>
+
+- `未来` (`みらい` — `mi-ra-i`): **tương lai** (`未` nét ngang **trên ngắn hơn** — "chưa tới").
+- `週末` (`しゅうまつ` — `shư:-ma-tsư`): **cuối tuần** (`末` nét ngang **trên dài hơn** — "cuối cùng").
+</details>
+
+4. **Phản xạ 4:** Phân biệt `晴れる` và `素晴らしい`?
+<details>
+<summary>Xem đáp án</summary>
+
+- `晴れる` (`はれる` — `ha-rê-rư`): **trời quang, nắng đẹp** (có bộ Nhật `日` — mặt trời).
+- `素晴らしい` (`すばらしい` — `sư-ba-ra-shi:`): **tuyệt vời** (chữ `素`).
+</details>
+
+5. **Phản xạ 5:** Phân biệt `貸す` và `借りる` (cặp hay lộn ngược nhất khi đi thi)?
+<details>
+<summary>Xem đáp án</summary>
+
+- `貸す` (`かす` — `ka-sư`): **cho mượn** (bên trên là chữ `代`, bên dưới là `貝` tiền).
+- `借りる` (`かりる` — `ka-ri-rư`): **đi mượn** (có bộ Nhân đứng `亻` — người đi vay mượn).
+</details>
+
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Thi thử Bấm giờ Chuẩn JLPT N3 — Đề số 09
 
-- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / Audio MP3 trong [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md) kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
-- **Tài liệu Ngữ pháp:** [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md)
+> **Cột mốc Đề 09/10:** Chỉ còn đúng 1 đề tổng kết ở Tuần 52. Hãy thi Đề 09 với tâm thế **đây chính là ngày thi thật JLPT**: ngồi thẳng lưng, đúng giờ, không uống nước/xem điện thoại giữa giờ, tô đáp án ra giấy.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Đề thi Thứ 4:** [Đề thi thử N3 số 09](../10_Mock_Exams/de-thi-thu-n3-so-09.md) *(kèm Audio MP3)*
+- **Kho đề tổng hợp:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+
+---
+
+## Bước 2: Ma trận Điểm Đề 09 & Rà soát 35 Cặp Kanji Dễ nhầm (Trọng điểm Bẫy JLPT)
+
+### 2.1. Ma trận theo dõi Đề 09
+
+| Kỹ năng | Điểm Đề 09 (/60) | Chuẩn mục tiêu | Nhận xét tốc độ & độ chắc chắn |
+| :--- | :---: | :---: | :--- |
+| **Từ vựng & Kanji** | `___ / 60` | ≥ 44 | *(Đếm riêng số câu sai do nhìn nhầm Kanji: `___ câu`)* |
+| **Ngữ pháp & Đọc hiểu** | `___ / 60` | ≥ 40 | *(Còn dư bao nhiêu phút cuối giờ? `___ phút`)* |
+| **Nghe hiểu** | `___ / 60` | ≥ 40 | *(Mondai nào mất nhiều điểm nhất? `___`)* |
+| **TỔNG ĐIỂM** | `___ / 180` | **≥ 124 / 180** | |
+
+### 2.2. Top 10 Cặp Kanji "bẫy chết người" trong Mondai 1–2 N3
+
+*(Mở học đầy đủ cả 35 cặp tại [35 Cặp Kanji Dễ nhầm N5–N3](../02_Kanji/cap-kanji-de-nham-n5-n3.md).)*
+
+| Cặp Kanji dễ nhầm | Từ mẫu A (Cách đọc · Phiên âm Việt) | Nghĩa A | Từ mẫu B (Cách đọc · Phiên âm Việt) | Nghĩa B | Mẹo phân biệt nhanh |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **末 / 未** | **週末** (`しゅうまつ` · `shư:-ma-tsư`) | cuối tuần | **未来** (`みらい` · `mi-ra-i`) | tương lai | Nét trên dài = Cuối (`末`); nét trên ngắn = Chưa (`未`) |
+| **待 / 持** | **期待** (`きたい` · `ki-ta-i`) | kỳ vọng | **維持** (`いじ` · `i-ji`) | duy trì | `彳` đi chờ (`待`) · `扌` tay giữ (`持`) |
+| **買 / 売** | **買い物** (`かいもの` · `ka-i-mô-nô`) | mua sắm | **発売** (`はつばい` · `ha-tsư-ba-i`) | mở bán | `買` có lưới/tiền (`罒+貝`) · `売` có `士` trên đầu |
+| **決 / 快** | **決定** (`けってい` · `kêt-tê-i`) | quyết định | **快適** (`かいてき` · `ka-i-tê-ki`) | thoải mái | `氵` nước chảy dứt khoát (`決`) · `忄` tâm vui vẻ (`快`) |
+| **晴 / 精** | **晴れ** (`はれ` · `ha-rê`) | trời nắng | **精神** (`せいしん` · `sê-i-shin`) | tinh thần | `日` mặt trời (`晴`) · `米` hạt gạo nuôi tinh thần (`精`) |
+| **活 / 話** | **生活** (`せいかつ` · `sê-i-ka-tsư`) | sinh hoạt | **会話** (`かいわ` · `ka-i-wa`) | hội thoại | `氵` nước duy trì sự sống (`活`) · `言` lời nói (`話`) |
+| **洗 / 先** | **洗濯** (`せんたく` · `sên-ta-kư`) | giặt giũ | **先生** (`せんせい` · `sên-sê-i`) | giáo viên | `洗` có bộ Thủy `氵` (giặt cần nước) |
+| **軽 / 経** | **気軽** (`きがる` · `ki-ga-rư`) | thoải mái, nhẹ nhàng | **経験** (`けいけん` · `kê-i-kên`) | kinh nghiệm | `車` xe nhẹ (`軽`) · `糸` sợi chỉ xuyên suốt (`経`) |
+| **特 / 時** | **特徴** (`とくちょう` · `tô-kư-chô:`) | đặc trưng | **時代** (`じだい` · `ji-đa-i`) | thời đại | `牜` con trâu khác biệt (`特`) · `日` mặt trời đếm giờ (`時`) |
+| **冷 / 令** | **冷蔵** (`れいぞう` · `rê-i-zô:`) | làm lạnh | **命令** (`めいれい` · `mê-i-rê-i`) | mệnh lệnh | `冫` băng đá (`冷`) — thêm 2 chấm băng là lạnh! |
+
+---
+
+## Bước 3: Luyện Nói & Viết Giữ Phong độ (Không để "nguội" phản xạ)
+
+- **Luyện Nói 5 phút:** Chọn 1 chủ đề mới trong [5 Bài Trình bày Quan điểm N3](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md), trình bày trọn vẹn trong 5 phút và tự thu âm nghe lại để soi lỗi phát âm trường âm/âm ngắt.
+- **Luyện Viết tay/Gõ chữ chuẩn Kanji:** Chọn 1 đề trong [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md), chủ động dùng ít nhất **8 từ thuộc danh sách 35 Cặp Kanji Dễ nhầm** ([35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)) và kiểm tra kỹ để không chọn sai chữ Hán khi gõ IME.
+- **Giữ phản xạ công sở (10p):** Đọc to 5 mẫu câu báo cáo – cảm ơn – xin lỗi tại [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md).
+
+---
+
+## Bước 4: Prompt AI Giám khảo — Kiểm tra Tốc độ Nhận diện 35 Cặp Kanji & Soát Đề 09
+
+Cập nhật toàn bộ lỗi sai Đề 09 vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md), rồi dùng Prompt dưới đây để AI kiểm tra độ sắc bén chữ Hán:
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI Kiểm tra Bẫy Kanji N3 (Tuần 50)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N3. Hôm nay mình học mục tiêu: Tuần 50.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo luyện thi JLPT N3. Tuần này mình tổng rà soát 35 cặp Kanji dễ nhầm (như 末/未, 待/持, 決/快, 軽/経, 貸/借, 確認/確立...).
+
+Hãy ra cho mình một bài kiểm tra nhanh gồm 10 câu (5 câu chọn cách đọc Hiragana đúng, 5 câu chọn Kanji đúng cho ngữ cảnh câu) chuyên nhắm vào các cặp Kanji dễ nhìn nhầm nét và hay bẫy trường âm/âm đục ở JLPT N3.
+- Đưa trước 10 câu hỏi (KHÔNG hiện đáp án vội).
+- Sau khi mình trả lời xong, chấm điểm, chỉ ra mẹo bộ thủ cho những câu mình sai và cho mình câu ví dụ gắn với từ đó.
 ```
+</details>
+
+---
+
+## Bước 5: Cổng Chốt Tuần 50 — 5 Câu "Tử huyệt" Kanji & Trường âm N3
+
+> **Quy định qua cổng:** Trả lời đúng **4/5 câu** trong dưới 2 phút 30 giây.
+
+1. **Tử huyệt 1 (Nhìn nhầm nét):** 今度の会議で新しい計画を（　　　）する予定です。
+   - A. 決定　B. 快定　C. 決足　D. 快足
+<details>
+<summary>Xem đáp án & phân tích bẫy</summary>
+
+- **Đáp án đúng:** **A. 決定** (`けってい` — `kêt-tê-i` — quyết định).
+- **Bẫy:** `快` (bộ Tâm) là thoải mái, `足` (bộ Túc) dễ nhìn lộn với `定`.
+</details>
+
+2. **Tử huyệt 2 (Bẫy trường âm):** Cách đọc đúng của `旅行` (du lịch) và `料理` (nấu ăn/món ăn) lần lượt là?
+   - A. りょうこう / りょうり　B. りょこう / りょうり　C. りょこう / りょり　D. りょうこう / りょり
+<details>
+<summary>Xem đáp án & phân tích bẫy</summary>
+
+- **Đáp án đúng:** **B. りょこう / りょうり** (`riô-kô:` không có trường âm ở `りょ` · `riô:-ri` có trường âm ở `りょう`).
+</details>
+
+3. **Tử huyệt 3 (Bẫy âm ngắt & âm đục):** Cách đọc đúng của `出発` (xuất phát) là?
+   - A. しゅつはつ　B. しゅっぱつ　C. しゅばつ　D. しゅうはつ
+<details>
+<summary>Xem đáp án & phân tích bẫy</summary>
+
+- **Đáp án đúng:** **B. しゅっぱつ** (`shưp-pa-tsư` — xuất phát).
+</details>
+
+4. **Tử huyệt 4 (Cặp chữ Hán gần nghĩa):** 友達に本を（　　　）ので、来週返さなければならない。
+   - A. 貸した　B. 借りた　C. 払った　D. 戻した
+<details>
+<summary>Xem đáp án & phân tích bẫy</summary>
+
+- **Đáp án đúng:** **B. 借りた** (`ka-ri-ta` — vì tôi **mượn** sách của bạn nên tuần sau phải trả).
+- **Bẫy:** Đọc vế sau `返さなければならない` (phải trả) để xác định mình là người đi mượn (`借りる`), không phải người cho mượn (`貸す`).
+</details>
+
+5. **Tử huyệt 5 (Nhìn nhầm Kanji):** この仕事には豊かな（　　　）が必要だ。
+   - A. 軽験　B. 経験　C. 経険　D. 軽険
+<details>
+<summary>Xem đáp án & phân tích bẫy</summary>
+
+- **Đáp án đúng:** **B. 経験** (`けいけん` — `kê-i-kên` — kinh nghiệm).
+- **Bẫy:** `経` (bộ Mịch `糸`), `験` (bộ Mã `馬`) khác với `険` (bộ Phụ `阝` trong `危険` nguy hiểm).
 </details>
 
 ---

@@ -1,369 +1,236 @@
 # N3 — Tuần 25
 
-*(Đầu lộ trình)* | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 26 →](./tuan-26.md)
+*(Đầu lộ trình N3)* | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 26 →](./tuan-26.md)
 
-> **Mục tiêu trọng tâm:** *Try! N3* Chương 1–2 · *Tango N3* (100 từ) · 20 Kanji mới · 5 bài *NHK Easy* + Retelling.
+> **Mục tiêu trọng tâm Tuần 25:** Khởi động *Try! N3* Chương 1–2 (Thời điểm `～うちに / ～最中に`, Mức độ & Tần suất `～ほど / ～ばかり`) · Nạp từ vựng *Tango N3* Chương 1 · Đọc & kể lại (Retelling) 5 bài *NHK News Web Easy*.
 
----
+### Lịch phân bổ 6 ngày (4 tiếng/ngày)
 
-## 1. Checklist Thực hành 6 Ngày Trong Tuần (4 tiếng/ngày — Chủ Nhật nghỉ/ôn nhẹ)
-
-- [ ] **Phiên 1 — 00–20p/ngày:** Ôn hết thẻ **Anki** đến hạn + làm mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p/ngày:** Học đúng **1 ngày (~24 từ + 4 Kanji)** theo bảng chia sẵn Thứ 2 → Thứ 7 bên dưới *(tổng tuần: 142 từ · 23 Kanji)*.
-- [ ] **Phiên 1 — 75–120p/ngày:** Học ngữ pháp trọng tâm ở Mục 2.3 & mở rộng tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
-- [ ] **Phiên 2 — 00–45p/ngày:** Tự đặt 15 câu ứng dụng + Đọc 1 bài *NHK News Web Easy* (kể lại miệng).
-- [ ] **Phiên 2 — 45–80p/ngày:** Luyện Nghe + Shadowing theo hướng dẫn Mục 4.
-- [ ] **Phiên 2 — 80–110p/ngày:** Luyện Nói trình bày quan điểm / Viết 8–10 câu ([5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)).
-- [ ] **Phiên 2 — 110–120p/ngày:** Ghi lỗi sai vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) & nhờ AI chấm lỗi bằng Prompt ở Mục 5.
-
----
-
-## 2. Kiến thức Trọng tâm (142 từ · 23 Kanji)
-
-### 2.1. Danh sách Từ vựng (Chia sẵn 6 ngày Thứ 2 → Thứ 7, chống quá tải)
-
-#### Thứ 2 (24 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **賛成** | `さんせい` | `san-sê:` | sự chấp thuận, thỏa thuận |
-| 2 | **示す** | `しめす` | `shi-mê-sư` | biểu thị |
-| 3 | **種類** | `しゅるい` | `shư-rư-i` | chủng loại, đa dạng |
-| 4 | **情報** | `じょうほう` | `jô:-hô:` | thông tin |
-| 5 | **書類** | `しょるい` | `shô-rư-i` | văn bản, giấy tờ chính thức |
-| 6 | **信仰** | `しんこう` | `shin-kô:` | (tôn giáo) đức tin, niềm tin |
-| 7 | **信号** | `しんごう` | `shin-gô:` | đèn giao thông, tín hiệu, semaphore |
-| 8 | **信じる** | `しんじる` | `shin-ji-rư` | tin tưởng |
-| 9 | **信用** | `しんよう` | `shin-yô:` | sự tự tin, sự phụ thuộc |
-| 10 | **信頼** | `しんらい` | `shin-ra-i` | sự trông cậy, sự tin cậy, sự tự tin |
-| 11 | **人類** | `じんるい` | `jin-rư-i` | nhân loại |
-| 12 | **成功** | `せいこう` | `sê:-kô:` | thành công, thắng lợi |
-| 13 | **成人** | `せいじん` | `sê:-jin` | người lớn |
-| 14 | **成績** | `せいせき` | `sê:-sê-ki` | thành tích, điểm số, học bạ |
-| 15 | **成長** | `せいちょう` | `sê:-chô:` | tăng trưởng |
-| 16 | **生命** | `せいめい` | `sê:-mê:` | cuộc sống |
-| 17 | **責任** | `せきにん` | `sê-ki-nin` | trách nhiệm, bổn phận |
-| 18 | **位置** | `いち` | `i-chi` | địa vị |
-| 19 | **命** | `いのち` | `i-nô-chi` | cuộc sống |
-| 20 | **否** | `いや` | `i-ya` | không, phủ quyết |
-| 21 | **欠ける** | `かける` | `ka-kê-rư` | còn thiếu |
-| 22 | **勝ち** | `かち` | `ka-chi` | giành chiến thắng, chiến thắng |
-| 23 | **悲しむ** | `かなしむ` | `ka-na-shi-mư` | buồn, thương tiếc, tiếc nuối |
-| 24 | **完成** | `かんせい` | `kan-sê:` | hoàn thành, hoàn thiện |
-
-#### Thứ 3 (24 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 25 | **位** | `くらい` | `kư-ra-i` | cấp, cấp bậc, về |
-| 26 | **警告** | `けいこく` | `kê:-kô-kư` | cảnh báo |
-| 27 | **掲示** | `けいじ` | `kê:-ji` | thông báo, bản tin |
-| 28 | **欠陥** | `けっかん` | `kêk-kan` | khiếm khuyết, lỗi lầm, thiếu sót |
-| 29 | **欠席** | `けっせき` | `kês-sê-ki` | vắng mặt, không tham dự |
-| 30 | **欠点** | `けってん` | `kêt-tên` | lỗi lầm, khuyết điểm, điểm yếu |
-| 31 | **構成** | `こうせい` | `kô:-sê:` | tổ chức, thành phần |
-| 32 | **幸福** | `こうふく` | `kô:-phư-kư` | hạnh phúc, may mắn |
-| 33 | **骨折** | `こっせつ` | `kôs-sê-tsư` | gãy xương |
-| 34 | **婚約** | `こんやく` | `kôn-ya-kư` | đính hôn |
-| 35 | **作曲** | `さっきょく` | `sak-kiô-kư` | sáng tác (của âm nhạc) |
-| 36 | **迷う** | `まよう` | `ma-yô:` | bối rối, lạc đường |
-| 37 | **命じる** | `めいじる` | `mê:-ji-rư` | ra lệnh, chỉ định |
-| 38 | **命令** | `めいれい` | `mê:-rê:` | mệnh lệnh |
-| 39 | **迷惑** | `めいわく` | `mê:-wa-kư` | rắc rối, phiền toái, khó chịu |
-| 40 | **戻す** | `もどす` | `mô-dô-sư` | khôi phục, trả lại |
-| 41 | **優勝** | `ゆうしょう` | `yư:-shô:` | chiến thắng chung cuộc, chức vô địch |
-| 42 | **余分** | `よぶん` | `yô-bưn` | thừa |
-| 43 | **予報** | `よほう` | `yô-hô:` | dự báo, dự đoán |
-| 44 | **余裕** | `よゆう` | `yô-yư:` | dư thừa |
-| 45 | **離婚** | `りこん` | `ri-kôn` | ly hôn |
-| 46 | **欠く** | `かく` | `ka-kư` | thiếu, nứt |
-| 47 | **責める** | `せめる` | `sê-mê-rư` | lên án, chỉ trích |
-| 48 | **単位** | `たんい` | `tan-i` | tín chỉ (cho một khóa học ở trường), đơn vị, mệnh giá |
-
-#### Thứ 4 (24 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 49 | **地位** | `ちい` | `chi-i` | (xã hội) địa vị, địa vị |
-| 50 | **通信** | `つうしん` | `tsư:-shin` | thư từ, thông tin liên lạc |
-| 51 | **努力** | `どりょく` | `dô-riô-kư` | nỗ lực lớn lao, cố gắng |
-| 52 | **悲劇** | `ひげき` | `hi-gê-ki` | bi kịch |
-| 53 | **否定** | `ひてい` | `hi-tê:` | phủ định, phủ nhận |
-| 54 | **報告** | `ほうこく` | `hô:-kô-kư` | báo cáo, thông tin |
-| 55 | **迷子** | `まいご` | `ma-i-gô` | đứa trẻ bị lạc (đi lạc) |
-| 56 | **成年** | `せいねん` | `sê:-nên` | đa số, tuổi trưởng thành |
-| 57 | **福** | `ふく` | `phư-kư` | may mắn |
-| 58 | **表示** | `ひょうじ` | `hiô:-ji` | hiển thị, chỉ báo |
-| 59 | **語句** | `ごく` | `gô-kư` | từ, cụm từ |
-| 60 | **軍** | `ぐん` | `gưn` | quân đội, lực lượng, binh lính |
-| 61 | **下す** | `おろす` | `ô-rô-sư` | hạ xuống, buông xuống |
-| 62 | **学習** | `がくしゅう` | `ga-kư-shư:` | nghiên cứu, học tập |
-| 63 | **影響** | `えいきょう` | `ê:-kiô:` | ảnh hưởng, tác dụng |
-| 64 | **汚す** | `よごす` | `yô-gô-sư` | làm ô nhiễm, làm bẩn |
-| 65 | **着ける** | `つける` | `tsư-kê-rư` | mặc, vẽ lên |
-| 66 | **生長** | `せいちょう` | `sê:-chô:` | tăng trưởng |
-| 67 | **キャプテン** | `キャプテン` | `kia-pư-tên` | đội trưởng |
-| 68 | **墨** | `すみ` | `sư-mi` | mực |
-| 69 | **トランプ** | `トランプ` | `tô-ran-pư` | chơi bài (lit: trump) |
-| 70 | **岸** | `きし` | `ki-shi` | bờ, bờ biển |
-| 71 | **図る** | `はかる` | `ha-ka-rư` | âm mưu, cố gắng, nghĩ ra, thiết kế, giới thiệu A đến B |
-| 72 | **被る** | `かぶる` | `ka-bư-rư` | mặc, được bao phủ bởi |
-
-#### Thứ 5 (24 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 73 | **メッセージ** | `メッセージ` | `mês-sê:-ji` | tin nhắn |
-| 74 | **食物** | `しょくもつ` | `shô-kư-mô-tsư` | lương thực, thực phẩm |
-| 75 | **スープ** | `スープ` | `sư:-pư` | Súp (phương Tây) |
-| 76 | **街** | `まち` | `ma-chi` | thị trấn, đường phố, đường |
-| 77 | **一方** | `いっぽう` | `ip-pô:` | mặt khác, trong khi đó |
-| 78 | **作** | `さく` | `sa-kư` | một công việc, một vụ thu hoạch |
-| 79 | **マスコミ** | `マスコミ` | `ma-sư-kô-mi` | truyền thông đại chúng |
-| 80 | **金** | `きん` | `kin` | vàng, kim loại, tiền bạc |
-| 81 | **沖** | `おき` | `ô-ki` | biển khơi |
-| 82 | **体重** | `たいじゅう` | `ta-i-jư:` | (cơ thể) trọng lượng |
-| 83 | **券** | `けん` | `kên` | vé, giấy chứng nhận |
-| 84 | **仲間** | `なかま` | `na-ka-ma` | công ty, đồng nghiệp, cộng sự |
-| 85 | **濡らす** | `ぬらす` | `nư-ra-sư` | làm ướt, ngâm |
-| 86 | **袖** | `そで` | `sô-dê` | tay áo |
-| 87 | **円** | `えん` | `ên` | vòng tròn, yên |
-| 88 | **ボール** | `ボール` | `bô:-rư` | bóng, bát |
-| 89 | **繋げる** | `つなげる` | `tsư-na-gê-rư` | kết nối |
-| 90 | **東洋** | `とうよう` | `tô:-yô:` | Phương Đông |
-| 91 | **ダンス** | `ダンス` | `dan-sư` | khiêu vũ |
-| 92 | **不可** | `ふか` | `phư-ka` | sai, xấu, không thể |
-| 93 | **主義** | `しゅぎ` | `shư-gi` | học thuyết, nguyên nhân, nguyên tắc |
-| 94 | **それでも** | `それでも` | `sô-rê-dê-mô` | nhưng (vẫn), tuy nhiên |
-| 95 | **嫁** | `よめ` | `yô-mê` | cô dâu, con dâu |
-| 96 | **スタンド** | `スタンド` | `sư-tan-dô` | đứng |
-
-#### Thứ 6 (24 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 97 | **案** | `あん` | `an` | kế hoạch, đề nghị |
-| 98 | **緊張** | `きんちょう` | `kin-chô:` | căng thẳng, căng thẳng tinh thần, hồi hộp |
-| 99 | **梅雨** | `つゆ` | `tsư-yư` | mùa mưa |
-| 100 | **小** | `しょう` | `shô:` | nhỏ |
-| 101 | **運** | `うん` | `ưn` | tài lộc, may mắn |
-| 102 | **生まれ** | `うまれ` | `ư-ma-rê` | nơi sinh |
-| 103 | **万一** | `まんいち` | `man-i-chi` | một cách tình cờ, nếu có cơ hội nào đó |
-| 104 | **殴る** | `なぐる` | `na-gư-rư` | đình công, đánh, đấm |
-| 105 | **製品** | `せいひん` | `sê:-hin` | Hàng sản xuất, thành phẩm |
-| 106 | **捲る** | `めくる` | `mê-kư-rư` | lật trang sách |
-| 107 | **節** | `ふし` | `phư-shi` | giai điệu, núm |
-| 108 | **離れる** | `はなれる` | `ha-na-rê-rư` | (cái gì, ai) tách ra, các bộ phận từ, phải xa nhau |
-| 109 | **休暇** | `きゅうか` | `kiư:-ka` | kỳ nghỉ, ngày nghỉ |
-| 110 | **岩** | `いわ` | `i-wa` | đá |
-| 111 | **クリーム** | `クリーム` | `kư-ri:-mư` | kem |
-| 112 | **派手** | `はで` | `ha-dê` | lòe loẹt |
-| 113 | **人工** | `じんこう` | `jin-kô:` | nhân tạo, con người làm ra, công việc của con người |
-| 114 | **名刺** | `めいし` | `mê:-shi` | (tên) thẻ, danh thiếp |
-| 115 | **上** | `うわ` | `ư-wa` | phía trên, bên ngoài, bề mặt |
-| 116 | **卸す** | `おろす` | `ô-rô-sư` | bán buôn, xay (rau) |
-| 117 | **自慢** | `じまん` | `ji-man` | niềm tự hào, khoe khoang |
-| 118 | **広げる** | `ひろげる` | `hi-rô-gê-rư` | lan rộng, mở rộng, phóng to |
-| 119 | **世** | `よ` | `yô` | thế giới, xã hội, thế hệ |
-| 120 | **吐く** | `はく` | `ha-kư` | nôn ra |
-
-#### Thứ 7 (22 từ)
-
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 121 | **小麦** | `こむぎ` | `kô-mư-gi` | lúa mì |
-| 122 | **碑** | `ひ` | `hi` | bia đá có khắc dòng chữ |
-| 123 | **波** | `なみ` | `na-mi` | làn sóng |
-| 124 | **作品** | `さくひん` | `sa-kư-hin` | công việc, tác phẩm, sản xuất |
-| 125 | **ロケット** | `ロケット` | `rô-kêt-tô` | mặt dây chuyền, tên lửa |
-| 126 | **河** | `かわ` | `ka-wa` | sông, suối |
-| 127 | **行き** | `いき` | `i-ki` | đi |
-| 128 | **埋まる** | `うまる` | `ư-ma-rư` | được chôn cất, được lấp đầy |
-| 129 | **慌てる** | `あわてる` | `a-wa-tê-rư` | trở nên bối rối, hoảng sợ |
-| 130 | **袋** | `ふくろ` | `phư-kư-rô` | túi, bao |
-| 131 | **強める** | `つよめる` | `tsư-yô-mê-rư` | tăng cường, nhấn mạnh |
-| 132 | **まぶしい** | `まぶしい` | `ma-bư-shi-i` | rực rỡ, rạng rỡ |
-| 133 | **営業** | `えいぎょう` | `ê:-giô:` | kinh doanh, thương mại, quản lý |
-| 134 | **境** | `さかい` | `sa-ka-i` | biên giới, ranh giới, trạng thái tinh thần |
-| 135 | **温める** | `あたためる` | `a-ta-ta-mê-rư` | làm ấm, sưởi ấm |
-| 136 | **新鮮** | `しんせん` | `shin-sên` | tươi |
-| 137 | **筋** | `すじ` | `sư-ji` | cơ, dây, đường |
-| 138 | **蕎麦** | `そば` | `sô-ba` | soba (mì kiều mạch) |
-| 139 | **バランス** | `バランス` | `ba-ran-sư` | cân bằng |
-| 140 | **腰** | `こし` | `kô-shi` | hông, eo |
-| 141 | **無駄** | `むだ` | `mư-da` | sự vô ích |
-| 142 | **大気** | `たいき` | `ta-i-ki` | bầu không khí |
-
-### 2.2. Danh sách Kanji (Phiên âm Việt + Âm On/Kun)
-
-| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **迷** | `mê: / ma-yô:` | 9 | `めい` | `まよ.う` | Lạc lối, bối rối, nghi ngờ |
-| **類** | `rư-i / ta-gư-i` | 18 | `るい` | `たぐ.い` | Sắp xếp, loại, chủng loại |
-| **福** | `phư-kư` | 13 | `ふく` | `-` | Phước lành, Tài lộc, May mắn, Giàu có |
-| **努** | `dô / tsư-tô-mê-rư` | 7 | `ど` | `つと.める` | Làm việc cực nhọc, siêng năng, càng nhiều càng tốt |
-| **成** | `sê: / na-rư` | 6 | `せい, じょう` | `な.る, な.す, -な.す` | Biến thành, trở thành, nhận được, phát triển |
-| **曲** | `kiô-kư / ma-ga-rư` | 6 | `きょく` | `ま.がる, ま.げる, くま` | Uốn cong, Âm nhạc, Giai điệu, Sáng tác |
-| **晩** | `ban` | 12 | `ばん` | `-` | Màn đêm buông xuống, màn đêm |
-| **否** | `hi / i-na` | 7 | `ひ` | `いな, いや` | Phủ định, Không, Từ chối |
-| **悲** | `hi / ka-na-shi-i` | 12 | `ひ` | `かな.しい, かな.しむ` | Đau buồn, buồn bã, tiếc nuối |
-| **折** | `sê-tsư / ô-rư` | 7 | `せつ, しゃく` | `お.る, おり, お.り, -お.り, お.れる` | Gấp, gãy, uốn cong |
-| **命** | `mê: / i-nô-chi` | 8 | `めい, みょう` | `いのち` | Số mệnh, Mệnh lệnh, Quyết định, Định mệnh |
-| **示** | `ji / shi-mê-sư` | 5 | `じ, し` | `しめ.す` | Chỉ ra, thể hiện |
-| **責** | `sê-ki / sê-mê-rư` | 11 | `せき` | `せ.める` | Đổ lỗi, lên án, chỉ trích |
-| **報** | `hô: / mư-kư-i-rư` | 12 | `ほう` | `むく.いる` | Báo cáo, Tin tức, Khen thưởng, Quả báo |
-| **欠** | `kê-tsư / ka-kê-rư` | 4 | `けつ, けん` | `か.ける, か.く` | Thiếu, Khoảng trống, Thất bại, Ngáp cấp tiến (số 76) |
-| **祖** | `sô` | 9 | `そ` | `-` | Tổ tiên, người tiên phong, người sáng lập |
-| **勝** | `shô: / ka-tsư` | 12 | `しょう` | `か.つ, -が.ち, まさ.る, すぐ.れる, かつ` | Chiến thắng, thắng lợi, chiếm ưu thế, vượt trội |
-| **位** | `i / kư-ra-i` | 7 | `い` | `くらい, ぐらい` | Cấp bậc, ngai vàng, vương miện |
-| **警** | `kê: / i-ma-shi-mê-rư` | 19 | `けい` | `いまし.める` | Răn đe, răn dạy |
-| **信** | `shin` | 9 | `しん` | `-` | Đức tin, sự thật, lòng trung thành, sự tin cậy |
-| **戻** | `rê: / mô-dô-sư` | 7 | `れい` | `もど.す, もど.る` | Tái, Trở lại, Hoàn nguyên, Tiếp tục |
-| **婚** | `kôn` | 11 | `こん` | `-` | Hôn nhân |
-| **余** | `yô / a-ma-rư` | 7 | `よ` | `あま.る, あま.り, あま.す, あんま.り` | Quá nhiều, Bản thân, Thặng dư, Khác |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 1. ～うちに (Trong lúc... tranh thủ / bất giác xảy ra)
-- **Cấu trúc:** `V-る / V-ている / V-ない / Aい / Aな-な / N-の + うちに`
-- **Sắc thái:** (1) Tranh thủ làm gì trước khi trạng thái thay đổi; (2) Trong lúc đang làm A thì B tự nhiên xảy ra.
-- **Ví dụ:**
-  1. 忘れない**うちに**、会議の内容をメモしておこう。
-     *(Tranh thủ lúc chưa quên, hãy ghi chú lại nội dung cuộc họp.)*
-  2. 日本で生活している**うちに**、自然と敬語が身についた。
-     *(Trong lúc sống ở Nhật, tôi tự nhiên tiếp thu được kính ngữ.)*
+| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Thứ 2** | Xả Anki N4 + 5 câu phản xạ | Đọc đoạn văn N3 (lần 1) | Nạp 8 từ đầu + 4 Kanji | Học `～うちに` & `～最中に` | Đọc 1 bài NHK Easy + tóm tắt 3 câu | Tự kiểm tra 3 câu ngữ pháp |
+| **Thứ 3** | Xả Anki + nói lại bài T2 | Phân tích từ nối đoạn đọc | Nạp 8 từ sau + 4 Kanji | Drill 1–3 (`～うちに / ～最中に`) | Đọc NHK Easy #2 + Retelling 1 phút | Chép lỗi sai vào Error Log |
+| **Thứ 4** | Xả Anki + 5 câu phản xạ | Shadowing đoạn đọc Bước 1 | Ôn 16 từ theo cụm (Audio) | Học `～ほど` & `～ばかり` | Đọc NHK Easy #3 + viết 5 câu ví dụ | Tự kiểm tra từ vựng ngược |
+| **Thứ 5** | Xả Anki + nói lại bài T4 | Đọc hiểu không nhìn dịch | Viết tay 8 Kanji mục tiêu | Drill 4–6 (`～ほど / ～ばかり`) | Đọc NHK Easy #4 + Retelling + thu âm | Nghe lại bản thu & sửa ngữ điệu |
+| **Thứ 6** | Xả Anki + 5 câu phản xạ | Đọc nhanh đoạn đọc < 2p | Tổng ôn 16 cụm từ + Kanji | So sánh bẫy `～うちに` vs `～間に` | Đọc NHK Easy #5 + chấm bài bằng AI | Ôn lại Sổ Lỗi Sai N3 |
+| **Thứ 7** | Xả toàn bộ Anki tồn đọng | Đọc to trôi chảy đoạn Bước 1 | Kiểm tra viết 8 Kanji | Tổng ôn 4 mẫu câu Tuần 25 | Nói tự do 2 phút chủ đề *Thói quen buổi sáng* | **Làm Mini-Test 5 câu chốt tuần** |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 0: Khởi động & Kéo lại trí nhớ (20p/ngày)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+1. **Xả thẻ Anki (12p):** Hoàn thành toàn bộ thẻ đến hạn (ôn nền N4 + từ mới *Tango N3*). Quy tắc: không nhớ sau 5 giây → bấm **Again**, tuyệt đối không bấm Good theo cảm tính.
+2. **Phản xạ Việt → Nhật (8p):** Che đáp án, đọc to câu tiếng Nhật trong vòng 6 giây/câu để kích hoạt lại cấu trúc nền N4 (`～ている間に`, `～てばかり`, `～ようになる`, `～てみる`).
 
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `賛成`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さんせい** · Phiên âm: `san-sê:` — Nghĩa: **sự chấp thuận, thỏa thuận**
-</details>
+<summary>Bấm xem 5 câu phản xạ ôn bài cũ (Việt → Nhật)</summary>
 
-2. **Việt → Nhật:** *biểu thị*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **示す** (`しめす`) · Phiên âm: `shi-mê-sư`
-</details>
+1. **Trong lúc tôi đang ngủ thì điện thoại reo.**
+   → 私が寝ている間に、電話が鳴りました。*(Wa-ta-shi ga nê-tê i-rư ai-đa ni, đên-wa ga na-ri-ma-shi-ta.)*
+2. **Cậu chỉ toàn chơi game thôi, học bài đi chứ.**
+   → ゲームばかりしていないで、勉強しなさいよ。*(Gê:-mư ba-ka-ri shi-tê i-na-i đê, bên-kyô: shi-na-sa-i yô.)*
+3. **Dạo này tôi đã dần đọc được tin tức bằng tiếng Nhật rồi.**
+   → 最近、日本語でニュースが読めるようになりました。*(Sa-i-kin, ni-hôn-gô đê nyư:-sư ga yô-mê-rư yô: ni na-ri-ma-shi-ta.)*
+4. **Hôm nay nóng đến mức không muốn ra ngoài luôn.**
+   → 今日は外に出たくないくらい暑いです。*(Kyô: wa sô-tô ni đê-ta-kư na-i kư-ra-i a-tsư-i đê-sư.)*
+5. **Hãy thử nói chuyện với người Nhật trước khi quên cách dùng này nhé.**
+   → この使い方を忘れない前に、日本人と話してみてください。*(Kô-nô tsư-ka-i-ka-ta ô wa-sư-rê-na-i ma-ê ni, ni-hôn-jin tô ha-na-shi-tê mi-tê kư-đa-sa-i.)*
 
-3. **Nhật → Việt:** `種類`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅるい** · Phiên âm: `shư-rư-i` — Nghĩa: **chủng loại, đa dạng**
-</details>
-
-4. **Việt → Nhật:** *thông tin*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **情報** (`じょうほう`) · Phiên âm: `jô:-hô:`
-</details>
-
-5. **Nhật → Việt:** `書類`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょるい** · Phiên âm: `shô-rư-i` — Nghĩa: **văn bản, giấy tờ chính thức**
-</details>
-
-6. **Việt → Nhật:** *(tôn giáo) đức tin, niềm tin*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **信仰** (`しんこう`) · Phiên âm: `shin-kô:`
-</details>
-
-7. **Nhật → Việt:** `信号`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんごう** · Phiên âm: `shin-gô:` — Nghĩa: **đèn giao thông, tín hiệu, semaphore**
-</details>
-
-8. **Việt → Nhật:** *tin tưởng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **信じる** (`しんじる`) · Phiên âm: `shin-ji-rư`
-</details>
-
-9. **Nhật → Việt:** `信用`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんよう** · Phiên âm: `shin-yô:` — Nghĩa: **sự tự tin, sự phụ thuộc**
-</details>
-
-10. **Việt → Nhật:** *sự trông cậy, sự tin cậy, sự tự tin*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **信頼** (`しんらい`) · Phiên âm: `shin-ra-i`
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **迷** (9 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `mê: / ma-yô:` · On: `めい` · Kun: `まよ.う` · Nghĩa: **Lạc lối, bối rối, nghi ngờ**
-</details>
-
-2. Chữ **類** (18 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `rư-i / ta-gư-i` · On: `るい` · Kun: `たぐ.い` · Nghĩa: **Sắp xếp, loại, chủng loại**
-</details>
-
-3. Chữ **福** (13 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `phư-kư` · On: `ふく` · Kun: `-` · Nghĩa: **Phước lành, Tài lộc, May mắn, Giàu có**
-</details>
-
-4. Chữ **努** (7 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `dô / tsư-tô-mê-rư` · On: `ど` · Kun: `つと.める` · Nghĩa: **Làm việc cực nhọc, siêng năng, càng nhiều càng tốt**
-</details>
-
-5. Chữ **成** (6 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `sê: / na-rư` · On: `せい, じょう` · Kun: `な.る, な.す, -な.す` · Nghĩa: **Biến thành, trở thành, nhận được, phát triển**
-</details>
-
-6. Chữ **曲** (6 nét) có phiên âm Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Phiên âm: `kiô-kư / ma-ga-rư` · On: `きょく` · Kun: `ま.がる, ま.げる, くま` · Nghĩa: **Uốn cong, Âm nhạc, Giai điệu, Sáng tác**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
 
-- **Luyện Nghe & Shadowing:** Nghe **Podcast *Japanese with Shun*** / Audio MP3 trong [Kho 10 Đề Thi thử N3](../10_Mock_Exams/_index.md) kết hợp rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md). Quy trình 50p/ngày: Nghe 1.0x không sub → So transcript bắt tín hiệu đổi ý (`やっぱり・実は`) → Shadowing 20p → Tóm tắt miệng 2 phút.
-- **Tài liệu Ngữ pháp:** [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Bài Trình bày Quan điểm](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) · [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md)
+Đọc toàn bộ đoạn văn dưới đây **2 lần không tra từ điển**. Gạch chân các cụm chỉ thời điểm và mức độ (`うちに`, `最中に`, `ほど`, `ばかり`), đoán nghĩa qua mạch văn trước khi mở phần giải thích.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **テーマ：一人暮らしを始めて変わったこと**
+>
+> 大学に入って一人暮らしを始めてから、もう半年がたった。実家にいたころは、母が何でもやってくれたので、自分のことばかり考えていた。しかし、一人で生活するようになって、毎日の家事がどれほど大変か初めてわかった。
+>
+> 先週の土曜日、洗濯をしている最中に突然雨が降り出した。あわてて洗濯物を取り込もうとしたが、ベランダに出た途端、足を滑らせて転びそうになった。幸いけがはなかったが、天気が悪くならないうちに干すべきだったと後悔した。
+>
+> 最近は料理も少しずつ上達してきた。作れば作るほど面白くなり、今では外食するより自炊するほうが好きになった。まだ失敗することもあるが、若いうちにいろいろな経験をしておきたいと思っている。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bấm xem bản dịch tiếng Việt & Phân tích từ nối / cấu trúc N3</summary>
+
+### Bản dịch tiếng Việt
+**Chủ đề: Những điều thay đổi từ khi bắt đầu sống một mình**
+
+Từ khi vào đại học và bắt đầu sống một mình, đã nửa năm trôi qua rồi. Hồi còn ở nhà bố mẹ, vì mẹ làm giúp tất cả mọi thứ nên tôi chỉ toàn nghĩ đến bản thân mình. Tuy nhiên, từ khi tự lập sinh hoạt một mình, tôi mới lần đầu hiểu được việc nhà hằng ngày vất vả đến mức nào.
+
+Thứ Bảy tuần trước, đúng lúc đang giặt đồ thì trời đột nhiên đổ mưa. Tôi vội vàng định rút đồ vào, nhưng vừa bước ra ban công thì trượt chân suýt ngã. May mà không bị thương, nhưng tôi đã hối hận là lẽ ra nên phơi đồ tranh thủ lúc trời chưa chuyển xấu.
+
+Gần đây việc nấu ăn của tôi cũng tiến bộ từng chút một. Càng nấu lại càng thấy thú vị, đến bây giờ tôi còn thích tự nấu hơn là ăn ngoài. Tuy vẫn có lúc thất bại, nhưng tôi muốn tranh thủ khi còn trẻ để trải nghiệm thật nhiều điều.
+
+### Phân tích từ nối & cấu trúc then chốt
+- **しかし** *(shi-ka-shi — tuy nhiên)*: Đảo chiều từ quá khứ được nuông chiều sang hiện tại tự lập.
+- **自分のことばかり考えていた**: Dùng `N + ばかり` (chỉ toàn...) mang sắc thái tự phê bình nhẹ.
+- **どれほど大変か**: `どれほど` (đến mức nào) nhấn mạnh mức độ vất vả.
+- **洗濯をしている最中に**: `Vている + 最中に` — đúng ngay giữa cao trào đang giặt thì sự cố (mưa bất ngờ) ập tới.
+- **悪くならないうちに / 若いうちに**: `Vない / Aい + うちに` — tranh thủ trước khi trạng thái thay đổi.
+- **作れば作るほど**: `Vば + Vほど` — càng làm càng... (tỷ lệ thuận).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+
+### A. 16 từ & cụm từ trọng tâm Tuần 25 (*Tango N3* + *Try! N3* Ch.1–2)
+
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | 実家 | じっか | jik-ka | Nhà bố mẹ đẻ | 実家に帰る (về quê thăm bố mẹ) |
+| 2 | 家事 | かじ | ka-ji | Việc nhà | 家事を分担する (chia sẻ việc nhà) |
+| 3 | 突然 | とつぜん | tô-tsư-zên | Đột nhiên, bất ngờ | 突然雨が降り出す (trời bất chợt đổ mưa) |
+| 4 | あわてる | あわてる | a-wa-tê-rư | Vội vàng, cuống cuồng | あわてて家を出る (vội vã rời khỏi nhà) |
+| 5 | 取り込む | とりこむ | tô-ri-kô-mư | Thu vào, cất vào | 洗濯物を取り込む (rút quần áo phơi vào) |
+| 6 | 滑る | すべる | sư-bê-rư | Trượt chân, trơn trượt | 足を滑らせる (bị trượt chân) |
+| 7 | 転ぶ | ころぶ | kô-rô-bư | Ngã, té | 道で転んでけがをする (ngã ngoài đường bị thương) |
+| 8 | 幸い | さいわい | sa-i-wa-i | May mắn thay | 幸いけがはなかった (may mà không bị thương) |
+| 9 | 干す | ほす | hô-sư | Phơi (đồ, chăn) | 布団を干す (phơi chăn nệm) |
+| 10 | 後悔する | こうかいする | kô:-ka-i sư-rư | Hối hận | あとで後悔する (sau này hối hận) |
+| 11 | 上達する | じょうたつする | jô:-ta-tsư sư-rư | Tiến bộ, giỏi lên | 日本語が上達する (tiếng Nhật tiến bộ) |
+| 12 | 自炊する | じすいする | ji-sư-i sư-rư | Tự nấu ăn | 節約のために自炊する (tự nấu ăn để tiết kiệm) |
+| 13 | 経験 | けいけん | kê:-kên | Kinh nghiệm | 貴重な経験をする (có trải nghiệm quý giá) |
+| 14 | 途端（に） | とたん（に） | tô-tan (ni) | Ngay vừa lúc | 立ち上がった途端に (ngay vừa lúc đứng dậy) |
+| 15 | 気がつく | きがつく | ki ga tsư-kư | Nhận ra, để ý thấy | 間違いに気がつく (nhận ra lỗi sai) |
+| 16 | 習慣 | しゅうかん | shư:-kan | Thói quen | 良い習慣を身につける (rèn thói quen tốt) |
+
+### B. 8 Kanji mục tiêu Tuần 25
+
+| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **実** | ジツ | み・みのる | ji-tsư / mi | Thực tế, quả | 実家 (jik-ka), 実際 (jis-sa-i) |
+| **突** | トツ | つく | tô-tsư / tsư-kư | Đột ngột, đâm | 突然 (tô-tsư-zên), 衝突 (shô:-tô-tsư) |
+| **然** | ゼン・ネン | — | zên / nên | Tự nhiên, như vậy | 突然 (tô-tsư-zên), 自然 (shi-zên) |
+| **幸** | コウ | さいわい・しあわせ | kô: / sa-i-wa-i | May mắn, hạnh phúc | 幸い (sa-i-wa-i), 幸福 (kô:-fư-kư) |
+| **悔** | カイ | くいる・くやしい | ka-i / kư-ya-shi-i | Hối hận, cay cú | 後悔 (kô:-ka-i), 悔しい (kư-ya-shi-i) |
+| **達** | タツ | たち | ta-tsư / ta-chi | Đạt tới, thành thạo | 上達 (jô:-ta-tsư), 配達 (ha-i-ta-tsư) |
+| **経** | ケイ | へる・たつ | kê: / ta-tsư | Trải qua, kinh qua | 経験 (kê:-kên), 経済 (kê:-za-i) |
+| **慣** | カン | なれる | kan / na-rê-rư | Quen thuộc | 習慣 (shư:-kan), 慣れる (na-rê-rư) |
+
+---
+
+## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (40p)
+
+### 1. `～うちに` (Trong lúc còn… / Tranh thủ trước khi…)
+- **Cấu trúc:** `Vる / Vている / Vない / Aい / Aな + な / N + の` + `うちに`
+- **2 sắc thái bắt buộc phân biệt:**
+  1. **Tranh thủ (có chủ ý ở vế sau):** Làm B trước khi trạng thái A biến mất. Ví dụ: `温かいうちに食べてください。` (Hãy ăn lúc còn nóng).
+  2. **Biến đổi tự nhiên (vô ý ở vế sau):** Trong quá trình làm A thì B tự nhiên xảy ra. Ví dụ: `本を読んでいるうちに眠ってしまった。` (Đang đọc sách thì ngủ quên lúc nào không hay).
+- **Bẫy người Việt hay sai:** Dùng `うちに` với mốc thời gian cố định có thể đếm được như *từ 3 giờ đến 5 giờ*. Khi có mốc rõ ràng phải dùng `間に` (`3時から5時の間に`).
+
+### 2. `～最中に` (Đúng ngay giữa lúc đang…)
+- **Cấu trúc:** `Vている / N + の` + `最中に（最中だ）`
+- **Sắc thái:** Nhấn mạnh một hành động đang ở **đỉnh điểm / cao trào** thì sự việc **bất ngờ, thường mang tính cản trở hoặc ngoài dự tính** xen vào.
+- **Bẫy người Việt hay sai:** Dùng `最中に` với hành động diễn ra tức thời không có quá trình (như `起きる`, `死ぬ`) hoặc sự việc có chủ đích bình thường. Sai: `× 会議の最中にメモを取った` (ghi chép là việc bình thường trong họp → dùng `間に`). Đúng: `○ 会議の最中に停電した` (đúng giữa cuộc họp thì mất điện).
+
+### 3. `～ほど` & `～ば～ほど` (Đến mức… / Càng… càng…)
+- **Cấu trúc:**
+  - Mức độ: `Vる / Vない / Aい / N` + `ほど` (đến mức…)
+  - Tỷ lệ thuận: `Vば + Vるほど` / `Aければ + Aいほど` / `Aなら + Aなほど` (càng… càng…)
+- **Sắc thái:** Dùng để phóng đại mức độ (thường ấn tượng mạnh hơn `くらい`) hoặc diễn tả hai biến số tăng/giảm song song.
+- **Bẫy người Việt hay sai:** Quên lặp lại đúng động từ/tính từ ở 2 vế trong mẫu `ば～ほど` hoặc chia sai tính từ đuôi な (`静かなら静かなほど`, không phải `× 静かば`).
+
+### 4. `～ばかり` (Chỉ toàn… / Mới vừa…)
+- **Cấu trúc:**
+  - `N / Vて` + `ばかりいる`: Chỉ toàn làm một việc (mang sắc thái chê trách, phàn nàn).
+  - `Vた` + `ばかりだ`: Mới vừa làm xong (theo cảm giác chủ quan của người nói, dù thực tế có thể đã vài tuần/vài tháng).
+- **Bẫy người Việt hay sai:** Nhầm `Vたばかり` (cảm giác mới mẻ, dùng được cho *tháng trước mới đến Nhật*: `先月日本に来たばかりだ`) với `Vたところ` (vừa mới xong ngay vài giây/phút trước).
+
+### Bài tập Drill (6 câu)
+
+Điền dạng đúng hoặc chọn đáp án phù hợp cho các câu sau:
+
+1. 雨が（　　　　）うちに、早く帰ろう。 *(降る)*
+2. スピーチをしている（　　　　）、急にマイクの音が消えてしまった。 *(間に / 最中に)*
+3. 練習（　　　　）練習するほど、発音がきれいになります。 *(する)*
+4. 妹は甘いもの（　　　　）食べているので、虫歯になってしまった。 *(ほど / ばかり)*
+5. 昨日は歩けない（　　　　）疲れていた。 *(ほど / うちに)*
+6. 先週この会社に（　　　　）ばかりなので、まだ仕事に慣れていません。 *(入る)*
+
+<details>
+<summary>Bấm xem đáp án & giải thích chi tiết Drill (6 câu)</summary>
+
+1. **降らない** → `雨が降らないうちに` (Tranh thủ lúc trời chưa mưa thì về sớm thôi).
+2. **最中に** → Sự cố bất ngờ (mic đột ngột mất tiếng) xen vào đúng lúc đang phát biểu.
+3. **すれば** → `練習すれば練習するほど` (Càng luyện tập thì phát âm càng đẹp).
+4. **ばかり** → `甘いものばかり` (Chỉ toàn ăn đồ ngọt — mang ý phê bình).
+5. **ほど** → `歩けないほど疲れていた` (Mệt đến mức không đi nổi).
+6. **入った** → `入ったばかりなので` (Vì mới vừa vào công ty tuần trước — cảm giác còn mới).
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+1. **Đọc hiểu & Retelling (35p):**
+   - Đọc 1 bài **NHK News Web Easy** mỗi ngày (tổng 5 bài/tuần). Sau khi đọc, gập màn hình và nói lại tóm tắt bằng 3–4 câu tiếng Nhật (Retelling).
+   - Tra cứu đối chiếu mẫu câu tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) và luyện thêm kỹ năng đọc đoạn văn dài tại [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md).
+2. **Nghe & Nói Shadowing (25p):**
+   - Nghe audio *Try! N3* Chương 1–2 và đọc đuổi (Shadowing) đoạn văn ở Bước 1 ít nhất 5 lần, chú ý ngắt nhịp trước `うちに`, `最中に`.
+   - Đọc trước nguyên tắc tránh bẫy trong bài nghe tại [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và làm quen văn nói tại [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md).
+3. **Viết ngắn & Cập nhật Sổ Lỗi Sai (20p):**
+   - Viết 1 đoạn nhật ký 120–150 chữ về chủ đề *"Một trải nghiệm dở khóc dở cười gần đây"* có dùng ít nhất 3 trong 4 mẫu (`うちに`, `最中に`, `ほど`, `ばかり`).
+   - Ghi toàn bộ lỗi sai ngữ pháp/từ vựng tuần này vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Bấm xem Prompt AI chấm bài viết & Retelling Tuần 25</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N3. Hôm nay mình học mục tiêu: Tuần 25.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên luyện thi JLPT N3 bản xứ. Hãy chấm đoạn viết/Retelling tiếng Nhật dưới đây của tôi theo 4 tiêu chí:
+1. Sửa lỗi ngữ pháp (đặc biệt cách dùng ～うちに, ～最中に, ～ほど, ～ばかり).
+2. Chỉ ra những chỗ dịch word-by-word từ tiếng Việt nghe thiếu tự nhiên và đề xuất cách diễn đạt tự nhiên trình độ N3.
+3. Giải thích ngắn gọn bằng tiếng Việt lý do sửa cho từng lỗi.
+4. Viết lại 1 phiên bản chuẩn N3 hoàn chỉnh để tôi dùng làm tài liệu Shadowing.
+
+Bài làm của tôi:
+[Dán bài viết hoặc transcript bài nói của bạn vào đây]
 ```
+
 </details>
 
 ---
 
-*(Đầu lộ trình)* | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 26 →](./tuan-26.md)
+## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
+
+Làm trong 10 phút không mở tài liệu. Đạt **≥ 4/5 câu** mới chuyển sang Tuần 26.
+
+**Câu 1.** 映画を見ている（　　　）、隣（となり）の人の携帯が鳴って集中できなかった。
+1. うちに　　2. 最中に　　3. ほど　　4. ばかり
+
+**Câu 2.** 忘れない（　　　）、メモに書いておきます。
+1. 最中に　　2. ばかりに　　3. うちに　　4. ほどに
+
+**Câu 3.** この歌は聞けば（　　　）ほど、好きになる。
+1. 聞く　　2. 聞いた　　3. 聞いて　　4. 聞ける
+
+**Câu 4.** 彼はいつも文句（もんく）（　　　）言っていて、自分では何もしない。
+1. ほど　　2. うちに　　3. 最中に　　4. ばかり
+
+**Câu 5.** Đọc đoạn tin ngắn và chọn câu ĐÚNG:
+> 最近、スマホばかり見ていて目が疲れる人が多い。特に寝る前に画面を見ると、目が覚めて眠れなくなることがある。専門家は「夜遅くならないうちにスマホを置いて、ゆっくり休むべきだ」とアドバイスしている。
+
+1. 寝る前にスマホを見ると、よく眠れるようになる。
+2. 専門家は夜遅くなる前にスマホを使うのをやめるように言っている。
+3. スマホを見れば見るほど、目の疲れが取れる。
+4. 寝ている最中にスマホを見る人が多い。
+
+<details>
+<summary>Bấm xem đáp án & giải thích Mini-Test Tuần 25</summary>
+
+- **Câu 1: 2 (最中に)** — Đang xem phim giữa chừng thì điện thoại người bên cạnh reo (sự cố gây cản trở bất ngờ).
+- **Câu 2: 3 (うちに)** — Tranh thủ lúc chưa quên thì ghi chú lại (`Vない + うちに`).
+- **Câu 3: 1 (聞く)** — Cấu trúc `Vば + Vるほど` (càng nghe càng thích).
+- **Câu 4: 4 (ばかり)** — Chỉ toàn phàn nàn (sắc thái chê trách).
+- **Câu 5: 2** — Trong bài: 「夜遅くならないうちにスマホを置いて」(đặt điện thoại xuống trước khi quá khuya) đồng nghĩa với lựa chọn 2.
+
+</details>
+
+---
+
+*(Đầu lộ trình N3)* | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 26 →](./tuan-26.md)

@@ -9,6 +9,7 @@ ROOT = Path(r"D:\knowledge-base\topics\japanese")
 PROTECTED_FILES = (
     {("N5", f"buoi-{i:02d}.md") for i in range(1, 67)}
     | {("N4", f"buoi-{i:02d}.md") for i in range(1, 60)}
+    | {("N3", f"tuan-{i:02d}.md") for i in range(25, 53)}
 )
 
 # Real words studied in handcrafted N5 Days 1-12 for Day 13 Spaced Review
