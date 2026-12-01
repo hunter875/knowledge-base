@@ -2,106 +2,192 @@
 
 [← Ngày 53](./buoi-53.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 55 →](./buoi-55.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 24 (**Ngày B**) + Kiểm tra cuối tuần Bài 22–24.
+> **Mục tiêu trọng tâm:** Minna Bài 24 (**Ngày B**) + Kiểm tra cuối tuần tổng hợp Bài 22–24 (Mệnh đề bổ nghĩa · `とき / と` · Cho & Nhận).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, xả sạch toàn bộ thẻ đến hạn của Tuần 9 (Bài 22–24).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật (ôn Ngày 53) trong 5 giây/câu trước khi mở đáp án:
+
+1. Bạn tôi đã tặng tôi quyển sách tiếng Nhật.
+2. Tôi đã tặng mẹ một bó hoa vào Ngày của Mẹ.
+3. Anh Sato đã sửa xe đạp (`じてんしゃを なおします`) giúp tôi.
+4. Tôi đã được cô giáo giải thích ngữ pháp này.
+5. Tôi đã dẫn em gái đi công viên.
+
+<details>
+<summary>Bấm mở đáp án 5 câu phản xạ</summary>
+
+1. ともだちが わたしに にほんごの ほんを くれました。
+2. ははの ひに わたしは ははに はなを あげました。
+3. さとうさんが じてんしゃを なおして くれました。
+4. わたしは せんせいに この ぶんぽうを せつめいして もらいました。
+5. わたしは いもうとを こうえんへ つれて いって あげました。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+> **Cách học:** Đọc thành tiếng đoạn văn sau 2 lần. Đoạn văn này **tích hợp cả 3 bài của Tuần 9** (Bài 22 mệnh đề bổ nghĩa + Bài 23 `とき / と` + Bài 24 Cho & Nhận). Hãy gạch chân các cấu trúc đó khi đọc!
+
+**Đoạn văn: Ngày chuyển nhà đáng nhớ (`ひっこしの ひ`)**
+
+> せんしゅうの にちようびに、えきから ちかい あたらしい アパートへ ひっこししました。
+> ひっこしの とき、にもつが おおくて、ひとりでは たいへんでした。
+> でも、かいしゃの ともだちが じぶんの ワゴンしゃで にもつを はこんで くれました。
+> また、さとうさんに へやの そうじを てつだって もらいました。
+> おひるに なると、みんな おなかが すきました。
+> それで、わたしは みんなに きのう つくった おべんとうと おかしを あげました。
+> ともだちが てつだって くれたので、ゆうがたまでに ぜんぶ おわりました。ほんとうに うれしかったです。
+
+<details>
+<summary>Bấm mở bản dịch tiếng Việt & giải mã 3 bài Tuần 9</summary>
+
+> Chủ nhật tuần trước, tôi đã chuyển đến căn hộ mới gần nhà ga.
+> Lúc chuyển nhà, hành lý nhiều nên một mình thật vất vả.
+> Nhưng bạn ở công ty đã chở hành lý giúp tôi bằng xe tải nhỏ của cậu ấy.
+> Ngoài ra, tôi còn được chị Sato giúp dọn dẹp phòng.
+> Hễ đến trưa thì mọi người đều đói bụng.
+> Vì thế, tôi đã đưa cho mọi người hộp cơm trưa và bánh kẹo mà tôi đã làm hôm qua.
+> Nhờ bạn bè giúp đỡ nên trước chiều tối mọi thứ đã xong hết. Tôi thực sự rất vui.
+
+**Giải mã ngữ pháp trong bài:**
+- **Bài 22 (Mệnh đề bổ nghĩa):** `きのう つくった おべんとう` (hộp cơm trưa làm hôm qua).
+- **Bài 23 (`とき` & `と`):** `ひっこしの とき` (khi chuyển nhà), `おひるに なると` (hễ đến trưa thì...).
+- **Bài 24 (Cho & Nhận):** `はこんで くれました` (chở giúp tôi), `てつだって もらいました` (được giúp đỡ), `あげました` (tôi đưa cho mọi người).
+
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Tổng ôn Kanji Tuần 9 (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Bảng 10 từ vựng & cụm từ mở rộng (Minna Bài 24 — Phần B)
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+|---:|---|---|---|---|---|
+| 1 | おかし | お菓子 | QUẢ TỬ | bánh kẹo | にほんの おかしを くれました (tặng tôi bánh kẹo Nhật) |
+| 2 | ぜんぶ | 全部 | TOÀN BỘ | toàn bộ, tất cả | ぜんぶ おわりました (xong hết cả rồi) |
+| 3 | じぶんで | 自分で | TỰ PHẦN | tự mình | じぶんで りょうりを つくる (tự mình nấu ăn) |
+| 4 | ほかに | 他に | THA | ngoài ra | ほかに だれが きますか (Ngoài ra còn ai đến nữa?) |
+| 5 | ワゴンしゃ | ワゴン車 | XA | xe tải nhỏ / xe gia đình | ワゴンしゃで にもつを はこぶ (chở đồ bằng xe wagon) |
+| 6 | おべんとう | お弁当 | BIỆN ĐƯƠNG | cơm hộp | おべんとうを つくって もらう (được làm cơm hộp cho) |
+| 7 | ははのひ | 母の日 | MẪU NHẬT | Ngày của Mẹ | ははのひに はなを あげる (tặng hoa vào Ngày của Mẹ) |
+| 8 | にもつ | 荷物 | HÀ VẬT | hành lý, đồ đạc | にもつを もって くれる (xách đồ giúp tôi) |
+| 9 | てつだいます | 手伝います | THỦ TRUYỀN | giúp đỡ | しごとを てつだって もらう (được giúp việc) |
+| 10 | なおします | 直します | TRỰC | sửa chữa | パソコンを なおして くれる (sửa máy tính giúp tôi) |
 
-1. **Ôn lại:** `何`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なん; なに** · Hán–Việt: **HÀ** — Nghĩa: **cái gì**
-</details>
+### 2.2. Bảng tổng ôn 8 Kanji trọng tâm Tuần 9 (`買・売・読・書・聞・出・歩・動`)
 
-2. **Ôn lại:** `何～`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なん～** · Hán–Việt: **HÀ** — Nghĩa: **cái gì vậy ~**
-</details>
+| Kanji | Hán–Việt | Đọc Kun / On chính | Từ ghép dễ gặp trong đề JLPT N5 |
+|---|---|---|---|
+| **買** | MÃI | か(う) / バイ | 買う (かう), 買い物 (かいもの) |
+| **売** | MẠI | う(る) / バイ | 売る (うる), 売り場 (うりば) |
+| **読** | ĐỘC | よ(む) / ドク | 読む (よむ), 読書 (どくしょ) |
+| **書** | THƯ | か(く) / ショ | 書く (かく), 辞書 (じしょ), 図書館 (としょかん) |
+| **聞** | VĂN | き(く) / ブン | 聞く (きく), 新聞 (しんぶん) |
+| **出** | XUẤT | で(る) / シュツ | 出る (でる), 出口 (でぐち) |
+| **歩** | BỘ | ある(く) / ホ | 歩く (あるく), 散歩 (さんぽ) |
+| **動** | ĐỘNG | うご(く) / ドウ | 動く (うごく), 動物 (どうぶつ), 運動 (うんどう) |
 
-3. **Ôn lại:** `郵便局`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうびんきょく** · Hán–Việt: **BƯU TIỆN CỤC** — Nghĩa: **bưu điện**
-</details>
-
-4. **Ôn lại:** `これ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **これ** — Nghĩa: **cái này**
-</details>
-
-5. **Ôn lại:** `雨`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あめ** · Hán–Việt: **VŨ** — Nghĩa: **mưa**
-</details>
-
-6. **Ôn lại:** `冬`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ふゆ** · Hán–Việt: **ĐÔNG** — Nghĩa: **mùa đông**
-</details>
-
-7. **Ôn lại:** `教室`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょうしつ** · Hán–Việt: **GIÁO THẤT** — Nghĩa: **lớp học**
-</details>
-
-8. **Ôn lại:** `どうも`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうも** — Nghĩa: **Cảm ơn bạn, bằng cách nào đó, cho dù người ta có thể cố gắng thế nào**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Tổng kết Ngữ pháp Tuần 9, Lỗi hay nhầm & Drill (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+### 3.1. Bảng tóm tắt 3 trụ cột Ngữ pháp Tuần 9 (Bài 22–24)
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+| Bài | Cấu trúc cốt lõi | Quy tắc sống còn | Ví dụ mẫu |
+|---|---|---|---|
+| **Bài 22** | `[Thể thông thường] + N` | Chủ ngữ trong mệnh đề dùng **`が`** (không dùng `は`); trạng thái đang mặc/đeo dùng `Vている + ひと`. | `ははが つくった ケーキ` · `めがねを かけている ひと` |
+| **Bài 23** | `〜とき` · `Vる + と` | `Vる とき` (trước khi) vs `Vた とき` (sau khi); vế sau của `と` **KHÔNG** dùng mệnh lệnh/ý chí; đi qua không gian dùng **`を`**. | `ねるとき、ほんを よみます` · `みぎへ まがると、えきが あります` |
+| **Bài 24** | `てあげ・てもら・てくれ` | Người khác làm cho **Tôi** → `てくれます` (chủ ngữ: người đó) hoặc `てもらいます` (chủ ngữ: tôi). **Tuyệt đối không dùng `てあげます` cho chiều vào tôi!** | `たなかさんが おしえて くれました` · `たなかさんに おしえて もらいました` |
+
+### 3.2. Kết hợp Bài 22 + Bài 24 (Cấu trúc rất hay ra trong đề N5!)
+
+- `これは ともだちが くれた かばんです。` (Đây là chiếc túi **mà bạn tôi đã tặng cho tôi**.)
+- `これは ともだちに もらった かばんです。` (Đây là chiếc túi **mà tôi đã nhận từ bạn**.)
+- Chú ý trợ từ bên trong mệnh đề bổ nghĩa: với `くれた` dùng **`が`** (người tặng là chủ ngữ); với `もらった` dùng **`に`** (nhận từ ai).
+
+### 3.3. Drill 6 câu tổng hợp Bài 22–24
+
+1. Chọn đáp án đúng: `これは せんせいが （　　） じしょです。` (`あげた` / `くれた` / `もらった`)
+2. Chọn đáp án đúng: `これは せんせいに （　　） じしょです。` (`あげた` / `くれた` / `もらった`)
+3. Chọn `かえる` hay `かえった`: `うちへ （　　） とき、「ただいま」と いいます。` *(Sau khi về đến nhà rồi mới nói "Tôi đã về")*
+4. Chọn trợ từ đúng: `あかい セーターを きている ひと（　　） ミラーさんです。`
+5. Sửa lỗi sai: `この みちで まっすぐ いくと、ゆうびんきょくが あります。`
+6. Dịch sang tiếng Nhật: *Khi tôi bị ốm (`びょうきの とき`), mẹ đã nấu cháo (`おかゆ`) cho tôi.*
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bấm mở đáp án 6 câu Drill</summary>
+
+1. **くれた** (`せんせいが くれた じしょ` — trợ từ `が` báo hiệu thầy là chủ ngữ tặng cho tôi).
+2. **もらった** (`せんせいに もらった じしょ` — trợ từ `に` báo hiệu tôi nhận từ thầy).
+3. **かえった** (`うちへ かえった とき` — bước chân về đến nhà rồi mới chào `ただいま`).
+4. **は** (`あかい セーターを きている ひとは ミラーさんです。`).
+5. Sửa `で` → **`を`**: `この みちを まっすぐ いくと、ゆうびんきょくが あります。`
+6. びょうきの とき、ははが おかゆを つくって くれました。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Luyện Nghe tổng hợp Tuần 9 (25p):**
+  - Nghe lại 1 bài nghe Minna Bài 24 + 1 bài nghe luyện thi trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+  - Tập trung bắt key: Ai làm cho ai (`〜てくれました / 〜てもらいました`) và thời điểm trước/sau (`〜るとき / 〜たとき`).
+- **Luyện Nói 60 giây (20p):**
+  - Tự nói liên tục 60 giây về chủ đề **"Một ngày đáng nhớ được bạn bè/gia đình giúp đỡ"** (dựa theo khung đoạn văn Bước 1: khi nào `〜とき`, ai đã giúp gì `〜てくれました / 〜てもらいました`, món quà/đồ vật gì `[mệnh đề] + N`).
+- **Luyện Viết Output & Rà soát Sổ Lỗi Sai (25p):**
+  - Viết 1 đoạn văn 7–8 câu về chủ đề trên (hoặc chọn 1 đề tại [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
+  - Mở [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và rà lại toàn bộ lỗi ghi trong Tuần 9 (Ngày 49–53); đối chiếu với [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md).
+- **Chốt điểm yếu (10p):**
+  - Đánh dấu 2 mẫu câu bạn còn khựng nhất Tuần 9 để thêm vào Anki.
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt AI chấm bài Ngày 54 (Tổng ôn Tuần 9)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 54 (Tổng ôn Tuần 9).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay là ngày Tổng ôn Tuần 9 (Minna Bài 22–24: mệnh đề bổ nghĩa danh từ, とき/と, và てあげます・てもらいます・てくれます).
+Hãy chấm đoạn văn ngắn dưới đây của mình:
+1. Kiểm tra tất cả lỗi chia thể thông thường trước danh từ, lỗi とき/と và lỗi hướng cho-nhận (あげ・くれ・もら).
+2. Sửa lại thành đoạn văn tự nhiên trình độ N5 (chỉ dùng Kana/Kanji, không dùng Romaji).
+3. Cho mình điểm trên thang 10 và chỉ ra 1 lỗi ưu tiên nhất mình cần sửa ngay trước khi sang Bài 25.
+[Dán đoạn văn tiếng Nhật của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt tuần — Kiểm tra cuối tuần Bài 22–24 (15p)
+
+> **Quy tắc chốt tuần:** Đạt từ **4/5 câu** trở lên mới sang Bài 25 (Ngày 55). Sai câu nào ôn lại đúng bài đó 10 phút!
+
+1. Chọn đáp án đúng: `きのう ははが （　　） りょうりは とても おいしかったです。`
+   - A. つくりました　B. つくった　C. つくって　D. つくる
+2. Chọn đáp án đúng: `こどもの （　　）、よく かわで およぎました。`
+   - A. とき　B. と　C. なとき　D. のとき
+3. Chọn đáp án đúng: `この ボタンを おす（　　）、きっぷが でます。`
+   - A. とき　B. と　C. から　D. て
+4. Chọn đáp án đúng: `あめが ふって いましたから、たなかさんが かさを かして （　　）。`
+   - A. あげました　B. もらいました　C. くれました　D. しました
+5. Chọn đáp án đúng: `これは おばあさんに （　　） たいせつな とけいです。`
+   - A. くれた　B. あげた　C. もらった　D. くれる
+
+<details>
+<summary>Bấm mở đáp án & giải thích Kiểm tra Tuần 9</summary>
+
+1. **B (`つくった`)** — Mệnh đề bổ nghĩa danh từ dùng thể thông thường quá khứ (`つくった りょうり`).
+2. **A (`とき`)** — Đề đã có sẵn `の` trong `こどもの`, nên chỉ điền `とき` (`こどもの とき`).
+3. **B (`と`)** — Kết quả vận hành tất yếu của máy móc dùng `Vる + と`.
+4. **C (`くれました`)** — Chủ ngữ là `たなかさんが` làm ơn cho tôi → dùng `かして くれました`.
+5. **C (`もらった`)** — Trợ từ đứng sau `おばあさん` là `に` (tôi nhận từ bà) → dùng `もらった` (`おばあさんに もらった とけい`).
+
 </details>
 
 ---

@@ -2,197 +2,212 @@
 
 [← Ngày 30 (Tổng ôn Tháng 1)](./buoi-30.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 32 →](./buoi-32.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 13 (**Ngày A**) — `がほしい・たいです`, đi để làm gì `へ行きます` + Kanji (`火・土・金`).
+> **Mục tiêu trọng tâm:** Minna Bài 13 (**Ngày A**) — Diễn tả mong muốn `N がほしいです` / `Vます + たいです`, mục đích di chuyển `N / Vます + に行きます` và 3 chữ Kanji (`火・土・金`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, xử lý hết 100% thẻ đến hạn của Tháng 1 (Bài 1–12).
+- [ ] Đọc to 5 câu phản xạ dưới đây từ Bài 12 (so sánh hơn, so sánh nhất, quá khứ tính từ) trong vòng 5 giây/câu trước khi bấm xem đáp án.
 
----
-
-## 2. Kiến thức Trọng tâm (14 từ · 3 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **お金** | `おかね` | KIM | tiền |
-| 2 | **金曜日** | `きんようび` | KIM DIỆU NHẬT | Thứ sáu |
-| 3 | **土曜日** | `どようび` | THỔ DIỆU NHẬT | Thứ bảy |
-| 4 | **もう** | `もう` | - | rồi, lại, hơn thế nữa |
-| 5 | **～側** | `～がわ` | TRẮC | ~ bên |
-| 6 | **脱ぐ** | `ぬぐ` | THOÁT | cởi (quần áo) |
-| 7 | **曇る** | `くもる` | ĐÀM | trở nên u ám, trở nên mờ mịt |
-| 8 | **それから** | `それから` | - | và sau đó, sau đó |
-| 9 | **警官** | `けいかん` | CẢNH QUAN | cảnh sát |
-| 10 | **住む** | `すむ` | TRÚ | cư trú, ở |
-| 11 | **お皿** | `おさら` | MÃNH | cái đĩa |
-| 12 | **中** | `なか` | TRUNG | bên trong, giữa |
-| 13 | **嫌い** | `きらい` | HIỀM | không thích |
-| 14 | **要る** | `いる` | YẾU | cần |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **火** | **HỎA** | 4 | `か` | `ひ, -び, ほ-` | Lửa |
-| **土** | **THỔ** | 3 | `ど, と` | `つち` | Đất, Mặt đất, Thổ Nhĩ Kỳ |
-| **金** | **KIM** | 8 | `きん, こん, ごん` | `かね, かな-, -がね` | Vàng |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 14. N が ほしいです / V(ます) たいです (Bài 13)
-- **Chức năng:** Diễn tả mong muốn của bản thân (**ほしい** cho danh từ; **V-たい** cho hành động).
-- **Ví dụ:**
-  1. 新（あたら）しいパソコンがほしいです。 → Tôi muốn có một chiếc máy tính mới.
-  2. 日本（にほん）へ旅行（りょこう）に行きたいです。 → Tôi muốn đi du lịch Nhật Bản.
-- **Lỗi thường gặp:** Dùng trực tiếp để nói về mong muốn của người thứ ba (với người khác ở N5 tránh dùng たい/ほしい trực tiếp).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `元気`
+1. Hôm qua trời mưa và lạnh.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **げんき** · Hán–Việt: **NGUYÊN KHÍ** — Nghĩa: **sức khỏe(y), tràn đầy năng lượng**
+<summary>Xem đáp án</summary>
+
+きのうは あめでした。そして、さむかったです。（昨日は雨でした。そして、寒かったです。）
 </details>
 
-2. **Ôn lại:** `天気`
+2. Nhật Bản và Việt Nam, bên nào nóng hơn?
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てんき** · Hán–Việt: **THIÊN KHÍ** — Nghĩa: **thời tiết**
+<summary>Xem đáp án</summary>
+
+にほんと ベトナムと どちらが あついですか。（日本とベトナムとどちらが暑いですか。）
 </details>
 
-3. **Ôn lại:** `電気`
+3. Việt Nam nóng hơn Nhật Bản.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でんき** · Hán–Việt: **ĐIỆN KHÍ** — Nghĩa: **điện, (điện) ánh sáng**
+<summary>Xem đáp án</summary>
+
+ベトナムの ほうが にほんより あついです。（ベトナムのほうが日本より暑いです。）
 </details>
 
-4. **Ôn lại:** `病気`
+4. Trong các mùa của một năm, bạn thích mùa nào nhất?
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **びょうき** · Hán–Việt: **BỆNH KHÍ** — Nghĩa: **bệnh tật**
+<summary>Xem đáp án</summary>
+
+いちねんで どの きせつが いちばん すきですか。（一年でどの季節が一番好きですか。）
 </details>
 
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `お金`
+5. Bữa tiệc tuần trước rất vui.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おかね** · Hán–Việt: **KIM** — Nghĩa: **tiền**
-</details>
+<summary>Xem đáp án</summary>
 
-2. **Việt → Nhật:** *Thứ sáu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **金曜日** (`きんようび`) · Hán–Việt: **KIM DIỆU NHẬT**
-</details>
-
-3. **Nhật → Việt:** `土曜日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どようび** · Hán–Việt: **THỔ DIỆU NHẬT** — Nghĩa: **Thứ bảy**
-</details>
-
-4. **Việt → Nhật:** *rồi, lại, hơn thế nữa*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **もう** (`もう`)
-</details>
-
-5. **Nhật → Việt:** `～側`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～がわ** · Hán–Việt: **TRẮC** — Nghĩa: **~ bên**
-</details>
-
-6. **Việt → Nhật:** *cởi (quần áo)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **脱ぐ** (`ぬぐ`) · Hán–Việt: **THOÁT**
-</details>
-
-7. **Nhật → Việt:** `曇る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くもる** · Hán–Việt: **ĐÀM** — Nghĩa: **trở nên u ám, trở nên mờ mịt**
-</details>
-
-8. **Việt → Nhật:** *và sau đó, sau đó*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **それから** (`それから`)
-</details>
-
-9. **Nhật → Việt:** `警官`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいかん** · Hán–Việt: **CẢNH QUAN** — Nghĩa: **cảnh sát**
-</details>
-
-10. **Việt → Nhật:** *cư trú, ở*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **住む** (`すむ`) · Hán–Việt: **TRÚ**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **火** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HỎA** · On: `か` · Kun: `ひ, -び, ほ-` · Nghĩa: **Lửa**
-</details>
-
-2. Chữ **土** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THỔ** · On: `ど, と` · Kun: `つち` · Nghĩa: **Đất, Mặt đất, Thổ Nhĩ Kỳ**
-</details>
-
-3. Chữ **金** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KIM** · On: `きん, こん, ごん` · Kun: `かね, かな-, -がね` · Nghĩa: **Vàng**
+せんしゅうの パーティーは とても たのしかったです。（先週のパーティーはとても楽しかったです。）
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Tình huống:** Anh Minh và chị Yamada nói chuyện giờ nghỉ trưa về dự định cuối tuần và mong muốn hiện tại. Đọc thành tiếng 3 lần, đoán nghĩa từ ngữ cảnh trước khi mở bản dịch.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **やまだ：** ミンさん、いま なにが いちばん ほしいですか。
+- **ミン：** うーん、あたらしい パソコンが ほしいです。それに、やすみも ほしいです。
+- **やまだ：** そうですね。つかれましたね。どようびに なにを したいですか。
+- **ミン：** きょうとへ てらを みに いきたいです。やまださんは？
+- **やまだ：** わたしは デパートへ かいものに いきます。あたらしい くつを かいたいです。
+- **ミン：** いいですね。あ、おなかが すきましたね。いっしょに ランチを たべに いきませんか。
+- **やまだ：** ええ、いきましょう。きょうは ラーメンが たべたいです。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt & ghi chú ngữ cảnh</summary>
+
+- **Yamada:** Anh Minh ơi, bây giờ anh muốn có thứ gì nhất?
+- **Minh:** Ừm, tôi muốn có một chiếc máy tính mới. Thêm nữa, tôi cũng muốn có ngày nghỉ.
+- **Yamada:** Đúng nhỉ. Mệt rồi ha. Thứ Bảy anh muốn làm gì?
+- **Minh:** Tôi muốn đi Kyoto để ngắm chùa. Còn chị Yamada thì sao?
+- **Yamada:** Tôi sẽ đi trung tâm thương mại để mua sắm. Tôi muốn mua giày mới.
+- **Minh:** Hay quá nhỉ. À, đói bụng rồi ha. Chị có muốn cùng tôi đi ăn trưa không?
+- **Yamada:** Ừ, đi thôi. Hôm nay tôi muốn ăn mì Ramen.
+
+**Chú ý:** Để ý cách dùng `が` trong `パソコンが ほしいです` và `ラーメンが たべたいです`, cũng như `みに いきます` (đi để ngắm) và `かいものに いきます` (đi để mua sắm).
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Minna Bài 13 theo cụm dùng ngay
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+|---:|---|---|---|---|---|
+| 1 | あそびます | 遊びます | DU | chơi, đi chơi | ともだちと あそびます (chơi với bạn) |
+| 2 | およぎます | 泳ぎます | VỊNH | bơi | プールで およぎます (bơi ở hồ bơi) |
+| 3 | むかえます | 迎えます | NGHÊNH | đón | くうこうへ むかえに いきます (đi ra sân bay đón) |
+| 4 | つかれます | 疲れます | BÌ | mệt | しごとで つかれました (mệt vì công việc) |
+| 5 | けっこんします | 結婚します | KẾT HÔN | kết hôn | らいねん けっこんしたいです (muốn kết hôn năm sau) |
+| 6 | かいものします | 買い物します | MÃI VẬT | mua sắm | デパートへ かいものに いきます (đi trung tâm thương mại mua sắm) |
+| 7 | しょくじします | 食事します | THỰC SỰ | dùng bữa, ăn cơm | かぞくと しょくじします (dùng bữa với gia đình) |
+| 8 | さんぽします | 散歩します | TẢN BỘ | đi dạo | こうえんを さんぽします (đi dạo trong công viên) |
+| 9 | たいへん［な］ | 大変［な］ | ĐẠI BIẾN | vất vả, khó khăn | しごとが たいへんです (công việc vất vả) |
+| 10 | ほしい | 欲しい | DỤC | muốn có (đồ vật/người) | じかんが ほしいです (tôi muốn có thời gian) |
+| 11 | ひろい | 広い | QUẢNG | rộng | ひろい へや (căn phòng rộng) |
+| 12 | せまい | 狭い | HIỆP | hẹp, chật | せまい みち (con đường hẹp) |
+| 13 | おなかが すきます | お腹が空きます | PHÚC KHÔNG | đói bụng | おなかが すきました (đói bụng rồi) |
+| 14 | のどが かわきます | 喉が渇きます | HẦU KHÁT | khát nước | のどが かわきました (khát nước rồi) |
+
+> **Mẹo nhớ cực nhanh:** `おなかが すきました` (đói bụng) và `のどが かわきました` (khát nước) luôn dùng **quá khứ `～ました`** để diễn tả trạng thái hiện tại đang đói / đang khát!
+
+### 2.2. Kanji mục tiêu hôm nay (`火・土・金`)
+
+| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+|---|---|---|---|---|
+| **火** | HỎA | カ | ひ | lửa — **火曜日**（かようび: Thứ Ba）, **火事**（かじ: hỏa hoạn）, **花火**（はなび: pháo hoa） |
+| **土** | THỔ | ド・ト | つち | đất — **土曜日**（どようび: Thứ Bảy）, **お土産**（おみやげ: quà lưu niệm） |
+| **金** | KIM | キン・コン | かね | vàng, tiền — **金曜日**（きんようび: Thứ Sáu）, **お金**（おかね: tiền）, **お金持ち**（おかねもち: người giàu） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm ngữ pháp cốt lõi
+
+1. **Muốn có danh từ: `N が ほしいです`**
+   - Công thức: `［わたしは］ N が ほしいです。` (Tôi muốn có N).
+   - Phủ định: `N が ほしくないです。` (Không muốn có N).
+   - Quá khứ: `N が ほしかったです。` (Đã muốn có N).
+   - Lưu ý: `ほしい` là **tính từ đuôi `い`**, chỉ dùng cho mong muốn của bản thân (ngôi 1) hoặc hỏi trực tiếp người đối diện (ngôi 2). Không dùng để khẳng định mong muốn của người thứ 3.
+
+2. **Muốn làm hành động: `Vます (bỏ ます) + たいです`**
+   - Công thức: `N を / が V(bỏ ます) + たいです。`
+   - Ví dụ: `にほんごを べんきょうしたいです。` / `みずが のみたいです。`
+   - Cách chia: Coi cả cụm `Vたい` như một **tính từ đuôi `い`** (`たべたくないです` / `たべたかったです` / `たべたくなかったです`).
+
+3. **Đi / Đến / Về đâu để làm gì: `Địa điểm へ [V(bỏ ます) / N(hành động)] に いきます / きます / かえります`**
+   - Dùng với động từ thường: bỏ `ます` + `に`. Ví dụ: `えいがを みに いきます。` (Đi xem phim).
+   - Dùng với danh từ hành động (như `かいもの`, `さんぽ`, `しょくじ`, `べんきょう`, `しごと`): bỏ `します` đi, ghép thẳng `N に`. Ví dụ: `スーパーへ かいものに いきます。` (Đi siêu thị mua sắm).
+
+### 3.2. Lỗi người Việt hay mắc nhất ở Bài 13
+
+- **Lỗi 1:** Dùng `を` với `ほしいです` (`❌ くるまを ほしいです`) → **Sửa:** Bắt buộc dùng trợ từ **`が`** (`⭕ くるまが ほしいです`).
+- **Lỗi 2:** Nhầm giữa `ほしい` (muốn **có** thứ gì) và `たい` (muốn **làm** gì). Không bao giờ nói `❌ にほんへ いくが ほしい` → **Sửa:** `⭕ にほんへ いきたいです`.
+- **Lỗi 3:** Quên bỏ `します` ở danh từ hành động trước `に いきます` (`❌ かいものしに いきます`) → **Sửa:** `⭕ かいものに いきます`.
+- **Lỗi 4:** Dùng `で` thay vì `を` với `さんぽします` (`❌ こうえんで さんぽします`) → **Sửa:** Đi dạo xuyên qua một không gian dùng **`を`** (`⭕ こうえんを さんぽします`).
+
+### 3.3. Drill nhanh 6 câu (Chuyển Việt → Nhật)
+
+1. Tôi muốn có một chiếc xe đạp mới.
+2. Bây giờ tôi không muốn ăn gì cả. (Dùng `なにも`)
+3. Năm sau tôi muốn đi Nhật Bản.
+4. Thứ Sáu tôi sẽ đi nhà hàng ăn tối với bạn.
+5. Chiều nay tôi đi công viên đi dạo.
+6. Hôm nay trời nóng quá, tôi khát nước rồi, muốn uống trà lạnh.
+
+<details>
+<summary>Xem đáp án 6 câu Drill</summary>
+
+1. あたらしい じてんしゃが ほしいです。（新しい自転車が欲しいです。）
+2. いま なにも たべたくないです。（今何も食べたくないです。）
+3. らいねん にほんへ いきたいです。（来年日本へ行きたいです。）
+4. きんようびに ともだちと レストランへ ばんごはんを たべに いきます。（金曜日に友達とレストランへ晩ご飯を食べに行きます。）
+5. きょうの ごご こうえんへ さんぽに いきます。（今日の午後公園へ散歩に行きます。）
+6. きょうは あついですね。のどが かわきましたから、つめたい おちゃが のみたいです。（今日は暑いですね。喉が渇きましたから、冷たいお茶が飲みたいです。）
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing (25p):** Nghe đoạn hội thoại Bước 1 (tự đọc hoặc bật Audio Bài 13 Minna). Thực hiện 3 vòng: Nghe hiểu (5p) → Đọc đuổi theo tốc độ tự nhiên (10p) → Gấp sách, tự diễn lại 2 vai (10p).
+- **Luyện nói Substitution (20p):** Thay thế liên tục trong 2 mẫu:
+  - `いま ［＿＿＿］が ほしいです。` (thay 10 đồ vật/khái niệm: tiền, thời gian, điện thoại mới, bạn gái/bạn trai, căn phòng rộng...).
+  - `どようびに ［Địa điểm］へ ［Mục đích］に いきたいです。` (đặt 10 câu nối liền mạch không ngập ngừng).
+- **Viết Output (25p):** Viết đoạn văn ngắn 6–8 câu chủ đề **"3 thứ tôi muốn có và 3 việc tôi muốn làm trong năm nay"**, bắt buộc dùng ít nhất 1 lần `がほしい`, 2 lần `たいです`, 2 lần `～にいきます`, và cả 3 chữ Kanji `火・土・金`.
+- **Chốt lỗi (10p):** Ghi toàn bộ lỗi trợ từ (`が/を/に/へ`) vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Copy Prompt AI chấm bài Ngày 31</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 31.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học Minna Bài 13 (Ngày A): Nがほしいです, Vたいです, へ行きます (mục đích に) và Kanji 火・土・金.
+Hãy chấm đoạn văn 6-8 câu dưới đây của mình:
+1. Sửa lỗi trợ từ (đặc biệt が/を/に/へ), cách chia Vたい và cách dùng ほしい.
+2. Viết lại phiên bản tự nhiên nhất trình độ N5 (kèm cách đọc Hiragana cho Kanji).
+3. Hỏi mình 3 câu hỏi ngắn bằng tiếng Nhật về mong muốn cuối tuần để mình phản xạ tiếp.
+[Dán bài viết của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Làm trên giấy trong 5 phút, không tra tài liệu. Đạt **>= 4/5 câu** mới qua ngày.
+
+1. Chọn trợ từ đúng: `わたしは あたらしい カメラ（　） ほしいです。`
+   A. を　　B. が　　C. に　　D. で
+2. Chọn câu đúng ngữ pháp:
+   A. デパートへ かいものしに いきます。
+   B. デパートへ かいものを いきます。
+   C. デパートへ かいものに いきます。
+   D. デパートで かいものに いきます。
+3. Điền dạng đúng của động từ trong ngoặc: `おなかが すきましたから、なにか（たべます）＿＿＿＿＿＿です。`
+4. Chọn câu trả lời tự nhiên cho `のどが かわきましたね。`:
+   A. なにか たべたいですね。
+   B. なにか のみたいですね。
+   C. なにか ほしいですね。
+   D. やすみですね。
+5. Đọc các từ Kanji sau sang Hiragana: `火曜日` / `土曜日` / `お金`.
+
+<details>
+<summary>Xem đáp án Mini-Test Ngày 31</summary>
+
+1. **B (`が`)** — Trước `ほしいです` luôn dùng `が`.
+2. **C (`デパートへ かいものに いきます`)** — Danh từ hành động bỏ `します` rồi cộng trực tiếp `に いきます`.
+3. **`たべたい`** — Bỏ `ます` thêm `たい`.
+4. **B (`なにか のみたいですね`)** — Khát nước (`のどが かわきました`) nên muốn uống gì đó.
+5. **かようび** (Thứ Ba) / **どようび** (Thứ Bảy) / **おかね** (tiền).
 </details>
 
 ---

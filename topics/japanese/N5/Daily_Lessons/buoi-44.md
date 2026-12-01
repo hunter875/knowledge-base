@@ -2,212 +2,175 @@
 
 [← Ngày 43](./buoi-43.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 45 →](./buoi-45.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 19 (**Ngày B**) — Kể trải nghiệm du lịch/ăn uống 60–90s + *Irodori Starter* Bài 15–16.
+> **Mục tiêu trọng tâm:** Minna Bài 19 (**Ngày B**) — Luyện kể trải nghiệm du lịch/ăn uống 60–90 giây + *Irodori Starter* Bài 15–16.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **12 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay (ưu tiên bộ thể `た`).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Ngày 43 (nói thành tiếng trước khi mở đáp án):
 
----
+1. Bạn đã từng ăn món Nhật chưa?
+2. Tôi chưa từng leo núi Phú Sĩ lần nào.
+3. Cuối tuần tôi thường làm những việc như dọn phòng, giặt giũ.
+4. Dạo này trời đã dần trở nên nóng lên rồi.
+5. Năm sau em gái tôi sẽ trở thành sinh viên đại học.
 
-## 2. Kiến thức Trọng tâm (12 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **千** | `せん` | THIÊN | nghìn |
-| 2 | **橋** | `はし` | KIỀU | cầu |
-| 3 | **切符** | `きっぷ` | THIẾT BÙA | một vé |
-| 4 | **字引** | `じびき` | TỰ DẪN | từ điển |
-| 5 | **～さん** | `～さん` | - | Ông ~, Bà ~ |
-| 6 | **押す** | `おす` | ÁP | đẩy, ấn, đóng dấu (ví dụ: hộ chiếu) |
-| 7 | **～人** | `～にん` | NHÂN | quầy tính tiền cho người |
-| 8 | **デパート** | `デパート` | - | (viết tắt) cửa hàng bách hóa |
-| 9 | **三日** | `みっか` | TAM NHẬT | ba ngày, ngày thứ ba của tháng |
-| 10 | **辺** | `へん` | BIÊN | vùng lân cận |
-| 11 | **外** | `ほか` | NGOẠI | khác, phần còn lại |
-| 12 | **在る** | `ある` | TẠI | được, có |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **千** | **THIÊN** | 3 | `せん` | `ち` | Ngàn |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 17. V て もいいです / V て はいけません (Bài 15)
-- **Chức năng:** Xin phép / cho phép (**てもいいです**) và cấm đoán (**てはいけません**).
-- **Ví dụ:**
-  1. ここで写真（しゃしん）を撮（と）ってもいいですか。 → Tôi chụp ảnh ở đây có được không?
-  2. 図書館（としょかん）で電話（でんわ）をしてはいけません。 → Không được gọi điện thoại trong thư viện.
-- **Lỗi thường gặp:** Dùng **てはいけません** để từ chối lời xin phép của cấp trên (quá gay gắt; thực tế dùng ちょっと... để từ chối mềm).
-
-### 21. V(た形) ことが あります (Bài 19)
-- **Chức năng:** Nói về kinh nghiệm trong quá khứ ("Đã từng...").
-- **Ví dụ:**
-  1. 日本（にほん）へ行（い）ったことがあります。 → Tôi đã từng đi Nhật Bản.
-  2. すしを食（た）べたことがありません。 → Tôi chưa từng ăn sushi.
-- **Lỗi thường gặp:** Dùng mẫu này cho việc vừa làm hôm qua (hôm qua chỉ dùng quá khứ thường V ました, mẫu たことがあります nhấn mạnh **trải nghiệm trong đời**).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `出す`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だす** · Hán–Việt: **XUẤT** — Nghĩa: **lấy (cái gì) ra, giao nộp (cái gì đó)**
-</details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
 
-2. **Ôn lại:** `出かける`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でかける** · Hán–Việt: **XUẤT** — Nghĩa: **đi ra ngoài, khởi hành**
-</details>
+1. 日本料理（にほんりょうり）を食（た）べたことがありますか。
+2. 一度（いちど）も富士山（ふじさん）に登（のぼ）ったことがありません。
+3. 週末（しゅうまつ）は部屋（へや）を掃除（そうじ）したり、洗濯（せんたく）したりします。
+4. 最近（さいきん）、だんだん暑（あつ）くなりましたね。
+5. 来年（らいねん）、妹（いもうと）は大学生（だいがくせい）になります。
 
-3. **Ôn lại:** `出口`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でぐち** · Hán–Việt: **XUẤT KHẨU** — Nghĩa: **một lối ra**
-</details>
-
-4. **Ôn lại:** `出る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でる** · Hán–Việt: **XUẤT** — Nghĩa: **xuất hiện, rời đi**
-</details>
-
-5. **Ôn lại:** `書く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **viết**
-</details>
-
-6. **Ôn lại:** `辞書`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じしょ** · Hán–Việt: **TỪ THƯ** — Nghĩa: **từ điển**
-</details>
-
-7. **Ôn lại:** `図書館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **としょかん** · Hán–Việt: **ĐỒ THƯ QUÁN** — Nghĩa: **thư viện**
-</details>
-
-8. **Ôn lại:** `葉書`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はがき** · Hán–Việt: **DIỆP THƯ** — Nghĩa: **bưu thiếp**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `千`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せん** · Hán–Việt: **THIÊN** — Nghĩa: **nghìn**
-</details>
-
-2. **Việt → Nhật:** *cầu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **橋** (`はし`) · Hán–Việt: **KIỀU**
-</details>
-
-3. **Nhật → Việt:** `切符`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きっぷ** · Hán–Việt: **THIẾT BÙA** — Nghĩa: **một vé**
-</details>
-
-4. **Việt → Nhật:** *từ điển*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **字引** (`じびき`) · Hán–Việt: **TỰ DẪN**
-</details>
-
-5. **Nhật → Việt:** `～さん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～さん** — Nghĩa: **Ông ~, Bà ~**
-</details>
-
-6. **Việt → Nhật:** *đẩy, ấn, đóng dấu (ví dụ: hộ chiếu)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **押す** (`おす`) · Hán–Việt: **ÁP**
-</details>
-
-7. **Nhật → Việt:** `～人`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～にん** · Hán–Việt: **NHÂN** — Nghĩa: **quầy tính tiền cho người**
-</details>
-
-8. **Việt → Nhật:** *(viết tắt) cửa hàng bách hóa*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **デパート** (`デパート`)
-</details>
-
-9. **Nhật → Việt:** `三日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みっか** · Hán–Việt: **TAM NHẬT** — Nghĩa: **ba ngày, ngày thứ ba của tháng**
-</details>
-
-10. **Việt → Nhật:** *vùng lân cận*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **辺** (`へん`) · Hán–Việt: **BIÊN**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **千** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THIÊN** · On: `せん` · Kun: `ち` · Nghĩa: **Ngàn**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Đoạn văn kể trải nghiệm mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Chủ đề:** Kể lại chuyến đi Kyoto và trải nghiệm ẩm thực đáng nhớ của Thảo.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> わたしは先月（せんげつ）、初（はじ）めて京都（きょうと）へ行（い）きました。
+> 京都（きょうと）で古（ふる）い旅館（りょかん）に泊（と）まったことがあります。温泉（おんせん）にも入（はい）りました。とても気持（きも）ちがよかったです！
+> 旅行（りょこう）の間（あいだ）、お寺（てら）を見（み）たり、おいしい抹茶（まっちゃ）アイスを食（た）べたり、着物（きもの）を着（き）て写真（しゃしん）を撮（と）ったりしました。
+> 実（じつ）は、わたしは納豆（なっとう）を一度（いちど）も食（た）べたことがありませんでしたが、旅館（りょかん）の朝（あさ）ごはんで初（はじ）めて食（た）べました。
+> 最初（さいしょ）は少（すこ）し不思議（ふしぎ）な味（あじ）でしたが、だんだん好（す）きになりました。
+> 京都（きょうと）は本当（ほんとう）にすばらしい所（ところ）でしたから、また行（い）きたいです。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & khung kể chuyện</summary>
+
+- Tháng trước tôi đã lần đầu tiên đi Kyoto.
+- Ở Kyoto tôi đã có trải nghiệm ở trọ tại một lữ quán cổ. Tôi cũng đã ngâm suối nước nóng. Cảm giác thật sự rất dễ chịu!
+- Trong suốt chuyến đi, tôi đã làm nhiều việc như tham quan chùa, ăn kem trà xanh ngon tuyệt, mặc kimono chụp ảnh.
+- Thật ra tôi chưa từng ăn natto (đậu tương lên men) lần nào, nhưng tôi đã ăn lần đầu tiên trong bữa sáng ở lữ quán.
+- Ban đầu thấy vị hơi lạ, nhưng dần dần tôi đã trở nên thích nó.
+- Kyoto thật sự là một nơi tuyệt vời nên tôi muốn đi lại lần nữa.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng chủ đề Du lịch, Ẩm thực & Giao tiếp (Minna 19 + *Irodori Starter* Bài 15–16)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `りょかん` | 旅館 | LỮ QUÁN | nhà trọ truyền thống Nhật | 旅館に泊（と）まります (ở lữ quán) |
+| 2 | `おんせん` | 温泉 | ÔN TUYỀN | suối nước nóng | 温泉に入（はい）ります (tắm suối nước nóng) |
+| 3 | `かぶき` | 歌舞伎 | CA VŨ KỸ | kịch Kabuki | 歌舞伎を見（み）たことがあります (đã từng xem Kabuki) |
+| 4 | `すもう` | 相撲 | TƯƠNG PHÁC | đấu vật Sumo | 相撲を見に行きます (đi xem Sumo) |
+| 5 | `ダイエット` | ダイエット | - | ăn kiêng, giảm cân | ダイエットをしています (đang ăn kiêng) |
+| 6 | `むり（な）` | 無理（な） | VÔ LÝ | quá sức, vô lý | 無理なダイエットは体（からだ）に悪（わる）いです |
+| 7 | `からだにいい` | 体にいい | THỂ | tốt cho sức khỏe | 野菜（やさい）は体にいいです (rau tốt cho sức khỏe) |
+| 8 | `じつは` | 実は | THỰC | thật ra là... | 実は、昨日（きのう）誕生日（たんじょうび）でした |
+| 9 | `おかげさまで` | おかげさまで | - | nhờ trời / nhờ anh chị (lịch sự) | おかげさまで、元気（げんき）になりました |
+| 10 | `かんぱい` | 乾杯 | CAN BÔI | cạn ly! | みなさん、乾杯！ (Mọi người, cạn ly!) |
+| 11 | `もうすぐ` | もうすぐ | - | sắp sửa | もうすぐ夏休（なつやす）みになります (sắp đến kỳ nghỉ hè) |
+| 12 | `しかし` | しかし | - | tuy nhiên (trang trọng hơn `でも`) | 高いです。しかし、おいしいです |
+
+### 2.2. Kanji mục tiêu buổi học
+
+| Kanji | Hán–Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **旅** | LỮ | 10 | `りょ` | `たび` | 旅行 (`りょこう`: du lịch), 旅館 (`りょかん`: lữ quán) |
+| **館** | QUÁN | 16 | `かん` | `やかた` | 図書館 (`としょかん`: thư viện), 旅館 (`りょかん`: lữ quán) |
+| **体** | THỂ | 7 | `たい` | `からだ` | 体 (`からだ`: cơ thể), 体操 (`たいそう`: thể dục) |
+| **実** | THỰC | 8 | `じつ` | `み` | 実は (`じつは`: thật ra), 事実 (`じじつ`: sự thật) |
+
+---
+
+## Bước 3: Ngữ pháp vận dụng kể chuyện & Drill (30p)
+
+### 3.1. Công thức kể trải nghiệm du lịch/ăn uống 4 bước (N5 → tự nhiên như người bản xứ)
+
+1. **Mở đầu (Kinh nghiệm / Địa điểm):** `N へ 行ったことがあります` / `先月、初めて N へ行きました。`
+2. **Liệt kê 2–3 hoạt động tiêu biểu (ĐÃ làm):** `V1たり、V2たり、V3たりしました。`
+   - Lưu ý: Có thể liệt kê 2 hoặc 3 hành động đều được, miễn là **tất cả đều dùng `たり`** và kết thúc bằng **`しました`**.
+3. **Chi tiết bất ngờ (Mở bằng `実は`):** `実は、一度も N を Vたことがありませんでしたが、初めて Vました。`
+4. **Cảm nhận & Sự thay đổi:** `最初は～でしたが、だんだん 好き（じょうず）に なりました。`
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng `たり` cho vế đầu nhưng quên `たり` ở vế sau (~~見たり、食べました~~) → **SAI**! Đã dùng `たり` là phải đi thành cặp: **見たり、食べたりしました**.
+> - Quên chia quá khứ cho `しました` khi kể chuyện đã xảy ra: kể chuyến đi tháng trước phải kết thúc bằng **`しました`**, không phải `します`.
+
+### 3.2. Drill kể chuyện & vận dụng *Irodori* (6 câu)
+
+1. Dịch: Nhờ trời, sức khỏe của tôi đã tốt lên rồi. (`おかげさまで`, `調子がいい`)
+2. Dịch: Ở Đà Nẵng tôi đã làm nhiều việc như bơi ở biển, ăn hải sản, chụp ảnh. (`海で泳ぎます`, `シーフード`)
+3. Dịch: Thật ra tôi chưa từng tắm suối nước nóng lần nào. (`実は`, `温泉に入ります`)
+4. Dịch: Ban đầu tôi không giỏi tiếng Nhật, nhưng dần dần đã khá lên. (`最初は`, `上手になります`)
+5. Dịch: Ăn kiêng quá sức thì không tốt cho cơ thể. (`無理なダイエット`)
+6. Dịch: Sắp đến mùa đông rồi nên trời đã dần trở nên lạnh. (`もうすぐ`, `冬`)
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. おかげさまで、体（からだ）の調子（ちょうし）がよくなりました。
+2. ダナンで海（うみ）で泳（およ）いだり、シーフードを食（た）べたり、写真（しゃしん）を撮（と）ったりしました。
+3. 実（じつ）は、一度（いちど）も温泉（おんせん）に入（はい）ったことがありません。
+4. 最初（さいしょ）は日本語（にほんご）が上手（じょうず）じゃありませんでしたが、だんだん上手（じょうず）になりました。
+5. 無理（むり）なダイエットは体（からだ）に悪（わる）いです（よくないです）。
+6. もうすぐ冬（ふゆ）になりますから、だんだん寒（さむ）くなりました。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Đọc *Irodori Starter* Bài 15–16 (25p):** Truy cập giáo trình miễn phí *Irodori Starter* (Nhật Bản Foundation), nghe audio và đọc to phần hội thoại Bài 15 (mua sắm/ăn uống) và Bài 16 (kể về ngày nghỉ/du lịch). Bắt chước ngữ điệu cảm thán (`いいですね！`, `おいしそうですね！`).
+- **Shadowing (15p):** Shadowing đoạn văn Bước 1 năm lượt, chú ý ngắt nghỉ tự nhiên sau `たり、`.
+- **Nói Output — 60 đến 90 giây (20p):** Ghi âm bài nói kể về **một chuyến du lịch hoặc một món ăn ấn tượng nhất của bạn** theo khung 4 bước ở Mục 3.1 (bắt buộc dùng `たことがあります`, `たり～たりしました`, `だんだん～なりました`).
+- **Viết Output (15p):** Viết đoạn văn 8 câu chủ đề **「いちばん楽（たの）しかった旅行（りょこう）（または食事（しょくじ））」** (Chuyến du lịch hoặc bữa ăn vui nhất của tôi).
+- **Ghi chép lỗi sai (5p):** Cập nhật lỗi kể chuyện và phát âm vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài kể trải nghiệm Ngày 44 (Copy dán vào AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 44.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5. Dưới đây là bài kể trải nghiệm du lịch/ăn uống (60–90 giây) của mình áp dụng Minna Bài 19 (たことがあります, たり～たりしました, なりました, 実は, だんだん).
+Hãy:
+1. Kiểm tra tính mạch lạc và tự nhiên của câu chuyện.
+2. Chỉ ra lỗi sai ngữ pháp/trợ từ (nếu có) và sửa lại chuẩn N5.
+3. Gợi ý thêm 2 câu hỏi follow-up bằng tiếng Nhật để mình luyện phản xạ trả lời tiếp.
+
+Bài làm của mình:
+[Dán bài của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 京都（きょうと）で寺（てら）を（　　）、抹茶（まっちゃ）を飲（の）んだりしました。
+   A. 見て　　B. 見たり　　C. 見るたり　　D. 見た
+2. 実（じつ）は、わたしは（　　）相撲（すもう）を見（み）たことがありません。
+   A. 一度　　B. 一度も　　C. とても　　D. もうすぐ
+3. 毎日（まいにち）練習（れんしゅう）しましたから、だんだんテニスが（　　）なりました。
+   A. 上手く　　B. 上手で　　C. 上手に　　D. 上手な
+4. もうすぐ春（はる）（　　）なりますね。
+   A. が　　B. を　　C. く　　D. に
+5. Khi đồng nghiệp hỏi thăm "Dạo này bạn khỏe không / Đã đỡ cảm chưa?", câu đáp lịch sự kiểu Nhật là gì?
+   A. 乾杯！　　B. おかげさまで、元気になりました。　　C. 無理です。　　D. 実は、ありません。
+
+<details>
+<summary>Xem đáp án & giải thích Mini-Test</summary>
+
+1. **B. 見たり** — Liệt kê hành động quá khứ: `V1たり、V2たりしました`.
+2. **B. 一度も** — Đi với phủ định `ありません` để nhấn mạnh "chưa từng một lần nào".
+3. **C. 上手に** — `上手（な）` là tính từ đuôi `な` → `上手に なりました`.
+4. **D. に** — Danh từ + `に なります` (`春になります`: sang xuân).
+5. **B. おかげさまで、元気になりました。** — "Nhờ trời / Nhờ anh chị quan tâm, tôi đã khỏe lại rồi ạ."
+
 </details>
 
 ---

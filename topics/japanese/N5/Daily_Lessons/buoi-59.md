@@ -2,168 +2,156 @@
 
 [← Ngày 58](./buoi-58.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 60 →](./buoi-60.md)
 
-> **Mục tiêu trọng tâm:** Rà soát nốt từ vựng còn sót trong *Tango N5* + luyện đọc *Minna Topikku 25*.
+> **Mục tiêu trọng tâm:** Rà soát nốt từ vựng còn sót trong *Tango N5* + luyện đọc hiểu N5 (`5 Bài Đọc N5` & *Minna Topikku 25*).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **11 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả tồn đọng Anki (10p):** Quét toàn bộ thẻ đến hạn + lọc riêng các thẻ gắn nhãn "hay quên" (Leech) trong bộ từ vựng *Tango N5*.
+- [ ] **Phản xạ nhanh 5 cặp từ dễ nhầm khi đọc hiểu (5–10p):** Đọc thành tiếng cách đọc và phân biệt nghĩa của từng cặp trong 5 giây trước khi mở đáp án.
 
----
-
-## 2. Kiến thức Trọng tâm (11 từ · 0 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **～枚** | `～まい` | MAI | quầy đựng đồ vật bằng phẳng |
-| 2 | **渡る** | `わたる` | ĐÒ | băng qua |
-| 3 | **小さい** | `ちいさい` | TIỂU | nhỏ |
-| 4 | **洗濯** | `せんたく` | TẨY TRẠC | giặt giũ |
-| 5 | **三つ** | `みっつ` | TAM | ba điều |
-| 6 | **締める** | `しめる` | RẾ | buộc, thắt chặt |
-| 7 | **雑誌** | `ざっし` | TẠP CHÍ | tạp chí |
-| 8 | **温い** | `ぬるい` | ÔN | ấm áp |
-| 9 | **おととし** | `おととし` | - | năm trước |
-| 10 | **狭い** | `せまい` | HIỆP | hẹp, không rộng rãi |
-| 11 | **知る** | `しる` | TRI | biết, hiểu |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 24. Mệnh đề bổ nghĩa danh từ (Bài 22)
-- **Công thức:** `[Thể thông thường] + Danh từ`
-- **Chức năng:** Dùng cả một cụm/câu để mô tả rõ hơn cho danh từ đứng sau.
-- **Ví dụ:**
-  1. これはきのう買（か）った本（ほん）です。 → Đây là quyển sách tôi đã mua hôm qua.
-  2. あそこに立（た）っている人（ひと）は山田（やまだ）さんです。 → Người đang đứng ở đằng kia là anh Yamada.
-- **Lỗi thường gặp:** Dùng trợ từ **は** bên trong mệnh đề bổ nghĩa (trong mệnh đề bổ nghĩa chủ ngữ phải dùng **が**, không dùng は).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `入口`
+1. Phân biệt `借りる（かりる）` và `貸す（かす）`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いりぐち** · Hán–Việt: **NHẬP KHẨU** — Nghĩa: **lối vào**
+<summary>Xem đáp án</summary>
+- `借りる（かりる）`: **mượn** (từ ai đó → `〜に／から 借りる`).
+- `貸す（かす）`: **cho mượn** (cho ai đó → `〜に 貸す`).
 </details>
 
-2. **Ôn lại:** `入れる`
+2. Phân biệt `教える（おしえる）` và `習う（ならう）`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いれる** · Hán–Việt: **NHẬP** — Nghĩa: **đưa vào**
+<summary>Xem đáp án</summary>
+- `教える（おしえる）`: **dạy, chỉ cho** (`〜に 教える`).
+- `習う（ならう）`: **học** (từ ai đó → `〜に／から 習う`).
 </details>
 
-3. **Ôn lại:** `入る`
+3. Phân biệt `あげる` và `もらう`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はいる** · Hán–Việt: **NHẬP** — Nghĩa: **đi vào, chứa đựng, giữ lại**
+<summary>Xem đáp án</summary>
+- `あげる`: **tặng, cho** (chủ ngữ là người cho).
+- `もらう`: **nhận được** (chủ ngữ là người nhận, người cho đi với `に／から`).
 </details>
 
-4. **Ôn lại:** `犬`
+4. Phân biệt `開ける（あける）` và `開く（あく）`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いぬ** · Hán–Việt: **KHUYỂN** — Nghĩa: **con chó**
+<summary>Xem đáp án</summary>
+- `開ける（あける）`: **mở** (tha động từ, đi với trợ từ `を`: `ドアを 開ける`).
+- `開く（あく）`: **được mở ra** (tự động từ, đi với trợ từ `が`: `ドアが 開く`).
 </details>
 
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `～枚`
+5. Phân biệt `まだ` và `もう` trong câu đọc hiểu
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～まい** · Hán–Việt: **MAI** — Nghĩa: **quầy đựng đồ vật bằng phẳng**
-</details>
-
-2. **Việt → Nhật:** *băng qua*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **渡る** (`わたる`) · Hán–Việt: **ĐÒ**
-</details>
-
-3. **Nhật → Việt:** `小さい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ**
-</details>
-
-4. **Việt → Nhật:** *giặt giũ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **洗濯** (`せんたく`) · Hán–Việt: **TẨY TRẠC**
-</details>
-
-5. **Nhật → Việt:** `三つ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みっつ** · Hán–Việt: **TAM** — Nghĩa: **ba điều**
-</details>
-
-6. **Việt → Nhật:** *buộc, thắt chặt*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **締める** (`しめる`) · Hán–Việt: **RẾ**
-</details>
-
-7. **Nhật → Việt:** `雑誌`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ざっし** · Hán–Việt: **TẠP CHÍ** — Nghĩa: **tạp chí**
-</details>
-
-8. **Việt → Nhật:** *ấm áp*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **温い** (`ぬるい`) · Hán–Việt: **ÔN**
-</details>
-
-9. **Nhật → Việt:** `おととし`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おととし** — Nghĩa: **năm trước**
-</details>
-
-10. **Việt → Nhật:** *hẹp, không rộng rãi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **狭い** (`せまい`) · Hán–Việt: **HIỆP**
+<summary>Xem đáp án</summary>
+- `もう + khẳng định`: **đã rồi** (`もう 食べました`).
+- `まだ + phủ định`: **vẫn chưa** (`まだ 食べていません`).
+- `まだ + khẳng định`: **vẫn còn** (`まだ あります`).
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Bài tập thực chiến / Thi thử bấm giờ (60–90p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Quy tắc đọc hiểu chuẩn JLPT N5:** Đọc **câu hỏi trước** để xác định từ khóa cần tìm → Đọc lướt đoạn văn và gạch chân chủ ngữ, từ nối (`でも・しかし・だから・それから`) và đuôi phủ định (`〜ません・〜ない・〜ではありません`).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+### Nhiệm vụ 1 — Thực chiến 5 bài đọc hiểu bấm giờ (35p)
+- [ ] Mở [5 Bài Đọc N5](../05_Reading/doc-hieu-n5-5-doan-ngan.md).
+- [ ] Bấm giờ **25 phút** làm liền mạch cả 5 bài đọc (trung bình 5 phút/bài, không tra từ điển).
+- [ ] Dành **10 phút** chấm đáp án, tra lại những từ vựng chưa biết và gạch chân chính xác câu chứa bằng chứng trong bài đọc.
+
+### Nhiệm vụ 2 — Luyện đọc mở rộng & rà soát *Tango N5* (35–45p)
+- [ ] Đọc thêm **2–3 bài ngắn** trong *Minna no Nihongo Topikku 25* (bài 20–25) để quen tốc độ đọc đoạn văn trung bình (150–250 chữ).
+- [ ] Rà soát nhanh danh mục từ vựng còn sót trong *Tango N5* (chú ý các nhóm từ: lịch trình, bảng thông báo, thư mời, mua sắm, thời tiết).
+- [ ] Nếu còn thời gian, ôn lại các từ chỉ số đếm hay gặp trong bảng thông báo tại [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
+
+---
+
+## Bước 2: Bảng Tổng hợp / Ma trận Chiến lược (30p)
+
+### Ma trận 4 dạng câu hỏi Đọc hiểu JLPT N5 & Chiến thuật xử lý nhanh
+
+| Dạng bài đọc N5 | Dấu hiệu nhận biết | Chiến thuật làm bài không dính bẫy | Từ khóa cốt lõi cần gạch chân |
+| :--- | :--- | :--- | :--- |
+| **1. Đoạn ngắn (短文（たんぶん）)** | 1 đoạn 80–120 chữ, hỏi ý chính hoặc chi tiết (`〜は どうしてですか`, `正しい（ただしい） ものは どれですか`) | Đọc câu hỏi trước. Chú ý câu đứng **ngay sau từ nối ngược nghĩa** (`でも・しかし・けれど`) vì ý tác giả thường nằm ở đó. | `でも`, `しかし`, `から`, `ので`, `〜と 思います` |
+| **2. Thư / E-mail / Tin nhắn** | Có tên người gửi ở cuối (`〜より`), người nhận ở đầu (`〜さんへ`) | Xác định rõ **AI gửi cho AI**, **AI phải làm gì** (tránh nhầm giữa người gửi và người nhận khi thấy `あげます / もらいます / 貸します / 借ります`). | `〜さんへ`, `〜より`, `〜てください`, `〜ましょう` |
+| **3. Đoạn trung bình (中文（ちゅうぶん）)** | 2–3 đoạn văn, 200–250 chữ, 2–3 câu hỏi | Câu hỏi thường theo thứ tự từ trên xuống dưới của bài đọc. Tìm cụm `これ・それ・あれ` xem nó thay thế cho câu ngay phía trước. | `これ・それ`, `まず`, `つぎに`, `さいごに` |
+| **4. Tìm kiếm thông tin (情報検索（じょうほうけんさく）)** | Bảng giờ tàu, tờ rơi cửa hàng, lịch hoạt động | **KHÔNG đọc từ đầu đến cuối!** Đọc điều kiện của nhân vật trong câu hỏi trước (ngày, giờ, tuổi, giá tiền, ngày nghỉ) rồi loại trừ từng dòng trong bảng. | `休み（やすみ）`, `無料（むりょう）`, `〜まで`, `〜から`, `注意（ちゅうい）` |
+
+### Bảng từ nối "đổi chiều" bắt buộc thuộc lòng trước khi thi đọc
+
+| Từ nối | Nghĩa tiếng Việt | Tín hiệu khi làm bài đọc hiểu |
+| :--- | :--- | :--- |
+| `でも / しかし / が` | nhưng, tuy nhiên | Ý quan trọng nằm ở **vế sau** — coi chừng bẫy lấy vế trước làm đáp án! |
+| `だから / ですから / それで` | vì vậy, cho nên | Vế trước là nguyên nhân, **vế sau là kết quả**. |
+| `それに / それから` | thêm vào đó / sau đó | Liệt kê thêm thông tin bổ sung hoặc bước tiếp theo. |
+| `たとえば` | ví dụ như | Đứng trước ví dụ minh họa cho ý chính ở câu trước. |
+| `じつは` | thật ra thì | Tiết lộ sự thật khác với suy đoán ban đầu. |
+
+---
+
+## Bước 3: Luyện Nói / Roleplay đầu ra & Prompt AI Giám khảo (45p)
+
+### Đề luyện nói tóm tắt bài đọc (Retelling — 20p) + Phỏng vấn AI (25p)
+- **Nhiệm vụ:** Chọn **1 bài đọc** bạn vừa làm ở [5 Bài Đọc N5](../05_Reading/doc-hieu-n5-5-doan-ngan.md), gấp tài liệu lại và **kể lại nội dung bài đọc bằng lời của mình** trong 60–90 giây (trả lời đủ 4 câu hỏi: Ai? Ở đâu? Làm gì? Kết quả/cảm nghĩ thế nào?).
+- **Luyện viết củng cố:** Viết lại bản tóm tắt đó thành 5 câu ngắn (tham khảo khung viết tại [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI Giám khảo luyện Đọc hiểu & Tóm tắt N5</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 59.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên luyện thi JLPT N5 chuyên về kỹ năng Đọc hiểu và Từ vựng.
+Hãy cùng mình thực hành 2 bước:
+Bước 1: Hãy tạo 1 đoạn thông báo hoặc e-mail ngắn (khoảng 100-130 chữ tiếng Nhật trình độ N5, có Hiragana trong ngoặc cho chữ Hán) kèm 2 câu hỏi trắc nghiệm (4 đáp án A/B/C/D) có cài bẫy từ nối hoặc thời gian. Chờ mình chọn đáp án rồi mới chấm và giải thích bằng chứng.
+Bước 2: Sau đó, yêu cầu mình tóm tắt lại nội dung đoạn văn đó bằng 3 câu tiếng Nhật tự viết, rồi sửa lỗi ngữ pháp và gợi ý cách diễn đạt tự nhiên hơn.
+Lưu ý: 100% tiếng Việt cho phần giải thích, KHÔNG dùng Romaji. Bắt đầu Bước 1 ngay!
 ```
 </details>
+
+---
+
+## Bước 4: Mổ xẻ lỗi sai & Cổng chốt buổi (20p)
+
+### 5 lỗi đọc hiểu học sinh Việt Nam hay mắc nhất khi thi N5
+
+Hãy tự xác định lỗi tư duy trong 5 tình huống đọc hiểu sau trước khi mở đáp án:
+
+1. Trong bài có câu: `この 店（みせ）は とても おいしいですが、すこし 高（たか）いです。` → Chọn đáp án: *"Quán này vừa ngon vừa rẻ."*
+<details>
+<summary>Xem phân tích lỗi & cách tránh</summary>
+- **Lỗi:** Đọc lướt thấy chữ `おいしい` rồi chọn vội, bỏ qua vế sau từ nối `ですが` (`高い` = đắt).
+- **Cách tránh:** Gặp `が・でも・しかし` phải đọc thật chậm vế sau và kiểm tra cả hai vế trong đáp án.
+</details>
+
+2. Trong bảng giờ mở cửa ghi: `月曜日（げつようび）〜金曜日（きんようび） 9:00〜17:00（水曜日（すいようび）は 休み（やすみ））` → Chọn đi vào thứ Tư lúc 10 giờ.
+<details>
+<summary>Xem phân tích lỗi & cách tránh</summary>
+- **Lỗi:** Chỉ nhìn khung `月〜金` mà bỏ qua ghi chú trong ngoặc đơn `（水曜日は 休み）`.
+- **Cách tránh:** Với dạng bảng thông tin, **luôn đọc tất cả chữ trong ngoặc đơn và dòng chú thích `※`** ở cuối bảng!
+</details>
+
+3. Trong e-mail có câu: `山田（やまだ）さんへ：あした 駅（えき）で 待ちます（まちます）。田中（たなか）より` → Nhầm thành Yamada là người viết thư.
+<details>
+<summary>Xem phân tích lỗi & cách tránh</summary>
+- **Lỗi:** Nhầm `〜へ` (gửi tới) và `〜より` (từ ai gửi).
+- **Cách tránh:** Nhớ công thức cố định: `〜へ` = người nhận (đầu thư), `〜より` = người gửi (cuối thư). Ở đây Tanaka viết cho Yamada.
+</details>
+
+4. Trong bài có câu: `先週（せんしゅう）の 土曜日（どようび）に 映画（えいが）を 見（み）に 行（い）く つもりでしたが、雨（あめ）でしたから、行（い）きませんでした。` → Chọn đáp án: *"Tuần trước đã đi xem phim."*
+<details>
+<summary>Xem phân tích lỗi & cách tránh</summary>
+- **Lỗi:** Chỉ bắt từ khóa `映画を見に行く` mà không đọc đến tận đuôi câu `行きませんでした` (đã không đi).
+- **Cách tránh:** Trong tiếng Nhật, **động từ và phủ định nằm ở cuối câu**. Tuyệt đối không chốt đáp án khi chưa đọc hết dấu chấm `。`.
+</details>
+
+5. Trong bài có câu: `わたしは 毎日（まいにち） コーヒーを 飲（の）みます。でも、きのうは 飲（の）みませんでした。` Câu hỏi: `きのう コーヒーを 飲（の）みましたか。` → Chọn *"Có uống"*.
+<details>
+<summary>Xem phân tích lỗi & cách tránh</summary>
+- **Lỗi:** Lẫn lộn giữa thói quen hằng ngày (`毎日`) và mốc thời gian cụ thể đề bài hỏi (`きのう`).
+- **Cách tránh:** Khoanh tròn **mốc thời gian** trong câu hỏi trước khi dò ngược lại đoạn văn.
+</details>
+
+### Cổng chốt buổi
+- [ ] Ghi toàn bộ từ vựng *Tango N5* còn quên và các câu đọc hiểu làm sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] Đảm bảo đạt tối thiểu **4/5 bài đọc đúng** trước khi sang Ngày 60!
 
 ---
 

@@ -2,180 +2,193 @@
 
 [← Ngày 44](./buoi-44.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 46 →](./buoi-46.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 20 (**Ngày A**) — **Thể thông thường (Plain Form)** cho Động từ, Tính từ, Danh từ.
+> **Mục tiêu trọng tâm:** Minna Bài 20 (**Ngày A**) — **Thể thông thường (`普通形`)** cho Động từ, Tính từ `い`, Tính từ `な` và Danh từ.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **11 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay.
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Ngày 44 (nói thành tiếng trước khi mở đáp án):
 
----
+1. Tôi đã từng ở lữ quán và ngâm suối nước nóng ở Nhật.
+2. Cuối tuần trước tôi đã làm những việc như xem phim, ăn ramen.
+3. Nhờ trời, sức khỏe của tôi đã tốt lên nhiều rồi.
+4. Thật ra tôi chưa từng ăn món này lần nào.
+5. Sắp đến mùa hè rồi nên trời dần nóng lên.
 
-## 2. Kiến thức Trọng tâm (11 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **忘れる** | `わすれる` | VONG | quên |
-| 2 | **戸** | `と` | HỘ | cửa (kiểu Nhật) |
-| 3 | **広い** | `ひろい` | QUẢNG | rộng rãi, rộng |
-| 4 | **黒い** | `くろい` | HẮC | màu đen, tối |
-| 5 | **映画館** | `えいがかん` | ÁNH HỌA QUÁN | rạp chiếu phim |
-| 6 | **玄関** | `げんかん` | HUYỀN QUAN | lối vào (vào một ngôi nhà hoặc một tòa nhà) |
-| 7 | **座る** | `すわる` | TOÀ | ngồi |
-| 8 | **取る** | `とる` | THỦ | đi học (một lớp học), để có được (một điểm) |
-| 9 | **どこ** | `どこ` | - | ở đâu, nơi nào |
-| 10 | **所** | `ところ` | SỞ | địa điểm |
-| 11 | **トイレ** | `トイレ` | - | phòng tắm, nhà vệ sinh |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **電** | **ĐIỆN** | 13 | `でん` | `-` | Điện |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 19. V ないで ください / V なければ なりません (Bài 17)
-- **Chức năng:** **ないでください** ("Xin đừng..."); **なければなりません** ("Phải...").
-- **Ví dụ:**
-  1. ここでタバコを吸（す）わないでください。 → Xin đừng hút thuốc ở đây.
-  2. 明日（あした）までにレポートを出（だ）さなければなりません。 → Tôi phải nộp báo cáo trước ngày mai.
-- **Lỗi thường gặp:** Quên chia thể **ない** của 買います là **買わない** (không phải ~~買あない~~).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `千`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せん** · Hán–Việt: **THIÊN** — Nghĩa: **nghìn**
-</details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
 
-2. **Ôn lại:** `橋`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はし** · Hán–Việt: **KIỀU** — Nghĩa: **cầu**
-</details>
+1. 日本（にほん）で旅館（りょかん）に泊（と）まって、温泉（おんせん）に入（はい）ったことがあります。
+2. 先週（せんしゅう）の週末（しゅうまつ）は映画（えいが）を見（み）たり、ラーメンを食（た）べたりしました。
+3. おかげさまで、体（からだ）の調子（ちょうし）がとてもよくなりました。
+4. 実（じつ）は、一度（いちど）もこの料理（りょうり）を食（た）べたことがありません。
+5. もうすぐ夏（なつ）になりますから、だんだん暑（あつ）くなりました。
 
-3. **Ôn lại:** `切符`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きっぷ** · Hán–Việt: **THIẾT BÙA** — Nghĩa: **một vé**
-</details>
-
-4. **Ôn lại:** `字引`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じびき** · Hán–Việt: **TỰ DẪN** — Nghĩa: **từ điển**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `忘れる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **quên**
-</details>
-
-2. **Việt → Nhật:** *cửa (kiểu Nhật)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **戸** (`と`) · Hán–Việt: **HỘ**
-</details>
-
-3. **Nhật → Việt:** `広い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi, rộng**
-</details>
-
-4. **Việt → Nhật:** *màu đen, tối*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **黒い** (`くろい`) · Hán–Việt: **HẮC**
-</details>
-
-5. **Nhật → Việt:** `映画館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えいがかん** · Hán–Việt: **ÁNH HỌA QUÁN** — Nghĩa: **rạp chiếu phim**
-</details>
-
-6. **Việt → Nhật:** *lối vào (vào một ngôi nhà hoặc một tòa nhà)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **玄関** (`げんかん`) · Hán–Việt: **HUYỀN QUAN**
-</details>
-
-7. **Nhật → Việt:** `座る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すわる** · Hán–Việt: **TOÀ** — Nghĩa: **ngồi**
-</details>
-
-8. **Việt → Nhật:** *đi học (một lớp học), để có được (một điểm)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **取る** (`とる`) · Hán–Việt: **THỦ**
-</details>
-
-9. **Nhật → Việt:** `どこ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どこ** — Nghĩa: **ở đâu, nơi nào**
-</details>
-
-10. **Việt → Nhật:** *địa điểm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **所** (`ところ`) · Hán–Việt: **SỞ**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **電** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐIỆN** · On: `でん` · Kun: `-` · Nghĩa: **Điện**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại thân mật bạn bè (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Tình huống:** Kenji và Minh (hai người bạn thân cùng tuổi) rủ nhau đi ăn trưa. Chú ý toàn bộ hội thoại dùng **Thể thông thường (`普通形`)**!
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **健二（けんじ）：** ミン、今日（きょう）の午後（ごご）、暇（ひま）？
+> **ミン：** うん、暇（ひま）だよ。どうして？
+> **健二（けんじ）：** 駅（えき）の前（まえ）に新（あたら）しいラーメン屋（や）ができたんだ。一緒（いっしょ）に行（い）かない？
+> **ミン：** いいね！行（い）く、行（い）く！その店（みせ）、おいしい？
+> **健二（けんじ）：** うん、昨日（きのう）行（い）ったけど、すごくおいしかったよ。しかも安（やす）かった！
+> **ミン：** ほんと？じゃあ、12時（じ）に駅（えき）で会（あ）おう（会（あ）う）ね。あ、現金（げんきん）、要（い）る？
+> **健二（けんじ）：** ううん、カードも使（つか）えるから、要（い）らないよ。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & đối chiếu Thể lịch sự</summary>
+
+- **Kenji:** Minh ơi, chiều nay rảnh không? *(Lịch sự: 暇ですか)*
+- **Minh:** Ừ, rảnh đấy. Sao thế? *(Lịch sự: はい、暇です。どうしてですか)*
+- **Kenji:** Trước nhà ga mới mở một quán ramen đấy. Đi cùng không? *(Lịch sự: 一緒に行きませんか)*
+- **Minh:** Hay đấy! Đi chứ, đi chứ! Quán đó ngon không? *(Lịch sự: いいですね！行きます！おいしいですか)*
+- **Kenji:** Ừ, hôm qua tớ đi rồi, cực kỳ ngon luôn. Mà lại còn rẻ nữa! *(Lịch sự: 行きましたが、おいしかったです。安かったです)*
+- **Minh:** Thật á? Thế 12 giờ gặp nhau ở ga nhé. À, có cần tiền mặt không? *(Lịch sự: 現金が要りますか)*
+- **Kenji:** Không, dùng thẻ được nên không cần đâu. *(Lịch sự: いいえ、要りません)*
+
+</details>
+
+---
+
+## Bước 2: Từ vựng Bài 20 & Bảng vàng chuyển đổi Lịch sự ↔ Thông thường (45p)
+
+### 2.1. Từ vựng thân mật & cốt lõi (Minna Bài 20)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `いります` | 要ります | YẾU | cần (trợ từ `が`) | ビザが要（い）る (cần visa) |
+| 2 | `しらべます` | 調べます | ĐIỀU | tra cứu, điều tra | 辞書（じしょ）で調（しら）べる (tra bằng từ điển) |
+| 3 | `なおします` | 直します | TRỰC | sửa (đồ hỏng, bài viết) | 自転車（じてんしゃ）を直（なお）す (sửa xe đạp) |
+| 4 | `しゅうりします` | 修理します | TU LÝ | sửa chữa (máy móc lớn) | パソコンを修理（しゅうり）する (sửa máy tính) |
+| 5 | `ぼく` | 僕 | BỘC | tớ, mình (nam giới dùng thân mật) | 僕（ぼく）は行（い）かないよ |
+| 6 | `きみ` | 君 | QUÂN | cậu (nam dùng với bạn/người dưới) | 君（きみ）はどう思（おも）う？ |
+| 7 | `～くん` | ～君 | QUÂN | bạn ~ (gọi nam đồng trang lứa/dưới) | ミン君（くん） |
+| 8 | `うん` | うん | - | ừ, ừm (thân mật của `はい`) | うん、わかった (Ừ, hiểu rồi) |
+| 9 | `ううん` | ううん | - | không (thân mật của `いいえ`) | ううん、違（ちが）うよ (Không, sai rồi) |
+| 10 | `こっち／そっち／あっち／どっち` | - | - | bên này / kia / đằng kia / bên nào | こっちの方（ほう）がいいよ (Bên này tốt hơn đấy) |
+
+### 2.2. BẢNG VÀNG CHUYỂN ĐỔI: Lịch sự (`丁寧形`) ↔ Thông thường (`普通形`)
+
+> **Đây là bảng quan trọng nhất nửa sau N5** — vì mọi cấu trúc trung cấp (Bài 21 `と思います`, Bài 22 mệnh đề bổ nghĩa, N4, N3...) đều xây trên **Thể thông thường**!
+
+| Loại từ | Thì / Dạng | Thể Lịch sự (`丁寧形`) | Thể Thông thường (`普通形`) | Quy tắc nhớ nhanh |
+| :--- | :--- | :--- | :--- | :--- |
+| **Động từ** | Hiện tại KĐ | 書（か）きます | **書（か）く** | = **Thể từ điển (`辞書形`)** |
+| | Hiện tại PĐ | 書（か）きません | **書（か）かない** | = **Thể `ない`** *(Lưu ý: `あります` → `ない`)* |
+| | Quá khứ KĐ | 書（か）きました | **書（か）いた** | = **Thể `た`** |
+| | Quá khứ PĐ | 書（か）きませんでした | **書（か）かなかった** | = `ない` đổi `い` → **`かった`** |
+| **Tính từ `い`** | Hiện tại KĐ | 暑（あつ）いです | **暑（あつ）い** | Bỏ `です` |
+| | Hiện tại PĐ | 暑（あつ）くないです | **暑（あつ）くない** | Bỏ `です` *(Lưu ý: `いい` → `よくない`)* |
+| | Quá khứ KĐ | 暑（あつ）かったです | **暑（あつ）かった** | Bỏ `です` *(Lưu ý: `いい` → `よかった`)* |
+| | Quá khứ PĐ | 暑（あつ）くなかったです | **暑（あつ）くなかった** | Bỏ `です` *(Lưu ý: `いい` → `よくなかった`)* |
+| **Tính từ `な`** | Hiện tại KĐ | 暇（ひま）です | **暇（ひま）だ** | `です` → **`だ`** |
+| | Hiện tại PĐ | 暇（ひま）じゃありません | **暇（ひま）じゃない** | `じゃありません` → **`じゃない`** |
+| | Quá khứ KĐ | 暇（ひま）でした | **暇（ひま）だった** | `でした` → **`だった`** |
+| | Quá khứ PĐ | 暇（ひま）じゃありませんでした | **暇（ひま）じゃなかった** | `じゃありませんでした` → **`じゃなかった`** |
+| **Danh từ** | Hiện tại KĐ | 雨（あめ）です | **雨（あめ）だ** | Giống hệt Tính từ `な`! (`です` → `だ`) |
+| | Hiện tại PĐ | 雨（あめ）じゃありません | **雨（あめ）じゃない** | `じゃありません` → `じゃない` |
+| | Quá khứ KĐ | 雨（あめ）でした | **雨（あめ）だった** | `でした` → `だった` |
+| | Quá khứ PĐ | 雨（あめ）じゃありませんでした | **雨（あめ）じゃなかった** | `じゃありませんでした` → `じゃなかった` |
+
+---
+
+## Bước 3: Quy tắc hội thoại thân mật, Lỗi hay sai & Drill (30p)
+
+### 3.1. Ba quy tắc vàng khi nói Thể thông thường
+
+1. **Câu hỏi thân mật:** Bỏ hẳn chữ `か`, chỉ cần **lên giọng cuối câu** (`↗`).
+   - *Ví dụ:* コーヒーを飲（の）む？↗ (Uống cà phê không?) / おいしい？↗ (Ngon không?)
+2. **Bỏ `だ` trong câu hỏi của Danh từ & Tính từ `な`:**
+   - KHÔNG nói ~~明日、暇だ？~~ hay ~~学生だ？~~ (nghe rất thô lỗ). Phải bỏ `だ` đi: **明日（あした）、暇（ひま）？↗** / **学生（がくせい）？↗**
+3. **Bỏ bớt trợ từ `は`, `を`, `が` khi nói chuyện thân mật & rút gọn `ている` → `てる`:**
+   - *Ví dụ:* ごはん（を）食（た）べた？ (Ăn cơm chưa?) / 今（いま）、何（なに）し**てる**？ (Giờ đang làm gì thế?)
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - **Bẫy 1 (`あります`):** Phủ định thông thường của `あります` KHÔNG phải ~~あらない~~, mà là **`ない`** (quá khứ phủ định: **`なかった`**).
+> - **Bẫy 2 (`いい`):** Biến đổi từ gốc `よい` → `よくない`, `よかった`, `よくなかった` (KHÔNG phải ~~いくない~~, ~~いかった~~).
+> - **Bẫy 3 (Xã giao):** Tuyệt đối KHÔNG dùng thể thông thường với sếp, thầy cô, người lớn tuổi hoặc người mới gặp lần đầu!
+
+### 3.2. Drill chuyển từ Lịch sự sang Thông thường (6 câu)
+
+Chuyển các câu sau sang **Thể thông thường (`普通形`)**:
+
+1. 明日（あした）、東京（とうきょう）へ行（い）きます。
+2. きのう、テレビを見（み）ませんでした。
+3. このケーキはおいしかったです。
+4. 昨日（きのう）は天気（てんき）がよくなかったです。
+5. 今日（きょう）のテストは簡単（かんたん）じゃありませんでした。
+6. ビザが要（い）りますか。— いいえ、要（い）りません。
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. 明日（あした）、東京（とうきょう）へ行（い）く。
+2. きのう、テレビを見（み）なかった。
+3. このケーキはおいしかった。
+4. 昨日（きのう）は天気（てんき）がよくなかった。
+5. 今日（きょう）のテストは簡単（かんたん）じゃなかった。
+6. ビザ（が）要（い）る？↗ — ううん、要（い）らない。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing (20p):** Nghe audio Hội thoại Bài 20 Minna, chú ý sự khác biệt rõ rệt về sắc thái và ngữ điệu lên giọng (`↗`) so với Bài 1–19. Shadowing 5 lượt.
+- **Tập phản xạ bảng chuyển đổi (20p):** Che cột `普通形` ở Bảng 2.2, tự nhìn cột `丁寧形` và đọc to phiên bản thông thường trong vòng 2 giây/từ. Lặp lại 3 vòng đến khi không khựng.
+- **Nói Output — Roleplay (20p):** Tự đóng 2 vai bạn thân rủ nhau đi ăn hoặc đi chơi cuối tuần (6–8 câu) hoàn toàn bằng **Thể thông thường**, có ít nhất 1 câu hỏi bỏ `だ`, 1 câu quá khứ phủ định (`なかった`), và 1 câu dùng `うん／ううん`.
+- **Viết Output (15p):** Viết một đoạn tin nhắn LINE/chat (6–8 câu) rủ bạn thân người Nhật đi xem phim cuối tuần bằng Thể thông thường.
+- **Ghi chép lỗi sai (5p):** Ghi ngay các dạng hay chia nhầm (`ない`, `よかった`, `だった`, `じゃなかった`) vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Ngày 45 (Copy dán vào AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 45.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là người bạn thân người Nhật cùng tuổi với mình. Dưới đây là đoạn tin nhắn chat mình viết bằng Thể thông thường (普通形 - Minna Bài 20).
+Hãy:
+1. Kiểm tra xem mình có vô tình trộn lẫn thể lịch sự (です/ます) hoặc chia sai 普通形 (đặc biệt là だった/じゃない/かった/なかった) không.
+2. Sửa lại thành văn phong chat thân mật tự nhiên như bạn bè thật sự ở Nhật.
+3. Nhắn lại 2–3 câu trả lời bằng tiếng Nhật thân mật để mình luyện đối đáp tiếp.
+
+Tin nhắn của mình:
+[Dán bài của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. Thể thông thường của `時間が ありませんでした` là gì?
+   A. 時間があらなかった　　B. 時間がなかった　　C. 時間がないだった　　D. 時間がありませんだった
+2. Thể thông thường của `きのうは 休みでした` là gì?
+   A. きのうは休みだ　　B. きのうは休みかった　　C. きのうは休みだった　　D. きのうは休みてた
+3. Thể thông thường của `この靴は よくないです` là gì?
+   A. この靴はいくない　　B. この靴はよくない　　C. この靴はいいじゃない　　D. この靴はよない
+4. Hỏi bạn thân: "Hôm nay cậu có rảnh không?" — Cách nói nào **tự nhiên nhất**?
+   A. 今日、暇だ？　　B. 今日、暇か？　　C. 今日、暇？↗　　D. 今日、暇なのだった？
+5. Thể thông thường của `きのう、勉強しませんでした` là gì?
+   A. きのう、勉強しない　　B. きのう、勉強しなかった　　C. きのう、勉強しなった　　D. きのう、勉強しなくた
+
+<details>
+<summary>Xem đáp án & giải thích Mini-Test</summary>
+
+1. **B. 時間がなかった** — Phủ định quá khứ của `あります` là `なかった`.
+2. **C. きのうは休みだった** — Danh từ quá khứ khẳng định: `でした → だった`.
+3. **B. この靴はよくない** — Tính từ `い` bỏ `です` (`いい → よくない`).
+4. **C. 今日、暇？↗** — Câu hỏi thân mật của Tính từ `な` bỏ `だ` và bỏ `か`, lên giọng cuối câu.
+5. **B. きのう、勉強しなかった** — `勉強しない` đổi `い` thành `かった` → `勉強しなかった`.
+
 </details>
 
 ---

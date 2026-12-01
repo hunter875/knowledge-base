@@ -2,196 +2,202 @@
 
 [← Ngày 20](./buoi-20.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 22 →](./buoi-22.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 8 (**Ngày A**) — Tính từ `い` và `な` (khẳng định/phủ định) + Kanji (`大・小・新・古`).
+> **Mục tiêu trọng tâm:** Minna Bài 8 (**Ngày A**) — Phân biệt & chia thì hiện tại (khẳng định / phủ định) của **Tính từ đuôi `い`** và **Tính từ đuôi `な`**, cách dùng tính từ bổ nghĩa cho danh từ + 4 Kanji mục tiêu (`大・小・新・古`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **2 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Xả toàn bộ thẻ đến hạn của Bài 7 (cho–nhận, gia đình & 4 Kanji `人・父・母・子`).
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Nói to 5 câu sau trong 5 giây/câu rồi mở đáp án kiểm tra.
 
----
+1. Bạn đã ăn tối chưa? — Chưa, chút nữa tôi mới ăn.
+2. Từ "Cảm ơn" trong tiếng Nhật là gì?
+3. Em gái tôi đã tặng hoa cho mẹ.
+4. Tôi đã mượn tiền từ ngân hàng.
+5. Bố của anh Yamada là giáo viên.
 
-## 2. Kiến thức Trọng tâm (18 từ · 2 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **大きい** | `おおきい` | ĐẠI | lớn |
-| 2 | **大きな** | `おおきな` | ĐẠI | lớn |
-| 3 | **大勢** | `おおぜい` | ĐẠI THẾ | số lượng lớn người |
-| 4 | **大学** | `だいがく` | ĐẠI HỌC | đại học, trường đại học |
-| 5 | **大使館** | `たいしかん` | ĐẠI SỬ QUÁN | đại sứ quán |
-| 6 | **大丈夫** | `だいじょうぶ` | ĐẠI TRƯỢNG PHU | Không sao đâu (được rồi), Không cần phải lo lắng, Mọi thứ đều trong tầm kiểm soát |
-| 7 | **大好き** | `だいすき` | ĐẠI HẢO | rất thích-có thể, thích rất nhiều |
-| 8 | **ペン** | `ペン` | - | bút |
-| 9 | **ラジオカセ** | `ラジオカセ` | - | máy nghe băng radio |
-| 10 | **ない** | `ない` | - | không có |
-| 11 | **野菜** | `やさい` | DÃ THÁI | rau |
-| 12 | **はい** | `はい` | - | vâng |
-| 13 | **どうぞ** | `どうぞ` | - | làm ơn, vui lòng, bằng mọi cách |
-| 14 | **甘い** | `あまい` | CAM | hào phóng, ngọt ngào |
-| 15 | **差す** | `さす` | SAI | giơ (duỗi) tay, giơ (ví dụ: ô) |
-| 16 | **薄い** | `うすい` | BẠC | gầy, yếu |
-| 17 | **エレベーター** | `エレベーター` | - | thang máy |
-| 18 | **パン** | `パン` | - | bánh mì |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **大** | **ĐẠI** | 3 | `だい, たい` | `おお-, おお.きい, -おお.いに` | Lớn |
-| **小** | **TIỂU** | 3 | `しょう` | `ちい.さい, こ-, お-, さ-` | Nhỏ |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 10. Tính từ đuôi い & Tính từ đuôi な (Bài 8)
-- **Chức năng:** Miêu tả trạng thái, tính chất (hiện tại, phủ định, quá khứ).
-  - **い-adj:** 高い → 高くない → 高かった → 高くなかった
-  - **な-adj:** 静かです → 静かじゃありません → 静かでした → 静かじゃありませんでした
-- **Ví dụ:**
-  1. きのうの映画（えいが）はあまり面白（おもしろ）くなかったです。 → Bộ phim hôm qua không hay lắm.
-  2. 奈良（なら）は静（しず）かな町（まち）です。 → Nara là một thị trấn yên tĩnh.
-- **Lỗi thường gặp:** Quên **きれい (đẹp)** và **有名 (nổi tiếng)** là tính từ đuôi **な** chứ không phải đuôi い (sai: ~~きれくない~~ → đúng: **きれいじゃない**).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `百`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひゃく** · Hán–Việt: **BÁ** — Nghĩa: **trăm**
-</details>
+<summary>Xem đáp án phản xạ (Ôn Bài 7)</summary>
 
-2. **Ôn lại:** `八百屋`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やおや** · Hán–Việt: **BÁT BÁ ỐC** — Nghĩa: **người bán rau**
-</details>
-
-3. **Ôn lại:** `しかし`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しかし** — Nghĩa: **tuy nhiên, nhưng**
-</details>
-
-4. **Ôn lại:** `全部`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất cả, toàn bộ**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `大きい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おおきい** · Hán–Việt: **ĐẠI** — Nghĩa: **lớn**
-</details>
-
-2. **Việt → Nhật:** *lớn*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **大きな** (`おおきな`) · Hán–Việt: **ĐẠI**
-</details>
-
-3. **Nhật → Việt:** `大勢`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おおぜい** · Hán–Việt: **ĐẠI THẾ** — Nghĩa: **số lượng lớn người**
-</details>
-
-4. **Việt → Nhật:** *đại học, trường đại học*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **大学** (`だいがく`) · Hán–Việt: **ĐẠI HỌC**
-</details>
-
-5. **Nhật → Việt:** `大使館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たいしかん** · Hán–Việt: **ĐẠI SỬ QUÁN** — Nghĩa: **đại sứ quán**
-</details>
-
-6. **Việt → Nhật:** *Không sao đâu (được rồi), Không cần phải lo lắng, Mọi thứ đều trong tầm kiểm soát*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **大丈夫** (`だいじょうぶ`) · Hán–Việt: **ĐẠI TRƯỢNG PHU**
-</details>
-
-7. **Nhật → Việt:** `大好き`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいすき** · Hán–Việt: **ĐẠI HẢO** — Nghĩa: **rất thích-có thể, thích rất nhiều**
-</details>
-
-8. **Việt → Nhật:** *bút*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ペン** (`ペン`)
-</details>
-
-9. **Nhật → Việt:** `ラジオカセ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ラジオカセ** — Nghĩa: **máy nghe băng radio**
-</details>
-
-10. **Việt → Nhật:** *không có*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ない** (`ない`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **大** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐẠI** · On: `だい, たい` · Kun: `おお-, おお.きい, -おお.いに` · Nghĩa: **Lớn**
-</details>
-
-2. Chữ **小** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TIỂU** · On: `しょう` · Kun: `ちい.さい, こ-, お-, さ-` · Nghĩa: **Nhỏ**
+1. もう 晩（ばん）ごはんを 食（た）べましたか。— いいえ、まだです。これから 食べます。
+2. 「Cảm ơn」は 日本語（にほんご）で 何（なん）ですか。
+3. 妹（いもうと）は 母（はは）に 花（はな）を あげました。
+4. わたしは 銀行（ぎんこう）から お金（かね）を 借（か）りました。
+5. 山田（やまだ）さんの お父（とう）さんは 先生（せんせい）です。
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc to đoạn hội thoại 3 lần, gạch chân tất cả các **tính từ miêu tả** (xinh đẹp, to lớn, mới, cũ, lạnh, ngon...) và để ý sự khác nhau ở đuôi phủ định (`くないです` vs `じゃ ありません`).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Bối cảnh:** Chị Hoa hỏi anh Minh về cuộc sống mới ở Nhật Bản và thành phố nơi anh đang sống.
+
+- **ホア：** ミンさん、日本（にほん）の 生活（せいかつ）は どうですか。
+- **ミン：** 毎日（まいにち） とても **楽（たの）しい**です。でも、東京（とうきょう）は ちょっと **にぎやか**です。
+- **ホア：** ミンさんの 部屋（へや）は **大（おお）きい**ですか。
+- **ミン：** いいえ、**大（おお）きくない**です。**小（ちい）さい**ですが、とても **きれい**です。
+- **ホア：** いいですね！ 会社の 仕事（しごと）は **忙（いそが）しい**ですか。
+- **ミン：** はい、忙しいです。でも、**おもしろい** 仕事です。
+- **ホア：** 会社の 人（ひと）は どうですか。
+- **ミン：** みんな とても **親切（しんせつ）**です。あ、きょうは あまり **寒（さむ）くない**ですね。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt & ghi chú ngữ cảnh</summary>
+
+- **Hoa:** Anh Minh ơi, cuộc sống ở Nhật thế nào?
+- **Minh:** Mỗi ngày đều rất vui. Nhưng Tokyo thì hơi náo nhiệt.
+- **Hoa:** Phòng của anh Minh có to không?
+- **Minh:** Không, không to đâu. Tuy nhỏ nhưng rất sạch đẹp.
+- **Hoa:** Thích quá! Công việc ở công ty có bận không?
+- **Minh:** Có, bận lắm. Nhưng là một công việc thú vị.
+- **Hoa:** Mọi người ở công ty thế nào?
+- **Minh:** Ai cũng rất tốt bụng. À, hôm nay trời không lạnh lắm nhỉ!
+
+**Bẫy kinh điển cần nhớ ngay:** `きれい` (đẹp/sạch) và `ゆうめい` (nổi tiếng) tuy kết thúc bằng chữ `い` nhưng là **Tính từ đuôi `な`**!
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Bảng Tính từ cốt lõi theo Cặp Đối lập (Minna Bài 8)
+
+| STT | Từ vựng (Kana) | Kanji | Loại | Nghĩa | Cụm / Ví dụ thực tế |
+| :-: | :--- | :---: | :---: | :--- | :--- |
+| 1 | おおきい ↔ ちいさい | 大きい ↔ 小さい | `い` | to, lớn ↔ nhỏ, bé | 大きい うち *(ngôi nhà to)* / 小さい かばん *(cái cặp nhỏ)* |
+| 2 | あたらしい ↔ ふるい | 新しい ↔ 古い | `い` | mới ↔ cũ | 新しい パソコン *(máy tính mới)* / 古い 本 *(sách cũ)* |
+| 3 | いい（よい） ↔ わるい | 良い ↔ 悪い | `い` | tốt ↔ xấu | いい 天気（てんき） *(thời tiết đẹp)* |
+| 4 | あつい ↔ さむい | 暑い ↔ 寒い | `い` | nóng ↔ lạnh *(thời tiết)* | きょうは 暑いです *(hôm nay nóng)* |
+| 5 | つめたい ↔ あつい | 冷たい ↔ 熱い | `い` | lạnh ↔ nóng *(đồ ăn/uống)* | 冷たい 水（みず） *(nước lạnh)* / 熱い お茶 *(trà nóng)* |
+| 6 | むずかしい ↔ やさしい | 難しい ↔ 易しい | `い` | khó ↔ dễ | 日本語は 難しいです *(tiếng Nhật khó)* |
+| 7 | たかい ↔ やすい | 高い ↔ 安い | `い` | đắt (cao) ↔ rẻ | この 靴は 安いです *(đôi giày này rẻ)* |
+| 8 | おいしい / たのしい / おもしろい | — / 楽しい / — | `い` | ngon / vui / thú vị | おいしい 料理（りょうり） *(món ăn ngon)* |
+| 9 | いそがしい | 忙しい | `い` | bận rộn | 毎日 忙しいです *(ngày nào cũng bận)* |
+| 10 | きれい（な） | — | **`な`** *(bẫy!)* | đẹp, sạch sẽ | きれいな 花（はな） *(bông hoa đẹp)* |
+| 11 | しずか（な） ↔ にぎやか（な） | 静か ↔ — | `な` | yên tĩnh ↔ náo nhiệt | 静かな 町（まち） *(thị trấn yên tĩnh)* |
+| 12 | ゆうめい（な） | 有名 | **`な`** *(bẫy!)* | nổi tiếng | 有名な 大学（だいがく） *(trường đại học nổi tiếng)* |
+| 13 | しんせつ（な） / げんき（な） | 親切 / 元気 | `な` | tốt bụng / khỏe mạnh | 親切な 人（ひと） *(người tốt bụng)* |
+| 14 | ひま（な） / べんり（な） | 暇 / 便利 | `な` | rảnh rỗi / tiện lợi | 便利な 携帯（けいたい） *(điện thoại tiện lợi)* |
+
+### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`大・小・新・古`)
+
+| Kanji | Hán–Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **大** | ĐẠI | ダイ・タイ | おお（きい） | to, lớn | 大きい（おおきい）、大学（だいがく）、大変（たいへん） |
+| **小** | TIỂU | ショウ | ちい（さい）・こ | nhỏ, bé | 小さい（ちいさい）、小学校（しょうがっこう） |
+| **新** | TÂN | シン | あたら（しい） | mới | 新しい（あたらしい）、新聞（しんぶん）、新幹線（しんかんせん） |
+| **古** | CỔ | コ | ふる（い） | cũ, xưa | 古い（ふるい）、中古（ちゅうこ） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm ngữ pháp cốt lõi
+
+#### 1. Chia hiện tại Khẳng định & Phủ định của Tính từ `い` và `な`
+- **Tính từ đuôi `い`:**
+  - Khẳng định: `A-い です` (Ví dụ: `新しいです` — mới)
+  - Phủ định: Bỏ `い` → thêm **`くないです`** (Ví dụ: `新しくないです` — không mới)
+  - **Ngoại lệ DUY NHẤT:** `いいです` (tốt) → Phủ định là **`よくないです`** (KHÔNG phải `いくないです` ❌!).
+- **Tính từ đuôi `な`:** *(Chia y hệt Danh từ!)*
+  - Khẳng định: `A です` — **Bỏ `な`** (Ví dụ: `静かです` — yên tĩnh)
+  - Phủ định: `A じゃ ありません` (Ví dụ: `静かじゃ ありません` — không yên tĩnh)
+- **Lỗi sai kinh điển của người Việt:**
+  - Để nguyên `な` trước `です` (`静かなです` ❌ → ✅ `静かです`).
+  - Chia sai 2 "tính từ gián điệp" `きれい` và `ゆうめい` thành `きれくないです` ❌ → Phải là **`きれいじゃ ありません`** ✅ và **`ゆうめいじゃ ありません`** ✅!
+
+#### 2. Tính từ bổ nghĩa trực tiếp trước Danh từ
+- **Công thức:**
+  - Tính từ `い`: `A-い + N` (giữ nguyên `い` — Ví dụ: `新しい 車` — xe ô tô mới)
+  - Tính từ `な`: `A-な + N` (**bắt buộc giữ `な`** — Ví dụ: `きれいな 部屋` — căn phòng đẹp)
+- **Lỗi sai kinh điển:** Quên `な` (`きれい 部屋` ❌) hoặc thêm `の` vào giữa tính từ và danh từ (`大きい の うち` ❌ → ✅ `大きい うち`).
+
+#### 3. Phó từ mức độ: `とても` (rất) & `あまり ～ ません / くないです` (không ~ lắm)
+- `とても` đi với câu **khẳng định**: `とても おいしいです。` *(Rất ngon.)*
+- `あまり` **BẮT BUỘC đi với câu phủ định**: `あまり おいしくないです。` *(Không ngon lắm.)* / `あまり きれいじゃ ありません。` *(Không đẹp lắm.)*
+
+### 3.2. Bài tập Drill (6 câu chuyển đổi & tránh bẫy)
+
+1. *(Chuyển sang phủ định)* この 部屋は 広（ひろ）い / 大きい です → ...
+2. *(Chuyển sang phủ định — bẫy ngoại lệ)* きょうは 天気（てんき）が いいです → ...
+3. *(Chuyển sang phủ định — bẫy tính từ `な`)* この 町は きれいです → ...
+4. *(Chuyển sang phủ định kèm `あまり`)* あの レストランは とても 有名（ゆうめい）です → あの レストランは あまり ...
+5. *(Ghép tính từ bổ nghĩa danh từ)* `にぎやか` + `町（まち）` / `古い` + `時計（とけい）`
+6. *(Sửa lỗi sai)* ❌ `わたしは 親切の 人が 好（す）きです。` *(Sửa cụm `親切の 人`)* → ✅ ...
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. この 部屋（へや）は **大きくないです**。
+2. きょうは 天気（てんき）が **よくないです**。 *(Ngoại lệ: `いい` → `よくない`)*
+3. この 町（まち）は **きれいじゃ ありません**。 *(`きれい` là tính từ đuôi `な`)*
+4. あの レストランは あまり **有名（ゆうめい）じゃ ありません**。
+5. にぎやか**な** 町（まち） / 古（ふる）**い** 時計（とけい）
+6. **親切（しんせつ）な 人（ひと）** *(Tính từ `な` nối danh từ bằng `な`, không dùng `の`)*
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing (25p):** Mở file audio Minna Bài 8 (Từ vựng + Mẫu câu + Ví dụ). Nhại theo 3 lượt, luyện trơn miệng các cặp phủ định `大きくないです`, `よくないです`, `きれいじゃ ありません`, `有名じゃ ありません`.
+- **Tập viết Kanji (15p):** Viết mỗi chữ `大・小・新・古` 10 lần ra giấy, kết hợp ôn lại các từ ghép đã gặp (`大学・新聞・新幹線・大きい・小さい・新しい・古い`).
+- **Nói Output (20p):** Nhìn xung quanh phòng bạn đang ngồi, chọn 6 đồ vật/người/nơi chốn và mô tả mỗi thứ bằng 1 câu khẳng định + 1 câu phủ định (ví dụ: phòng tôi nhỏ nhưng sạch; máy tính của tôi không mới lắm nhưng tiện lợi...).
+- **Viết Output (20p):** Viết 6–7 câu tiếng Nhật miêu tả quê hương hoặc thành phố bạn đang sống (dùng ít nhất 3 tính từ `い`, 3 tính từ `な`, `とても`, `あまり`). Nếu vẫn chia nhầm `きれい` hay `いい`, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và xem trước phần Tính từ trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+
+<details>
+<summary>Prompt AI chấm bài Miêu tả & kiểm tra bẫy Tính từ Bài 8</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 21.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5. Hãy chấm đoạn văn miêu tả thành phố/căn phòng dưới đây (phạm vi Minna Bài 1–8):
+1. Kiểm tra kỹ cách chia phủ định tính từ い (くないです, よくないです) và tính từ な (じゃ ありません, đặc biệt きれい・ゆうめい).
+2. Kiểm tra lỗi thêm な khi đứng trước danh từ, và cách dùng とても / あまり.
+3. Đặt 3 câu hỏi tiếng Nhật dùng どうですか và どんな N ですか để tôi trả lời tiếp.
+
+Bài viết của tôi:
+[Dán 6–7 câu tiếng Nhật của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+> **Quy tắc qua cổng:** Không mở tài liệu. Đạt **≥ 4/5 câu** để sang Ngày 22 (Minna Bài 8 Ngày B).
+
+**Câu 1 (Trắc nghiệm):** Chọn câu phủ định **ĐÚNG** của `この 辞書は いいです`:
+- A. この 辞書は いくないです。
+- B. この 辞書は いいじゃ ありません。
+- C. この 辞書は よくないです。
+- D. この 辞書は よいじゃ ありません。
+
+**Câu 2 (Trắc nghiệm):** `ハノイは とても （　） 町です。` — Chọn đáp án đúng:
+- A. にぎやか
+- B. にぎやかな
+- C. にぎやかの
+- D. にぎやかい
+
+**Câu 3 (Trắc nghiệm):** `この 映画は あまり （　）。` — Chọn đáp án đúng:
+- A. おもしろいです
+- B. おもしろいじゃ ありません
+- C. おもしろくないです
+- D. とても おもしろくないです
+
+**Câu 4 (Dịch Việt → Nhật):** Căn phòng này không rộng/to lắm, nhưng rất sạch đẹp. *(Dùng `大きい` cho rộng/to và `が` cho "nhưng")*
+
+**Câu 5 (Dịch Việt → Nhật):** Trường đại học đó không nổi tiếng lắm.
+
+<details>
+<summary>Xem đáp án & giải thích Mini-Test</summary>
+
+1. **C (`この 辞書は よくないです。`)** — `いい` là ngoại lệ duy nhất của tính từ đuôi `い`, phủ định là `よくないです`.
+2. **B (`にぎやかな`)** — `にぎやか` là tính từ đuôi `な`, đứng trước danh từ `町` bắt buộc thêm `な`.
+3. **C (`おもしろくないです`)** — `あまり` luôn đi kèm phủ định; `おもしろい` là tính từ đuôi `い` nên bỏ `い` thêm `くないです`.
+4. この 部屋（へや）は あまり 大（おお）きくないですが、とても きれいです。 *(Hoặc tách 2 câu dùng `でも`: この 部屋は あまり 大きくないです。でも、とても きれいです。)*
+5. あの 大学（だいがく）は あまり 有名（ゆうめい）じゃ ありません。
 </details>
 
 ---

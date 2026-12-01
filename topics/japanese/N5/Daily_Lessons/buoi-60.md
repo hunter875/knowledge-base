@@ -6,163 +6,148 @@
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **11 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả tồn đọng Anki (10p):** Ôn hết thẻ đến hạn, ưu tiên nghe Audio trước rồi mới nhìn mặt chữ để đánh thức tai.
+- [ ] **Phản xạ nhanh 5 câu giao tiếp hay ra trong phần Nghe phản xạ (即時応答（そくじおうとう）) (5–10p):** Đọc câu mở đầu, tự trả lời phản xạ bằng tiếng Nhật trong 3 giây trước khi mở đáp án.
 
----
-
-## 2. Kiến thức Trọng tâm (11 từ · 0 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **低い** | `ひくい` | ĐÂY | ngắn, thấp |
-| 2 | **番号** | `ばんごう` | PHIÊN HIỆU | số, dãy chữ số |
-| 3 | **こちら** | `こちら` | - | người này (lịch sự), lối này (lịch sự) |
-| 4 | **ちょっと** | `ちょっと` | - | một chút, phần nào, chỉ một chút |
-| 5 | **カメラ** | `カメラ` | - | máy ảnh |
-| 6 | **買う** | `かう` | MÃI | mua |
-| 7 | **丈夫** | `じょうぶ` | TRƯỢNG PHU | mạnh mẽ, vững chắc, bền bỉ |
-| 8 | **池** | `いけ` | TRÌ | ao |
-| 9 | **姉** | `あね` | TỶ | (của tôi) chị gái (khiêm tốn) |
-| 10 | **シャワー** | `シャワー` | - | tắm |
-| 11 | **軽い** | `かるい` | KHINH | nhẹ, không nghiêm trọng, thứ yếu |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 25. V(た形) ら、〜 / V(て形) も、〜 (Bài 25)
-- **Chức năng:** **V たら** (Nếu / Sau khi...); **V ても** (Dù... nhưng vẫn...).
-- **Ví dụ:**
-  1. お金（かね）があったら、車（くるま）を買いたいです。 → Nếu có tiền, tôi muốn mua ô tô.
-  2. 雨（あめ）が降（ふ）っても、出（で）かけます。 → Dù trời có mưa, tôi vẫn ra ngoài.
-- **Lỗi thường gặp:** Chia thể điều kiện sai ở tính từ đuôi い (安い → **安かったら** / **安くても**).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `～枚`
+1. A: `すみません、ちょっと 手伝って（てつだって） くれませんか。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～まい** · Hán–Việt: **MAI** — Nghĩa: **quầy đựng đồ vật bằng phẳng**
+<summary>Xem đáp án phản xạ tự nhiên</summary>
+B: `ええ、いいですよ。` hoặc `はい、わかりました。` *(Vâng, được chứ ạ.)*
 </details>
 
-2. **Ôn lại:** `渡る`
+2. A: `お先（さき）に 失礼（しつれい）します。` (Khi đồng nghiệp ra về trước)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わたる** · Hán–Việt: **ĐÒ** — Nghĩa: **băng qua**
+<summary>Xem đáp án phản xạ tự nhiên</summary>
+B: `お疲（つか）れさま（でした）。` *(Anh/chị vất vả rồi ạ.)*
 </details>
 
-3. **Ôn lại:** `小さい`
+3. A: `この ペンを 借（か）りても いいですか。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ**
+<summary>Xem đáp án phản xạ tự nhiên</summary>
+B: `ええ、どうぞ。` *(Vâng, xin mời.)*
 </details>
 
-4. **Ôn lại:** `洗濯`
+4. A: `あした 映画（えいが）を 見（み）に 行（い）きませんか。`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんたく** · Hán–Việt: **TẨY TRẠC** — Nghĩa: **giặt giũ**
+<summary>Xem đáp án phản xạ tự nhiên</summary>
+B: `いいですね、行（い）きましょう。` (Đồng ý) hoặc `すみません、あしたは ちょっと…。` (Từ chối lịch sự)
 </details>
 
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `低い`
+5. A: `いらっしゃいませ。何名（なんめい）さまですか。` (Ở nhà hàng)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひくい** · Hán–Việt: **ĐÂY** — Nghĩa: **ngắn, thấp**
-</details>
-
-2. **Việt → Nhật:** *số, dãy chữ số*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **番号** (`ばんごう`) · Hán–Việt: **PHIÊN HIỆU**
-</details>
-
-3. **Nhật → Việt:** `こちら`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こちら** — Nghĩa: **người này (lịch sự), lối này (lịch sự)**
-</details>
-
-4. **Việt → Nhật:** *một chút, phần nào, chỉ một chút*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ちょっと** (`ちょっと`)
-</details>
-
-5. **Nhật → Việt:** `カメラ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **カメラ** — Nghĩa: **máy ảnh**
-</details>
-
-6. **Việt → Nhật:** *mua*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **買う** (`かう`) · Hán–Việt: **MÃI**
-</details>
-
-7. **Nhật → Việt:** `丈夫`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じょうぶ** · Hán–Việt: **TRƯỢNG PHU** — Nghĩa: **mạnh mẽ, vững chắc, bền bỉ**
-</details>
-
-8. **Việt → Nhật:** *ao*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **池** (`いけ`) · Hán–Việt: **TRÌ**
-</details>
-
-9. **Nhật → Việt:** `姉`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あね** · Hán–Việt: **TỶ** — Nghĩa: **(của tôi) chị gái (khiêm tốn)**
-</details>
-
-10. **Việt → Nhật:** *tắm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **シャワー** (`シャワー`)
+<summary>Xem đáp án phản xạ tự nhiên</summary>
+B: `二人（ふたり）です。` *(Hai người ạ.)*
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Bài tập thực chiến / Thi thử bấm giờ (60–90p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Quy tắc luyện nghe chuẩn JLPT N5:** Trong phòng thi thật, Audio **chỉ phát 1 lần duy nhất**. Hôm nay hãy tập thói quen ghi chú nhanh (Note-taking) bằng ký hiệu trong lúc nghe.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+### Nhiệm vụ 1 — Luyện nghe tổng hợp *Choukai Tasuku 25* (45p)
+- [ ] Chọn **3–4 bài cuối** trong *Minna no Nihongo Choukai Tasuku 25* (hoặc bài 21–25).
+- [ ] **Lần nghe 1 (20p — Bấm giờ như thi thật):** Nghe 1 lượt duy nhất, tuyệt đối không dừng băng, không nhìn kịch bản, ghi nhanh từ khóa (giờ, địa điểm, người làm) và khoanh đáp án.
+- [ ] **Lần nghe 2 & Mổ xẻ (25p):** Chấm đáp án → Nghe lại những câu sai → Mở kịch bản (Script) gạch chân chỗ nghe không ra (do nối âm, tốc độ nhanh, hay thiếu từ vựng) → **Shadowing** 2 lượt theo băng.
+
+### Nhiệm vụ 2 — Làm quen Audio đề thi thử (15–20p)
+- [ ] Mở [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md), kiểm tra thiết bị tai nghe và thử nghe trước hướng dẫn phần 3 để đảm bảo ngày mai (Ngày 61–62) bấm giờ làm Đề 01 & 02 trơn tru 100%.
+- [ ] Ôn lại 25 mẫu câu hay xuất hiện trong hội thoại nghe hiểu tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md).
+
+---
+
+## Bước 2: Bảng Tổng hợp / Ma trận Chiến lược (30p)
+
+### Ma trận 5 loại bẫy Nghe hiểu JLPT N5 & Cách ghi chú (Note-taking)
+
+| Loại bẫy nghe hiểu | Ví dụ câu bẫy hay gặp | Cách nhận diện & ghi chú nhanh ra giấy nháp |
+| :--- | :--- | :--- |
+| **1. Bẫy đổi ý giữa chừng** | `最初は 電車で 行く つもりでしたが、バスに しましょう。` | Nghe thấy `あ、やっぱり` / `でも` / `〜に しましょう` → **Gạch chéo `✗`** phương án cũ, khoanh tròn phương án mới! |
+| **2. Bẫy ai làm gì (Nam vs Nữ)** | Câu hỏi hỏi: `男の人（おとこのひと）は 何（なに）を しますか。` | Kẻ nhanh 2 cột **`男` (Nam) \| `女` (Nữ)** ngay khi nghe câu hỏi. Ghi việc của từng người vào đúng cột. |
+| **3. Bẫy thứ tự thời gian** | `まず〜て、それから〜ます。` Câu hỏi hỏi: *"Làm gì **TRƯỚC** (`まず` / `はじめ`)?"* | Đánh số `① → ② → ③` cạnh các hành động theo đúng thứ tự nghe được. |
+| **4. Bẫy số đếm & giờ giấc** | `15分（じゅうごふん）` vs `50分（ごじゅっぷん）`, `四日（よっか）` vs `八日（ようか）` | Viết luôn **chữ số** (`15`, `50`, `4/8`) ra giấy nháp thay vì cố nhớ trong đầu. |
+| **5. Bẫy từ chối gián tiếp** | `あしたは ちょっと…` / `それは あまり…` | Trong tiếng Nhật, `ちょっと…` kéo dài giọng ở cuối câu gần như luôn mang nghĩa **từ chối / không được**. |
+
+### Khung sườn "3 phần" để tự nói 2 phút không bị bí ý
+
+1. **Mở đầu (15 giây):** Giới thiệu chủ đề & kết luận chung (`きょうは 〜について 話します。わたしは 〜が 好きです。`).
+2. **Thân bài (75–90 giây):** Triển khai 3 ý bằng `まず` (trước tiên) → `つぎに` (tiếp theo) → `それに / たとえば` (thêm vào đó / ví dụ như). Đưa thêm 1 mốc thời gian hoặc trải nghiệm quá khứ (`きのう / 先週 / 〜たことがあります`).
+3. **Kết bài (15 giây):** Cảm nghĩ hoặc dự định tương lai (`とても 楽しいです。これからも 〜たいです。ありがとうございました。`).
+
+---
+
+## Bước 3: Luyện Nói / Roleplay đầu ra & Prompt AI Giám khảo (45p)
+
+### Thử thách tự nói 2 phút trên 3 chủ đề ngẫu nhiên (30p) + Phản biện cùng AI (15p)
+- **Cách làm:** Bấm đồng hồ **2 phút/chủ đề**, ghi âm lại bằng điện thoại, nói liền mạch không dừng quá 5 giây. Nói xong nghe lại ghi âm để tự bắt lỗi phát âm/ngắt nghỉ.
+  - **Chủ đề 1:** Giới thiệu quê hương hoặc nơi bạn đang sống (`わたしの 町（まち）`) — có điểm gì hay, món gì ngon, đi lại thế nào?
+  - **Chủ đề 2:** Thói quen học tiếng Nhật của bạn (`日本語（にほんご）の 勉強（べんきょう）`) — học từ khi nào, học mấy tiếng/ngày, phần nào khó nhất, mục tiêu sắp tới?
+  - **Chủ đề 3:** Một chuyến đi hoặc kỷ niệm đáng nhớ nhất (`楽（たの）しかった 思（おも）い出（で）`) — đi đâu, với ai, làm gì, ăn gì?
+- **Tham khảo mẫu đối thoại tự nhiên:** Xem lại [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI Giám khảo chấm bài nói 2 phút N5</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 60.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo chấm thi nói JLPT N5. Mình vừa tự nói 2 phút về chủ đề [điền tên chủ đề 1/2/3] và chép lại (hoặc gõ lại) bài nói dưới đây.
+Hãy chấm bài nói của mình theo 4 tiêu chí (thang điểm 10):
+1. Độ chính xác ngữ pháp & trợ từ N5.
+2. Sự phong phú từ vựng & cách nối câu (まず、それから、でも、から...).
+3. Độ tự nhiên như người Nhật giao tiếp hằng ngày.
+4. Sửa lại thành một phiên bản hoàn chỉnh, tự nhiên hơn (kèm Hiragana cho chữ Hán) và đặt thêm 3 câu hỏi xoáy (follow-up questions) bằng tiếng Nhật N5 để mình tập trả lời ứng biến.
+Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji.
+[Dán bài nói của bạn vào đây]
 ```
 </details>
+
+---
+
+## Bước 4: Mổ xẻ lỗi sai & Cổng chốt buổi (20p)
+
+### 5 lỗi nghe hiểu học sinh Việt Nam hay mất điểm nhất khi thi N5
+
+Hãy tự kiểm tra xem mình có hay dính 5 lỗi này không trước khi mở giải pháp:
+
+1. Nghe thấy đáp án A xuất hiện trong hội thoại là khoanh ngay, không nghe tiếp phần sau.
+<details>
+<summary>Xem phân tích lỗi & cách khắc phục</summary>
+- **Bẫy:** Đề JLPT thường nhắc đến cả 3–4 đáp án trong bài nghe để đánh lạc hướng, sau đó mới loại dần bằng `でも・じゃありません・やっぱり`.
+- **Khắc phục:** Nghe đến tận **câu hỏi chốt lại ở cuối đoạn băng** rồi mới tô đáp án cuối cùng.
+</details>
+
+2. Nhầm lẫn giữa `四日（よっか）` (mùng 4) và `八日（ようか）` (mùng 8), hoặc `一時（いちじ）` và `七時（しちじ）`.
+<details>
+<summary>Xem phân tích lỗi & cách khắc phục</summary>
+- **Bẫy:** Âm ngắt `っ` (`よっか`) và trường âm `う` (`ようか`) nghe rất giống nhau nếu không tập trung.
+- **Khắc phục:** Ôn kỹ bảng đọc ngày tháng và giờ giấc tại [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md) và tập nghe phân biệt âm ngắt / trường âm.
+</details>
+
+3. Không phân biệt được câu hỏi hỏi **người nam** (`男の人`) hay **người nữ** (`女の人`).
+<details>
+<summary>Xem phân tích lỗi & cách khắc phục</summary>
+- **Bẫy:** Trong bài hội thoại, hai người chia việc nhau làm (ví dụ: nữ mua đồ uống, nam mua bánh mì). Nếu quên đề hỏi ai, xác suất sai là 50%.
+- **Khắc phục:** Ngay 5 giây đầu khi băng đọc câu hỏi, viết to chữ `男` hoặc `女` vào góc đề bài.
+</details>
+
+4. Đứng hình vì 1 từ mới không nghe ra, dẫn đến bỏ lỡ toàn bộ phần còn lại của hội thoại.
+<details>
+<summary>Xem phân tích lỗi & cách khắc phục</summary>
+- **Bẫy:** Tâm lý cố dịch từng từ khiến não bị chậm 2–3 giây so với băng.
+- **Khắc phục:** Bỏ qua ngay từ không biết, tập trung bắt **động từ cuối câu** và **ngữ điệu đồng ý / từ chối** của người nói.
+</details>
+
+5. Trong phần nghe phản xạ ngắn (`即時応答`), nghe nhầm từ để hỏi (`どこ・いつ・だれ・いくら・どう`).
+<details>
+<summary>Xem phân tích lỗi & cách khắc phục</summary>
+- **Bẫy:** Chỉ cần bắt đúng từ để hỏi ở đầu câu là loại được ngay 2/3 đáp án sai.
+- **Khắc phục:** Dồn 100% sự chú ý vào 3 giây đầu tiên của câu nói để chốt ngay từ để hỏi.
+</details>
+
+### Cổng chốt buổi
+- [ ] Ghi lại các từ nghe nhầm / bẫy nghe vừa mắc trong *Choukai Tasuku 25* vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] Chuẩn bị giấy nháp, bút và tai nghe — từ Ngày 61–62 ta chính thức bước vào chuỗi **10 Đề Thi Thử JLPT N5 bấm giờ thật**!
 
 ---
 

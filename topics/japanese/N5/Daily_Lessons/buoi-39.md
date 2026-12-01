@@ -2,183 +2,219 @@
 
 [← Ngày 38](./buoi-38.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 40 →](./buoi-40.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 17 (**Ngày A**) — **Chia thể `ない`**, `ないでください`, `なければなりません`, `なくてもいいです`.
+> **Mục tiêu trọng tâm:** Minna Bài 17 (**Ngày A**) — **Quy tắc chia thể `ない` (Thể phủ định ngắn)** + 3 mẫu câu cốt lõi: `Vないで ください` (Xin đừng...), `Vなければ なりません` (Phải...), `Vなくても いいです` (Không cần phải...).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, hoàn thành hết thẻ đến hạn của Bài 16 (bao gồm 4 chữ `北・南・東・西`).
+- [ ] Phản xạ nhanh 5 câu từ Bài 16 trong 5 giây/câu:
 
----
-
-## 2. Kiến thức Trọng tâm (14 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **夏休み** | `なつやすみ` | HẠ HƯU | kỳ nghỉ hè |
-| 2 | **休み** | `やすみ` | HƯU | ngày lễ, ngày nghỉ, sự vắng mặt |
-| 3 | **休む** | `やすむ` | HƯU | nghỉ ngơi |
-| 4 | **短い** | `みじかい` | ĐOẢN | ngắn (dài) |
-| 5 | **どれ** | `どれ` | - | cái nào |
-| 6 | **始まる** | `はじまる` | THỦY | (điều gì đó) bắt đầu |
-| 7 | **遠い** | `とおい` | VIỄN | xa (xa), xa xôi |
-| 8 | **明るい** | `あかるい` | MINH | sáng (liên quan đến tính cách hoặc thời tiết), vui vẻ |
-| 9 | **七つ** | `ななつ` | THẤT | bảy điều |
-| 10 | **借りる** | `かりる` | TÁ | mượn, nợ |
-| 11 | **歌** | `うた` | CA | một bài hát |
-| 12 | **この** | `この` | - | cái này |
-| 13 | **吹く** | `ふく` | XUY | thổi (gió, v.v.) |
-| 14 | **好き** | `すき` | HẢO | thích, yêu |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **休** | **HƯU** | 6 | `きゅう` | `やす.む, やす.まる, やす.める` | Nghỉ ngơi, ngày nghỉ, nghỉ hưu, ngủ |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 19. V ないで ください / V なければ なりません (Bài 17)
-- **Chức năng:** **ないでください** ("Xin đừng..."); **なければなりません** ("Phải...").
-- **Ví dụ:**
-  1. ここでタバコを吸（す）わないでください。 → Xin đừng hút thuốc ở đây.
-  2. 明日（あした）までにレポートを出（だ）さなければなりません。 → Tôi phải nộp báo cáo trước ngày mai.
-- **Lỗi thường gặp:** Quên chia thể **ない** của 買います là **買わない** (không phải ~~買あない~~).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `国`
+1. Sáng nay tôi tắm vòi sen rồi ăn sáng.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước, nơi xuất xứ**
+<summary>Xem đáp án</summary>
+
+けさ シャワーを あびて、あさごはんを たべました。（今朝シャワーを浴びて、朝ご飯を食べました。）
 </details>
 
-2. **Ôn lại:** `パーティー`
+2. Sau khi tốt nghiệp đại học, tôi muốn làm việc ở Nhật.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **パーティー** — Nghĩa: **một bữa tiệc**
+<summary>Xem đáp án</summary>
+
+だいがくを でてから、にほんで はたらきたいです。（大学を出てから、日本で働きたいです。）
 </details>
 
-3. **Ôn lại:** `段々`
+3. Tokyo thì đông người và náo nhiệt. (`にぎやか` = náo nhiệt)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だんだん** · Hán–Việt: **ĐOẠN** — Nghĩa: **dần dần, theo mức độ**
+<summary>Xem đáp án</summary>
+
+とうきょうは ひとが おおくて、にぎやかです。（東京は人が多くて、賑やかです。）
 </details>
 
-4. **Ôn lại:** `兄`
+4. Hãy đi thẳng rồi rẽ trái ở góc kia.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あに** · Hán–Việt: **HUYNH** — Nghĩa: **(của tôi) anh trai (khiêm tốn)**
+<summary>Xem đáp án</summary>
+
+まっすぐ いって、あの かどを ひだりへ まがって ください。（まっすぐ行って、あの角を左へ曲がってください。）
 </details>
 
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `夏休み`
+5. Phòng này sáng và sạch sẽ.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なつやすみ** · Hán–Việt: **HẠ HƯU** — Nghĩa: **kỳ nghỉ hè**
-</details>
+<summary>Xem đáp án</summary>
 
-2. **Việt → Nhật:** *ngày lễ, ngày nghỉ, sự vắng mặt*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **休み** (`やすみ`) · Hán–Việt: **HƯU**
-</details>
-
-3. **Nhật → Việt:** `休む`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi**
-</details>
-
-4. **Việt → Nhật:** *ngắn (dài)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **短い** (`みじかい`) · Hán–Việt: **ĐOẢN**
-</details>
-
-5. **Nhật → Việt:** `どれ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どれ** — Nghĩa: **cái nào**
-</details>
-
-6. **Việt → Nhật:** *(điều gì đó) bắt đầu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **始まる** (`はじまる`) · Hán–Việt: **THỦY**
-</details>
-
-7. **Nhật → Việt:** `遠い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とおい** · Hán–Việt: **VIỄN** — Nghĩa: **xa (xa), xa xôi**
-</details>
-
-8. **Việt → Nhật:** *sáng (liên quan đến tính cách hoặc thời tiết), vui vẻ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **明るい** (`あかるい`) · Hán–Việt: **MINH**
-</details>
-
-9. **Nhật → Việt:** `七つ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ななつ** · Hán–Việt: **THẤT** — Nghĩa: **bảy điều**
-</details>
-
-10. **Việt → Nhật:** *mượn, nợ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **借りる** (`かりる`) · Hán–Việt: **TÁ**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **休** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HƯU** · On: `きゅう` · Kun: `やす.む, やす.まる, やす.める` · Nghĩa: **Nghỉ ngơi, ngày nghỉ, nghỉ hưu, ngủ**
+この へやは あかるくて、きれいです。（この部屋は明るくて、きれいです。）
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Tình huống:** Anh Minh bị cảm, đi khám bác sĩ. Chú ý toàn bộ các đuôi **`ないで ください`**, **`なければ なりません`**, **`なくても いいです`**.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **いしゃ：** どうしましたか。
+- **ミン：** きのうから のどが いたくて、ねつが あります。
+- **いしゃ：** かぜですね。きょうは おふろに **はいらないで ください**。それから、つめたい みずを **のまないで ください**。
+- **ミン：** はい、わかりました。くすりは いつ のみますか。
+- **いしゃ：** まいにち ごはんを たべてから、この くすりを **のまなければ なりません**。
+- **ミン：** あした かいしゃへ **いかなければ なりませんか**。
+- **いしゃ：** いいえ、あしたは かいしゃへ **いかなくても いいです**。うちで ゆっくり やすんで ください。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt & ghi chú ngữ cảnh</summary>
+
+- **Bác sĩ:** Anh bị làm sao thế?
+- **Minh:** Từ hôm qua cổ họng tôi bị đau và có sốt.
+- **Bác sĩ:** Bị cảm rồi. Hôm nay anh đừng tắm bồn nhé. Thêm nữa, đừng uống nước lạnh.
+- **Minh:** Vâng, tôi hiểu rồi. Thuốc thì uống khi nào ạ?
+- **Bác sĩ:** Mỗi ngày sau khi ăn cơm anh phải uống thuốc này.
+- **Minh:** Ngày mai tôi có phải đi làm không ạ?
+- **Bác sĩ:** Không, ngày mai anh không cần phải đi làm đâu. Hãy nghỉ ngơi thoải mái ở nhà nhé.
+
+**Quan sát:** `はいります` → `はいらない`, `のみます` → `のまない`, `いきます` → `いかない`. Chia thể `ない` dễ hơn thể `て` rất nhiều!
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Minna Bài 17 theo cụm dùng ngay
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+|---:|---|---|---|---|---|
+| 1 | おぼえます (II) | 覚えます | GIÁC | nhớ, ghi nhớ | かんじを おぼえます (nhớ chữ Hán) |
+| 2 | わすれます (II) | 忘れます | VONG | quên | かさを わすれないで ください (đừng quên ô) |
+| 3 | なくします (I) | なくします | — | làm mất | パスポートを なくしました (làm mất hộ chiếu) |
+| 4 | だします (I) | 出します | XUẤT | nộp (báo cáo) | レポートを だします (nộp báo cáo) |
+| 5 | はらいます (I) | 払います | PHẤT | trả (tiền) | おかねを はらいます (trả tiền) |
+| 6 | かえします (I) | 返します | PHẢN | trả lại (đồ mượn) | ほんを かえします (trả lại sách) |
+| 7 | でかけます (II) | 出かけます | XUẤT | đi ra ngoài | あめですから でかけません (mưa nên không ra ngoài) |
+| 8 | ぬぎます (I) | 脱ぎます | THOÁT | cởi (giày, áo) | くつを ぬぎます (cởi giày) |
+| 9 | もって いきます (I) | 持って行きます | TRÌ HÀNH | mang đi | かさを もって いきます (mang ô đi) |
+| 10 | もって きます (III) | 持って来ます | TRÌ LAI | mang đến | あした しゃしんを もって きます (mai mang ảnh đến) |
+| 11 | しんぱいします (III) | 心配します | TÂM PHỐI | lo lắng | しんぱいしないで ください (xin đừng lo lắng) |
+| 12 | ざんぎょうします (III) | 残業します | TÀN NGHIỆP | làm thêm giờ | きょう ざんぎょうしなければ なりません |
+| 13 | たいせつ［な］ | 大切［な］ | ĐẠI THIẾT | quan trọng | たいせつな しごと (công việc quan trọng) |
+| 14 | だいじょうぶ［な］ | 大丈夫［な］ | ĐẠI TRƯỢNG PHU | không sao, ổn | だいじょうぶですか (bạn có ổn không?) |
+
+### 2.2. Kanji mục tiêu hôm nay (`病・院・薬`)
+
+| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+|---|---|---|---|---|
+| **病** | BỆNH | ビョウ | や（む）・やまい | bệnh — **病気**（びょうき: bệnh tật）, **病院**（びょういん: bệnh viện） |
+| **院** | VIỆN | イン | — | viện — **病院**（びょういん: bệnh viện） |
+| **薬** | DƯỢC | ヤク | くすり | thuốc — **薬**（くすり: thuốc）, **薬局**（やっきょく: hiệu thuốc） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Bí kíp chia thể `ない` — Chỉ 3 dòng thuộc ngay trong 2 phút!
+
+1. **Nhóm III (2 từ thuộc lòng):**
+   - `きます` → **`こない`** (Chú ý: biến thành **`こ`**, không phải `きない`!)
+   - `します` → **`しない`** (`べんきょうします` → `べんきょうしない`)
+2. **Nhóm II (Dễ nhất — giống thể `て`):**
+   - **Bỏ `ます` + `ない`**: `たべます` → `たべない`, `おぼえます` → `おぼえない`, `みます` → `みない`, `かります` → `かりない`.
+3. **Nhóm I (Quy tắc cột `い` → cột `あ` + `ない`):**
+   - Đổi chữ ngay trước `ます` từ hàng **い** sang hàng **あ** tương ứng rồi cộng **`ない`**:
+     - `か**き**ます` → `か**か**ない` ｜ `の**み**ます` → `の**ま**ない` ｜ `はな**し**ます` → `はな**さ**ない` ｜ `ま**ち**ます` → `ま**た**ない` ｜ `かえ**り**ます` → `かえ**ら**ない` ｜ `ぬ**ぎ**ます` → `ぬ**が**ない` ｜ `よ**び**ます` → `よ**ば**ない`.
+   - **2 Ngoại lệ cực quan trọng của Nhóm I:**
+     - Chữ trước `ます` là **`い`** → đổi thành **`わ`** (KHÔNG phải `あ`!): `か**い**ます` → **`かわない`**, `はら**い**ます` → **`はらわない`**, `す**い**ます` → **`すわない`**.
+     - Động từ `あります` → **`ない`** (không nói `あらない`).
+
+### 3.2. Ba mẫu câu vàng dùng thể `ない`
+
+1. **Đề nghị đừng làm gì: `Vないで ください`** (Xin đừng làm V)
+   - Ví dụ: `ここで しゃしんを とらないで ください。` (Xin đừng chụp ảnh ở đây.)
+   - `しんぱいしないで ください。` (Xin đừng lo lắng.)
+
+2. **Bắt buộc phải làm gì: `Vない (bỏ い) + ければ なりません`** (Phải làm V)
+   - Cách ghép nhanh: `のみます` → `のまな（い）` + `ければ なりません` = **`のまなければ なりません`**.
+   - Ví dụ: `あしたまでに レポートを ださなければ なりません。` (Phải nộp báo cáo trước ngày mai.)
+
+3. **Không cần phải làm gì: `Vない (bỏ い) + くても いいです`** (Không cần phải làm V)
+   - Ví dụ: `あしたは こなくても いいです。` (Ngày mai không cần phải đến đâu.)
+   - **Cặp hỏi–đáp chuẩn:**
+     - Hỏi: `くつを ぬがなければ なりませんか。` (Có phải cởi giày không?)
+     - Đáp Không cần: `いいえ、ぬがなくても いいです。` (Không, không cần cởi đâu.)
+
+### 3.3. Lỗi người Việt hay mắc nhất ở Bài 17
+
+- **Lỗi 1:** Quên quy tắc **`い → わ`** ở Nhóm I (`❌ かあない`, `❌ はらあない`) → **Sửa:** `⭕ かわない`, `⭕ はらわない`.
+- **Lỗi 2:** Chia sai `きます` thành `❌ きない` → **Sửa:** `⭕ こない` (`こないで ください`, `こなければ なりません`, `こなくても いいです`).
+- **Lỗi 3:** Nhầm **`Vては いけません`** (Cấm — không được làm) với **`Vなくても いいです`** (Không bắt buộc — làm hay không cũng được).
+  - Ví dụ: Trả lời phủ định cho `いかなければ なりませんか` (Có phải đi không?) thì dùng **`いかなくても いいです`** (Không cần đi), tuyệt đối không dùng `いっては いけません` (Cấm đi)!
+
+### 3.4. Drill nhanh 6 câu (Chuyển Việt → Nhật)
+
+1. Xin đừng quên hộ chiếu.
+2. Xin đừng lo lắng, không sao đâu.
+3. Hôm nay tôi phải làm thêm giờ.
+4. Trước Thứ Sáu tôi phải trả lại sách cho thư viện. (`きんようびまでに`)
+5. Ngày mai là Chủ Nhật nên không cần phải dậy sớm. (`はやく おきます`)
+6. Ở đây có phải cởi giày không? — Vâng, phải cởi ạ.
+
+<details>
+<summary>Xem đáp án 6 câu Drill</summary>
+
+1. パスポートを わすれないで ください。（パスポートを忘れないでください。）
+2. しんぱいしないで ください。だいじょうぶです。（心配しないでください。大丈夫です。）
+3. きょう ざんぎょうしなければ なりません。（今日残業しなければなりません。）
+4. きんようびまでに としょかんに ほんを かえさなければ なりません。（金曜日までに図書館に本を返さなければなりません。）
+5. あしたは にちようびですから、はやく おきなくても いいです。（明日は日曜日ですから、早く起きなくてもいいです。）
+6. ここで くつを ぬがなければ なりませんか。— はい、ぬがなければ なりません。（ここで靴を脱がなければなりませんか。— はい、脱がなければなりません。）
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Luyện chia nhanh 20 động từ sang thể `ない` (15p):** Bốc 20 động từ đầu tiên từ bảng 50 từ ở Ngày 34, đọc to thể `ない` trong vòng 45 giây (chú ý đặc biệt `かわない`, `あわない`, `つかわない`, `こない`, `みない`, `かりない`).
+- **Nghe & Shadowing (20p):** Nghe đoạn hội thoại đi khám bác sĩ ở Bước 1 hoặc Audio Minna Bài 17. Luyện nói trơn tru cụm dài **`なければ なりません`** (đọc nhanh liền mạch như một khối, không bị vấp lưỡi).
+- **Nói phản xạ (20p):** Tự đặt 3 câu `Vないで ください` (lời dặn khi đi du lịch), 3 câu `Vなければ なりません` (việc bắt buộc tuần này), và 3 câu `Vなくても いいです` (việc không cần làm cuối tuần).
+- **Viết Output (15p):** Viết 6 câu lời khuyên của bác sĩ cho một người bạn bị cảm cúm (dùng đủ cả 3 mẫu `ないでください`, `なければなりません`, `なくてもいいです` và 3 chữ Kanji `病・院・薬`).
+- **Chốt lỗi (10p):** Ghi ngay các động từ bị chia sai thể `ない` (đặc biệt `い→わ` và `こない`) vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Copy Prompt AI chấm bài Ngày 39</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 39.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học Minna Bài 17 (Ngày A): Quy tắc chia thể ない, Vないでください, Vなければなりません, Vなくてもいいです và Kanji 病・院・薬.
+Hãy chấm 6 câu lời khuyên của bác sĩ dưới đây của mình:
+1. Kiểm tra kỹ từng động từ xem mình chia thể ない có sai nhóm hoặc quên quy tắc い→わ / きます→こない không.
+2. Kiểm tra sự phân biệt giữa Vてはいけません và Vなくてもいいです.
+3. Gửi lại bản sửa hoàn chỉnh (kèm Hiragana) và cho mình 5 động từ để test chia nhanh sang thể ない.
+[Dán 6 câu của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. Chọn đáp án chia thể `ない` **ĐÚNG** cho cả 3 từ: `かいます` / `きます` / `みます`
+   A. かあない / きない / みない
+   B. かわない / こない / みない
+   C. かわない / きない / まない
+   D. かあない / こない / みない
+2. Chọn câu trả lời đúng: `A: あした もって こなければ なりませんか。 B: いいえ、（　）。`
+   A. もって こないで ください
+   B. もって こなくても いいです
+   C. もって きては いけません
+   D. もって きません
+3. Chia sang dạng "Phải làm": `おかねを（はらいます）＿＿＿＿＿＿＿＿＿＿。`
+4. Đọc các từ Kanji sau sang Hiragana: `病院` / `病気` / `薬`.
+5. Dịch sang tiếng Nhật: "Xin đừng làm mất chiếc chìa khóa này." (`かぎ` = chìa khóa)
+
+<details>
+<summary>Xem đáp án Mini-Test Ngày 39</summary>
+
+1. **B (`かわない / こない / みない`)** — `い → わ`, Nhóm III `きます → こない`, Nhóm II `みます → みない`.
+2. **B (`もって こなくても いいです`)** — Phủ định của "Có phải làm không?" là "Không cần làm".
+3. **`はらわなければ なりません`** (`はらいます` → `はらわない` → `はらわなければ なりません`).
+4. **びょういん** (bệnh viện) / **びょうき** (bệnh tật) / **くすり** (thuốc).
+5. `この かぎを なくさないで ください。`（この鍵をなくさないでください。）
 </details>
 
 ---

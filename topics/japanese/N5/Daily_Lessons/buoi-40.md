@@ -2,204 +2,184 @@
 
 [← Ngày 39](./buoi-39.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 41 →](./buoi-41.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 17 (**Ngày B**) — Luyện nói quy định ở công ty/trường học + *Tadoku Level 1*.
+> **Mục tiêu trọng tâm:** Minna Bài 17 (**Ngày B**) — Luyện nói quy định ở công ty/trường học + Đọc mở rộng *Tadoku Level 1*.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **11 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay (ưu tiên bộ thể `ない` của Ngày 39).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật trong vòng 3–5 giây/câu (nói thành tiếng trước khi mở đáp án):
 
----
+1. Xin đừng chụp ảnh ở đây.
+2. Tôi phải nộp báo cáo trước ngày mai.
+3. Ngày mai là Chủ nhật nên bạn không cần đến công ty cũng được.
+4. Xin đừng quên hộ chiếu nhé.
+5. Ở đây phải cởi giày.
 
-## 2. Kiến thức Trọng tâm (11 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **つける** | `つける` | - | bật (ví dụ: đèn), lấy |
-| 2 | **カップ** | `カップ` | - | cốc |
-| 3 | **置く** | `おく` | TRÍ | đặt, nằm |
-| 4 | **速い** | `はやい` | TỐC | nhanh |
-| 5 | **開ける** | `あける` | KHAI | mở (v.t.) |
-| 6 | **晴れ** | `はれ` | TẠNH | thời tiết trong xanh (nắng) |
-| 7 | **歌う** | `うたう` | CA | hát |
-| 8 | **赤** | `あか` | XÍCH | màu đỏ |
-| 9 | **疲れる** | `つかれる` | BÌ | trở nên mệt mỏi |
-| 10 | **ワイシャツ** | `ワイシャツ` | - | áo sơ mi (lit: áo sơ mi trắng), áo sơ mi công sở |
-| 11 | **建物** | `たてもの` | KIẾN VẬT | tòa nhà |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **午** | **NGỌ** | 4 | `ご` | `うま` | Trưa, Ngọ, 11h-1h chiều, Cung hoàng đạo thứ 7 |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 19. V ないで ください / V なければ なりません (Bài 17)
-- **Chức năng:** **ないでください** ("Xin đừng..."); **なければなりません** ("Phải...").
-- **Ví dụ:**
-  1. ここでタバコを吸（す）わないでください。 → Xin đừng hút thuốc ở đây.
-  2. 明日（あした）までにレポートを出（だ）さなければなりません。 → Tôi phải nộp báo cáo trước ngày mai.
-- **Lỗi thường gặp:** Quên chia thể **ない** của 買います là **買わない** (không phải ~~買あない~~).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `夏休み`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なつやすみ** · Hán–Việt: **HẠ HƯU** — Nghĩa: **kỳ nghỉ hè**
-</details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
 
-2. **Ôn lại:** `休み`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすみ** · Hán–Việt: **HƯU** — Nghĩa: **ngày lễ, ngày nghỉ, sự vắng mặt**
-</details>
+1. ここで写真（しゃしん）を撮（と）らないでください。
+2. 明日（あした）までにレポートを出（だ）さなければなりません。
+3. 明日（あした）は日曜日（にちようび）ですから、会社（かいしゃ）へ来（こ）なくてもいいです。
+4. パスポートを忘（わす）れないでください。
+5. ここで靴（くつ）を脱（ぬ）がなければなりません。
 
-3. **Ôn lại:** `休む`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi**
-</details>
-
-4. **Ôn lại:** `短い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みじかい** · Hán–Việt: **ĐOẢN** — Nghĩa: **ngắn (dài)**
-</details>
-
-5. **Ôn lại:** `英語`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えいご** · Hán–Việt: **ANH NGỮ** — Nghĩa: **Tiếng Anh (ngôn ngữ)**
-</details>
-
-6. **Ôn lại:** `学生`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がくせい** · Hán–Việt: **HỌC SINH** — Nghĩa: **sinh viên**
-</details>
-
-7. **Ôn lại:** `学校`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がっこう** · Hán–Việt: **HỌC HIỆU** — Nghĩa: **một trường học**
-</details>
-
-8. **Ôn lại:** `～語`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～ご** · Hán–Việt: **NGỮ** — Nghĩa: **từ ngữ, ngôn ngữ**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `つける`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つける** — Nghĩa: **bật (ví dụ: đèn), lấy**
-</details>
-
-2. **Việt → Nhật:** *cốc*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **カップ** (`カップ`)
-</details>
-
-3. **Nhật → Việt:** `置く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おく** · Hán–Việt: **TRÍ** — Nghĩa: **đặt, nằm**
-</details>
-
-4. **Việt → Nhật:** *nhanh*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **速い** (`はやい`) · Hán–Việt: **TỐC**
-</details>
-
-5. **Nhật → Việt:** `開ける`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あける** · Hán–Việt: **KHAI** — Nghĩa: **mở (v.t.)**
-</details>
-
-6. **Việt → Nhật:** *thời tiết trong xanh (nắng)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **晴れ** (`はれ`) · Hán–Việt: **TẠNH**
-</details>
-
-7. **Nhật → Việt:** `歌う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うたう** · Hán–Việt: **CA** — Nghĩa: **hát**
-</details>
-
-8. **Việt → Nhật:** *màu đỏ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **赤** (`あか`) · Hán–Việt: **XÍCH**
-</details>
-
-9. **Nhật → Việt:** `疲れる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つかれる** · Hán–Việt: **BÌ** — Nghĩa: **trở nên mệt mỏi**
-</details>
-
-10. **Việt → Nhật:** *áo sơ mi (lit: áo sơ mi trắng), áo sơ mi công sở*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ワイシャツ** (`ワイシャツ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **午** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NGỌ** · On: `ご` · Kun: `うま` · Nghĩa: **Trưa, Ngọ, 11h-1h chiều, Cung hoàng đạo thứ 7**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Tình huống:** Minh (nhân viên mới) nghe anh Tanaka hướng dẫn quy định tại văn phòng mới ở Tokyo.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **田中（たなか）：** ミンさん、今日（きょう）からよろしくお願（ねが）いします。会社（かいしゃ）のルールを説明（せつめい）しますね。
+> **ミン：** はい、よろしくお願（ねが）いします。
+> **田中（たなか）：** まず、会社（かいしゃ）の中（なか）でタバコを吸（す）わないでください。全部（ぜんぶ）禁煙（きんえん）です。
+> **ミン：** わかりました。あのう、毎日（まいにち）スーツを着（き）なければなりませんか。
+> **田中（たなか）：** いいえ、金曜日（きんようび）はスーツを着（き）なくてもいいです。
+> **ミン：** よかった！ところで、この資料（しりょう）はいつまでに返（かえ）さなければなりませんか。
+> **田中（たなか）：** 今週（こんしゅう）の金曜日（きんようび）までに返（かえ）してください。あ、大切（たいせつ）な資料（しりょう）ですから、絶対（ぜったい）に忘（わす）れたり、なくしたりしないでくださいね。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & ghi chú ngữ cảnh</summary>
+
+- **Tanaka:** Minh ơi, từ hôm nay mong được hợp tác nhé. Anh sẽ giải thích quy định của công ty.
+- **Minh:** Vâng, nhờ anh giúp đỡ ạ.
+- **Tanaka:** Trước tiên, xin đừng hút thuốc trong công ty. Toàn bộ đều cấm hút thuốc.
+- **Minh:** Em hiểu rồi ạ. À, có phải ngày nào cũng phải mặc vest không ạ?
+- **Tanaka:** Không, thứ Sáu không cần mặc vest cũng được.
+- **Minh:** May quá! Nhân tiện, tài liệu này em phải trả trước khi nào ạ?
+- **Tanaka:** Em hãy trả trước thứ Sáu tuần này nhé. À, vì là tài liệu quan trọng nên tuyệt đối đừng làm quên hay làm mất đấy.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng chủ đề Quy định công ty & trường học (Minna Bài 17)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `おぼえます` | 覚えます | GIÁC | nhớ, ghi nhớ | ルールを覚えます (nhớ quy định) |
+| 2 | `わすれます` | 忘れます | VONG | quên | 傘（かさ）を忘れます (quên ô) |
+| 3 | `なくします` | なくします | - | làm mất | 鍵（かぎ）をなくします (làm mất chìa khóa) |
+| 4 | `はらいます` | 払います | PHẤT | trả tiền, thanh toán | カードで払います (trả bằng thẻ) |
+| 5 | `かえします` | 返します | PHẢN | trả lại (đồ mượn) | 図書館（としょかん）へ本を返します (trả sách cho thư viện) |
+| 6 | `でかけます` | 出かけます | XUẤT | ra ngoài | 朝（あさ）8時に出かけます (ra ngoài lúc 8h sáng) |
+| 7 | `ぬぎます` | 脱ぎます | THOÁT | cởi (giày, áo) | ここで靴（くつ）を脱ぎます (cởi giày ở đây) |
+| 8 | `もっていきます` | 持って行きます | TRÌ HÀNH | mang đi | 弁当（べんとう）を持って行きます (mang cơm hộp đi) |
+| 9 | `ざんぎょうします` | 残業します | TÀN NGHIỆP | làm thêm giờ, tăng ca | 今日（きょう）は残業しなければなりません (hôm nay phải tăng ca) |
+| 10 | `しゅっちょうします` | 出張します | XUẤT TRƯƠNG | đi công tác | 来週（らいしゅう）大阪（おおさか）へ出張します (tuần sau đi công tác Osaka) |
+| 11 | `たいせつ（な）` | 大切（な） | ĐẠI THIẾT | quan trọng, quý giá | 大切なパスポート (hộ chiếu quan trọng) |
+| 12 | `きんえん` | 禁煙 | CẤM YÊN | cấm hút thuốc | この部屋（へや）は禁煙です (phòng này cấm hút thuốc) |
+
+### 2.2. Kanji mục tiêu buổi học
+
+| Kanji | Hán–Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **忘** | VONG | 7 | `ぼう` | `わす.れる` | 忘れる (`わすれる`: quên), 忘れ物 (`わすれもの`: đồ bỏ quên) |
+| **返** | PHẢN | 7 | `へん` | `かえ.す` | 返す (`かえす`: trả lại), 返事 (`へんじ`: hồi âm) |
+| **払** | PHẤT | 5 | `ふつ` | `はら.う` | 払う (`はらう`: trả tiền), 支払う (`しはらう`: chi trả) |
+| **禁** | CẤM | 13 | `きん` | - | 禁煙 (`きんえん`: cấm hút thuốc), 禁止 (`きんし`: nghiêm cấm) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm chốt để nói quy định tự nhiên
+
+1. **Phân biệt `Vないでください` vs `Vてはいけません`:**
+   - `Vないでください`: Yêu cầu lịch sự ("Xin đừng..."). Dùng khi nhắc nhở đồng nghiệp, khách hàng, bạn bè.
+   - `Vてはいけません`: Cấm đoán theo luật/nội quy ("Không được phép..."). Dùng khi nói về quy định cứng.
+   - *Ví dụ:* ここに車（くるま）を止（と）めないでください。(Xin đừng đỗ xe ở đây.) / ここに車を止めてはいけません。(Cấm đỗ xe ở đây.)
+2. **Hạn chót `N（thời gian）までに`:**
+   - Nghĩa là **"trước (hạn chót)..."** — hành động phải hoàn thành **trước hoặc đúng** mốc thời gian đó (hành động xảy ra 1 lần).
+   - Khác với `まで` (làm liên tục **cho đến** mốc đó): 5時まで働（はたら）きます (làm việc đến 5h) ≠ 5時**までに**レポートを出（だ）します (nộp báo cáo **trước** 5h).
+3. **Đưa tân ngữ lên làm chủ đề bằng trợ từ `は` (thay cho `を`):**
+   - Khi nhấn mạnh đối tượng cần xử lý trong quy định, thay `を` bằng `は` và đưa lên đầu câu.
+   - *Ví dụ:* 資料（しりょう）**は** 金曜日（きんようび）までに 返（かえ）さなければなりません。(Tài liệu thì phải trả trước thứ Sáu.)
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Nhầm `まで` và `までに`: Nói ~~あしたまでレポートを出さなければなりません~~ là sai vì "nộp báo cáo" không phải hành động kéo dài liên tục. Phải dùng **あしたまでに**.
+> - Giữ nguyên cả `を` và `は` (~~資料をは~~): Sai! Khi nhấn mạnh tân ngữ, `は` **thay thế hoàn toàn** `を`.
+
+### 3.2. Drill biến đổi & vận dụng (6 câu)
+
+Chuyển hoặc dịch các câu sau sang tiếng Nhật chuẩn quy định công ty/trường học:
+
+1. Phải trả tiền thuê nhà trước ngày 25. (`家賃（やちん）`, `25日（にち）`)
+2. Hôm nay không cần tăng ca cũng được. (`残業します`)
+3. Xin đừng làm mất thẻ nhân viên. (`社員証（しゃいんしょう）`)
+4. Phải mang hộ chiếu đi. (`パスポート`, `持って行きます`)
+5. Hộ chiếu thì phải cất ở nơi quan trọng → *Đổi `を` thành `は`*: パスポートを 忘れないでください。
+6. Trước 9 giờ sáng phải đến công ty. (`朝9時`)
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. 家賃（やちん）は25日（にち）までに払（はら）わなければなりません。
+2. 今日（きょう）は残業（ざんぎょう）しなくてもいいです。
+3. 社員証（しゃいんしょう）をなくさないでください。
+4. パスポートを持（も）って行（い）かなければなりません。
+5. パスポートは忘（わす）れないでください。
+6. 朝（あさ）9時（じ）までに会社（かいしゃ）へ来（こ）なければなりません。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing (20p):** Nghe lại audio Hội thoại Bài 17 Minna (tốc độ 1.0x), shadowing 5 lượt chú ý ngữ điệu mềm của `ないでください` và nhấn trọng âm ở `までに`.
+- **Đọc mở rộng *Tadoku Level 1* (20p):** Chọn 1 truyện ngắn *Tadoku Level 1* (trên trang miễn phí `tadoku.org`). **Quy tắc vàng:** Không tra từ điển từng chữ, nhìn tranh đoán nghĩa, đọc trôi hết 1 lượt rồi mới kiểm tra tối đa 3 từ khóa chính.
+- **Nói Output — 60 giây (20p):** Ghi âm bài nói 60 giây đóng vai người hướng dẫn giới thiệu **4 quy định ở công ty hoặc lớp học của bạn**, bắt buộc dùng đủ 3 mẫu: `ないでください`, `なければなりません` (kèm `までに`), và `なくてもいいです`.
+- **Viết Output (15p):** Viết đoạn văn 6–8 câu chủ đề **「わたしの会社（がっこう）のルール」** (Quy định ở công ty/trường học của tôi).
+- **Ghi chép lỗi sai (5p):** Cập nhật mọi lỗi chia thể `ない` hoặc nhầm `まで／までに` vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài nói & viết Ngày 40 (Copy dán vào AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 40.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Dưới đây là đoạn văn/bản ghi âm (đã chuyển thành chữ) của mình về chủ đề "Quy định ở công ty/trường học" dùng ngữ pháp Minna Bài 17 (ないでください, なければなりません, なくてもいいです, までに).
+Hãy:
+1. Chấm điểm độ tự nhiên (thang 10) và chỉ ra từng lỗi ngữ pháp/trợ từ (đặc biệt là thể ない và まで/までに).
+2. Sửa lại thành phiên bản chuẩn người Nhật trình độ N5.
+3. Giải thích ngắn gọn bằng tiếng Việt lý do sửa để mình ghi vào Sổ Lỗi Sai.
+
+Bài làm của mình:
+[Dán bài của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Chọn đáp án đúng nhất hoặc điền dạng đúng của động từ:
+
+1. 会議（かいぎ）の資料（しりょう）は、金曜日（きんようび）（　　）出（だ）さなければなりません。
+   A. まで　　B. までに　　C. から　　D. ごろ
+2. 熱（ねつ）がありませんから、薬（くすり）を（　　）もいいです。
+   A. 飲まない　　B. 飲まなくて　　C. 飲まないで　　D. 飲んで
+3. ここは禁煙（きんえん）ですから、タバコを吸（す）（　　）ください。
+   A. わないで　　B. わなくて　　C. わない　　D. って
+4. Chia sang dạng `なければなりません`: `返します` → `__________`
+5. Sửa lỗi sai trong câu sau: `靴を脱がないで部屋に入ってください。` (Ý muốn nói: Phải cởi giày trước khi vào phòng / Đừng đi giày vào phòng → kiểm tra xem câu trên có sai nghĩa không?)
+
+<details>
+<summary>Xem đáp án & giải thích Mini-Test</summary>
+
+1. **B. までに** — "Nộp tài liệu" là hành động hoàn thành trước hạn chót thứ Sáu.
+2. **B. 飲まなくて** — Mẫu "không cần làm cũng được" là `Vなくて + もいいです` (`飲みます` → `飲まない` → `飲まなくて`).
+3. **A. わないで** — `吸います` (Nhóm 1 đuôi `い`) → `吸わない` + `でください`.
+4. **返さなければなりません** (`かえさなければなりません`) — `返します` → `返さない` → `返さなければなりません`.
+5. Câu gốc dịch là "Xin hãy vào phòng mà không cởi giày" (ngược nghĩa!). Sửa đúng: `靴（くつ）を脱（ぬ）いで部屋（へや）に入（はい）ってください。` hoặc `靴を脱がなければなりません。`
+
 </details>
 
 ---

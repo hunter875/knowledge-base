@@ -2,83 +2,153 @@
 
 [← Ngày 67–68](./buoi-64.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 71–72 →](./buoi-66.md)
 
-> **Mục tiêu trọng tâm:** Làm **Đề thi thử N5 số 3** (bấm giờ 90p) → Mục tiêu **>= 80% trên 3 đề liên tiếp**.
+> **Mục tiêu trọng tâm:** Làm **Đề thi thử N5 số 7, 8, 9, 10** → Mục tiêu **>= 80% trên 3 đề liên tiếp**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả tồn đọng Anki + Rà lại Sổ Lỗi Sai (10p):** Xả hết thẻ Anki đến hạn và đọc lướt 1 lần toàn bộ lỗi hay lặp lại trong [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) để khóa chặt các bẫy cũ.
+- [ ] **Phản xạ nhanh 5 câu trọng tâm của Đề 7–10 (Thể `ない` · Thể `た` · Mệnh đề bổ nghĩa · Cho–Nhận · `たら`) (5–10p):**
+
+1. *"Ngày mai có kỳ thi nên tối nay tôi phải học bài."* (Nghĩa vụ `〜なければなりません`)
+<details>
+<summary>Xem đáp án</summary>
+あした 試験（しけん）が ありますから、今晩（こんばん） 勉強（べんきょう）しなければなりません。
+</details>
+
+2. *"Cuối tuần tôi thường làm những việc như dọn phòng, giặt giũ."* (Liệt kê `〜たり〜たりします`)
+<details>
+<summary>Xem đáp án</summary>
+週末（しゅうまつ）は 部屋（へや）を 掃除（そうじ）したり、洗濯（せんたく）したり します。
+</details>
+
+3. *"Đây là bức ảnh tôi đã chụp ở Kyoto."* (Mệnh đề bổ nghĩa danh từ)
+<details>
+<summary>Xem đáp án</summary>
+これは 京都（きょうと）で 撮（と）った 写真（しゃしん）です。
+</details>
+
+4. *"Tôi đã nhận được quyển sách này từ cô Yamada."* (Cho–Nhận `もらいます`)
+<details>
+<summary>Xem đáp án</summary>
+わたしは 山田（やまだ）さんに（／から） この 本（ほん）を もらいました。
+</details>
+
+5. *"Nếu trời mưa thì tôi sẽ không đi công viên."* (Điều kiện `〜たら`)
+<details>
+<summary>Xem đáp án</summary>
+雨（あめ）が 降（ふ）ったら、公園（こうえん）へ 行（い）きません。
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Bài tập thực chiến / Thi thử bấm giờ (60–90p x 2 ngày)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+> **CHẶNG TỔNG DIỄN TẬP CUỐI KHÓA (4 đề / 2 ngày):**
+> - **Ngày 69:** Sáng làm **Đề 07** (45p) + chấm & mổ xẻ (30p) → Chiều/Tối làm **Đề 08** (45p) + chấm & mổ xẻ (30p).
+> - **Ngày 70:** Sáng làm **Đề 09** (45p) + chấm & mổ xẻ (30p) → Chiều/Tối làm **Đề 10** (45p — mô phỏng thi thật 100%, không nghỉ giữa chừng).
+> - **Ngưỡng vượt chuẩn lên N4:** Đạt **≥ 80/100 điểm trên ít nhất 3 đề liên tiếp** (và không kỹ năng nào dưới 60%)!
+
+- [ ] **Ngày 69 — Đề 07 (45p):** [Đề thi thử N5 số 07](../10_Mock_Exams/de-thi-thu-n5-so-07.md) *(Thể ない, Nghĩa vụ & Thể từ điển)*
+- [ ] **Ngày 69 — Đề 08 (45p):** [Đề thi thử N5 số 08](../10_Mock_Exams/de-thi-thu-n5-so-08.md) *(Thể た, Kinh nghiệm & Thể thông thường)*
+- [ ] **Ngày 70 — Đề 09 (45p):** [Đề thi thử N5 số 09](../10_Mock_Exams/de-thi-thu-n5-so-09.md) *(Mệnh đề bổ nghĩa, Cho–Nhận & Điều kiện たら)*
+- [ ] **Ngày 70 — Đề 10 (45p — Đề chốt khóa):** [Đề thi thử N5 số 10](../10_Mock_Exams/de-thi-thu-n5-so-10.md) *(Tổng hợp toàn diện N5 — Mô phỏng đề thi thật)*
+- [ ] Hoàn thiện 100% bảng điểm 10/10 đề tại [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)!
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Bảng Tổng hợp / Ma trận Chiến lược (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### Bảng chốt điểm 4 đề cuối & Đánh giá độ ổn định (Đề 07–10)
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| Kỹ năng / Phần thi | Tối đa | Đề 07 | Đề 08 | Đề 09 | Đề 10 | Ngưỡng đạt ổn định | Chiến thuật giữ vững phong độ ≥ 80% |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Phần 1: Chữ Hán & Từ vựng** | 30đ | `___` | `___` | `___` | `___` | ≥ 24đ (8/10) | Đọc thầm phát âm của cả 4 đáp án trước khi chọn để tránh bẫy 1 nét Kanji hoặc âm đục. |
+| **Phần 2: Ngữ pháp & Đọc hiểu** | 40đ | `___` | `___` | `___` | `___` | ≥ 32đ (10/12) | Kiểm tra kỹ **thể trước cấu trúc** (`〜前に` dùng `辞書形`, `〜あとで` dùng `た形`, `〜と思います` dùng thể thông thường, `〜たら` chia từ `た形`). |
+| **Phần 3: Nghe hiểu MP3** | 30đ | `___` | `___` | `___` | `___` | ≥ 24đ (6–7/8) | Giữ tập trung cao độ ở 2 câu cuối cùng (Phản xạ nhanh `即時応答`) — đây là 2 câu dễ gỡ điểm nhất nếu bắt đúng từ để hỏi. |
+| **TỔNG ĐIỂM** | **100đ** | **`___`** | **`___`** | **`___`** | **`___`** | **≥ 80đ x 3 đề** | *Nếu chưa đủ 3 đề ≥ 80đ: làm lại ngay 2 đề điểm thấp nhất sau 24 giờ!* |
 
-1. **Ôn lại:** `遅い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おそい** · Hán–Việt: **TRÌ** — Nghĩa: **chậm, (đến) muộn**
-</details>
+### Bảng đối chiếu nhanh 6 cấu trúc "hay trộn lẫn nhất" ở Đề 07–10
 
-2. **Ôn lại:** `もっと`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もっと** — Nghĩa: **thêm**
-</details>
+| Cấu trúc | Chia thể phía trước | Nghĩa tiếng Việt | Ví dụ mẫu |
+| :--- | :--- | :--- | :--- |
+| `〜まえに` | **Thể từ điển (`辞書形`)** / `Danh từ + の` | Trước khi làm gì | `寝（ね）る まえに、歯（は）を 磨（みが）きます。` |
+| `〜あとで` | **Thể `た`** / `Danh từ + の` | Sau khi làm gì | `仕事（しごと）が 終（お）わった あとで、飲（の）みに 行（い）きます。` |
+| `〜なければなりません` | **Thể `ない`** (bỏ `い` + `ければなりません`) | Phải làm gì | `薬（くすり）を 飲（の）まなければなりません。` |
+| `〜なくてもいいです` | **Thể `ない`** (bỏ `い` + `くてもいいです`) | Không cần phải làm gì | `くつを 脱（ぬ）がなくても いいです。` |
+| `〜たり〜たりします` | **Thể `た`** + `り` | Làm những việc như... | `本（ほん）を 読（よ）んだり、音楽（おんがく）を 聞（き）いたり します。` |
+| `〜たら` | **Thể `た`** + `ら` | Nếu / Khi ... thì ... | `時間（じかん）が あったら、遊（あそ）びに 来（き）て ください。` |
 
-3. **Ôn lại:** `方`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かた** · Hán–Việt: **PHƯƠNG** — Nghĩa: **-- dạng kính ngữ của 人 (ひと) --, cách làm**
-</details>
-
-4. **Ôn lại:** `止まる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とまる** · Hán–Việt: **CHỈ** — Nghĩa: **dừng lại**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Luyện Nói / Roleplay đầu ra & Prompt AI Giám khảo (45p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+### Tập dượt cho kỳ thi nói tốt nghiệp Ngày 71–72 (25p luyện nói + 20p AI Giám khảo)
+- **Nhiệm vụ:** Chọn **2 chủ đề** dưới đây, tự nói liền mạch **90 giây/chủ đề** không nhìn giấy (tích cực dùng các mẫu câu nâng cao của N5 vừa ôn ở Đề 07–10 như `〜たり〜たり`, `〜たことがあります`, `〜と思います`, `〜たら`):
+  1. *Nếu có nhiều tiền và thời gian rảnh, bạn muốn làm gì?* (`お金（かね）と 時間（じかん）が あったら、何（なに）を したいですか`)
+  2. *Một món quà bạn từng nhận được hoặc từng tặng cho ai đó* (`もらった プレゼント・あげた プレゼント`)
+- **Ôn lại mẫu câu chuẩn:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI Giám khảo tổng kết 4 đề cuối & Luyện nói tổng hợp N5</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 69–70.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo đánh giá năng lực đầu ra JLPT N5.
+Mình vừa hoàn thành 4 đề thi thử cuối khóa (Đề 07, 08, 09, 10) với điểm số lần lượt là: [điền 4 mức điểm/100].
+Hãy giúp mình 2 phần:
+1. Đánh giá ngắn gọn xem nền tảng thi viết/nghe của mình đã đủ vững để bước sang N4 chưa, và chỉ ra 2 điểm ngữ pháp mình cần đặc biệt cảnh giác.
+2. Tổ chức 1 buổi phỏng vấn thử (Mock Speaking Test) gồm 5 câu hỏi xoay quanh các mẫu câu khó của N5 (kinh nghiệm 〜たことがあります, dự định 〜と思います, giả định 〜たら, liệt kê 〜たり〜たり, cho–nhận あげる/もらう). Hỏi từng câu bằng tiếng Nhật (kèm Hiragana cho chữ Hán), chờ mình trả lời rồi mới nhận xét và hỏi tiếp.
+Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji.
 ```
 </details>
+
+---
+
+## Bước 4: Mổ xẻ lỗi sai & Cổng chốt buổi (20p)
+
+### 5 lỗi ngữ pháp nâng cao N5 học sinh Việt Nam hay mất điểm ở Đề 07–10
+
+Tự tìm chỗ sai trong 5 câu sau trước khi mở đáp án:
+
+1. `日本（にほん）へ 行（い）った まえに、日本語（にほんご）を 勉強（べんきょう）しました。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** Trước `まえに` (trước khi) **luôn dùng thể từ điển (`辞書形`)**, kể cả khi sự việc đã xảy ra trong quá khứ!
+- **Câu đúng:** `日本（にほん）へ 行（い）く まえに、日本語（にほんご）を 勉強（べんきょう）しました。`
+</details>
+
+2. `日曜日（にちようび）は テレビを 見（み）たり、本（ほん）を 読（よ）んだり です。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** Kết thúc mẫu `〜たり〜たり` bắt buộc dùng động từ **`します`** (hoặc `しました`), KHÔNG kết thúc bằng `です`.
+- **Câu đúng:** `日曜日（にちようび）は テレビを 見（み）たり、本（ほん）を 読（よ）んだり します。`
+</details>
+
+3. `わたしは 友達（ともだち）に 花（はな）を くれました。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** `くれます` chỉ dùng khi **người khác tặng cho MÌNH (hoặc người nhà mình)**. Khi mình tặng cho bạn phải dùng **`あげます`**.
+- **Câu đúng:** `わたしは 友達（ともだち）に 花（はな）を あげました。` *(Hoặc: `友達が わたしに 花を くれました。`)*
+</details>
+
+4. `これは わたしは 撮（と）った 写真（しゃしん）です。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** Trong mệnh đề bổ nghĩa đứng trước danh từ (`〜撮った 写真`), chủ ngữ nhỏ bên trong mệnh đề phải dùng trợ từ **`が`** (hoặc `の`), KHÔNG dùng `は`!
+- **Câu đúng:** `これは わたしが 撮（と）った 写真（しゃしん）です。`
+</details>
+
+5. `あした 暇（ひま）かったら、映画（えいが）を 見（み）に 行（い）きましょう。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** `暇（ひま）` là tính từ đuôi `な` (không phải đuôi `い`), khi chia sang `〜たら` phải là **`暇だったら`** (thể `た` của `です` là `だった` + `ら`).
+- **Câu đúng:** `あした 暇（ひま）だったら、映画（えいが）を 見（み）に 行（い）きましょう。`
+</details>
+
+### Cổng chốt buổi
+- [ ] Ghi toàn bộ lỗi cuối cùng từ Đề 07–10 vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] Xác nhận đã đạt mốc **≥ 80% trên 3 đề liên tiếp** → Sẵn sàng bước vào **Ngày 71–72: Kỳ thi Tốt nghiệp Giao tiếp N5 & Mở khóa lộ trình N4**!
 
 ---
 

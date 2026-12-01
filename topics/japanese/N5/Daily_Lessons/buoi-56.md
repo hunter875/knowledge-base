@@ -2,214 +2,201 @@
 
 [← Ngày 55](./buoi-55.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 57 →](./buoi-57.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 25 (**Ngày B**) — Nói 90s về dự định nếu có thời gian/tiền + *Irodori Starter* Bài 18 (hết sách!).
+> **Mục tiêu trọng tâm:** Minna Bài 25 (**Ngày B**) — Nói liền mạch 90 giây về dự định nếu có thời gian/tiền + hoàn thành *Irodori Starter* Bài 18 (**Hết sách!**).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, xả toàn bộ thẻ đến hạn (ưu tiên từ vựng Bài 25 và 6 Kanji Ngày 55 `考・着・足・多・少・古`).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật (ôn Bài 25A) trong 5 giây/câu trước khi mở đáp án:
 
----
+1. Nếu ngày mai trời đẹp, chúng ta cùng đi công viên nhé.
+2. Cho dù trời mưa, tôi vẫn đi chạy bộ.
+3. Sau khi đến nhà ga, hãy gọi điện cho tôi nhé.
+4. Dù có suy nghĩ bao nhiêu, tôi vẫn không hiểu câu hỏi này.
+5. Nếu có cơ hội, tôi muốn làm việc ở Nhật Bản.
 
-## 2. Kiến thức Trọng tâm (14 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **入口** | `いりぐち` | NHẬP KHẨU | lối vào |
-| 2 | **入れる** | `いれる` | NHẬP | đưa vào |
-| 3 | **入る** | `はいる` | NHẬP | đi vào, chứa đựng, giữ lại |
-| 4 | **犬** | `いぬ` | KHUYỂN | con chó |
-| 5 | **洋服** | `ようふく` | DƯƠNG PHỤC | Quần áo kiểu phương Tây |
-| 6 | **紙** | `かみ` | CHỈ | giấy |
-| 7 | **そちら** | `そちら` | - | đằng kia |
-| 8 | **仕事** | `しごと` | SĨ SỰ | công việc, việc làm, nghề nghiệp |
-| 9 | **～がる** | `～がる` | - | cảm thấy |
-| 10 | **牛肉** | `ぎゅうにく` | NGƯU NHỤC | thịt bò |
-| 11 | **村** | `むら` | THÔN | làng |
-| 12 | **いかが** | `いかが` | - | như thế nào, bằng cách nào |
-| 13 | **次** | `つぎ` | THỨ | tiếp theo |
-| 14 | **～ころ; ～ごろ** | `～ころ; ～ごろ` | - | về, về phía, khoảng (thời gian) |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **入** | **NHẬP** | 2 | `にゅう, じゅ` | `い.る, -い.る, -い.り, い.れる, -い.れ, はい.る` | Nhập, chèn |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 20. V(辞書形) ことが できます (Bài 18)
-- **Chức năng:** Diễn tả khả năng làm được việc gì đó ("Có thể...").
-- **Ví dụ:**
-  1. わたしは漢字（かんじ）を百（ひゃく）ぐらい読（よ）むことができます。 → Tôi có thể đọc khoảng 100 chữ Kanji.
-  2. カードで払（はら）うことができますか。 → Có thể thanh toán bằng thẻ không?
-- **Lỗi thường gặp:** Quên đổi động từ sang **thể từ điển (辞書形)** trước ことができます.
-
-### 25. V(た形) ら、〜 / V(て形) も、〜 (Bài 25)
-- **Chức năng:** **V たら** (Nếu / Sau khi...); **V ても** (Dù... nhưng vẫn...).
-- **Ví dụ:**
-  1. お金（かね）があったら、車（くるま）を買いたいです。 → Nếu có tiền, tôi muốn mua ô tô.
-  2. 雨（あめ）が降（ふ）っても、出（で）かけます。 → Dù trời có mưa, tôi vẫn ra ngoài.
-- **Lỗi thường gặp:** Chia thể điều kiện sai ở tính từ đuôi い (安い → **安かったら** / **安くても**).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `長い`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ながい** · Hán–Việt: **TRƯỞNG** — Nghĩa: **dài**
-</details>
+<summary>Bấm mở đáp án 5 câu phản xạ</summary>
 
-2. **Ôn lại:** `綺麗`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きれい** · Hán–Việt: **KHỈ LỆ** — Nghĩa: **xinh xắn, sạch sẽ, ngăn nắp**
-</details>
+1. あした てんきが よかったら、こうえんへ いきましょう。
+2. あめが ふっても、ジョギングを します。
+3. えきに ついたら、でんわして ください。
+4. いくら かんがえても、この しつもんが わかりません。
+5. チャンスが あったら、にほん で はたらきたいです。
 
-3. **Ôn lại:** `医者`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いしゃ** · Hán–Việt: **Y GIẢ** — Nghĩa: **bác sĩ**
-</details>
-
-4. **Ôn lại:** `晩御飯`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばんごはん** · Hán–Việt: **VÃN NGỰ PHẠN** — Nghĩa: **bữa tối**
-</details>
-
-5. **Ôn lại:** `何`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なん; なに** · Hán–Việt: **HÀ** — Nghĩa: **cái gì**
-</details>
-
-6. **Ôn lại:** `何～`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なん～** · Hán–Việt: **HÀ** — Nghĩa: **cái gì vậy ~**
-</details>
-
-7. **Ôn lại:** `郵便局`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうびんきょく** · Hán–Việt: **BƯU TIỆN CỤC** — Nghĩa: **bưu điện**
-</details>
-
-8. **Ôn lại:** `これ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **これ** — Nghĩa: **cái này**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `入口`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いりぐち** · Hán–Việt: **NHẬP KHẨU** — Nghĩa: **lối vào**
-</details>
-
-2. **Việt → Nhật:** *đưa vào*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **入れる** (`いれる`) · Hán–Việt: **NHẬP**
-</details>
-
-3. **Nhật → Việt:** `入る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はいる** · Hán–Việt: **NHẬP** — Nghĩa: **đi vào, chứa đựng, giữ lại**
-</details>
-
-4. **Việt → Nhật:** *con chó*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **犬** (`いぬ`) · Hán–Việt: **KHUYỂN**
-</details>
-
-5. **Nhật → Việt:** `洋服`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようふく** · Hán–Việt: **DƯƠNG PHỤC** — Nghĩa: **Quần áo kiểu phương Tây**
-</details>
-
-6. **Việt → Nhật:** *giấy*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **紙** (`かみ`) · Hán–Việt: **CHỈ**
-</details>
-
-7. **Nhật → Việt:** `そちら`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そちら** — Nghĩa: **đằng kia**
-</details>
-
-8. **Việt → Nhật:** *công việc, việc làm, nghề nghiệp*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **仕事** (`しごと`) · Hán–Việt: **SĨ SỰ**
-</details>
-
-9. **Nhật → Việt:** `～がる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～がる** — Nghĩa: **cảm thấy**
-</details>
-
-10. **Việt → Nhật:** *thịt bò*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **牛肉** (`ぎゅうにく`) · Hán–Việt: **NGƯU NHỤC**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **入** (2 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NHẬP** · On: `にゅう, じゅ` · Kun: `い.る, -い.る, -い.り, い.れる, -い.れ, はい.る` · Nghĩa: **Nhập, chèn**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Bài nói mẫu 90 giây (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Bấm đồng hồ và **đọc thành tiếng bài nói sau trong khoảng 75–90 giây** với tốc độ tự nhiên, ngắt nghỉ đúng dấu phẩy. Đây là hình mẫu để bạn tự dựng bài nói 90 giây của riêng mình ở Bước 4!
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Chủ đề: Nếu có thời gian và tiền (`もし じかんと おかねが あったら`)**
+
+> みなさん、こんにちは。きょうは わたしの ゆめに ついて はなします。
+> もし じかんと おかねが たくさん あったら、まず にほんへ りょこうに いきたいです。
+> にほんに ついたら、とうきょうや きょうとの おてらを みて、おいしい ラーメンを たべたいです。
+> それから、もし １おくえん あったら、はんぶんは ちょきんして、はんぶんは かぞくの ために つかいたいです。
+> いなかに ひろい にわが ある いえを かって、りょうしんに プレゼントしたいです。
+> いまは しごとが いそがしくて、なかなか やすみが とれません。
+> でも、いくら いそがしくても、まいにち にほんごの べんきょうを つづけます。
+> みなさん、これまで いろいろ おせわに なりました。これからも がんばります。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bấm mở bản dịch tiếng Việt & cấu trúc 4 phần bài nói 90 giây</summary>
+
+> Xin chào mọi người. Hôm nay tôi sẽ nói về ước mơ của mình.
+> Nếu có nhiều thời gian và tiền bạc, trước tiên tôi muốn đi du lịch Nhật Bản.
+> Sau khi đến Nhật, tôi muốn đi xem đền chùa ở Tokyo, Kyoto và ăn mì ramen ngon.
+> Sau đó, nếu có 100 triệu yên, tôi muốn tiết kiệm một nửa và dùng một nửa cho gia đình.
+> Tôi muốn mua một ngôi nhà có sân vườn rộng ở quê để tặng bố mẹ.
+> Hiện tại công việc bận rộn nên tôi khó mà xin nghỉ được.
+> Nhưng cho dù bận đến mấy, mỗi ngày tôi vẫn sẽ tiếp tục học tiếng Nhật.
+> Mọi người ơi, thời gian qua cảm ơn mọi người đã giúp đỡ nhiều. Từ nay về sau tôi cũng sẽ cố gắng.
+
+**Cấu trúc 4 phần chuẩn 90 giây:**
+1. **Mở đầu (10s):** Chào + giới thiệu chủ đề (`〜に ついて はなします`).
+2. **Giả định `もし〜たら` (40s):** Dự định nếu có thời gian / tiền + chuỗi hành động (`〜たら、〜たいです`).
+3. **Thực tế & Quyết tâm `いくら〜ても` (25s):** Khó khăn hiện tại + cam kết không bỏ cuộc.
+4. **Kết thúc (15s):** Lời cảm ơn / quyết tâm (`いろいろ おせわに なりました・これからも がんばります`).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji chốt sổ N5 (45p)
+
+### 2.1. Bảng 10 từ vựng & cụm giao tiếp cuối khóa (Minna Bài 25B & Irodori Starter Bài 18)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+|---:|---|---|---|---|---|
+| 1 | いろいろ おせわに なりました | — | — | Cảm ơn vì thời gian qua đã giúp đỡ nhiều | せんせい、いろいろ おせわに なりました (Thầy ơi, cảm ơn thầy đã giúp đỡ nhiều ạ) |
+| 2 | がんばります | 頑張ります | NGOAN TRƯƠNG | cố gắng | これからも がんばります (Từ nay tôi cũng sẽ cố gắng) |
+| 3 | どうぞ おげんきで | どうぞ お元気で | NGUYÊN KHÍ | Chúc anh/chị luôn mạnh khỏe (lúc chia tay xa) | くにへ かえっても、どうぞ おげんきで (Về nước rồi chúc bạn luôn khỏe nhé) |
+| 4 | しょうらい | 将来 | TƯƠNG LAI | tương lai | しょうらいの ゆめ (ước mơ tương lai) |
+| 5 | ゆめ | 夢 | MỘNG | giấc mơ, ước mơ | わたしの ゆめは にほんで はたらく ことです (Ước mơ của tôi là làm việc ở Nhật) |
+| 6 | せかいじゅう | 世界中 | THẾ GIỚI TRUNG | khắp thế giới | せかいじゅうを りょこうする (du lịch khắp thế giới) |
+| 7 | ちょきんします | 貯金します | TRỮ KIM | tiết kiệm tiền | まいつき ちょきんする (tiết kiệm tiền mỗi tháng) |
+| 8 | べんきょうを つづけます | 勉強を 続けます | MIỄN CƯỜNG · TỤC | tiếp tục việc học | にほんごの べんきょうを つづける (tiếp tục học tiếng Nhật) |
+| 9 | なかなか (〜ない) | — | — | mãi mà không, khó mà | なかなか やすみが とれません (khó mà xin nghỉ được) |
+| 10 | これまで | — | — | cho đến tận bây giờ | これまで ありがとう ございました (Cảm ơn vì tất cả từ trước đến nay) |
+
+### 2.2. Bảng 4 Kanji chốt sổ N5 (`元・気・世・界`)
+
+| Kanji | Hán–Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+|---|---|---|---|---|
+| **元** | NGUYÊN (gốc/khỏe) | もと | ゲン・ガン | 元気 (げんき: khỏe mạnh) |
+| **気** | KHÍ (tinh thần/khí) | — | キ | 天気 (てんき: thời tiết), 病気 (びょうき: ốm), 気をつける (きをつける: cẩn thận) |
+| **世** | THẾ (đời/thế giới) | よ | セ・セイ | 世界 (せかい: thế giới), 世話 (せわ: chăm sóc/giúp đỡ) |
+| **界** | GIỚI (ranh giới) | — | カイ | 世界 (せかい: thế giới), 世界中 (せかいじゅう: khắp thế giới) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản — Phân biệt `とき` vs `と` vs `たら` & Drill (30p)
+
+### 3.1. Bảng phân biệt 3 mẫu "Khi / Nếu" của toàn khóa N5
+
+| Mẫu câu | Bản chất cốt lõi | Vế sau có dùng Mệnh lệnh / Ý chí (`てください・たい・ましょう`) được không? | Ví dụ điển hình |
+|---|---|---|---|
+| **`〜とき`** (Bài 23) | Chỉ **thời điểm / hoàn cảnh** xảy ra hành động. | **CÓ** | `ひまな とき、うちへ きて ください。` |
+| **`〜と`** (Bài 23) | Chỉ **kết quả tất yếu, tự nhiên, máy móc, chỉ đường**. | **KHÔNG TUYỆT ĐỐI** | `この ボタンを おすと、おつりが でます。` |
+| **`〜たら`** (Bài 25) | Chỉ **giả định 1 lần ("nếu")** hoặc **sau khi hoàn thành A thì làm B**. | **CÓ (Rất hay dùng!)** | `えきに ついたら、でんわして ください。` |
+
+### 3.2. Cách nối câu dài cho bài nói 90 giây nghe tự nhiên
+
+- Đừng chỉ nói từng câu rời rạc kết thúc bằng `〜です。〜ます。`. Hãy dùng từ nối tự nhiên của N5:
+  - Mở ý: `まず` (trước tiên) → `それから` (sau đó) → `でも` (nhưng) → `それで` (vì thế).
+  - Nối lý do: `〜から` / `〜ので` · Nối hành động: `Vて、Vます` · Kể ví dụ: `Vたり、Vたり します`.
+
+### 3.3. Lỗi người Việt hay sai khi nói dài 90 giây
+
+- **Lỗi 1 — Nói `なかなか` với thể khẳng định:**
+  - `なかなか` (mãi mà không) ở N5 đi kèm với **thể phủ định**: ❌ `なかなか できます` → ✅ `なかなか できません`.
+- **Lỗi 2 — Dùng sai lời chào chia tay:**
+  - `どうぞ おげんきで` chỉ dùng khi **chia tay lâu dài** (chuyển công tác, về nước, tốt nghiệp), không dùng khi chào đồng nghiệp về nhà hàng ngày (hàng ngày dùng `おつかれさまでした` / `また あした`).
+
+### 3.4. Drill 6 câu thực chiến
+
+Chọn mẫu đúng (`と`, `たら`, `ても`, `とき`) và hoàn thành câu:
+
+1. `はるに なる（　　）、あたたかく なります。` *(Quy luật tự nhiên)*
+2. `もし あした あめが ふっ（　　）、うちで えいがを みましょう。` *(Giả định + rủ rê)*
+3. `いくら あつく（　　）、エアコンを つけません。` *(Nhượng bộ ngược kỳ vọng)*
+4. `こどもの （　　）、よく こうえんで あそびました。` *(Thời điểm quá khứ)*
+5. Sửa lỗi sai: `じかんが ないですから、なかなか べんきょうします。`
+6. Dịch sang tiếng Nhật: *Thầy ơi, thời gian qua cảm ơn thầy đã giúp đỡ em nhiều ạ. Từ nay về sau em cũng sẽ cố gắng.*
+
+<details>
+<summary>Bấm mở đáp án 6 câu Drill</summary>
+
+1. **と** (`はるに なると、あたたかく なります。`)
+2. **たら** (`もし あした あめが ふったら、うちで えいがを みましょう。`)
+3. **ても** (`いくら あつくても、エアコンを つけません。`)
+4. **とき** (`こどもの とき、よく こうえんで あそびました。`)
+5. Sửa thành phủ định: `じかんが ないですから、なかなか べんきょうできません。` (hoặc `べんきょうしません`).
+6. せんせい、これまで いろいろ おせわに なりました。これからも がんばります。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Hoàn thành *Irodori Starter* Bài 18 — HẾT SÁCH! (30p):**
+  - Mở giáo trình + Audio MP3 **Irodori Starter Bài 18** (bài cuối cùng của sách: dự định tương lai, cảm ơn, chia tay).
+  - Nghe không nhìn chữ (5p) → Xem transcript & đánh dấu câu giao tiếp tự nhiên (10p) → Shadowing toàn bộ đoạn hội thoại chính (15p). Chúc mừng bạn đã hoàn thành trọn vẹn 18 bài *Irodori Starter*!
+- **Thử thách Nói & Ghi âm 90 giây (25p):**
+  - Tự soạn dàn ý gạch đầu dòng (chỉ ghi từ khóa, không đọc nguyên văn) theo khung 4 phần ở Bước 1 về chủ đề **"Nếu có nhiều thời gian và tiền, tôi sẽ làm gì?"**.
+  - Bấm ghi âm điện thoại, nói liền mạch **90 giây** bằng tiếng Nhật. Nghe lại bản ghi âm, tự bắt lỗi ngập ngừng hoặc sai trợ từ.
+- **Luyện Viết Output chậm (15p):**
+  - Chép lại bài nói 90 giây của bạn thành đoạn văn 8–10 câu hoàn chỉnh; kiểm tra lại trợ từ qua [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md).
+- **Tổng kết lỗi sai (10p):**
+  - Ghi lại các lỗi phát âm/ngữ pháp nghe thấy trong bản ghi âm vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt AI chấm bài Ngày 56</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 56.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình vừa hoàn thành bài cuối Minna Bài 25 và Irodori Starter Bài 18, đồng thời viết bài nói 90 giây về chủ đề 「もし じかんと おかねが あったら」.
+Hãy chấm bài nói dưới đây của mình:
+1. Kiểm tra ngữ pháp たら / ても / たいです / なかなか〜ない và các trợ từ.
+2. Đánh giá độ tự nhiên của mạch chuyển ý (まず・それから・でも・これからも).
+3. Chỉnh sửa thành phiên bản mượt mà để mình đọc luyện Shadowing 90 giây (chỉ dùng Kana/Kanji, không dùng Romaji).
+[Dán bài nói tiếng Nhật của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+> **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 57 (Tổng ôn 10 trợ từ N5).
+
+1. Câu nào sau đây dùng **ĐÚNG** ngữ pháp?
+   - A. うちへ かえると、すぐ でんわして ください。
+   - B. うちへ かえったら、すぐ でんわして ください。
+   - C. うちへ かえっても、すぐ でんわして ください。
+2. Chọn đáp án đúng: `にほんごの かんじは なかなか （　　）。`
+   - A. おぼえます　B. おぼえました　C. おぼえられません　D. おぼえて ください
+3. Khi chia tay một người bạn sắp về nước lâu dài, bạn nên nói câu nào?
+   - A. いってらっしゃい　B. どうぞ おげんきで　C. ただいま　D. おじゃまします
+4. Chọn đáp án đúng: `もし チャンスが （　　）、にほんへ りゅうがくしたいです。`
+   - A. あると　B. あっても　C. あったら　D. あるとき
+5. Viết cách đọc Hiragana của 3 từ Kanji: `元気` · `世界` · `天気`.
+
+<details>
+<summary>Bấm mở đáp án & giải thích Mini-Test</summary>
+
+1. **B (`かえったら`)** — Vế sau là câu yêu cầu `でんわして ください` nên phải dùng `〜たら` (không dùng `と`, và `ても` sai nghĩa).
+2. **C (`おぼえられません`)** — `なかなか` đi với thể phủ định (mãi mà không nhớ được).
+3. **B (`どうぞ おげんきで`)** — Lời chúc mạnh khỏe khi chia tay xa lâu dài.
+4. **C (`あったら`)** — Đi cặp với `もし` (nếu như...) là `〜たら` (`チャンスが あったら`).
+5. **げんき** (khỏe mạnh) · **せかい** (thế giới) · **てんき** (thời tiết).
+
 </details>
 
 ---

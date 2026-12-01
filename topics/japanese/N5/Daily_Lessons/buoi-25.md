@@ -2,201 +2,189 @@
 
 [← Ngày 24 (Tổng ôn Tuần 4)](./buoi-24.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 26 →](./buoi-26.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 10 (**Ngày A**) — `あります・います`, từ chỉ vị trí (`上・下・中・外`) + Kanji vị trí.
+> **Mục tiêu trọng tâm:** Minna Bài 10 (**Ngày A**) — Động từ tồn tại `あります・います`, danh từ chỉ vị trí (`上・下・中・外`) + Kanji vị trí (`上・下・中・外`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Ôn 100% thẻ đến hạn; kiểm tra lại các thẻ dễ quên từ Tuần 4.
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu ôn Bài 9 (Ngày 23–24) trong 3–5 giây/câu.
 
----
+1. Tôi thích thể thao nhưng không thích bóng đá lắm.
+2. Anh Yamada hiểu tiếng Việt một chút.
+3. Vì hôm nay có việc bận nên tôi về sớm (hoặc: không đi tiệc).
+4. Sở thích của bạn là gì?
+5. Chị Lan hát rất giỏi.
 
-## 2. Kiến thức Trọng tâm (18 từ · 3 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **外国** | `がいこく` | NGOẠI QUỐC | nước ngoài, ở nước ngoài |
-| 2 | **外国人** | `がいこくじん` | NGOẠI QUỐC NHÂN | người nước ngoài |
-| 3 | **下さい** | `ください` | HẠ | (với động từ thể te) làm ơn giúp tôi |
-| 4 | **靴下** | `くつした` | NGOA HẠ | vớ |
-| 5 | **下** | `した` | HẠ | dưới |
-| 6 | **～中** | `～じゅう` | TRUNG | trong khi |
-| 7 | **外** | `そと` | NGOẠI | bên ngoài |
-| 8 | **こんな** | `こんな` | - | như vậy, như thế này |
-| 9 | **厚い** | `あつい` | HẬU | tốt bụng, ấm áp(có tâm), dày, sâu |
-| 10 | **バス** | `バス` | - | xe buýt, bồn tắm, âm trầm |
-| 11 | **ドア** | `ドア` | - | cửa (kiểu phương Tây) |
-| 12 | **～冊** | `～さつ` | SÁCH | quầy sách |
-| 13 | **習う** | `ならう` | TẬP | học |
-| 14 | **弱い** | `よわい` | NHƯỢC | yếu |
-| 15 | **ポケット** | `ポケット` | - | túi |
-| 16 | **両親** | `りょうしん` | LƯỠNG THÂN | cha mẹ (lit., cả cha lẫn mẹ) |
-| 17 | **月曜日** | `げつようび` | NGUYỆT DIỆU NHẬT | Thứ hai |
-| 18 | **荷物** | `にもつ` | HÀ VẬT | hành lý |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **下** | **HẠ** | 3 | `か, げ` | `した, しも, もと, さ.げる, さ.がる, くだ.る, くだ.り, くだ.す, -くだ.す, くだ.さる, お.ろす, お.りる` | Bên dưới, xuống, đi xuống, cho |
-| **中** | **TRUNG** | 4 | `ちゅう` | `なか, うち, あた.る` | Trong, Giữa, Trung Nghĩa |
-| **外** | **NGOẠI** | 5 | `がい, げ` | `そと, ほか, はず.す, はず.れる, と-` | Bên ngoài |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 3. N1（địa điểm）に N2 が あります / います (Bài 10)
-- **Chức năng:** Nói về sự tồn tại ("Ở N1 có N2"). **あります** dùng cho vật/cây cối, **います** dùng cho người/động vật.
-- **Ví dụ:**
-  1. 机（つくえ）の上（うえ）にパソコンがあります。 → Trên bàn có máy tính xách tay.
-  2. 公園（こうえん）に犬（いぬ）がいます。 → Ở công viên có một con chó.
-- **Lỗi thường gặp:** Dùng nhầm trợ từ **で** thay vì **に** với あります/います, hoặc dùng あります cho người/thú cưng.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `男`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おとこ** · Hán–Việt: **NAM** — Nghĩa: **người đàn ông, nam giới**
-</details>
+<summary>Xem đáp án phản xạ (Bài 9)</summary>
 
-2. **Ôn lại:** `向こう`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むこう** · Hán–Việt: **HƯỚNG** — Nghĩa: **xa hơn, đằng kia**
-</details>
+1. わたしはスポーツが好（す）きですが、サッカーはあまり好（す）きじゃありません。
+2. 山田（やまだ）さんはベトナム語（ご）が少（すこ）しわかります。
+3. きょうは用事（ようじ）がありますから、パーティーへ行（い）きません。
+4. 趣味（しゅみ）は何（なん）ですか。
+5. ランさんは歌（うた）がとても上手（じょうず）です。
 
-3. **Ôn lại:** `～杯`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～はい** · Hán–Việt: **BÔI** — Nghĩa: **quầy tính tiền cốc**
-</details>
-
-4. **Ôn lại:** `問題`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もんだい** · Hán–Việt: **VẤN ĐỀ** — Nghĩa: **một vấn đề**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `外国`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài, ở nước ngoài**
-</details>
-
-2. **Việt → Nhật:** *người nước ngoài*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **外国人** (`がいこくじん`) · Hán–Việt: **NGOẠI QUỐC NHÂN**
-</details>
-
-3. **Nhật → Việt:** `下さい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ください** · Hán–Việt: **HẠ** — Nghĩa: **(với động từ thể te) làm ơn giúp tôi**
-</details>
-
-4. **Việt → Nhật:** *vớ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **靴下** (`くつした`) · Hán–Việt: **NGOA HẠ**
-</details>
-
-5. **Nhật → Việt:** `下`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **した** · Hán–Việt: **HẠ** — Nghĩa: **dưới**
-</details>
-
-6. **Việt → Nhật:** *trong khi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～中** (`～じゅう`) · Hán–Việt: **TRUNG**
-</details>
-
-7. **Nhật → Việt:** `外`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そと** · Hán–Việt: **NGOẠI** — Nghĩa: **bên ngoài**
-</details>
-
-8. **Việt → Nhật:** *như vậy, như thế này*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **こんな** (`こんな`)
-</details>
-
-9. **Nhật → Việt:** `厚い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あつい** · Hán–Việt: **HẬU** — Nghĩa: **tốt bụng, ấm áp(có tâm), dày, sâu**
-</details>
-
-10. **Việt → Nhật:** *xe buýt, bồn tắm, âm trầm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **バス** (`バス`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **下** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HẠ** · On: `か, げ` · Kun: `した, しも, もと, さ.げる, さ.がる, くだ.る, くだ.り, くだ.す, -くだ.す, くだ.さる, お.ろす, お.りる` · Nghĩa: **Bên dưới, xuống, đi xuống, cho**
-</details>
-
-2. Chữ **中** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRUNG** · On: `ちゅう` · Kun: `なか, うち, あた.る` · Nghĩa: **Trong, Giữa, Trung Nghĩa**
-</details>
-
-3. Chữ **外** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NGOẠI** · On: `がい, げ` · Kun: `そと, ほか, はず.す, はず.れる, と-` · Nghĩa: **Bên ngoài**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc thành tiếng 2 lượt, để ý sự khác biệt giữa `あります` (đồ vật/cây cối) và `います` (người/động vật), cũng như vị trí trợ từ `に` và `が`.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Hội thoại: Tìm chìa khóa và tìm chú mèo trong nhà**
+
+- **母（はは）：** ケン、かぎはどこにありますか。
+- **ケン：** テーブルの上（うえ）にありますよ。
+- **母（はは）：** えっ、ありませんよ。
+- **ケン：** あ、かばんの中（なか）にありますか。ちょっと見（み）てください。
+- **母（はは）：** あ、ありました！かばんの中（なか）にありました。ありがとう。
+- **ケン：** ところで、ねこのポチはどこにいますか。
+- **母（はは）：** いすの下（した）にいますよ。寝（ね）ています（→ N5 Bài 10: ずっとそこにいますよ）。
+- **ケン：** ほんとうだ！庭（にわ）の外（そと）にも犬（いぬ）がいますね。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+- **Mẹ:** Ken ơi, chìa khóa ở đâu vậy?
+- **Ken:** Ở trên bàn ấy mẹ.
+- **Mẹ:** Ủa, không có đâu.
+- **Ken:** À, có ở trong cặp không? Mẹ xem thử chút đi.
+- **Mẹ:** À, thấy rồi! Ở trong cặp đây rồi. Cảm ơn con.
+- **Ken:** Nhân tiện, con mèo Pochi đang ở đâu thế mẹ?
+- **Mẹ:** Nó ở dưới cái ghế kìa. Nó cứ ở mãi đó đấy.
+- **Ken:** Đúng thật! Ở ngoài sân cũng có con chó nữa kìa.
+
+**Ghi chú:** Người Nhật phân tách rạch ròi sự tồn tại: vật vô tri (`かぎ`, `テーブル`, `木`) dùng **`あります`**; sinh vật biết di chuyển (`人`, `ねこ`, `いぬ`) dùng **`います`**.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 10 — Tồn tại & Vị trí cơ bản)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `あります` | — | — | có, ở (vật, cây cối) | 机（つくえ）の上（うえ）に本（ほん）があります（Trên bàn có sách） |
+| 2 | `います` | — | — | có, ở (người, động vật) | 部屋（へや）に猫（ねこ）がいます（Trong phòng có mèo） |
+| 3 | `うえ` | 上 | THƯỢNG | trên | テーブルの上（うえ）（trên bàn） |
+| 4 | `した` | 下 | HẠ | dưới | いすの下（した）（dưới ghế） |
+| 5 | `なか` | 中 | TRUNG | trong | 箱（はこ）の中（なか）（trong hộp） |
+| 6 | `そと` | 外 | NGOẠI | ngoài | うちの外（そと）（bên ngoài nhà） |
+| 7 | `まえ` | 前 | TIỀN | trước | 駅（えき）の前（まえ）（trước nhà ga） |
+| 8 | `うしろ` | 後ろ | HẬU | sau | 銀行（ぎんこう）の後（うし）ろ（sau ngân hàng） |
+| 9 | `みぎ` | 右 | HỮU | bên phải | コンビニの右（みぎ）（bên phải cửa hàng tiện lợi） |
+| 10 | `ひだり` | 左 | TẢ | bên trái | 郵便局（ゆうびんきょく）の左（ひだり）（bên trái bưu điện） |
+| 11 | `となり` | 隣 | LÂN | bên cạnh (cùng loại) | 銀行（ぎんこう）の隣（となり）（bên cạnh ngân hàng） |
+| 12 | `ちかく` | 近く | CẬN | gần | 駅（えき）の近（ちか）く（gần nhà ga） |
+| 13 | `あいだ` | 間 | GIAN | ở giữa (A và B) | 本屋（ほんや）と花屋（はなや）の間（あいだ）（giữa hiệu sách và tiệm hoa） |
+| 14 | `いろいろ（な）` | — | — | nhiều loại, đa dạng | いろいろな店（みせ）があります（có nhiều loại cửa hàng） |
+
+### 2.2. Kanji mục tiêu hôm nay (`上・下・中・外`)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **上** | THƯỢNG | `じょう` | `うえ・あ（がる）` | trên, lên | 上（うえ）（trên）、上手（じょうず）（giỏi） |
+| **下** | HẠ | `か・げ` | `した・さ（がる）` | dưới, xuống | 下（した）（dưới）、下手（へた）（kém）、地下鉄（ちかてつ）（tàu điện ngầm） |
+| **中** | TRUNG | `ちゅう` | `なか` | trong, giữa | 中（なか）（bên trong）、中国（ちゅうごく）（Trung Quốc） |
+| **外** | NGOẠI | `がい・げ` | `そと・ほか` | ngoài | 外（そと）（bên ngoài）、外国（がいこく）（nước ngoài） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm ngữ pháp cốt lõi
+
+1. **Mẫu 1 — Nêu sự tồn tại tại một địa điểm ("Ở [Địa điểm] có [Đối tượng]"):**
+   - `[Địa điểm] に [Vật] が あります ／ [Người・Động vật] が います。`
+   - 例：机（つくえ）の上（うえ）にパソコンがあります。 → Trên bàn có máy tính.
+   - 例：庭（にわ）に犬（いぬ）がいます。 → Ở sân có con chó.
+2. **Mẫu 2 — Nêu vị trí của một đối tượng đã biết ("[Đối tượng] ở [Địa điểm]"):**
+   - `[Đối tượng] は [Địa điểm] に あります ／ います。`
+   - 例：トイレは２階（にかい）にあります。 → Nhà vệ sinh ở tầng 2.
+   - 例：山田（やまだ）さんは会議室（かいぎしつ）にいます。 → Anh Yamada đang ở phòng họp.
+3. **Cách ghép danh từ vị trí (`N1 の Vị trí`):**
+   - Luôn có `の` giữa vật mốc và từ chỉ vị trí: `いすの下（した）`, `かばんの中（なか）`, `A と B の 間（あいだ）`.
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng nhầm `で` thay vì `に` cho vị trí tồn tại: nói sai ~~`部屋で猫がいます`~~ → tồn tại luôn dùng **`に`**: **`部屋に猫がいます`**.
+> - Dùng `あります` cho người/động vật hoặc `います` cho cây cối/xe cộ: cây cối (`木`), robot không sống, xe hơi (`車`) vẫn dùng **`あります`**; người và động vật dùng **`います`**.
+> - Quên trợ từ `の` trước từ chỉ vị trí: nói sai ~~`テーブル上`~~ → phải là **`テーブルの上`**.
+
+### 3.2. Drill biến đổi & điền từ (6 câu)
+
+Hoàn thành câu theo gợi ý:
+
+1. 冷蔵庫（れいぞうこ）の中 ／ りんご ／ あります（viết mẫu 1）
+2. 事務室（じむしつ） ／ 田中（たなか）さん ／ います（viết mẫu 1）
+3. 郵便局（ゆうびんきょく） ／ 銀行（ぎんこう）の隣（となり）（viết mẫu 2: *Bưu điện ở bên cạnh ngân hàng*)
+4. ミラーさん ／ どこ（đặt câu hỏi: *Anh Miller đang ở đâu?*)
+5. 公園（こうえん） ／ 木（き） ／ たくさん（dùng `あります` hay `います`?）
+6. スーパー ／ 本屋（ほんや） ／ 花屋（はなや） ／ 間（あいだ）（*Siêu thị ở giữa hiệu sách và tiệm hoa*)
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. 冷蔵庫（れいぞうこ）の中（なか）にりんごがあります。
+2. 事務室（じむしつ）に田中（たなか）さんがいます。
+3. 郵便局（ゆうびんきょく）は銀行（ぎんこう）の隣（となり）にあります。
+4. ミラーさんはどこにいますか。
+5. 公園（こうえん）に木（き）がたくさんあります。（Cây cối dùng `あります`）
+6. スーパーは本屋（ほんや）と花屋（はなや）の間（あいだ）にあります。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- [ ] **Nghe & Shadowing (20p):** Nghe audio từ vựng + Mẫu câu Bài 10 (Minna). Đọc đuổi đoạn hội thoại Bước 1 tối thiểu 5 lượt, chú ý nhấn rõ cặp trợ từ `に〜があります／います` và `は〜にあります／います`.
+- [ ] **Luyện viết Kanji (15p):** Viết mỗi chữ `上・下・中・外` 10 lần kết hợp vẽ sơ đồ 1 cái hộp với 4 mũi tên vị trí để nhớ trực quan.
+- [ ] **Nói mô tả trực tiếp (25p):** Nhìn xung quanh bàn học của bạn ngay lúc này, chỉ tay vào 8 đồ vật và nói thành tiếng vị trí của chúng (dùng đủ `上・下・中・外・右・左・前・後ろ`).
+- [ ] **Viết Output (20p):** Viết 6 câu miêu tả những gì có trên/dưới/trong bàn học và ai đang ở đâu trong nhà bạn lúc này. Ghi mọi lỗi nhầm `に/で` hoặc `あります/います` vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Ngày 25</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 25.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5 (Minna Bài 10).
+Hãy kiểm tra 6 câu miêu tả vị trí đồ vật và người của tôi dưới đây:
+1. Kiểm tra kỹ việc phân biệt あります / います, trợ từ に / が / は và cách nối N の Vị trí.
+2. Sửa lỗi và giải thích ngắn bằng tiếng Việt (KHÔNG dùng Romaji).
+3. Cho tôi 3 câu hỏi tìm đồ vật kiểu「〜はどこにありますか／いますか」để tôi tự trả lời.
+
+6 câu của tôi:
+[Dán bài viết của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
+
+1. Chọn động từ đúng: 公園（こうえん）に子（こ）どもが（ あります ／ います ）。
+2. Chọn động từ đúng: 会社（かいしゃ）の前（まえ）にタクシーが（ あります ／ います ）。
+3. Điền trợ từ đúng: 机（つくえ）（ ＿＿ ）上（うえ）（ ＿＿ ）写真（しゃしん）（ ＿＿ ）あります。
+4. Điền trợ từ đúng: 佐藤（さとう）さん（ ＿＿ ）会議室（かいぎしつ）（ ＿＿ ）います。
+5. Dịch sang tiếng Nhật: *Trong tủ lạnh không có gì cả.* (`何（なに）も` + phủ định)
+
+<details>
+<summary>Xem đáp án & Giải thích Mini-Test</summary>
+
+1. **います** — Trẻ em là người → dùng `います`.
+2. **あります** — Xe taxi là đồ vật (phương tiện) → dùng `あります`.
+3. **の** — **に** — **が** (`机の上に写真があります。`).
+4. **は** — **に** (`佐藤さんは会議室にいます。`).
+5. **冷蔵庫（れいぞうこ）の中（なか）に何（なに）もありません。**
+
 </details>
 
 ---

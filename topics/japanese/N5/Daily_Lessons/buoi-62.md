@@ -2,83 +2,149 @@
 
 [← Ngày 61–62](./buoi-61.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 65–66 →](./buoi-63.md)
 
-> **Mục tiêu trọng tâm:** Vá điểm yếu sau Đề 1 (từ vựng/nghe/đọc yếu phần nào cày tập trung phần đó) + Roleplay 6 tình huống.
+> **Mục tiêu trọng tâm:** Vá điểm yếu sau Đề 1–2 (từ vựng/nghe/đọc yếu phần nào cày tập trung phần đó) + Roleplay 6 tình huống.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả tồn đọng Anki + Quét Sổ Lỗi Sai (10p):** Mở [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md), đọc to lại toàn bộ các câu vừa làm sai ở Đề 01 & 02 và tự giải thích lý do đúng của đáp án.
+- [ ] **Phản xạ nhanh 5 câu sửa lỗi trọng tâm sau Đề 1–2 (5–10p):** Chọn đáp án đúng trong 5 giây trước khi mở giải thích.
+
+1. `ここ （　） 名前（なまえ）を 書（か）いて ください。` (`に` hay `で`?)
+<details>
+<summary>Xem đáp án</summary>
+**`に`** — Với `書きます` (viết lên vị trí cụ thể như tờ giấy, chỗ này), vị trí điểm đến của nét chữ dùng trợ từ **`に`**.
+</details>
+
+2. `バス （　） 乗（の）って、駅（えき） （　） 降（お）ります。`
+<details>
+<summary>Xem đáp án</summary>
+**`に` — `で` (hoặc `を` với phương tiện)** → `バス に 乗って、駅 で 降ります。` *(Lưu ý: `バス を 降ります` = xuống xe buýt, còn `駅 で 降ります` = xuống tại nhà ga.)*
+</details>
+
+3. `わたしは 日本語（にほんご） （　） わかります。` (`を` hay `が`?)
+<details>
+<summary>Xem đáp án</summary>
+**`が`** — Các từ chỉ khả năng, sở thích, năng lực (`わかります・できます・好（す）きです・上手（じょうず）です`) luôn đi với trợ từ **`が`**.
+</details>
+
+4. `部屋（へや）を （　） しました。` (Chọn dạng đúng của `きれい`: `きれいに` hay `きれいく`?)
+<details>
+<summary>Xem đáp án</summary>
+**`きれいに`** — Tính từ đuôi `な` + `にします / になります` (`きれい` là tính từ đuôi `な`, KHÔNG phải đuôi `い`!).
+</details>
+
+5. `あした 雨（あめ）が （　） と 思（おも）います。` (`降ります` hay `降る`?)
+<details>
+<summary>Xem đáp án</summary>
+**`降（ふ）る`** — Trước `〜と思います` (tôi nghĩ là...) bắt buộc dùng **thể thông thường** (`辞書形・ない形・た形`).
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Bài tập thực chiến / Vá lỗ hổng theo chẩn đoán Đề 1–2 (60–90p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+> **Nguyên tắc "Bắn tỉa điểm yếu":** Không ôn dàn trải! Dựa vào bảng điểm Đề 01 & 02 ở Ngày 61–62, chọn **đúng 2 mảng yếu nhất** dưới đây để tập trung xử lý trong 60–90 phút:
+
+### Nếu yếu Phần 1 (Chữ Hán & Từ vựng < 21/30đ)
+- [ ] Làm lại toàn bộ các câu Phần 1 của [Đề thi thử N5 số 01](../10_Mock_Exams/de-thi-thu-n5-so-01.md) và [Đề thi thử N5 số 02](../10_Mock_Exams/de-thi-thu-n5-so-02.md) (che đáp án, bấm giờ 8 phút/đề).
+- [ ] Ôn lại toàn bộ nhóm từ dễ nhầm về số lượng, ngày tháng, đếm đồ vật tại [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md) và quy tắc trường âm / âm ngắt tại [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md).
+
+### Nếu yếu Phần 2 (Ngữ pháp & Đọc hiểu < 26/40đ)
+- [ ] Làm lại [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) (bấm giờ 20 phút, mục tiêu ≥ 22/25 câu đúng).
+- [ ] Đọc lại 2 bài đọc từng sai trong [5 Bài Đọc N5](../05_Reading/doc-hieu-n5-5-doan-ngan.md) và ôn chắc bảng trợ từ tại [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md).
+
+### Nếu yếu Phần 3 (Nghe hiểu < 20/30đ)
+- [ ] Bật lại toàn bộ Audio MP3 Phần 3 của Đề 01 & Đề 02 ([Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)).
+- [ ] Thực hiện quy trình 3 bước cho 8 câu của mỗi đề: **Nghe không nhìn chữ (1 lượt)** → **Repetition (dừng từng câu lặp lại đúng ngữ điệu)** → **Shadowing (nói đuổi theo băng 2 lượt không nhìn chữ)**.
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Bảng Tổng hợp / Ma trận Chiến lược (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### Ma trận "Chẩn đoán → Kê đơn" để kéo điểm tăng 15–20 điểm trước Đề 03–04
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| Triệu chứng gặp ở Đề 01–02 | Nguyên nhân gốc rễ | Bài thuốc xử lý ngay trong Ngày 63–64 | Tiêu chí xác nhận đã khỏi |
+| :--- | :--- | :--- | :--- |
+| Sai nhiều câu đọc Kanji (`漢字 → ひらがな`) | Nhớ mặt chữ lơ mơ, nhầm âm đục/trường âm | Gom 20 chữ Kanji hay sai ra giấy, tự đọc thành tiếng 3 vòng kết hợp nghĩa Hán–Việt | Đọc trôi chảy 20/20 chữ không ngập ngừng quá 2 giây |
+| Hay sai trợ từ `に・で・を・が・へ` | Dịch từng chữ từ tiếng Việt sang | Đọc to 10 ví dụ mẫu của mỗi trợ từ thay vì học thuộc lòng định nghĩa | Làm lại 10 câu trợ từ đạt ≥ 9/10 |
+| Chậm hoặc bí ở câu dấu sao `★` | Thử ghép mò cả 4 đáp án | Tìm **động từ/danh từ chốt cuối** trước, rồi ghép ngược từ phải sang trái | Giải mỗi câu dấu sao trong ≤ 45 giây |
+| Hụt hơi ở 2 bài đọc hiểu cuối | Đọc dịch từng chữ từ đầu đến cuối | Đọc câu hỏi trước → Khoanh từ khóa → Đọc đúng 2 câu chứa từ khóa + câu sau từ nối | Hoàn thành 2 bài đọc trong ≤ 10 phút |
+| Nghe hiểu hiểu mang máng nhưng chọn sai | Dính bẫy đổi ý hoặc quên đề hỏi Nam/Nữ | Tập ghi nháp `男 / 女` và gạch chéo `✗` phương án bị loại trong lúc nghe | Nghe lại Đề 01–02 bắt được 100% điểm đổi ý |
 
-1. **Ôn lại:** `～枚`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～まい** · Hán–Việt: **MAI** — Nghĩa: **quầy đựng đồ vật bằng phẳng**
-</details>
-
-2. **Ôn lại:** `渡る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わたる** · Hán–Việt: **ĐÒ** — Nghĩa: **băng qua**
-</details>
-
-3. **Ôn lại:** `小さい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちいさい** · Hán–Việt: **TIỂU** — Nghĩa: **nhỏ**
-</details>
-
-4. **Ôn lại:** `洗濯`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんたく** · Hán–Việt: **TẨY TRẠC** — Nghĩa: **giặt giũ**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Luyện Nói / Roleplay đầu ra & Prompt AI Giám khảo (45p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+### Thực chiến Roleplay trọn bộ 6 tình huống sinh tồn tại Nhật (30p) + AI đóng vai người bản xứ (15p)
+- [ ] Mở [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md).
+- [ ] Thực hành lần lượt cả **6 tình huống** (Tự giới thiệu · Hỏi đường · Mua sắm · Gọi món nhà hàng · Khám bệnh/Mua thuốc · Hẹn lịch với bạn):
+  - **Vòng 1 (10p):** Đọc thành tiếng cả hai vai, chú ý ngữ điệu lên giọng ở câu hỏi và lịch sự cuối câu.
+  - **Vòng 2 (20p):** Che kịch bản, tự thay đổi chi tiết (đổi tên món ăn, đổi giá tiền, đổi địa điểm, đổi giờ hẹn) và nói ứng biến thành tiếng!
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI đóng vai đối tác Roleplay 6 tình huống N5</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 63–64.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là người Nhật bản xứ (nhân viên cửa hàng / phục vụ nhà hàng / người đi đường / bạn bè) nói tiếng Nhật chuẩn trình độ JLPT N5.
+Hãy cùng mình đóng vai (Roleplay) lần lượt 2 tình huống sau (mỗi tình huống khoảng 5-6 lượt thoại):
+- Tình huống A: Mình vào nhà hàng gọi món, hỏi giá, yêu cầu thêm nước và thanh toán.
+- Tình huống B: Mình bị lạc đường ở ga tàu và hỏi bạn cách đi đến bưu điện / siêu thị gần nhất.
+
+Quy tắc:
+1. Chỉ nói 1-2 câu tiếng Nhật ngắn mỗi lượt (kèm Hiragana trong ngoặc cho chữ Hán) rồi chờ mình trả lời.
+2. Nếu mình nói sai trợ từ hoặc chia thể, hãy trả lời tự nhiên trong vai diễn trước, sau đó mở ngoặc cuối lượt để góp ý ngắn gọn bằng tiếng Việt (KHÔNG dùng Romaji).
+Hãy bắt đầu Tình huống A ngay với câu chào của nhân viên nhà hàng!
 ```
 </details>
+
+---
+
+## Bước 4: Mổ xẻ lỗi sai & Cổng chốt buổi (20p)
+
+### 5 lỗi giao tiếp & ngữ pháp N5 hay mắc nhất khi Roleplay
+
+Tự tìm chỗ chưa tự nhiên hoặc sai ngữ pháp trong 5 câu sau trước khi mở đáp án:
+
+1. Khi gọi món ở nhà hàng: `ラーメンを ください。あと、水（みず）も ほしいです。` *(Có lỗi nhẹ về độ lịch sự)*
+<details>
+<summary>Xem phân tích & cách nói tự nhiên</summary>
+- **Phân tích:** Dùng `〜が ほしいです` với nhân viên nhà hàng nghe hơi trẻ con / thiếu tự nhiên.
+- **Cách nói chuẩn:** `ラーメンと 水（みず）を お願（ねが）いします。` (hoặc `水も ください。`)
+</details>
+
+2. Khi muốn hỏi đường: `すみません、駅（えき）は どこ ですか。どうやって 行（い）きますか。` *(Kiểm tra độ chính xác)*
+<details>
+<summary>Xem phân tích & cách nói tự nhiên</summary>
+- **Phân tích:** Câu này đúng ngữ pháp, nhưng ghép mượt và lịch sự hơn khi dùng `〜まで` (đến tận ga).
+- **Cách nói chuẩn:** `すみません、駅（えき）まで どうやって 行（い）きますか。`
+</details>
+
+3. Khi từ chối lời rủ của bạn: `あしたは 忙（いそが）しいですから、行（い）きません。`
+<details>
+<summary>Xem phân tích & cách nói tự nhiên</summary>
+- **Phân tích:** Nói thẳng `行きません` trong văn hóa Nhật nghe khá phũ phàng.
+- **Cách nói chuẩn:** `すみません、あしたは ちょっと 忙（いそが）しいんです…。また 今度（こんど） お願（ねが）いします。`
+</details>
+
+4. Khi nói "Tôi bị đau đầu": `頭（あたま）を 痛（いた）いです。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** Tính từ `痛い` (đau) mô tả trạng thái cơ thể phải dùng trợ từ **`が`**, không dùng `を`.
+- **Câu đúng:** `頭（あたま） が 痛（いた）いです。`
+</details>
+
+5. Khi nói "Tôi đang sống ở Hà Nội": `ハノイに 住（す）みます。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** Trạng thái cư trú hiện tại bắt buộc dùng thể `〜ています` (`住んでいます`). `住みます` chỉ dùng khi nói dự định tương lai (sắp chuyển đến sống).
+- **Câu đúng:** `ハノイに 住（す）んでいます。`
+</details>
+
+### Cổng chốt buổi
+- [ ] Đánh dấu `✅ Đã vá` bên cạnh những lỗi đã hiểu rõ trong [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] Sẵn sàng bước vào **Đề thi thử N5 số 3 & 4** ở Ngày 65–66 với mục tiêu vượt điểm Đề 1–2 tối thiểu **+10 điểm**!
 
 ---
 

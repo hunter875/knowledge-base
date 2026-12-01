@@ -2,212 +2,201 @@
 
 [← Ngày 37](./buoi-37.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 39 →](./buoi-39.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 16 (**Ngày B**) — Kể chuỗi việc làm trong ngày 60s + *Irodori Starter* Bài 13–14.
+> **Mục tiêu trọng tâm:** Minna Bài 16 (**Ngày B**) — Luyện nói 60 giây kể chuỗi việc làm trong một ngày + Giao tiếp thực tế **Irodori Starter Bài 13–14** (Hỏi đường đi lại & Mời bạn đến nhà / Đi thăm nơi nào đó).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **12 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, hoàn thành hết thẻ đến hạn của Ngày 37 (Bài 16 + Kanji `学・校・本・語`).
+- [ ] Phản xạ nhanh 5 câu từ Ngày 37 trong 5 giây/câu:
 
----
-
-## 2. Kiến thức Trọng tâm (12 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **国** | `くに` | QUỐC | đất nước, nơi xuất xứ |
-| 2 | **パーティー** | `パーティー` | - | một bữa tiệc |
-| 3 | **段々** | `だんだん` | ĐOẠN | dần dần, theo mức độ |
-| 4 | **兄** | `あに` | HUYNH | (của tôi) anh trai (khiêm tốn) |
-| 5 | **交差点** | `こうさてん` | GIAO SAI ĐIỂM | ngã tư |
-| 6 | **弾く** | `ひく` | ĐÀN | chơi (nhạc cụ dây hoặc piano) |
-| 7 | **服** | `ふく` | PHỤC | quần áo |
-| 8 | **駅** | `えき` | DỊCH | trạm |
-| 9 | **アパート** | `アパート` | - | căn hộ (viết tắt) |
-| 10 | **引く** | `ひく` | DẪN | kéo, trừ đi |
-| 11 | **色** | `いろ` | SẮC | màu sắc |
-| 12 | **立つ** | `たつ` | LẬP | đứng lên |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **国** | **QUỐC** | 8 | `こく` | `くに` | Đất nước |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 14. N が ほしいです / V(ます) たいです (Bài 13)
-- **Chức năng:** Diễn tả mong muốn của bản thân (**ほしい** cho danh từ; **V-たい** cho hành động).
-- **Ví dụ:**
-  1. 新（あたら）しいパソコンがほしいです。 → Tôi muốn có một chiếc máy tính mới.
-  2. 日本（にほん）へ旅行（りょこう）に行きたいです。 → Tôi muốn đi du lịch Nhật Bản.
-- **Lỗi thường gặp:** Dùng trực tiếp để nói về mong muốn của người thứ ba (với người khác ở N5 tránh dùng たい/ほしい trực tiếp).
-
-### 18. V1 て、V2 て、V3 ます (Bài 16)
-- **Chức năng:** Nối các hành động diễn ra liên tiếp theo trình tự thời gian ("Làm V1, rồi V2, rồi V3").
-- **Ví dụ:**
-  1. 朝（あさ）起きて、シャワーを浴（あ）びて、朝ごはんを食べます。 → Sáng tôi thức dậy, tắm vòi sen rồi ăn sáng.
-  2. 駅（えき）へ行って、切符（きっぷ）を買って、電車に乗ります。 → Tôi đến ga, mua vé rồi lên tàu điện.
-- **Lỗi thường gặp:** Chia thì quá khứ ở các động từ đứng giữa — thì của cả câu chỉ được quyết định bởi **động từ cuối cùng**.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `英語`
+1. Sáng nay tôi dậy lúc 7 giờ, ăn bánh mì rồi uống cà phê.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えいご** · Hán–Việt: **ANH NGỮ** — Nghĩa: **Tiếng Anh (ngôn ngữ)**
+<summary>Xem đáp án</summary>
+
+けさ しちじに おきて、パンを たべて、コーヒーを のみました。（今朝7時に起きて、パンを食べて、コーヒーを飲みました。）
 </details>
 
-2. **Ôn lại:** `学生`
+2. Sau khi học xong tiếng Nhật, tôi sẽ về nhà.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がくせい** · Hán–Việt: **HỌC SINH** — Nghĩa: **sinh viên**
+<summary>Xem đáp án</summary>
+
+にほんごの べんきょうが おわってから、うちへ かえります。（日本語の勉強が終わってから、家へ帰ります。）
 </details>
 
-3. **Ôn lại:** `学校`
+3. Anh ấy trẻ và đẹp trai. (`ハンサム` = đẹp trai, tính từ `な`)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がっこう** · Hán–Việt: **HỌC HIỆU** — Nghĩa: **một trường học**
+<summary>Xem đáp án</summary>
+
+かれは わかくて、ハンサムです。（彼は若くて、ハンサムです。）
 </details>
 
-4. **Ôn lại:** `～語`
+4. Từ nhà đến công ty bạn đi bằng cách nào?
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～ご** · Hán–Việt: **NGỮ** — Nghĩa: **từ ngữ, ngôn ngữ**
+<summary>Xem đáp án</summary>
+
+うちから かいしゃまで どうやって いきますか。（家から会社までどうやって行きますか。）
 </details>
 
-5. **Ôn lại:** `万`
+5. Tôi lên xe buýt, rồi xuống ở trước bệnh viện.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まん** · Hán–Việt: **VẠN** — Nghĩa: **mười nghìn**
-</details>
+<summary>Xem đáp án</summary>
 
-6. **Ôn lại:** `万年筆`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まんねんひつ** · Hán–Việt: **VẠN NIÊN BÚT** — Nghĩa: **bút máy**
-</details>
-
-7. **Ôn lại:** `どうして`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうして** — Nghĩa: **tại sao, vì lý do gì**
-</details>
-
-8. **Ôn lại:** `テープ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **テープ** — Nghĩa: **băng**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `国`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くに** · Hán–Việt: **QUỐC** — Nghĩa: **đất nước, nơi xuất xứ**
-</details>
-
-2. **Việt → Nhật:** *một bữa tiệc*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **パーティー** (`パーティー`)
-</details>
-
-3. **Nhật → Việt:** `段々`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だんだん** · Hán–Việt: **ĐOẠN** — Nghĩa: **dần dần, theo mức độ**
-</details>
-
-4. **Việt → Nhật:** *(của tôi) anh trai (khiêm tốn)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **兄** (`あに`) · Hán–Việt: **HUYNH**
-</details>
-
-5. **Nhật → Việt:** `交差点`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こうさてん** · Hán–Việt: **GIAO SAI ĐIỂM** — Nghĩa: **ngã tư**
-</details>
-
-6. **Việt → Nhật:** *chơi (nhạc cụ dây hoặc piano)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **弾く** (`ひく`) · Hán–Việt: **ĐÀN**
-</details>
-
-7. **Nhật → Việt:** `服`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ふく** · Hán–Việt: **PHỤC** — Nghĩa: **quần áo**
-</details>
-
-8. **Việt → Nhật:** *trạm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **駅** (`えき`) · Hán–Việt: **DỊCH**
-</details>
-
-9. **Nhật → Việt:** `アパート`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **アパート** — Nghĩa: **căn hộ (viết tắt)**
-</details>
-
-10. **Việt → Nhật:** *kéo, trừ đi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **引く** (`ひく`) · Hán–Việt: **DẪN**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **国** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **QUỐC** · On: `こく` · Kun: `くに` · Nghĩa: **Đất nước**
+バスに のって、びょういんの まえで おります。（バスに乗って、病院の前で降ります。）
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Tình huống (Irodori Starter Bài 13–14 — Chỉ đường & Hẹn gặp ở nhà ga):** Anh Nam gọi điện hỏi đường chị Tanaka để đi từ nhà ga đến nhà hàng.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **ナム：** もしもし、たなかさん。いま えきに つきました。レストランまで どうやって いきますか。
+- **たなか：** まず、えきの きたぐちを **でて**、まっすぐ **いって** ください。
+- **ナム：** はい、きたぐちを **でて**、まっすぐですね。
+- **たなか：** ええ。みぎに ゆうびんきょくが あります。ゆうびんきょくの かどを みぎへ **まがって** ください。
+- **ナム：** みぎへ **まがる**んですね。わかりました。
+- **たなか：** そこから ３ぷんぐらい **あるいて**、ひだりに あかい ビルが あります。レストランは その ビルの ２かいです。
+- **ナム：** ありがとうございます。すぐ いきます！
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt & ghi chú ngữ cảnh</summary>
+
+- **Nam:** A lô, chị Tanaka ạ. Bây giờ tôi vừa đến nhà ga rồi. Đi đến nhà hàng bằng cách nào vậy chị?
+- **Tanaka:** Trước tiên, anh ra khỏi cửa Bắc nhà ga, rồi đi thẳng nhé.
+- **Nam:** Vâng, ra khỏi cửa Bắc rồi đi thẳng ạ.
+- **Tanaka:** Ừ. Bên phải có bưu điện. Anh rẽ phải ở góc bưu điện nhé.
+- **Nam:** Rẽ phải ở đó ạ. Tôi hiểu rồi.
+- **Tanaka:** Từ đó đi bộ khoảng 3 phút, bên trái có tòa nhà màu đỏ. Nhà hàng ở tầng 2 tòa nhà đó.
+- **Nam:** Cảm ơn chị. Tôi tới ngay đây!
+
+**Ứng dụng thực chiến:** Kết hợp hoàn hảo `V1て、V2て ください` của Bài 16 với từ vựng chỉ đường của Irodori Bài 13–14!
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Minna Bài 16 (phần 2) & Irodori Starter Bài 13–14
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+|---:|---|---|---|---|---|
+| 1 | まず | — | — | trước tiên | まず、えきを でます (trước tiên, ra khỏi ga) |
+| 2 | つぎに | 次に | THỨ | tiếp theo | つぎに、みぎへ まがります (tiếp theo, rẽ phải) |
+| 3 | まっすぐ | — | — | thẳng | まっすぐ いって ください (hãy đi thẳng) |
+| 4 | まがります (I) | 曲がります | KHÚC | rẽ, quẹo | ひだりへ まがって ください (hãy rẽ trái) |
+| 5 | あるきます (I) | 歩きます | BỘ | đi bộ | えきから ５ふん あるきます (đi bộ 5 phút từ ga) |
+| 6 | かど | 角 | GIÁC | góc (đường) | つぎの かどを みぎへ (rẽ phải ở góc tiếp theo) |
+| 7 | きたぐち / みなみぐち | 北口 / 南口 | BẮC KHẨU / NAM KHẨU | cửa Bắc / cửa Nam | きたぐちを でます (ra cửa Bắc) |
+| 8 | せが たかい | 背が高い | BỐI CAO | dáng cao (người) | あの ひとは せが たかいです (người kia cao) |
+| 9 | あたまが いい | 頭がいい | ĐẦU | thông minh | かのじょは あたまが いいです (cô ấy thông minh) |
+| 10 | かみ / め / くち | 髪 / 目 / 口 | PHÁT / MỤC / KHẨU | tóc / mắt / miệng | かみが ながくて、めが おおきいです |
+| 11 | からだ | 体 | THỂ | cơ thể, sức khỏe | からだに きをつけて ください (giữ gìn sức khỏe) |
+| 12 | どの / どれ | — | — | cái nào / người nào (trong 3+ thứ) | ミラーさんは どの ひとですか |
+
+### 2.2. Kanji mục tiêu hôm nay (`北・南・東・西` — 4 Phương hướng đi đường)
+
+| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+|---|---|---|---|---|
+| **北** | BẮC | ホク | きた | phía Bắc — **北口**（きたぐち: cửa Bắc）, **北海道**（ほっかいどう: Hokkaido） |
+| **南** | NAM | ナン | みなみ | phía Nam — **南口**（みなみぐち: cửa Nam） |
+| **東** | ĐÔNG | トウ | ひがし | phía Đông — **東口**（ひがしぐち: cửa Đông）, **東京**（とうきょう: Tokyo） |
+| **西** | TÂY | セイ・サイ | にし | phía Tây — **西口**（にしぐち: cửa Tây） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Hai điểm ngữ pháp mở rộng của Bài 16
+
+1. **Miêu tả đặc điểm bộ phận của người/vật: `N1 は N2 が Tính từ`**
+   - Dùng `は` cho chủ thể lớn (`N1`) và `が` cho bộ phận/đặc điểm thuộc về chủ thể đó (`N2`).
+   - Ví dụ:
+     - `マリアさんは かみが ながくて、きれいです。` (Chị Maria tóc dài và xinh đẹp.)
+     - `おおさかは たべものが おいしいです。` (Osaka thì đồ ăn ngon.)
+     - `ハノイは ひとが おおいです。` (Hà Nội thì đông người.)
+
+2. **Hỏi "Cái nào / Người nào" (khi có từ 3 lựa chọn trở lên): `どの N` · `どれ`**
+   - `どの` **bắt buộc có Danh từ đi sau** (`どの ひと`, `どの かばん`).
+   - `どれ` đứng một mình (thay thế cho cả cụm `どの N`).
+   - Ví dụ: `ミラーさんの かさは どれですか。` — `あの あおい かさです。`
+
+### 3.2. Lỗi người Việt hay sai
+
+- **Lỗi 1:** Dùng `は` 2 lần khi miêu tả đặc điểm (`❌ わたしは せは たかいです`) → **Sửa:** Chủ thể dùng `は`, bộ phận dùng **`が`** (`⭕ わたしは せが たかいです`).
+- **Lỗi 2:** Để `どの` đứng một mình không có danh từ (`❌ どのですか`) → **Sửa:** Đứng một mình phải dùng **`どれですか`**, có danh từ mới dùng **`どの N ですか`**.
+- **Lỗi 3:** Khi chỉ đường dùng sai trợ từ với `まがります` → **Sửa:** Rẽ ở góc đường: `かど**を** みぎ**へ** まがります`.
+
+### 3.3. Drill nhanh 6 câu (Chuyển Việt → Nhật)
+
+1. Con voi thì mũi dài. (`ぞう` = voi; `はな` = mũi)
+2. Việt Nam thì đồ ăn ngon và rẻ.
+3. Anh Nam là người nào vậy? — Là người dáng cao và tóc ngắn kia.
+4. Trước tiên, hãy ra khỏi cửa Đông nhà ga rồi đi thẳng.
+5. Hãy rẽ trái ở góc ngân hàng.
+6. Cặp của bạn là cái nào? — Là cái cặp màu đen kia. (`くろい` = đen)
+
+<details>
+<summary>Xem đáp án 6 câu Drill</summary>
+
+1. ぞうは はなが ながいです。（象は鼻が長いです。）
+2. ベトナムは たべものが おいしくて、やすいです。（ベトナムは食べ物が美味しくて、安いです。）
+3. ナムさんは どの ひとですか。— あの せが たかくて、かみが みじかい ひとです。（ナムさんはどの人ですか。— あの背が高くて、髪が短い人です。）
+4. まず、えきの ひがしぐちを でて、まっすぐ いって ください。（まず、駅の東口を出て、まっすぐ行ってください。）
+5. ぎんこうの かどを ひだりへ まがって ください。（銀行の角を左へ曲がってください。）
+6. あなたのかばんは どれですか。— あの くろい かばんです。（あなたの鞄はどれですか。— あの黒い鞄です。）
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe Irodori Starter Bài 13–14 (25p):** Nghe các đoạn chỉ đường (`みちあんない`) và miêu tả đường từ ga đến nhà. Tập **Shadowing** theo giọng hướng dẫn viên.
+- **Thử thách Nói 60 giây (Monologue — 25p):** Bật đồng hồ bấm giờ 60 giây, kể liền mạch **"Một ngày tiêu biểu của tôi từ sáng đến tối"** bằng chuỗi `V1て、V2て、V3ます` và ít nhất 2 câu `V1てから`:
+  - Sáng: Dậy mấy giờ → rửa mặt/tắm → ăn sáng → đi làm/đi học bằng gì (`～にのって、～でおりて`).
+  - Trưa/Chiều: Làm việc/học gì → sau khi kết thúc (`おわってから`) làm gì.
+  - Tối: Về nhà → nấu ăn/ăn tối → học tiếng Nhật → đi ngủ.
+- **Viết chỉ đường (20p):** Viết 4–5 câu chỉ đường từ nhà ga hoặc ngã tư gần nhà bạn đến nhà bạn (dùng `まず`, `つぎに`, `まっすぐ`, `まがって`, `あるいて`, và 1 chữ trong `北・南・東・西`).
+- **Chốt lỗi (10p):** Ghi lại các đoạn hay vấp khi nối chuỗi động từ vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Copy Prompt AI chấm bài nói 60 giây Ngày 38</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 38.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình luyện Minna Bài 16 (Ngày B) & Irodori Starter Bài 13-14: Kể chuỗi việc làm trong ngày 60 giây và chỉ đường.
+Dưới đây là bản chép bài nói 60 giây của mình:
+1. Kiểm tra việc dùng V1て、V2て và V1てから (đảm bảo không lạm dụng てから nhiều lần trong cùng 1 câu).
+2. Sửa lỗi trợ từ (に/で/を/へ) và viết lại mượt mà tự nhiên chuẩn N5 (kèm Hiragana).
+3. Đóng vai bạn người Nhật mới sang Việt Nam, nhắn 2 câu hỏi đường để mình tập chỉ đường lại.
+[Dán bài nói của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. Chọn cặp trợ từ đúng: `あの ひとは せ（　） たかくて、め（　） おおきいです。`
+   A. は / は　　B. が / が　　C. を / を　　D. に / に
+2. Chọn từ nghi vấn đúng: `あなたの くつは（　）ですか。`
+   A. どの　　B. どれ　　C. どこ　　D. だれ
+3. Chọn câu chỉ đường đúng ngữ pháp:
+   A. かどに みぎへ まがって ください。
+   B. かどを みぎへ まがって ください。
+   C. かどで みぎに まがって ください。
+   D. かどを みぎを まがって ください。
+4. Đọc các từ Kanji sau sang Hiragana: `北口` / `南口` / `東京` / `西口`.
+5. Dịch sang tiếng Nhật: "Trước tiên đi bộ 5 phút, sau đó rẽ phải ở góc bưu điện."
+
+<details>
+<summary>Xem đáp án Mini-Test Ngày 38</summary>
+
+1. **B (`が / が`)** — `N1 は N2 が Tính từ` (cả `せ` và `め` đều là đặc điểm của `あの ひと`).
+2. **B (`どれ`)** — Đứng một mình không có danh từ theo sau.
+3. **B (`かどを みぎへ まがって ください`)** — Rẽ ở góc dùng `かどを ～へ まがります`.
+4. **きたぐち** (cửa Bắc) / **みなみぐち** (cửa Nam) / **とうきょう** (Tokyo) / **にしぐち** (cửa Tây).
+5. `まず ５ふん あるいて、つぎに ゆうびんきょくの かどを みぎへ まがって ください。`（まず5分歩いて、次に郵便局の角を右へ曲がってください。）
 </details>
 
 ---

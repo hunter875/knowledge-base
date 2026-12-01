@@ -2,208 +2,197 @@
 
 [← Ngày 26](./buoi-26.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 28 →](./buoi-28.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 11 (**Ngày A**) — Các loại lượng từ đếm + thời lượng `かかります` + Kanji (`左・右・前・後`).
+> **Mục tiêu trọng tâm:** Minna Bài 11 (**Ngày A**) — Các loại lượng từ đếm cơ bản (`〜つ・〜人・〜台・〜枚`), thời lượng & chi phí với `かかります` + Kanji (`左・右・前・後`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Ôn sạch thẻ đến hạn; đặc biệt kiểm tra lại các từ chỉ vị trí Bài 10.
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu ôn Ngày 26 trong 3–5 giây/câu.
 
----
+1. Trong phòng có bàn, giường v.v.
+2. Trước nhà ga có nhiều cửa hàng.
+3. Quán cà phê ở giữa hiệu sách và tiệm hoa.
+4. Xin lỗi, nhà vệ sinh ở đâu ạ?
+5. Căn phòng của tôi hơi nhỏ nhưng yên tĩnh.
 
-## 2. Kiến thức Trọng tâm (18 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **後** | `あと` | HẬU | sau đó (sau này), trong tương lai, phần còn lại, kể từ đó |
-| 2 | **後ろ** | `うしろ` | HẬU | phía sau |
-| 3 | **午後** | `ごご` | NGỌ HẬU | buổi chiều, chiều. |
-| 4 | **午前** | `ごぜん` | NGỌ TIỀN | buổi sáng, A.M. |
-| 5 | **左** | `ひだり` | TẢ | bên tay trái |
-| 6 | **前** | `まえ` | TIỀN | trước, phía trước |
-| 7 | **～前** | `～まえ` | TIỀN | ở phía trước ~ |
-| 8 | **いいえ** | `いいえ` | - | không, không hề |
-| 9 | **なる** | `なる` | - | trở thành |
-| 10 | **お腹** | `おなか` | PHỤC | dạ dày |
-| 11 | **ネクタイ** | `ネクタイ` | - | cà vạt |
-| 12 | **キロ; キログラム** | `キロ; キログラム` | - | (viết tắt) kilo (kg) |
-| 13 | **寒い** | `さむい` | HÀN | lạnh (liên quan đến thời tiết) |
-| 14 | **会う** | `あう` | HỘI | gặp, để xem |
-| 15 | **ここ** | `ここ` | - | ở đây, nơi này |
-| 16 | **おばあさん** | `おばあさん` | - | bà nội, nữ công dân cao tuổi |
-| 17 | **じゃ; じゃあ** | `じゃ; じゃあ` | - | à, vậy thì |
-| 18 | **あの** | `あの` | - | đằng kia, như thế, ừm... |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **左** | **TẢ** | 5 | `さ, しゃ` | `ひだり` | Còn lại |
-| **右** | **HỮU** | 5 | `う, ゆう` | `みぎ` | Đúng rồi |
-| **前** | **TIỀN** | 9 | `ぜん` | `まえ, -まえ` | Trước |
-| **後** | **HẬU** | 9 | `ご, こう` | `のち, うし.ろ, うしろ, あと, おく.れる` | Sau |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 12. Lý do から、Kết quả (Bài 9)
-- **Chức năng:** Nối mệnh đề nguyên nhân – kết quả ("Vì... nên...").
-- **Ví dụ:**
-  1. 時間（じかん）がありませんから、タクシーで行きましょう。 → Vì không có thời gian nên hãy đi bằng taxi.
-  2. 雨（あめ）ですから、家（うち）にいます。 → Vì trời mưa nên tôi ở nhà.
-- **Lỗi thường gặp:** Đặt **から** ở đầu câu giống chữ "Vì" trong tiếng Việt — trong tiếng Nhật **から luôn đứng ở cuối vế nguyên nhân**.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `車`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くるま** · Hán–Việt: **XA** — Nghĩa: **xe hơi, xe cộ**
-</details>
+<summary>Xem đáp án phản xạ (Ngày 26)</summary>
 
-2. **Ôn lại:** `自転車`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じてんしゃ** · Hán–Việt: **TỰ CHUYỂN XA** — Nghĩa: **xe đạp**
-</details>
+1. 部屋（へや）に机（つくえ）やベッドなどがあります。
+2. 駅（えき）の前（まえ）に店（みせ）がたくさんあります。
+3. 喫茶店（きっさてん）は本屋（ほんや）と花屋（はなや）の間（あいだ）にあります。
+4. すみません、トイレはどこにありますか。
+5. わたしの部屋（へや）は少（すこ）し狭（せま）いですが、静（しず）かです。
 
-3. **Ôn lại:** `自動車`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じどうしゃ** · Hán–Việt: **TỰ ĐỘNG XA** — Nghĩa: **ô tô**
-</details>
-
-4. **Ôn lại:** `電車`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でんしゃ** · Hán–Việt: **ĐIỆN XA** — Nghĩa: **tàu điện**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `後`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này), trong tương lai, phần còn lại, kể từ đó**
-</details>
-
-2. **Việt → Nhật:** *phía sau*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **後ろ** (`うしろ`) · Hán–Việt: **HẬU**
-</details>
-
-3. **Nhật → Việt:** `午後`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごご** · Hán–Việt: **NGỌ HẬU** — Nghĩa: **buổi chiều, chiều.**
-</details>
-
-4. **Việt → Nhật:** *buổi sáng, A.M.*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **午前** (`ごぜん`) · Hán–Việt: **NGỌ TIỀN**
-</details>
-
-5. **Nhật → Việt:** `左`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひだり** · Hán–Việt: **TẢ** — Nghĩa: **bên tay trái**
-</details>
-
-6. **Việt → Nhật:** *trước, phía trước*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **前** (`まえ`) · Hán–Việt: **TIỀN**
-</details>
-
-7. **Nhật → Việt:** `～前`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～まえ** · Hán–Việt: **TIỀN** — Nghĩa: **ở phía trước ~**
-</details>
-
-8. **Việt → Nhật:** *không, không hề*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **いいえ** (`いいえ`)
-</details>
-
-9. **Nhật → Việt:** `なる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なる** — Nghĩa: **trở thành**
-</details>
-
-10. **Việt → Nhật:** *dạ dày*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お腹** (`おなか`) · Hán–Việt: **PHỤC**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **左** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TẢ** · On: `さ, しゃ` · Kun: `ひだり` · Nghĩa: **Còn lại**
-</details>
-
-2. Chữ **右** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HỮU** · On: `う, ゆう` · Kun: `みぎ` · Nghĩa: **Đúng rồi**
-</details>
-
-3. Chữ **前** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TIỀN** · On: `ぜん` · Kun: `まえ, -まえ` · Nghĩa: **Trước**
-</details>
-
-4. Chữ **後** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HẬU** · On: `ご, こう` · Kun: `のち, うし.ろ, うしろ, あと, おく.れる` · Nghĩa: **Sau**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc thành tiếng 2 lượt. Chú ý **vị trí của số lượng** (đứng sau trợ từ `を／が`, ngay trước động từ, **không** gắn trợ từ sau số lượng!) và cách dùng `かかります`.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Hội thoại: Hỏi về gia đình và thời gian đi làm**
+
+- **鈴木（すずき）：** ナムさんの家族（かぞく）は何人（なんにん）ですか。
+- **ナム：** ４人（よにん）です。両親（りょうしん）と姉（あね）が１人（ひとり）います。
+- **鈴木（すずき）：** そうですか。うちから会社（かいしゃ）までどのくらいかかりますか。
+- **ナム：** 電車（でんしゃ）で３０分（さんじゅっぷん）ぐらいかかります。
+- **鈴木（すずき）：** 近（ちか）いですね。国（くに）へはどのくらい帰（かえ）りますか。
+- **ナム：** １年（いちねん）に１回（いっかい）帰（かえ）ります。飛行機（ひこうき）で５時間（ごじかん）かかります。
+- **鈴木（すずき）：** きのう、駅（えき）で切手（きって）を買（か）いましたか。
+- **ナム：** はい、８０円（はちじゅうえん）の切手（きって）を５枚（ごまい）買（か）いました。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+- **Suzuki:** Gia đình Nam có mấy người?
+- **Nam:** Có 4 người ạ. Có bố mẹ và 1 chị gái.
+- **Suzuki:** Thế à. Từ nhà đến công ty mất bao lâu?
+- **Nam:** Đi tàu điện mất khoảng 30 phút ạ.
+- **Suzuki:** Gần nhỉ. Bao lâu cậu về nước một lần?
+- **Nam:** Một năm tôi về 1 lần. Đi máy bay mất 5 tiếng.
+- **Suzuki:** Hôm qua cậu đã mua tem ở nhà ga chưa?
+- **Nam:** Vâng, tôi đã mua 5 con tem loại 80 yên.
+
+**Ghi chú:** Để ý 3 điểm vàng của Bài 11:
+1. Đếm người: `１人（ひとり）`, `２人（ふたり）`, `４人（よにん）` (không đọc `よんにん`!).
+2. Tần suất: `１年に１回` (1 năm 1 lần).
+3. Thời lượng đi lại: `〜かかります` (mất bao lâu / tốn bao nhiêu tiền).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng & Lượng từ thực chiến (Minna Bài 11)
+
+> Tra cứu đầy đủ bảng biến âm lượng từ tại: [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `ひとつ・ふたつ…` | 一つ・二つ… | NHẤT / NHỊ | 1 cái, 2 cái... (vật chung, 1–10) | りんごを４つ（よっつ）買（か）います（mua 4 quả táo） |
+| 2 | `いくつ` | — | — | bao nhiêu cái / mấy tuổi | みかんをいくつ買（か）いましたか（Đã mua mấy quả quýt?） |
+| 3 | `〜にん` | 〜人 | NHÂN | ~ người (`ひとり・ふたり・よにん`) | 家族（かぞく）は５人（ごにん）です（Gia đình có 5 người） |
+| 4 | `〜だい` | 〜台 | ĐÀI | ~ chiếc (máy móc, xe cộ) | パソコンが２台（にだい）あります（Có 2 chiếc máy tính） |
+| 5 | `〜まい` | 〜枚 | MAI | ~ tờ, tấm (vật mỏng phẳng) | 切手（きって）を３枚（さんまい）買（か）います（Mua 3 con tem） |
+| 6 | `〜かい` | 〜回 | HỒI | ~ lần | １週間（いっしゅうかん）に２回（にかい）（1 tuần 2 lần） |
+| 7 | `〜じかん` | 〜時間 | THỜI GIAN | ~ tiếng đồng hồ | ２時間（にじかん）勉強（べんきょう）します（Học 2 tiếng） |
+| 8 | `〜しゅうかん` | 〜週間 | CHU GIAN | ~ tuần | ２週間（にしゅうかん）休（やす）みます（Nghỉ 2 tuần） |
+| 9 | `〜かげつ` | 〜か月 | CÁ NGUYỆT | ~ tháng (khoảng thời gian) | ３か月（さんかげつ）日本（にほん）にいます（Ở Nhật 3 tháng） |
+| 10 | `かかります` | — | — | tốn, mất (thời gian / tiền) | １時間（いちじかん）かかります（Mất 1 tiếng） |
+| 11 | `どのくらい` | — | — | khoảng bao lâu / bao nhiêu | どのくらいかかりますか（Mất khoảng bao lâu?） |
+| 12 | `ぜんぶで` | 全部で | TOÀN BỘ | tổng cộng | 全部（ぜんぶ）でいくらですか（Tổng cộng bao nhiêu tiền?） |
+| 13 | `だけ` | — | — | chỉ | 休（やす）みは日曜日（にちようび）だけです（Ngày nghỉ chỉ có Chủ nhật） |
+
+### 2.2. Kanji mục tiêu hôm nay (`左・右・前・後`)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **左** | TẢ | `さ` | `ひだり` | bên trái | 左（ひだり）（trái）、左手（ひだりて）（tay trái） |
+| **右** | HỮU | `う・ゆう` | `みぎ` | bên phải | 右（みぎ）（phải）、右手（みぎて）（tay phải） |
+| **前** | TIỀN | `ぜん` | `まえ` | trước | 前（まえ）（trước）、午前（ごぜん）（buổi sáng）、名前（なまえ）（tên） |
+| **後** | HẬU | `ご・こう` | `うし（ろ）・あと` | sau | 後（うし）ろ（phía sau）、午後（ごご）（buổi chiều） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm ngữ pháp cốt lõi
+
+1. **Vị trí của Lượng từ trong câu (Quy tắc vàng):**
+   - `Danh từ + を／が + [Số + Lượng từ] + Động từ.`
+   - **KHÔNG** đặt trợ từ giữa `[Số + Lượng từ]` và `Động từ`.
+   - 例：りんごを **３つ** 買（か）いました。 → Tôi đã mua 3 quả táo.
+   - 例：国（くに）に兄（あに）が **２人（ふたり）** います。 → Ở quê tôi có 2 anh trai.
+2. **Tần suất trong một khoảng thời gian (`Thời gian に Số lần`):**
+   - `１週間（いっしゅうかん）に２回（にかい）テニスをします。` → Tôi chơi tennis 2 lần 1 tuần.
+3. **Khoảng thời gian & `かかります`:**
+   - Hành động kéo dài bao lâu: `[Khoảng thời gian] + Động từ` (**không** thêm `に`).
+     - 例：毎日（まいにち）２時間（にじかん）日本語（にほんご）を勉強（べんきょう）します。 → Mỗi ngày tôi học tiếng Nhật 2 tiếng.
+   - Mất bao lâu / tốn bao nhiêu tiền: `[Khoảng thời gian / Số tiền] + かかります`。
+     - 例：うちから駅（えき）まで歩（ある）いて１５分（じゅうごふん）かかります。 → Từ nhà đi bộ đến ga mất 15 phút.
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Thêm trợ từ `に` sau khoảng thời gian: nói sai ~~`２時間に勉強します`~~ → khoảng thời gian **không** đi với `に`: **`２時間勉強します`** (phân biệt với mốc giờ: `２時に勉強します` = học lúc 2 giờ).
+> - Nhầm `〜月（がつ）` (tháng thứ mấy trong năm: `３月` = tháng 3) với `〜か月` (khoảng thời gian mấy tháng: `３か月` = 3 tháng).
+> - Đọc sai `４人`: phải đọc là **`よにん`**, tuyệt đối không đọc `よんにん`.
+
+### 3.2. Drill chọn lượng từ & ghép câu (6 câu)
+
+Điền lượng từ đúng hoặc viết thành câu hoàn chỉnh:
+
+1. りんごを（ 5 quả → ＿＿＿＿ ）買（か）いました。
+2. 紙（かみ）を（ 2 tờ → ＿＿＿＿ ）ください。
+3. 自転車（じてんしゃ）が（ 1 chiếc → ＿＿＿＿ ）あります。
+4. 教室（きょうしつ）に学生（がくせい）が（ 4 người → ＿＿＿＿ ）います。
+5. １か月（いっかげつ） ／ ３回（さんかい） ／ 映画（えいが）を見（み）ます（ghép câu tần suất）
+6. ハノイから東京（とうきょう）まで ／ 飛行機（ひこうき） ／ ５時間（ごじかん） ／ かかります（ghép câu hoàn chỉnh）
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. **５つ（いつつ）**
+2. **２枚（にまい）**
+3. **１台（いちだい）**
+4. **４人（よにん）**
+5. **１か月（いっかげつ）に３回（さんかい）映画（えいが）を見（み）ます。**
+6. **ハノイから東京（とうきょう）まで飛行機（ひこうき）で５時間（ごじかん）かかります。**
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- [ ] **Học thuộc nhóm lượng từ gốc (20p):** Mở [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md), đọc thành tiếng liên tục bộ đếm `ひとつ → とお` (1–10) và `ひとり → じゅうにん` 5 lượt cho tới khi không vấp ở `よっつ・むっつ・やっつ` và `よにん`.
+- [ ] **Nghe & Shadowing (20p):** Nghe audio từ vựng + Mẫu câu Bài 11 (Minna) + Shadowing đoạn hội thoại Bước 1 tối thiểu 5 lượt.
+- [ ] **Luyện viết Kanji (15p):** Viết mỗi chữ `左・右・前・後` 10 lần. Mẹo nhớ: `左` (Tả) có bộ Công (`工`) bên dưới, `右` (Hữu) có bộ Khẩu (`口` — tay phải cầm đũa đưa lên miệng).
+- [ ] **Nói & Viết Output (25p):** Viết 6 câu kể về: số thành viên gia đình bạn, số lượng máy tính/xe máy trong nhà, thời gian đi từ nhà đến chỗ làm/trường, và 2 hoạt động bạn làm mấy lần mỗi tuần. Ghi các lỗi sai lượng từ hoặc thừa trợ từ `に` vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Ngày 27</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 27.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5 (Minna Bài 11).
+Hãy chấm 6 câu sử dụng lượng từ, tần suất và かかります dưới đây của tôi:
+1. Kiểm tra kỹ vị trí của số lượng trong câu, cách chọn lượng từ (〜つ・〜人・〜台・〜枚・〜回), cách phân biệt mốc thời gian (〜に) với khoảng thời gian (không có に).
+2. Sửa lỗi và giải thích ngắn gọn bằng tiếng Việt (KHÔNG dùng Romaji).
+3. Cho tôi 5 vật bất kỳ (áo sơ mi, xe ô tô, quả cam, nhân viên, vé tàu) để tôi thử chọn đúng lượng từ.
+
+6 câu của tôi:
+[Dán bài viết của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
+
+1. Chọn cách đọc đúng của `４人`: A. `よんにん` ／ B. `よにん` ／ C. `しにん`
+2. Chọn lượng từ đúng cho `シャツ` (áo sơ mi — đồ mỏng): A. `１台` ／ B. `１枚` ／ C. `１人`
+3. Chọn câu đúng ngữ pháp:
+   - A. きのう３時間に勉強（べんきょう）しました。
+   - B. きのう３時間勉強（べんきょう）しました。
+4. Điền trợ từ đúng: １週間（いっしゅうかん）（ ＿＿ ）３回（さんかい）スポーツをします。
+5. Dịch sang tiếng Nhật: *Từ nhà đến nhà ga đi xe buýt mất khoảng 20 phút.*
+
+<details>
+<summary>Xem đáp án & Giải thích Mini-Test</summary>
+
+1. **B (`よにん`)** — Trường hợp đọc đặc biệt cần thuộc lòng.
+2. **B (`１枚`)** — Quần áo mỏng như áo sơ mi, giấy, tem, đĩa phẳng đều đếm bằng `枚（まい）`.
+3. **B** — Khoảng thời gian (`３時間`) không đi với trợ từ `に`.
+4. **に** — Cấu trúc tần suất `[Khoảng thời gian] に [Số lần]`.
+5. **うちから駅（えき）までバスで２０分（にじゅっぷん）ぐらいかかります。**
+
 </details>
 
 ---

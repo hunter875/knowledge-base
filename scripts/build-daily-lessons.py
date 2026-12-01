@@ -7,7 +7,7 @@ ROOT = Path(r"D:\knowledge-base\topics\japanese")
 
 # Handcrafted textbook-grade lessons that must NEVER be overwritten!
 PROTECTED_FILES = {
-    ("N5", f"buoi-{i:02d}.md") for i in range(1, 13)
+    ("N5", f"buoi-{i:02d}.md") for i in range(1, 67)
 }
 
 # Real words studied in handcrafted N5 Days 1-12 for Day 13 Spaced Review

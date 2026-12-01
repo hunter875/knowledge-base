@@ -2,106 +2,193 @@
 
 [← Ngày 35](./buoi-35.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 37 →](./buoi-37.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 15 (**Ngày B**) + Kiểm tra chia thể `て` & Bài 13–15.
+> **Mục tiêu trọng tâm:** Minna Bài 15 (**Ngày B**) + **Tổng ôn & Kiểm tra toàn diện Tuần 6 (Bài 13–15)** — Đảm bảo thành thạo 100% chia thể `て`, `ほしい・たい`, `へ行きます`, `てください・ています・てもいい・てはいけません`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, xả sạch toàn bộ thẻ tồn đọng của Tuần 6 (Ngày 31–35).
+- [ ] Mở [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md), đọc to lại tất cả các lỗi của Tuần 6.
+- [ ] Phản xạ nhanh 5 câu tổng hợp Bài 13–15 (5 giây/câu):
+
+1. Tôi muốn có một chiếc điện thoại mới.
+<details>
+<summary>Xem đáp án</summary>
+
+あたらしい けいたいでんわが ほしいです。（新しい携帯電話が欲しいです。）
+</details>
+
+2. Chủ Nhật tôi đi siêu thị mua rau.
+<details>
+<summary>Xem đáp án</summary>
+
+にちようびに スーパーへ やさいを かいに いきます。（日曜日にスーパーへ野菜を買いに行きます。）
+</details>
+
+3. Xin hãy gọi taxi giúp tôi.
+<details>
+<summary>Xem đáp án</summary>
+
+タクシーを よんで ください。（タクシーを呼んでください。）
+</details>
+
+4. Tôi mở cửa sổ có được không?
+<details>
+<summary>Xem đáp án</summary>
+
+まどを あけても いいですか。（窓を開けてもいいですか。）
+</details>
+
+5. Anh ấy đã kết hôn và đang sống ở Osaka.
+<details>
+<summary>Xem đáp án</summary>
+
+かれは けっこんして います。おおさかに すんで います。（彼は結婚しています。大阪に住んでいます。）
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Đoạn văn tổng hợp Bài 13–15 (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+**Bài đọc tổng hợp:** Đọc thành tiếng 2 lần đoạn nhật ký của anh Minh, tự gạch chân tất cả mẫu câu của Bài 13, 14, 15.
+
+> わたしは いま おおさかに **すんで います**。おおさかの かいしゃで パソコンの ソフトを **つくって います**。まだ けっこんして いません。どくしんです。
+> まいにち しごとが たいへんですから、あたらしい パソコンと ながい やすみが **ほしいです**。こんしゅうの どようびに ともだちと きょうとへ びじゅつかんを **みに いきたいです**。
+> きょうとの びじゅつかんでは しゃしんを **とっては いけません**。でも、びじゅつかんの にわで しゃしんを **とっても いいです**。わたしは きれいな しゃしんを たくさん **とりたいです**。
+
+<details>
+<summary>Xem bản dịch tiếng Việt & phân tích mẫu câu</summary>
+
+> Hiện tại tôi đang sống ở Osaka. Tôi đang làm phần mềm máy tính ở một công ty tại Osaka. Tôi vẫn chưa kết hôn. Tôi còn độc thân.
+> Vì mỗi ngày công việc đều vất vả, nên tôi muốn có một chiếc máy tính mới và một kỳ nghỉ dài. Thứ Bảy tuần này tôi muốn cùng bạn đi Kyoto để thăm bảo tàng mỹ thuật.
+> Ở bảo tàng mỹ thuật Kyoto không được phép chụp ảnh. Nhưng ở khu vườn của bảo tàng thì được phép chụp ảnh. Tôi muốn chụp thật nhiều ảnh đẹp.
+
+**Tổng hợp ngữ pháp xuất hiện:**
+- Bài 13: `がほしいです` / `みに いきたいです` / `とりたいです`
+- Bài 15: `すんで います` / `つくって います` / `けっこんして いません` / `とっては いけません` / `とっても いいです`
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Bảng tra nhanh Tổng ôn Tuần 6 (Bài 13–15) & Kiểm tra 20 động từ thể `て` (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Tổng kết 12 Từ/Cụm dễ nhầm nhất Tuần 6
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Điểm phải nhớ |
+|---:|---|---|---|---|---|
+| 1 | ほしい | 欲しい | DỤC | muốn có | Luôn đi với trợ từ **`が`** (`じかんが ほしい`) |
+| 2 | おなかが すきました | お腹が空きました | PHÚC KHÔNG | đói bụng rồi | Luôn dùng quá khứ `ました` |
+| 3 | のどが かわきました | 喉が渇きました | HẦU KHÁT | khát nước rồi | Luôn dùng quá khứ `ました` |
+| 4 | いきます (I*) | 行きます | HÀNH | đi | Ngoại lệ thể `て` → **`いって`** |
+| 5 | かえります (I) | 帰ります | QUY | về | Nhóm I → **`かえって`** (không phải `かえて`) |
+| 6 | はいります (I) | 入ります | NHẬP | vào | Nhóm I → **`はいって`** (`へやに はいります`) |
+| 7 | かります (II*) | 借ります | TÁ | mượn | Nhóm II đặc biệt → **`かりて`** |
+| 8 | かします (I) | 貸します | THẢI | cho mượn | Nhóm I → **`かして`** |
+| 9 | しって います | 知っています | TRI | biết | Phủ định là **`しりません`** |
+| 10 | すんで います | 住んでいます | TRÚ | đang sống | Luôn dùng trợ từ **`に`** (`とうきょうに`) |
+| 11 | けっこんして います | 結婚しています | KẾT HÔN | đã kết hôn | Phủ định: `けっこんして いません` (chưa kết hôn) |
+| 12 | うって います | 売っています | MẠI | có bán | `この みせで ふくを うって います` |
 
-1. **Ôn lại:** `万`
+### 2.2. Bài Test Tốc độ: 20 Động từ "bẫy" sang thể `て` (Hoàn thành trong 60 giây)
+
+`1. いきます` · `2. きます` · `3. かえります` · `4. かります` · `5. かします` · `6. おきます(dậy)` · `7. おきます(đặt)` · `8. みます` · `9. ききます` · `10. いそぎます` · `11. あそびます` · `12. よみます` · `13. よびます` · `14. はいります` · `15. でます` · `16. けします` · `17. つけます` · `18. しります` · `19. すみます` · `20. うります`
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まん** · Hán–Việt: **VẠN** — Nghĩa: **mười nghìn**
+<summary>Xem đáp án 20 động từ bẫy</summary>
+
+1. いって ｜ 2. きて ｜ 3. かえって ｜ 4. かりて ｜ 5. かして
+6. **おきて** (Nhóm II: thức dậy) ｜ 7. **おいて** (Nhóm I: đặt, để) ｜ 8. みて ｜ 9. きいて ｜ 10. いそいで
+11. あそんで ｜ 12. よんで ｜ 13. よんで ｜ 14. はいって ｜ 15. でて
+16. けして ｜ 17. つけて ｜ 18. しって ｜ 19. すんで ｜ 20. うって
+
+*(Chú ý cặp số 6–7: cùng đọc là `おきます` nhưng `起きます` thức dậy là Nhóm II → `おきて`, còn `置きます` đặt để là Nhóm I → `おいて`!)*
 </details>
 
-2. **Ôn lại:** `万年筆`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まんねんひつ** · Hán–Việt: **VẠN NIÊN BÚT** — Nghĩa: **bút máy**
-</details>
-
-3. **Ôn lại:** `どうして`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうして** — Nghĩa: **tại sao, vì lý do gì**
-</details>
-
-4. **Ôn lại:** `テープ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **テープ** — Nghĩa: **băng**
-</details>
-
-5. **Ôn lại:** `南`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みなみ** · Hán–Việt: **NAM** — Nghĩa: **Nam**
-</details>
-
-6. **Ôn lại:** `居る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いる** · Hán–Việt: **CƯ** — Nghĩa: **(khiêm tốn) được (sống), tồn tại**
-</details>
-
-7. **Ôn lại:** `難しい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むずかしい** · Hán–Việt: **NAN** — Nghĩa: **khó khăn**
-</details>
-
-8. **Ôn lại:** `降りる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **GIÁNG** — Nghĩa: **xuống xe**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Hệ thống hóa Ngữ pháp Tuần 6 & Drill Tổng hợp (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+### 3.1. Sơ đồ tư duy 6 mẫu câu cốt lõi Tuần 6
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+1. **Mong muốn:** `N が ほしいです` (muốn có) ／ `V(bỏ ます) + たいです` (muốn làm).
+2. **Mục đích di chuyển:** `Địa điểm へ [V(bỏ ます) / N(hành động)] に いきます・きます・かえります`.
+3. **Nhờ vả / Mệnh lệnh lịch sự:** `Vて ください` ／ **Đề nghị giúp:** `Vましょうか`.
+4. **Đang diễn ra / Trạng thái:** `Vて います` (hành động đang xảy ra HOẶC nghề nghiệp, nơi ở, kết hôn, biết).
+5. **Xin phép / Cho phép:** `Vても いいですか` ／ **Cấm đoán:** `Vては いけません`.
+
+### 3.2. Drill Tổng hợp 6 câu (Chuyển Việt → Nhật — Trộn Bài 13–15)
+
+1. Hôm nay trời nóng quá, tôi muốn uống bia lạnh.
+2. Không được đỗ xe ở trước bệnh viện. (`びょういんの まえ`)
+3. Tôi có thể mượn chiếc ô này được không?
+4. Chị gái tôi đang làm việc ở ngân hàng và đã kết hôn rồi. (`ぎんこう`)
+5. Bạn có biết nhà hàng ngon nào gần đây không? — Xin lỗi, tôi không biết.
+6. Thứ Sáu tôi sẽ đi thư viện để mượn sách tiếng Nhật.
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem đáp án 6 câu Drill tổng hợp</summary>
+
+1. きょうは あついですね。つめたい ビールが のみたいです。（今日は暑いですね。冷たいビールが飲みたいです。）
+2. びょういんの まえに くるまを とめては いけません。（病院の前に車を止めてはいけません。）
+3. この かさを かりても いいですか。（この傘を借りてもいいですか。）
+4. あねは ぎんこうで はたらいて います。もう けっこんして います。（姉は銀行で働いています。もう結婚しています。）
+5. この ちかくに おいしい レストランを しって いますか。— すみません、しりません。（この近くに美味しいレストランを知っていますか。— すみません、知りません。）
+6. きんようびに としょかんへ にほんごの ほんを かりに いきます。（金曜日に図書館へ日本語の本を借りに行きます。）
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Kiểm tra cuối Tuần 6 (80p)
+
+- **Nghe hiểu Tổng hợp (25p):** Làm phần Nghe hiểu (Mondai 1–2) của Bài 13, 14, 15 trong Minna hoặc nghe lại 2 đoạn hội thoại Irodori Starter Bài 11–12.
+- **Nói tự do 90 giây (25p):** Kết hợp cả 3 bài vào 1 bài giới thiệu bản thân nâng cao:
+  - Đang sống ở đâu, làm gì, kết hôn chưa (`Vて います`).
+  - Quy định ở công ty/trường học mình (`Vても いいです / Vては いけません`).
+  - Cuối tuần muốn đi đâu để làm gì, muốn có thứ gì (`～へ ～に いきたい / がほしい`).
+- **Viết & Tự chấm (20p):** Chép lại bài nói 90 giây, kiểm tra lại toàn bộ 9 chữ Kanji đã học/ôn trong tuần (`火・土・金・見・聞・話・知・住・売`).
+- **Tổng kết tuần (10p):** Cập nhật [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) — đánh dấu đã khắc phục (`[x]`) những lỗi cũ từ Tuần 5.
+
+<details>
+<summary>🤖 Copy Prompt AI chấm bài Tổng ôn Tuần 6</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 36 (Tổng ôn Tuần 6).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay là Ngày 36 — Tổng ôn Tuần 6 (Minna Bài 13, 14, 15).
+Hãy chấm bài viết tổng hợp 90 giây dưới đây của mình:
+1. Chấm điểm trên thang 10 theo 3 tiêu chí: Chia thể て chính xác (4đ), Dùng đúng trợ từ (3đ), Tự nhiên & đủ mẫu câu Bài 13-15 (3đ).
+2. Sửa chi tiết từng lỗi sai và giải thích ngắn gọn.
+3. Gửi lại phiên bản mẫu hoàn chỉnh (kèm Hiragana) để mình đọc Shadowing 5 lần.
+[Dán bài viết của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt Tuần 6 — Mini-Test 5 câu (15p)
+
+Đạt **>= 4/5 câu** mới bước sang Tuần 7 (Bài 16–17).
+
+1. Chọn đáp án đúng: `ちちは とうきょう（　） すんで います。`
+   A. で　　B. に　　C. を　　D. へ
+2. Chọn đáp án đúng: `A: たなかさんを しって いますか。 B: いいえ、（　）。`
+   A. しって いません　　B. しります　　C. しりません　　D. しらないで ください
+3. Chọn đáp án chia thể `て` đúng: `おきます` (đặt, để) → `（　）` ｜ `かえります` (về) → `（　）`
+   A. おきて / かえて
+   B. おいて / かえって
+   C. おいて / かえて
+   D. おきて / かえって
+4. Chọn đáp án đúng: `デパートへ（　）に いきます。`
+   A. かいものし　　B. かいものして　　C. かいもの　　D. かいものを
+5. Dịch sang tiếng Nhật: "Không được hút thuốc ở đây. Hãy hút ở đằng kia." (`たばこを すいます` = hút thuốc; `あそこ` = đằng kia)
+
+<details>
+<summary>Xem đáp án Mini-Test Ngày 36</summary>
+
+1. **B (`に`)** — `すんでいます` đi với `に`.
+2. **C (`しりません`)** — Phủ định của `しっています`.
+3. **B (`おいて / かえって`)** — `置きます` (đặt) và `帰ります` (về) đều là Nhóm I.
+4. **C (`かいもの`)** — Danh từ hành động bỏ `します` + `に いきます`.
+5. `ここで たばこを すっては いけません。あそこで すって ください。`（ここでたばこを吸ってはいけません。あそこで吸ってください。）
 </details>
 
 ---

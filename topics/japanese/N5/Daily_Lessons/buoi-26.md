@@ -2,215 +2,188 @@
 
 [← Ngày 25](./buoi-25.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 27 →](./buoi-27.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 10 (**Ngày B**) — Miêu tả căn phòng / khu phố + *Irodori Starter* Bài 9–10.
+> **Mục tiêu trọng tâm:** Minna Bài 10 (**Ngày B**) — Miêu tả căn phòng / khu phố với liệt kê `や〜など` + Thực hành hội thoại thực tế *Irodori Starter* Bài 9–10.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Ôn sạch thẻ đến hạn; kiểm tra phản xạ đọc nhanh 4 Kanji `上・下・中・外`.
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu ôn Ngày 25 trong 3–5 giây/câu.
 
----
+1. Trên bàn có máy tính và sách.
+2. Dưới ghế có một con mèo.
+3. Siêu thị ở bên cạnh ngân hàng.
+4. Nhà vệ sinh ở đâu vậy?
+5. Trong cặp không có gì cả.
 
-## 2. Kiến thức Trọng tâm (15 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **車** | `くるま` | XA | xe hơi, xe cộ |
-| 2 | **自転車** | `じてんしゃ` | TỰ CHUYỂN XA | xe đạp |
-| 3 | **自動車** | `じどうしゃ` | TỰ ĐỘNG XA | ô tô |
-| 4 | **電車** | `でんしゃ` | ĐIỆN XA | tàu điện |
-| 5 | **時々** | `ときどき` | THỜI | đôi khi |
-| 6 | **茶碗** | `ちゃわん` | TRÀ OẢN | bát cơm |
-| 7 | **道** | `みち` | ĐẠO | đường, phố, đường đi, hướng dẫn |
-| 8 | **無くす** | `なくす` | VÔ | mất một cái gì đó |
-| 9 | **その** | `その` | - | đó |
-| 10 | **～すぎ** | `～すぎ` | - | quá khứ, vượt quá, ~ quá nhiều |
-| 11 | **母** | `はは` | MẪU | (của tôi) mẹ |
-| 12 | **～階** | `～かい` | GIAI | quầy đếm tầng (tầng) của một tòa nhà |
-| 13 | **並べる** | `ならべる` | TỊNH | đặt (đồ vật) cạnh nhau, xếp hàng |
-| 14 | **かける** | `かける` | - | quay số/gọi (ví dụ: điện thoại), ngồi xuống |
-| 15 | **どなた** | `どなた` | - | ai |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **車** | **XA** | 7 | `しゃ` | `くるま` | Xe hơi |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 3. N1（địa điểm）に N2 が あります / います (Bài 10)
-- **Chức năng:** Nói về sự tồn tại ("Ở N1 có N2"). **あります** dùng cho vật/cây cối, **います** dùng cho người/động vật.
-- **Ví dụ:**
-  1. 机（つくえ）の上（うえ）にパソコンがあります。 → Trên bàn có máy tính xách tay.
-  2. 公園（こうえん）に犬（いぬ）がいます。 → Ở công viên có một con chó.
-- **Lỗi thường gặp:** Dùng nhầm trợ từ **で** thay vì **に** với あります/います, hoặc dùng あります cho người/thú cưng.
-
-### 11. N が 好きです / 上手です / 分かります (Bài 9)
-- **Chức năng:** Nói về sở thích, năng lực, sự hiểu biết (đi với trợ từ **が**).
-- **Ví dụ:**
-  1. わたしは猫（ねこ）が好（す）きです。 → Tôi thích mèo.
-  2. ひらがなが少し分（わ）かります。 → Tôi hiểu một chút Hiragana.
-- **Lỗi thường gặp:** Dùng trợ từ **を** thay vì **が** trước 好き, 上手, 下手, 分かります.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `外国`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài, ở nước ngoài**
-</details>
+<summary>Xem đáp án phản xạ (Ngày 25)</summary>
 
-2. **Ôn lại:** `外国人`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこくじん** · Hán–Việt: **NGOẠI QUỐC NHÂN** — Nghĩa: **người nước ngoài**
-</details>
+1. 机（つくえ）の上（うえ）にパソコンと本（ほん）があります。
+2. いすの下（した）に猫（ねこ）がいます。
+3. スーパーは銀行（ぎんこう）の隣（となり）にあります。
+4. トイレはどこにありますか。
+5. かばんの中（なか）に何（なに）もありません。
 
-3. **Ôn lại:** `下さい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ください** · Hán–Việt: **HẠ** — Nghĩa: **(với động từ thể te) làm ơn giúp tôi**
-</details>
-
-4. **Ôn lại:** `靴下`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くつした** · Hán–Việt: **NGOA HẠ** — Nghĩa: **vớ**
-</details>
-
-5. **Ôn lại:** `上げる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên**
-</details>
-
-6. **Ôn lại:** `上`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うえ** · Hán–Việt: **THƯỢNG** — Nghĩa: **ở trên (lên, trên cùng, v.v.), trên, trên đỉnh**
-</details>
-
-7. **Ôn lại:** `上着`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRƯỚC** — Nghĩa: **áo khoác**
-</details>
-
-8. **Ôn lại:** `上手`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じょうず** · Hán–Việt: **THƯỢNG THỦ** — Nghĩa: **giỏi, khéo léo**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `車`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くるま** · Hán–Việt: **XA** — Nghĩa: **xe hơi, xe cộ**
-</details>
-
-2. **Việt → Nhật:** *xe đạp*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **自転車** (`じてんしゃ`) · Hán–Việt: **TỰ CHUYỂN XA**
-</details>
-
-3. **Nhật → Việt:** `自動車`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じどうしゃ** · Hán–Việt: **TỰ ĐỘNG XA** — Nghĩa: **ô tô**
-</details>
-
-4. **Việt → Nhật:** *tàu điện*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **電車** (`でんしゃ`) · Hán–Việt: **ĐIỆN XA**
-</details>
-
-5. **Nhật → Việt:** `時々`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ときどき** · Hán–Việt: **THỜI** — Nghĩa: **đôi khi**
-</details>
-
-6. **Việt → Nhật:** *bát cơm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **茶碗** (`ちゃわん`) · Hán–Việt: **TRÀ OẢN**
-</details>
-
-7. **Nhật → Việt:** `道`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みち** · Hán–Việt: **ĐẠO** — Nghĩa: **đường, phố, đường đi, hướng dẫn**
-</details>
-
-8. **Việt → Nhật:** *mất một cái gì đó*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **無くす** (`なくす`) · Hán–Việt: **VÔ**
-</details>
-
-9. **Nhật → Việt:** `その`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **その** — Nghĩa: **đó**
-</details>
-
-10. **Việt → Nhật:** *quá khứ, vượt quá, ~ quá nhiều*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～すぎ** (`～すぎ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **車** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **XA** · On: `しゃ` · Kun: `くるま` · Nghĩa: **Xe hơi**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc thành tiếng 2 lượt đoạn miêu tả khu phố và căn phòng. Chú ý cách liệt kê không hết bằng `や〜など` và cách hỏi vị trí gian hàng (phong cách *Irodori Starter*).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Đoạn văn: Khu phố nơi tôi sống và căn phòng nhỏ của tôi**
+
+> わたしのアパートは駅（えき）の近（ちか）くにあります。
+> 駅（えき）の前（まえ）にスーパーやコンビニなどがありますから、とても便利（べんり）です。
+> スーパーの隣（となり）に大（おお）きい公園（こうえん）もあります。
+> 公園（こうえん）の中（なか）にきれいな花（はな）や木（き）がたくさんあります。
+> わたしの部屋（へや）は２階（にかい）にあります。
+> あまり広（ひろ）くないですが、とても静（しず）かです。
+> 部屋（へや）の中（なか）にベッドや机（つくえ）や本棚（ほんだな）などがあります。
+> 机（つくえ）の上（うえ）にパソコンと家族（かぞく）の写真（しゃしん）があります。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+> Căn hộ của tôi nằm gần nhà ga.
+> Vì trước nhà ga có siêu thị, cửa hàng tiện lợi v.v. nên rất tiện lợi.
+> Bên cạnh siêu thị cũng có một công viên lớn.
+> Trong công viên có rất nhiều hoa đẹp và cây cối.
+> Phòng của tôi ở tầng 2.
+> Tuy không rộng lắm nhưng rất yên tĩnh.
+> Trong phòng có giường, bàn học, giá sách v.v.
+> Trên bàn học có máy tính và ảnh gia đình.
+
+**Ghi chú:** Để ý cách kết hợp tự nhiên giữa **Bài 8** (`静かです`, `広くないですが`), **Bài 9** (`〜ですから`), và **Bài 10** (`〜の近くに`, `〜や〜などがあります`).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 10 & Irodori — Căn phòng & Khu phố)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `へや` | 部屋 | BỘ ỐC | căn phòng | わたしの部屋（へや）（phòng của tôi） |
+| 2 | `ベッド` | — | — | cái giường | ベッドの下（した）（dưới gầm giường） |
+| 3 | `ほんだな` | 本棚 | BẢN BẰNG | giá sách | 部屋（へや）に本棚（ほんだな）があります（Trong phòng có giá sách） |
+| 4 | `れいぞうこ` | 冷蔵庫 | LÃNH TÀNG KHỐ | tủ lạnh | 冷蔵庫（れいぞうこ）の中（なか）（trong tủ lạnh） |
+| 5 | `こうえん` | 公園 | CÔNG VIÊN | công viên | 大（おお）きい公園（こうえん）（công viên lớn） |
+| 6 | `きっさてん` | 喫茶店 | KHIẾT TRÀ ĐIẾM | quán cà phê | 駅（えき）の前（まえ）の喫茶店（きっさてん）（quán cà phê trước ga） |
+| 7 | `ほんや` | 本屋 | BẢN ỐC | hiệu sách | スーパーの隣（となり）の本屋（ほんや）（hiệu sách cạnh siêu thị） |
+| 8 | `のりば` | 乗り場 | THỪA TRƯỜNG | bến đỗ, điểm đón xe | タクシー乗（の）り場（ば）（bến đón taxi） |
+| 9 | `ちか` | 地下 | ĐỊA HẠ | tầng hầm | 地下（ちか）１階（いっかい）（tầng hầm B1） |
+| 10 | `ひろい` | 広い | QUẢNG | rộng | 広（ひろ）い部屋（へや）（căn phòng rộng） |
+| 11 | `せまい` | 狭い | HIỆP | hẹp, chật | 少（すこ）し狭（せま）いです（hơi chật một chút） |
+| 12 | `〜や〜など` | — | — | ~ và ~ v.v. (liệt kê mẫu) | パンや牛乳（ぎゅうにゅう）など（bánh mì, sữa v.v.） |
+
+### 2.2. Củng cố Kanji địa điểm & sinh hoạt (Ôn & Mở rộng Bài 10)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **駅** | DỊCH | `えき` | — | nhà ga | 駅（えき）（nhà ga）、駅前（えきまえ）（trước nhà ga） |
+| **店** | ĐIẾM | `てん` | `みせ` | cửa hàng | 店（みせ）（cửa hàng）、喫茶店（きっさてん）（quán cà phê） |
+| **屋** | ỐC | `おく` | `や` | tiệm, nhà | 本屋（ほんや）（hiệu sách）、花屋（はなや）（tiệm hoa）、部屋（へや）（phòng） |
+| **間** | GIAN | `かん・けん` | `あいだ・ま` | khoảng, giữa | 間（あいだ）（ở giữa）、時間（じかん）（thời gian） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Hai điểm ngữ pháp cốt lõi
+
+1. **Liệt kê đại diện (không kể hết) với `N1 や N2（など）`:**
+   - So sánh với `と`:
+     - `と` = liệt kê **đầy đủ 100%** (chỉ có 2 thứ đó).
+     - `や（〜など）` = liệt kê **2–3 ví dụ tiêu biểu** (còn nhiều thứ khác nữa).
+   - 例：箱（はこ）の中（なか）に手紙（てがみ）や写真（しゃしん）などがあります。 → Trong hộp có thư, ảnh v.v.
+2. **Hỏi vị trí trong siêu thị / tòa nhà (*Irodori Starter* thực chiến):**
+   - `すみません、[Đồ vật / Địa điểm] はどこですか（／どこにありますか）。`
+   - Đáp: `[Vị trí] です` / `あそこです` / `[Vật mốc] の [Vị trí] にあります。`
+   - 例：すみません、アジアストアのチリソースはどこにありますか。 → Xin lỗi, tương ớt ở đâu vậy?
+   - 例：あちらの棚（たな）の下（した）にあります。 → Ở phía dưới kệ đằng kia ạ.
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng chung `と` và `など` trong cùng một cụm: nói sai ~~`本とノートなどがあります`~~ → đã dùng `など` thì bắt buộc phải đi với **`や`**: **`本やノートなどがあります`**.
+> - Nhầm `隣（となり）` (bên cạnh — hai đối tượng cùng nhóm: 2 tòa nhà, 2 người, 2 ghế) với `近く（ちかく）` (ở gần, xung quanh). Ví dụ: không nói nhà mình ở `隣` của một con sông hay cả khu phố, mà dùng **`近く`**.
+
+### 3.2. Drill chuyển đổi & ứng dụng (6 câu)
+
+Hoàn thành các câu sau:
+
+1. Đổi từ liệt kê đầy đủ sang liệt kê mẫu: `かばんの中に本とノートがあります。`
+2. Nối 2 câu thành 1 câu có lý do: `駅の近くにスーパーや銀行などがあります。とても便利です。`
+3. Đặt câu hỏi hỏi nhân viên siêu thị: *Xin lỗi, sữa (牛乳（ぎゅうにゅう）) ở đâu vậy ạ?*
+4. Miêu tả: *Trên giường có con mèo.*
+5. Miêu tả: *Phòng của tôi hơi hẹp nhưng sạch đẹp.*
+6. Miêu tả: *Trước quán cà phê có điểm đón xe buýt (バス乗（の）り場（ば）).*
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. かばんの中（なか）に本（ほん）やノートなどがあります。
+2. 駅（えき）の近（ちか）くにスーパーや銀行（ぎんこう）などがありますから、とても便利（べんり）です。
+3. すみません、牛乳（ぎゅうにゅう）はどこにありますか。
+4. ベッドの上（うえ）に猫（ねこ）がいます。
+5. わたしの部屋（へや）は少（すこ）し狭（せま）いですが、きれいです。
+6. 喫茶店（きっさてん）の前（まえ）にバス乗（の）り場（ば）があります。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- [ ] **Thực hành *Irodori Starter* Bài 9–10 (25p):** Mở giáo trình *Irodori Starter* (Bài 9–10: chủ đề hỏi đường, tìm chỗ mua đồ, giới thiệu khu phố). Nghe audio các đoạn hội thoại ngắn và đánh dấu vị trí trên bản đồ / sơ đồ cửa hàng.
+- [ ] **Shadowing (15p):** Đọc đuổi đoạn văn mẫu Bước 1 tối thiểu 5 lượt cho tới khi đọc mượt không vấp cụm `駅（えき）の前（まえ）に〜や〜などがありますから`.
+- [ ] **Vẽ sơ đồ & Nói miêu tả (20p):** Vẽ nhanh sơ đồ căn phòng HOẶC con phố quanh nhà bạn trong 2 phút, sau đó nhìn sơ đồ nói liền mạch 6–8 câu giới thiệu bằng tiếng Nhật.
+- [ ] **Viết Output (20p):** Viết 1 đoạn văn **7–8 câu** chủ đề `わたしの部屋（へや）と町（まち）` (Căn phòng và khu phố của tôi), bắt buộc dùng ít nhất 1 câu `〜や〜など`, 3 từ chỉ vị trí và 1 câu `〜ですから`. Ghi các lỗi sai về `や/と`, `隣/近く` vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Ngày 26</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 26.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5.
+Hãy chấm đoạn văn miêu tả căn phòng và khu phố dưới đây của tôi (Minna Bài 10 + Irodori Starter):
+1. Kiểm tra cách dùng あります/います, danh từ vị trí (上・下・中・外・隣・近く・間), và liệt kê や〜など.
+2. Sửa lỗi sai, viết lại bản tự nhiên chuẩn N5 (có furigana kiểu 漢字（かな）, KHÔNG dùng Romaji).
+3. Đóng vai người mới chuyển đến khu phố của tôi và hỏi 2 câu tìm địa điểm gần nhà.
+
+Đoạn văn của tôi:
+[Dán đoạn văn 7–8 câu của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
+
+1. Chọn cặp đúng: 部屋（へや）にベッド（ と ／ や ）いすなどがあります。
+2. Điền từ vị trí đúng: 銀行（ぎんこう）はスーパーと郵便局（ゆうびんきょく）の（ ＿＿＿ ）にあります。*(ở giữa)*
+3. Chọn câu đúng:
+   - A. 駅（えき）の近（ちか）くで店（みせ）がたくさんあります。
+   - B. 駅（えき）の近（ちか）くに店（みせ）がたくさんあります。
+4. Hỏi lịch sự trong siêu thị: *Xin lỗi, quầy bánh mì (パン売（う）り場（ば）) ở đâu vậy?*
+5. Dịch sang tiếng Nhật: *Trong tủ lạnh có rau, thịt v.v.* (`野菜（やさい）`, `肉（にく）`)
+
+<details>
+<summary>Xem đáp án & Giải thích Mini-Test</summary>
+
+1. **や** — Đi với `など` phải dùng `や`.
+2. **間（あいだ）** — `A と B の間` (ở giữa A và B).
+3. **B** — Động từ tồn tại `あります` đi với trợ từ địa điểm `に`.
+4. **すみません、パン売（う）り場（ば）はどこですか（／どこにありますか）。**
+5. **冷蔵庫（れいぞうこ）の中（なか）に野菜（やさい）や肉（にく）などがあります。**
+
 </details>
 
 ---

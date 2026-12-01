@@ -2,140 +2,150 @@
 
 [← Ngày 65–66](./buoi-63.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 69–70 →](./buoi-65.md)
 
-> **Mục tiêu trọng tâm:** Shadowing & Retelling 5 đoạn nghe + Đọc *Tadoku Level 1*.
+> **Mục tiêu trọng tâm:** Shadowing & Retelling 5 đoạn nghe + Đọc *Tadoku Level 1* + Đề thi thử N5 số 5 & 6.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **10 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả tồn đọng Anki (10p):** Hoàn thành 100% thẻ đến hạn cho Ngày 67 & 68. Không để tồn thẻ trước giai đoạn nước rút!
+- [ ] **Phản xạ nhanh 5 câu trọng tâm So sánh, Gia đình & Thể `て` (5–10p):** Nói nhanh câu tiếng Nhật trong 5 giây trước khi mở đáp án.
 
----
-
-## 2. Kiến thức Trọng tâm (10 từ · 0 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **遅い** | `おそい` | TRÌ | chậm, (đến) muộn |
-| 2 | **もっと** | `もっと` | - | thêm |
-| 3 | **方** | `かた` | PHƯƠNG | -- dạng kính ngữ của 人 (ひと) --, cách làm |
-| 4 | **止まる** | `とまる` | CHỈ | dừng lại |
-| 5 | **まずい** | `まずい` | - | khủng khiếp (liên quan đến thực phẩm), không ngon miệng, khó chịu (hương vị) |
-| 6 | **灰皿** | `はいざら` | HÔI MÃNH | gạt tàn |
-| 7 | **家庭** | `かてい` | GIA ĐÌNH | nhà, gia đình |
-| 8 | **お酒** | `おさけ` | TỬU | vì lợi ích, rượu |
-| 9 | **自分** | `じぶん` | TỰ PHÂN | chính tôi |
-| 10 | **ボタン** | `ボタン` | - | button |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 25. V(た形) ら、〜 / V(て形) も、〜 (Bài 25)
-- **Chức năng:** **V たら** (Nếu / Sau khi...); **V ても** (Dù... nhưng vẫn...).
-- **Ví dụ:**
-  1. お金（かね）があったら、車（くるま）を買いたいです。 → Nếu có tiền, tôi muốn mua ô tô.
-  2. 雨（あめ）が降（ふ）っても、出（で）かけます。 → Dù trời có mưa, tôi vẫn ra ngoài.
-- **Lỗi thường gặp:** Chia thể điều kiện sai ở tính từ đuôi い (安い → **安かったら** / **安くても**).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `遅い`
+1. *"Giữa bóng đá và bóng chày, bạn thích môn nào hơn?"*
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おそい** · Hán–Việt: **TRÌ** — Nghĩa: **chậm, (đến) muộn**
+<summary>Xem đáp án</summary>
+サッカーと 野球（やきゅう）と どちらが 好（す）きですか。
 </details>
 
-2. **Việt → Nhật:** *thêm*
+2. *"Trong gia đình tôi, bố là người cao nhất."*
 <details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **もっと** (`もっと`)
+<summary>Xem đáp án</summary>
+家族（かぞく）の 中（なか）で 父（ちち）が いちばん 背（せ）が 高（たか）いです。
 </details>
 
-3. **Nhật → Việt:** `方`
+3. *"Tôi ngồi ở đây có được không?"* (Xin phép)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かた** · Hán–Việt: **PHƯƠNG** — Nghĩa: **-- dạng kính ngữ của 人 (ひと) --, cách làm**
+<summary>Xem đáp án</summary>
+ここに 座（すわ）っても いいですか。
 </details>
 
-4. **Việt → Nhật:** *dừng lại*
+4. *"Không được hút thuốc trong phòng này."* (Cấm đoán)
 <details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **止まる** (`とまる`) · Hán–Việt: **CHỈ**
+<summary>Xem đáp án</summary>
+この 部屋（へや）で たばこを 吸（す）っては いけません。
 </details>
 
-5. **Nhật → Việt:** `まずい`
+5. *"Anh trai tôi đang làm việc ở một công ty tại Tokyo."* (Trạng thái `〜ています`)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まずい** — Nghĩa: **khủng khiếp (liên quan đến thực phẩm), không ngon miệng, khó chịu (hương vị)**
-</details>
-
-6. **Việt → Nhật:** *gạt tàn*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **灰皿** (`はいざら`) · Hán–Việt: **HÔI MÃNH**
-</details>
-
-7. **Nhật → Việt:** `家庭`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かてい** · Hán–Việt: **GIA ĐÌNH** — Nghĩa: **nhà, gia đình**
-</details>
-
-8. **Việt → Nhật:** *vì lợi ích, rượu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お酒** (`おさけ`) · Hán–Việt: **TỬU**
-</details>
-
-9. **Nhật → Việt:** `自分`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じぶん** · Hán–Việt: **TỰ PHÂN** — Nghĩa: **chính tôi**
-</details>
-
-10. **Việt → Nhật:** *button*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ボタン** (`ボタン`)
+<summary>Xem đáp án</summary>
+兄（あに）は 東京（とうきょう）の 会社（かいしゃ）で 働（はたら）いています。
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Bài tập thực chiến / Thi thử bấm giờ (60–90p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Nhịp độ tăng tốc (Ngày 67–68):** Kết hợp thi thử bấm giờ thật với luyện tốc độ phản xạ nghe (Shadowing/Retelling) và đọc trơn tự nhiên (*Tadoku Level 1*) để tăng sức bền trước chuỗi 4 đề cuối (Đề 7–10).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+### Nhiệm vụ 1 — Thi thử bấm giờ Đề 05 & Đề 06 (45 phút / đề)
+- [ ] **Ngày 67 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 05](../10_Mock_Exams/de-thi-thu-n5-so-05.md) *(Chủ đề: Gia đình, Sở thích & So sánh)*.
+- [ ] **Ngày 68 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 06](../10_Mock_Exams/de-thi-thu-n5-so-06.md) *(Chủ đề: Thể て, Yêu cầu, Xin phép & Cấm đoán)*.
+- [ ] Cập nhật điểm ngay vào [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md).
+
+### Nhiệm vụ 2 — Shadowing & Retelling 5 đoạn nghe + Đọc *Tadoku Level 1* (30–40p)
+- [ ] **Shadowing & Retelling (20p):** Chọn **5 đoạn Audio MP3** hay nhất (hoặc từng sai) từ Phần 3 của Đề 01–06 (hoặc Audio *Irodori Starter*):
+  - Nghe và nói đuổi (**Shadowing**) 2 lượt liền không nhìn chữ.
+  - Dừng băng, tự kể lại nội dung đoạn hội thoại (**Retelling**) bằng 2–3 câu tiếng Nhật của riêng mình (`男の人は 〜と言いました。でも、女の人は 〜。`).
+- [ ] **Đọc mở rộng *Tadoku Level 1* (15–20p):** Đọc liền mạch 2–3 truyện ngắn *Tadoku Level 1* (quy tắc vàng Tadoku: **KHÔNG tra từ điển**, đoán nghĩa qua ngữ cảnh và tranh minh họa để luyện phản xạ đọc thẳng bằng tiếng Nhật, không dịch thầm sang tiếng Việt).
+- [ ] Nếu muốn ôn thêm đọc hiểu chuẩn đề thi, đọc lại 2 bài cuối tại [5 Bài Đọc N5](../05_Reading/doc-hieu-n5-5-doan-ngan.md).
+
+---
+
+## Bước 2: Bảng Tổng hợp / Ma trận Chiến lược (30p)
+
+### Bảng phân tích điểm 3 kỹ năng & Chiến thuật vượt mốc 80 điểm (Đề 05 & 06)
+
+| Kỹ năng / Phần thi | Điểm tối đa | Điểm Đề 05 | Điểm Đề 06 | Mục tiêu chặng 5–6 | Chiến thuật tránh bẫy chuyên sâu (So sánh & Thể `て`) |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Phần 1: Chữ Hán & Từ vựng** | 30đ | `___` | `___` | ≥ 24đ (8/10) | Phân biệt rõ xưng hô **gia đình mình** (`父・母・兄・姉・弟・妹`) và **gia đình người khác** (`お父さん・お母さん・お兄さん・お姉さん`). |
+| **Phần 2: Ngữ pháp & Đọc hiểu** | 40đ | `___` | `___` | ≥ 32đ (10/12) | Nắm chắc 5 chức năng của thể `て`: liệt kê (`〜て、〜て`), yêu cầu (`〜てください`), xin phép (`〜てもいいですか`), cấm đoán (`〜てはいけません`), tiếp diễn/trạng thái (`〜ています`). |
+| **Phần 3: Nghe hiểu MP3** | 30đ | `___` | `___` | ≥ 24đ (6–7/8) | Trong câu hỏi so sánh và xin phép, để ý câu trả lời gián tiếp: `すみません、ちょっと…` (= không được phép), `〜のほうが いいですね` (= chọn phương án đó). |
+| **TỔNG ĐIỂM** | **100đ** | **`___`** | **`___`** | **≥ 80đ** | *Đạt ≥ 80đ ở Đề 05 hoặc 06 là tín hiệu cực tốt cho chuỗi 4 đề cuối!* |
+
+### Bảng phân biệt nhanh 3 mẫu so sánh N5 hay dính bẫy
+
+| Loại so sánh | Cấu trúc chuẩn | Ví dụ mẫu | Lỗi hay mắc |
+| :--- | :--- | :--- | :--- |
+| **So sánh hơn (A hơn B)** | `A は B より [Tính từ] です` | `バスより 電車のほうが 速いです。` | Đảo ngược `より` và `のほうが` làm ngược nghĩa câu |
+| **Câu hỏi chọn 1 trong 2** | `A と B と どちらが [Tính từ] ですか` | `夏と 冬と どちらが 好きですか。` | Dùng nhầm `どれ` thay vì **`どちら`** cho 2 vật |
+| **So sánh nhất (≥ 3 vật)** | `[Phạm vi] の中で 何／どこ／だれ が いちばん〜` | `日本の 料理の中で すしが いちばん 好きです。` | Dùng `どちら` cho từ 3 đối tượng trở lên |
+
+---
+
+## Bước 3: Luyện Nói / Roleplay đầu ra & Prompt AI Giám khảo (45p)
+
+### Đề luyện nói chủ đề Đề 05 & 06 (25p tự nói + 20p phỏng vấn AI)
+- **Đề 1 (90 giây):** Giới thiệu gia đình bạn (`わたしの 家族（かぞく）`) — nhà có mấy người, từng người làm nghề gì/đang sống ở đâu, ai nấu ăn ngon nhất, ai bận nhất?
+- **Đề 2 (60 giây):** Nêu 3 quy tắc ở thư viện hoặc lớp học bằng đủ 3 mẫu: `〜てください`, `〜てもいいです`, `〜てはいけません`.
+- **Thực hành đối thoại xin phép & nhờ vả:** Ôn Tình huống 5 & 6 tại [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI Giám khảo luyện Retelling & Phỏng vấn N5</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 67–68.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo luyện thi nói JLPT N5.
+Hãy thực hiện cùng mình 2 vòng kiểm tra:
+- Vòng 1 (Retelling): Bạn kể một đoạn hội thoại ngắn (4-5 câu tiếng Nhật N5, có Hiragana cho chữ Hán) về chủ đề gia đình hoặc sở thích/so sánh. Mình sẽ tóm tắt lại nội dung đó bằng 2-3 câu tiếng Nhật của riêng mình, rồi bạn chấm độ chính xác thông tin và ngữ pháp.
+- Vòng 2 (Phản xạ tình huống thể て): Bạn đưa 3 tình huống đời sống (ví dụ: muốn mở cửa sổ trong phòng lạnh, muốn nhờ bạn chỉ đường, muốn nhắc bạn không được chụp ảnh ở bảo tàng) để mình tự đặt câu xin phép / yêu cầu / cấm đoán tự nhiên nhất.
+Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji. Bắt đầu Vòng 1 ngay!
 ```
 </details>
+
+---
+
+## Bước 4: Mổ xẻ lỗi sai & Cổng chốt buổi (20p)
+
+### 5 lỗi "kinh điển" ở chủ đề Gia đình, So sánh & Thể `て`
+
+Tự tìm lỗi trong 5 câu sau trước khi mở đáp án:
+
+1. Nói với đồng nghiệp về bố của mình: `わたしの お父（とう）さんは 銀行員（ぎんこういん）です。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** Khi nói về người nhà **của mình** với người ngoài, phải dùng khiêm nhường ngữ gia đình: **`父（ちち）`** (không dùng `お父さん`).
+- **Câu đúng:** `わたしの 父（ちち）は 銀行員（ぎんこういん）です。`
+</details>
+
+2. `りんご と みかん と どれが 好（す）きですか。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** So sánh đúng **2 đối tượng** (`りんご` và `みかん`) phải dùng **`どちら`** (không dùng `どれ`).
+- **Câu đúng:** `りんご と みかん と どちらが 好（す）きですか。`
+</details>
+
+3. `田中（たなか）さんは もう 結婚（けっこん）しました。` vs `結婚（けっこん）しています。`
+<details>
+<summary>Xem phân tích sắc thái</summary>
+- **Lưu ý bẫy N5:** Để nói trạng thái hiện tại *"Anh Tanaka đã kết hôn rồi (đang có gia đình)"*, tiếng Nhật dùng **`結婚（けっこん）しています`**. Tương tự: *"Tôi biết người đó"* là **`知（し）っています`** (nhưng phủ định là **`知（し）りません`**, KHÔNG nói `知っていません`!).
+</details>
+
+4. `ここに 名前（なまえ）を 書（か）いては いいですか。`
+<details>
+<summary>Xem phân tích lỗi & câu đúng</summary>
+- **Lỗi:** Lẫn lộn giữa xin phép (`〜ても いいですか`) và cấm đoán (`〜ては いけません`).
+- **Câu đúng:** `ここに 名前（なまえ）を 書（か）いても いいですか。`
+</details>
+
+5. `コーヒーより お茶（ちゃ）が 好（す）きです。` *(Có thiếu gì không?)*
+<details>
+<summary>Xem phân tích chuẩn đề thi JLPT</summary>
+- **Phân tích:** Trong văn nói đôi khi bỏ `のほうが`, nhưng trong đề thi ngữ pháp JLPT N5, mẫu chuẩn đi cặp với `〜より` luôn là **`〜のほうが`**.
+- **Câu chuẩn:** `コーヒーより お茶（ちゃ）のほうが 好（す）きです。`
+</details>
+
+### Cổng chốt buổi
+- [ ] Ghi toàn bộ câu sai của Đề 05 & 06 vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] Nghỉ ngơi đủ giấc để chuẩn bị cho **cuộc tổng diễn tập lớn nhất khóa học** ở Ngày 69–70: **Đề thi thử N5 số 7, 8, 9, 10**!
 
 ---
 

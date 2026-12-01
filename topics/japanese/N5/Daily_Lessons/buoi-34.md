@@ -2,216 +2,239 @@
 
 [← Ngày 33](./buoi-33.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 35 →](./buoi-35.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 14 (**Ngày B**) — Luyện chia nhanh 50 động từ sang thể `て` không vấp.
+> **Mục tiêu trọng tâm:** Minna Bài 14 (**Ngày B**) — **Luyện phản xạ chia tốc độ 50 động từ sang thể `て` không vấp** (mục tiêu dưới 2 giây/từ) + Mở rộng mẫu đề nghị giúp đỡ `Vましょうか`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, xử lý hết thẻ đến hạn của Ngày 33.
+- [ ] Đọc nhẩm lại bài vè thể `て` 3 lần, sau đó phản xạ 5 câu từ Ngày 33 trong 5 giây/câu:
 
----
-
-## 2. Kiến thức Trọng tâm (16 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **今** | `いま` | KIM | bây giờ |
-| 2 | **今朝** | `けさ` | KIM TRIÊU | sáng nay |
-| 3 | **今月** | `こんげつ` | KIM NGUYỆT | tháng này |
-| 4 | **今週** | `こんしゅう` | KIM CHU | tuần này |
-| 5 | **今晩** | `こんばん` | KIM VÃN | tối nay |
-| 6 | **本当** | `ほんとう` | BẢN ĐƯƠNG | có thật |
-| 7 | **春** | `はる` | XUÂN | mùa xuân |
-| 8 | **朝御飯** | `あさごはん` | TRIÊU NGỰ PHẠN | bữa sáng |
-| 9 | **目** | `め` | MỤC | mắt |
-| 10 | **黄色い** | `きいろい` | HOÀNG SẮC | màu vàng |
-| 11 | **バター** | `バター` | - | bơ |
-| 12 | **飲み物** | `のみもの` | ẨM VẬT | đồ uống |
-| 13 | **スカート** | `スカート` | - | váy |
-| 14 | **少し** | `すこし` | THIỂU | ít |
-| 15 | **文章** | `ぶんしょう` | VĂN CHƯƠNG | câu, văn bản |
-| 16 | **汚い** | `きたない` | Ô | bẩn thỉu, ô uế |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **今** | **KIM** | 4 | `こん, きん` | `いま` | Bây giờ |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 15. V て ください (Bài 14)
-- **Chức năng:** Yêu cầu, nhờ vả hoặc hướng dẫn lịch sự ("Xin hãy...").
-- **Ví dụ:**
-  1. ここに名前（なまえ）を書（か）いてください。 → Xin hãy viết tên vào đây.
-  2. もう一度（いちど）ゆっくり話（はな）してください。 → Xin hãy nói chậm lại một lần nữa.
-- **Lỗi thường gặp:** Chia sai thể **て** của động từ nhóm 1 (ví dụ: 行きます → **行って**, không phải ~~行いて~~).
-
-### 16. V て います (Bài 14 & 15)
-- **Chức năng:** (1) Hành động đang diễn ra; (2) Trạng thái kéo dài (nghề nghiệp, nơi ở, kết hôn).
-- **Ví dụ:**
-  1. 今（いま）、雨（あめ）が降（ふ）っています。 → Bây giờ trời đang mưa.
-  2. わたしはハノイに住（す）んでいます。 → Tôi đang sống ở Hà Nội.
-- **Lỗi thường gặp:** Nói ~~ハノイに住みます~~ thay vì **住んでいます** khi nói về nơi đang sinh sống.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `南`
+1. Xin hãy đóng cửa lại.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みなみ** · Hán–Việt: **NAM** — Nghĩa: **Nam**
+<summary>Xem đáp án</summary>
+
+ドアを しめて ください。（ドアを閉めてください。）
 </details>
 
-2. **Ôn lại:** `居る`
+2. Bây giờ trời đang rơi tuyết. (`ゆき` = tuyết)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いる** · Hán–Việt: **CƯ** — Nghĩa: **(khiêm tốn) được (sống), tồn tại**
+<summary>Xem đáp án</summary>
+
+いま ゆきが ふって います。（今雪が降っています。）
 </details>
 
-3. **Ôn lại:** `難しい`
+3. Xin hãy cho tôi xem hộ chiếu. (`みせます` = cho xem)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むずかしい** · Hán–Việt: **NAN** — Nghĩa: **khó khăn**
+<summary>Xem đáp án</summary>
+
+パスポートを みせて ください。（パスポートを見せてください。）
 </details>
 
-4. **Ôn lại:** `降りる`
+4. Xin hãy viết địa chỉ vào đây. (`じゅうしょ` = địa chỉ)
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **GIÁNG** — Nghĩa: **xuống xe**
+<summary>Xem đáp án</summary>
+
+ここに じゅうしょを かいて ください。（ここに住所を書いてください。）
 </details>
 
-5. **Ôn lại:** `お金`
+5. Bây giờ mẹ tôi đang nấu ăn.
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おかね** · Hán–Việt: **KIM** — Nghĩa: **tiền**
-</details>
+<summary>Xem đáp án</summary>
 
-6. **Ôn lại:** `金曜日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きんようび** · Hán–Việt: **KIM DIỆU NHẬT** — Nghĩa: **Thứ sáu**
-</details>
-
-7. **Ôn lại:** `土曜日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どようび** · Hán–Việt: **THỔ DIỆU NHẬT** — Nghĩa: **Thứ bảy**
-</details>
-
-8. **Ôn lại:** `もう`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もう** — Nghĩa: **rồi, lại, hơn thế nữa**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `今`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いま** · Hán–Việt: **KIM** — Nghĩa: **bây giờ**
-</details>
-
-2. **Việt → Nhật:** *sáng nay*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **今朝** (`けさ`) · Hán–Việt: **KIM TRIÊU**
-</details>
-
-3. **Nhật → Việt:** `今月`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こんげつ** · Hán–Việt: **KIM NGUYỆT** — Nghĩa: **tháng này**
-</details>
-
-4. **Việt → Nhật:** *tuần này*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **今週** (`こんしゅう`) · Hán–Việt: **KIM CHU**
-</details>
-
-5. **Nhật → Việt:** `今晩`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こんばん** · Hán–Việt: **KIM VÃN** — Nghĩa: **tối nay**
-</details>
-
-6. **Việt → Nhật:** *có thật*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **本当** (`ほんとう`) · Hán–Việt: **BẢN ĐƯƠNG**
-</details>
-
-7. **Nhật → Việt:** `春`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はる** · Hán–Việt: **XUÂN** — Nghĩa: **mùa xuân**
-</details>
-
-8. **Việt → Nhật:** *bữa sáng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **朝御飯** (`あさごはん`) · Hán–Việt: **TRIÊU NGỰ PHẠN**
-</details>
-
-9. **Nhật → Việt:** `目`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **め** · Hán–Việt: **MỤC** — Nghĩa: **mắt**
-</details>
-
-10. **Việt → Nhật:** *màu vàng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **黄色い** (`きいろい`) · Hán–Việt: **HOÀNG SẮC**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **今** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KIM** · On: `こん, きん` · Kun: `いま` · Nghĩa: **Bây giờ**
+いま ははは りょうりを つくって います。（今母は料理を作っています。）
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+**Tình huống:** Anh Minh thấy bà cụ mang đồ nặng ở nhà ga và đề nghị giúp đỡ. Chú ý cách dùng `Vましょうか` kết hợp với `Vて ください`.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **ミン：** すみません、おおきい にもつですね。**もちましょうか**。
+- **おばあさん：** あら、すみません。じゃあ、おねがいします。
+- **ミン：** いま あめが **ふって** いますね。かさを **かしましょうか**。
+- **おばあさん：** いいえ、だいじょうぶです。かばんの なかに ありますから。
+- **ミン：** そうですか。タクシーを **よびましょうか**。
+- **おばあさん：** ええ、すみません。えきの まえで **とめて** ください。
+- **ミン：** わかりました。ここで ちょっと **まって** ください。すぐ よんで きます。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt & ghi chú ngữ cảnh</summary>
+
+- **Minh:** Xin lỗi, hành lý to quá nhỉ. Để cháu cầm giúp bác nhé?
+- **Bà cụ:** Ôi, ngại quá. Vậy nhờ cháu nhé.
+- **Minh:** Bây giờ trời đang mưa nhỉ. Để cháu cho bác mượn ô nhé?
+- **Bà cụ:** Không sao đâu cháu. Vì trong túi bác có sẵn rồi.
+- **Minh:** Thế ạ. Vậy để cháu gọi taxi giúp bác nhé?
+- **Bà cụ:** Ừ, làm phiền cháu. Cháu bảo xe dừng ở trước ga nhé.
+- **Minh:** Cháu hiểu rồi. Bác đứng đây đợi một chút ạ. Cháu gọi ngay rồi quay lại.
+
+**Điểm cốt lõi:** `Vましょうか` (Để tôi làm giúp bạn nhé?) là câu cửa miệng lịch sự cực kỳ hay dùng trong giao tiếp ở Nhật.
+</details>
+
+---
+
+## Bước 2: Bảng luyện chia tốc độ 50 Động từ sang thể `て` & Từ vựng bổ trợ (45p)
+
+### 2.1. Từ vựng bổ trợ Bài 14 (Nhóm động từ giao tiếp đời thường)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+|---:|---|---|---|---|---|
+| 1 | みせます (II) | 見せます | KIẾN | cho xem | しゃしんを みせて ください (cho tôi xem ảnh) |
+| 2 | おしえます (II) | 教えます | GIÁO | dạy, chỉ (đường, địa chỉ) | じゅうしょを おしえて ください (chỉ tôi địa chỉ) |
+| 3 | すわります (I) | 座ります | TỌA | ngồi | ここに すわって ください (mời ngồi ở đây) |
+| 4 | たちます (I) | 立ちます | LẬP | đứng | たって ください (hãy đứng lên) |
+| 5 | はいります (I) | 入ります | NHẬP | bước vào | きっさてんに はいります (vào quán cà phê) |
+| 6 | でます (II) | 出ます | XUẤT | đi ra | へやを でます (ra khỏi phòng) |
+| 7 | コピーします (III) | — | — | photo, sao chép | しりょうを コピーします (photo tài liệu) |
+| 8 | じゅうしょ | 住所 | TRÚ SỞ | địa chỉ | じゅうしょを かきます (viết địa chỉ) |
+| 9 | ちず | 地図 | ĐỊA ĐỒ | bản đồ | ちずを みます (xem bản đồ) |
+| 10 | しお / さとう | 塩 / 砂糖 | DIÊM / SA ĐƯỜNG | muối / đường | しおを とって ください (lấy giùm muối) |
+
+### 2.2. Thử thách Tốc độ: 50 Động từ N5 → Thể `て` (Bấm giờ 2 phút/vòng!)
+
+> **Cách luyện:** Che đáp án, đọc to từng dòng theo thứ tự từ 1 đến 50 (nói luôn thể `て`). Đánh dấu mọi động từ bị khựng quá 2 giây để lặp lại ở Vòng 2 và Vòng 3 cho đến khi **50/50 không vấp**.
+
+| STT | Thể `ます` | Nhóm | STT | Thể `ます` | Nhóm |
+|---:|---|---|---:|---|---|
+| 1 | かいます (mua) | I | 26 | たべます (ăn) | II |
+| 2 | あいます (gặp) | I | 27 | ねます (ngủ) | II |
+| 3 | つかいます (dùng) | I | 28 | あけます (mở) | II |
+| 4 | てつだいます (giúp) | I | 29 | しめます (đóng) | II |
+| 5 | ならいます (học hỏi) | I | 30 | つけます (bật) | II |
+| 6 | まちます (đợi) | I | 31 | とめます (dừng) | II |
+| 7 | もちます (cầm) | I | 32 | みせます (cho xem) | II |
+| 8 | たちます (đứng) | I | 33 | おしえます (dạy/chỉ) | II |
+| 9 | とります (lấy/chụp) | I | 34 | でます (đi ra) | II |
+| 10 | ふります (rơi) | I | 35 | かけます (gọi đt) | II |
+| 11 | つくります (làm/tạo) | I | 36 | あげます (tặng) | II |
+| 12 | かえります (về) | I | 37 | みます (xem) | II* |
+| 13 | はいります (vào) | I | 38 | おきます (thức dậy) | II* |
+| 14 | すわります (ngồi) | I | 39 | かります (mượn) | II* |
+| 15 | のみます (uống) | I | 40 | います (có/ở) | II* |
+| 16 | よみます (đọc) | I | 41 | きます (đến) | III |
+| 17 | やすみます (nghỉ) | I | 42 | します (làm) | III |
+| 18 | よびます (gọi) | I | 43 | べんきょうします | III |
+| 19 | あそびます (chơi) | I | 44 | かいものします | III |
+| 20 | しにます (chết) | I | 45 | さんぽします | III |
+| 21 | かきます (viết) | I | 46 | コピーします | III |
+| 22 | ききます (nghe) | I | 47 | けっこんします | III |
+| 23 | はたらきます (làm việc) | I | 48 | いきます (đi) | **I*** |
+| 24 | いそぎます (vội) | I | 49 | けします (tắt) | I |
+| 25 | およぎます (bơi) | I | 50 | はなします (nói) | I |
+
+*(Ghi chú: `II*` là các động từ Nhóm II đặc biệt có âm cột `い` trước `ます`; `I*` ở câu 48 là ngoại lệ duy nhất của Nhóm I.)*
+
+<details>
+<summary>Xem đáp án đầy đủ 50 động từ thể て</summary>
+
+1. かって ｜ 2. あって ｜ 3. つかって ｜ 4. てつだって ｜ 5. ならって
+6. まって ｜ 7. もって ｜ 8. たって ｜ 9. とって ｜ 10. ふって
+11. つくって ｜ 12. かえって ｜ 13. はいって ｜ 14. すわって ｜ 15. のんで
+16. よんで ｜ 17. やすんで ｜ 18. よんで ｜ 19. あそんで ｜ 20. しんで
+21. かいて ｜ 22. きいて ｜ 23. はたらいて ｜ 24. いそいで ｜ 25. およいで
+26. たべて ｜ 27. ねて ｜ 28. あけて ｜ 29. しめて ｜ 30. つけて
+31. とめて ｜ 32. みせて ｜ 33. おしえて ｜ 34. でて ｜ 35. かけて
+36. あげて ｜ 37. みて ｜ 38. おきて ｜ 39. かりて ｜ 40. いて
+41. きて ｜ 42. して ｜ 43. べんきょうして ｜ 44. かいものして ｜ 45. さんぽして
+46. コピーして ｜ 47. けっこんして ｜ 48. **いって** ｜ 49. けして ｜ 50. はなして
+</details>
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Hai điểm ngữ pháp cần nắm vững ở Ngày B
+
+1. **Đề nghị làm giúp ai đó: `Vましょうか`** (Để tôi làm V giúp bạn nhé?)
+   - Dùng khi người nói **chủ động đề nghị** giúp người nghe.
+   - Đáp lại đồng ý: `ええ、おねがいします。` / `すみません、おねがいします。`
+   - Đáp lại từ chối lịch sự: `いいえ、けっこうです。` / `いいえ、だいじょうぶです。`
+
+2. **Trợ từ `が` mô tả hiện tượng tự nhiên (`S が Vて います`)**
+   - Khi miêu tả cảnh vật / thời tiết trước mắt: `あめが ふって います` (Trời đang mưa), `ゆきが ふって います` (Tuyết đang rơi).
+   - Lưu ý phân biệt 2 động từ ngược nghĩa hay nhầm trợ từ:
+     - `きっさてん**に** はいります` (Bước **vào** quán cà phê — dùng **`に`**).
+     - `きっさてん**を** でます` (Bước **ra khỏi** quán cà phê — dùng **`を`**).
+
+### 3.2. Lỗi người Việt hay sai khi chia 50 động từ thể `て`
+
+- **Lỗi 1:** Nhầm **`かえります` (về)** và **`はいります` (vào)** sang Nhóm II (`❌ かえて`, `❌ はいて`) → **Sửa:** Hai từ này đều là **Nhóm I**, chia chuẩn là **`かえって`** và **`はいって`**!
+- **Lỗi 2:** Nhầm **`かします` (cho mượn — Nhóm I)** với **`かります` (mượn — Nhóm II)** → **Sửa:** `かします → かして`, `かります → かりて`.
+- **Lỗi 3:** Đọc `よみます` (đọc) và `よびます` (gọi) đều thành `よんで` nên nhầm nghĩa → **Lưu ý:** Cả hai chia thể `て` đều là **`よんで`**, phải phân biệt bằng ngữ cảnh/danh từ đi kèm (`ほんを よんで` = đọc sách; `タクシーを よんで` = gọi taxi).
+
+### 3.3. Drill nhanh 6 câu (Vận dụng thể `て` & `Vましょうか`)
+
+1. Để tôi giúp bạn làm việc nhé? — Vâng, cảm ơn bạn nhiều.
+2. Xin lỗi, hãy chỉ cho tôi số điện thoại. (`でんわばんごう`)
+3. Để tôi đóng cửa sổ giúp bạn nhé? — Không sao đâu, tôi ổn.
+4. Anh Tanaka bây giờ đang ngồi ở kia. (`あそこに`)
+5. Xin hãy photo giúp tôi tài liệu này. (`この しりょう`)
+6. Để tôi ra nhà ga đón bạn nhé?
+
+<details>
+<summary>Xem đáp án 6 câu Drill</summary>
+
+1. しごとを てつだいましょうか。— ええ、おねがいします。（仕事を手伝いましょうか。— ええ、お願いします。）
+2. すみませんが、でんわばんごうを おしえて ください。（すみませんが、電話番号を教えてください。）
+3. まどを しめましょうか。— いいえ、だいじょうぶです。（窓を閉めましょうか。— いいえ、大丈夫です。）
+4. たなかさんは いま あそこに すわって います。（田中さんは今あそこに座っています。）
+5. この しりょうを コピーして ください。（この資料をコピーしてください。）
+6. えきへ むかえに いきましょうか。（駅へ迎えに行きましょうか。）
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Thử thách Chia 50 động từ 3 vòng bấm giờ (25p):**
+  - Vòng 1: Chia theo thứ tự 1 → 50, ghi lại thời gian.
+  - Vòng 2: Chia ngược từ 50 → 1 để tránh nhớ vẹt theo vị trí.
+  - Vòng 3: Bốc ngẫu nhiên 20 từ, mỗi từ phải bật miệng ra cả cụm `Vて ください` hoặc `Vて います` trong 3 giây.
+- **Nghe & Shadowing (20p):** Nghe lại đoạn hội thoại Bước 1 hoặc Audio Minna Bài 14 (phần Mondai Nghe hiểu), bắt chước ngữ điệu lên giọng dịu dàng của `～ましょうか`.
+- **Nói Roleplay (20p):** Tự đóng 2 vai trong 3 tình huống: (1) Khách hỏi đường đi nhà ga, (2) Đồng nghiệp đề nghị giúp photo tài liệu, (3) Trời mưa cho bạn mượn ô.
+- **Chốt sổ lỗi (15p):** Lọc ra **Top 5 động từ bạn dễ chia nhầm nhất** trong bảng 50 từ, viết to vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và tạo thẻ Anki riêng cho 5 từ đó.
+
+<details>
+<summary>🤖 Copy Prompt AI luyện phản xạ thể て Ngày 34</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 34.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình luyện tốc độ chia 50 động từ sang thể て (Minna Bài 14 - Ngày B) và mẫu Vましょうか.
+Hãy làm bài test phản xạ tương tác với mình:
+1. Gửi cho mình 10 động từ thể ます (trộn ngẫu nhiên Nhóm I, Nhóm II thường, Nhóm II đặc biệt như みます/かります/おきます, Nhóm III và いきます/かえります/はいります).
+2. Chờ mình trả lời cả 10 động từ sang thể て kèm 1 câu ví dụ ngắn, rồi chấm điểm % chính xác và chỉ ra đúng quy tắc của những từ mình sai.
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. Chọn đáp án chia thể `て` **ĐÚNG** cho cả 3 động từ: `かえります` / `かります` / `いきます`
+   A. かえて / かって / いいて
+   B. かえって / かりて / いって
+   C. かえって / かって / いって
+   D. かえて / かりて / いって
+2. Chọn trợ từ đúng: `きっさてん（　） でます。`
+   A. に　　B. で　　C. を　　D. へ
+3. Chọn câu phản hồi tự nhiên cho `にもつを もちましょうか。`:
+   A. ええ、もちます。
+   B. ええ、おねがいします。
+   C. いいえ、もちましょう。
+   D. はい、もって います。
+4. Chia sang thể `て`: `いそぎます` → `＿＿＿＿` ｜ `おきます` (thức dậy) → `＿＿＿＿`
+5. Dịch sang tiếng Nhật: "Xin hãy ngồi ở đây và đợi một chút." (Viết 2 câu ngắn dùng `てください`).
+
+<details>
+<summary>Xem đáp án Mini-Test Ngày 34</summary>
+
+1. **B (`かえって / かりて / いって`)** — `かえります` là Nhóm I, `かります` là Nhóm II đặc biệt, `いきます` là ngoại lệ Nhóm I.
+2. **C (`を`)** — Ra khỏi địa điểm dùng `を でます`.
+3. **B (`ええ、おねがいします`)** — Nhận lời đề nghị giúp đỡ lịch sự.
+4. **`いそいで`** ｜ **`おきて`**.
+5. `ここに すわって ください。ちょっと まって ください。`（ここに座ってください。ちょっと待ってください。）
 </details>
 
 ---

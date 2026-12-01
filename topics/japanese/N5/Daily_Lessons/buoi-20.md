@@ -2,206 +2,199 @@
 
 [← Ngày 19](./buoi-19.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 21 →](./buoi-21.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 7 (**Ngày B**) — Luyện đặt 20 câu mới + *Irodori Starter* Bài 7–8.
+> **Mục tiêu trọng tâm:** Minna Bài 7 (**Ngày B**) — Nắm chắc mẫu **`もう V-ました / まだです`**, cách hỏi nghĩa từ vựng (`"～"は 日本語で 何ですか`), xưng hô gia đình mình vs gia đình người khác + **Luyện đặt 20 câu mới** & thực hành **Irodori Starter Bài 7–8** (Chủ đề nhà cửa, mời khách & đời sống thường ngày).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **13 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Xả sạch thẻ Bài 7 (Ngày A) và 4 Kanji `人・父・母・子`.
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Nói to 5 câu sau trong 5 giây/câu rồi mở đáp án kiểm tra.
 
----
+1. Người Nhật ăn cơm bằng đũa.
+2. Tôi đã nhận được hoa từ mẹ vào ngày sinh nhật.
+3. Anh Minh đã cho tôi mượn chiếc ô. *(Chuyển về góc nhìn `わたしは`!)*
+4. Tôi học tiếng Nhật từ cô giáo Sato.
+5. Hôm qua tôi đã gọi điện thoại cho công ty.
 
-## 2. Kiến thức Trọng tâm (13 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **百** | `ひゃく` | BÁ | trăm |
-| 2 | **八百屋** | `やおや` | BÁT BÁ ỐC | người bán rau |
-| 3 | **しかし** | `しかし` | - | tuy nhiên, nhưng |
-| 4 | **全部** | `ぜんぶ` | TOÀN BỘ | tất cả, toàn bộ |
-| 5 | **ボールペン** | `ボールペン` | - | bút bi |
-| 6 | **余り** | `あまり` | DƯ | không nhiều lắm, dư thừa |
-| 7 | **掃除** | `そうじ (する)` | TẢO TRỪ | lau chùi, quét dọn |
-| 8 | **足; 脚** | `あし` | TÚC CƯỚC | chân |
-| 9 | **地図** | `ちず` | ĐỊA ĐỒ | một bản đồ |
-| 10 | **そこ** | `そこ` | - | chỗ đó, đáy, đế |
-| 11 | **おじいさん** | `おじいさん` | - | ông nội, nam công dân cao tuổi |
-| 12 | **可愛い** | `かわいい` | KHẢ ÁI | dễ thương, đáng yêu |
-| 13 | **皆さん** | `みなさん` | GIAI | tất cả các bạn, mọi người |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **百** | **BÁ** | 6 | `ひゃく, びゃく` | `もも` | Trăm |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 9. N1（người）に N2 を あげます / もらいます (Bài 7)
-- **Chức năng:** Diễn tả hành động cho/tặng (**あげます**) và nhận (**もらいます**).
-- **Ví dụ:**
-  1. わたしは母（はは）に花（はな）をあげました。 → Tôi đã tặng hoa cho mẹ.
-  2. わたしは先生（せんせい）に辞書（じしょ）をもらいました。 → Tôi đã nhận được từ điển từ thầy/cô.
-- **Lỗi thường gặp:** Dùng **あげます** khi người khác cho *mình* — trường hợp người khác cho mình phải dùng **くれます** (Bài 24).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `椅子`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いす** · Hán–Việt: **Ỷ TỬ** — Nghĩa: **ghế**
-</details>
+<summary>Xem đáp án phản xạ (Ôn Ngày 19)</summary>
 
-2. **Ôn lại:** `お母さん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おかあさん** · Hán–Việt: **MẪU** — Nghĩa: **mẹ (trang trọng)**
-</details>
-
-3. **Ôn lại:** `お菓子`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おかし** · Hán–Việt: **QUẢ TỬ** — Nghĩa: **bánh kẹo, đồ ngọt, đồ ăn nhẹ**
-</details>
-
-4. **Ôn lại:** `伯父; 叔父さん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おじさん** · Hán–Việt: **BÁ PHỤ THÚC PHỤ** — Nghĩa: **chú, người đàn ông trung niên**
-</details>
-
-5. **Ôn lại:** `聞く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, hỏi**
-</details>
-
-6. **Ôn lại:** `食堂`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょくどう** · Hán–Việt: **THỰC ĐƯỜNG** — Nghĩa: **nhà ăn, phòng ăn**
-</details>
-
-7. **Ôn lại:** `新聞`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんぶん** · Hán–Việt: **TÂN VĂN** — Nghĩa: **báo**
-</details>
-
-8. **Ôn lại:** `食べ物`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たべもの** · Hán–Việt: **THỰC VẬT** — Nghĩa: **thực phẩm**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `百`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひゃく** · Hán–Việt: **BÁ** — Nghĩa: **trăm**
-</details>
-
-2. **Việt → Nhật:** *người bán rau*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **八百屋** (`やおや`) · Hán–Việt: **BÁT BÁ ỐC**
-</details>
-
-3. **Nhật → Việt:** `しかし`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しかし** — Nghĩa: **tuy nhiên, nhưng**
-</details>
-
-4. **Việt → Nhật:** *tất cả, toàn bộ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **全部** (`ぜんぶ`) · Hán–Việt: **TOÀN BỘ**
-</details>
-
-5. **Nhật → Việt:** `ボールペン`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ボールペン** — Nghĩa: **bút bi**
-</details>
-
-6. **Việt → Nhật:** *không nhiều lắm, dư thừa*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **余り** (`あまり`) · Hán–Việt: **DƯ**
-</details>
-
-7. **Nhật → Việt:** `掃除`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そうじ (する)** · Hán–Việt: **TẢO TRỪ** — Nghĩa: **lau chùi, quét dọn**
-</details>
-
-8. **Việt → Nhật:** *chân*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **足; 脚** (`あし`) · Hán–Việt: **TÚC CƯỚC**
-</details>
-
-9. **Nhật → Việt:** `地図`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちず** · Hán–Việt: **ĐỊA ĐỒ** — Nghĩa: **một bản đồ**
-</details>
-
-10. **Việt → Nhật:** *chỗ đó, đáy, đế*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **そこ** (`そこ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **百** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **BÁ** · On: `ひゃく, びゃく` · Kun: `もも` · Nghĩa: **Trăm**
+1. 日本人（にほんじん）は はしで ごはんを 食（た）べます。
+2. 誕生日（たんじょうび）に 母（はは）に 花（はな）を もらいました。
+3. わたしは ミンさんに 傘（かさ）を 借（か）りました。
+4. わたしは 佐藤（さとう）先生（せんせい）に 日本語（にほんご）を 習（なら）います。
+5. きのう 会社（かいしゃ）に 電話（でんわ）を かけました。
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc to đoạn hội thoại 3 lần. Chú ý 2 mẫu mới cực hay dùng trong giao tiếp hằng ngày: **`もう ～ましたか` / `いいえ、まだです`** (đã ~ chưa / chưa đâu) và **`「～」は 日本語で 何ですか`** ("~" trong tiếng Nhật là gì?).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Bối cảnh:** Anh Minh đến chơi nhà đồng nghiệp Nhật (kết hợp Minna Bài 7 và ngữ cảnh mời khách của *Irodori Starter* Bài 7–8).
+
+- **ミン：** ごめんください！
+- **山田（やまだ）：** いらっしゃい。どうぞ お上（あ）がりください。
+- **ミン：** 失礼（しつれい）します。これ、ベトナムの お土産（みやげ）です。どうぞ。
+- **山田：** わあ、ありがとうございます！ あ、ミンさん、**もう** 昼（ひる）ごはんを 食（た）べましたか。
+- **ミン：** いいえ、**まだです**。これから 食べます。
+- **山田：** じゃ、いっしょに 食べましょう。コーヒーは いかがですか。
+- **ミン：** いただきます。あ、すみません、英語（えいご）の 「Thank you」は 日本語（にほんご）**で** 何（なん）ですか。
+- **山田：** 「ありがとう」ですよ。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt & ghi chú ngữ cảnh</summary>
+
+- **Minh:** Xin phép, có ai ở nhà không ạ!
+- **Yamada:** Chào mừng cậu đến chơi. Mời cậu vào nhà.
+- **Minh:** Xin phép làm phiền. Đây là chút quà Việt Nam. Xin gửi anh.
+- **Yamada:** Ôi, cảm ơn cậu nhiều! À Minh này, cậu đã ăn trưa chưa?
+- **Minh:** Chưa ạ. Chút nữa tôi mới ăn.
+- **Yamada:** Vậy cùng ăn nhé. Cậu dùng cà phê nhé?
+- **Minh:** Xin cảm ơn (tôi xin phép dùng). À xin lỗi, từ "Thank you" trong tiếng Anh sang tiếng Nhật là gì ạ?
+- **Yamada:** Là "ありがとう" đấy!
+
+**Ghi chú văn hóa (Irodori Bài 7–8):** Khi bước vào nhà người Nhật, nói `ごめんください` (bấm chuông/gọi cửa), khi được mời `どうぞ お上がりください` thì đáp `失礼します` rồi mới tháo giày bước lên sàn.
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Mở rộng Thực chiến (45p)
+
+### 2.1. Bảng Xưng hô Gia đình & Từ vựng giao tiếp Bài 7 (Ngày B)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ thực tế |
+| :-: | :--- | :---: | :--- | :--- | :--- |
+| 1 | かぞく / ごかぞく | 家族 / ご家族 | GIA TỘC | gia đình (mình) / (người khác) | ご家族は 何人（なんにん）ですか *(gia đình bạn có mấy người?)* |
+| 2 | ちち / おとうさん | 父 / お父さん | PHỤ | bố (mình) / bố (người khác) | 父は 会社員（かいしゃいん）です *(bố tôi là nhân viên công ty)* |
+| 3 | はは / おかあさん | 母 / お母さん | MẪU | mẹ (mình) / mẹ (người khác) | お母さんは お元気（げんき）ですか *(mẹ bạn có khỏe không?)* |
+| 4 | あに / おにいさん | 兄 / お兄さん | HUYNH | anh trai (mình) / (người khác) | 兄に パソコンを もらいました *(nhận máy tính từ anh trai)* |
+| 5 | あね / おねえさん | 姉 / お姉さん | TỶ | chị gái (mình) / (người khác) | 姉に 電話をかけます *(gọi điện cho chị gái)* |
+| 6 | おとうと / おとうとさん | 弟 / 弟さん | ĐỆ | em trai (mình) / (người khác) | 弟に 英語を 教えます *(dạy tiếng Anh cho em trai)* |
+| 7 | いもうと / いもうとさん | 妹 / 妹さん | MUỘI | em gái (mình) / (người khác) | 妹に プレゼントを あげます *(tặng quà cho em gái)* |
+| 8 | おっと（しゅじん） / ごしゅじん | 夫（主人） / ご主人 | PHU / CHỦ NHÂN | chồng (mình) / chồng (người khác) | ご主人は どちらですか *(chồng chị ở đâu / làm gì?)* |
+| 9 | つま（かない） / おくさん | 妻（家内） / 奥さん | THÊ / GIA NỘI | vợ (mình) / vợ (người khác) | 妻に 花を あげました *(đã tặng hoa cho vợ)* |
+| 10 | もう | — | — | đã ~ rồi | もう 宿題（しゅくだい）を しました *(đã làm bài tập rồi)* |
+| 11 | まだ | — | — | vẫn chưa | いいえ、まだです *(không, vẫn chưa)* |
+| 12 | これから | — | — | từ bây giờ, sắp sửa | これから 昼ごはんを 食べます *(giờ tôi sắp đi ăn trưa)* |
+
+### 2.2. Bảng Cụm Hội thoại Mở rộng Thực chiến (Minna Bài 7 + Irodori Starter Bài 7–8)
+
+| Cụm tiếng Nhật | Tình huống sử dụng | Nghĩa tiếng Việt |
+| :--- | :--- | :--- |
+| `ごめんください。` | Gõ cửa khi đến nhà người khác | Xin phép, có ai ở nhà không ạ? |
+| `いらっしゃい。` | Chủ nhà chào khách đến chơi | Chào mừng bạn đến chơi! |
+| `どうぞ お上がりください。` | Chủ nhà mời khách bước vào nhà | Mời bạn vào nhà. |
+| `失礼します。` | Khách đáp khi bước vào phòng/nhà | Tôi xin phép (làm phiền). |
+| `～は いかがですか。` | Mời khách đồ ăn/thức uống lịch sự | Bạn dùng ~ nhé? |
+| `いただきます。` | Nói trước khi ăn/uống (hoặc khi nhận mời) | Tôi xin phép dùng ạ! |
+| `ごちそうさまでした。` | Nói sau khi ăn/uống xong | Cảm ơn vì bữa ăn rất ngon! |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Hai điểm ngữ pháp cốt lõi của Ngày B
+
+#### 1. Hỏi việc đã hoàn thành chưa: `もう V-ましたか`
+- **Dùng khi nào?** Hỏi xem ai đó **đã làm xong việc gì chưa** (ăn cơm chưa, làm bài tập chưa, gửi báo cáo chưa, mua vé chưa...).
+- **Công thức:**
+  - Câu hỏi: `もう + V-ましたか。` *(Đã ~ chưa?)*
+  - Trả lời CÓ: `はい、もう V-ました。` *(Rồi, tôi đã ~ rồi.)*
+  - Trả lời CHƯA: `いいえ、まだです。` *(Không, vẫn chưa.)* — có thể thêm `これから V-ます。` *(Bây giờ tôi mới sắp làm.)*
+- **Lỗi sai kinh điển của người Việt:** Trả lời phủ định bằng `いいえ、食べませんでした` ❌!
+  - *(Giải thích: `食べませんでした` nghĩa là "đã không ăn — việc kết thúc rồi, không ăn nữa", còn "chưa ăn — sắp ăn" ở N5 bắt buộc dùng **`いいえ、まだです`** ✅!)*
+
+#### 2. Hỏi cách gọi 1 từ bằng ngôn ngữ khác: `「Từ」は [Ngôn ngữ]で 何ですか`
+- **Dùng khi nào?** Khi muốn hỏi từ này trong tiếng Nhật / tiếng Anh / tiếng Việt nói thế nào.
+- **Công thức:** `「Từ」は 日本語で 何ですか。`
+  - Ví dụ: `「Cảm ơn」は 日本語で 何ですか。` — `「ありがとう」です。`
+
+### 3.2. Bài tập Drill (6 câu thực hành nhanh)
+
+1. *(Trả lời CHƯA + sắp làm)* A: もう レポートを 送（おく）りましたか。 / B: いいえ、...。これから ...。
+2. *(Trả lời RỒI)* A: もう 新幹線（しんかんせん）の 切符（きっぷ）を 買（か）いましたか。 / B: はい、...。
+3. *(Chọn xưng hô đúng)* Nói với đồng nghiệp về anh trai của **mình**: `（兄 / お兄さん）は 銀行員です。`
+4. *(Chọn xưng hô đúng)* Hỏi về em gái của **anh Tanaka**: `田中さんの （妹 / 妹さん）は 学生ですか。`
+5. *(Đặt câu hỏi nghĩa tiếng Nhật)* Hỏi xem "Xin lỗi" trong tiếng Nhật nói là gì.
+6. *(Sửa lỗi sai)* ❌ `A: もう 宿題を しましたか。 — B: いいえ、しませんでした。これから します。` → ✅ ...
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. いいえ、**まだです**。これから 送（おく）ります。
+2. はい、**もう 買（か）いました**。
+3. **兄（あに）**は 銀行員（ぎんこういん）です。 *(Gia đình mình nói với người ngoài dùng dạng khiêm nhường `兄`)*
+4. 田中さんの **妹（いもうと）さん**は 学生（がくせい）ですか。 *(Gia đình người khác dùng dạng tôn trọng có `さん`)*
+5. 「Xin lỗi」は 日本語（にほんご）で 何（なん）ですか。
+6. B: いいえ、**まだです**。これから します。 *(Không dùng `しませんでした` cho ý "vẫn chưa làm")*
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng — Thử thách 20 câu mới & Irodori Bài 7–8 (80p)
+
+- **Nghe & Shadowing Irodori Starter Bài 7–8 (20p):** Mở *Irodori Starter* Bài 7 (Chủ đề nhà cửa/phòng ốc) & Bài 8 (Mời khách đến nhà chơi). Nghe và nhại lại các cụm đón tiếp khách (`ごめんください・いらっしゃい・どうぞ お上がりください・いかがですか・いただきます`).
+- **Thử thách Viết — Luyện đặt 20 câu mới (35p):** Tự đặt **20 câu tiếng Nhật hoàn toàn mới** (không chép lại sách), chia đều 4 nhóm (mỗi nhóm 5 câu) để ép não bật phản xạ tự do:
+  1. **5 câu dùng `で` (công cụ / ngôn ngữ):** ăn bằng đũa/thìa, cắt bằng kéo, gửi bằng email, viết bằng tiếng Nhật/Việt...
+  2. **5 câu nhóm CHO (`あげます・かします・おしえます・かけます`):** tặng quà cho bố/mẹ/em, cho bạn mượn sách, dạy tiếng Việt cho bạn Nhật...
+  3. **5 câu nhóm NHẬN (`もらいます・かります・ならいます`):** nhận quà từ ai, mượn sách từ thư viện (`から`), học tiếng Nhật từ ai...
+  4. **5 câu hỏi–đáp `もう ～ましたか / まだです` & xưng hô gia đình:** kết hợp đầy đủ các thành viên `父・母・兄・姉・弟・妹`.
+- **Nói Output (15p):** Đọc to toàn bộ 20 câu bạn vừa đặt (mỗi câu đọc liền mạch không ngập ngừng).
+- **Chốt lỗi sai (10p):** Mọi câu bị sai chiều cho–nhận hoặc nhầm xưng hô gia đình ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và tham khảo các câu hỏi tương tự trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+
+<details>
+<summary>Prompt AI chấm trọn bộ 20 câu mới của bạn</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 20.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5 kỹ tính. Tôi vừa tự đặt 20 câu tiếng Nhật mới thuộc phạm vi Minna Bài 1–7. Hãy giúp tôi:
+1. Chấm từng câu (đánh dấu ✅ nếu đúng, ❌ nếu sai và giải thích ngắn gọn bằng tiếng Việt).
+2. Kiểm tra đặc biệt kỹ: trợ từ で (công cụ/ngôn ngữ), chiều cho–nhận に/から, cách dùng もう/まだです, và phân biệt tên gọi gia đình mình (父・母・兄・姉) vs gia đình người khác (お父さん・お母さん...).
+3. Cuối cùng, tổng kết 2 điểm yếu lớn nhất tôi cần sửa ngay trước khi sang Bài 8.
+
+20 câu của tôi:
+[Dán 20 câu tiếng Nhật của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+> **Quy tắc qua cổng:** Đạt **≥ 4/5 câu** (không mở sách) để sang Bài 8 (Tính từ) ở Ngày 21.
+
+**Câu 1 (Trắc nghiệm):** `A: もう 昼ごはんを 食べましたか。` — `B: いいえ、（　）。これから 食べます。`
+- A. 食べませんでした
+- B. 食べません
+- C. まだです
+- D. もうです
+
+**Câu 2 (Trắc nghiệm):** Khi giới thiệu mẹ của **chính mình** với sếp người Nhật, bạn nói thế nào?
+- A. これは わたしの お母さんです。
+- B. これは わたしの 母です。
+- C. これは わたしの お父さんです。
+- D. これは わたしの 妻です。
+
+**Câu 3 (Trắc nghiệm):** `「ありがとう」は 英語（　） 何ですか。` — Điền trợ từ đúng:
+- A. に
+- B. を
+- C. へ
+- D. で
+
+**Câu 4 (Dịch Việt → Nhật):** Anh đã gửi email cho công ty chưa? — Rồi, tôi đã gửi rồi.
+
+**Câu 5 (Dịch Việt → Nhật):** Mời bạn dùng trà nhé? — Vâng, tôi xin phép dùng ạ.
+
+<details>
+<summary>Xem đáp án & giải thích Mini-Test</summary>
+
+1. **C (`まだです`)** — Trả lời "chưa (sắp làm)" cho câu hỏi `もう ～ましたか` luôn dùng `いいえ、まだです`.
+2. **B (`これは わたしの 母です。`)** — Nói về mẹ mình với người ngoài dùng `母（はは）`; `お母さん` dùng khi gọi trực tiếp mẹ mình hoặc nói về mẹ người khác.
+3. **D (`で`)** — Ngôn ngữ sử dụng đi với trợ từ `で` (`英語で`).
+4. もう 会社（かいしゃ）に メールを 送（おく）りましたか。— はい、もう 送りました。
+5. お茶（おちゃ）は いかがですか。— はい、いただきます。
 </details>
 
 ---

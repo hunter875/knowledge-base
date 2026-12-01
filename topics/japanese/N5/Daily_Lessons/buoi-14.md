@@ -2,215 +2,198 @@
 
 [← Ngày 13](./buoi-13.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 15 →](./buoi-15.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 4 (**Ngày B**) — Kể lịch sinh hoạt 1 ngày + *Irodori Starter* Bài 5–6.
+> **Mục tiêu trọng tâm:** Minna Bài 4 (**Ngày B**) — Thành thạo kể lịch sinh hoạt trọn vẹn 1 ngày, nắm chắc 7 thứ trong tuần, cách hỏi số điện thoại & giờ giấc thực chiến qua **Irodori Starter Bài 5–6** (Chủ đề đồ ăn nhẹ, thói quen và lịch trình).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Ôn sạch thẻ từ vựng Bài 4 (Ngày A) và 4 Kanji `日・月・時・分`.
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Nói thành tiếng 5 câu sau trong 5 giây/câu rồi mở đáp án kiểm tra.
 
----
+1. Bây giờ là 7 giờ 40 phút tối.
+2. Bưu điện làm việc từ 9 giờ đến 5 giờ chiều.
+3. Sáng nay tôi đã thức dậy lúc 6 giờ.
+4. Hôm qua tôi đã không làm việc.
+5. Bảo tàng mỹ thuật nghỉ vào thứ Hai.
 
-## 2. Kiến thức Trọng tâm (15 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **先** | `さき` | TIÊN | tương lai, gần đây, trước đó |
-| 2 | **先月** | `せんげつ` | TIÊN NGUYỆT | tháng trước |
-| 3 | **先週** | `せんしゅう` | TIÊN CHU | tuần trước |
-| 4 | **先生** | `せんせい` | TIÊN SINH | giáo viên, giáo sư, bậc thầy, bác sĩ |
-| 5 | **四つ** | `よっつ` | TỨ | bốn điều |
-| 6 | **お～** | `お～` | - | đáng kính ~ (kính trọng) |
-| 7 | **着る** | `きる` | TRƯỚC | mặc vào (quần áo trên thắt lưng), mặc |
-| 8 | **塩** | `しお` | DIÊM | muối |
-| 9 | **つまらない** | `つまらない` | - | nhàm chán, buồn tẻ, không đáng kể |
-| 10 | **売る** | `うる` | MẠI | bán (v.t.) |
-| 11 | **～歳** | `～さい` | TUẾ | ~ tuổi |
-| 12 | **死ぬ** | `しぬ` | TỬ | chết |
-| 13 | **花瓶** | `かびん` | HOA BÌNH | (hoa) bình |
-| 14 | **コート** | `コート` | - | áo khoác, sân (ví dụ: quần vợt) |
-| 15 | **箱** | `はこ` | RƯƠNG | hộp |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **先** | **TIÊN** | 6 | `せん` | `さき, ま.ず` | Trước, Tương Lai |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 4. Thời gian に V ます (Bài 4)
-- **Chức năng:** Diễn tả thời điểm cụ thể thực hiện hành động.
-- **Ví dụ:**
-  1. 毎朝（まいあさ）六時（ろくじ）に起（お）きます。 → Mỗi sáng tôi thức dậy lúc 6 giờ.
-  2. 日曜日（にちようび）に友（とも）だちに会（あ）います。 → Chủ nhật tôi sẽ gặp bạn.
-- **Lỗi thường gặp:** Thêm **に** sau các từ chỉ thời gian tương đối như 今日 (hôm nay), 明日 (ngày mai), 毎日 (mỗi ngày), 今週 (tuần này) — các từ này **không đi với に**.
-
-### 5. Địa điểm へ 行きます / 来ます / 帰ります (Bài 5)
-- **Chức năng:** Diễn tả phương hướng di chuyển (đi / đến / về đâu).
-- **Ví dụ:**
-  1. 来月（らいげつ）日本（にほん）へ行（い）きます。 → Tháng sau tôi sẽ đi Nhật.
-  2. 五時（ごじ）に家（うち）へ帰（かえ）ります。 → 5 giờ tôi về nhà.
-- **Lỗi thường gặp:** Đọc nhầm trợ từ **へ** thành *he* (đọc đúng là *e*).
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `明後日`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あさって** · Hán–Việt: **MINH HẬU NHẬT** — Nghĩa: **ngày mốt**
-</details>
+<summary>Xem đáp án phản xạ (Ôn Ngày 13)</summary>
 
-2. **Ôn lại:** `明日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あした** · Hán–Việt: **MINH NHẬT** — Nghĩa: **ngày mai**
-</details>
-
-3. **Ôn lại:** `～か月`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～かげつ** · Hán–Việt: **NGUYỆT** — Nghĩa: **(số) tháng**
-</details>
-
-4. **Ôn lại:** `～月`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～がつ** · Hán–Việt: **NGUYỆT** — Nghĩa: **tháng trong năm**
-</details>
-
-5. **Ôn lại:** `九`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きゅう** · Hán–Việt: **CỬU** — Nghĩa: **chín**
-</details>
-
-6. **Ôn lại:** `九`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **く** · Hán–Việt: **CỬU** — Nghĩa: **chín**
-</details>
-
-7. **Ôn lại:** `九日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ここのか** · Hán–Việt: **CỬU NHẬT** — Nghĩa: **chín ngày, ngày thứ chín của tháng**
-</details>
-
-8. **Ôn lại:** `九つ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ここのつ** · Hán–Việt: **CỬU** — Nghĩa: **chín điều**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `先`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さき** · Hán–Việt: **TIÊN** — Nghĩa: **tương lai, gần đây, trước đó**
-</details>
-
-2. **Việt → Nhật:** *tháng trước*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **先月** (`せんげつ`) · Hán–Việt: **TIÊN NGUYỆT**
-</details>
-
-3. **Nhật → Việt:** `先週`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せんしゅう** · Hán–Việt: **TIÊN CHU** — Nghĩa: **tuần trước**
-</details>
-
-4. **Việt → Nhật:** *giáo viên, giáo sư, bậc thầy, bác sĩ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **先生** (`せんせい`) · Hán–Việt: **TIÊN SINH**
-</details>
-
-5. **Nhật → Việt:** `四つ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よっつ** · Hán–Việt: **TỨ** — Nghĩa: **bốn điều**
-</details>
-
-6. **Việt → Nhật:** *đáng kính ~ (kính trọng)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お～** (`お～`)
-</details>
-
-7. **Nhật → Việt:** `着る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きる** · Hán–Việt: **TRƯỚC** — Nghĩa: **mặc vào (quần áo trên thắt lưng), mặc**
-</details>
-
-8. **Việt → Nhật:** *muối*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **塩** (`しお`) · Hán–Việt: **DIÊM**
-</details>
-
-9. **Nhật → Việt:** `つまらない`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つまらない** — Nghĩa: **nhàm chán, buồn tẻ, không đáng kể**
-</details>
-
-10. **Việt → Nhật:** *bán (v.t.)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **売る** (`うる`) · Hán–Việt: **MẠI**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **先** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TIÊN** · On: `せん` · Kun: `さき, ま.ず` · Nghĩa: **Trước, Tương Lai**
+1. いま 午後（ごご） 7時（しちじ） 40分（よんじゅっぷん）です。
+2. 郵便局（ゆうびんきょく）は 9時（くじ）から 午後 5時（ごじ）までです。
+3. けさ 6時（ろくじ）に 起（お）きました。
+4. きのう 働（はたら）きませんでした。
+5. 美術館（びじゅつかん）は 月曜日（げつようび）が 休み（やすみ）です。 *(hoặc: 月曜日は 休みです。)*
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đây là đoạn văn kể lịch sinh hoạt 1 ngày điển hình (kết hợp Minna Bài 4 và phong cách đời sống của *Irodori Starter* Bài 5–6). Đọc to 3 lần liền mạch, chú ý cách nối câu bằng `それから` (sau đó) và `たいへんですね` (vất vả nhỉ).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Bối cảnh:** Anh Minh kể về một ngày bình thường của mình tại Nhật Bản.
+
+> わたしは 毎朝（まいあさ） 6時（ろくじ）に 起（お）きます。
+> 会社（かいしゃ）は 8時半（はちじはん）から 5時半（ごじはん）までです。
+> 昼休み（ひるやすみ）は 12時（じゅうにじ）から 1時（いちじ）までです。
+> 会社は 土曜日（どようび）と 日曜日（にちようび）が 休み（やすみ）です。
+> 仕事（しごと）は 5時半に 終（お）わります。それから、毎日（まいにち） 8時から 9時半まで 日本語（にほんご）を 勉強（べんきょう）します。
+> 毎晩（まいばん） 11時ごろ 寝（ね）ます。
+> きのうは 日曜日でしたから、働きませんでした。朝（あさ） 9時に 起きました。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt & câu hỏi kiểm tra hiểu bài</summary>
+
+> Mỗi sáng tôi thức dậy lúc 6 giờ.
+> Công ty làm việc từ 8 giờ rưỡi đến 5 giờ rưỡi.
+> Giờ nghỉ trưa từ 12 giờ đến 1 giờ.
+> Công ty nghỉ vào thứ Bảy và Chủ nhật.
+> Công việc kết thúc lúc 5 giờ rưỡi. Sau đó, mỗi ngày tôi học tiếng Nhật từ 8 giờ đến 9 giờ rưỡi.
+> Mỗi tối tôi đi ngủ vào khoảng 11 giờ.
+> Hôm qua là Chủ nhật nên tôi đã không làm việc. Buổi sáng tôi dậy lúc 9 giờ.
+
+**Tự trả lời nhanh bằng tiếng Nhật:**
+1. ミンさんの 昼休みは 何時から 何時までですか。→ `12時から 1時までです。`
+2. ミンさんは 毎日 何時間（なんじかん） 日本語を 勉強しますか。→ `1時間半（いちじかんはん） 勉強します。`
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Mở rộng Thực chiến (45p)
+
+### 2.1. Bảng 7 Thứ trong tuần & Cụm từ thời gian thực tế
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ thực tế |
+| :-: | :--- | :---: | :--- | :--- | :--- |
+| 1 | げつようび | 月曜日 | NGUYỆT DIỆU NHẬT | Thứ Hai | 月曜日から 働きます *(làm từ thứ Hai)* |
+| 2 | かようび | 火曜日 | HỎA DIỆU NHẬT | Thứ Ba | 火曜日の 朝 *(sáng thứ Ba)* |
+| 3 | すいようび | 水曜日 | THỦY DIỆU NHẬT | Thứ Tư | 水曜日は 休みです *(thứ Tư nghỉ)* |
+| 4 | もくようび | 木曜日 | MỘC DIỆU NHẬT | Thứ Năm | 木曜日に 勉強します *(học vào thứ Năm)* |
+| 5 | きんようび | 金曜日 | KIM DIỆU NHẬT | Thứ Sáu | 金曜日の 晩 *(tối thứ Sáu)* |
+| 6 | どようび | 土曜日 | THỔ DIỆU NHẬT | Thứ Bảy | 土曜日と 日曜日 *(thứ Bảy và Chủ nhật)* |
+| 7 | にちようび | 日曜日 | NHẬT DIỆU NHẬT | Chủ nhật | 日曜日に 休みます *(nghỉ vào Chủ nhật)* |
+| 8 | なんようび | 何曜日 | HÀ DIỆU NHẬT | Thứ mấy | きょうは 何曜日ですか *(hôm nay thứ mấy?)* |
+| 9 | けさ / こんばん | 今朝 / 今晩 | KIM TRIÊU / VÃN | sáng nay / tối nay | けさ 6時に 起きました *(sáng nay dậy lúc 6h)* |
+| 10 | あさ / ひる / ばん | 朝 / 昼 / 晩 | TRIÊU / TRÚ / VÃN | sáng / trưa / tối | 昼休み（ひるやすみ） *(giờ nghỉ trưa)* |
+| 11 | ばんごう | 番号 | PHIÊN HIỆU | số (điện thoại, phòng) | 電話番号（でんわばんごう） *(số điện thoại)* |
+| 12 | たいへんですね | 大変ですね | ĐẠI BIẾN | vất vả quá nhỉ | 毎日 10時までですか。大変ですね。 *(Ngày nào cũng tới 10h à? Vất vả quá!)* |
+
+### 2.2. Bảng Cụm Hội thoại Mở rộng Thực chiến (Minna Bài 4 + Irodori Starter Bài 5–6)
+
+| Cụm tiếng Nhật | Cách dùng thực tế | Nghĩa tiếng Việt |
+| :--- | :--- | :--- |
+| `～ごろ` | `7時ごろ 起きます。` | vào khoảng ~ (chỉ đi với mốc giờ, có thể bỏ `に`) |
+| `～の 電話番号は 何番ですか。` | `図書館の 電話番号は 何番ですか。` | Số điện thoại của ~ là số mấy? *(dấu gạch nối `-` đọc là `の`)* |
+| `たいへんですね。` | Phản hồi khi nghe ai đó làm việc/học khuya | Vất vả quá nhỉ! |
+| `すごいですね。` | Phản hồi khi nghe ai đó dậy sớm/học chăm | Giỏi quá / Tuyệt quá nhỉ! |
+| `いつも` | `いつも 6時半に 起きます。` | luôn luôn / thường xuyên |
+| `ときどき` | `ときどき 12時に 寝ます。` | thỉnh thoảng |
+| `それから` | `仕事が 終わります。それから、勉強します。` | sau đó (nối hai hành động liên tiếp) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm ngữ pháp mở rộng của Bài 4 (Ngày B)
+
+#### 1. Danh từ quá khứ: `N でした / N じゃ ありませんでした`
+- **Dùng khi nào?** Khi nói về thứ, ngày nghỉ, trạng thái trong quá khứ (không phải động từ).
+- **Công thức:**
+  - Khẳng định quá khứ: `N でした` (Ví dụ: `きのうは 日曜日でした。` — Hôm qua là Chủ nhật.)
+  - Phủ định quá khứ: `N じゃ ありませんでした` (Ví dụ: `きのうは 休みじゃ ありませんでした。` — Hôm qua không phải ngày nghỉ.)
+- **Lỗi sai kinh điển:** Nhầm `休みませんでした` (động từ: đã không nghỉ) với `休みじゃ ありませんでした` (danh từ: không phải ngày nghỉ), hoặc nói `きのうは 日曜日です` ❌.
+
+#### 2. Trợ từ `と` nối hai danh từ
+- **Dùng khi nào?** Liệt kê đầy đủ hai danh từ (`A và B`).
+- **Công thức:** `N1 と N2`
+  - Ví dụ: `休みは 土曜日と 日曜日です。` *(Ngày nghỉ là thứ Bảy và Chủ nhật.)*
+- **Lỗi sai kinh điển:** Dùng `と` để nối hai động từ hoặc hai câu (`起きます と 働きます` ❌ → Muốn nối hai câu phải tách câu và dùng `それから` ✅).
+
+#### 3. Cách đọc số điện thoại & Trợ từ `の` cho dấu gạch nối
+- **Công thức:** Đọc từng chữ số một (`0` đọc là `ゼロ`, `4` là `よん`, `7` là `なな`, `9` là `きゅう`), gặp dấu `-` đọc là `の`.
+  - Ví dụ: `090-1234-5678` → `ゼロ きゅう ゼロ の いち に さん よん の ご ろく なな はち`
+
+### 3.2. Bài tập Drill (6 câu thực hành kể lịch & phản xạ)
+
+1. *(Chuyển sang quá khứ)* きょうは 火曜日（かようび）です → きのうは ...
+2. *(Chuyển sang phủ định quá khứ)* きのうは 休み（やすみ）でした → きのうは ...
+3. *(Viết cách đọc bằng Hiragana)* Số điện thoại `03-5479-2018`
+4. *(Nối 2 ý bằng `それから`)* 5時に 仕事が 終わります。 / 7時から 8時まで 日本語を 勉強します。
+5. *(Điền `と` hoặc `から・まで`)* デパートは 10時（　） 8時（　）です。休みは 火曜日（　） 水曜日です。
+6. *(Đặt câu với `いつも` và `ときどき`)* Tôi luôn dậy lúc 6h30, nhưng thỉnh thoảng dậy lúc 7h. *(Không cần dùng "nhưng", tách 2 câu ngắn)*
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. きのうは 月曜日（げつようび）**でした**。 *(Hoặc chuyển nguyên câu: きのうは 火曜日でした。)*
+2. きのうは 休み**じゃ ありませんでした**。 *(Hoặc: 休みでは ありませんでした。)*
+3. ゼロ さん **の** ご よん なな きゅう **の** に ゼロ いち はち
+4. 5時に 仕事（しごと）が 終（お）わります。**それから**、7時から 8時まで 日本語を 勉強します。
+5. デパートは 10時（**から**） 8時（**まで**）です。休みは 火曜日（**と**） 水曜日です。
+6. いつも 6時半（ろくじはん）に 起（お）きます。ときどき 7時（しちじ）に 起きます。
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing Irodori Starter Bài 5–6 (25p):** Mở giáo trình *Irodori Starter* (Nhập môn) Bài 5–6 (tải miễn phí tại trang chính thức của Japan Foundation). Nghe hội thoại thực tế về giờ mở cửa quán ăn, giờ làm việc và thói quen ăn uống, nhại theo ngữ điệu tự nhiên của người bản xứ (chú ý giọng lên xuống khi cảm thán `たいへんですね`, `すごいですね`).
+- **Đọc hiểu (15p):** Đọc lại bài hội thoại Bài 4 trong sách Minna (`そちらは 何時から 何時までですか`) và trả lời nhanh 3 câu hỏi: Nơi đó là đâu? Mở từ mấy giờ đến mấy giờ? Nghỉ thứ mấy?
+- **Nói Output — Thử thách 45 giây (20p):** Không nhìn giấy, bấm giờ nói liên tục **45 giây** kể lịch sinh hoạt 1 ngày của bạn (từ lúc dậy → đi làm/học → nghỉ trưa → tan làm → học tiếng Nhật → đi ngủ + ngày nghỉ cuối tuần).
+- **Viết Output (20p):** Viết bài luận mini **7–8 câu** mang tên `わたしの一日（いちにち）` (Một ngày của tôi). Nếu hay quên `でした` hoặc đọc nhầm thứ trong tuần, ghi vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và tham khảo thêm dạng câu hỏi giờ giấc ở [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+
+<details>
+<summary>Prompt AI chấm bài "Một ngày của tôi" & luyện hỏi đáp</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 14.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5. Tôi vừa viết bài "Một ngày của tôi" (わたしの一日) bằng kiến thức Minna Bài 1–4. Hãy giúp tôi:
+1. Kiểm tra lỗi sai ngữ pháp (đặc biệt là trợ từ に, から・まで, と, chia ます/ました/でした).
+2. Nhận xét độ tự nhiên và gợi ý cách nối câu mượt hơn (ví dụ dùng それから, いつも, ごろ).
+3. Đóng vai người bạn Nhật, hỏi tôi 4 câu hỏi về lịch sinh hoạt và giờ mở cửa của trường/công ty tôi để tôi luyện đối đáp.
+
+Bài viết của tôi:
+[Dán đoạn văn 7–8 câu tiếng Nhật của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+> **Quy tắc qua cổng:** Đạt tối thiểu **4/5 câu** (không xem tài liệu) để mở khóa Bài 5 ở Ngày 15.
+
+**Câu 1 (Trắc nghiệm):** Hôm nay là thứ Tư (`水曜日`). Vậy hôm qua là thứ mấy?
+- A. 月曜日
+- B. 火曜日
+- C. 木曜日
+- D. 金曜日
+
+**Câu 2 (Trắc nghiệm):** Chọn câu đúng để nói "Hôm qua không phải là ngày nghỉ":
+- A. きのうは 休みじゃ ありません。
+- B. きのうは 休みません。
+- C. きのうは 休みじゃ ありませんでした。
+- D. きのうは 休みでした。
+
+**Câu 3 (Trắc nghiệm):** Trong câu `会社は 8時半から 5時半までです。（　）、8時から 勉強します。`, từ điền vào chỗ trống là:
+- A. と
+- B. それから
+- C. どこ
+- D. なんばん
+
+**Câu 4 (Dịch Việt → Nhật):** Số điện thoại của bảo tàng mỹ thuật là số mấy vậy ạ?
+
+**Câu 5 (Dịch Việt → Nhật):** Mỗi ngày tôi làm việc đến khoảng 6 giờ tối. Sau đó tôi học tiếng Nhật từ 8 giờ đến 9 giờ.
+
+<details>
+<summary>Xem đáp án & giải thích Mini-Test</summary>
+
+1. **B (`火曜日` — Thứ Ba)** — Thứ tự tuần: `月 (2) → 火 (3) → 水 (4) → 木 (5) → 金 (6) → 土 (7) → 日 (CN)`.
+2. **C (`きのうは 休みじゃ ありませんでした。`)** — Danh từ ở thì quá khứ phủ định dùng `じゃ ありませんでした`.
+3. **B (`それから`)** — Dùng để nối sang hành động tiếp theo ("Sau đó,..."). Không dùng `と` để nối 2 câu.
+4. 美術館（びじゅつかん）の 電話番号（でんわばんごう）は 何番（なんばん）ですか。
+5. 毎日（まいにち） 午後（ごご） 6時（ろくじ）ごろまで 働（はたら）きます。それから、8時（はちじ）から 9時（くじ）まで 日本語（にほんご）を 勉強（べんきょう）します。
 </details>
 
 ---

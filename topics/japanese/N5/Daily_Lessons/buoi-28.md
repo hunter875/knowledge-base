@@ -2,208 +2,185 @@
 
 [← Ngày 27](./buoi-27.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 29 →](./buoi-29.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 11 (**Ngày B**) — Roleplay mua hàng / hỏi số lượng + *Tadoku Level 0–1*.
+> **Mục tiêu trọng tâm:** Minna Bài 11 (**Ngày B**) — Roleplay mua hàng, gọi món, gửi bưu phẩm & hỏi số lượng (`〜を〜ください・全部でいくらですか`) + Đọc mở rộng *Tadoku Level 0–1*.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Ôn sạch thẻ đến hạn; bật lại tốc độ đọc 10 số đếm `ひとつ → とお` và 4 Kanji `左・右・前・後`.
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu ôn Ngày 27 trong 3–5 giây/câu.
 
----
+1. Gia đình tôi có 4 người.
+2. Tôi đã mua 3 quả táo.
+3. Từ nhà đến công ty mất 30 phút.
+4. Một tuần tôi đi bơi 2 lần (hoặc: chơi tennis 2 lần).
+5. Hãy cho tôi 2 tờ giấy.
 
-## 2. Kiến thức Trọng tâm (15 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **元気** | `げんき` | NGUYÊN KHÍ | sức khỏe(y), tràn đầy năng lượng |
-| 2 | **天気** | `てんき` | THIÊN KHÍ | thời tiết |
-| 3 | **電気** | `でんき` | ĐIỆN KHÍ | điện, (điện) ánh sáng |
-| 4 | **病気** | `びょうき` | BỆNH KHÍ | bệnh tật |
-| 5 | **絵** | `え` | HỘI | một bức tranh, một bản vẽ |
-| 6 | **お茶** | `おちゃ` | TRÀ | (xanh) trà |
-| 7 | **店** | `みせ` | ĐIẾM | cửa hàng, cửa hiệu |
-| 8 | **八** | `はち` | BÁT | tám |
-| 9 | **コーヒー** | `コーヒー` | - | cà phê |
-| 10 | **おまわりさん** | `おまわりさん` | - | cảnh sát (thuật ngữ thân thiện) |
-| 11 | **テーブル** | `テーブル` | - | bảng |
-| 12 | **二十日** | `はつか` | NHÌ THẬP NHẬT | hai mươi ngày, hai mươi (ngày trong tháng) |
-| 13 | **細い** | `ほそい` | TỚI | mỏng, mảnh khảnh, mịn |
-| 14 | **どちら** | `どちら` | - | mà (một) (cách), ở đâu (lịch sự) |
-| 15 | **誰** | `だれ` | THÙY | ai |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **気** | **KHÍ** | 6 | `き, け` | `いき` | Tinh thần, Tâm trí, Không khí, Khí quyển |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 12. Lý do から、Kết quả (Bài 9)
-- **Chức năng:** Nối mệnh đề nguyên nhân – kết quả ("Vì... nên...").
-- **Ví dụ:**
-  1. 時間（じかん）がありませんから、タクシーで行きましょう。 → Vì không có thời gian nên hãy đi bằng taxi.
-  2. 雨（あめ）ですから、家（うち）にいます。 → Vì trời mưa nên tôi ở nhà.
-- **Lỗi thường gặp:** Đặt **から** ở đầu câu giống chữ "Vì" trong tiếng Việt — trong tiếng Nhật **から luôn đứng ở cuối vế nguyên nhân**.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `後`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あと** · Hán–Việt: **HẬU** — Nghĩa: **sau đó (sau này), trong tương lai, phần còn lại, kể từ đó**
-</details>
+<summary>Xem đáp án phản xạ (Ngày 27)</summary>
 
-2. **Ôn lại:** `後ろ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うしろ** · Hán–Việt: **HẬU** — Nghĩa: **phía sau**
-</details>
+1. わたしの家族（かぞく）は４人（よにん）です。
+2. りんごを３つ（みっつ）買（か）いました。
+3. うちから会社（かいしゃ）まで３０分（さんじゅっぷん）かかります。
+4. １週間（いっしゅうかん）に２回（にかい）テニスをします。
+5. 紙（かみ）を２枚（にまい）ください。
 
-3. **Ôn lại:** `午後`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごご** · Hán–Việt: **NGỌ HẬU** — Nghĩa: **buổi chiều, chiều.**
-</details>
-
-4. **Ôn lại:** `午前`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごぜん** · Hán–Việt: **NGỌ TIỀN** — Nghĩa: **buổi sáng, A.M.**
-</details>
-
-5. **Ôn lại:** `外国`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこく** · Hán–Việt: **NGOẠI QUỐC** — Nghĩa: **nước ngoài, ở nước ngoài**
-</details>
-
-6. **Ôn lại:** `外国人`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **がいこくじん** · Hán–Việt: **NGOẠI QUỐC NHÂN** — Nghĩa: **người nước ngoài**
-</details>
-
-7. **Ôn lại:** `下さい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ください** · Hán–Việt: **HẠ** — Nghĩa: **(với động từ thể te) làm ơn giúp tôi**
-</details>
-
-8. **Ôn lại:** `靴下`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くつした** · Hán–Việt: **NGOA HẠ** — Nghĩa: **vớ**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `元気`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **げんき** · Hán–Việt: **NGUYÊN KHÍ** — Nghĩa: **sức khỏe(y), tràn đầy năng lượng**
-</details>
-
-2. **Việt → Nhật:** *thời tiết*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **天気** (`てんき`) · Hán–Việt: **THIÊN KHÍ**
-</details>
-
-3. **Nhật → Việt:** `電気`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でんき** · Hán–Việt: **ĐIỆN KHÍ** — Nghĩa: **điện, (điện) ánh sáng**
-</details>
-
-4. **Việt → Nhật:** *bệnh tật*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **病気** (`びょうき`) · Hán–Việt: **BỆNH KHÍ**
-</details>
-
-5. **Nhật → Việt:** `絵`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **え** · Hán–Việt: **HỘI** — Nghĩa: **một bức tranh, một bản vẽ**
-</details>
-
-6. **Việt → Nhật:** *(xanh) trà*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お茶** (`おちゃ`) · Hán–Việt: **TRÀ**
-</details>
-
-7. **Nhật → Việt:** `店`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みせ** · Hán–Việt: **ĐIẾM** — Nghĩa: **cửa hàng, cửa hiệu**
-</details>
-
-8. **Việt → Nhật:** *tám*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **八** (`はち`) · Hán–Việt: **BÁT**
-</details>
-
-9. **Nhật → Việt:** `コーヒー`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **コーヒー** — Nghĩa: **cà phê**
-</details>
-
-10. **Việt → Nhật:** *cảnh sát (thuật ngữ thân thiện)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **おまわりさん** (`おまわりさん`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **気** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHÍ** · On: `き, け` · Kun: `いき` · Nghĩa: **Tinh thần, Tâm trí, Không khí, Khí quyển**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc to 2 lượt, đóng vai luân phiên cả **Nhân viên** và **Khách hàng** để làm quen nhịp mua sắm thật ở Nhật.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Hội thoại: Mua đồ ăn và gửi bưu phẩm ở cửa hàng / bưu điện**
+
+- **店員（てんいん）：** いらっしゃいませ。
+- **ミン：** すみません、このりんごを３つと、みかんを５つください。
+- **店員（てんいん）：** はい、りんごが３つと、みかんが５つですね。ほかには？
+- **ミン：** あ、サンドイッチも２つお願（ねが）いします。全部（ぜんぶ）でいくらですか。
+- **店員（てんいん）：** 全部（ぜんぶ）で１，２５０円（せんにひゃくごじゅうえん）です。
+- **ミン：** はい、２，０００円（にせんえん）お願（ねが）いします。
+- **店員（てんいん）：** ７５０円（ななひゃくごじゅうえん）のおつりです。ありがとうございました！
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+- **Nhân viên:** Kính chào quý khách.
+- **Minh:** Xin lỗi, cho tôi 3 quả táo này và 5 quả quýt ạ.
+- **Nhân viên:** Vâng, 3 quả táo và 5 quả quýt phải không ạ. Quý khách còn lấy thêm gì không?
+- **Minh:** À, cho tôi thêm 2 cái bánh mì kẹp nữa nhé. Tổng cộng bao nhiêu tiền ạ?
+- **Nhân viên:** Tổng cộng là 1.250 yên ạ.
+- **Minh:** Vâng, gửi anh 2.000 yên ạ.
+- **Nhân viên:** Tiền thừa của quý khách là 750 yên. Xin cảm ơn quý khách!
+
+**Ghi chú:** Khi gọi món hoặc mua nhiều món, chỉ cần nối bằng `〜を [Số lượng] と、〜を [Số lượng] ください` (hoặc lịch sự hơn nữa dùng `お願（ねが）いします`).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng & Cụm thực chiến (Mua hàng, Bưu điện & Lượng từ mở rộng)
+
+> Xem thêm bảng biến âm chi tiết `本・匹・杯・冊` tại: [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `〜ほん（ぽん・ぼん）` | 〜本 | BẢN | ~ cái, chai, cây (vật dài) | ペンを３本（さんぼん）（3 cây bút）、ビールを１本（いっぽん）（1 chai bia） |
+| 2 | `〜さつ` | 〜冊 | SÁCH | ~ cuốn, quyển (sách, vở) | 本（ほん）を２冊（にさつ）買（か）います（mua 2 cuốn sách） |
+| 3 | `〜はい（ぱい・ばい）` | 〜杯 | BÔI | ~ cốc, ly, bát (đồ uống, cơm) | コーヒーを２杯（にはい）ください（cho 2 cốc cà phê） |
+| 4 | `きって` | 切手 | THIẾT THỦ | tem thư | 切手（きって）を５枚（ごまい）買（か）います（mua 5 con tem） |
+| 5 | `はがき` | — | — | bưu thiếp | はがきを１枚（いちまい）（1 tấm bưu thiếp） |
+| 6 | `ふうとう` | 封筒 | PHONG ĐỒNG | phong bì | 封筒（ふうとう）を買（か）います（mua phong bì） |
+| 7 | `にもつ` | 荷物 | HÀ VẬT | hành lý, bưu kiện | 荷物（にもつ）を送（おく）ります（gửi bưu kiện） |
+| 8 | `ふなびん` | 船便 | THUYỀN TIỆN | đường biển (gửi bưu điện) | 船便（ふなびん）で送（おく）ります（gửi đường biển） |
+| 9 | `こうくうびん` | 航空便 | HÀNG KHÔNG TIỆN | đường hàng không | 航空便（こうくうびん）でどのくらいかかりますか（gửi máy bay mất bao lâu?） |
+| 10 | `おねがいします` | お願いします | NGUYỆN | làm ơn cho tôi / nhờ anh | これを２つお願（ねが）いします（cho tôi 2 cái này） |
+| 11 | `おつり` | — | — | tiền thối, tiền thừa | ２００円（にひゃくえん）のおつりです（tiền thừa 200 yên ạ） |
+| 12 | `かしこまりました` | — | — | tôi đã rõ ạ (nhân viên nói) | はい、かしこまりました（vâng, tôi rõ rồi ạ） |
+
+### 2.2. Ôn & Củng cố Kanji số đếm và mua sắm (Bài 11)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **本** | BẢN | `ほん` | `もと` | sách, vật dài, gốc | 本（ほん）（sách）、１本（いっぽん）（1 cây/chai）、日本（にほん）（Nhật Bản） |
+| **円** | VIÊN | `えん` | `まる（い）` | yên Nhật, hình tròn | １００円（ひゃくえん）（100 yên）、全部（ぜんぶ）で千円（せんえん） |
+| **買** | MÃI | `ばい` | `か（う）` | mua | 買（か）います（mua）、買（か）い物（もの）（việc mua sắm） |
+| **全** | TOÀN | `ぜん` | `まった（く）・すべ（て）` | toàn bộ | 全部（ぜんぶ）（toàn bộ）、全然（ぜんぜん）（hoàn toàn không） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Hai điểm ngữ pháp thực chiến
+
+1. **Đặt hàng / Mua nhiều món cùng lúc:**
+   - `[Món 1] を [SL 1] と、[Món 2] を [SL 2] ください（／お願（ねが）いします）。`
+   - 例：ホットコーヒーを１杯（いっぱい）と、ケーキを２つお願（ねが）いします。 → Cho tôi 1 ly cà phê nóng và 2 miếng bánh ngọt ạ.
+2. **Hỏi phương thức gửi bưu kiện, thời gian và chi phí (Hội thoại Bài 11 Minna):**
+   - `ベトナムまで [船便／航空便] で どのくらいかかりますか。` → Gửi đến Việt Nam bằng đường biển / hàng không mất bao lâu?
+   - `いくらですか。` → Hết bao nhiêu tiền ạ?
+   - `〜でお願（ねが）いします。` → Cho tôi gửi bằng ~ nhé.
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Đọc sai biến âm của `本（ほん）` và `杯（はい）` ở số **1, 3, 6, 8, 10**:
+>   - `１本（いっぽん）`・`３本（さんぼん）`・`６本（ろっぽん）`・`８本（はっぽん）`・`１０本（じゅっぽん）` (không đọc `いちほん` hay `さんほん`!).
+>   - `１杯（いっぱい）`・`３杯（さんばい）`・`６杯（ろっぱい）`・`１０杯（じゅっぱい）`.
+> - Nhầm `ください` (xin vật cụ thể / gọi món) với `お願（ねが）いします` (lịch sự hơn, dùng được cho cả gọi món lẫn yêu cầu dịch vụ như gửi hàng `航空便でお願いします`).
+
+### 3.2. Drill Roleplay mua hàng & gửi đồ (6 câu)
+
+Chuyển các yêu cầu sau sang tiếng Nhật tự nhiên:
+
+1. Cho tôi 1 chai nước (`水（みず）`) và 2 cái bánh mì (`パン`).
+2. Cho tôi 3 cuốn sách này (`この本（ほん）`).
+3. Tổng cộng hết bao nhiêu tiền ạ?
+4. Gửi bưu kiện này đến Việt Nam bằng đường hàng không mất khoảng bao lâu?
+5. Mất khoảng 1 tuần và hết 3.000 yên.
+6. Vậy cho tôi gửi bằng đường hàng không nhé.
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. 水（みず）を１本（いっぽん）と、パンを２つください（／お願（ねが）いします）。
+2. この本（ほん）を３冊（さんさつ）ください。
+3. 全部（ぜんぶ）でいくらですか。
+4. この荷物（にもつ）をベトナムまで航空便（こうくうびん）でどのくらいかかりますか。
+5. １週間（いっしゅうかん）ぐらいかかります。そして、３，０００円（さんぜんえん）です。
+6. じゃ、航空便（こうくうびん）でお願（ねが）いします。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- [ ] **Roleplay 2 tình huống thực tế (25p):**
+  - *Tình huống 1 (Quán cà phê / Cửa hàng tiện lợi):* Tự nói to 1 đoạn hội thoại mua 3 món có lượng từ khác nhau (`〜つ`, `〜本`, `〜杯`), hỏi tổng tiền và thanh toán.
+  - *Tình huống 2 (Bưu điện):* Tự đóng vai gửi 1 thùng quà về Việt Nam, hỏi thời gian & giá giữa `船便` và `航空便`, rồi chốt chọn 1 cách.
+- [ ] **Đọc mở rộng *Tadoku Level 0–1* (25p):** Đọc 1 truyện *Tadoku Level 0* hoặc bắt đầu thử sức 1 truyện *Level 1* ngắn (chủ đề mua sắm / đi chợ / gia đình). Đọc liền mạch không tra từ điển; ghi lại 3 cụm từ mới gặp vào vở.
+- [ ] **Nghe & Shadowing (15p):** Nghe Hội thoại Bài 11 Minna (`これ、お願（ねが）いします` — gửi bưu kiện ở bưu điện), đọc đuổi theo audio 5 lượt.
+- [ ] **Cập nhật sổ lỗi (15p):** Đối chiếu các biến âm hay vấp với [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md) và ghi các lượng từ hay nhầm vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI đóng vai Roleplay mua hàng & bưu điện (Ngày 28)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 28.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Hãy đóng vai nhân viên cửa hàng tiện lợi (hoặc nhân viên bưu điện) ở Nhật Bản để luyện Roleplay trình độ N5 (Minna Bài 11) với tôi.
+Quy tắc:
+1. Bạn nói trước bằng tiếng Nhật N5 ngắn gọn (có furigana kiểu 漢字（かな）, KHÔNG dùng Romaji) và đợi tôi trả lời từng lượt.
+2. Sau khi kết thúc cuộc hội thoại (khoảng 5–6 lượt), hãy nhận xét các lỗi lượng từ (〜つ・〜本・〜枚・〜杯・〜冊), cách hỏi giá và độ tự nhiên của tôi bằng tiếng Việt.
+
+Hãy bắt đầu bằng câu chào khách của nhân viên!
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
+
+1. Chọn cách đọc đúng của `３本`: A. `さんほん` ／ B. `さんぼん` ／ C. `さんぽん`
+2. Chọn lượng từ đúng cho `本（ほん）` (sách): きのう本を（ ２枚 ／ ２冊 ／ ２台 ）買（か）いました。
+3. Chọn cách đọc đúng của `１杯`: A. `いちはい` ／ B. `いっばい` ／ C. `いっぱい`
+4. Điền cụm từ còn thiếu: すみません、（ ＿＿＿＿＿＿ ）いくらですか。*(Tổng cộng bao nhiêu tiền ạ?)*
+5. Dịch sang tiếng Nhật: *Cho tôi 2 ly cà phê và 1 cái bánh ngọt nhé.*
+
+<details>
+<summary>Xem đáp án & Giải thích Mini-Test</summary>
+
+1. **B (`さんぼん`)** — `本` đứng sau số 3 biến âm thành `ぼん`.
+2. **２冊（にさつ）** — Sách, vở, tạp chí đếm bằng `冊`.
+3. **C (`いっぱい`)** — `杯` đứng sau số 1 biến âm thành `っぱい`.
+4. **全部（ぜんぶ）で** — `全部でいくらですか。`
+5. **コーヒーを２杯（にはい）と、ケーキを１つ（ひとつ）お願（ねが）いします（／ください）。**
+
 </details>
 
 ---

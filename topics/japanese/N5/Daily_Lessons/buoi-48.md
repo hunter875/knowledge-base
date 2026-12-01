@@ -2,106 +2,180 @@
 
 [← Ngày 47](./buoi-47.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 49 →](./buoi-49.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 21 (**Ngày B**) + Kiểm tra cuối tuần Bài 19–21.
+> **Mục tiêu trọng tâm:** Minna Bài 21 (**Ngày B**) + **Tổng ôn & Kiểm tra cuối tuần Bài 19–21** (Thể `た`, Thể thông thường `普通形`, `と思います`, `と言います`, `でしょう？`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn (ưu tiên thẻ lỗi sai Tuần 8).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Ngày 47 (nói thành tiếng trước khi mở đáp án):
+
+1. Tôi nghĩ tiếng Nhật rất thú vị.
+2. Tôi nghĩ hôm nay anh ấy sẽ không đến.
+3. Thầy giáo đã nói là tuần sau có bài kiểm tra.
+4. Món này không cay lắm đúng không?
+5. Bạn nghĩ thế nào về giao thông ở Hà Nội?
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. 日本語（にほんご）はとても面白（おもしろ）いと思（おも）います。
+2. 今日（きょう）、彼（かれ）は来（こ）ないと思（おも）います。
+3. 先生（せんせい）は来週（らいしゅう）テストがあると言（い）いました。
+4. この料理（りょうり）はあまり辛（から）くないでしょう？↗
+5. ハノイの交通（こうつう）についてどう思（おも）いますか。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Đoạn văn tổng hợp Tuần 8 (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+**Chủ đề:** Quan điểm của An về việc học tiếng Nhật sau 2 tháng.
+
+> わたしは2か月前（げつまえ）から日本語（にほんご）を勉強（べんきょう）しています。
+> 友達（ともだち）は「日本語（にほんご）は難（むずか）しい」と言（い）いましたが、わたしはそんなに難（むずか）しくないと思（おも）います。
+> 毎日（まいにち）単語（たんご）を覚（おぼ）えたり、日本のアニメを見（み）たりしています。
+> 先週（せんしゅう）、初（はじ）めて日本人の友達（ともだち）と普通形（ふつうけい）で話（はな）しました。とても楽（たの）しかったです！
+> 最近（さいきん）、だんだん聞き取（ききと）れるようになりましたが、漢字（かんじ）はまだ少（すこ）し大変（たいへん）だと思（おも）います。
+> でも、毎日（まいにち）続（つづ）けたら、きっとN5に合格（ごうかく）できるでしょう。
+> 日本語（にほんご）は将来（しょうらい）の仕事（しごと）にとても役（やく）に立（た）つと思（おも）います。
+
+<details>
+<summary>Xem bản dịch Tiếng Việt & điểm ngữ pháp Tuần 8</summary>
+
+- Tôi đang học tiếng Nhật từ 2 tháng trước.
+- Bạn tôi đã nói "Tiếng Nhật khó lắm", nhưng tôi nghĩ không khó đến mức đó đâu. (`と言いました` + `そんなに～ないと思います`)
+- Hàng ngày tôi làm những việc như nhớ từ vựng, xem anime Nhật. (`たり～たりしています`)
+- Tuần trước tôi lần đầu tiên nói chuyện bằng Thể thông thường với bạn người Nhật. Rất vui!
+- Dạo này tôi dần nghe hiểu được hơn, nhưng tôi nghĩ Kanji vẫn còn hơi vất vả. (`だんだん` + `大変だと思います`)
+- Nhưng nếu tiếp tục mỗi ngày, chắc chắn sẽ đỗ N5 thôi. (`きっと～でしょう`)
+- Tôi nghĩ tiếng Nhật sẽ rất có ích cho công việc tương lai. (`役に立つと思います`)
+
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Từ vựng mở rộng Bài 21 & Bảng phân biệt quy tắc `だ` (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Từ vựng chủ đề Tranh luận, Tin tức & Phó từ (Minna Bài 21)
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `いけん` | 意見 | Ý KIẾN | ý kiến, quan điểm | いい意見（いけん）ですね (ý kiến hay đấy) |
+| 2 | `はなし` | 話 | THOẠI | câu chuyện, bài nói | 面白い話（はなし）を聞（き）きました |
+| 3 | `こうつう` | 交通 | GIAO THÔNG | giao thông | 交通（こうつう）が便利（べんり）だ (giao thông tiện lợi) |
+| 4 | `ラッシュ` | ラッシュ | - | giờ cao điểm | 朝（あさ）のラッシュは大変（たいへん）だ |
+| 5 | `さいきん` | 最近 | TỐI CẬN | dạo này, gần đây | 最近、とても忙（いそが）しいです |
+| 6 | `たぶん` | たぶん | ĐA PHẦN | có lẽ (khoảng 60–70%) | たぶん雨（あめ）が降（ふ）ると思います |
+| 7 | `きっと` | きっと | - | chắc chắn (khoảng 90%) | 彼（かれ）はきっと来（く）ると思います |
+| 8 | `そんなに` | そんなに | - | không ~ đến mức đó (+ phủ định) | そんなに高（たか）くないですよ |
+| 9 | `～について` | ～について | - | về (chủ đề ~) | 日本について調（しら）べます (tìm hiểu về Nhật) |
+| 10 | `デザイン` | デザイン | - | thiết kế | デザインがきれいだと思います |
+| 11 | `ユーモア` | ユーモア | - | sự hài hước | ユーモアがある人（ひと）(người có khiếu hài hước) |
+| 12 | `しょうらい` | 将来 | TƯƠNG LAI | tương lai | 将来、日本で働（はたら）きたいです |
 
-1. **Ôn lại:** `友達`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ともだち** · Hán–Việt: **HỮU ĐẠT** — Nghĩa: **người bạn**
-</details>
+### 2.2. Bảng chống mất điểm oan: Khi nào **GIỮ `だ`** và khi nào **BỎ `だ`**?
 
-2. **Ôn lại:** `キロ; キロメートル`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **キロ; キロメートル** — Nghĩa: **(viết tắt) kilo (km)**
-</details>
+*(Chỉ áp dụng cho **Danh từ** và **Tính từ `な`** ở thì **Hiện tại Khẳng định**!)*
 
-3. **Ôn lại:** `～人`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～じん** · Hán–Việt: **NHÂN** — Nghĩa: **quầy tính tiền cho người**
-</details>
+| Cấu trúc | Quy tắc với `N` / `Aな` | Ví dụ ĐÚNG | Ví dụ SAI (Tránh ngay!) |
+| :--- | :---: | :--- | :--- |
+| **`～と思います`** | **BẮT BUỘC GIỮ `だ`** | 便利（べんり）**だ**と思います。 | ~~便利と思います~~ |
+| **`～と言います`** | **BẮT BUỘC GIỮ `だ`** | 休み**だ**と言いました。 | ~~休みと言いました~~ |
+| **`～でしょう？`** | **BẮT BUỘC BỎ `だ`** | 便利（べんり）でしょう？↗ | ~~便利だでしょう？~~ |
+| **Câu hỏi thân mật** | **BẮT BUỘC BỎ `だ`** | 明日、暇（ひま）？↗ | ~~明日、暇だ？~~ |
+| **`～けど` (nhưng)** | **GIỮ `だ`** | 静か**だ**けど、不便だ。 | ~~静かけど~~ |
 
-4. **Ôn lại:** `緑`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みどり** · Hán–Việt: **LỤC** — Nghĩa: **màu xanh lá cây**
-</details>
-
-5. **Ôn lại:** `忘れる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わすれる** · Hán–Việt: **VONG** — Nghĩa: **quên**
-</details>
-
-6. **Ôn lại:** `戸`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **と** · Hán–Việt: **HỘ** — Nghĩa: **cửa (kiểu Nhật)**
-</details>
-
-7. **Ôn lại:** `広い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひろい** · Hán–Việt: **QUẢNG** — Nghĩa: **rộng rãi, rộng**
-</details>
-
-8. **Ôn lại:** `黒い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くろい** · Hán–Việt: **HẮC** — Nghĩa: **màu đen, tối**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Hệ thống hóa lỗi hay nhầm Bài 19–21 & Drill tổng hợp (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+### 3.1. Ba điểm chốt cần nhớ khi kết thúc Tuần 8
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+1. **Cặp phó từ độ chắc chắn đi với `と思います` / `でしょう`:**
+   - `たぶん ～ と思います` (Có lẽ là... — dự đoán vừa phải).
+   - `きっと ～ と思います` (Chắc chắn là... — niềm tin rất cao).
+2. **`そんなに` luôn đi với phủ định ở N5:**
+   - そんなに 難（むずか）しく**ない**と思います。(Tôi nghĩ không khó đến thế đâu.)
+3. **Thể thông thường là nền móng của toàn bộ N4–N3:**
+   - Trước khi bước sang Bài 22 (mệnh đề bổ nghĩa danh từ — Ngày 49), bạn phải chia phản xạ trong 2 giây mọi dạng `普通形` của Động từ, Tính từ `い`, Tính từ `な`, Danh từ.
+
+### 3.2. Drill tổng hợp Bài 19–21 (6 câu)
+
+1. Dịch: Có lẽ ngày mai trời sẽ không mưa đâu. (`たぶん`)
+2. Dịch: Tôi chắc chắn bạn sẽ đỗ kỳ thi N5. (`きっと`, `試験に合格します`)
+3. Dịch: Quyển sách này không đắt đến mức đó đâu. (`そんなに`)
+4. Chuyển sang Thể thông thường: `昨日、友達と買い物したり、映画を見たりしました。`
+5. Sửa lỗi sai: `この町は静かと思います。`
+6. Sửa lỗi sai: `明日、雨が降るだでしょう？`
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem đáp án Drill</summary>
+
+1. たぶん明日（あした）は雨（あめ）が降（ふ）らないと思（おも）います。
+2. あなたはきっとN5の試験（しけん）に合格（ごうかく）すると思（おも）います。
+3. この本（ほん）はそんなに高（たか）くないですよ。
+4. 昨日（きのう）、友達（ともだち）と買（か）い物（もの）したり、映画（えいが）を見（み）たりした。
+5. Sửa thành: `この町（まち）は静（しず）かだと思（おも）います。` (`静か` là tính từ `な`, phải có `だ` trước `と思います`).
+6. Sửa thành: `明日（あした）、雨（あめ）が降（ふ）るでしょう？↗` (Động từ KHÔNG bao giờ đi với `だ`!).
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Luyện nghe tổng ôn Tuần 8 (20p):** Nghe lại toàn bộ phần `問題` cuối Bài 19, 20, 21 của Minna no Nihongo (tập trung bắt chính xác thể thông thường trong hội thoại và mệnh đề trước `と思います／と言いました`).
+- **Đọc hiểu (15p):** Đọc to đoạn văn Bước 1 tốc độ tự nhiên (phấn đấu trôi chảy trong dưới 45 giây).
+- **Nói Output — 90 giây (25p):** Nêu quan điểm cá nhân trả lời câu hỏi **「スマホ（またはインターネット）についてどう思（おも）いますか」** (Bạn nghĩ thế nào về điện thoại thông minh / Internet?), kết hợp đủ Bài 19–21 (`たり～たり`, `なります`, `と思います`, `と言います`, `でしょう？`).
+- **Viết Output (15p):** Viết bài luận ngắn 8–10 câu về chủ đề ở trên.
+- **Tổng kết Tuần 8 (5p):** Mở [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md), rà soát toàn bộ lỗi Tuần 8 (Thể `た`, Thể thông thường, quy tắc `だ`), đánh dấu lỗi đã xử lý xong.
+
+<details>
+<summary>Prompt AI chấm bài Tổng ôn Tuần 8 (Copy dán vào AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 48 (Tổng ôn Tuần 8).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo JLPT N5. Hãy chấm bài viết tổng ôn Bài 19–21 (Minna no Nihongo) của mình.
+Kiểm tra kỹ:
+1. Bài 19: たことがあります, たり～たりします, ～くなります/になります.
+2. Bài 20: Chia đúng Thể thông thường (普通形) trong các mệnh đề phụ.
+3. Bài 21: と思います, と言います, でしょう？, quy tắc giữ/bỏ だ, vị trí phủ định ～ないと思います.
+Hãy chấm điểm thang 10, sửa chi tiết lỗi sai bằng tiếng Việt và viết lại 1 bản chuẩn tự nhiên.
+
+Bài làm của mình:
+[Dán bài của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt tuần — Kiểm tra Bài 19–21 (5 câu chuẩn JLPT N5) (15p)
+
+1. わたしは北海道（ほっかいどう）へ（　　）ことがありません。
+   A. 行く　　B. 行って　　C. 行った　　D. 行かない
+2. きのうのテストは（　　）？↗ — ううん、そんなに難（むずか）しくなかったよ。
+   A. 難しかった　　B. 難しいだった　　C. 難しかっただ　　D. 難しかったか
+3. わたしは、このデザインはとても（　　）と思（おも）います。
+   A. すてき　　B. すてきな　　C. すてきだ　　D. すてきです
+4. 田中（たなか）さんは、今日（きょう）の午後（ごご）は（　　）と言（い）いました。
+   A. 暇　　B. 暇だ　　C. 暇です　　D. 暇な
+5. あのレストランはおいしい（　　）、いつも人（ひと）が多（おお）いですね。
+   A. でしょう？　　B. と思います　　C. と言います　　D. ですから
+
+<details>
+<summary>Xem đáp án & chấm điểm Tuần 8</summary>
+
+1. **C. 行った** — `Vた + ことがありません` (chưa từng đi).
+2. **A. 難しかった** — Quá khứ thông thường của tính từ `い`, câu hỏi thân mật bỏ `か` và lên giọng.
+3. **C. すてきだ** — `すてき（な）` là tính từ `な` → giữ `だ` trước `と思います`.
+4. **B. 暇だ** — `暇（な）` là tính từ `な` → giữ `だ` trước `と言いました`.
+5. **D. ですから** — Câu nối nguyên nhân–kết quả ("Vì nhà hàng đó ngon nên lúc nào cũng đông khách"). *(Lưu ý: `でしょう？` kết thúc câu hỏi xác nhận, không dùng để nối giữa 2 vế câu.)*
+
+> **Đánh giá:** Đúng 4/5–5/5 → Chúc mừng bạn hoàn thành xuất sắc Tuần 8! Sẵn sàng bước sang Ngày 49 (Minna Bài 22 — Mệnh đề bổ nghĩa danh từ). Dưới 4/5 → Ôn lại Bảng 2.2 Ngày 45 và Bảng 2.2 Ngày 48 trước khi đi tiếp.
+
 </details>
 
 ---

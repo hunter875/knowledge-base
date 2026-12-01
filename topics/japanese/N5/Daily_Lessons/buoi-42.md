@@ -2,106 +2,182 @@
 
 [← Ngày 41](./buoi-41.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 43 →](./buoi-43.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 18 (**Ngày B**) + Kiểm tra cuối tuần Bài 16–18.
+> **Mục tiêu trọng tâm:** Minna Bài 18 (**Ngày B**) + **Tổng ôn & Kiểm tra cuối tuần Bài 16–18** (`てから`, nối tính từ/động từ, thể `ない`, thể từ điển `辞書形`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn (đặc biệt các thẻ gắn tag lỗi sai Tuần 7).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật tổng hợp Bài 16–18 (nói thành tiếng trước khi mở đáp án):
+
+1. Sau khi tan làm, tôi đi siêu thị rồi về nhà.
+2. Sở thích của tôi là chụp ảnh động vật.
+3. Vì hôm nay không có cuộc họp nên không cần mặc vest cũng được.
+4. Trước khi đi du lịch, tôi phải đặt phòng khách sạn.
+5. Ở ngân hàng này có thể đổi đô la sang tiền Yên không?
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. 仕事（しごと）が終（お）わってから、スーパーへ行（い）って、うちへ帰（かえ）ります。
+2. わたしの趣味（しゅみ）は動物（どうぶつ）の写真（しゃしん）を撮（と）ることです。
+3. 今日（きょう）は会議（かいぎ）がありませんから、スーツを着（き）なくてもいいです。
+4. 旅行（りょこう）の前（まえ）に、ホテルを予約（よやく）しなければなりません。
+5. この銀行（ぎんこう）でドルを円（えん）に換（か）えることができますか。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Đoạn văn tổng hợp Tuần 7 (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+**Chủ đề:** Một ngày cuối tuần và mục tiêu học tiếng Nhật của Nam.
+
+> わたしはナムです。2年前（ねんまえ）に日本（にほん）へ来（き）ました。
+> わたしの趣味（しゅみ）は、ギターを弾（ひ）いて、日本（にほん）の歌（うた）を歌（うた）うことです。
+> 平日の夜（よる）は忙（いそが）しいですが、毎日（まいにち）寝（ね）る前（まえ）に30分（ぷん）日本語（にほんご）を勉強（べんきょう）しなければなりません。
+> 漢字（かんじ）はなかなか難（むずか）しいですが、今（いま）は100ぐらい読（よ）むことができます。
+> 土曜日（どようび）は会社（かいしゃ）へ行（い）かなくてもいいですから、朝（あさ）ゆっくり起（お）きて、コーヒーを飲（の）んでから、公園（こうえん）を散歩（さんぽ）します。
+> ぜひ今年（ことし）の12月（がつ）にN5に合格（ごうかく）したいです。
+
+<details>
+<summary>Xem bản dịch Tiếng Việt & cấu trúc nổi bật</summary>
+
+- Tôi là Nam. Tôi đã đến Nhật 2 năm trước. (`2年前に`)
+- Sở thích của tôi là chơi guitar và hát bài hát Nhật. (`Vて` nối hành động + `趣味は～ことです`)
+- Buổi tối ngày thường rất bận, nhưng hàng ngày trước khi ngủ tôi phải học tiếng Nhật 30 phút. (`寝る前に` + `なければなりません`)
+- Kanji mãi vẫn khá khó, nhưng hiện tại tôi có thể đọc khoảng 100 chữ. (`なかなか` + `ことができます`)
+- Thứ Bảy không cần đến công ty nên sáng tôi dậy thong thả, uống cà phê xong rồi đi dạo công viên. (`なくてもいいです` + `てから`)
+- Tôi nhất định muốn đỗ N5 vào tháng 12 năm nay. (`ぜひ`)
+
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Từ vựng mở rộng Bài 18 & Bảng tổng hợp 4 thể động từ (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Từ vựng bổ sung Bài 18 & phó từ hay gặp trong đề N5
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `なかなか` | なかなか | - | mãi mà không (đi với phủ định) | なかなかできません (mãi mà không làm được) |
+| 2 | `ぜひ` | ぜひ | - | nhất định (đi với `たい`/`ください`) | ぜひ遊（あそ）びに来（き）てください (nhất định hãy đến chơi nhé) |
+| 3 | `ほんとうに` | 本当に | BẢN ĐƯƠNG | thật sự | 本当にありがとうございます (thật sự cảm ơn) |
+| 4 | `こくさい` | 国際 | QUỐC TẾ | quốc tế | 国際電話（こくさいでんわ）(điện thoại quốc tế) |
+| 5 | `どうぶつ` | 動物 | ĐỘNG VẬT | động vật | 動物（どうぶつ）が好きです (thích động vật) |
+| 6 | `うま` | 馬 | MÃ | con ngựa | 馬に乗（の）ることができます (có thể cưỡi ngựa) |
+| 7 | `かちょう` | 課長 | KHÓA TRƯỞNG | trưởng nhóm/tổ trưởng | 課長にレポートを出します (nộp báo cáo cho tổ trưởng) |
+| 8 | `ぶちょう` | 部長 | BỘ TRƯỞNG | trưởng phòng | 部長は今（いま）出張中（しゅっちょうちゅう）です |
+| 9 | `しゃちょう` | 社長 | XÃ TRƯỞNG | giám đốc công ty | 社長に会（あ）いました (đã gặp giám đốc) |
+| 10 | `ピアノ` | ピアノ | - | đàn piano | ピアノを弾（ひ）くことができます (có thể chơi piano) |
 
-1. **Ôn lại:** `書く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かく** · Hán–Việt: **THƯ** — Nghĩa: **viết**
-</details>
+### 2.2. Bảng vàng tổng hợp 4 thể động từ đã học (Bài 1–18)
 
-2. **Ôn lại:** `辞書`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じしょ** · Hán–Việt: **TỪ THƯ** — Nghĩa: **từ điển**
-</details>
+| Nhóm | Thể `ます` | Thể `て` (Bài 14–16) | Thể `ない` (Bài 17) | Thể từ điển `辞書形` (Bài 18) |
+| :---: | :--- | :--- | :--- | :--- |
+| **1** | 買（か）います | 買**って** | 買**わない** | 買**う** |
+| **1** | 書（か）きます | 書**いて** | 書**かない** | 書**く** |
+| **1** | 泳（およ）ぎます | 泳**いで** | 泳**がない** | 泳**ぐ** |
+| **1** | 話（はな）します | 話**して** | 話**さない** | 話**す** |
+| **1** | 読（よ）みます | 読**んで** | 読**まない** | 読**む** |
+| **1** | 行（い）きます *(ngoại lệ `て`)* | 行**って** | 行**かない** | 行**く** |
+| **2** | 食（た）べます | 食べ**て** | 食べ**ない** | 食べ**る** |
+| **2** | 見（み）ます | 見**て** | 見**ない** | 見**る** |
+| **3** | します | し**て** | し**ない** | **する** |
+| **3** | 来（き）ます | 来（き）**て** | 来（こ）**ない** | 来（く）**る** |
 
-3. **Ôn lại:** `図書館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **としょかん** · Hán–Việt: **ĐỒ THƯ QUÁN** — Nghĩa: **thư viện**
-</details>
-
-4. **Ôn lại:** `葉書`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はがき** · Hán–Việt: **DIỆP THƯ** — Nghĩa: **bưu thiếp**
-</details>
-
-5. **Ôn lại:** `夏休み`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なつやすみ** · Hán–Việt: **HẠ HƯU** — Nghĩa: **kỳ nghỉ hè**
-</details>
-
-6. **Ôn lại:** `休み`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすみ** · Hán–Việt: **HƯU** — Nghĩa: **ngày lễ, ngày nghỉ, sự vắng mặt**
-</details>
-
-7. **Ôn lại:** `休む`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やすむ** · Hán–Việt: **HƯU** — Nghĩa: **nghỉ ngơi**
-</details>
-
-8. **Ôn lại:** `短い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みじかい** · Hán–Việt: **ĐOẢN** — Nghĩa: **ngắn (dài)**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Hệ thống hóa lỗi hay nhầm Bài 16–18 & Drill tổng hợp (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+### 3.1. Ba cặp cấu trúc hay nhầm nhất Tuần 7
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+1. **`V1てから、V2` (Sau khi làm V1 thì làm V2) vs `V1辞書形 前に、V2` (Trước khi làm V1 thì làm V2):**
+   - Chú ý **thứ tự xảy ra thực tế**:
+     - 手（て）を洗（あら）ってから、食（た）べます。(Rửa tay trước → Ăn sau.)
+     - 食（た）べる前（まえ）に、手（て）を洗（あら）います。(Cũng là Rửa tay trước → Ăn sau!)
+2. **Nối câu (Bài 16):**
+   - Tính từ đuôi `い` → bỏ `い` + `くて` (安くて おいしいです).
+   - Tính từ đuôi `な` / Danh từ → + `で` (きれいで 静（しず）かです / 学生（がくせい）で 20歳（さい）です).
+   - Động từ → thể `て` (起きて、食べて、行きます).
+3. **Phó từ `なかなか`:**
+   - Trong N5, `なかなか` luôn đi kèm **phủ định** để diễn tả "mãi mà không... / không dễ dàng...": 漢字（かんじ）はなかなか覚（おぼ）えることが**できません**。(Kanji mãi mà không nhớ được.)
+
+### 3.2. Drill tổng hợp Bài 16–18 (6 câu)
+
+1. Viết lại câu dùng `前に` giữ nguyên nghĩa: `手を洗ってから、食事をします。`
+2. Nối 2 câu thành 1 câu (Bài 16): `このレストランは安いです。おいしいです。`
+3. Nối 2 câu thành 1 câu (Bài 16): `ミラーさんは親切です。ハンサムです。`
+4. Dịch: Mãi mà tôi không thể nói tiếng Nhật giỏi được. (`なかなか`, `上手に`)
+5. Dịch: Vì ngày mai có bài kiểm tra nên tối nay phải học bài. (`テスト`)
+6. Dịch: Trước khi ra ngoài, xin đừng quên tắt điện. (`電気を消します`)
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem đáp án Drill</summary>
+
+1. 食事（しょくじ）の前（まえ）に、手（て）を洗（あら）います。(hoặc 食事をする前に、手を洗います。)
+2. このレストランは安（やす）くて、おいしいです。
+3. ミラーさんは親切（しんせつ）で、ハンサムです。
+4. なかなか日本語（にほんご）を上手（じょうず）に話（はな）すことができません。
+5. 明日（あした）テストがありますから、今晩（こんばん）勉強（べんきょう）しなければなりません。
+6. 出（で）かける前（まえ）に、電気（でんき）を消（け）すことを忘（わす）れないでください。(hoặc 出かける前に、電気を消してください。)
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Luyện nghe tổng ôn Tuần 7 (20p):** Nghe lại toàn bộ phần `問題` (nghe hiểu) cuối Bài 16, 17, 18 của Minna no Nihongo, không nhìn script ở lần nghe đầu tiên.
+- **Đọc hiểu (15p):** Đọc lại đoạn văn Bước 1 tốc độ tự nhiên (bấm giờ phấn đấu đọc trôi chảy trong dưới 40 giây).
+- **Nói Output — 90 giây (25p):** Tự giới thiệu bản thân phiên bản nâng cao (90 giây) gồm: quê quán/nghề nghiệp (nối câu Bài 16), quy định nơi làm việc/học tập (Bài 17), sở thích & khả năng & thói quen trước khi ngủ (Bài 18).
+- **Viết Output (15p):** Viết bài luận ngắn 8–10 câu chủ đề **「わたしの週末（しゅうまつ）と趣味（しゅみ）」** (Cuối tuần và sở thích của tôi).
+- **Tổng kết tuần (5p):** Mở [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md), đánh dấu các lỗi đã khắc phục trong Tuần 7 và khoanh tròn 3 lỗi còn hay lặp lại để chú ý sang Tuần 8.
+
+<details>
+<summary>Prompt AI chấm bài Tổng ôn Tuần 7 (Copy dán vào AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 42 (Tổng ôn Tuần 7).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo JLPT N5. Hãy chấm bài viết tổng ôn Bài 16–18 (Minna no Nihongo) của mình.
+Kiểm tra các tiêu chí sau:
+1. Nối tính từ/động từ (Bài 16: て, くて, で, てから).
+2. Diễn đạt quy định/bắt buộc (Bài 17: ないでください, なければなりません, なくてもいいです, までに).
+3. Thể từ điển, khả năng, sở thích, 前に (Bài 18).
+Hãy cho điểm từng tiêu chí, sửa lỗi chi tiết bằng tiếng Việt và viết lại một bản mẫu tự nhiên.
+
+Bài làm của mình:
+[Dán bài của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt tuần — Kiểm tra Bài 16–18 (5 câu chuẩn JLPT N5) (15p)
+
+1. 朝（あさ）起（お）きて、シャワーを（　　）、朝（あさ）ごはんを食（た）べます。
+   A. 浴びるから　　B. 浴びてから　　C. 浴びないから　　D. 浴びる前に
+2. この町（まち）は（　　）、とても住（す）みやすいです。
+   A. 静かくて　　B. 静かで　　C. 静かないで　　D. 静かの
+3. ここへ来（く）る（　　）、電話（でんわ）をかけてください。
+   A. 前に　　B. あとで　　C. までに　　D. から
+4. 熱（ねつ）がありますから、今日（きょう）は無理（むり）を（　　）ください。
+   A. しなくて　　B. しないで　　C. しない　　D. して
+5. 妹（いもうと）の趣味（しゅみ）は、きれいな花（はな）の絵（え）を（　　）ことです。
+   A. かきます　　B. かいて　　C. かく　　D. かかない
+
+<details>
+<summary>Xem đáp án & chấm điểm Tuần 7</summary>
+
+1. **B. 浴びてから** — Tắm vòi sen xong rồi mới ăn sáng (`Vてから`).
+2. **B. 静かで** — `静か（な）` là tính từ đuôi `な`, nối câu dùng `で`.
+3. **A. 前に** — `V辞書形 + 前に` ("Trước khi đến đây hãy gọi điện").
+4. **B. しないで** — `Vないでください` ("Xin đừng cố quá sức").
+5. **C. かく** — `V辞書形 + ことです` (`かきます → かく`).
+
+> **Đánh giá:** Đúng 5/5 hoặc 4/5 → Sẵn sàng bước sang Tuần 8 (Thể `た` và Thể thông thường)! Dưới 4/5 → Ôn lại bảng 4 thể ở Bước 2.2 trước khi học Ngày 43.
+
 </details>
 
 ---

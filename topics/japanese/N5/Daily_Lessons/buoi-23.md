@@ -2,223 +2,190 @@
 
 [← Ngày 22](./buoi-22.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 24 (Tổng ôn Tuần 4) →](./buoi-24.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 9 (**Ngày A**) — `が好きです・上手です・わかります`, lý do `から` + Kanji (`高・安・好`).
+> **Mục tiêu trọng tâm:** Minna Bài 9 (**Ngày A**) — Cấu trúc `が 好（す）きです・上手（じょうず）です・わかります`, nêu lý do với `から` + Kanji (`高・安・好`).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **2 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Ôn sạch thẻ đến hạn hôm nay; ưu tiên đọc to các cụm tính từ Bài 8.
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Nói thành tiếng 5 câu ôn Ngày 22 trong 3–5 giây/câu.
 
----
+1. Cuộc sống ở Nhật Bản thế nào?
+2. Tokyo là một thành phố như thế nào?
+3. Món ăn Việt Nam rẻ nhưng rất ngon.
+4. Quê tôi yên tĩnh. Hơn nữa, con người rất thân thiện.
+5. Cà phê này không ngọt lắm.
 
-## 2. Kiến thức Trọng tâm (16 từ · 2 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **上げる** | `あげる` | THƯỢNG | nâng lên |
-| 2 | **上** | `うえ` | THƯỢNG | ở trên (lên, trên cùng, v.v.), trên, trên đỉnh |
-| 3 | **上着** | `うわぎ` | THƯỢNG TRƯỚC | áo khoác |
-| 4 | **上手** | `じょうず` | THƯỢNG THỦ | giỏi, khéo léo |
-| 5 | **高い** | `たかい` | CAO | cao, đắt tiền |
-| 6 | **よく** | `よく` | - | thường xuyên, thường xuyên (nhiều), ừ thì khéo léo |
-| 7 | **魚** | `さかな` | NGƯ | cá |
-| 8 | **楽しい** | `たのしい` | LẠC | thú vị, vui vẻ |
-| 9 | **鍵** | `かぎ` | KIỆN | một ổ khóa, một chiếc chìa khóa |
-| 10 | **忙しい** | `いそがしい` | MANG | bận rộn (người, ngày) |
-| 11 | **それでは** | `それでは` | - | Trong tình huống đó thì... |
-| 12 | **お手洗い** | `おてあらい` | THỦ TẨY | nhà vệ sinh, phòng tắm (đèn sáng, nơi rửa tay) |
-| 13 | **夏** | `なつ` | HẠ | mùa hè |
-| 14 | **帰る** | `かえる` | QUY | trở về, về nhà |
-| 15 | **起きる** | `おきる` | KHỞI | thức dậy (ví dụ: sau khi ngủ), xảy ra |
-| 16 | **窓** | `まど` | SONG | cửa sổ |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **上** | **THƯỢNG** | 3 | `じょう, しょう, しゃん` | `うえ, -うえ, うわ-, かみ, あ.げる, -あ.げる, あ.がる, -あ.がる, あ.がり, -あ.がり, のぼ.る, のぼ.り, のぼ.せる, のぼ.す, たてまつ.る` | Trên, Lên |
-| **高** | **CAO** | 10 | `こう` | `たか.い, たか, -だか, たか.まる, たか.める` | Cao, Đắt |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 11. N が 好きです / 上手です / 分かります (Bài 9)
-- **Chức năng:** Nói về sở thích, năng lực, sự hiểu biết (đi với trợ từ **が**).
-- **Ví dụ:**
-  1. わたしは猫（ねこ）が好（す）きです。 → Tôi thích mèo.
-  2. ひらがなが少し分（わ）かります。 → Tôi hiểu một chút Hiragana.
-- **Lỗi thường gặp:** Dùng trợ từ **を** thay vì **が** trước 好き, 上手, 下手, 分かります.
-
-### 12. Lý do から、Kết quả (Bài 9)
-- **Chức năng:** Nối mệnh đề nguyên nhân – kết quả ("Vì... nên...").
-- **Ví dụ:**
-  1. 時間（じかん）がありませんから、タクシーで行きましょう。 → Vì không có thời gian nên hãy đi bằng taxi.
-  2. 雨（あめ）ですから、家（うち）にいます。 → Vì trời mưa nên tôi ở nhà.
-- **Lỗi thường gặp:** Đặt **から** ở đầu câu giống chữ "Vì" trong tiếng Việt — trong tiếng Nhật **から luôn đứng ở cuối vế nguyên nhân**.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `男`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おとこ** · Hán–Việt: **NAM** — Nghĩa: **người đàn ông, nam giới**
-</details>
+<summary>Xem đáp án phản xạ (Ngày 22)</summary>
 
-2. **Ôn lại:** `向こう`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むこう** · Hán–Việt: **HƯỚNG** — Nghĩa: **xa hơn, đằng kia**
-</details>
+1. 日本（にほん）の生活（せいかつ）はどうですか。
+2. 東京（とうきょう）はどんな町（まち）ですか。
+3. ベトナムの料理（りょうり）は安（やす）いですが、とてもおいしいです。
+4. わたしのふるさとは静（しず）かです。そして、人（ひと）はとても親切（しんせつ）です。
+5. このコーヒーはあまり甘（あま）くないです。
 
-3. **Ôn lại:** `～杯`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～はい** · Hán–Việt: **BÔI** — Nghĩa: **quầy tính tiền cốc**
-</details>
-
-4. **Ôn lại:** `問題`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もんだい** · Hán–Việt: **VẤN ĐỀ** — Nghĩa: **một vấn đề**
-</details>
-
-5. **Ôn lại:** `百`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひゃく** · Hán–Việt: **BÁ** — Nghĩa: **trăm**
-</details>
-
-6. **Ôn lại:** `八百屋`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やおや** · Hán–Việt: **BÁT BÁ ỐC** — Nghĩa: **người bán rau**
-</details>
-
-7. **Ôn lại:** `しかし`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しかし** — Nghĩa: **tuy nhiên, nhưng**
-</details>
-
-8. **Ôn lại:** `全部`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぜんぶ** · Hán–Việt: **TOÀN BỘ** — Nghĩa: **tất cả, toàn bộ**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `上げる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** · Hán–Việt: **THƯỢNG** — Nghĩa: **nâng lên**
-</details>
-
-2. **Việt → Nhật:** *ở trên (lên, trên cùng, v.v.), trên, trên đỉnh*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **上** (`うえ`) · Hán–Việt: **THƯỢNG**
-</details>
-
-3. **Nhật → Việt:** `上着`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うわぎ** · Hán–Việt: **THƯỢNG TRƯỚC** — Nghĩa: **áo khoác**
-</details>
-
-4. **Việt → Nhật:** *giỏi, khéo léo*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **上手** (`じょうず`) · Hán–Việt: **THƯỢNG THỦ**
-</details>
-
-5. **Nhật → Việt:** `高い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たかい** · Hán–Việt: **CAO** — Nghĩa: **cao, đắt tiền**
-</details>
-
-6. **Việt → Nhật:** *thường xuyên, thường xuyên (nhiều), ừ thì khéo léo*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **よく** (`よく`)
-</details>
-
-7. **Nhật → Việt:** `魚`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さかな** · Hán–Việt: **NGƯ** — Nghĩa: **cá**
-</details>
-
-8. **Việt → Nhật:** *thú vị, vui vẻ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **楽しい** (`たのしい`) · Hán–Việt: **LẠC**
-</details>
-
-9. **Nhật → Việt:** `鍵`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かぎ** · Hán–Việt: **KIỆN** — Nghĩa: **một ổ khóa, một chiếc chìa khóa**
-</details>
-
-10. **Việt → Nhật:** *bận rộn (người, ngày)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **忙しい** (`いそがしい`) · Hán–Việt: **MANG**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **上** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THƯỢNG** · On: `じょう, しょう, しゃん` · Kun: `うえ, -うえ, うわ-, かみ, あ.げる, -あ.げる, あ.がる, -あ.がる, あ.がり, -あ.がり, のぼ.る, のぼ.り, のぼ.せる, のぼ.す, たてまつ.る` · Nghĩa: **Trên, Lên**
-</details>
-
-2. Chữ **高** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CAO** · On: `こう` · Kun: `たか.い, たか, -だか, たか.まる, たか.める` · Nghĩa: **Cao, Đắt**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc to 2 lượt, chú ý trợ từ `が` đi trước `好き`, `上手`, `わかります` và vị trí của `から` đứng cuối vế lý do.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Hội thoại: Sở thích và khả năng ngoại ngữ**
+
+- **佐藤（さとう）：** ランさんはどんなスポーツが好（す）きですか。
+- **ラン：** テニスが好（す）きです。サッカーも好（す）きです。
+- **佐藤（さとう）：** すごいですね。テニスが上手（じょうず）ですか。
+- **ラン：** いいえ、あまり上手（じょうず）じゃありません。でも、楽（たの）しいですから、毎週（まいしゅう）します。
+- **佐藤（さとう）：** ランさんは漢字（かんじ）がわかりますか。
+- **ラン：** ひらがなとカタカナはよくわかりますが、漢字（かんじ）は少（すこ）ししかわかりません。
+- **佐藤（さとう）：** そうですか。じゃ、今度（こんど）いっしょに勉強（べんきょう）しましょう。
+- **ラン：** ありがとうございます。ぜひお願（ねが）いします！
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch Tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+- **Sato:** Lan thích môn thể thao nào?
+- **Lan:** Em thích quần vợt. Em cũng thích bóng đá nữa.
+- **Sato:** Tuyệt quá nhỉ. Em chơi quần vợt có giỏi không?
+- **Lan:** Không, em không giỏi lắm. Nhưng vì vui nên tuần nào em cũng chơi.
+- **Sato:** Lan có hiểu chữ Kanji không?
+- **Lan:** Hiragana và Katakana thì em hiểu rõ, nhưng Kanji thì em chỉ hiểu một chút thôi.
+- **Sato:** Thế à. Vậy lần tới chúng ta cùng học nhé.
+- **Lan:** Em cảm ơn ạ. Nhất định nhờ anh giúp đỡ!
+
+**Ghi chú:** Khi được khen `上手ですね`, người Nhật thường khiêm tốn đáp `いいえ、まだまだです` hoặc `あまり上手じゃありません`. Trợ từ `が` đánh dấu đối tượng của sở thích (`好き`), năng lực (`上手`), và sự hiểu biết (`わかります`).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 9 — Sở thích, Năng lực, Mức độ)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | `わかります` | 分かります | PHÂN | hiểu, nắm rõ | 日本語（にほんご）がわかります（hiểu tiếng Nhật） |
+| 2 | `あります` | — | — | có (sở hữu: tiền, thời gian) | 時間（じかん）があります（có thời gian） |
+| 3 | `すき（な）` | 好き | HẢO | thích | 音楽（おんがく）が好（す）きです（thích âm nhạc） |
+| 4 | `きらい（な）` | 嫌い | HIỀM | ghét | 野菜（やさい）が嫌（きら）いです（ghét rau） |
+| 5 | `じょうず（な）` | 上手 | THƯỢNG THỦ | giỏi, khéo | 料理（りょうり）が上手（じょうず）です（nấu ăn giỏi） |
+| 6 | `へた（な）` | 下手 | HẠ THỦ | kém, dở | 歌（うた）が下手（へた）です（hát dở） |
+| 7 | `おんがく` | 音楽 | ÂM NHẠC | âm nhạc | 音楽（おんがく）を聞（き）きます（nghe nhạc） |
+| 8 | `スポーツ` | — | — | thể thao | スポーツが好（す）きです（thích thể thao） |
+| 9 | `よく` | — | — | rõ, nhiều, thường xuyên | よくわかります（hiểu rất rõ） |
+| 10 | `だいたい` | 大体 | ĐẠI THỂ | đại khái, khoảng | だいたいわかります（hiểu đại khái） |
+| 11 | `すこし` | 少し | THIỂU | một chút | 少（すこ）しわかります（hiểu một chút） |
+| 12 | `ぜんぜん` | 全然 | TOÀN NHIÊN | hoàn toàn không (+ phủ định) | 全然（ぜんぜん）わかりません（hoàn toàn không hiểu） |
+| 13 | `から` | — | — | vì, bởi vì | 時間（じかん）がありませんから（vì không có thời gian） |
+| 14 | `どうして` | — | — | tại sao | どうして休（やす）みましたか（Tại sao bạn đã nghỉ?） |
+
+### 2.2. Kanji mục tiêu hôm nay (`高・安・好`)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **高** | CAO | `こう` | `たか（い）` | cao, đắt | 高（たか）い（cao/đắt）、高校（こうこう）（trường cấp 3） |
+| **安** | AN | `あん` | `やす（い）` | rẻ, bình an | 安（やす）い（rẻ）、安心（あんしん）（an tâm） |
+| **好** | HẢO | `こう` | `す（き）・この（む）` | thích, tốt | 好（す）き（thích）、大好（だいす）き（rất thích） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm ngữ pháp cốt lõi
+
+1. **Đối tượng của sở thích / năng lực / sự hiểu dùng trợ từ `が`:**
+   - `N1 は N2 が 好（す）きです ／ 嫌（きら）いです ／ 上手（じょうず）です ／ 下手（へた）です。`
+   - `N1 は N2 が わかります ／ あります。`
+   - 例：わたしはコーヒーが好（す）きです。 → Tôi thích cà phê.
+   - 例：わたしは細（こま）かいお金（かね）がありません。 → Tôi không có tiền lẻ.
+2. **Phó từ chỉ mức độ (Khẳng định vs Phủ định):**
+   - Đi với **khẳng định**: `よく` (rất rõ) ＞ `だいたい` (đại khái) ＞ `たくさん` (nhiều) ＞ `少（すこ）し` (một chút).
+   - Đi với **phủ định**: `あまり〜ません` (không ~ lắm) ＞ `全然（ぜんぜん）〜ません` (hoàn toàn không).
+3. **Nêu nguyên nhân, lý do với `から`:**
+   - `[Lý do] から、[Kết quả]。`
+   - Hỏi lý do: `どうしてですか。` → Trả lời: `〜からです。`
+   - 例：時間（じかん）がありませんから、新聞（しんぶん）を読（よ）みません。 → Vì không có thời gian nên tôi không đọc báo.
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng `を` thay vì `が` với `好き` và `わかります`: nói sai ~~`日本語をわかります`~~, ~~`音楽を好きです`~~ → bắt buộc phải là **`日本語がわかります`**, **`音楽が好きです`**.
+> - Đặt `から` ở đầu câu giống chữ "Vì..." tiếng Việt: nói sai ~~`から、時間がありません...`~~ → `から` luôn đứng **cuối mệnh đề nguyên nhân**: **`時間がありませんから、...`**.
+> - Dùng `全然` với câu khẳng định (như tiếng lóng đời thường): ở N5 chuẩn, `全然` và `あまり` **luôn đi với thể phủ định**.
+
+### 3.2. Drill thay thế & ghép câu (6 câu)
+
+Hoàn thành câu theo gợi ý:
+
+1. わたし ／ 日本料理（にほんりょうり） ／ 好き（viết câu khẳng định）
+2. ミラーさん ／ 英語（えいご） ／ わかります（thêm phó từ "rất rõ"）
+3. わたし ／ 漢字（かんじ） ／ わかります（thêm phó từ "hoàn toàn không"）
+4. カリナさん ／ 絵（え） ／ 上手（viết câu khẳng định）
+5. お金（かね）がありません ／ 買（か）いません（nối bằng `から`）
+6. どうして会社（かいしゃ）を休（やす）みましたか ／ 頭（あたま）が痛（いた）いです（trả lời với `からです`）
+
+<details>
+<summary>Xem đáp án Drill</summary>
+
+1. わたしは日本料理（にほんりょうり）が好（す）きです。
+2. ミラーさんは英語（えいご）がよくわかります。
+3. わたしは漢字（かんじ）が全然（ぜんぜん）わかりません。
+4. カリナさんは絵（え）が上手（じょうず）です。
+5. お金（かね）がありませんから、買（か）いません。
+6. 頭（あたま）が痛（いた）いですから（／頭（あたま）が痛（いた）かったからです — nếu chia quá khứ sẽ học kỹ hơn ở Bài 12; ở Bài 9 có thể dùng `病気（びょうき）でしたから` hoặc `用事（ようじ）がありましたから`）。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- [ ] **Nghe & Shadowing (20p):** Nghe audio từ vựng + Mẫu câu Bài 9 (Minna). Đọc đuổi đoạn hội thoại Bước 1 ít nhất 5 lượt, nhấn rõ cặp âm `すき` / `じょうず` / `わかります`.
+- [ ] **Đọc & Viết Kanji (20p):** Tập viết tay mỗi chữ `高・安・好` 10 lần kèm đọc to âm Hán–Việt (CAO–AN–HẢO) và ghép vào 2 từ có nghĩa.
+- [ ] **Nói phản xạ (20p):** Tự đặt và tự trả lời 5 câu hỏi dạng `どうして〜ですか` về thói quen hàng ngày của bạn (ví dụ: tại sao học tiếng Nhật, tại sao thích/không thích món gì).
+- [ ] **Viết Output (20p):** Viết 6 câu kể về 2 thứ bạn thích, 1 thứ bạn không giỏi, 1 thứ bạn hiểu rõ/chưa rõ và 2 câu có dùng `から`. Ghi mọi lỗi nhầm trợ từ `を/が` vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Ngày 23</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 23.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5 (Minna Bài 9).
+Hãy kiểm tra 6 câu tiếng Nhật của tôi về chủ đề sở thích, năng lực và lý do:
+1. Soi kỹ lỗi trợ từ が / を / は, vị trí của から, và sự kết hợp phó từ mức độ (よく・だいたい・少し・あまり・全然) với khẳng định/phủ định.
+2. Sửa lại câu sai và giải thích ngắn gọn bằng tiếng Việt (KHÔNG dùng Romaji).
+3. Cho tôi 3 câu hỏi nhanh dùng どうして để luyện phản xạ.
+
+6 câu của tôi:
+[Dán bài viết của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
+
+1. Điền trợ từ đúng: わたしはベトナムの音楽（おんがく）（ ＿＿ ）好（す）きです。
+2. Chọn phó từ đúng: わたしは中国語（ちゅうごくご）が（ よく ／ 少（すこ）し ／ 全然（ぜんぜん） ）わかりません。
+3. Điền trợ từ đúng: きのうは時間（じかん）（ ＿＿ ）ありませんでした。
+4. Sắp xếp thành câu đúng: `買いません` ／ `高いです` ／ `から` ／ `このかばんは`。
+5. Viết câu trả lời bằng tiếng Nhật: `どうして日本語（にほんご）を勉強（べんきょう）しますか。` (*Vì thích anime Nhật Bản.*)
+
+<details>
+<summary>Xem đáp án & Giải thích Mini-Test</summary>
+
+1. **が** — Trước `好きです` dùng trợ từ `が`.
+2. **全然（ぜんぜん）** — Câu kết thúc bằng phủ định `わかりません` nên đi với `全然`.
+3. **が** — Trước `あります／ありません` (sở hữu) dùng trợ từ `が`.
+4. **このかばんは高（たか）いですから、買（か）いません。** — Lý do + `から` đặt trước kết quả.
+5. **日本（にほん）のアニメが好（す）きですから。** (hoặc `好きだからです` ở mức N4; chuẩn N5 Bài 9: `日本のアニメが好きですから。`)
+
 </details>
 
 ---

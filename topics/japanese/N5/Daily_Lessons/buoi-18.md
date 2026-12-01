@@ -2,106 +2,193 @@
 
 [← Ngày 17](./buoi-17.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 19 →](./buoi-19.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 6 (**Ngày B**) + Kiểm tra cuối tuần Bài 4–6 + Roleplay rủ bạn đi ăn.
+> **Mục tiêu trọng tâm:** Minna Bài 6 (**Ngày B**) + Tổng hợp toàn diện **Tuần 3 (Bài 4–6)** gồm hệ thống trợ từ (`に・から・まで・へ・で・と・を`), trọn bộ **11 Kanji Tuần 3 (`日・月・時・分・行・来・年・食・飲・見・聞`)**, **Roleplay rủ bạn đi ăn** và **Kiểm tra cuối tuần Bài 4–6**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Anki (10p):** Xả sạch toàn bộ thẻ tồn đọng của Tuần 3 (Bài 4–6 và 11 Kanji mới).
+- [ ] **Phản xạ Việt → Nhật (5–10p):** Trả lời nhanh 5 câu tổng hợp Bài 4–6 trong 5 giây/câu rồi mở đáp án kiểm tra.
+
+1. Sáng nay tôi ăn bánh mì và uống nước ép ở nhà.
+2. Trưa nay cùng ăn cơm ở nhà ăn công ty không?
+3. Hôm qua tôi gặp bạn ở ga Tokyo.
+4. Tôi làm việc từ 9 giờ đến 6 giờ, sau đó tôi đi siêu thị bằng xe đạp.
+5. Chủ nhật tôi không làm gì cả. *(Mẹo: `なにも しません`)*
+
+<details>
+<summary>Xem đáp án phản xạ (Tổng ôn Bài 4–6)</summary>
+
+1. けさ うちで パンを 食（た）べました。そして、ジュースを 飲（の）みました。
+2. きょうの 昼（ひる）、いっしょに 会社（かいしゃ）の 食堂（しょくどう）で 昼ごはんを 食べませんか。
+3. きのう 東京駅（とうきょうえき）で 友達（ともだち）に 会（あ）いました。
+4. 9時（くじ）から 6時（ろくじ）まで 働（はたら）きます。それから、自転車（じてんしゃ）で スーパーへ 行（い）きます。
+5. 日曜日（にちようび）は 何（なに）も しません。
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại Roleplay Rủ bạn đi ăn (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+> **Cách học:** Đây là đoạn hội thoại **Roleplay thực chiến (Minna Bài 6 Ngày B)** kết hợp trọn bộ kiến thức Bài 4–6 (hỏi lịch rảnh → rủ đi ăn → hẹn giờ, địa điểm & phương tiện). Đọc to 3 lần, sau đó tự đổi vai A và B.
+
+**Bối cảnh:** Anh Minh rủ chị Hoa đi ăn tối nhân dịp cuối tuần và thống nhất giờ giấc, địa điểm hẹn.
+
+- **ミン：** ホアさん、あしたの 土曜日（どようび）、何（なに）を しますか。
+- **ホア：** 午前（ごぜん）は うちで 宿題（しゅくだい）を します。午後（ごご）は 何も しません。
+- **ミン：** じゃ、いっしょに 晩（ばん）ごはんを 食（た）べませんか。
+- **ホア：** いいですね！ 食べましょう。どこで 食べますか。
+- **ミン：** 駅（えき）の そばの レストランで 食べましょう。おいしい ラーメンを 食べます。
+- **ホア：** 何時（なんじ）に 会（あ）いますか。
+- **ミン：** 6時（ろくじ）に 駅で 会いましょう。何（なん）で 来（き）ますか。
+- **ホア：** バスで 行（い）きます。じゃ、また あした！
+
+<details>
+<summary>Xem bản dịch tiếng Việt & bài tập đổi vai Roleplay</summary>
+
+- **Minh:** Hoa ơi, thứ Bảy ngày mai bạn làm gì thế?
+- **Hoa:** Buổi sáng tôi làm bài tập ở nhà. Buổi chiều tôi không làm gì cả.
+- **Minh:** Vậy cùng đi ăn tối với tôi nhé?
+- **Hoa:** Hay quá! Đi ăn thôi. Chúng ta ăn ở đâu?
+- **Minh:** Cùng ăn ở nhà hàng gần ga nhé. Ăn mì Ramen ngon lắm.
+- **Hoa:** Mấy giờ mình gặp nhau?
+- **Minh:** Gặp ở ga lúc 6 giờ nhé. Bạn đi bằng gì đến?
+- **Hoa:** Tôi đi bằng xe buýt. Vậy hẹn gặp lại ngày mai nhé!
+
+**Thử thách đổi vai (Tự nói lại 2 lần):**
+1. Đổi `晩ごはん` → `昼ごはん` (12 giờ trưa), đổi `ラーメン` → `すし` (sushi), đổi `バス` → `歩いて` (đi bộ).
+2. Đổi `晩ごはんを食べませんか` → `映画を見ませんか` (xem phim lúc 7 giờ tối, hẹn ở trung tâm thương mại `デパート`).
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Bản đồ Từ vựng, Trợ từ & 11 Kanji Tuần 3 (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Bảng Đối chiếu 7 Trợ từ cốt lõi Tuần 3 (Bài 4–6)
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng / Trợ từ (Kana) | Kanji | Hán–Việt | Nghĩa / Chức năng | Cụm / Ví dụ chuẩn xác |
+| :-: | :--- | :---: | :--- | :--- | :--- |
+| 1 | に *(thời gian)* | — | — | vào lúc (mốc giờ/ngày có số) | 7時（しちじ）**に** 起（お）きます *(dậy lúc 7h)* |
+| 2 | に *(đối tượng gặp)* | — | — | gặp ai đó | 友達（ともだち）**に** 会（あ）います *(gặp bạn)* |
+| 3 | から・まで | — | — | từ ~ đến ~ (thời gian/địa điểm) | 9時**から** 5時**まで** 働きます *(làm từ 9h đến 5h)* |
+| 4 | へ *(đọc là `え`)* | — | — | hướng di chuyển tới đâu | 京都（きょうと）**へ** 行（い）きます *(đi Kyoto)* |
+| 5 | で *(phương tiện)* | — | — | đi bằng phương tiện gì | 電車（でんしゃ）**で** 帰（かえ）ります *(về bằng tàu)* |
+| 6 | で *(nơi hành động)* | — | — | làm hành động tại địa điểm nào | 図書館（としょかん）**で** 勉強（べんきょう）します *(học ở thư viện)* |
+| 7 | と *(cùng ai / và)* | — | — | cùng với ai / liệt kê danh từ | 家族（かぞく）**と** 食べます *(ăn cùng gia đình)* |
+| 8 | を *(đọc là `お`)* | — | — | tân ngữ của ngoại động từ | 音楽（おんがく）**を** 聞（き）きます *(nghe nhạc)* |
+| 9 | なにも ～ません | 何も | HÀ | không (làm/ăn) gì cả | 何**も** 食べませんでした *(đã không ăn gì cả)* |
+| 10 | どこへも ～ません | — | — | không đi đâu cả | どこへ**も** 行きませんでした *(đã không đi đâu cả)* |
+| 11 | じゃ、また あした | — | — | vậy hẹn gặp lại ngày mai | じゃ、また 来週（らいしゅう） *(hẹn gặp tuần sau)* |
+| 12 | ときどき / いつも | 時々 / — | THỜI THỜI | thỉnh thoảng / luôn luôn | ときどき 映画（えいが）を 見ます *(thỉnh thoảng xem phim)* |
 
-1. **Ôn lại:** `聞く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きく** · Hán–Việt: **VĂN** — Nghĩa: **nghe, hỏi**
-</details>
+### 2.2. Bảng Tổng duyệt 11 Kanji Tuần 3 (`日・月・時・分・行・来・年・食・飲・見・聞`)
 
-2. **Ôn lại:** `食堂`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょくどう** · Hán–Việt: **THỰC ĐƯỜNG** — Nghĩa: **nhà ăn, phòng ăn**
-</details>
+| Nhóm | Kanji | Từ ghép trọng tâm bắt buộc đọc–nhớ không vấp |
+| :--- | :---: | :--- |
+| **Thời gian (Bài 4)** | `日・月・時・分` | 日曜日（にちようび）、月曜日（げつようび）、何時（なんじ）、10分（じゅっぷん） |
+| **Di chuyển & Năm (Bài 5)** | `行・来・年` | 行きます（いきます）、銀行（ぎんこう）、来ます（きます）、来年（らいねん）、今年（ことし） |
+| **Động từ sinh hoạt (Bài 6)** | `食・飲・見・聞` | 食べます（たべます）、食堂（しょくどう）、飲みます（のみます）、見ます（みます）、新聞（しんぶん） |
 
-3. **Ôn lại:** `新聞`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんぶん** · Hán–Việt: **TÂN VĂN** — Nghĩa: **báo**
-</details>
-
-4. **Ôn lại:** `食べ物`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たべもの** · Hán–Việt: **THỰC VẬT** — Nghĩa: **thực phẩm**
-</details>
-
-5. **Ôn lại:** `行く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いく; ゆく** · Hán–Việt: **HÀNH** — Nghĩa: **đi**
-</details>
-
-6. **Ôn lại:** `去年`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょねん** · Hán–Việt: **KHỨ NIÊN** — Nghĩa: **năm ngoái**
-</details>
-
-7. **Ôn lại:** `銀行`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぎんこう** · Hán–Việt: **NGÂN HÀNH** — Nghĩa: **ngân hàng**
-</details>
-
-8. **Ôn lại:** `来る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くる** · Hán–Việt: **LAI** — Nghĩa: **tới**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Ngữ pháp tối giản, Lỗi kinh điển Tuần 3 & Drill (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+### 3.1. Ba "bẫy chết người" trong đề thi Bài 4–6
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+#### 1. Bẫy phân biệt `で` (phương tiện / nơi hành động) vs `へ` (đích đến) vs `に` (thời gian / gặp ai)
+- **Mẹo kiểm tra nhanh trong 2 giây:**
+  - Nhìn động từ cuối câu trước!
+  - Nếu là `行きます / 来ます / 帰ります` → Địa điểm đi với **`へ`**, xe cộ đi với **`で`**.
+  - Nếu là `食べます / 買います / 勉強します / 会います` → Địa điểm đi với **`で`**.
+  - Riêng người được gặp (`友達`) với `会います` → đi với **`に`**.
+
+#### 2. Bẫy `なに` (gì) vs `なん` (mấy / cái gì)
+- Đọc là **`なん`** khi đứng trước âm hàng `た・だ・な` (`なんですか`, `なんで`, `なんじ`, `なんようび`, `なんの`).
+- Đọc là **`なに`** trong các trường hợp còn lại (`なにを しますか`, `なにも 食べません`).
+
+#### 3. Bẫy phủ định hoàn toàn với `も`
+- `何も（なにも）` + động từ phủ định: thay thế hoàn toàn `を` (❌ `なにをも 食べません` → ✅ `なにも 食べません`).
+- `どこへも` + động từ di chuyển phủ định (có thể giữ `へ` hoặc lược `へ` thành `どこも`, chuẩn Minna dùng `どこへも 行きません`).
+
+### 3.2. Bài tập Drill Tổng hợp (6 câu bẫy trợ từ & phủ định)
+
+1. *(Điền 1 trợ từ vào mỗi chỗ trống)* きのう 友達（　） 地下鉄（　） デパート（　） 行きました。
+2. *(Điền 1 trợ từ vào mỗi chỗ trống)* デパート（　） 靴（くつ）（　） 買いました。
+3. *(Chọn `なに` hoặc `なん`)* （　）で 学校へ 行きますか。 / 毎晩 （　）を 勉強しますか。
+4. *(Trả lời phủ định hoàn toàn)* けさ 何を 食べましたか。→ いいえ、...
+5. *(Chuyển sang câu rủ rê + đáp lại)* 一緒に 写真を 撮ります → A: ... / B: ...
+6. *(Sửa lỗi sai)* ❌ `きのう いつに 友達を 会いましたか。` → ✅ *(Ý muốn hỏi: Hôm qua mấy giờ bạn gặp bạn bè?)*
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem đáp án Drill</summary>
+
+1. きのう 友達（**と**） 地下鉄（**で**） デパート（**へ**） 行きました。
+2. デパート（**で**） 靴（**を**） 買いました。
+3. （**なん**）で 学校へ 行きますか。 / 毎晩 （**なに**）を 勉強しますか。
+4. いいえ、**何（なに）も 食べませんでした**。
+5. A: いっしょに 写真（しゃしん）を 撮（と）りませんか。 / B: ええ、撮りましょう。
+6. きのう **何時（なんじ）に** 友達**に** 会（あ）いましたか。 *(Không dùng `いつに`; `会います` đi với `に`)*
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Roleplay Nói thực chiến (25p):** Đóng vai cùng ghi âm lại toàn bộ đoạn **Roleplay rủ bạn đi ăn** ở Bước 1 (tự đổi địa điểm, món ăn, giờ hẹn). Nghe lại bản ghi âm để kiểm tra xem mình có phát âm nhầm `へ` thành `へ` (thay vì `え`) hay `を` thành `うぉ` (thay vì `お`) không.
+- **Ôn nghe tổng hợp Bài 4–6 (20p):** Nghe lại 3 bài Hội thoại chính của Minna Bài 4, 5, 6 ở tốc độ 1.0x mà **không nhìn sách**. Dừng sau từng câu để kiểm tra độ hiểu.
+- **Viết Output — Nhật ký cuối tuần (20p):** Viết 1 đoạn văn **8–10 câu** tiếng Nhật tổng hợp cả Bài 4–6: *Tuần trước bạn đã đi đâu (với ai, bằng gì, lúc mấy giờ), đã ăn/mua/xem gì ở đó, và cuối tuần này bạn muốn rủ ai làm gì?*
+- **Dọn Sổ Lỗi Sai & Soi Đề N5 (15p):** Rà lại toàn bộ lỗi sai Tuần 3 đã ghi trong [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và làm thử 5–10 câu phần Từ vựng/Ngữ pháp Bài 4–6 tại [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+
+<details>
+<summary>Prompt AI đóng vai đối tác Roleplay rủ đi ăn & chấm tổng kết Tuần 3</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 18 (Tổng ôn Tuần 3).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật N5. Hôm nay là buổi Tổng ôn Tuần 3 (Minna Bài 4–6) của tôi.
+1. Hãy chấm đoạn nhật ký cuối tuần 8–10 câu dưới đây (kiểm tra trợ từ に・から・まで・へ・で・と・を, chia động từ quá khứ/phủ định và Kanji Tuần 3).
+2. Sau đó, hãy đóng vai một người bạn Nhật thân thiện để tôi thực hành Roleplay rủ bạn đi ăn cuối tuần (kéo dài 5 lượt). Trong 1 lượt, hãy hỏi tôi "ở đâu", "mấy giờ gặp" và "đi bằng gì".
+
+Đoạn nhật ký của tôi:
+[Dán đoạn văn 8–10 câu tiếng Nhật của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt Tuần 3 — Kiểm tra cuối tuần Bài 4–6 (15p)
+
+> **Quy tắc chốt Tuần 3:** Bấm giờ 10 phút, làm không mở sách. Đạt **≥ 4/5 câu** (và tự kiểm tra thêm 3 câu hỏi nhỏ trong đáp án) để mở khóa Tuần 4 (Minna Bài 7).
+
+**Câu 1 (Trắc nghiệm — Tổng hợp trợ từ):** `日曜日、わたしは 一人で 電車（①） 町（②） 行きました。そして、デパート（③） 時計（④） 買いました。` — Thứ tự điền đúng là:
+- A. ①で ②へ ③で ④を
+- B. ①に ②へ ③に ④を
+- C. ①で ②で ③へ ④を
+- D. ①と ②へ ③で ④が
+
+**Câu 2 (Trắc nghiệm — Phủ định hoàn toàn):** `きのうの 晩、何を 食べましたか。` — `いいえ、（　）。`
+- A. 何を 食べませんでした。
+- B. 何も 食べます。
+- C. 何も 食べませんでした。
+- D. どこへも 食べませんでした。
+
+**Câu 3 (Trắc nghiệm — Đọc Kanji Tuần 3):** Dãy từ `来年の 四月 八日に 食堂で 新聞を 読みます` đọc đúng là:
+- A. らいねんの よんがつ よっかに しょくどうで しんぶんを よみます
+- B. らいねんの しがつ ようかに しょくどうで しんぶんを よみます
+- C. きょねんの しがつ ようかに たべどうで しんきくを よみます
+- D. らいねんの しちがつ はちにちに しょくどうで しんぶんを よみます
+
+**Câu 4 (Dịch Việt → Nhật):** Tối thứ Sáu tuần sau bạn có muốn cùng tôi ăn cơm tối ở nhà hàng gần ga không? — Vâng, cùng ăn nhé!
+
+**Câu 5 (Dịch Việt → Nhật):** Hôm qua tôi dậy lúc 7 giờ rưỡi, đi bộ ra nhà ga rồi đi làm bằng tàu điện ngầm. Tối qua tôi đã không đi đâu cả.
+
+<details>
+<summary>Xem đáp án & giải thích Kiểm tra cuối tuần Bài 4–6</summary>
+
+1. **A (`①で ②へ ③で ④を`)** — Phương tiện (`電車で`), đích đến (`町へ`), nơi mua (`デパートで`), vật được mua (`時計を`).
+2. **C (`何も 食べませんでした。`)** — Hỏi quá khứ (`食べましたか`) → trả lời quá khứ phủ định hoàn toàn với `何も`.
+3. **B (`らいねんの しがつ ようかに しょくどうで しんぶんを よみます`)** — `四月 = しがつ`, `八日 = ようか`, `食堂 = しょくどう`, `新聞 = しんぶん`.
+4. 来週（らいしゅう）の 金曜日（きんようび）の 晩（ばん）、いっしょに 駅（えき）の そばの レストランで 晩ごはんを 食（た）べませんか。— ええ、食べましょう。 *(Hoặc gọn hơn: 駅の レストランで)*
+5. きのう 7時半（しちじはん）に 起（お）きました。駅（えき）へ 歩（ある）いて 行（い）きました。それから、地下鉄（ちかてつ）で 会社（かいしゃ）へ 行きました。きのうの 晩（ばん）、どこへも 行きませんでした。
 </details>
 
 ---

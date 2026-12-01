@@ -2,206 +2,207 @@
 
 [← Ngày 51](./buoi-51.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 53 →](./buoi-53.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 23 (**Ngày B**) — Luyện chỉ đường và hỏi cách dùng máy móc.
+> **Mục tiêu trọng tâm:** Minna Bài 23 (**Ngày B**) — Luyện chỉ đường và hỏi cách dùng máy móc thực chiến.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **13 từ vựng** + **1 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki**, xả toàn bộ thẻ đến hạn + ôn 4 Kanji Ngày 51 (`聞・出・歩・動`).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật (ôn Bài 23A) trong 5 giây/câu trước khi mở đáp án:
 
----
+1. Khi rảnh tôi hay nghe nhạc.
+2. Khi còn nhỏ tôi sống ở miền quê.
+3. Hễ ấn nút này thì cửa sẽ mở ra.
+4. Khi sắp đi ngủ tôi đọc sách khoảng 15 phút.
+5. Vì nguy hiểm nên xin đừng chạm vào máy móc.
 
-## 2. Kiến thức Trọng tâm (13 từ · 1 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **～円** | `～えん` | VIÊN | Yên |
-| 2 | **丸い; 円い** | `まるい` | HOÀN VIÊN | hình tròn |
-| 3 | **夕飯** | `ゆうはん` | TỊCH PHẠN | bữa tối |
-| 4 | **練習** | `れんしゅう (する)` | LUYỆN TẬP | (để) thực hành |
-| 5 | **ニュース** | `ニュース` | - | tin tức |
-| 6 | **りっぱ** | `りっぱ` | - | lộng lẫy, tốt đẹp |
-| 7 | **困る** | `こまる` | KHỐN | bị làm phiền, gặp khó khăn |
-| 8 | **財布** | `さいふ` | TÀI BỐ | ví |
-| 9 | **できる** | `できる` | - | có thể (hoàn thành) |
-| 10 | **机** | `つくえ` | CƠ | bàn |
-| 11 | **スプーン** | `スプーン` | - | cái thìa |
-| 12 | **頼む** | `たのむ` | LẠI | yêu cầu, yêu cầu (một ân huệ) |
-| 13 | **朝** | `あさ` | TRIÊU | buổi sáng |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **円** | **VIÊN** | 4 | `えん` | `まる.い, まる, まど, まど.か, まろ.やか` | Vòng tròn, Yên, Vòng |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 22. V1 たり、V2 たり します (Bài 19)
-- **Chức năng:** Liệt kê một vài hành động tiêu biểu (không theo thứ tự cố định: "Lúc thì..., lúc thì...").
-- **Ví dụ:**
-  1. 日曜日（にちようび）は掃除（そうじ）をしたり、本を読んだりします。 → Chủ nhật tôi dọn dẹp, đọc sách và làm mấy việc khác.
-  2. 京都（きょうと）でお寺（てら）を見たり、写真を撮ったりしました。 → Ở Kyoto tôi đã đi xem chùa, chụp ảnh...
-- **Lỗi thường gặp:** Quên chữ **します / しました** ở cuối câu sau たり cuối cùng.
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `雨`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あめ** · Hán–Việt: **VŨ** — Nghĩa: **mưa**
-</details>
+<summary>Bấm mở đáp án 5 câu phản xạ</summary>
 
-2. **Ôn lại:** `冬`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ふゆ** · Hán–Việt: **ĐÔNG** — Nghĩa: **mùa đông**
-</details>
+1. ひまな とき、よく おんがくを ききます。
+2. こどもの とき、いなかで すんでいました。
+3. この ボタンを おすと、ドアが あきます。
+4. ねる とき、１５ふんぐらい ほんを よみます。
+5. あぶないですから、きかいに さわらないで ください。
 
-3. **Ôn lại:** `教室`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょうしつ** · Hán–Việt: **GIÁO THẤT** — Nghĩa: **lớp học**
-</details>
-
-4. **Ôn lại:** `どうも`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうも** — Nghĩa: **Cảm ơn bạn, bằng cách nào đó, cho dù người ta có thể cố gắng thế nào**
-</details>
-
-5. **Ôn lại:** `時間`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じかん** · Hán–Việt: **THỜI GIAN** — Nghĩa: **thời gian**
-</details>
-
-6. **Ôn lại:** `～時間`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～じかん** · Hán–Việt: **THỜI GIAN** — Nghĩa: **~ giờ**
-</details>
-
-7. **Ôn lại:** `～週間`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～しゅうかん** · Hán–Việt: **CHU GIAN** — Nghĩa: **~ tuần**
-</details>
-
-8. **Ôn lại:** `美味しい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おいしい** · Hán–Việt: **MỈ VỊ** — Nghĩa: **ngon**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `～円`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～えん** · Hán–Việt: **VIÊN** — Nghĩa: **Yên**
-</details>
-
-2. **Việt → Nhật:** *hình tròn*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **丸い; 円い** (`まるい`) · Hán–Việt: **HOÀN VIÊN**
-</details>
-
-3. **Nhật → Việt:** `夕飯`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆうはん** · Hán–Việt: **TỊCH PHẠN** — Nghĩa: **bữa tối**
-</details>
-
-4. **Việt → Nhật:** *(để) thực hành*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **練習** (`れんしゅう (する)`) · Hán–Việt: **LUYỆN TẬP**
-</details>
-
-5. **Nhật → Việt:** `ニュース`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ニュース** — Nghĩa: **tin tức**
-</details>
-
-6. **Việt → Nhật:** *lộng lẫy, tốt đẹp*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **りっぱ** (`りっぱ`)
-</details>
-
-7. **Nhật → Việt:** `困る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こまる** · Hán–Việt: **KHỐN** — Nghĩa: **bị làm phiền, gặp khó khăn**
-</details>
-
-8. **Việt → Nhật:** *ví*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **財布** (`さいふ`) · Hán–Việt: **TÀI BỐ**
-</details>
-
-9. **Nhật → Việt:** `できる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **できる** — Nghĩa: **có thể (hoàn thành)**
-</details>
-
-10. **Việt → Nhật:** *bàn*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **机** (`つくえ`) · Hán–Việt: **CƠ**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **円** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VIÊN** · On: `えん` · Kun: `まる.い, まる, まど, まど.か, まろ.やか` · Nghĩa: **Vòng tròn, Yên, Vòng**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Starter** (đồng bộ từ `local_oversized/irodori-audio/` lên Google Drive/điện thoại) hoặc Audio MP3 trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md). Quy trình 30p: Nghe không nhìn chữ (5p) → Xem transcript (5p) → **Repetition** (10p) → **Shadowing** (5p) → **Retelling** (5p).
-- **Tài liệu Ngữ pháp:** [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [Kana & Trọng âm](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
-- **Tài liệu Nói, Đọc & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
-- **Kiểm tra & Đề thi thử:** [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) · [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
+> **Cách học:** Đọc thành tiếng 2 lần và **vẽ sơ đồ đường đi ra giấy nháp** ngay trong lúc đọc để kiểm tra khả năng hiểu chỉ đường bằng tiếng Nhật.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+**Tình huống:** Mai hỏi đường đến thư viện thành phố từ nhà ga.
+
+- **マイ：** すみません。みどりとしょかんは どこですか。
+- **まちのひと：** としょかんですね。この みちを まっすぐ いって ください。
+- **マイ：** はい、まっすぐですね。
+- **まちのひと：** ふたつめの しんごうを みぎへ まがると、おおきい はしが あります。
+- **マイ：** ふたつめの しんごうを みぎですね。
+- **まちのひと：** ええ。その はしを わたって、すこし あるくと、ひだりに としょかんが ありますよ。
+- **マイ：** ここから あるいて どのぐらい かかりますか。
+- **まちのひと：** １０ぷんぐらいです。くるまに きをつけて いって くださいね。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bấm mở bản dịch tiếng Việt & sơ đồ đường đi</summary>
+
+- **Mai:** Xin lỗi. Thư viện Midori ở đâu ạ?
+- **Người đi đường:** Thư viện à. Cháu hãy **đi thẳng con đường này** nhé.
+- **Mai:** Vâng, đi thẳng ạ.
+- **Người đi đường:** **Hễ rẽ phải ở đèn tín hiệu thứ hai thì** có một cây cầu lớn.
+- **Mai:** Rẽ phải ở đèn tín hiệu thứ hai ạ.
+- **Người đi đường:** Ừ. **Băng qua cây cầu đó rồi đi bộ một chút thì** ở bên trái có thư viện đấy.
+- **Mai:** Đi bộ từ đây mất khoảng bao lâu ạ?
+- **Người đi đường:** Khoảng 10 phút. Cháu đi cẩn thận xe cộ nhé.
+
+**Sơ đồ:** Đi thẳng (`この みちを まっすぐ いく`) → Đèn giao thông thứ 2 rẽ phải (`ふたつめの しんごうを みぎへ まがる`) → Qua cầu (`はしを わたる`) → Đi bộ một chút → Bên trái (`ひだりに ある`).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Bảng 12 từ vựng & cụm từ chỉ đường và máy móc (Minna Bài 23 — Phần B)
+
+| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+|---:|---|---|---|---|---|
+| 1 | まがります | 曲がります | KHÚC | rẽ, quẹo | みぎへ まがる (rẽ sang phải) / かどを ひだりへ まがる (rẽ trái ở góc đường) |
+| 2 | みち | 道 | ĐẠO | con đường | この みちを まっすぐ いく (đi thẳng con đường này) |
+| 3 | こうさてん | 交差点 | GIAO XOA ĐIỂM | ngã tư | こうさてんを みぎへ まがる (rẽ phải ở ngã tư) |
+| 4 | しんごう | 信号 | TÍN HIỆU | đèn giao thông | ふたつめの しんごう (đèn giao thông thứ hai) |
+| 5 | かど | 角 | GIÁC | góc đường | あの かどを ひだりへ まがる (rẽ trái ở góc đường kia) |
+| 6 | はし | 橋 | KIỀU | cây cầu | おおきい はしを わたる (băng qua cây cầu lớn) |
+| 7 | ちゅうしゃじょう | 駐車場 | TRÚ XA TRƯỜNG | bãi đỗ xe | ちゅうしゃじょうに くるまを とめる (đỗ xe ở bãi đỗ xe) |
+| 8 | まっすぐ | — | — | thẳng | まっすぐ あるく (đi bộ thẳng) |
+| 9 | きかい | 機械 | CƠ GIỚI | máy móc | コピーきかい (máy photocopy) |
+| 10 | つまみ | — | — | núm vặn | つまみを まわす (vặn núm) |
+| 11 | こしょう | 故障 | CỐ CHƯỚNG | sự hỏng hóc | きかいが こしょうしました (Máy bị hỏng rồi) |
+| 12 | おと | 音 | ÂM | âm thanh | おとが おおきい / ちいさい (âm thanh to / nhỏ) |
+
+### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`右・左・道・電`)
+
+| Kanji | Hán–Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+|---|---|---|---|---|
+| **右** | HỮU (bên phải) | みぎ | ウ・ユウ | 右 (みぎ: bên phải), 右側 (みぎがわ: phía bên phải) |
+| **左** | TẢ (bên trái) | ひだり | サ | 左 (ひだり: bên trái), 左手 (ひだりて: tay trái) |
+| **道** | ĐẠO (đường) | みち | ドウ | 道 (みち: con đường), 水道 (すいどう: nước máy) |
+| **電** | ĐIỆN | — | デン | 電気 (でんき: điện/đèn), 電車 (でんしゃ: tàu điện), 電話 (でんわ: điện thoại) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Ba điểm ngữ pháp cốt lõi
+
+1. **Trợ từ `を` chỉ không gian đi qua (KHÔNG dùng `で`!)**
+   - Với các động từ di chuyển xuyên qua một không gian/tuyến đường (`あるく`, `わたる`, `まがる`, `さんぽする`, `とぶ`), danh từ chỉ đường/cầu/góc phố đi với trợ từ **`を`**.
+   - `みちを あるきます。` (Đi bộ trên đường.)
+   - `はしを わたります。` (Băng qua cầu.)
+   - `こうさてんを みぎへ まがります。` (Rẽ phải tại ngã tư.)
+   - `こうえんを さんぽします。` (Đi dạo trong công viên.)
+
+2. **Công thức vàng chỉ đường bằng `Vて + Vると、〜があります`**
+   - Bước 1: `この みちを まっすぐ いって ください。` (Hãy đi thẳng đường này.)
+   - Bước 2: `[Điểm mốc] を [みぎ/ひだり] へ まがると、[Địa điểm] が あります。` (Hễ rẽ phải/trái ở... thì có...)
+   - Bước 3: Chỉ vị trí chính xác: `みぎがわに あります` (ở bên phải) · `ひだりに あります` (ở bên trái) · `ぎんこうの となりに あります` (ở cạnh ngân hàng).
+
+3. **Mẫu hỏi & giải thích cách dùng máy móc**
+   - Hỏi cách dùng: `この きかいの つかいかたを おしえて ください。` (Xin hãy chỉ cho tôi cách dùng cái máy này.)
+   - Hỏi triệu chứng: `ボタンを おしても、うごきません / こしょうですか。` (Ấn nút mà không chạy / Bị hỏng rồi à?)
+   - Giải thích: `ここに カードを いれて、ばんごうを おすと、おかねが でます。` (Cho thẻ vào đây, ấn mật mã thì tiền sẽ ra.)
+
+### 3.2. Lỗi người Việt hay sai
+
+- **Lỗi 1 — Dùng `で` thay vì `を` khi chỉ đường đi bộ/rẽ/qua cầu:**
+  - ❌ `こうさてんで みぎへ まがる` / `みちで あるく` → ✅ `こうさてんを みぎへ まがる` / `みちを あるく`.
+- **Lỗi 2 — Nhầm `はし` (cây cầu) và `はし` (đôi đũa) khi nghe:**
+  - Luôn dựa vào động từ đi kèm: `はしを わたる` chắc chắn là **cây cầu** (`橋`); `はしで たべる` chắc chắn là **đôi đũa** (`箸`).
+- **Lỗi 3 — Quên số thứ tự `ひとつめ`, `ふたつめ`, `みっつめ` khi chỉ đèn giao thông hoặc góc đường:**
+  - `ふたつめの かど` = góc đường thứ 2; `ひとつめの しんごう` = đèn giao thông thứ 1.
+
+### 3.3. Drill 6 câu thực chiến
+
+Điền trợ từ đúng hoặc dịch sang tiếng Nhật:
+
+1. Chọn trợ từ (`を` hay `で`): `まいあさ こうえん（　　） さんぽします。`
+2. Chọn trợ từ (`を` hay `に`): `つぎの かど（　　） ひだり（　　） まがって ください。`
+3. Dịch sang tiếng Nhật: *Đi thẳng con đường này, hễ băng qua cây cầu thì có bưu điện ở bên phải.*
+4. Dịch sang tiếng Nhật: *Xin lỗi, anh có thể chỉ cho tôi cách dùng máy bán nước tự động (`じどうはんばいき`) không?*
+5. Dịch sang tiếng Nhật: *Hễ vặn núm sang trái thì âm thanh nhỏ đi.*
+6. Nối thành câu chỉ đường hoàn chỉnh: `みっつめの しんごうを みぎへ まがります` + `えきが みえます`。
+
+<details>
+<summary>Bấm mở đáp án 6 câu Drill</summary>
+
+1. **を** (`こうえんを さんぽします` — di chuyển xuyên qua công viên).
+2. **を** / **へ** (hoặc **に**): `つぎの かどを ひだりへ まがって ください。`
+3. この みちを まっすぐ いって、はしを わたると、みぎに ゆうびんきょくが あります。
+4. すみません、じどうはんばいきの つかいかたを おしえて ください。
+5. つまみを ひだりへ まわすと、おとが ちいさく なります。
+6. みっつめの しんごうを みぎへ まがると、えきが みえます。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing (25p):**
+  - Nghe đoạn hội thoại chỉ đường trong Minna Bài 23 (hoặc tình huống hỏi đường tại [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md)).
+  - Thực hiện: Nghe & vẽ bản đồ theo lời chỉ đường (10p) → Đọc đuổi Shadowing 3 lượt (10p) → Tự đóng vai người chỉ đường không nhìn chữ (5p).
+- **Luyện Nói Roleplay (25p):**
+  - **Tình huống 1 (Chỉ đường thật):** Tưởng tượng một người bạn Nhật đứng ở đầu ngõ/trạm xe buýt gần nhà bạn. Hãy nói thành tiếng 4–5 câu chỉ đường đi đến nhà bạn (dùng đủ `まっすぐ`, `まがると`, `わたると`, `みぎ/ひだりに あります`).
+  - **Tình huống 2 (Hướng dẫn máy móc):** Tự giải thích bằng 3 câu tiếng Nhật cách dùng 1 thiết bị quen thuộc (máy giặt, lò vi sóng, hoặc máy bán nước tự động) bằng `〜て、〜と、〜ます`.
+- **Luyện Viết Output chậm (20p):**
+  - Viết lại toàn bộ 2 đoạn chỉ đường & hướng dẫn máy móc trên (khoảng 7–8 câu).
+  - Ôn lại mục trợ từ `を` chỉ không gian đi qua tại [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md).
+- **Tổng kết lỗi sai (10p):**
+  - Ghi lại các lỗi nhầm `で / を` hoặc nhầm hướng `みぎ / ひだり` vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt AI chấm bài Ngày 52</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình học mục tiêu: Ngày 52.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N5. Hôm nay mình luyện chỉ đường và hướng dẫn cách dùng máy móc (Minna Bài 23 Ngày B) dùng mẫu Vると và trợ từ を chỉ không gian đi qua (みちを あるく, かどを まがる, はしを わたる).
+Hãy kiểm tra đoạn văn chỉ đường & hướng dẫn máy móc dưới đây của mình:
+1. Kiểm tra trợ từ を / へ / に và cách dùng と (đảm bảo vế sau không có mệnh lệnh/ý chí).
+2. Sửa lại thành lời chỉ đường tự nhiên như người Nhật hay nói (chỉ dùng Kana/Kanji, không dùng Romaji).
+3. Đóng vai một du khách Nhật hỏi mình đường đến siêu thị gần nhất (1 câu ngắn) để mình tập trả lời tiếp.
+[Dán đoạn văn tiếng Nhật của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+> **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 53.
+
+1. Chọn trợ từ đúng: `あぶないですから、みち（　　） わたる とき、くるまに きをつけて ください。`
+   - A. で　B. に　C. を　D. が
+2. Chọn đáp án đúng: `ひとつめの かどを ひだりへ （　　）、びょういんが あります。`
+   - A. まがって　B. まがると　C. まがった　D. まがらない
+3. Từ `故障` (`こしょう`) có nghĩa là gì?
+   - A. ngã tư　B. tiền thối　C. sự hỏng hóc　D. bãi đỗ xe
+4. Chọn câu **ĐÚNG** ngữ pháp:
+   - A. この ボタンを おすと、ドアを あけて ください。
+   - B. この ボタンを おすと、ドアが あきます。
+   - C. この ボタンを おすと、ドアを あけたいです。
+5. Viết cách đọc Hiragana của 4 từ Kanji: `右` · `左` · `道` · `電気`.
+
+<details>
+<summary>Bấm mở đáp án & giải thích Mini-Test</summary>
+
+1. **C (`を`)** — Động từ `わたる` (băng qua) đi với trợ từ `を`.
+2. **B (`まがると`)** — Mẫu chỉ đường kết quả tất yếu: `Vる + と、〜があります`.
+3. **C (sự hỏng hóc)** — `故障` (CỐ CHƯỚNG) là hỏng hóc máy móc.
+4. **B** — Vế sau của `と` chỉ kết quả tự nhiên (`ドアが あきます`), không dùng mệnh lệnh hay ý chí.
+5. **みぎ** (phải) · **ひだり** (trái) · **みち** (đường) · **でんき** (điện/đèn).
+
 </details>
 
 ---
