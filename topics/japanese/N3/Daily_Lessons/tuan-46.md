@@ -67,7 +67,7 @@
 
 ## Bước 1: Luyện Chuyên sâu Bấm giờ — Vá Đọc Trung văn & Nghe hiểu
 
-Tuần này chưa thi full đề mới mà **mổ xẻ & vá triệt để** kỹ năng bị mất nhiều điểm nhất từ Đề 01–02 (tham chiếu tại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)).
+Tuần này chưa thi full đề mới mà **mổ xẻ & vá triệt để** kỹ năng bị mất nhiều điểm nhất từ Đề 01–02 (tham chiếu tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)).
 
 ### Nhánh A — Nếu bạn yếu Đọc hiểu (Điểm Đọc < 35/60)
 - Mở ngay tài liệu [3 Bài Đọc Trung văn N3](../05_Reading/doc-hieu-n3-trung-van.md) và làm lại theo đồng hồ bấm giờ:
@@ -78,7 +78,7 @@ Tuần này chưa thi full đề mới mà **mổ xẻ & vá triệt để** k�
 
 ### Nhánh B — Nếu bạn yếu Nghe hiểu (Điểm Nghe < 35/60)
 - Mở ngay [Bẫy Nghe hiểu JLPT & Từ chối gián tiếp](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) và [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md).
-- Nghe lại toàn bộ phần **Audio MP3** các câu sai của Đề 01–02 tại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) theo quy trình 3 lượt:
+- Nghe lại toàn bộ phần **Audio MP3** các câu sai của Đề 01–02 tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) theo quy trình 3 lượt:
   1. **Lượt 1 (Không nhìn chữ):** Bắt động từ chính và ghi chú nhanh bằng ký hiệu (`男・女・×・○・→`).
   2. **Lượt 2 (Mở transcript):** Khoanh đỏ đúng chỗ mình bị "điếc" (nối âm, văn nói rút gọn `～ちゃう・～てる・～なきゃ`, hay từ nối lật kèo).
   3. **Lượt 3 (Shadowing 1.0x):** Nhại theo không nhìn chữ đến khi miệng nói kịp tốc độ băng.

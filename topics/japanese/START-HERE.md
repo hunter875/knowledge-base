@@ -45,7 +45,7 @@
 
 > [!TIP] Để tick được `[x]`, ghi `Error Log` và nghe Audio ngay trên điện thoại
 > 1. **Tick checkbox & ghi Error Log trực tiếp:** App GitHub Mobile chỉ cho *đọc* (không tick được `[x]`). Hãy cài **Obsidian Mobile** + plugin **Git** (hoặc app **Working Copy** trên iOS / **GitSync** trên Android) trỏ vào repo `knowledge-base` → bấm tick `[x]` và gõ `Error Log` mượt như app ghi chú, tự động đồng bộ PC ↔ Điện thoại.
-> 2. **Audio Nghe hiểu 30 Đề Thi thử:** Đã tạo sẵn file MP3 giọng Nhật Nam/Nữ tự nhiên và đồng bộ thẳng lên GitHub (`assets/audio/japanese/`) — mở là nghe được ngay!
+> 2. **Audio Nghe hiểu 15 Đề Thi thử Full (5 đề/cấp):** Đã tạo sẵn file MP3 giọng Nhật Nam/Nữ tự nhiên và đồng bộ thẳng lên GitHub (`assets/audio/japanese/`) — mở là nghe được ngay!
 > 3. **Audio & Sách Irodori nặng (> 100 MB):** Các file trong `D:\knowledge-base\local_oversized\` (Irodori Starter 151 MB, Elementary 2 106 MB, bộ MP3 Irodori 503 MB) vượt giới hạn 100 MB của GitHub. Hãy copy thư mục này lên **Google Drive / OneDrive** của bạn để nghe mọi lúc trên điện thoại.
 > 4. **Nếu chưa có sách giấy *Minna no Nihongo / Try! N3*:** Dùng trực tiếp sách miễn phí chính thống đi kèm kho ([Tae Kim PDF](../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf), [Irodori Sơ cấp 1 PDF](../../assets/pdfs/japanese/irodori-elementary-1-full.pdf)) kết hợp phần Ngữ pháp nhúng & Bài luyện trong từng `Daily_Lessons`.
 
@@ -69,7 +69,7 @@
 | **Từ vựng & Kanji (VI + Phiên âm Việt)** | [**Full 718 Từ N5**](./N5/01_Vocabulary/Word_List/full-tu-vung-n5.md) · [**Full 79 Kanji N5**](./N5/02_Kanji/full-kanji-n5.md) · [Ôn nhanh 160 Từ](./N5/01_Vocabulary/Word_List/tu-vung-n5-cot-loi.md) · [Ôn nhanh 100 Kanji](./N5/02_Kanji/100-kanji-n5-cot-loi.md) |
 | **Ngữ pháp & Trợ từ** | [25 Mẫu câu N5](./N5/03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) · [10 Trợ từ N5](./N5/03_Grammar/Grammar_List/tro-tu-n5.md) |
 | **Đọc, Nói, Viết & Luyện tập** | [5 Bài Đọc N5](./N5/05_Reading/doc-hieu-n5-5-doan-ngan.md) · [6 Hội thoại N5](./N5/07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](./N5/08_Writing/bai-tap-viet-n5.md) · [25 Câu Tự kiểm tra](./N5/09_Exercises/bai-tap-tu-kiem-tra-n5.md) |
-| **Thi thử & Sổ lỗi** | [**Kho 10 Đề Thi thử N5 (Có Audio MP3)**](./N5/10_Mock_Exams/_index.md) · [Sổ Lỗi Sai N5](./N5/11_Error_Log/error-log.md) |
+| **Thi thử & Sổ lỗi** | [**Kho 5 Đề Thi thử Full N5 (Có Audio MP3)**](./N5/10_Mock_Exams/_index.md) · [Sổ Lỗi Sai N5](./N5/11_Error_Log/error-log.md) |
 
 ### C. Kho N4 (Giao tiếp & Chia thể — Tháng 3–5)
 | Nhóm kỹ năng | Liên kết nhanh |
@@ -77,7 +77,7 @@
 | **Từ vựng & Kanji (VI + Phiên âm Việt)** | [**Full 668 Từ N4**](./N4/01_Vocabulary/Word_List/full-tu-vung-n4.md) · [**Full 166 Kanji N4**](./N4/02_Kanji/full-kanji-n4.md) · [Collocations N4](./N4/01_Vocabulary/Collocations/collocations-n4.md) · [8 Động từ Đa nghĩa](./N4/01_Vocabulary/Collocations/dong-tu-da-nghia-n4-n3.md) |
 | **Ngữ pháp & Chia động từ** | [28 Mẫu câu N4](./N4/03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](./N4/03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [**40 Cặp Tự/Tha động từ**](./N4/03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](./N4/03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) |
 | **Đọc, Nói & Viết** | [5 Bài Đọc N4](./N4/05_Reading/doc-hieu-n4-5-doan-van.md) · [5 Roleplay N4](./N4/07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [8 Đề Viết N4](./N4/08_Writing/bai-tap-viet-n4.md) |
-| **Thi thử & Sổ lỗi** | [**Kho 10 Đề Thi thử N4 (Có Audio MP3)**](./N4/10_Mock_Exams/_index.md) · [Sổ Lỗi Sai N4](./N4/11_Error_Log/error-log.md) |
+| **Thi thử & Sổ lỗi** | [**Kho 5 Đề Thi thử Full N4 (Có Audio MP3)**](./N4/10_Mock_Exams/_index.md) · [Sổ Lỗi Sai N4](./N4/11_Error_Log/error-log.md) |
 
 ### D. Kho N3 (Trung cấp & Công sở — Tháng 6–12)
 | Nhóm kỹ năng | Liên kết nhanh |
@@ -85,4 +85,4 @@
 | **Từ vựng & Kanji (VI + Phiên âm Việt)** | [**Full 2.140 Từ N3**](./N3/01_Vocabulary/Word_List/full-tu-vung-n3.md) · [**Full 367 Kanji N3**](./N3/02_Kanji/full-kanji-n3.md) · [**35 Cặp Kanji Dễ nhầm**](./N3/02_Kanji/cap-kanji-de-nham-n5-n3.md) · [Ôn nhanh 126 Từ](./N3/01_Vocabulary/Word_List/tu-vung-n3-trung-cap.md) |
 | **Ngữ pháp & Keigo** | [35 Mẫu Ngữ pháp N3](./N3/03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) · [**Kính ngữ Keigo & IT/BrSE**](./N3/03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) · [Văn nói Rút gọn](./N3/03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md) |
 | **Đọc, Nghe, Nói & Viết** | [3 Bài Đọc Trung văn](./N3/05_Reading/doc-hieu-n3-trung-van.md) · [**Bẫy Nghe hiểu JLPT**](./N3/06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) · [5 Bài Trình bày Quan điểm](./N3/07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) · [8 Đề Viết N3](./N3/08_Writing/bai-tap-viet-n3.md) |
-| **Thi thử & Sổ lỗi** | [**Kho 10 Đề Thi thử N3 (Có Audio MP3)**](./N3/10_Mock_Exams/_index.md) · [Sổ Lỗi Sai N3](./N3/11_Error_Log/error-log.md) |
+| **Thi thử & Sổ lỗi** | [**Kho 5 Đề Thi thử Full N3 (Có Audio MP3)**](./N3/10_Mock_Exams/_index.md) · [Sổ Lỗi Sai N3](./N3/11_Error_Log/error-log.md) |

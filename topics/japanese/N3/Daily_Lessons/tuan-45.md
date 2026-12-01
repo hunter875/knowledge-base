@@ -13,7 +13,7 @@
 | **Thứ 2** | Bước 0 + Bước 1 (Ôn lại toàn bộ lỗi sai trong [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) từ Tuần 44) | Ôn nhanh nhóm Ngữ pháp Thời gian (`～うちに`, `最中に`, `たびに`, `以来`) trong [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) |
 | **Thứ 3** | Bước 0 + **BẤM GIỜ 65 PHÚT — [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** *(làm lại mục tiêu ≥ 85/100 hoặc làm mới nếu Tuần 44 dùng đề khác)* | Chấm điểm, đối chiếu tiến độ điểm số so với Tuần 44, gạch chân mọi lỗi lặp lại lần 2 |
 | **Thứ 4** | Bước 0 + Bước 2 (Rà soát [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) & [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md)) | Shadowing lại toàn bộ Phần 3 Audio Đề số 01 ở tốc độ 1.1x |
-| **Thứ 5** | Bước 0 + **BẤM GIỜ 65 PHÚT — [Đề thi thử N3 số 02](../10_Mock_Exams/de-thi-thu-n3-so-02.md)** *(100% đề mới, không tra từ, không tua Audio)* | Bước 3: Chấm điểm Đề 02 & điền bảng theo dõi tại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) |
+| **Thứ 5** | Bước 0 + **BẤM GIỜ 65 PHÚT — [Đề thi thử N3 số 02](../10_Mock_Exams/de-thi-thu-n3-so-02.md)** *(100% đề mới, không tra từ, không tua Audio)* | Bước 3: Chấm điểm Đề 02 & điền bảng theo dõi tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) |
 | **Thứ 6** | Bước 0 + Bước 4 (Mổ xẻ 100% câu sai Phần 1 & Phần 2 Đề số 02 — đặc biệt câu sắp xếp `★` & Trung văn) | Cập nhật [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) + tạo thẻ Anki ngược từ câu sai |
 | **Thứ 7** | Bước 0 + Bước 4 (Mổ xẻ 100% câu sai Phần 3 Nghe hiểu Đề số 02: nghe lại + đối chiếu Transcript + Shadowing) | Bước 5: Chạy Prompt AI phân tích lỗi Đề 01 & 02 + tổng duyệt trước khi bước sang Đề 03–04 (Tuần 46) |
 
@@ -47,7 +47,7 @@
 > **Quy tắc vàng giai đoạn luyện đề:** Làm **2 đề/tuần nhưng mổ xẻ 100% lỗi sai** giá trị gấp 5 lần làm 10 đề mà chỉ chấm điểm rồi bỏ đó. Mỗi đề 65 phút phải đi kèm tối thiểu **2–3 tiếng phân tích sâu**.
 
 ### Liên kết làm bài tuần 45
-- 📂 Danh mục & Bảng theo dõi tổng: **[Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)**
+- 📂 Danh mục & Bảng theo dõi tổng: **[Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)**
 - 📝 **Đề 1 (Thứ 3):** **[Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** — *Nền tảng tổng quan N3, đọc hiểu trung văn & bẫy đổi ý cơ bản.*
 - 📝 **Đề 2 (Thứ 5):** **[Đề thi thử N3 số 02](../10_Mock_Exams/de-thi-thu-n3-so-02.md)** — *Ngữ pháp Thời gian (`～うちに` / `最中に` / `たびに` / `以来`) & Công việc / Đời sống.*
 
@@ -104,7 +104,7 @@ Với **từng câu sai** (và câu chọn đúng nhờ may mắn) của cả 2 
 ## Bước 5: Chốt sổ Tuần 45 & Prompt AI chấm bài / phân tích lỗi sai
 
 - [ ] Hoàn thành bấm giờ 65 phút cả **[Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** và **[Đề thi thử N3 số 02](../10_Mock_Exams/de-thi-thu-n3-so-02.md)** (0 từ mới đại trà).
-- [ ] Cập nhật điểm số vào bảng tiến độ tại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md).
+- [ ] Cập nhật điểm số vào bảng tiến độ tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md).
 - [ ] Ghi đầy đủ lỗi sai của 2 đề vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) và hoàn tất Shadowing các câu nghe hụt.
 
 <details>

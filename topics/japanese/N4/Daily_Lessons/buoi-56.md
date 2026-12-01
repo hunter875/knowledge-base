@@ -81,7 +81,7 @@ Mở [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) và thực hiện **chi�
 
 ## Bước 4: Thi thử Bấm giờ thật — Đề số 03 (Ngày 135) & Đề số 04 (Ngày 136)
 
-Áp dụng toàn bộ chiến thuật vừa vá vào 2 đề thi thử tiếp theo trong [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
+Áp dụng toàn bộ chiến thuật vừa vá vào 2 đề thi thử tiếp theo trong [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
 
 - [ ] **Ngày 135 (115p thi + 60p sửa bài):** Làm trọn vẹn **[Đề thi thử N4 số 03](../10_Mock_Exams/de-thi-thu-n4-so-03.md)** bấm giờ thật + Audio MP3.
 - [ ] **Ngày 136 (115p thi + 60p sửa bài):** Làm trọn vẹn **[Đề thi thử N4 số 04](../10_Mock_Exams/de-thi-thu-n4-so-04.md)** bấm giờ thật + Audio MP3.

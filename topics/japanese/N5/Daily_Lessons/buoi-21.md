@@ -146,7 +146,7 @@
 - **Nghe & Shadowing (25p):** Mở file audio Minna Bài 8 (Từ vựng + Mẫu câu + Ví dụ). Nhại theo 3 lượt, luyện trơn miệng các cặp phủ định `大きくないです`, `よくないです`, `きれいじゃ ありません`, `有名じゃ ありません`.
 - **Tập viết Kanji (15p):** Viết mỗi chữ `大・小・新・古` 10 lần ra giấy, kết hợp ôn lại các từ ghép đã gặp (`大学・新聞・新幹線・大きい・小さい・新しい・古い`).
 - **Nói Output (20p):** Nhìn xung quanh phòng bạn đang ngồi, chọn 6 đồ vật/người/nơi chốn và mô tả mỗi thứ bằng 1 câu khẳng định + 1 câu phủ định (ví dụ: phòng tôi nhỏ nhưng sạch; máy tính của tôi không mới lắm nhưng tiện lợi...).
-- **Viết Output (20p):** Viết 6–7 câu tiếng Nhật miêu tả quê hương hoặc thành phố bạn đang sống (dùng ít nhất 3 tính từ `い`, 3 tính từ `な`, `とても`, `あまり`). Nếu vẫn chia nhầm `きれい` hay `いい`, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và xem trước phần Tính từ trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Viết Output (20p):** Viết 6–7 câu tiếng Nhật miêu tả quê hương hoặc thành phố bạn đang sống (dùng ít nhất 3 tính từ `い`, 3 tính từ `な`, `とても`, `あまり`). Nếu vẫn chia nhầm `きれい` hay `いい`, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và xem trước phần Tính từ trong [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI chấm bài Miêu tả & kiểm tra bẫy Tính từ Bài 8</summary>

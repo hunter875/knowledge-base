@@ -2,7 +2,7 @@
 
 [← Ngày 127–130](./buoi-54.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 133–136 →](./buoi-56.md)
 
-> **Mục tiêu trọng tâm:** **Chiến dịch Đề thi thử N4 số 01 & 02** — Thi thử bấm giờ chuẩn phòng thi JLPT (đủ 3 phần + Audio MP3) tại [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → Chấm điểm, phân tích tận gốc từng câu sai và lập bản đồ điểm yếu.
+> **Mục tiêu trọng tâm:** **Chiến dịch Đề thi thử N4 số 01 & 02** — Thi thử bấm giờ chuẩn phòng thi JLPT (đủ 3 phần + Audio MP3) tại [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → Chấm điểm, phân tích tận gốc từng câu sai và lập bản đồ điểm yếu.
 
 ---
 
@@ -48,7 +48,7 @@ Chú ý các từ chỉ trình tự và đổi ý ở cuối hội thoại: **`�
 Trước khi bấm giờ làm bài, hãy chuẩn bị đúng chuẩn như đi thi thật:
 - [ ] Tắt toàn bộ thông báo điện thoại, để chế độ máy bay (chỉ giữ đồng hồ bấm giờ và file Audio MP3).
 - [ ] Chuẩn bị giấy nháp, bút chì và đồng hồ đếm ngược.
-- [ ] Mở sẵn link đề thi trong [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
+- [ ] Mở sẵn link đề thi trong [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
   - **Ngày 131:** [Đề thi thử N4 số 01](../10_Mock_Exams/de-thi-thu-n4-so-01.md)
   - **Ngày 132:** [Đề thi thử N4 số 02](../10_Mock_Exams/de-thi-thu-n4-so-02.md)
 

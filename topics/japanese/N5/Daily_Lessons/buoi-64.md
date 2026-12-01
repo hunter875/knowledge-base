@@ -49,8 +49,8 @@
 
 ### Nhiệm vụ 1 — Thi thử bấm giờ Đề 05 & Đề 06 (45 phút / đề)
 - [ ] **Ngày 67 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 05](../10_Mock_Exams/de-thi-thu-n5-so-05.md) *(Chủ đề: Gia đình, Sở thích & So sánh)*.
-- [ ] **Ngày 68 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 06](../10_Mock_Exams/de-thi-thu-n5-so-06.md) *(Chủ đề: Thể て, Yêu cầu, Xin phép & Cấm đoán)*.
-- [ ] Cập nhật điểm ngay vào [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md).
+- [ ] **Ngày 68 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 06](../10_Mock_Exams/_index.md) *(Chủ đề: Thể て, Yêu cầu, Xin phép & Cấm đoán)*.
+- [ ] Cập nhật điểm ngay vào [Kho 5 Đề Thi thử Full N5 (Có Audio MP3)](../10_Mock_Exams/_index.md).
 
 ### Nhiệm vụ 2 — Shadowing & Retelling 5 đoạn nghe + Đọc *Tadoku Level 1* (30–40p)
 - [ ] **Shadowing & Retelling (20p):** Chọn **5 đoạn Audio MP3** hay nhất (hoặc từng sai) từ Phần 3 của Đề 01–06 (hoặc Audio *Irodori Starter*):

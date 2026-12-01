@@ -138,7 +138,7 @@
 ## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
 - **Luyện Nghe tổng hợp Tuần 9 (25p):**
-  - Nghe lại 1 bài nghe Minna Bài 24 + 1 bài nghe luyện thi trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+  - Nghe lại 1 bài nghe Minna Bài 24 + 1 bài nghe luyện thi trong [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
   - Tập trung bắt key: Ai làm cho ai (`〜てくれました / 〜てもらいました`) và thời điểm trước/sau (`〜るとき / 〜たとき`).
 - **Luyện Nói 60 giây (20p):**
   - Tự nói liên tục 60 giây về chủ đề **"Một ngày đáng nhớ được bạn bè/gia đình giúp đỡ"** (dựa theo khung đoạn văn Bước 1: khi nào `〜とき`, ai đã giúp gì `〜てくれました / 〜てもらいました`, món quà/đồ vật gì `[mệnh đề] + N`).

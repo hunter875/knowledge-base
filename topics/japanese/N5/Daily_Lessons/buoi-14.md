@@ -142,7 +142,7 @@
 - **Nghe & Shadowing Irodori Starter Bài 5–6 (25p):** Mở giáo trình *Irodori Starter* (Nhập môn) Bài 5–6 (tải miễn phí tại trang chính thức của Japan Foundation). Nghe hội thoại thực tế về giờ mở cửa quán ăn, giờ làm việc và thói quen ăn uống, nhại theo ngữ điệu tự nhiên của người bản xứ (chú ý giọng lên xuống khi cảm thán `たいへんですね`, `すごいですね`).
 - **Đọc hiểu (15p):** Đọc lại bài hội thoại Bài 4 trong sách Minna (`そちらは 何時から 何時までですか`) và trả lời nhanh 3 câu hỏi: Nơi đó là đâu? Mở từ mấy giờ đến mấy giờ? Nghỉ thứ mấy?
 - **Nói Output — Thử thách 45 giây (20p):** Không nhìn giấy, bấm giờ nói liên tục **45 giây** kể lịch sinh hoạt 1 ngày của bạn (từ lúc dậy → đi làm/học → nghỉ trưa → tan làm → học tiếng Nhật → đi ngủ + ngày nghỉ cuối tuần).
-- **Viết Output (20p):** Viết bài luận mini **7–8 câu** mang tên `わたしの一日（いちにち）` (Một ngày của tôi). Nếu hay quên `でした` hoặc đọc nhầm thứ trong tuần, ghi vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và tham khảo thêm dạng câu hỏi giờ giấc ở [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Viết Output (20p):** Viết bài luận mini **7–8 câu** mang tên `わたしの一日（いちにち）` (Một ngày của tôi). Nếu hay quên `でした` hoặc đọc nhầm thứ trong tuần, ghi vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và tham khảo thêm dạng câu hỏi giờ giấc ở [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI chấm bài "Một ngày của tôi" & luyện hỏi đáp</summary>

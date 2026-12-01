@@ -51,7 +51,7 @@ Thứ tự đúng: `あの（3）` → **`店（1）`** → `で（4）` → `�
 
 - [ ] **Ngày 61 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 01](../10_Mock_Exams/de-thi-thu-n5-so-01.md) *(Chủ đề: Tổng hợp nền tảng N5 — Làm quen cấu trúc đề)*.
 - [ ] **Ngày 62 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 02](../10_Mock_Exams/de-thi-thu-n5-so-02.md) *(Chủ đề: Sinh hoạt hằng ngày & Thời gian)*.
-- [ ] **Cập nhật bảng điểm tổng:** Ngay sau khi chấm xong từng đề, ghi điểm chi tiết 3 phần vào [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md).
+- [ ] **Cập nhật bảng điểm tổng:** Ngay sau khi chấm xong từng đề, ghi điểm chi tiết 3 phần vào [Kho 5 Đề Thi thử Full N5 (Có Audio MP3)](../10_Mock_Exams/_index.md).
 - [ ] **Nghe lại Audio MP3 sau khi chấm:** Mở kịch bản ẩn của các câu nghe sai, nghe lại 2 lần để xác định rõ nguyên nhân sai (không nghe ra từ, dính bẫy đổi ý, hay quên câu hỏi).
 
 ---

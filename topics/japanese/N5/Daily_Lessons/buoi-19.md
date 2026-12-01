@@ -142,7 +142,7 @@
 - **Nghe & Shadowing (25p):** Mở audio Minna Bài 7 (Từ vựng + Mẫu câu + Ví dụ). Nhại theo 3 lượt, phân biệt thật rõ cặp âm dễ nhầm: `かします` (cho mượn) ↔ `かります` (mượn), `おしえます` (dạy) ↔ `ならいます` (học).
 - **Tập viết Kanji (15p):** Viết mỗi chữ `人・父・母・子` 10 lần ra giấy, chú ý số nét và viết ghép các cụm: `日本人・一人・お父さん・お母さん・子ども`.
 - **Nói Output (20p):** Bấm đồng hồ nói to 6 câu về: (1) bạn ăn cơm/viết bài bằng gì, (2) bạn đã tặng quà gì cho ai, (3) bạn nhận được gì từ bố/mẹ/bạn, (4) bạn học tiếng Nhật từ ai.
-- **Viết Output (20p):** Viết 6 câu tiếng Nhật sử dụng đủ 3 cặp động từ đối lập (`あげます/もらいます`, `かします/かります`, `おしえます/ならいます`). Nếu nhầm chiều trợ từ `に` hoặc dùng `あげます` cho bản thân làm người nhận, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và xem dạng bài cho–nhận tại [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Viết Output (20p):** Viết 6 câu tiếng Nhật sử dụng đủ 3 cặp động từ đối lập (`あげます/もらいます`, `かします/かります`, `おしえます/ならいます`). Nếu nhầm chiều trợ từ `に` hoặc dùng `あげます` cho bản thân làm người nhận, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và xem dạng bài cho–nhận tại [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI chấm bài Cho–Nhận & kiểm tra chiều trợ từ</summary>

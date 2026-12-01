@@ -70,9 +70,9 @@
 
 > **Mục tiêu chất lượng Đề 07–08:** Giữ ổn định tổng điểm **≥ 120/180** (không kỹ năng nào dưới 35/60). Kiểm soát tốc độ làm Đọc hiểu để dư ít nhất **5 phút** rà lại các câu đánh dấu `?`.
 
-- **Đề thi Thứ 3:** [Đề thi thử N3 số 07](../10_Mock_Exams/de-thi-thu-n3-so-07.md) *(kèm Audio MP3)*
-- **Đề thi Thứ 5:** [Đề thi thử N3 số 08](../10_Mock_Exams/de-thi-thu-n3-so-08.md) *(kèm Audio MP3)*
-- **Kho đề tổng hợp:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+- **Đề thi Thứ 3:** [Đề thi thử N3 số 07](../10_Mock_Exams/_index.md) *(kèm Audio MP3)*
+- **Đề thi Thứ 5:** [Đề thi thử N3 số 08](../10_Mock_Exams/_index.md) *(kèm Audio MP3)*
+- **Kho đề tổng hợp:** [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 
 ---
 

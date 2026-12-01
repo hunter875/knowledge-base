@@ -50,11 +50,11 @@
 > - **Ngày 70:** Sáng làm **Đề 09** (45p) + chấm & mổ xẻ (30p) → Chiều/Tối làm **Đề 10** (45p — mô phỏng thi thật 100%, không nghỉ giữa chừng).
 > - **Ngưỡng vượt chuẩn lên N4:** Đạt **≥ 80/100 điểm trên ít nhất 3 đề liên tiếp** (và không kỹ năng nào dưới 60%)!
 
-- [ ] **Ngày 69 — Đề 07 (45p):** [Đề thi thử N5 số 07](../10_Mock_Exams/de-thi-thu-n5-so-07.md) *(Thể ない, Nghĩa vụ & Thể từ điển)*
-- [ ] **Ngày 69 — Đề 08 (45p):** [Đề thi thử N5 số 08](../10_Mock_Exams/de-thi-thu-n5-so-08.md) *(Thể た, Kinh nghiệm & Thể thông thường)*
-- [ ] **Ngày 70 — Đề 09 (45p):** [Đề thi thử N5 số 09](../10_Mock_Exams/de-thi-thu-n5-so-09.md) *(Mệnh đề bổ nghĩa, Cho–Nhận & Điều kiện たら)*
-- [ ] **Ngày 70 — Đề 10 (45p — Đề chốt khóa):** [Đề thi thử N5 số 10](../10_Mock_Exams/de-thi-thu-n5-so-10.md) *(Tổng hợp toàn diện N5 — Mô phỏng đề thi thật)*
-- [ ] Hoàn thiện 100% bảng điểm 10/10 đề tại [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)!
+- [ ] **Ngày 69 — Đề 07 (45p):** [Đề thi thử N5 số 07](../10_Mock_Exams/_index.md) *(Thể ない, Nghĩa vụ & Thể từ điển)*
+- [ ] **Ngày 69 — Đề 08 (45p):** [Đề thi thử N5 số 08](../10_Mock_Exams/_index.md) *(Thể た, Kinh nghiệm & Thể thông thường)*
+- [ ] **Ngày 70 — Đề 09 (45p):** [Đề thi thử N5 số 09](../10_Mock_Exams/_index.md) *(Mệnh đề bổ nghĩa, Cho–Nhận & Điều kiện たら)*
+- [ ] **Ngày 70 — Đề 10 (45p — Đề chốt khóa):** [Đề thi thử N5 số 10](../10_Mock_Exams/_index.md) *(Tổng hợp toàn diện N5 — Mô phỏng đề thi thật)*
+- [ ] Hoàn thiện 100% bảng điểm 10/10 đề tại [Kho 5 Đề Thi thử Full N5 (Có Audio MP3)](../10_Mock_Exams/_index.md)!
 
 ---
 

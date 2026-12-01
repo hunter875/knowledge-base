@@ -144,7 +144,7 @@
 - **Nghe & Shadowing (25p):** Mở file nghe Minna Bài 6 (Từ vựng + Mẫu câu + Ví dụ). Nhại theo 3 lượt, luyện lên giọng tự nhiên ở cuối câu rủ rê `～ませんか↗` và giọng hào hứng khi đồng ý `ええ、～ましょう！`.
 - **Tập viết Kanji (15p):** Viết mỗi chữ `食・飲・見・聞` 10 lần ra giấy, đọc to các từ ghép cốt lõi (`食堂・飲み物・新聞・見ます`).
 - **Nói Output (20p):** Bấm đồng hồ nói 6 câu về thói quen ăn uống, giải trí cuối tuần của bạn (ăn gì, uống gì, đọc/xem gì ở đâu) và tự rủ một người bạn tưởng tượng đi làm 2 hoạt động bằng `～ませんか`.
-- **Viết Output (20p):** Viết 6–7 câu tiếng Nhật kể về 1 ngày cuối tuần lý tưởng của bạn (có dùng ít nhất 4 ngoại động từ Bài 6 + địa điểm `で` + `友達に 会います`). Nếu mắc lỗi dùng `を` cho `会います` hoặc nhầm `で/へ`, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và xem thêm bài tập chọn trợ từ ở [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Viết Output (20p):** Viết 6–7 câu tiếng Nhật kể về 1 ngày cuối tuần lý tưởng của bạn (có dùng ít nhất 4 ngoại động từ Bài 6 + địa điểm `で` + `友達に 会います`). Nếu mắc lỗi dùng `を` cho `会います` hoặc nhầm `で/へ`, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và xem thêm bài tập chọn trợ từ ở [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI chấm bài Viết & luyện rủ rê Bài 6</summary>

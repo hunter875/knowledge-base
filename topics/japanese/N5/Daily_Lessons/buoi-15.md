@@ -144,7 +144,7 @@
 - **Nghe & Shadowing (25p):** Nghe file audio Minna Bài 5 (Từ vựng + Mẫu câu + Ví dụ). Nhại theo 3 lượt, đặc biệt chú ý phát âm rõ `へ` thành `え`, và phân biệt rõ `きます` (đến) với `いきます` (đi).
 - **Tập viết Kanji (15p):** Viết mỗi chữ `行・来・年` 10 lần ra giấy, tự ghép với Kanji tuần trước để viết các cụm: `今年・去年・来年・銀行・行きます・来ます`.
 - **Nói Output (20p):** Bấm đồng hồ nói 5 câu mô tả cách đi làm/đi học hằng ngày của bạn và 1 chuyến đi gần nhất (đi đâu, bằng gì, với ai, lúc nào).
-- **Viết Output (20p):** Viết 6 câu tiếng Nhật kể về lịch đi lại tuần trước, tuần này và tuần sau của bạn. Mọi lỗi nhầm `歩いてで` hoặc `一人でと` phải chép ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md). Bạn cũng có thể xem trước các câu hỏi trợ từ `へ・で・と` trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Viết Output (20p):** Viết 6 câu tiếng Nhật kể về lịch đi lại tuần trước, tuần này và tuần sau của bạn. Mọi lỗi nhầm `歩いてで` hoặc `一人でと` phải chép ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md). Bạn cũng có thể xem trước các câu hỏi trợ từ `へ・で・と` trong [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI chấm bài Viết & luyện phản xạ Bài 5</summary>

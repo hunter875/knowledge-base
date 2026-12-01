@@ -63,7 +63,7 @@ Lấy 10 câu gốc dưới đây, tự biến đổi mỗi câu sang **đủ 4 
 ### Nhiệm vụ 2 — Làm bài kiểm tra tổng hợp bấm giờ (30–45p)
 - [ ] Mở [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) và bấm giờ **25 phút** làm toàn bộ 25 câu (tập trung kỹ các câu chia thể động từ và trợ từ đi kèm).
 - [ ] Đối chiếu lại toàn bộ công thức chia thể tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md) và [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md).
-- [ ] Xem trước cấu trúc phòng thi tại [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md) để chuẩn bị tâm lý cho giai đoạn luyện đề từ Ngày 61.
+- [ ] Xem trước cấu trúc phòng thi tại [Kho 5 Đề Thi thử Full N5 (Có Audio MP3)](../10_Mock_Exams/_index.md) để chuẩn bị tâm lý cho giai đoạn luyện đề từ Ngày 61.
 
 ---
 

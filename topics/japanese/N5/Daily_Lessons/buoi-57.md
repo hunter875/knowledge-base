@@ -143,7 +143,7 @@ Mỗi câu sau có **1 trợ từ bị sai**. Hãy chỉ ra và sửa cho đúng
   - Chọn **10 câu cũ từng làm sai nặng nhất**, che đáp án đi và **tự viết lại + nói thành tiếng 10 câu đó cho đến khi đúng 10/10**!
   - Tra chéo mọi điểm còn lăn tăn tại [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) và [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md).
 - **Bước 4.2 — Luyện Nghe bắt trợ từ (20p):**
-  - Mở 1 file Audio ngắn bất kỳ từ [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md) (Mondai 1 hoặc 2) và nghe tập trung để bắt chính xác các trợ từ `は・が・に・で・を` trong lời nói nhanh của người bản xứ.
+  - Mở 1 file Audio ngắn bất kỳ từ [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md) (Mondai 1 hoặc 2) và nghe tập trung để bắt chính xác các trợ từ `は・が・に・で・を` trong lời nói nhanh của người bản xứ.
 - **Bước 4.3 — Viết 5 câu bẫy tự tạo (20p):**
   - Tự đặt 5 câu tiếng Nhật có dùng ít nhất 2 cặp trợ từ dễ nhầm ở Bảng 2.2 (ví dụ `バスに のって、つぎの えきで おりました` · `はしを わたると、みぎに〜`), sau đó dán cho AI kiểm tra bằng Prompt bên dưới.
 

@@ -53,7 +53,7 @@ B: `二人（ふたり）です。` *(Hai người ạ.)*
 - [ ] **Lần nghe 2 & Mổ xẻ (25p):** Chấm đáp án → Nghe lại những câu sai → Mở kịch bản (Script) gạch chân chỗ nghe không ra (do nối âm, tốc độ nhanh, hay thiếu từ vựng) → **Shadowing** 2 lượt theo băng.
 
 ### Nhiệm vụ 2 — Làm quen Audio đề thi thử (15–20p)
-- [ ] Mở [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md), kiểm tra thiết bị tai nghe và thử nghe trước hướng dẫn phần 3 để đảm bảo ngày mai (Ngày 61–62) bấm giờ làm Đề 01 & 02 trơn tru 100%.
+- [ ] Mở [Kho 5 Đề Thi thử Full N5 (Có Audio MP3)](../10_Mock_Exams/_index.md), kiểm tra thiết bị tai nghe và thử nghe trước hướng dẫn phần 3 để đảm bảo ngày mai (Ngày 61–62) bấm giờ làm Đề 01 & 02 trơn tru 100%.
 - [ ] Ôn lại 25 mẫu câu hay xuất hiện trong hội thoại nghe hiểu tại [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md).
 
 ---

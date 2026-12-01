@@ -57,7 +57,7 @@
 
 ### Chặng 2 — Bài thi Phản xạ tình huống & Kiểm tra nhanh (30p)
 - [ ] Bốc ngẫu nhiên **2 tình huống** trong [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) và đóng vai ứng biến không nhìn chữ.
-- [ ] Làm lại nhanh 1 lượt [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) (mục tiêu ≥ 23/25 câu trong 15 phút) và rà lại bảng điểm 10/10 đề tại [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md).
+- [ ] Làm lại nhanh 1 lượt [25 Câu Tự kiểm tra](../09_Exercises/bai-tap-tu-kiem-tra-n5.md) (mục tiêu ≥ 23/25 câu trong 15 phút) và rà lại bảng điểm 10/10 đề tại [Kho 5 Đề Thi thử Full N5 (Có Audio MP3)](../10_Mock_Exams/_index.md).
 
 ### Chặng 3 — Bài viết tổng kết tốt nghiệp (15–20p)
 - [ ] Viết 1 đoạn văn ngắn **10–12 câu tiếng Nhật** (tham khảo tiêu chuẩn tại [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)) tổng kết hành trình 72 ngày chinh phục N5 của bạn và mục tiêu khi bước lên N4.

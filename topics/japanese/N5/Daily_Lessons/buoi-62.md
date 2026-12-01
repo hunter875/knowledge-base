@@ -56,7 +56,7 @@
 - [ ] Đọc lại 2 bài đọc từng sai trong [5 Bài Đọc N5](../05_Reading/doc-hieu-n5-5-doan-ngan.md) và ôn chắc bảng trợ từ tại [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) · [25 Mẫu câu N5](../03_Grammar/Sentence_Patterns/mau-cau-n5-thuc-chien.md).
 
 ### Nếu yếu Phần 3 (Nghe hiểu < 20/30đ)
-- [ ] Bật lại toàn bộ Audio MP3 Phần 3 của Đề 01 & Đề 02 ([Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md)).
+- [ ] Bật lại toàn bộ Audio MP3 Phần 3 của Đề 01 & Đề 02 ([Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md)).
 - [ ] Thực hiện quy trình 3 bước cho 8 câu của mỗi đề: **Nghe không nhìn chữ (1 lượt)** → **Repetition (dừng từng câu lặp lại đúng ngữ điệu)** → **Shadowing (nói đuổi theo băng 2 lượt không nhìn chữ)**.
 
 ---

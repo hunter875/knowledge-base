@@ -65,8 +65,8 @@
 > **Thử thách tuần 48:** Khi làm xong 2 đề này là bạn đã đi qua **60% kho đề thi thử**. Mục tiêu tuần này là kéo điểm **Nghe hiểu ≥ 40/60** và không bị thiếu giờ ở phần Đọc hiểu.
 
 - **Đề thi Thứ 3:** [Đề thi thử N3 số 05](../10_Mock_Exams/de-thi-thu-n3-so-05.md) *(kèm Audio MP3)*
-- **Đề thi Thứ 5:** [Đề thi thử N3 số 06](../10_Mock_Exams/de-thi-thu-n3-so-06.md) *(kèm Audio MP3)*
-- **Kho đề tổng hợp:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+- **Đề thi Thứ 5:** [Đề thi thử N3 số 06](../10_Mock_Exams/_index.md) *(kèm Audio MP3)*
+- **Kho đề tổng hợp:** [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 
 ### Quy trình Shadowing 30 phút/ngày (Bắt buộc mỗi ngày trong tuần)
 Sử dụng trực tiếp **Audio MP3** của Đề 05–06 (hoặc Podcast *Japanese with Shun*) + đối chiếu [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md) và [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md):

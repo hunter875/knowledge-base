@@ -217,7 +217,7 @@ Mỗi câu dưới đây có **1 lỗi sai nghiêm trọng** về kính ngữ. H
 
 **Quy trình luyện 40 phút:**
 1. **Đọc to (10p):** Đọc thành tiếng toàn bộ đoạn hội thoại trên 5 lần, nhấn giọng dứt khoát ở các đuôi kính ngữ (`申します・おります・いたします・いただきます`).
-2. **Nghe & Shadowing (20p):** Mở Audio bài 50 *Minna no Nihongo II* hoặc *Irodori E2* (hoặc bài nghe trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md)) → Nghe 1 lần không nhìn chữ → Shadowing đuổi theo tốc độ gốc 15 phút.
+2. **Nghe & Shadowing (20p):** Mở Audio bài 50 *Minna no Nihongo II* hoặc *Irodori E2* (hoặc bài nghe trong [Kho 5 Đề Thi thử Full N4](../10_Mock_Exams/_index.md)) → Nghe 1 lần không nhìn chữ → Shadowing đuổi theo tốc độ gốc 15 phút.
 3. **Đóng vai (10p):** Tự đóng vai A (lễ tân) rồi đổi sang vai B (khách hàng), nói không nhìn kịch bản.
 
 ---

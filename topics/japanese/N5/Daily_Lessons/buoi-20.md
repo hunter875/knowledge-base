@@ -143,7 +143,7 @@
   3. **5 câu nhóm NHẬN (`もらいます・かります・ならいます`):** nhận quà từ ai, mượn sách từ thư viện (`から`), học tiếng Nhật từ ai...
   4. **5 câu hỏi–đáp `もう ～ましたか / まだです` & xưng hô gia đình:** kết hợp đầy đủ các thành viên `父・母・兄・姉・弟・妹`.
 - **Nói Output (15p):** Đọc to toàn bộ 20 câu bạn vừa đặt (mỗi câu đọc liền mạch không ngập ngừng).
-- **Chốt lỗi sai (10p):** Mọi câu bị sai chiều cho–nhận hoặc nhầm xưng hô gia đình ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và tham khảo các câu hỏi tương tự trong [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Chốt lỗi sai (10p):** Mọi câu bị sai chiều cho–nhận hoặc nhầm xưng hô gia đình ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và tham khảo các câu hỏi tương tự trong [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI chấm trọn bộ 20 câu mới của bạn</summary>

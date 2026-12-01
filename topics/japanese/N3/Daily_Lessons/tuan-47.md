@@ -70,7 +70,7 @@
 
 - **Đề thi Thứ 3:** [Đề thi thử N3 số 03](../10_Mock_Exams/de-thi-thu-n3-so-03.md) *(kèm Audio MP3)*
 - **Đề thi Thứ 5:** [Đề thi thử N3 số 04](../10_Mock_Exams/de-thi-thu-n3-so-04.md) *(kèm Audio MP3)*
-- **Tra cứu toàn bộ kho đề & đáp án:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+- **Tra cứu toàn bộ kho đề & đáp án:** [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 
 ### Chiến thuật phân bổ thời gian vàng (140 phút)
 1. **Phần 1 — Kiến thức Ngôn ngữ (30 phút):** Không dừng quá **40 giây/câu**. Câu nào không biết cách đọc Kanji thì khoanh theo trực giác rồi đi tiếp, dành 3 phút cuối kiểm tra phiếu tô.

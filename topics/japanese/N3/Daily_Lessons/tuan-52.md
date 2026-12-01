@@ -66,8 +66,8 @@
 
 > **Bài thi quyết định:** Làm trọn vẹn **Đề thi thử N3 số 10** trong đúng **140 phút** không gián đoạn, nghe Audio MP3 đúng 1 lượt duy nhất. Đây là thước đo chính xác nhất năng lực thực chiến của bạn trước kỳ thi JLPT N3 chính thức.
 
-- **Đề thi Tổng kết Thứ 3:** [Đề thi thử N3 số 10](../10_Mock_Exams/de-thi-thu-n3-so-10.md) *(kèm Audio MP3)*
-- **Đối chiếu toàn bộ hành trình 10 đề:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+- **Đề thi Tổng kết Thứ 3:** [Đề thi thử N3 số 10](../10_Mock_Exams/_index.md) *(kèm Audio MP3)*
+- **Đối chiếu toàn bộ hành trình 10 đề:** [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 
 ---
 

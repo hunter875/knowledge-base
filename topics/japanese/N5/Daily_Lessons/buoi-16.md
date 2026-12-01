@@ -142,7 +142,7 @@
   - **Luật vàng Tadoku:** Tuyệt đối **KHÔNG tra từ điển**, đoán nghĩa qua tranh vẽ, đọc trôi chảy từ đầu đến cuối; nếu gặp chữ chưa hiểu cứ lướt qua. Mục tiêu là tập cho não đọc thẳng bằng tiếng Nhật không dịch ngầm.
 - **Nghe & Shadowing (20p):** Mở hội thoại chính Minna Bài 5 (`この 電車は 甲子園へ 行きますか`). Nhại theo 3 lượt, đóng vai khách du lịch và nhân viên nhà ga.
 - **Nói Output (15p):** Tự nhìn lịch tháng hiện tại trên điện thoại và đọc to ngẫu nhiên 10 ngày bất kỳ (đặc biệt trộn lẫn `4日・8日・14日・20日・24日`). Sau đó tự nói 4 câu về sinh nhật của 4 người trong gia đình/bạn bè.
-- **Viết Output (20p):** Viết 1 đoạn hội thoại ngắn 6 lượt giữa bạn và nhân viên nhà ga (hỏi giá vé, hỏi tàu đi đâu, hỏi sân ga) + tóm tắt 3 câu tiếng Nhật về câu chuyện Tadoku Level 0 bạn vừa đọc. Lỗi đọc nhầm ngày/tháng ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và đối chiếu dạng câu hỏi ngày tháng ở [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Viết Output (20p):** Viết 1 đoạn hội thoại ngắn 6 lượt giữa bạn và nhân viên nhà ga (hỏi giá vé, hỏi tàu đi đâu, hỏi sân ga) + tóm tắt 3 câu tiếng Nhật về câu chuyện Tadoku Level 0 bạn vừa đọc. Lỗi đọc nhầm ngày/tháng ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và đối chiếu dạng câu hỏi ngày tháng ở [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI đóng vai nhân viên nhà ga & chấm hội thoại Bài 5</summary>

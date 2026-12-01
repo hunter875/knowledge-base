@@ -82,7 +82,7 @@ Hãy trung thực tự đánh giá bản thân theo **10 tiêu chí vàng** dư�
 
 ### 🏆 Checklist 10 Tiêu chí Tốt nghiệp JLPT N4
 
-- [ ] **1. Đề thi thử N4:** Đạt **>= 80% trên ít nhất 3 đề liên tiếp** trong [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) (bấm giờ thật, không kỹ năng nào dưới 70%).
+- [ ] **1. Đề thi thử N4:** Đạt **>= 80% trên ít nhất 3 đề liên tiếp** trong [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) (bấm giờ thật, không kỹ năng nào dưới 70%).
 - [ ] **2. Từ vựng & Kanji:** Thuộc vững **~1.500 từ vựng** và đọc hiểu trôi chảy **300–350 Kanji N4** (không còn nhầm lẫn trường âm, xúc âm, biến âm cơ bản).
 - [ ] **3. Chia 10 thể động từ:** Phản xạ chia dưới 2 giây toàn bộ các thể `ます・て・ない・た・辞書形・可能・意向・条件・受身・使役・使役受身`.
 - [ ] **4. Tự động từ & Tha động từ:** Dùng chính xác trợ từ (`が` vs `を`) và trạng thái (`ている` vs `てある`) cho [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) cốt lõi.

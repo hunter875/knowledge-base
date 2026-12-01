@@ -12,7 +12,7 @@
 | :--- | :--- | :--- |
 | **Thứ 2** | Bước 0 + Bước 1 (Tổng duyệt ma trận đề thi N3 & ôn nhanh [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md)) | Ôn [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md) + [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) |
 | **Thứ 3** | Bước 0 + Bước 2 (Đọc lại toàn bộ [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md) & [Văn nói rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md)) | Nghe ấm tai 15 phút tốc độ 1.0x + tự kiểm tra lại đồng hồ & tai nghe chuẩn bị thi |
-| **Thứ 4** | Bước 0 + **THI THỬ BẤM GIỜ 65 PHÚT — [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** *(không tra từ, không tua Audio)* | Bước 3: Chấm điểm 3 phần, điền bảng theo dõi tại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) |
+| **Thứ 4** | Bước 0 + **THI THỬ BẤM GIỜ 65 PHÚT — [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** *(không tra từ, không tua Audio)* | Bước 3: Chấm điểm 3 phần, điền bảng theo dõi tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) |
 | **Thứ 5** | Bước 0 + Bước 4 (Mổ xẻ 100% câu sai Phần 1 Kanji/Từ vựng & Phần 2 Ngữ pháp/Đọc hiểu) | Viết lại các câu sai vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) + tạo thẻ Anki ngược cho từng lỗi sai |
 | **Thứ 6** | Bước 0 + Bước 4 (Mổ xẻ 100% câu sai Phần 3 Nghe hiểu: nghe lại Audio → đối chiếu Transcript → Shadowing) | Shadowing toàn bộ các câu nghe hụt ở tốc độ 1.0x → 1.1x cho tới khi bắt được từng đuôi câu |
 | **Thứ 7** | Bước 0 + Làm lại (không xem đáp án) các câu đã sai trong Đề 01 để kiểm tra độ nhớ | Bước 5: Chạy Prompt AI phân tích điểm yếu 3 kỹ năng & lập kế hoạch tăng điểm cho Tuần 45 |
@@ -66,7 +66,7 @@
 
 ## Bước 3: Thực chiến bấm giờ 65 phút & Chấm điểm 3 kỹ năng
 
-Mở trực tiếp: 👉 **[Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** *(truy cập danh sách đầy đủ tại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md))*.
+Mở trực tiếp: 👉 **[Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** *(truy cập danh sách đầy đủ tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md))*.
 
 Sau khi hết 65 phút, mở đáp án, chấm điểm trung thực và điền vào bảng chẩn đoán dưới đây:
 
@@ -101,7 +101,7 @@ Mỗi câu sai trong **Đề số 01** (kể cả câu bạn chọn đúng nhưn
 
 ## Bước 5: Chốt mốc Tháng 10 & Prompt AI phân tích 3 kỹ năng
 
-- [ ] Hoàn thành 100% [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md) đúng 65 phút bấm giờ và ghi điểm vào bảng tổng tại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md).
+- [ ] Hoàn thành 100% [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md) đúng 65 phút bấm giờ và ghi điểm vào bảng tổng tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md).
 - [ ] Mổ xẻ xong 100% câu sai + câu đoán bừa và cập nhật vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md).
 - [ ] Shadowing lại toàn bộ đoạn Audio nghe hụt trong Phần 3.
 

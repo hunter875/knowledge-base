@@ -51,7 +51,7 @@
 
 - [ ] **Ngày 65 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 03](../10_Mock_Exams/de-thi-thu-n5-so-03.md) *(Chủ đề: Ăn uống, Nhà hàng & Mua sắm)*.
 - [ ] **Ngày 66 — Làm đề bấm giờ 45 phút:** [Đề thi thử N5 số 04](../10_Mock_Exams/de-thi-thu-n5-so-04.md) *(Chủ đề: Giao thông, Hỏi đường & Địa điểm)*.
-- [ ] **Ghi điểm đối chiếu:** Cập nhật điểm Đề 03 & 04 vào bảng theo dõi tại [Kho 10 Đề Thi thử N5 (Có Audio MP3)](../10_Mock_Exams/_index.md) để so sánh mức tăng trưởng so với Đề 01 & 02.
+- [ ] **Ghi điểm đối chiếu:** Cập nhật điểm Đề 03 & 04 vào bảng theo dõi tại [Kho 5 Đề Thi thử Full N5 (Có Audio MP3)](../10_Mock_Exams/_index.md) để so sánh mức tăng trưởng so với Đề 01 & 02.
 - [ ] **Nghe phân tích lỗi MP3 (20p):** Với mỗi câu nghe sai ở Đề 03 & 04, nghe lại không nhìn chữ 1 lần → mở kịch bản gạch chân từ khóa chốt đáp án → đọc đuổi theo băng 2 lượt.
 
 ---

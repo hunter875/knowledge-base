@@ -69,8 +69,8 @@
 
 > **Cột mốc Đề 09/10:** Chỉ còn đúng 1 đề tổng kết ở Tuần 52. Hãy thi Đề 09 với tâm thế **đây chính là ngày thi thật JLPT**: ngồi thẳng lưng, đúng giờ, không uống nước/xem điện thoại giữa giờ, tô đáp án ra giấy.
 
-- **Đề thi Thứ 4:** [Đề thi thử N3 số 09](../10_Mock_Exams/de-thi-thu-n3-so-09.md) *(kèm Audio MP3)*
-- **Kho đề tổng hợp:** [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+- **Đề thi Thứ 4:** [Đề thi thử N3 số 09](../10_Mock_Exams/_index.md) *(kèm Audio MP3)*
+- **Kho đề tổng hợp:** [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
 
 ---
 

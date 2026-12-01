@@ -2,7 +2,7 @@
 
 [← Ngày 137–138](./buoi-57.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 143–144 →](./buoi-59.md)
 
-> **Mục tiêu trọng tâm:** **Chiến dịch Nước rút 4 ngày — Đề thi thử N4 số 07, 08, 09, 10** (bấm giờ thật + Audio MP3) tại [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → **Chinh phục cột mốc vàng: Đạt >= 80% trên ít nhất 3 đề liên tiếp!**
+> **Mục tiêu trọng tâm:** **Chiến dịch Nước rút 4 ngày — Đề thi thử N4 số 07, 08, 09, 10** (bấm giờ thật + Audio MP3) tại [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → **Chinh phục cột mốc vàng: Đạt >= 80% trên ít nhất 3 đề liên tiếp!**
 
 ---
 
@@ -46,12 +46,12 @@
 
 ## Bước 1: Lịch trình Thi đấu 4 Đề Cuối cùng (Mỗi ngày 1 đề chuẩn phòng thi)
 
-Mở [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) và thi đấu đúng giờ mỗi ngày (ưu tiên làm đúng khung giờ thi thật 9:00 sáng hoặc 13:30 chiều để rèn nhịp sinh học):
+Mở [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) và thi đấu đúng giờ mỗi ngày (ưu tiên làm đúng khung giờ thi thật 9:00 sáng hoặc 13:30 chiều để rèn nhịp sinh học):
 
-- [ ] **Ngày 139:** Thi trọn vẹn **[Đề thi thử N4 số 07](../10_Mock_Exams/de-thi-thu-n4-so-07.md)** (115p bấm giờ + Audio MP3).
-- [ ] **Ngày 140:** Thi trọn vẹn **[Đề thi thử N4 số 08](../10_Mock_Exams/de-thi-thu-n4-so-08.md)** (115p bấm giờ + Audio MP3).
-- [ ] **Ngày 141:** Thi trọn vẹn **[Đề thi thử N4 số 09](../10_Mock_Exams/de-thi-thu-n4-so-09.md)** (115p bấm giờ + Audio MP3).
-- [ ] **Ngày 142:** Thi trọn vẹn **[Đề thi thử N4 số 10](../10_Mock_Exams/de-thi-thu-n4-so-10.md)** (115p bấm giờ + Audio MP3).
+- [ ] **Ngày 139:** Thi trọn vẹn **[Đề thi thử N4 số 07](../10_Mock_Exams/_index.md)** (115p bấm giờ + Audio MP3).
+- [ ] **Ngày 140:** Thi trọn vẹn **[Đề thi thử N4 số 08](../10_Mock_Exams/_index.md)** (115p bấm giờ + Audio MP3).
+- [ ] **Ngày 141:** Thi trọn vẹn **[Đề thi thử N4 số 09](../10_Mock_Exams/_index.md)** (115p bấm giờ + Audio MP3).
+- [ ] **Ngày 142:** Thi trọn vẹn **[Đề thi thử N4 số 10](../10_Mock_Exams/_index.md)** (115p bấm giờ + Audio MP3).
 
 ---
 
@@ -61,10 +61,10 @@ Ghi trung thực kết quả ngay sau khi chấm từng đề:
 
 | Đề thi | Từ vựng (`%`) | Ngữ pháp (`%`) | Đọc hiểu (`%`) | Nghe hiểu (`%`) | **Tổng (`%`)** | Đạt chuẩn `>= 80%`? |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **[Đề số 07](../10_Mock_Exams/de-thi-thu-n4-so-07.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
-| **[Đề số 08](../10_Mock_Exams/de-thi-thu-n4-so-08.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
-| **[Đề số 09](../10_Mock_Exams/de-thi-thu-n4-so-09.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
-| **[Đề số 10](../10_Mock_Exams/de-thi-thu-n4-so-10.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
+| **[Đề số 07](../10_Mock_Exams/_index.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
+| **[Đề số 08](../10_Mock_Exams/_index.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
+| **[Đề số 09](../10_Mock_Exams/_index.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
+| **[Đề số 10](../10_Mock_Exams/_index.md)** | `___%` | `___%` | `___%` | `___%` | **`___%`** | `[ ]` |
 
 > **Tiêu chuẩn chốt hạ trước khi lên N3:**
 > - **ĐẠT XUẤT SẮC:** Đạt **>= 80% trên ít nhất 3 đề liên tiếp**, không có kỹ năng nào dưới 70%, luôn hoàn thành bài dư 3–5 phút. → Sẵn sàng tuyệt đối cho Kiểm tra đầu ra Ngày 143–144!
@@ -89,9 +89,9 @@ Ghi trung thực kết quả ngay sau khi chấm từng đề:
 
 ---
 
-## Bước 5: Tổng kết 10 Đề Thi thử trong Sổ Lỗi Sai & Prompt AI Tổng đánh giá (25p)
+## Bước 5: Tổng kết 5 Đề Thi thử Full trong Sổ Lỗi Sai & Prompt AI Tổng đánh giá (25p)
 
-- [ ] Sau khi hoàn thành **Đề số 10**, mở [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) và lập **Bảng Tổng kết 10 Đề Thi thử N4** (từ Đề 01 → Đề 10) để nhìn thấy rõ đường tăng trưởng điểm số của chính mình!
+- [ ] Sau khi hoàn thành **Đề số 10**, mở [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) và lập **Bảng Tổng kết 5 Đề Thi thử Full N4** (từ Đề 01 → Đề 10) để nhìn thấy rõ đường tăng trưởng điểm số của chính mình!
 
 <details>
 <summary>🤖 Bấm mở để copy Prompt AI tổng đánh giá phong độ qua 10 Đề thi thử N4 (Ngày 139–142)</summary>

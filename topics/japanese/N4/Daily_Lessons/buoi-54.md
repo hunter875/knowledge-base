@@ -108,11 +108,11 @@ Mục tiêu 2 ngày đầu là **dứt điểm các bài cuối của *Irodori E
 
 ---
 
-## Bước 5: Output Viết + Chuẩn bị Tâm thế bước vào Chuỗi 10 Đề Thi thử (30p)
+## Bước 5: Output Viết + Chuẩn bị Tâm thế bước vào Chuỗi 5 Đề Thi thử Full (30p)
 
 - [ ] **Viết 1 bài hoàn chỉnh (8–10 câu):** Chọn 1 đề trong [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) và viết theo đúng khung 4 bước ở Bước 3.
 - [ ] **Rà soát [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)** lần cuối trước khi bước sang **Ngày 131–132: Chiến đấu Đề thi thử N4 số 01 & 02**!
-- [ ] **Xem trước cấu trúc phòng thi:** Mở [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) để nắm rõ thời gian từng phần (Từ vựng 25p — Ngữ pháp & Đọc hiểu 55p — Nghe hiểu 35p).
+- [ ] **Xem trước cấu trúc phòng thi:** Mở [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) để nắm rõ thời gian từng phần (Từ vựng 25p — Ngữ pháp & Đọc hiểu 55p — Nghe hiểu 35p).
 
 <details>
 <summary>🤖 Bấm mở để copy Prompt AI chấm bài Độc thoại & Bài viết N4 (Ngày 127–130)</summary>

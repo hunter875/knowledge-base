@@ -2,7 +2,7 @@
 
 [← Ngày 133–136](./buoi-56.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 139–142 →](./buoi-58.md)
 
-> **Mục tiêu trọng tâm:** **Chiến dịch Đề thi thử N4 số 05 & 06** (bấm giờ thật + Audio MP3) tại [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → Chấm điểm và **mổ xẻ chuyên sâu 2 kỹ năng quyết định điểm số: Đọc hiểu (`読解`) & Nghe hiểu (`聴解`)**.
+> **Mục tiêu trọng tâm:** **Chiến dịch Đề thi thử N4 số 05 & 06** (bấm giờ thật + Audio MP3) tại [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → Chấm điểm và **mổ xẻ chuyên sâu 2 kỹ năng quyết định điểm số: Đọc hiểu (`読解`) & Nghe hiểu (`聴解`)**.
 
 ---
 
@@ -54,9 +54,9 @@ Phủ định một phần: **"không hẳn là ~ / chưa chắc đã ~"** — t
 
 ## Bước 2: Thi thử Bấm giờ thật — Đề số 05 (Ngày 137) & Đề số 06 (Ngày 138) (115p/đề)
 
-Mở đề trong [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
+Mở đề trong [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
 - [ ] **Ngày 137:** Làm trọn vẹn **[Đề thi thử N4 số 05](../10_Mock_Exams/de-thi-thu-n4-so-05.md)** (115 phút chuẩn phòng thi + Audio MP3).
-- [ ] **Ngày 138:** Làm trọn vẹn **[Đề thi thử N4 số 06](../10_Mock_Exams/de-thi-thu-n4-so-06.md)** (115 phút chuẩn phòng thi + Audio MP3).
+- [ ] **Ngày 138:** Làm trọn vẹn **[Đề thi thử N4 số 06](../10_Mock_Exams/_index.md)** (115 phút chuẩn phòng thi + Audio MP3).
 
 ### Bảng chấm điểm & Theo dõi Đề 05–06
 

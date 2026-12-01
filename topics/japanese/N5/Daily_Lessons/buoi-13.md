@@ -149,7 +149,7 @@
 - **Nghe & Shadowing (25p):** Mở file nghe Minna Bài 4 (Từ vựng + Mẫu câu + Ví dụ + Hội thoại). Nghe 1 lượt nhìn chữ, 2 lượt nhại theo đuổi sát tốc độ gốc (đặc biệt chú ý nhấn đúng `よじ・しちじ・くじ` và `ぷん・ふん`).
 - **Tập viết Kanji (15p):** Viết mỗi chữ `日・月・時・分` ra giấy 10 lần theo đúng thứ tự nét, miệng đọc to từ ghép (`日曜日・月曜日・何時・十分`).
 - **Nói Output (20p):** Bấm đồng hồ nói to 5 câu về giờ giấc của bản thân hôm nay và hôm qua (dậy lúc mấy giờ, làm/học từ mấy giờ đến mấy giờ, tối qua có học không, ngủ lúc mấy giờ). Ghi âm và nghe lại.
-- **Viết Output (20p):** Viết 1 đoạn ngắn 5–6 câu tiếng Nhật về lịch làm việc/học tập của mình. Nếu sai trợ từ `に` hoặc chia sai `ました/ませんでした`, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md). Khi vững Bài 4, bạn có thể tham khảo cấu trúc đề đọc–nghe tại [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Viết Output (20p):** Viết 1 đoạn ngắn 5–6 câu tiếng Nhật về lịch làm việc/học tập của mình. Nếu sai trợ từ `に` hoặc chia sai `ました/ませんでした`, ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md). Khi vững Bài 4, bạn có thể tham khảo cấu trúc đề đọc–nghe tại [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI chấm bài Viết & Nói (Copy dán cho AI)</summary>

@@ -62,10 +62,10 @@
 
 ## Bước 1: Chiến dịch "Dọn sạch 9 Đề Thi thử" (Đề 01 → Đề 09)
 
-Tuần này không thi đề mới (để dành **Đề số 10** cho Tuần 52 Chốt cổng). Nhiệm vụ tối thượng là quay lại [Kho 10 Đề Thi thử N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) và **làm lại 100% những câu bạn từng làm sai** trong 9 đề trước:
+Tuần này không thi đề mới (để dành **Đề số 10** cho Tuần 52 Chốt cổng). Nhiệm vụ tối thượng là quay lại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md) và **làm lại 100% những câu bạn từng làm sai** trong 9 đề trước:
 - **Thứ 2:** Quét sạch câu sai của Đề 01, Đề 02, [Đề 03](../10_Mock_Exams/de-thi-thu-n3-so-03.md).
-- **Thứ 3:** Quét sạch câu sai của [Đề 04](../10_Mock_Exams/de-thi-thu-n3-so-04.md), [Đề 05](../10_Mock_Exams/de-thi-thu-n3-so-05.md), [Đề 06](../10_Mock_Exams/de-thi-thu-n3-so-06.md).
-- **Thứ 4:** Quét sạch câu sai của [Đề 07](../10_Mock_Exams/de-thi-thu-n3-so-07.md), [Đề 08](../10_Mock_Exams/de-thi-thu-n3-so-08.md), [Đề 09](../10_Mock_Exams/de-thi-thu-n3-so-09.md).
+- **Thứ 3:** Quét sạch câu sai của [Đề 04](../10_Mock_Exams/de-thi-thu-n3-so-04.md), [Đề 05](../10_Mock_Exams/de-thi-thu-n3-so-05.md), [Đề 06](../10_Mock_Exams/_index.md).
+- **Thứ 4:** Quét sạch câu sai của [Đề 07](../10_Mock_Exams/_index.md), [Đề 08](../10_Mock_Exams/_index.md), [Đề 09](../10_Mock_Exams/_index.md).
 
 > **Nguyên tắc vàng:** Câu nào làm lại mà **vẫn sai lần 2** thì khoanh đỏ gọi là **"Tử huyệt cá nhân"**, chép riêng ra 1 tờ giấy A4 duy nhất để đọc lại vào sáng trước khi thi Đề 10 và trước ngày thi thật JLPT!
 

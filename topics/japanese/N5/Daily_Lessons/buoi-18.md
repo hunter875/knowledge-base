@@ -138,7 +138,7 @@
 - **Roleplay Nói thực chiến (25p):** Đóng vai cùng ghi âm lại toàn bộ đoạn **Roleplay rủ bạn đi ăn** ở Bước 1 (tự đổi địa điểm, món ăn, giờ hẹn). Nghe lại bản ghi âm để kiểm tra xem mình có phát âm nhầm `へ` thành `へ` (thay vì `え`) hay `を` thành `うぉ` (thay vì `お`) không.
 - **Ôn nghe tổng hợp Bài 4–6 (20p):** Nghe lại 3 bài Hội thoại chính của Minna Bài 4, 5, 6 ở tốc độ 1.0x mà **không nhìn sách**. Dừng sau từng câu để kiểm tra độ hiểu.
 - **Viết Output — Nhật ký cuối tuần (20p):** Viết 1 đoạn văn **8–10 câu** tiếng Nhật tổng hợp cả Bài 4–6: *Tuần trước bạn đã đi đâu (với ai, bằng gì, lúc mấy giờ), đã ăn/mua/xem gì ở đó, và cuối tuần này bạn muốn rủ ai làm gì?*
-- **Dọn Sổ Lỗi Sai & Soi Đề N5 (15p):** Rà lại toàn bộ lỗi sai Tuần 3 đã ghi trong [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và làm thử 5–10 câu phần Từ vựng/Ngữ pháp Bài 4–6 tại [Kho 10 Đề Thi thử N5](../10_Mock_Exams/_index.md).
+- **Dọn Sổ Lỗi Sai & Soi Đề N5 (15p):** Rà lại toàn bộ lỗi sai Tuần 3 đã ghi trong [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và làm thử 5–10 câu phần Từ vựng/Ngữ pháp Bài 4–6 tại [Kho 5 Đề Thi thử Full N5](../10_Mock_Exams/_index.md).
 
 <details>
 <summary>Prompt AI đóng vai đối tác Roleplay rủ đi ăn & chấm tổng kết Tuần 3</summary>
