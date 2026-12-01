@@ -107,27 +107,27 @@ Những động từ dưới đây **KHÔNG** dùng công thức `お～にな�
 
 ### 2.2. Từ vựng Minna Bài 49 (10 cụm thực chiến)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **利用する** | `りようする` | LỢI DỤNG | sử dụng (dịch vụ/cơ sở) | 図書館を利用する *(sử dụng thư viện)* |
-| 2 | **勤める** | `つとめる` | CẦN | làm việc tại (công ty) | 銀行に勤めている *(đang làm việc ở ngân hàng)* |
-| 3 | **かける** | `かける` | - | ngồi (lịch sự) | どうぞおかけください *(xin mời ngồi)* |
-| 4 | **過ごす** | `すごす` | QUÁ | trải qua (thời gian) | 週末を過ごす *(trải qua cuối tuần)* |
-| 5 | **奥様** | `おくさま` | ÁO DẠNG | phu nhân, vợ (người khác) | 社長の奥様 *(phu nhân của giám đốc)* |
-| 6 | **たまに** | `たまに` | - | thỉnh thoảng | たまにゴルフをなさる *(thỉnh thoảng chơi golf)* |
-| 7 | **どなた** | `どなた` | - | vị nào (kính ngữ của だれ) | どなたがいらっしゃいますか *(vị nào sẽ đến ạ?)* |
-| 8 | **かしこまりました** | `かしこまりました` | - | tôi hiểu rồi ạ (rất lịch sự) | はい、かしこまりました *(dạ vâng, tôi rõ rồi ạ)* |
-| 9 | **失礼します** | `しつれいします` | THẤT LỄ | tôi xin phép | お先に失礼します *(tôi xin phép về trước)* |
-| 10 | **ただいま** | `ただいま` | - | ngay bây giờ (trang trọng) | ただいま戻りました *(tôi vừa quay lại ngay đây)* |
+| 1 | **利用する** | `りようする` | `ri-yô:-sư-rư` | sử dụng (dịch vụ/cơ sở) | 図書館を利用する *(sử dụng thư viện)* |
+| 2 | **勤める** | `つとめる` | `tsư-tô-mê-rư` | làm việc tại (công ty) | 銀行に勤めている *(đang làm việc ở ngân hàng)* |
+| 3 | **かける** | `かける` | `ka-kê-rư` | ngồi (lịch sự) | どうぞおかけください *(xin mời ngồi)* |
+| 4 | **過ごす** | `すごす` | `sư-gô-sư` | trải qua (thời gian) | 週末を過ごす *(trải qua cuối tuần)* |
+| 5 | **奥様** | `おくさま` | `ô-kư-sa-ma` | phu nhân, vợ (người khác) | 社長の奥様 *(phu nhân của giám đốc)* |
+| 6 | **たまに** | `たまに` | `ta-ma-ni` | thỉnh thoảng | たまにゴルフをなさる *(thỉnh thoảng chơi golf)* |
+| 7 | **どなた** | `どなた` | `dô-na-ta` | vị nào (kính ngữ của だれ) | どなたがいらっしゃいますか *(vị nào sẽ đến ạ?)* |
+| 8 | **かしこまりました** | `かしこまりました` | `ka-shi-kô-ma-ri-ma-shi-ta` | tôi hiểu rồi ạ (rất lịch sự) | はい、かしこまりました *(dạ vâng, tôi rõ rồi ạ)* |
+| 9 | **失礼します** | `しつれいします` | `shi-tsư-rê:-shi-ma-sư` | tôi xin phép | お先に失礼します *(tôi xin phép về trước)* |
+| 10 | **ただいま** | `ただいま` | `ta-da-i-ma` | ngay bây giờ (trang trọng) | ただいま戻りました *(tôi vừa quay lại ngay đây)* |
 
 ### 2.3. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **利** | **LỢI** | 7 | `り` | `き.く` | 利用 (`りよう`), 便利 (`べんり`) |
-| **勤** | **CẦN** | 12 | `きん` | `つと.める` | 勤める (`つとめる`), 出勤 (`しゅっきん`), 通勤 (`つうきん`) |
-| **存** | **TỒN** | 6 | `そん・ぞん` | - | ご存じ (`ごぞんじ`), 保存 (`ほぞん`) |
-| **様** | **DẠNG** | 14 | `よう` | `さま` | 奥様 (`おくさま`), お客様 (`おきゃくさま`), 様子 (`ようす`) |
+| **利** | `ri / ki-kư` | 7 | `り` | `き.く` | 利用 (`りよう`), 便利 (`べんり`) |
+| **勤** | `kin / tsư-tô-mê-rư` | 12 | `きん` | `つと.める` | 勤める (`つとめる`), 出勤 (`しゅっきん`), 通勤 (`つうきん`) |
+| **存** | `sôn` | 6 | `そん・ぞん` | - | ご存じ (`ごぞんじ`), 保存 (`ほぞん`) |
+| **様** | `yô: / sa-ma` | 14 | `よう` | `さま` | 奥様 (`おくさま`), お客様 (`おきゃくさま`), 様子 (`ようす`) |
 
 ---
 

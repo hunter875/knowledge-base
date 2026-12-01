@@ -71,27 +71,27 @@
 
 ### 2.1. Bảng 10 từ vựng & cụm giao tiếp cuối khóa (Minna Bài 25B & Irodori Starter Bài 18)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | いろいろ おせわに なりました | — | — | Cảm ơn vì thời gian qua đã giúp đỡ nhiều | せんせい、いろいろ おせわに なりました (Thầy ơi, cảm ơn thầy đã giúp đỡ nhiều ạ) |
-| 2 | がんばります | 頑張ります | NGOAN TRƯƠNG | cố gắng | これからも がんばります (Từ nay tôi cũng sẽ cố gắng) |
-| 3 | どうぞ おげんきで | どうぞ お元気で | NGUYÊN KHÍ | Chúc anh/chị luôn mạnh khỏe (lúc chia tay xa) | くにへ かえっても、どうぞ おげんきで (Về nước rồi chúc bạn luôn khỏe nhé) |
-| 4 | しょうらい | 将来 | TƯƠNG LAI | tương lai | しょうらいの ゆめ (ước mơ tương lai) |
-| 5 | ゆめ | 夢 | MỘNG | giấc mơ, ước mơ | わたしの ゆめは にほんで はたらく ことです (Ước mơ của tôi là làm việc ở Nhật) |
-| 6 | せかいじゅう | 世界中 | THẾ GIỚI TRUNG | khắp thế giới | せかいじゅうを りょこうする (du lịch khắp thế giới) |
-| 7 | ちょきんします | 貯金します | TRỮ KIM | tiết kiệm tiền | まいつき ちょきんする (tiết kiệm tiền mỗi tháng) |
-| 8 | べんきょうを つづけます | 勉強を 続けます | MIỄN CƯỜNG · TỤC | tiếp tục việc học | にほんごの べんきょうを つづける (tiếp tục học tiếng Nhật) |
-| 9 | なかなか (〜ない) | — | — | mãi mà không, khó mà | なかなか やすみが とれません (khó mà xin nghỉ được) |
-| 10 | これまで | — | — | cho đến tận bây giờ | これまで ありがとう ございました (Cảm ơn vì tất cả từ trước đến nay) |
+| 1 | いろいろ おせわに なりました | — | `i-rô-i-rô ô-sê-wa-ni na-ri-ma-shi-ta` | Cảm ơn vì thời gian qua đã giúp đỡ nhiều | せんせい、いろいろ おせわに なりました (Thầy ơi, cảm ơn thầy đã giúp đỡ nhiều ạ) |
+| 2 | がんばります | 頑張ります | `gan-ba-ri-ma-sư` | cố gắng | これからも がんばります (Từ nay tôi cũng sẽ cố gắng) |
+| 3 | どうぞ おげんきで | どうぞ お元気で | `dô:-zô ô-gên-ki-dê` | Chúc anh/chị luôn mạnh khỏe (lúc chia tay xa) | くにへ かえっても、どうぞ おげんきで (Về nước rồi chúc bạn luôn khỏe nhé) |
+| 4 | しょうらい | 将来 | `shô:-ra-i` | tương lai | しょうらいの ゆめ (ước mơ tương lai) |
+| 5 | ゆめ | 夢 | `yư-mê` | giấc mơ, ước mơ | わたしの ゆめは にほんで はたらく ことです (Ước mơ của tôi là làm việc ở Nhật) |
+| 6 | せかいじゅう | 世界中 | `sê-ka-i-jư:` | khắp thế giới | せかいじゅうを りょこうする (du lịch khắp thế giới) |
+| 7 | ちょきんします | 貯金します | `chô-kin-shi-ma-sư` | tiết kiệm tiền | まいつき ちょきんする (tiết kiệm tiền mỗi tháng) |
+| 8 | べんきょうを つづけます | 勉強を 続けます | `bên-kiô:-ô tsư-zư-kê-ma-sư` | tiếp tục việc học | にほんごの べんきょうを つづける (tiếp tục học tiếng Nhật) |
+| 9 | なかなか (〜ない) | — | `na-ka-na-ka na-i` | mãi mà không, khó mà | なかなか やすみが とれません (khó mà xin nghỉ được) |
+| 10 | これまで | — | `kô-rê-ma-dê` | cho đến tận bây giờ | これまで ありがとう ございました (Cảm ơn vì tất cả từ trước đến nay) |
 
 ### 2.2. Bảng 4 Kanji chốt sổ N5 (`元・気・世・界`)
 
-| Kanji | Hán–Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| Kanji | Phiên âm Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
 |---|---|---|---|---|
-| **元** | NGUYÊN (gốc/khỏe) | もと | ゲン・ガン | 元気 (げんき: khỏe mạnh) |
-| **気** | KHÍ (tinh thần/khí) | — | キ | 天気 (てんき: thời tiết), 病気 (びょうき: ốm), 気をつける (きをつける: cẩn thận) |
-| **世** | THẾ (đời/thế giới) | よ | セ・セイ | 世界 (せかい: thế giới), 世話 (せわ: chăm sóc/giúp đỡ) |
-| **界** | GIỚI (ranh giới) | — | カイ | 世界 (せかい: thế giới), 世界中 (せかいじゅう: khắp thế giới) |
+| **元** | `gên / mô-tô` | もと | ゲン・ガン | 元気 (げんき: khỏe mạnh) |
+| **気** | `ki` | — | キ | 天気 (てんき: thời tiết), 病気 (びょうき: ốm), 気をつける (きをつける: cẩn thận) |
+| **世** | `sê / yô` | よ | セ・セイ | 世界 (せかい: thế giới), 世話 (せわ: chăm sóc/giúp đỡ) |
+| **界** | `ka-i` | — | カイ | 世界 (せかい: thế giới), 世界中 (せかいじゅう: khắp thế giới) |
 
 ---
 

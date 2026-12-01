@@ -72,31 +72,31 @@
 
 ### B. Từ vựng chủ đề Bài 37 (Minna II)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | 褒めます | ほめます | BAO | Khen ngợi | 先生に褒められます（được thầy khen） |
-| 2 | 叱ります | しかります | SẤT | Mắng | 母に叱られました（bị mẹ mắng） |
-| 3 | 誘います | さそいます | DỤ | Rủ rê | 友達に映画に誘われました（được bạn rủ đi xem phim） |
-| 4 | 招待します | しょうたいします | CHIÊU ĐÃI | Mời (tiệc/cưới) | 結婚式に招待されました（được mời dự đám cưới） |
-| 5 | 頼みます | たのみます | LẠI | Nhờ vả | 部長に仕事を頼まれました（được sếp giao/nhờ việc） |
-| 6 | 注意します | ちゅういします | CHÚ Ý | Nhắc nhở, cảnh báo | 課長に注意されました（bị trưởng phòng nhắc nhở） |
-| 7 | 盗みます | ぬすみます | ĐẠO | Ăn trộm | 財布を盗まれました（bị lấy trộm ví） |
-| 8 | 踏みます | ふみます | ĐẠP | Giẫm, đạp lên | 足を踏まれました（bị giẫm vào chân） |
-| 9 | 壊します | こわします | HOẠI | Làm hỏng, phá vỡ | パソコンを壊されました（bị làm hỏng máy tính） |
-| 10 | 汚します | よごします | Ô | Làm bẩn | 服を汚されました（bị làm bẩn quần áo） |
-| 11 | 行います | おこないます | HÀNH | Tổ chức, tiến hành | 会議が行われます（cuộc họp được tổ chức） |
-| 12 | 輸出します | ゆしゅつします | DU XUẤT | Xuất khẩu | 日本の車は世界へ輸出されています（xe Nhật được xuất khẩu ra thế giới） |
-| 13 | 発見します | はっけんします | PHÁT KIỆN | Phát hiện | 新しい星が発見されました（ngôi sao mới được phát hiện） |
-| 14 | 設計します | せっけいします | THIẾT KẾ | Thiết kế | 建築家によって設計されました（được thiết kế bởi kiến trúc sư） |
+| 1 | 褒めます | ほめます | `hô-mê-ma-sư` | Khen ngợi | 先生に褒められます（được thầy khen） |
+| 2 | 叱ります | しかります | `shi-ka-ri-ma-sư` | Mắng | 母に叱られました（bị mẹ mắng） |
+| 3 | 誘います | さそいます | `sa-sô-i-ma-sư` | Rủ rê | 友達に映画に誘われました（được bạn rủ đi xem phim） |
+| 4 | 招待します | しょうたいします | `shô:-ta-i-shi-ma-sư` | Mời (tiệc/cưới) | 結婚式に招待されました（được mời dự đám cưới） |
+| 5 | 頼みます | たのみます | `ta-nô-mi-ma-sư` | Nhờ vả | 部長に仕事を頼まれました（được sếp giao/nhờ việc） |
+| 6 | 注意します | ちゅういします | `chư:-i-shi-ma-sư` | Nhắc nhở, cảnh báo | 課長に注意されました（bị trưởng phòng nhắc nhở） |
+| 7 | 盗みます | ぬすみます | `nư-sư-mi-ma-sư` | Ăn trộm | 財布を盗まれました（bị lấy trộm ví） |
+| 8 | 踏みます | ふみます | `phư-mi-ma-sư` | Giẫm, đạp lên | 足を踏まれました（bị giẫm vào chân） |
+| 9 | 壊します | こわします | `kô-wa-shi-ma-sư` | Làm hỏng, phá vỡ | パソコンを壊されました（bị làm hỏng máy tính） |
+| 10 | 汚します | よごします | `yô-gô-shi-ma-sư` | Làm bẩn | 服を汚されました（bị làm bẩn quần áo） |
+| 11 | 行います | おこないます | `ô-kô-na-i-ma-sư` | Tổ chức, tiến hành | 会議が行われます（cuộc họp được tổ chức） |
+| 12 | 輸出します | ゆしゅつします | `yư-shư-tsư-shi-ma-sư` | Xuất khẩu | 日本の車は世界へ輸出されています（xe Nhật được xuất khẩu ra thế giới） |
+| 13 | 発見します | はっけんします | `hak-kên-shi-ma-sư` | Phát hiện | 新しい星が発見されました（ngôi sao mới được phát hiện） |
+| 14 | 設計します | せっけいします | `sêk-kê:-shi-ma-sư` | Thiết kế | 建築家によって設計されました（được thiết kế bởi kiến trúc sư） |
 
 ### C. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **建** | ケン / た（てる・つ） | KIẾN | Xây dựng | 建物（たてもの）、建築（けんちく） |
-| **発** | ハツ・ホツ | PHÁT | Phát ra, khởi hành | 発見（はっけん）、出発（しゅっぱつ） |
-| **開** | カイ / ひら（く）・あ（く） | KHAI | Mở ra, tổ chức | 開く（ひらく）、開始（かいし） |
-| **盗** | トウ / ぬす（む） | ĐẠO | Ăn trộm | 盗む（ぬすむ）、強盗（ごうとう） |
+| **建** | ケン / た（てる・つ） | `kên, ta-tê-rư` | Xây dựng | 建物（たてもの）、建築（けんちく） |
+| **発** | ハツ・ホツ | `ha-tsư` | Phát ra, khởi hành | 発見（はっけん）、出発（しゅっぱつ） |
+| **開** | カイ / ひら（く）・あ（く） | `ka-i, hi-ra-kư` | Mở ra, tổ chức | 開く（ひらく）、開始（かいし） |
+| **盗** | トウ / ぬす（む） | `tô:, nư-sư-mư` | Ăn trộm | 盗む（ぬすむ）、強盗（ごうとう） |
 
 ---
 

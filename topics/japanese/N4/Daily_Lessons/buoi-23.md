@@ -62,30 +62,30 @@
 
 ### A. Từ vựng chủ đề Bài 36 (Minna II)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | 届きます | とどきます | GIỚI | Được gửi tới (hàng/thư) | 荷物が届きます（にもつが とどきます — hành lý được giao tới） |
-| 2 | 出ます | でます | XUẤT | Tham gia (cuộc thi/giải) | 試合に出ます（しあいに でます — tham gia trận đấu） |
-| 3 | 打ちます | うちます | ĐẢ | Gõ (phím), đánh | ワープロを打ちます（gõ văn bản） |
-| 4 | 貯金します | ちょきんします | TRỮ KIM | Tiết kiệm tiền | 毎月貯金します（tiết kiệm tiền mỗi tháng） |
-| 5 | 太ります | ふとります | THÁI | Béo lên, tăng cân | 最近少し太りました（dạo này hơi tăng cân） |
-| 6 | 痩せます | やせます | SẤU | Gầy đi, giảm cân | 運動して痩せます（tập thể dục để giảm cân） |
-| 7 | 過ぎます | すぎます | QUÁ | Quá (giờ) | 7時を過ぎます（しちじを すぎます — quá 7 giờ） |
-| 8 | 慣れます | なれます | QUÁN | Quen với | 習慣に慣れます（しゅうかんに なれます — quen với phong tục） |
-| 9 | 硬い | かたい | NGẠNH | Cứng | 硬いパン（bánh mì cứng） |
-| 10 | 軟らかい | やわらかい | NHUYỄN | Mềm | 軟らかい肉（thịt mềm） |
-| 11 | 習慣 | しゅうかん | TẬP QUÁN | Thói quen, phong tục | いい習慣（thói quen tốt） |
-| 12 | 健康 | けんこう | KIỆN KHANG | Sức khỏe | 健康のために（vì sức khỏe） |
-| 13 | 毎日欠かさず | まいにち かかさず | MỖI NHẬT | Ngày nào cũng không bỏ sót | 毎日欠かさず練習します（luyện tập đều đặn không sót ngày nào） |
+| 1 | 届きます | とどきます | `tô-dô-ki-ma-sư` | Được gửi tới (hàng/thư) | 荷物が届きます（にもつが とどきます — hành lý được giao tới） |
+| 2 | 出ます | でます | `dê-ma-sư` | Tham gia (cuộc thi/giải) | 試合に出ます（しあいに でます — tham gia trận đấu） |
+| 3 | 打ちます | うちます | `ư-chi-ma-sư` | Gõ (phím), đánh | ワープロを打ちます（gõ văn bản） |
+| 4 | 貯金します | ちょきんします | `chô-kin-shi-ma-sư` | Tiết kiệm tiền | 毎月貯金します（tiết kiệm tiền mỗi tháng） |
+| 5 | 太ります | ふとります | `phư-tô-ri-ma-sư` | Béo lên, tăng cân | 最近少し太りました（dạo này hơi tăng cân） |
+| 6 | 痩せます | やせます | `ya-sê-ma-sư` | Gầy đi, giảm cân | 運動して痩せます（tập thể dục để giảm cân） |
+| 7 | 過ぎます | すぎます | `sư-gi-ma-sư` | Quá (giờ) | 7時を過ぎます（しちじを すぎます — quá 7 giờ） |
+| 8 | 慣れます | なれます | `na-rê-ma-sư` | Quen với | 習慣に慣れます（しゅうかんに なれます — quen với phong tục） |
+| 9 | 硬い | かたい | `ka-ta-i` | Cứng | 硬いパン（bánh mì cứng） |
+| 10 | 軟らかい | やわらかい | `ya-wa-ra-ka-i` | Mềm | 軟らかい肉（thịt mềm） |
+| 11 | 習慣 | しゅうかん | `shư:-kan` | Thói quen, phong tục | いい習慣（thói quen tốt） |
+| 12 | 健康 | けんこう | `kên-kô:` | Sức khỏe | 健康のために（vì sức khỏe） |
+| 13 | 毎日欠かさず | まいにち かかさず | `ma-i-ni-chi ka-ka-sa-zư` | Ngày nào cũng không bỏ sót | 毎日欠かさず練習します（luyện tập đều đặn không sót ngày nào） |
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **習** | シュウ / なら（う） | TẬP | Học tập, thói quen | 習慣（しゅうかん）、復習（ふくしゅう） |
-| **慣** | カン / な（れる） | QUÁN | Quen thuộc | 慣れる（なれる）、習慣（しゅうかん） |
-| **太** | タイ・タ / ふと（い・る） | THÁI | To béo, dày | 太る（ふとる）、太陽（たいよう） |
-| **届** | — / とど（く・ける） | GIỚI | Tới nơi, giao tới | 届く（とどく）、届ける（とどける） |
+| **習** | シュウ / なら（う） | `shư:, na-ra-ư` | Học tập, thói quen | 習慣（しゅうかん）、復習（ふくしゅう） |
+| **慣** | カン / な（れる） | `kan, na-rê-rư` | Quen thuộc | 慣れる（なれる）、習慣（しゅうかん） |
+| **太** | タイ・タ / ふと（い・る） | `ta-i` | To béo, dày | 太る（ふとる）、太陽（たいよう） |
+| **届** | — / とど（く・ける） | `tô-dô-kư` | Tới nơi, giao tới | 届く（とどく）、届ける（とどける） |
 
 ---
 

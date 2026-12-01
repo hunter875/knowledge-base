@@ -65,20 +65,20 @@
 
 ### 2.1. Bảng 7 Thứ trong tuần & Cụm từ thời gian thực tế
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ thực tế |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ thực tế |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | げつようび | 月曜日 | NGUYỆT DIỆU NHẬT | Thứ Hai | 月曜日から 働きます *(làm từ thứ Hai)* |
-| 2 | かようび | 火曜日 | HỎA DIỆU NHẬT | Thứ Ba | 火曜日の 朝 *(sáng thứ Ba)* |
-| 3 | すいようび | 水曜日 | THỦY DIỆU NHẬT | Thứ Tư | 水曜日は 休みです *(thứ Tư nghỉ)* |
-| 4 | もくようび | 木曜日 | MỘC DIỆU NHẬT | Thứ Năm | 木曜日に 勉強します *(học vào thứ Năm)* |
-| 5 | きんようび | 金曜日 | KIM DIỆU NHẬT | Thứ Sáu | 金曜日の 晩 *(tối thứ Sáu)* |
-| 6 | どようび | 土曜日 | THỔ DIỆU NHẬT | Thứ Bảy | 土曜日と 日曜日 *(thứ Bảy và Chủ nhật)* |
-| 7 | にちようび | 日曜日 | NHẬT DIỆU NHẬT | Chủ nhật | 日曜日に 休みます *(nghỉ vào Chủ nhật)* |
-| 8 | なんようび | 何曜日 | HÀ DIỆU NHẬT | Thứ mấy | きょうは 何曜日ですか *(hôm nay thứ mấy?)* |
-| 9 | けさ / こんばん | 今朝 / 今晩 | KIM TRIÊU / VÃN | sáng nay / tối nay | けさ 6時に 起きました *(sáng nay dậy lúc 6h)* |
-| 10 | あさ / ひる / ばん | 朝 / 昼 / 晩 | TRIÊU / TRÚ / VÃN | sáng / trưa / tối | 昼休み（ひるやすみ） *(giờ nghỉ trưa)* |
-| 11 | ばんごう | 番号 | PHIÊN HIỆU | số (điện thoại, phòng) | 電話番号（でんわばんごう） *(số điện thoại)* |
-| 12 | たいへんですね | 大変ですね | ĐẠI BIẾN | vất vả quá nhỉ | 毎日 10時までですか。大変ですね。 *(Ngày nào cũng tới 10h à? Vất vả quá!)* |
+| 1 | げつようび | 月曜日 | `gê-tsư-yô:-bi` | Thứ Hai | 月曜日から 働きます *(làm từ thứ Hai)* |
+| 2 | かようび | 火曜日 | `ka-yô:-bi` | Thứ Ba | 火曜日の 朝 *(sáng thứ Ba)* |
+| 3 | すいようび | 水曜日 | `sư-i-yô:-bi` | Thứ Tư | 水曜日は 休みです *(thứ Tư nghỉ)* |
+| 4 | もくようび | 木曜日 | `mô-kư-yô:-bi` | Thứ Năm | 木曜日に 勉強します *(học vào thứ Năm)* |
+| 5 | きんようび | 金曜日 | `kin-yô:-bi` | Thứ Sáu | 金曜日の 晩 *(tối thứ Sáu)* |
+| 6 | どようび | 土曜日 | `dô-yô:-bi` | Thứ Bảy | 土曜日と 日曜日 *(thứ Bảy và Chủ nhật)* |
+| 7 | にちようび | 日曜日 | `ni-chi-yô:-bi` | Chủ nhật | 日曜日に 休みます *(nghỉ vào Chủ nhật)* |
+| 8 | なんようび | 何曜日 | `nan-yô:-bi` | Thứ mấy | きょうは 何曜日ですか *(hôm nay thứ mấy?)* |
+| 9 | けさ / こんばん | 今朝 / 今晩 | `kê-sa, kôn-ban` | sáng nay / tối nay | けさ 6時に 起きました *(sáng nay dậy lúc 6h)* |
+| 10 | あさ / ひる / ばん | 朝 / 昼 / 晩 | `a-sa, hi-rư, ban` | sáng / trưa / tối | 昼休み（ひるやすみ） *(giờ nghỉ trưa)* |
+| 11 | ばんごう | 番号 | `ban-gô:` | số (điện thoại, phòng) | 電話番号（でんわばんごう） *(số điện thoại)* |
+| 12 | たいへんですね | 大変ですね | `ta-i-hên-dê-sư-nê` | vất vả quá nhỉ | 毎日 10時までですか。大変ですね。 *(Ngày nào cũng tới 10h à? Vất vả quá!)* |
 
 ### 2.2. Bảng Cụm Hội thoại Mở rộng Thực chiến (Minna Bài 4 + Irodori Starter Bài 5–6)
 

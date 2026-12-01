@@ -65,30 +65,30 @@
 
 ### 2.1. Bảng Từ vựng theo Cụm (Minna Bài 7)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ thực tế |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ thực tế |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | きります | 切ります | THIẾT | cắt | はさみで 紙（かみ）を 切ります *(cắt giấy bằng kéo)* |
-| 2 | おくります | 送ります | TỐNG | gửi | メールで レポートを 送ります *(gửi báo cáo qua email)* |
-| 3 | あげます | — | — | cho, tặng *(từ mình → người)* | 友達に プレゼントを あげます *(tặng quà cho bạn)* |
-| 4 | もらいます | — | — | nhận *(mình ← người)* | 先生に 辞書（じしょ）を もらいました *(nhận từ điển từ thầy)* |
-| 5 | かします | 貸します | THẢI | cho mượn | 友達に お金（かね）を 貸します *(cho bạn mượn tiền)* |
-| 6 | かります | 借ります | TÁ | mượn | 図書館（としょかん）から 本を 借ります *(mượn sách từ thư viện)* |
-| 7 | おしえます | 教えます | GIÁO | dạy, chỉ bảo | 日本語を 教えます *(dạy tiếng Nhật)* |
-| 8 | ならいます | 習います | TẬP | học (từ ai đó) | 山田さんに 英語（えいご）を 習います *(học tiếng Anh từ anh Yamada)* |
-| 9 | かけます | — | — | gọi (điện thoại) | 会社に 電話（でんわ）を かけます *(gọi điện đến công ty)* |
-| 10 | て / はし / スプーン / ナイフ | 手 / — / — / — | THỦ | tay / đũa / thìa / dao | 手で 食べます / はしで 食べます *(ăn bằng tay / bằng đũa)* |
-| 11 | パソコン / けいたい | — / 携帯 | HUỀ ĐỚI | máy tính / điện thoại di động | 携帯で 写真を 撮ります *(chụp ảnh bằng điện thoại)* |
-| 12 | ちち / はは | 父 / 母 | PHỤ / MẪU | bố (mình) / mẹ (mình) | 父に 時計を もらいました *(nhận đồng hồ từ bố)* |
-| 13 | おとうさん / おかあさん | お父さん / お母さん | PHỤ / MẪU | bố (người khác) / mẹ (người khác) | 田中さんの お母さん *(mẹ của anh Tanaka)* |
+| 1 | きります | 切ります | `ki-ri-ma-sư` | cắt | はさみで 紙（かみ）を 切ります *(cắt giấy bằng kéo)* |
+| 2 | おくります | 送ります | `ô-kư-ri-ma-sư` | gửi | メールで レポートを 送ります *(gửi báo cáo qua email)* |
+| 3 | あげます | — | `a-gê-ma-sư` | cho, tặng *(từ mình → người)* | 友達に プレゼントを あげます *(tặng quà cho bạn)* |
+| 4 | もらいます | — | `mô-ra-i-ma-sư` | nhận *(mình ← người)* | 先生に 辞書（じしょ）を もらいました *(nhận từ điển từ thầy)* |
+| 5 | かします | 貸します | `ka-shi-ma-sư` | cho mượn | 友達に お金（かね）を 貸します *(cho bạn mượn tiền)* |
+| 6 | かります | 借ります | `ka-ri-ma-sư` | mượn | 図書館（としょかん）から 本を 借ります *(mượn sách từ thư viện)* |
+| 7 | おしえます | 教えます | `ô-shi-ê-ma-sư` | dạy, chỉ bảo | 日本語を 教えます *(dạy tiếng Nhật)* |
+| 8 | ならいます | 習います | `na-ra-i-ma-sư` | học (từ ai đó) | 山田さんに 英語（えいご）を 習います *(học tiếng Anh từ anh Yamada)* |
+| 9 | かけます | — | `ka-kê-ma-sư` | gọi (điện thoại) | 会社に 電話（でんわ）を かけます *(gọi điện đến công ty)* |
+| 10 | て / はし / スプーン / ナイフ | 手 / — / — / — | `tê, ha-shi, sư-pư:n, na-i-phư` | tay / đũa / thìa / dao | 手で 食べます / はしで 食べます *(ăn bằng tay / bằng đũa)* |
+| 11 | パソコン / けいたい | — / 携帯 | `pa-sô-kôn, kê:-ta-i` | máy tính / điện thoại di động | 携帯で 写真を 撮ります *(chụp ảnh bằng điện thoại)* |
+| 12 | ちち / はは | 父 / 母 | `chi-chi, ha-ha` | bố (mình) / mẹ (mình) | 父に 時計を もらいました *(nhận đồng hồ từ bố)* |
+| 13 | おとうさん / おかあさん | お父さん / お母さん | `ô-tô:-san, ô-ka:-san` | bố (người khác) / mẹ (người khác) | 田中さんの お母さん *(mẹ của anh Tanaka)* |
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`人・父・母・子`)
 
-| Kanji | Hán–Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| Kanji | Phiên âm Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **人** | NHÂN | ジン・ニン | ひと | người | 日本人（にほんじん）、一人（ひとり）、二人（ふたり）、人（ひと） |
-| **父** | PHỤ | フ | ちち | bố, cha | 父（ちち）、お父さん（おとうさん） |
-| **母** | MẪU | ボ | はは | mẹ | 母（はは）、お母さん（おかあさん） |
-| **子** | TỬ | シ・ス | こ | con, trẻ em | 子ども（こども）、男の子（おとこのこ）、女の子（おんなのこ） |
+| **人** | `hi-tô` | ジン・ニン | ひと | người | 日本人（にほんじん）、一人（ひとり）、二人（ふたり）、人（ひと） |
+| **父** | `chi-chi` | フ | ちち | bố, cha | 父（ちち）、お父さん（おとうさん） |
+| **母** | `ha-ha` | ボ | はは | mẹ | 母（はは）、お母さん（おかあさん） |
+| **子** | `kô` | シ・ス | こ | con, trẻ em | 子ども（こども）、男の子（おとこのこ）、女の子（おんなのこ） |
 
 ---
 

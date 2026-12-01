@@ -24,203 +24,203 @@
 
 #### Thứ 2 (24 từ)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **賛成** | `さんせい` | TÁN THÀNH | sự chấp thuận, thỏa thuận |
-| 2 | **示す** | `しめす` | THỊ | biểu thị |
-| 3 | **種類** | `しゅるい` | CHỦNG LOẠI | chủng loại, đa dạng |
-| 4 | **情報** | `じょうほう` | TÌNH BÁO | thông tin |
-| 5 | **書類** | `しょるい` | THƯ LOẠI | văn bản, giấy tờ chính thức |
-| 6 | **信仰** | `しんこう` | TÍN NGƯỠNG | (tôn giáo) đức tin, niềm tin |
-| 7 | **信号** | `しんごう` | TÍN HIỆU | đèn giao thông, tín hiệu, semaphore |
-| 8 | **信じる** | `しんじる` | TÍN | tin tưởng |
-| 9 | **信用** | `しんよう` | TÍN DỤNG | sự tự tin, sự phụ thuộc |
-| 10 | **信頼** | `しんらい` | TÍN LẠI | sự trông cậy, sự tin cậy, sự tự tin |
-| 11 | **人類** | `じんるい` | NHÂN LOẠI | nhân loại |
-| 12 | **成功** | `せいこう` | THÀNH CÔNG | thành công, thắng lợi |
-| 13 | **成人** | `せいじん` | THÀNH NHÂN | người lớn |
-| 14 | **成績** | `せいせき` | THÀNH TÍCH | thành tích, điểm số, học bạ |
-| 15 | **成長** | `せいちょう` | THÀNH TRƯỞNG | tăng trưởng |
-| 16 | **生命** | `せいめい` | SINH MỆNH | cuộc sống |
-| 17 | **責任** | `せきにん` | TRÁCH NHIỆM | trách nhiệm, bổn phận |
-| 18 | **位置** | `いち` | VỊ TRÍ | địa vị |
-| 19 | **命** | `いのち` | MỆNH | cuộc sống |
-| 20 | **否** | `いや` | PHỦ | không, phủ quyết |
-| 21 | **欠ける** | `かける` | KHUYẾT | còn thiếu |
-| 22 | **勝ち** | `かち` | THẮNG | giành chiến thắng, chiến thắng |
-| 23 | **悲しむ** | `かなしむ` | BI | buồn, thương tiếc, tiếc nuối |
-| 24 | **完成** | `かんせい` | HOÀN THÀNH | hoàn thành, hoàn thiện |
+| 1 | **賛成** | `さんせい` | `san-sê:` | sự chấp thuận, thỏa thuận |
+| 2 | **示す** | `しめす` | `shi-mê-sư` | biểu thị |
+| 3 | **種類** | `しゅるい` | `shư-rư-i` | chủng loại, đa dạng |
+| 4 | **情報** | `じょうほう` | `jô:-hô:` | thông tin |
+| 5 | **書類** | `しょるい` | `shô-rư-i` | văn bản, giấy tờ chính thức |
+| 6 | **信仰** | `しんこう` | `shin-kô:` | (tôn giáo) đức tin, niềm tin |
+| 7 | **信号** | `しんごう` | `shin-gô:` | đèn giao thông, tín hiệu, semaphore |
+| 8 | **信じる** | `しんじる` | `shin-ji-rư` | tin tưởng |
+| 9 | **信用** | `しんよう` | `shin-yô:` | sự tự tin, sự phụ thuộc |
+| 10 | **信頼** | `しんらい` | `shin-ra-i` | sự trông cậy, sự tin cậy, sự tự tin |
+| 11 | **人類** | `じんるい` | `jin-rư-i` | nhân loại |
+| 12 | **成功** | `せいこう` | `sê:-kô:` | thành công, thắng lợi |
+| 13 | **成人** | `せいじん` | `sê:-jin` | người lớn |
+| 14 | **成績** | `せいせき` | `sê:-sê-ki` | thành tích, điểm số, học bạ |
+| 15 | **成長** | `せいちょう` | `sê:-chô:` | tăng trưởng |
+| 16 | **生命** | `せいめい` | `sê:-mê:` | cuộc sống |
+| 17 | **責任** | `せきにん` | `sê-ki-nin` | trách nhiệm, bổn phận |
+| 18 | **位置** | `いち` | `i-chi` | địa vị |
+| 19 | **命** | `いのち` | `i-nô-chi` | cuộc sống |
+| 20 | **否** | `いや` | `i-ya` | không, phủ quyết |
+| 21 | **欠ける** | `かける` | `ka-kê-rư` | còn thiếu |
+| 22 | **勝ち** | `かち` | `ka-chi` | giành chiến thắng, chiến thắng |
+| 23 | **悲しむ** | `かなしむ` | `ka-na-shi-mư` | buồn, thương tiếc, tiếc nuối |
+| 24 | **完成** | `かんせい` | `kan-sê:` | hoàn thành, hoàn thiện |
 
 #### Thứ 3 (24 từ)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 25 | **位** | `くらい` | VỊ | cấp, cấp bậc, về |
-| 26 | **警告** | `けいこく` | CẢNH CÁO | cảnh báo |
-| 27 | **掲示** | `けいじ` | YẾT THỊ | thông báo, bản tin |
-| 28 | **欠陥** | `けっかん` | KHUYẾT HÃM | khiếm khuyết, lỗi lầm, thiếu sót |
-| 29 | **欠席** | `けっせき` | KHUYẾT TỊCH | vắng mặt, không tham dự |
-| 30 | **欠点** | `けってん` | KHUYẾT ĐIỂM | lỗi lầm, khuyết điểm, điểm yếu |
-| 31 | **構成** | `こうせい` | CẤU THÀNH | tổ chức, thành phần |
-| 32 | **幸福** | `こうふく` | HẠNH PHÚC | hạnh phúc, may mắn |
-| 33 | **骨折** | `こっせつ` | CỐT CHIẾT | gãy xương |
-| 34 | **婚約** | `こんやく` | HÔN ƯỚC | đính hôn |
-| 35 | **作曲** | `さっきょく` | TÁC KHÚC | sáng tác (của âm nhạc) |
-| 36 | **迷う** | `まよう` | MÊ | bối rối, lạc đường |
-| 37 | **命じる** | `めいじる` | MỆNH | ra lệnh, chỉ định |
-| 38 | **命令** | `めいれい` | MỆNH LỆNH | mệnh lệnh |
-| 39 | **迷惑** | `めいわく` | MÊ HOẶC | rắc rối, phiền toái, khó chịu |
-| 40 | **戻す** | `もどす` | LỆ | khôi phục, trả lại |
-| 41 | **優勝** | `ゆうしょう` | ƯU THẮNG | chiến thắng chung cuộc, chức vô địch |
-| 42 | **余分** | `よぶん` | DƯ PHÂN | thừa |
-| 43 | **予報** | `よほう` | DỰ BÁO | dự báo, dự đoán |
-| 44 | **余裕** | `よゆう` | DƯ DỊU | dư thừa |
-| 45 | **離婚** | `りこん` | LI HÔN | ly hôn |
-| 46 | **欠く** | `かく` | KHUYẾT | thiếu, nứt |
-| 47 | **責める** | `せめる` | TRÁCH | lên án, chỉ trích |
-| 48 | **単位** | `たんい` | ĐƠN VỊ | tín chỉ (cho một khóa học ở trường), đơn vị, mệnh giá |
+| 25 | **位** | `くらい` | `kư-ra-i` | cấp, cấp bậc, về |
+| 26 | **警告** | `けいこく` | `kê:-kô-kư` | cảnh báo |
+| 27 | **掲示** | `けいじ` | `kê:-ji` | thông báo, bản tin |
+| 28 | **欠陥** | `けっかん` | `kêk-kan` | khiếm khuyết, lỗi lầm, thiếu sót |
+| 29 | **欠席** | `けっせき` | `kês-sê-ki` | vắng mặt, không tham dự |
+| 30 | **欠点** | `けってん` | `kêt-tên` | lỗi lầm, khuyết điểm, điểm yếu |
+| 31 | **構成** | `こうせい` | `kô:-sê:` | tổ chức, thành phần |
+| 32 | **幸福** | `こうふく` | `kô:-phư-kư` | hạnh phúc, may mắn |
+| 33 | **骨折** | `こっせつ` | `kôs-sê-tsư` | gãy xương |
+| 34 | **婚約** | `こんやく` | `kôn-ya-kư` | đính hôn |
+| 35 | **作曲** | `さっきょく` | `sak-kiô-kư` | sáng tác (của âm nhạc) |
+| 36 | **迷う** | `まよう` | `ma-yô:` | bối rối, lạc đường |
+| 37 | **命じる** | `めいじる` | `mê:-ji-rư` | ra lệnh, chỉ định |
+| 38 | **命令** | `めいれい` | `mê:-rê:` | mệnh lệnh |
+| 39 | **迷惑** | `めいわく` | `mê:-wa-kư` | rắc rối, phiền toái, khó chịu |
+| 40 | **戻す** | `もどす` | `mô-dô-sư` | khôi phục, trả lại |
+| 41 | **優勝** | `ゆうしょう` | `yư:-shô:` | chiến thắng chung cuộc, chức vô địch |
+| 42 | **余分** | `よぶん` | `yô-bưn` | thừa |
+| 43 | **予報** | `よほう` | `yô-hô:` | dự báo, dự đoán |
+| 44 | **余裕** | `よゆう` | `yô-yư:` | dư thừa |
+| 45 | **離婚** | `りこん` | `ri-kôn` | ly hôn |
+| 46 | **欠く** | `かく` | `ka-kư` | thiếu, nứt |
+| 47 | **責める** | `せめる` | `sê-mê-rư` | lên án, chỉ trích |
+| 48 | **単位** | `たんい` | `tan-i` | tín chỉ (cho một khóa học ở trường), đơn vị, mệnh giá |
 
 #### Thứ 4 (24 từ)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 49 | **地位** | `ちい` | ĐỊA VỊ | (xã hội) địa vị, địa vị |
-| 50 | **通信** | `つうしん` | THÔNG TÍN | thư từ, thông tin liên lạc |
-| 51 | **努力** | `どりょく` | NỖ LỰC | nỗ lực lớn lao, cố gắng |
-| 52 | **悲劇** | `ひげき` | BI KỊCH | bi kịch |
-| 53 | **否定** | `ひてい` | PHỦ ĐỊNH | phủ định, phủ nhận |
-| 54 | **報告** | `ほうこく` | BÁO CÁO | báo cáo, thông tin |
-| 55 | **迷子** | `まいご` | MÊ TỬ | đứa trẻ bị lạc (đi lạc) |
-| 56 | **成年** | `せいねん` | THÀNH NIÊN | đa số, tuổi trưởng thành |
-| 57 | **福** | `ふく` | PHÚC | may mắn |
-| 58 | **表示** | `ひょうじ` | BIỂU THỊ | hiển thị, chỉ báo |
-| 59 | **語句** | `ごく` | NGỮ CÚ | từ, cụm từ |
-| 60 | **軍** | `ぐん` | QUÂN | quân đội, lực lượng, binh lính |
-| 61 | **下す** | `おろす` | HẠ | hạ xuống, buông xuống |
-| 62 | **学習** | `がくしゅう` | HỌC TẬP | nghiên cứu, học tập |
-| 63 | **影響** | `えいきょう` | ẢNH HƯỞNG | ảnh hưởng, tác dụng |
-| 64 | **汚す** | `よごす` | Ô | làm ô nhiễm, làm bẩn |
-| 65 | **着ける** | `つける` | TRƯỚC | mặc, vẽ lên |
-| 66 | **生長** | `せいちょう` | SINH TRƯỞNG | tăng trưởng |
-| 67 | **キャプテン** | `キャプテン` | - | đội trưởng |
-| 68 | **墨** | `すみ` | MẶC | mực |
-| 69 | **トランプ** | `トランプ` | - | chơi bài (lit: trump) |
-| 70 | **岸** | `きし` | NGÀN | bờ, bờ biển |
-| 71 | **図る** | `はかる` | ĐỒ | âm mưu, cố gắng, nghĩ ra, thiết kế, giới thiệu A đến B |
-| 72 | **被る** | `かぶる` | BỊ | mặc, được bao phủ bởi |
+| 49 | **地位** | `ちい` | `chi-i` | (xã hội) địa vị, địa vị |
+| 50 | **通信** | `つうしん` | `tsư:-shin` | thư từ, thông tin liên lạc |
+| 51 | **努力** | `どりょく` | `dô-riô-kư` | nỗ lực lớn lao, cố gắng |
+| 52 | **悲劇** | `ひげき` | `hi-gê-ki` | bi kịch |
+| 53 | **否定** | `ひてい` | `hi-tê:` | phủ định, phủ nhận |
+| 54 | **報告** | `ほうこく` | `hô:-kô-kư` | báo cáo, thông tin |
+| 55 | **迷子** | `まいご` | `ma-i-gô` | đứa trẻ bị lạc (đi lạc) |
+| 56 | **成年** | `せいねん` | `sê:-nên` | đa số, tuổi trưởng thành |
+| 57 | **福** | `ふく` | `phư-kư` | may mắn |
+| 58 | **表示** | `ひょうじ` | `hiô:-ji` | hiển thị, chỉ báo |
+| 59 | **語句** | `ごく` | `gô-kư` | từ, cụm từ |
+| 60 | **軍** | `ぐん` | `gưn` | quân đội, lực lượng, binh lính |
+| 61 | **下す** | `おろす` | `ô-rô-sư` | hạ xuống, buông xuống |
+| 62 | **学習** | `がくしゅう` | `ga-kư-shư:` | nghiên cứu, học tập |
+| 63 | **影響** | `えいきょう` | `ê:-kiô:` | ảnh hưởng, tác dụng |
+| 64 | **汚す** | `よごす` | `yô-gô-sư` | làm ô nhiễm, làm bẩn |
+| 65 | **着ける** | `つける` | `tsư-kê-rư` | mặc, vẽ lên |
+| 66 | **生長** | `せいちょう` | `sê:-chô:` | tăng trưởng |
+| 67 | **キャプテン** | `キャプテン` | `kia-pư-tên` | đội trưởng |
+| 68 | **墨** | `すみ` | `sư-mi` | mực |
+| 69 | **トランプ** | `トランプ` | `tô-ran-pư` | chơi bài (lit: trump) |
+| 70 | **岸** | `きし` | `ki-shi` | bờ, bờ biển |
+| 71 | **図る** | `はかる` | `ha-ka-rư` | âm mưu, cố gắng, nghĩ ra, thiết kế, giới thiệu A đến B |
+| 72 | **被る** | `かぶる` | `ka-bư-rư` | mặc, được bao phủ bởi |
 
 #### Thứ 5 (24 từ)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 73 | **メッセージ** | `メッセージ` | - | tin nhắn |
-| 74 | **食物** | `しょくもつ` | THỰC VẬT | lương thực, thực phẩm |
-| 75 | **スープ** | `スープ` | - | Súp (phương Tây) |
-| 76 | **街** | `まち` | NHAI | thị trấn, đường phố, đường |
-| 77 | **一方** | `いっぽう` | NHẤT PHƯƠNG | mặt khác, trong khi đó |
-| 78 | **作** | `さく` | TÁC | một công việc, một vụ thu hoạch |
-| 79 | **マスコミ** | `マスコミ` | - | truyền thông đại chúng |
-| 80 | **金** | `きん` | KIM | vàng, kim loại, tiền bạc |
-| 81 | **沖** | `おき` | TRONG | biển khơi |
-| 82 | **体重** | `たいじゅう` | THỂ TRỌNG | (cơ thể) trọng lượng |
-| 83 | **券** | `けん` | KHOÁN | vé, giấy chứng nhận |
-| 84 | **仲間** | `なかま` | TRỌNG GIAN | công ty, đồng nghiệp, cộng sự |
-| 85 | **濡らす** | `ぬらす` | NHỤA | làm ướt, ngâm |
-| 86 | **袖** | `そで` | TỤ | tay áo |
-| 87 | **円** | `えん` | VIÊN | vòng tròn, yên |
-| 88 | **ボール** | `ボール` | - | bóng, bát |
-| 89 | **繋げる** | `つなげる` | HỆ | kết nối |
-| 90 | **東洋** | `とうよう` | ĐANG DƯƠNG | Phương Đông |
-| 91 | **ダンス** | `ダンス` | - | khiêu vũ |
-| 92 | **不可** | `ふか` | BẤT KHẢ | sai, xấu, không thể |
-| 93 | **主義** | `しゅぎ` | CHỦ NGHĨA | học thuyết, nguyên nhân, nguyên tắc |
-| 94 | **それでも** | `それでも` | - | nhưng (vẫn), tuy nhiên |
-| 95 | **嫁** | `よめ` | GIÁ | cô dâu, con dâu |
-| 96 | **スタンド** | `スタンド` | - | đứng |
+| 73 | **メッセージ** | `メッセージ` | `mês-sê:-ji` | tin nhắn |
+| 74 | **食物** | `しょくもつ` | `shô-kư-mô-tsư` | lương thực, thực phẩm |
+| 75 | **スープ** | `スープ` | `sư:-pư` | Súp (phương Tây) |
+| 76 | **街** | `まち` | `ma-chi` | thị trấn, đường phố, đường |
+| 77 | **一方** | `いっぽう` | `ip-pô:` | mặt khác, trong khi đó |
+| 78 | **作** | `さく` | `sa-kư` | một công việc, một vụ thu hoạch |
+| 79 | **マスコミ** | `マスコミ` | `ma-sư-kô-mi` | truyền thông đại chúng |
+| 80 | **金** | `きん` | `kin` | vàng, kim loại, tiền bạc |
+| 81 | **沖** | `おき` | `ô-ki` | biển khơi |
+| 82 | **体重** | `たいじゅう` | `ta-i-jư:` | (cơ thể) trọng lượng |
+| 83 | **券** | `けん` | `kên` | vé, giấy chứng nhận |
+| 84 | **仲間** | `なかま` | `na-ka-ma` | công ty, đồng nghiệp, cộng sự |
+| 85 | **濡らす** | `ぬらす` | `nư-ra-sư` | làm ướt, ngâm |
+| 86 | **袖** | `そで` | `sô-dê` | tay áo |
+| 87 | **円** | `えん` | `ên` | vòng tròn, yên |
+| 88 | **ボール** | `ボール` | `bô:-rư` | bóng, bát |
+| 89 | **繋げる** | `つなげる` | `tsư-na-gê-rư` | kết nối |
+| 90 | **東洋** | `とうよう` | `tô:-yô:` | Phương Đông |
+| 91 | **ダンス** | `ダンス` | `dan-sư` | khiêu vũ |
+| 92 | **不可** | `ふか` | `phư-ka` | sai, xấu, không thể |
+| 93 | **主義** | `しゅぎ` | `shư-gi` | học thuyết, nguyên nhân, nguyên tắc |
+| 94 | **それでも** | `それでも` | `sô-rê-dê-mô` | nhưng (vẫn), tuy nhiên |
+| 95 | **嫁** | `よめ` | `yô-mê` | cô dâu, con dâu |
+| 96 | **スタンド** | `スタンド` | `sư-tan-dô` | đứng |
 
 #### Thứ 6 (24 từ)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 97 | **案** | `あん` | AN | kế hoạch, đề nghị |
-| 98 | **緊張** | `きんちょう` | KHẨN TRƯƠNG | căng thẳng, căng thẳng tinh thần, hồi hộp |
-| 99 | **梅雨** | `つゆ` | MAI VŨ | mùa mưa |
-| 100 | **小** | `しょう` | TIỂU | nhỏ |
-| 101 | **運** | `うん` | VẬN | tài lộc, may mắn |
-| 102 | **生まれ** | `うまれ` | SINH | nơi sinh |
-| 103 | **万一** | `まんいち` | VẠN NHẤT | một cách tình cờ, nếu có cơ hội nào đó |
-| 104 | **殴る** | `なぐる` | ẨU | đình công, đánh, đấm |
-| 105 | **製品** | `せいひん` | CHẾ PHẨM | Hàng sản xuất, thành phẩm |
-| 106 | **捲る** | `めくる` | CUỐN | lật trang sách |
-| 107 | **節** | `ふし` | TIẾT | giai điệu, núm |
-| 108 | **離れる** | `はなれる` | LI | (cái gì, ai) tách ra, các bộ phận từ, phải xa nhau |
-| 109 | **休暇** | `きゅうか` | HƯU HẠ | kỳ nghỉ, ngày nghỉ |
-| 110 | **岩** | `いわ` | NHAM | đá |
-| 111 | **クリーム** | `クリーム` | - | kem |
-| 112 | **派手** | `はで` | PHÁI THỦ | lòe loẹt |
-| 113 | **人工** | `じんこう` | NHÂN CÔNG | nhân tạo, con người làm ra, công việc của con người |
-| 114 | **名刺** | `めいし` | DANH THÍCH | (tên) thẻ, danh thiếp |
-| 115 | **上** | `うわ` | THƯỢNG | phía trên, bên ngoài, bề mặt |
-| 116 | **卸す** | `おろす` | TÁ | bán buôn, xay (rau) |
-| 117 | **自慢** | `じまん` | TỰ MẠN | niềm tự hào, khoe khoang |
-| 118 | **広げる** | `ひろげる` | QUẢNG | lan rộng, mở rộng, phóng to |
-| 119 | **世** | `よ` | THẾ | thế giới, xã hội, thế hệ |
-| 120 | **吐く** | `はく` | THỔ | nôn ra |
+| 97 | **案** | `あん` | `an` | kế hoạch, đề nghị |
+| 98 | **緊張** | `きんちょう` | `kin-chô:` | căng thẳng, căng thẳng tinh thần, hồi hộp |
+| 99 | **梅雨** | `つゆ` | `tsư-yư` | mùa mưa |
+| 100 | **小** | `しょう` | `shô:` | nhỏ |
+| 101 | **運** | `うん` | `ưn` | tài lộc, may mắn |
+| 102 | **生まれ** | `うまれ` | `ư-ma-rê` | nơi sinh |
+| 103 | **万一** | `まんいち` | `man-i-chi` | một cách tình cờ, nếu có cơ hội nào đó |
+| 104 | **殴る** | `なぐる` | `na-gư-rư` | đình công, đánh, đấm |
+| 105 | **製品** | `せいひん` | `sê:-hin` | Hàng sản xuất, thành phẩm |
+| 106 | **捲る** | `めくる` | `mê-kư-rư` | lật trang sách |
+| 107 | **節** | `ふし` | `phư-shi` | giai điệu, núm |
+| 108 | **離れる** | `はなれる` | `ha-na-rê-rư` | (cái gì, ai) tách ra, các bộ phận từ, phải xa nhau |
+| 109 | **休暇** | `きゅうか` | `kiư:-ka` | kỳ nghỉ, ngày nghỉ |
+| 110 | **岩** | `いわ` | `i-wa` | đá |
+| 111 | **クリーム** | `クリーム` | `kư-ri:-mư` | kem |
+| 112 | **派手** | `はで` | `ha-dê` | lòe loẹt |
+| 113 | **人工** | `じんこう` | `jin-kô:` | nhân tạo, con người làm ra, công việc của con người |
+| 114 | **名刺** | `めいし` | `mê:-shi` | (tên) thẻ, danh thiếp |
+| 115 | **上** | `うわ` | `ư-wa` | phía trên, bên ngoài, bề mặt |
+| 116 | **卸す** | `おろす` | `ô-rô-sư` | bán buôn, xay (rau) |
+| 117 | **自慢** | `じまん` | `ji-man` | niềm tự hào, khoe khoang |
+| 118 | **広げる** | `ひろげる` | `hi-rô-gê-rư` | lan rộng, mở rộng, phóng to |
+| 119 | **世** | `よ` | `yô` | thế giới, xã hội, thế hệ |
+| 120 | **吐く** | `はく` | `ha-kư` | nôn ra |
 
 #### Thứ 7 (22 từ)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 121 | **小麦** | `こむぎ` | TIỂU MẠCH | lúa mì |
-| 122 | **碑** | `ひ` | BI | bia đá có khắc dòng chữ |
-| 123 | **波** | `なみ` | BA | làn sóng |
-| 124 | **作品** | `さくひん` | TÁC PHẨM | công việc, tác phẩm, sản xuất |
-| 125 | **ロケット** | `ロケット` | - | mặt dây chuyền, tên lửa |
-| 126 | **河** | `かわ` | HÀ | sông, suối |
-| 127 | **行き** | `いき` | HÀNH | đi |
-| 128 | **埋まる** | `うまる` | MAI | được chôn cất, được lấp đầy |
-| 129 | **慌てる** | `あわてる` | HOẢNG | trở nên bối rối, hoảng sợ |
-| 130 | **袋** | `ふくろ` | ĐÃY | túi, bao |
-| 131 | **強める** | `つよめる` | CƯỜNG | tăng cường, nhấn mạnh |
-| 132 | **まぶしい** | `まぶしい` | - | rực rỡ, rạng rỡ |
-| 133 | **営業** | `えいぎょう` | DOANH NGHIỆP | kinh doanh, thương mại, quản lý |
-| 134 | **境** | `さかい` | CẢNH | biên giới, ranh giới, trạng thái tinh thần |
-| 135 | **温める** | `あたためる` | ÔN | làm ấm, sưởi ấm |
-| 136 | **新鮮** | `しんせん` | TÂN TIÊN | tươi |
-| 137 | **筋** | `すじ` | GÂN | cơ, dây, đường |
-| 138 | **蕎麦** | `そば` | KIỀU MẠCH | soba (mì kiều mạch) |
-| 139 | **バランス** | `バランス` | - | cân bằng |
-| 140 | **腰** | `こし` | YÊU | hông, eo |
-| 141 | **無駄** | `むだ` | VÔ ĐÀ | sự vô ích |
-| 142 | **大気** | `たいき` | ĐẠI KHÍ | bầu không khí |
+| 121 | **小麦** | `こむぎ` | `kô-mư-gi` | lúa mì |
+| 122 | **碑** | `ひ` | `hi` | bia đá có khắc dòng chữ |
+| 123 | **波** | `なみ` | `na-mi` | làn sóng |
+| 124 | **作品** | `さくひん` | `sa-kư-hin` | công việc, tác phẩm, sản xuất |
+| 125 | **ロケット** | `ロケット` | `rô-kêt-tô` | mặt dây chuyền, tên lửa |
+| 126 | **河** | `かわ` | `ka-wa` | sông, suối |
+| 127 | **行き** | `いき` | `i-ki` | đi |
+| 128 | **埋まる** | `うまる` | `ư-ma-rư` | được chôn cất, được lấp đầy |
+| 129 | **慌てる** | `あわてる` | `a-wa-tê-rư` | trở nên bối rối, hoảng sợ |
+| 130 | **袋** | `ふくろ` | `phư-kư-rô` | túi, bao |
+| 131 | **強める** | `つよめる` | `tsư-yô-mê-rư` | tăng cường, nhấn mạnh |
+| 132 | **まぶしい** | `まぶしい` | `ma-bư-shi-i` | rực rỡ, rạng rỡ |
+| 133 | **営業** | `えいぎょう` | `ê:-giô:` | kinh doanh, thương mại, quản lý |
+| 134 | **境** | `さかい` | `sa-ka-i` | biên giới, ranh giới, trạng thái tinh thần |
+| 135 | **温める** | `あたためる` | `a-ta-ta-mê-rư` | làm ấm, sưởi ấm |
+| 136 | **新鮮** | `しんせん` | `shin-sên` | tươi |
+| 137 | **筋** | `すじ` | `sư-ji` | cơ, dây, đường |
+| 138 | **蕎麦** | `そば` | `sô-ba` | soba (mì kiều mạch) |
+| 139 | **バランス** | `バランス` | `ba-ran-sư` | cân bằng |
+| 140 | **腰** | `こし` | `kô-shi` | hông, eo |
+| 141 | **無駄** | `むだ` | `mư-da` | sự vô ích |
+| 142 | **大気** | `たいき` | `ta-i-ki` | bầu không khí |
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+### 2.2. Danh sách Kanji (Phiên âm Việt + Âm On/Kun)
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **迷** | **MÊ** | 9 | `めい` | `まよ.う` | Lạc lối, bối rối, nghi ngờ |
-| **類** | **LOẠI** | 18 | `るい` | `たぐ.い` | Sắp xếp, loại, chủng loại |
-| **福** | **PHÚC** | 13 | `ふく` | `-` | Phước lành, Tài lộc, May mắn, Giàu có |
-| **努** | **NỖ** | 7 | `ど` | `つと.める` | Làm việc cực nhọc, siêng năng, càng nhiều càng tốt |
-| **成** | **THÀNH** | 6 | `せい, じょう` | `な.る, な.す, -な.す` | Biến thành, trở thành, nhận được, phát triển |
-| **曲** | **KHÚC** | 6 | `きょく` | `ま.がる, ま.げる, くま` | Uốn cong, Âm nhạc, Giai điệu, Sáng tác |
-| **晩** | **VÃN** | 12 | `ばん` | `-` | Màn đêm buông xuống, màn đêm |
-| **否** | **PHỦ** | 7 | `ひ` | `いな, いや` | Phủ định, Không, Từ chối |
-| **悲** | **BI** | 12 | `ひ` | `かな.しい, かな.しむ` | Đau buồn, buồn bã, tiếc nuối |
-| **折** | **CHIẾT** | 7 | `せつ, しゃく` | `お.る, おり, お.り, -お.り, お.れる` | Gấp, gãy, uốn cong |
-| **命** | **MỆNH** | 8 | `めい, みょう` | `いのち` | Số mệnh, Mệnh lệnh, Quyết định, Định mệnh |
-| **示** | **THỊ** | 5 | `じ, し` | `しめ.す` | Chỉ ra, thể hiện |
-| **責** | **TRÁCH** | 11 | `せき` | `せ.める` | Đổ lỗi, lên án, chỉ trích |
-| **報** | **BÁO** | 12 | `ほう` | `むく.いる` | Báo cáo, Tin tức, Khen thưởng, Quả báo |
-| **欠** | **KHUYẾT** | 4 | `けつ, けん` | `か.ける, か.く` | Thiếu, Khoảng trống, Thất bại, Ngáp cấp tiến (số 76) |
-| **祖** | **TỔ** | 9 | `そ` | `-` | Tổ tiên, người tiên phong, người sáng lập |
-| **勝** | **THẮNG** | 12 | `しょう` | `か.つ, -が.ち, まさ.る, すぐ.れる, かつ` | Chiến thắng, thắng lợi, chiếm ưu thế, vượt trội |
-| **位** | **VỊ** | 7 | `い` | `くらい, ぐらい` | Cấp bậc, ngai vàng, vương miện |
-| **警** | **CẢNH** | 19 | `けい` | `いまし.める` | Răn đe, răn dạy |
-| **信** | **TÍN** | 9 | `しん` | `-` | Đức tin, sự thật, lòng trung thành, sự tin cậy |
-| **戻** | **LỆ** | 7 | `れい` | `もど.す, もど.る` | Tái, Trở lại, Hoàn nguyên, Tiếp tục |
-| **婚** | **HÔN** | 11 | `こん` | `-` | Hôn nhân |
-| **余** | **DƯ** | 7 | `よ` | `あま.る, あま.り, あま.す, あんま.り` | Quá nhiều, Bản thân, Thặng dư, Khác |
+| **迷** | `mê: / ma-yô:` | 9 | `めい` | `まよ.う` | Lạc lối, bối rối, nghi ngờ |
+| **類** | `rư-i / ta-gư-i` | 18 | `るい` | `たぐ.い` | Sắp xếp, loại, chủng loại |
+| **福** | `phư-kư` | 13 | `ふく` | `-` | Phước lành, Tài lộc, May mắn, Giàu có |
+| **努** | `dô / tsư-tô-mê-rư` | 7 | `ど` | `つと.める` | Làm việc cực nhọc, siêng năng, càng nhiều càng tốt |
+| **成** | `sê: / na-rư` | 6 | `せい, じょう` | `な.る, な.す, -な.す` | Biến thành, trở thành, nhận được, phát triển |
+| **曲** | `kiô-kư / ma-ga-rư` | 6 | `きょく` | `ま.がる, ま.げる, くま` | Uốn cong, Âm nhạc, Giai điệu, Sáng tác |
+| **晩** | `ban` | 12 | `ばん` | `-` | Màn đêm buông xuống, màn đêm |
+| **否** | `hi / i-na` | 7 | `ひ` | `いな, いや` | Phủ định, Không, Từ chối |
+| **悲** | `hi / ka-na-shi-i` | 12 | `ひ` | `かな.しい, かな.しむ` | Đau buồn, buồn bã, tiếc nuối |
+| **折** | `sê-tsư / ô-rư` | 7 | `せつ, しゃく` | `お.る, おり, お.り, -お.り, お.れる` | Gấp, gãy, uốn cong |
+| **命** | `mê: / i-nô-chi` | 8 | `めい, みょう` | `いのち` | Số mệnh, Mệnh lệnh, Quyết định, Định mệnh |
+| **示** | `ji / shi-mê-sư` | 5 | `じ, し` | `しめ.す` | Chỉ ra, thể hiện |
+| **責** | `sê-ki / sê-mê-rư` | 11 | `せき` | `せ.める` | Đổ lỗi, lên án, chỉ trích |
+| **報** | `hô: / mư-kư-i-rư` | 12 | `ほう` | `むく.いる` | Báo cáo, Tin tức, Khen thưởng, Quả báo |
+| **欠** | `kê-tsư / ka-kê-rư` | 4 | `けつ, けん` | `か.ける, か.く` | Thiếu, Khoảng trống, Thất bại, Ngáp cấp tiến (số 76) |
+| **祖** | `sô` | 9 | `そ` | `-` | Tổ tiên, người tiên phong, người sáng lập |
+| **勝** | `shô: / ka-tsư` | 12 | `しょう` | `か.つ, -が.ち, まさ.る, すぐ.れる, かつ` | Chiến thắng, thắng lợi, chiếm ưu thế, vượt trội |
+| **位** | `i / kư-ra-i` | 7 | `い` | `くらい, ぐらい` | Cấp bậc, ngai vàng, vương miện |
+| **警** | `kê: / i-ma-shi-mê-rư` | 19 | `けい` | `いまし.める` | Răn đe, răn dạy |
+| **信** | `shin` | 9 | `しん` | `-` | Đức tin, sự thật, lòng trung thành, sự tin cậy |
+| **戻** | `rê: / mô-dô-sư` | 7 | `れい` | `もど.す, もど.る` | Tái, Trở lại, Hoàn nguyên, Tiếp tục |
+| **婚** | `kôn` | 11 | `こん` | `-` | Hôn nhân |
+| **余** | `yô / a-ma-rư` | 7 | `よ` | `あま.る, あま.り, あま.す, あんま.り` | Quá nhiều, Bản thân, Thặng dư, Khác |
 
 ### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
 
@@ -244,99 +244,99 @@
 1. **Nhật → Việt:** `賛成`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さんせい** · Hán–Việt: **TÁN THÀNH** — Nghĩa: **sự chấp thuận, thỏa thuận**
+Cách đọc: **さんせい** · Phiên âm: `san-sê:` — Nghĩa: **sự chấp thuận, thỏa thuận**
 </details>
 
 2. **Việt → Nhật:** *biểu thị*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **示す** (`しめす`) · Hán–Việt: **THỊ**
+Tiếng Nhật: **示す** (`しめす`) · Phiên âm: `shi-mê-sư`
 </details>
 
 3. **Nhật → Việt:** `種類`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅるい** · Hán–Việt: **CHỦNG LOẠI** — Nghĩa: **chủng loại, đa dạng**
+Cách đọc: **しゅるい** · Phiên âm: `shư-rư-i` — Nghĩa: **chủng loại, đa dạng**
 </details>
 
 4. **Việt → Nhật:** *thông tin*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **情報** (`じょうほう`) · Hán–Việt: **TÌNH BÁO**
+Tiếng Nhật: **情報** (`じょうほう`) · Phiên âm: `jô:-hô:`
 </details>
 
 5. **Nhật → Việt:** `書類`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょるい** · Hán–Việt: **THƯ LOẠI** — Nghĩa: **văn bản, giấy tờ chính thức**
+Cách đọc: **しょるい** · Phiên âm: `shô-rư-i` — Nghĩa: **văn bản, giấy tờ chính thức**
 </details>
 
 6. **Việt → Nhật:** *(tôn giáo) đức tin, niềm tin*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **信仰** (`しんこう`) · Hán–Việt: **TÍN NGƯỠNG**
+Tiếng Nhật: **信仰** (`しんこう`) · Phiên âm: `shin-kô:`
 </details>
 
 7. **Nhật → Việt:** `信号`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんごう** · Hán–Việt: **TÍN HIỆU** — Nghĩa: **đèn giao thông, tín hiệu, semaphore**
+Cách đọc: **しんごう** · Phiên âm: `shin-gô:` — Nghĩa: **đèn giao thông, tín hiệu, semaphore**
 </details>
 
 8. **Việt → Nhật:** *tin tưởng*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **信じる** (`しんじる`) · Hán–Việt: **TÍN**
+Tiếng Nhật: **信じる** (`しんじる`) · Phiên âm: `shin-ji-rư`
 </details>
 
 9. **Nhật → Việt:** `信用`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんよう** · Hán–Việt: **TÍN DỤNG** — Nghĩa: **sự tự tin, sự phụ thuộc**
+Cách đọc: **しんよう** · Phiên âm: `shin-yô:` — Nghĩa: **sự tự tin, sự phụ thuộc**
 </details>
 
 10. **Việt → Nhật:** *sự trông cậy, sự tin cậy, sự tự tin*
 <details>
 <summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **信頼** (`しんらい`) · Hán–Việt: **TÍN LẠI**
+Tiếng Nhật: **信頼** (`しんらい`) · Phiên âm: `shin-ra-i`
 </details>
 
 ### Flashcard Kanji buổi này
 
-1. Chữ **迷** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+1. Chữ **迷** (9 nét) có phiên âm Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **MÊ** · On: `めい` · Kun: `まよ.う` · Nghĩa: **Lạc lối, bối rối, nghi ngờ**
+Phiên âm: `mê: / ma-yô:` · On: `めい` · Kun: `まよ.う` · Nghĩa: **Lạc lối, bối rối, nghi ngờ**
 </details>
 
-2. Chữ **類** (18 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+2. Chữ **類** (18 nét) có phiên âm Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **LOẠI** · On: `るい` · Kun: `たぐ.い` · Nghĩa: **Sắp xếp, loại, chủng loại**
+Phiên âm: `rư-i / ta-gư-i` · On: `るい` · Kun: `たぐ.い` · Nghĩa: **Sắp xếp, loại, chủng loại**
 </details>
 
-3. Chữ **福** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+3. Chữ **福** (13 nét) có phiên âm Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **PHÚC** · On: `ふく` · Kun: `-` · Nghĩa: **Phước lành, Tài lộc, May mắn, Giàu có**
+Phiên âm: `phư-kư` · On: `ふく` · Kun: `-` · Nghĩa: **Phước lành, Tài lộc, May mắn, Giàu có**
 </details>
 
-4. Chữ **努** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+4. Chữ **努** (7 nét) có phiên âm Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NỖ** · On: `ど` · Kun: `つと.める` · Nghĩa: **Làm việc cực nhọc, siêng năng, càng nhiều càng tốt**
+Phiên âm: `dô / tsư-tô-mê-rư` · On: `ど` · Kun: `つと.める` · Nghĩa: **Làm việc cực nhọc, siêng năng, càng nhiều càng tốt**
 </details>
 
-5. Chữ **成** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+5. Chữ **成** (6 nét) có phiên âm Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THÀNH** · On: `せい, じょう` · Kun: `な.る, な.す, -な.す` · Nghĩa: **Biến thành, trở thành, nhận được, phát triển**
+Phiên âm: `sê: / na-rư` · On: `せい, じょう` · Kun: `な.る, な.す, -な.す` · Nghĩa: **Biến thành, trở thành, nhận được, phát triển**
 </details>
 
-6. Chữ **曲** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
+6. Chữ **曲** (6 nét) có phiên âm Việt, On/Kun và nghĩa gì?
 <details>
 <summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHÚC** · On: `きょく` · Kun: `ま.がる, ま.げる, くま` · Nghĩa: **Uốn cong, Âm nhạc, Giai điệu, Sáng tác**
+Phiên âm: `kiô-kư / ma-ga-rư` · On: `きょく` · Kun: `ま.がる, ま.げる, くま` · Nghĩa: **Uốn cong, Âm nhạc, Giai điệu, Sáng tác**
 </details>
 
 ---

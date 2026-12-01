@@ -62,29 +62,29 @@
 
 ### A. 12 Cụm từ vựng mở rộng (Minna Bài 28 + Irodori E1 Bài 2–3)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 季節(きせつ) | きせつ | QUÝ TIẾT | Mùa (trong năm) | 四(よっ)つの季節(きせつ) (Bốn mùa) |
-| 2 | 過(す)ごしやすい | すごしやすい | QUÁ | Dễ chịu, dễ sống | 涼(すず)しくて過(す)ごしやすい (Mát mẻ dễ chịu) |
-| 3 | 紅葉(こうよう) | こうよう | HỒNG DIỆP | Lá đỏ mùa thu | 紅葉(こうよう)を見(み)に行(い)く (Đi ngắm lá đỏ) |
-| 4 | 梅雨(つゆ) | つゆ | MAI VŨ | Mùa mưa (tháng 6 ở Nhật) | 梅雨(つゆ)の時期(じき) (Thời kỳ mùa mưa) |
-| 5 | 給料(きゅうりょう) | きゅうりょう | CẤP LIỆU | Tiền lương | 給料(きゅうりょう)がいい (Lương cao/tốt) |
-| 6 | ボーナス | ぼーなす | — | Tiền thưởng | ボーナスが出(で)る (Có tiền thưởng) |
-| 7 | 残業(ざんぎょう) | ざんぎょう | TÀN NGHIỆP | Tăng ca, làm thêm giờ | 残業(ざんぎょう)が少(すく)ない (Ít tăng ca) |
-| 8 | 経験(けいけん) | けいけん | KINH NGHIỆM | Kinh nghiệm | いい経験(けいけん)になる (Trở thành kinh nghiệm tốt) |
-| 9 | 雰囲気(ふんいき) | ふんいき | PHÂN VI KHÍ | Bầu không khí | 職場(しょくば)の雰囲気(ふんいき)がいい (Không khí nơi làm việc tốt) |
-| 10 | ストレス | すとれす | — | Căng thẳng, áp lực | ストレスがたまる (Bị tích tụ stress) |
-| 11 | リラックスします | りらっくすします | — | Thư giãn | お風呂(ふろ)でリラックスする (Thư giãn trong bồn tắm) |
-| 12 | たしかに | たしかに | — | Đúng thật là, quả thực | たしかにそうですね (Đúng thật là như vậy nhỉ) |
+| 1 | 季節(きせつ) | きせつ | `ki-sê-tsư` | Mùa (trong năm) | 四(よっ)つの季節(きせつ) (Bốn mùa) |
+| 2 | 過(す)ごしやすい | すごしやすい | `sư-gô-shi-ya-sư-i` | Dễ chịu, dễ sống | 涼(すず)しくて過(す)ごしやすい (Mát mẻ dễ chịu) |
+| 3 | 紅葉(こうよう) | こうよう | `kô:-yô:` | Lá đỏ mùa thu | 紅葉(こうよう)を見(み)に行(い)く (Đi ngắm lá đỏ) |
+| 4 | 梅雨(つゆ) | つゆ | `tsư-yư` | Mùa mưa (tháng 6 ở Nhật) | 梅雨(つゆ)の時期(じき) (Thời kỳ mùa mưa) |
+| 5 | 給料(きゅうりょう) | きゅうりょう | `kiư:-riô:` | Tiền lương | 給料(きゅうりょう)がいい (Lương cao/tốt) |
+| 6 | ボーナス | ぼーなす | `bô:-na-sư` | Tiền thưởng | ボーナスが出(で)る (Có tiền thưởng) |
+| 7 | 残業(ざんぎょう) | ざんぎょう | `zan-giô:` | Tăng ca, làm thêm giờ | 残業(ざんぎょう)が少(すく)ない (Ít tăng ca) |
+| 8 | 経験(けいけん) | けいけん | `kê:-kên` | Kinh nghiệm | いい経験(けいけん)になる (Trở thành kinh nghiệm tốt) |
+| 9 | 雰囲気(ふんいき) | ふんいき | `phưn-i-ki` | Bầu không khí | 職場(しょくば)の雰囲気(ふんいき)がいい (Không khí nơi làm việc tốt) |
+| 10 | ストレス | すとれす | `sư-tô-rê-sư` | Căng thẳng, áp lực | ストレスがたまる (Bị tích tụ stress) |
+| 11 | リラックスします | りらっくすします | `ri-rak-kư-sư-shi-ma-sư` | Thư giãn | お風呂(ふろ)でリラックスする (Thư giãn trong bồn tắm) |
+| 12 | たしかに | たしかに | `ta-shi-ka-ni` | Đúng thật là, quả thực | たしかにそうですね (Đúng thật là như vậy nhỉ) |
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :---: | :--- | :--- | :--- |
-| **季** | QUÝ | キ | — | 季節(きせつ) (mùa), 四季(しき) (bốn mùa) |
-| **節** | TIẾT | セツ | ふし | 季節(きせつ) (mùa), 調節(ちょうせつ) (điều chỉnh) |
-| **経** | KINH | ケイ | へ(る)・た(つ) | 経験(けいけん) (kinh nghiệm), 経済(けいざい) (kinh tế) |
-| **験** | NGHIỆM | ケン | — | 経験(けいけん) (kinh nghiệm), 試験(しけん) (kỳ thi) |
+| **季** | `ki` | キ | — | 季節(きせつ) (mùa), 四季(しき) (bốn mùa) |
+| **節** | `sê-tsư / phư-shi` | セツ | ふし | 季節(きせつ) (mùa), 調節(ちょうせつ) (điều chỉnh) |
+| **経** | `kê: / hê-rư` | ケイ | へ(る)・た(つ) | 経験(けいけん) (kinh nghiệm), 経済(けいざい) (kinh tế) |
+| **験** | `kên` | ケン | — | 経験(けいけん) (kinh nghiệm), 試験(しけん) (kỳ thi) |
 
 ---
 

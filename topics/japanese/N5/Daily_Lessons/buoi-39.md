@@ -80,30 +80,30 @@
 
 ### 2.1. Từ vựng Minna Bài 17 theo cụm dùng ngay
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | おぼえます (II) | 覚えます | GIÁC | nhớ, ghi nhớ | かんじを おぼえます (nhớ chữ Hán) |
-| 2 | わすれます (II) | 忘れます | VONG | quên | かさを わすれないで ください (đừng quên ô) |
-| 3 | なくします (I) | なくします | — | làm mất | パスポートを なくしました (làm mất hộ chiếu) |
-| 4 | だします (I) | 出します | XUẤT | nộp (báo cáo) | レポートを だします (nộp báo cáo) |
-| 5 | はらいます (I) | 払います | PHẤT | trả (tiền) | おかねを はらいます (trả tiền) |
-| 6 | かえします (I) | 返します | PHẢN | trả lại (đồ mượn) | ほんを かえします (trả lại sách) |
-| 7 | でかけます (II) | 出かけます | XUẤT | đi ra ngoài | あめですから でかけません (mưa nên không ra ngoài) |
-| 8 | ぬぎます (I) | 脱ぎます | THOÁT | cởi (giày, áo) | くつを ぬぎます (cởi giày) |
-| 9 | もって いきます (I) | 持って行きます | TRÌ HÀNH | mang đi | かさを もって いきます (mang ô đi) |
-| 10 | もって きます (III) | 持って来ます | TRÌ LAI | mang đến | あした しゃしんを もって きます (mai mang ảnh đến) |
-| 11 | しんぱいします (III) | 心配します | TÂM PHỐI | lo lắng | しんぱいしないで ください (xin đừng lo lắng) |
-| 12 | ざんぎょうします (III) | 残業します | TÀN NGHIỆP | làm thêm giờ | きょう ざんぎょうしなければ なりません |
-| 13 | たいせつ［な］ | 大切［な］ | ĐẠI THIẾT | quan trọng | たいせつな しごと (công việc quan trọng) |
-| 14 | だいじょうぶ［な］ | 大丈夫［な］ | ĐẠI TRƯỢNG PHU | không sao, ổn | だいじょうぶですか (bạn có ổn không?) |
+| 1 | おぼえます (II) | 覚えます | `ô-bô-ê-ma-sư` | nhớ, ghi nhớ | かんじを おぼえます (nhớ chữ Hán) |
+| 2 | わすれます (II) | 忘れます | `wa-sư-rê-ma-sư` | quên | かさを わすれないで ください (đừng quên ô) |
+| 3 | なくします (I) | なくします | `na-kư-shi-ma-sư` | làm mất | パスポートを なくしました (làm mất hộ chiếu) |
+| 4 | だします (I) | 出します | `da-shi-ma-sư` | nộp (báo cáo) | レポートを だします (nộp báo cáo) |
+| 5 | はらいます (I) | 払います | `ha-ra-i-ma-sư` | trả (tiền) | おかねを はらいます (trả tiền) |
+| 6 | かえします (I) | 返します | `ka-ê-shi-ma-sư` | trả lại (đồ mượn) | ほんを かえします (trả lại sách) |
+| 7 | でかけます (II) | 出かけます | `dê-ka-kê-ma-sư` | đi ra ngoài | あめですから でかけません (mưa nên không ra ngoài) |
+| 8 | ぬぎます (I) | 脱ぎます | `nư-gi-ma-sư` | cởi (giày, áo) | くつを ぬぎます (cởi giày) |
+| 9 | もって いきます (I) | 持って行きます | `môt-tê i-ki-ma-sư` | mang đi | かさを もって いきます (mang ô đi) |
+| 10 | もって きます (III) | 持って来ます | `môt-tê ki-ma-sư` | mang đến | あした しゃしんを もって きます (mai mang ảnh đến) |
+| 11 | しんぱいします (III) | 心配します | `shin-pa-i-shi-ma-sư` | lo lắng | しんぱいしないで ください (xin đừng lo lắng) |
+| 12 | ざんぎょうします (III) | 残業します | `zan-giô:-shi-ma-sư` | làm thêm giờ | きょう ざんぎょうしなければ なりません |
+| 13 | たいせつ［な］ | 大切［な］ | `ta-i-sê-tsư-na` | quan trọng | たいせつな しごと (công việc quan trọng) |
+| 14 | だいじょうぶ［な］ | 大丈夫［な］ | `da-i-jô:-bư-na` | không sao, ổn | だいじょうぶですか (bạn có ổn không?) |
 
 ### 2.2. Kanji mục tiêu hôm nay (`病・院・薬`)
 
-| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| Kanji | Phiên âm Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
 |---|---|---|---|---|
-| **病** | BỆNH | ビョウ | や（む）・やまい | bệnh — **病気**（びょうき: bệnh tật）, **病院**（びょういん: bệnh viện） |
-| **院** | VIỆN | イン | — | viện — **病院**（びょういん: bệnh viện） |
-| **薬** | DƯỢC | ヤク | くすり | thuốc — **薬**（くすり: thuốc）, **薬局**（やっきょく: hiệu thuốc） |
+| **病** | `biô: / ya-mư` | ビョウ | や（む）・やまい | bệnh — **病気**（びょうき: bệnh tật）, **病院**（びょういん: bệnh viện） |
+| **院** | `in` | イン | — | viện — **病院**（びょういん: bệnh viện） |
+| **薬** | `ya-kư / kư-sư-ri` | ヤク | くすり | thuốc — **薬**（くすり: thuốc）, **薬局**（やっきょく: hiệu thuốc） |
 
 ---
 

@@ -33,25 +33,25 @@
 1. **Ôn lại:** `時期`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じき** · Hán–Việt: **THỜI KỲ** — Nghĩa: **thời gian, mùa, thời kỳ**
+Cách đọc: **じき** · Phiên âm: `ji-ki` — Nghĩa: **thời gian, mùa, thời kỳ**
 </details>
 
 2. **Ôn lại:** `順調`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅんちょう** · Hán–Việt: **THUẬN ĐIỀU** — Nghĩa: **làm tốt**
+Cách đọc: **じゅんちょう** · Phiên âm: `jưn-chô:` — Nghĩa: **làm tốt**
 </details>
 
 3. **Ôn lại:** `現す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あらわす** · Hán–Việt: **HIỆN** — Nghĩa: **lộ ra**
+Cách đọc: **あらわす** · Phiên âm: `a-ra-wa-sư` — Nghĩa: **lộ ra**
 </details>
 
 4. **Ôn lại:** `現れ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あらわれ** · Hán–Việt: **HIỆN** — Nghĩa: **biểu thức, chỉ dẫn, dấu hiệu**
+Cách đọc: **あらわれ** · Phiên âm: `a-ra-wa-rê` — Nghĩa: **biểu thức, chỉ dẫn, dấu hiệu**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

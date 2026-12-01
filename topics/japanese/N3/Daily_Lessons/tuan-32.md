@@ -33,49 +33,49 @@
 1. **Ôn lại:** `覚ます`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さます** · Hán–Việt: **GIÁC** — Nghĩa: **thức tỉnh**
+Cách đọc: **さます** · Phiên âm: `sa-ma-sư` — Nghĩa: **thức tỉnh**
 </details>
 
 2. **Ôn lại:** `覚める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さめる** · Hán–Việt: **GIÁC** — Nghĩa: **thức dậy**
+Cách đọc: **さめる** · Phiên âm: `sa-mê-rư` — Nghĩa: **thức dậy**
 </details>
 
 3. **Ôn lại:** `更に`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さらに** · Hán–Việt: **CANH** — Nghĩa: **hơn nữa**
+Cách đọc: **さらに** · Phiên âm: `sa-ra-ni` — Nghĩa: **hơn nữa**
 </details>
 
 4. **Ôn lại:** `指導`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しどう** · Hán–Việt: **CHỈ ĐẠO** — Nghĩa: **lãnh đạo, hướng dẫn, huấn luyện**
+Cách đọc: **しどう** · Phiên âm: `shi-dô:` — Nghĩa: **lãnh đạo, hướng dẫn, huấn luyện**
 </details>
 
 5. **Ôn lại:** `様々`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さまざま** · Hán–Việt: **DẠNG** — Nghĩa: **đa dạng**
+Cách đọc: **さまざま** · Phiên âm: `sa-ma-za-ma` — Nghĩa: **đa dạng**
 </details>
 
 6. **Ôn lại:** `冷ます`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さます** · Hán–Việt: **LẠNH** — Nghĩa: **nguội, để nguội**
+Cách đọc: **さます** · Phiên âm: `sa-ma-sư` — Nghĩa: **nguội, để nguội**
 </details>
 
 7. **Ôn lại:** `冷める`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さめる** · Hán–Việt: **LẠNH** — Nghĩa: **trở nên mát mẻ, hao mòn**
+Cách đọc: **さめる** · Phiên âm: `sa-mê-rư` — Nghĩa: **trở nên mát mẻ, hao mòn**
 </details>
 
 8. **Ôn lại:** `思想`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しそう** · Hán–Việt: **TƯ TƯỞNG** — Nghĩa: **suy nghĩ, ý tưởng**
+Cách đọc: **しそう** · Phiên âm: `shi-sô:` — Nghĩa: **suy nghĩ, ý tưởng**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

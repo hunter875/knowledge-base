@@ -80,30 +80,30 @@
 
 ### 2.1. Từ vựng Minna Bài 14 (Đã gắn nhãn Nhóm I / II / III để học chia thể `て` ngay)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | つけます (II) | 点けます | ĐIỂM | bật (điện, điều hòa) | でんきを つけます (bật điện) |
-| 2 | けします (I) | 消します | TIÊU | tắt (điện, lửa) | エアコンを けします (tắt điều hòa) |
-| 3 | あけます (II) | 開けます | KHAI | mở (cửa, sách) | まどを あけます (mở cửa sổ) |
-| 4 | しめます (II) | 閉めます | BẾ | đóng (cửa) | ドアを しめます (đóng cửa) |
-| 5 | いそぎます (I) | 急ぎます | CẤP | vội, gấp | じかんが ないから いそぎます (vội vì hết giờ) |
-| 6 | まちます (I) | 待ちます | ĐÃI | đợi, chờ | ちょっと まって ください (xin đợi một chút) |
-| 7 | もちます (I) | 持ちます | TRÌ | cầm, mang | にもつを もちます (cầm hành lý) |
-| 8 | とります (I) | 取ります | THỦ | lấy | しおを とって ください (lấy giúp tôi muối) |
-| 9 | てつだいます (I) | 手伝います | THỦ TRUYỀN | giúp đỡ | しごとを てつだいます (giúp làm việc) |
-| 10 | よびます (I) | 呼びます | HÔ | gọi | タクシーを よびます (gọi taxi) |
-| 11 | はなします (I) | 話します | THOẠI | nói chuyện | にほんごで はなします (nói bằng tiếng Nhật) |
-| 12 | つかいます (I) | 使います | SỬ | sử dụng | パソコンを つかいます (dùng máy tính) |
-| 13 | とめます (II) | 止めます | CHỈ | dừng, đỗ (xe) | ここに くるまを とめます (đỗ xe ở đây) |
-| 14 | ふります (I) | 降ります | GIÁNG | rơi (mưa, tuyết) | あめが ふって います (trời đang mưa) |
+| 1 | つけます (II) | 点けます | `tsư-kê-ma-sư` | bật (điện, điều hòa) | でんきを つけます (bật điện) |
+| 2 | けします (I) | 消します | `kê-shi-ma-sư` | tắt (điện, lửa) | エアコンを けします (tắt điều hòa) |
+| 3 | あけます (II) | 開けます | `a-kê-ma-sư` | mở (cửa, sách) | まどを あけます (mở cửa sổ) |
+| 4 | しめます (II) | 閉めます | `shi-mê-ma-sư` | đóng (cửa) | ドアを しめます (đóng cửa) |
+| 5 | いそぎます (I) | 急ぎます | `i-sô-gi-ma-sư` | vội, gấp | じかんが ないから いそぎます (vội vì hết giờ) |
+| 6 | まちます (I) | 待ちます | `ma-chi-ma-sư` | đợi, chờ | ちょっと まって ください (xin đợi một chút) |
+| 7 | もちます (I) | 持ちます | `mô-chi-ma-sư` | cầm, mang | にもつを もちます (cầm hành lý) |
+| 8 | とります (I) | 取ります | `tô-ri-ma-sư` | lấy | しおを とって ください (lấy giúp tôi muối) |
+| 9 | てつだいます (I) | 手伝います | `tê-tsư-da-i-ma-sư` | giúp đỡ | しごとを てつだいます (giúp làm việc) |
+| 10 | よびます (I) | 呼びます | `yô-bi-ma-sư` | gọi | タクシーを よびます (gọi taxi) |
+| 11 | はなします (I) | 話します | `ha-na-shi-ma-sư` | nói chuyện | にほんごで はなします (nói bằng tiếng Nhật) |
+| 12 | つかいます (I) | 使います | `tsư-ka-i-ma-sư` | sử dụng | パソコンを つかいます (dùng máy tính) |
+| 13 | とめます (II) | 止めます | `tô-mê-ma-sư` | dừng, đỗ (xe) | ここに くるまを とめます (đỗ xe ở đây) |
+| 14 | ふります (I) | 降ります | `phư-ri-ma-sư` | rơi (mưa, tuyết) | あめが ふって います (trời đang mưa) |
 
 ### 2.2. Kanji mục tiêu bổ trợ (Động từ hay dùng ở Bài 14)
 
-| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 |
+| Kanji | Phiên âm Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 |
 |---|---|---|---|---|
-| **見** | KIẾN | ケン | み（る） | nhìn, xem — **見ます**（みます）, **見せます**（みせます: cho xem） |
-| **聞** | VĂN | ブン・モン | き（く） | nghe, hỏi — **聞きます**（ききます）, **新聞**（しんぶん: báo） |
-| **話** | THOẠI | ワ | はな（す）・はなし | nói chuyện — **話します**（はなします）, **電話**（でんわ: điện thoại） |
+| **見** | `kên / mi-rư` | ケン | み（る） | nhìn, xem — **見ます**（みます）, **見せます**（みせます: cho xem） |
+| **聞** | `bưn / ki-kư` | ブン・モン | き（く） | nghe, hỏi — **聞きます**（ききます）, **新聞**（しんぶん: báo） |
+| **話** | `wa / ha-na-sư` | ワ | はな（す）・はなし | nói chuyện — **話します**（はなします）, **電話**（でんわ: điện thoại） |
 
 ---
 

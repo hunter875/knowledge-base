@@ -80,29 +80,29 @@
 
 ### 2.1. Từ vựng Minna Bài 16 (phần 2) & Irodori Starter Bài 13–14
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | まず | — | — | trước tiên | まず、えきを でます (trước tiên, ra khỏi ga) |
-| 2 | つぎに | 次に | THỨ | tiếp theo | つぎに、みぎへ まがります (tiếp theo, rẽ phải) |
-| 3 | まっすぐ | — | — | thẳng | まっすぐ いって ください (hãy đi thẳng) |
-| 4 | まがります (I) | 曲がります | KHÚC | rẽ, quẹo | ひだりへ まがって ください (hãy rẽ trái) |
-| 5 | あるきます (I) | 歩きます | BỘ | đi bộ | えきから ５ふん あるきます (đi bộ 5 phút từ ga) |
-| 6 | かど | 角 | GIÁC | góc (đường) | つぎの かどを みぎへ (rẽ phải ở góc tiếp theo) |
-| 7 | きたぐち / みなみぐち | 北口 / 南口 | BẮC KHẨU / NAM KHẨU | cửa Bắc / cửa Nam | きたぐちを でます (ra cửa Bắc) |
-| 8 | せが たかい | 背が高い | BỐI CAO | dáng cao (người) | あの ひとは せが たかいです (người kia cao) |
-| 9 | あたまが いい | 頭がいい | ĐẦU | thông minh | かのじょは あたまが いいです (cô ấy thông minh) |
-| 10 | かみ / め / くち | 髪 / 目 / 口 | PHÁT / MỤC / KHẨU | tóc / mắt / miệng | かみが ながくて、めが おおきいです |
-| 11 | からだ | 体 | THỂ | cơ thể, sức khỏe | からだに きをつけて ください (giữ gìn sức khỏe) |
-| 12 | どの / どれ | — | — | cái nào / người nào (trong 3+ thứ) | ミラーさんは どの ひとですか |
+| 1 | まず | — | `ma-zư` | trước tiên | まず、えきを でます (trước tiên, ra khỏi ga) |
+| 2 | つぎに | 次に | `tsư-gi-ni` | tiếp theo | つぎに、みぎへ まがります (tiếp theo, rẽ phải) |
+| 3 | まっすぐ | — | `mas-sư-gư` | thẳng | まっすぐ いって ください (hãy đi thẳng) |
+| 4 | まがります (I) | 曲がります | `ma-ga-ri-ma-sư` | rẽ, quẹo | ひだりへ まがって ください (hãy rẽ trái) |
+| 5 | あるきます (I) | 歩きます | `a-rư-ki-ma-sư` | đi bộ | えきから ５ふん あるきます (đi bộ 5 phút từ ga) |
+| 6 | かど | 角 | `ka-dô` | góc (đường) | つぎの かどを みぎへ (rẽ phải ở góc tiếp theo) |
+| 7 | きたぐち / みなみぐち | 北口 / 南口 | `ki-ta-gư-chi, mi-na-mi-gư-chi` | cửa Bắc / cửa Nam | きたぐちを でます (ra cửa Bắc) |
+| 8 | せが たかい | 背が高い | `sê-ga ta-ka-i` | dáng cao (người) | あの ひとは せが たかいです (người kia cao) |
+| 9 | あたまが いい | 頭がいい | `a-ta-ma-ga i-i` | thông minh | かのじょは あたまが いいです (cô ấy thông minh) |
+| 10 | かみ / め / くち | 髪 / 目 / 口 | `ka-mi, mê, kư-chi` | tóc / mắt / miệng | かみが ながくて、めが おおきいです |
+| 11 | からだ | 体 | `ka-ra-da` | cơ thể, sức khỏe | からだに きをつけて ください (giữ gìn sức khỏe) |
+| 12 | どの / どれ | — | `dô-nô, dô-rê` | cái nào / người nào (trong 3+ thứ) | ミラーさんは どの ひとですか |
 
 ### 2.2. Kanji mục tiêu hôm nay (`北・南・東・西` — 4 Phương hướng đi đường)
 
-| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| Kanji | Phiên âm Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
 |---|---|---|---|---|
-| **北** | BẮC | ホク | きた | phía Bắc — **北口**（きたぐち: cửa Bắc）, **北海道**（ほっかいどう: Hokkaido） |
-| **南** | NAM | ナン | みなみ | phía Nam — **南口**（みなみぐち: cửa Nam） |
-| **東** | ĐÔNG | トウ | ひがし | phía Đông — **東口**（ひがしぐち: cửa Đông）, **東京**（とうきょう: Tokyo） |
-| **西** | TÂY | セイ・サイ | にし | phía Tây — **西口**（にしぐち: cửa Tây） |
+| **北** | `hô-kư / ki-ta` | ホク | きた | phía Bắc — **北口**（きたぐち: cửa Bắc）, **北海道**（ほっかいどう: Hokkaido） |
+| **南** | `nan / mi-na-mi` | ナン | みなみ | phía Nam — **南口**（みなみぐち: cửa Nam） |
+| **東** | `tô: / hi-ga-shi` | トウ | ひがし | phía Đông — **東口**（ひがしぐち: cửa Đông）, **東京**（とうきょう: Tokyo） |
+| **西** | `sê: / ni-shi` | セイ・サイ | にし | phía Tây — **西口**（にしぐち: cửa Tây） |
 
 ---
 

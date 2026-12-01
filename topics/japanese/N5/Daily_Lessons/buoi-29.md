@@ -67,31 +67,31 @@
 
 ### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 12 — Thời tiết, Mùa, So sánh)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `てんき` | 天気 | THIÊN KHÍ | thời tiết | 天気（てんき）がよかったです（Thời tiết đã rất đẹp） |
-| 2 | `あめ` | 雨 | VŨ | mưa | きのうは雨（あめ）でした（Hôm qua trời đã mưa） |
-| 3 | `ゆき` | 雪 | TUYẾT | tuyết | 冬（ふゆ）は雪（ゆき）が多（おお）いです（Mùa đông có nhiều tuyết） |
-| 4 | `きせつ` | 季節 | QUÝ TIẾT | mùa | 季節（きせつ）の中（なか）で春（はる）がいちばん好（す）きです（Trong các mùa tôi thích mùa xuân nhất） |
-| 5 | `はる・なつ` | 春・夏 | XUÂN / HẠ | mùa xuân / mùa hè | 夏（なつ）は暑（あつ）いです（Mùa hè nóng） |
-| 6 | `あき・ふゆ` | 秋・冬 | THU / ĐÔNG | mùa thu / mùa đông | 秋（あき）は涼（すず）しいです（Mùa thu mát mẻ） |
-| 7 | `あつい・さむい` | 暑い・寒い | THỬ / HÀN | nóng / lạnh (thời tiết) | きょうは暑（あつ）いです（Hôm nay trời nóng） |
-| 8 | `すずしい・あたたかい` | 涼しい・暖かい | LƯƠNG / NOÃN | mát mẻ / ấm áp | 風（かぜ）が涼（すず）しいです（Gió mát mẻ） |
-| 9 | `ちかい・とおい` | 近い・遠い | CẬN / VIỄN | gần / xa | 駅（えき）から近（ちか）いです（Gần nhà ga） |
-| 10 | `はやい・おそい` | 早い・遅い | TẢO / TRÌ | sớm, nhanh / muộn, chậm | 飛行機（ひこうき）のほうが速（はや）いです（Máy bay nhanh hơn） |
-| 11 | `おおい・すくない` | 多い・少ない | ĐA / THIỂU | nhiều / ít (người, vật) | 人（ひと）が多（おお）かったです（Đã có rất đông người） |
-| 12 | `ずっと` | — | — | hơn hẳn, nhiều hơn hẳn | 北海道（ほっかいどう）のほうがずっと寒（さむ）いです（Hokkaido lạnh hơn nhiều） |
-| 13 | `いちばん` | 一番 | NHẤT PHIÊN | nhất, số một | いちばんおいしい料理（りょうり）（Món ăn ngon nhất） |
-| 14 | `どちら` | — | — | cái nào (trong 2 lựa chọn) | コーヒーとお茶（おちゃ）とどちらが好（す）きですか（Bạn thích cà phê hay trà hơn?） |
+| 1 | `てんき` | 天気 | `tên-ki` | thời tiết | 天気（てんき）がよかったです（Thời tiết đã rất đẹp） |
+| 2 | `あめ` | 雨 | `a-mê` | mưa | きのうは雨（あめ）でした（Hôm qua trời đã mưa） |
+| 3 | `ゆき` | 雪 | `yư-ki` | tuyết | 冬（ふゆ）は雪（ゆき）が多（おお）いです（Mùa đông có nhiều tuyết） |
+| 4 | `きせつ` | 季節 | `ki-sê-tsư` | mùa | 季節（きせつ）の中（なか）で春（はる）がいちばん好（す）きです（Trong các mùa tôi thích mùa xuân nhất） |
+| 5 | `はる・なつ` | 春・夏 | `ha-rư, na-tsư` | mùa xuân / mùa hè | 夏（なつ）は暑（あつ）いです（Mùa hè nóng） |
+| 6 | `あき・ふゆ` | 秋・冬 | `a-ki, phư-yư` | mùa thu / mùa đông | 秋（あき）は涼（すず）しいです（Mùa thu mát mẻ） |
+| 7 | `あつい・さむい` | 暑い・寒い | `a-tsư-i, sa-mư-i` | nóng / lạnh (thời tiết) | きょうは暑（あつ）いです（Hôm nay trời nóng） |
+| 8 | `すずしい・あたたかい` | 涼しい・暖かい | `sư-zư-shi-i, a-ta-ta-ka-i` | mát mẻ / ấm áp | 風（かぜ）が涼（すず）しいです（Gió mát mẻ） |
+| 9 | `ちかい・とおい` | 近い・遠い | `chi-ka-i, tô:-i` | gần / xa | 駅（えき）から近（ちか）いです（Gần nhà ga） |
+| 10 | `はやい・おそい` | 早い・遅い | `ha-ya-i, ô-sô-i` | sớm, nhanh / muộn, chậm | 飛行機（ひこうき）のほうが速（はや）いです（Máy bay nhanh hơn） |
+| 11 | `おおい・すくない` | 多い・少ない | `ô:-i, sư-kư-na-i` | nhiều / ít (người, vật) | 人（ひと）が多（おお）かったです（Đã có rất đông người） |
+| 12 | `ずっと` | — | `zưt-tô` | hơn hẳn, nhiều hơn hẳn | 北海道（ほっかいどう）のほうがずっと寒（さむ）いです（Hokkaido lạnh hơn nhiều） |
+| 13 | `いちばん` | 一番 | `i-chi-ban` | nhất, số một | いちばんおいしい料理（りょうり）（Món ăn ngon nhất） |
+| 14 | `どちら` | — | `dô-chi-ra` | cái nào (trong 2 lựa chọn) | コーヒーとお茶（おちゃ）とどちらが好（す）きですか（Bạn thích cà phê hay trà hơn?） |
 
 ### 2.2. Kanji mục tiêu hôm nay (`山・川・木・水`)
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **山** | SƠN | `さん` | `やま` | núi | 山（やま）（núi）、富士山（ふじさん）（núi Phú Sĩ） |
-| **川** | XUYÊN | `せん` | `かわ` | sông | 川（かわ）（sông）、山川（やまかわ）（núi sông） |
-| **木** | MỘC | `もく・ぼく` | `き` | cây, gỗ | 木（き）（cây）、木曜日（もくようび）（thứ Năm） |
-| **水** | THỦY | `すい` | `みず` | nước | 水（みず）（nước）、水曜日（すいようび）（thứ Tư） |
+| **山** | `san / ya-ma` | `さん` | `やま` | núi | 山（やま）（núi）、富士山（ふじさん）（núi Phú Sĩ） |
+| **川** | `sên / ka-wa` | `せん` | `かわ` | sông | 川（かわ）（sông）、山川（やまかわ）（núi sông） |
+| **木** | `mô-kư / ki` | `もく・ぼく` | `き` | cây, gỗ | 木（き）（cây）、木曜日（もくようび）（thứ Năm） |
+| **水** | `sư-i / mi-zư` | `すい` | `みず` | nước | 水（みず）（nước）、水曜日（すいようび）（thứ Tư） |
 
 ---
 

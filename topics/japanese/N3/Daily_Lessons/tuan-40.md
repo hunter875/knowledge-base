@@ -33,49 +33,49 @@
 1. **Ôn lại:** `芝居`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しばい** · Hán–Việt: **CHI CƯ** — Nghĩa: **vở kịch**
+Cách đọc: **しばい** · Phiên âm: `shi-ba-i` — Nghĩa: **vở kịch**
 </details>
 
 2. **Ôn lại:** `承認`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうにん** · Hán–Việt: **THỪA NHẬN** — Nghĩa: **công nhận, phê duyệt**
+Cách đọc: **しょうにん** · Phiên âm: `shô:-nin` — Nghĩa: **công nhận, phê duyệt**
 </details>
 
 3. **Ôn lại:** `消防`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうぼう** · Hán–Việt: **TIÊU PHÒNG** — Nghĩa: **chữa cháy, sở cứu hỏa**
+Cách đọc: **しょうぼう** · Phiên âm: `shô:-bô:` — Nghĩa: **chữa cháy, sở cứu hỏa**
 </details>
 
 4. **Ôn lại:** `説`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せつ** · Hán–Việt: **THUYẾT** — Nghĩa: **lý thuyết**
+Cách đọc: **せつ** · Phiên âm: `sê-tsư` — Nghĩa: **lý thuyết**
 </details>
 
 5. **Ôn lại:** `ジェット機`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ジェットき** · Hán–Việt: **CƠ** — Nghĩa: **máy bay phản lực**
+Cách đọc: **ジェットき** · Phiên âm: `jêt-tô-ki` — Nghĩa: **máy bay phản lực**
 </details>
 
 6. **Ôn lại:** `支給`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しきゅう** · Hán–Việt: **CHI CẤP** — Nghĩa: **sự thanh toán, trợ cấp**
+Cách đọc: **しきゅう** · Phiên âm: `shi-kiư:` — Nghĩa: **sự thanh toán, trợ cấp**
 </details>
 
 7. **Ôn lại:** `事件`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じけん** · Hán–Việt: **SỰ KIỆN** — Nghĩa: **sự việc**
+Cách đọc: **じけん** · Phiên âm: `ji-kên` — Nghĩa: **sự việc**
 </details>
 
 8. **Ôn lại:** `自殺`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じさつ** · Hán–Việt: **TỰ SÁT** — Nghĩa: **tự tử**
+Cách đọc: **じさつ** · Phiên âm: `ji-sa-tsư` — Nghĩa: **tự tử**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

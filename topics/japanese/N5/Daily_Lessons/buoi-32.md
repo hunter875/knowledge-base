@@ -80,32 +80,32 @@
 
 ### 2.1. Từ vựng bổ trợ Minna Bài 13 & Irodori Bài 11–12
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | なにか | 何か | HÀ | cái gì đó | なにか たべたいです (muốn ăn cái gì đó) |
-| 2 | どこか | どこか | — | đâu đó | どこかへ いきたいです (muốn đi đâu đó) |
-| 3 | しゅみ | 趣味 | THÚ VỊ | sở thích | しゅみは りょこうです (sở thích là du lịch) |
-| 4 | やすみの ひ | 休みの日 | HƯU NHẬT | ngày nghỉ | やすみの ひに やすみます (nghỉ ngơi vào ngày nghỉ) |
-| 5 | まつり | 祭り | TẾ | lễ hội | なつまつりに いきます (đi lễ hội mùa hè) |
-| 6 | コンサート | — | — | buổi hòa nhạc | コンサートを ききに いきます (đi nghe hòa nhạc) |
-| 7 | びじゅつかん | 美術館 | MỸ THUẬT QUÁN | bảo tàng mỹ thuật | びじゅつかんで えを みます (xem tranh ở bảo tàng) |
-| 8 | ぜひ | 是非 | THỊ PHI | nhất định | ぜひ いきたいです (nhất định muốn đi) |
-| 9 | そうですね | — | — | đúng vậy nhỉ / để xem nào | そうですね、うみへ いきたいです |
-| 10 | ごちゅうもんは | ご注文は | CHÚ VĂN | quý khách gọi món gì? | ごちゅうもんは おきまりですか |
-| 11 | ていしょく | 定食 | ĐỊNH THỰC | cơm suất (set ăn) | ぎゅうどん ていしょく (suất cơm bò) |
-| 12 | べつべつに | 別々に | BIỆT BIỆT | riêng ra (tính tiền riêng) | べつべつに おねがいします (cho tính tiền riêng ạ) |
+| 1 | なにか | 何か | `na-ni-ka` | cái gì đó | なにか たべたいです (muốn ăn cái gì đó) |
+| 2 | どこか | どこか | `dô-kô-ka` | đâu đó | どこかへ いきたいです (muốn đi đâu đó) |
+| 3 | しゅみ | 趣味 | `shư-mi` | sở thích | しゅみは りょこうです (sở thích là du lịch) |
+| 4 | やすみの ひ | 休みの日 | `ya-sư-mi-nô hi` | ngày nghỉ | やすみの ひに やすみます (nghỉ ngơi vào ngày nghỉ) |
+| 5 | まつり | 祭り | `ma-tsư-ri` | lễ hội | なつまつりに いきます (đi lễ hội mùa hè) |
+| 6 | コンサート | — | `kôn-sa:-tô` | buổi hòa nhạc | コンサートを ききに いきます (đi nghe hòa nhạc) |
+| 7 | びじゅつかん | 美術館 | `bi-jư-tsư-kan` | bảo tàng mỹ thuật | びじゅつかんで えを みます (xem tranh ở bảo tàng) |
+| 8 | ぜひ | 是非 | `zê-hi` | nhất định | ぜひ いきたいです (nhất định muốn đi) |
+| 9 | そうですね | — | `sô:-dê-sư-nê` | đúng vậy nhỉ / để xem nào | そうですね、うみへ いきたいです |
+| 10 | ごちゅうもんは | ご注文は | `gô-chư:-môn-ha` | quý khách gọi món gì? | ごちゅうもんは おきまりですか |
+| 11 | ていしょく | 定食 | `tê:-shô-kư` | cơm suất (set ăn) | ぎゅうどん ていしょく (suất cơm bò) |
+| 12 | べつべつに | 別々に | `bê-tsư-bê-tsư-ni` | riêng ra (tính tiền riêng) | べつべつに おねがいします (cho tính tiền riêng ạ) |
 
 ### 2.2. Ôn củng cố bộ Kanji Thứ trong tuần (Đã học từ Tháng 1 + Ngày 31)
 
-| Kanji | Hán–Việt | Thứ tương ứng | Cách đọc đầy đủ | Ghi chú nhanh |
+| Kanji | Phiên âm Việt | Thứ tương ứng | Cách đọc đầy đủ | Ghi chú nhanh |
 |---|---|---|---|---|
-| **月** | NGUYỆT | Thứ Hai | げつようび | Mặt trăng |
-| **火** | HỎA | Thứ Ba | かようび | Lửa (mới học Ngày 31) |
-| **水** | THỦY | Thứ Tư | すいようび | Nước |
-| **木** | MỘC | Thứ Năm | もくようび | Cây |
-| **金** | KIM | Thứ Sáu | きんようび | Vàng/Tiền (mới học Ngày 31) |
-| **土** | THỔ | Thứ Bảy | どようび | Đất (mới học Ngày 31) |
-| **日** | NHẬT | Chủ Nhật | にちようび | Mặt trời |
+| **月** | `gê-tsư-yô:-bi` | Thứ Hai | げつようび | Mặt trăng |
+| **火** | `ka-yô:-bi` | Thứ Ba | かようび | Lửa (mới học Ngày 31) |
+| **水** | `sư-i-yô:-bi` | Thứ Tư | すいようび | Nước |
+| **木** | `mô-kư-yô:-bi` | Thứ Năm | もくようび | Cây |
+| **金** | `kin-yô:-bi` | Thứ Sáu | きんようび | Vàng/Tiền (mới học Ngày 31) |
+| **土** | `dô-yô:-bi` | Thứ Bảy | どようび | Đất (mới học Ngày 31) |
+| **日** | `ni-chi-yô:-bi` | Chủ Nhật | にちようび | Mặt trời |
 
 ---
 

@@ -67,29 +67,29 @@
 
 ### 2.1. Bảng 12 từ vựng & cụm từ trọng tâm (Minna Bài 24 — Phần A)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | くれます | — | — | cho, tặng (người khác cho TÔI / gia đình tôi) | ともだちが ほんを くれました (Bạn đã tặng sách cho tôi) |
-| 2 | つれていきます | 連れて行きます | LIÊN HÀNH | dẫn đi (người/động vật) | こどもを こうえんへ つれていく (dẫn con đi công viên) |
-| 3 | つれてきます | 連れて来ます | LIÊN LAI | dẫn đến | ともだちを うちへ つれてくる (dẫn bạn đến nhà) |
-| 4 | おくります | 送ります | TỐNG | đưa tiễn (người), gửi (đồ) | ひとを えきまで おくる (tiễn người ra ga) |
-| 5 | しょうかいします | 紹介します | THIỆU GIỚI | giới thiệu | ともだちを しょうかいする (giới thiệu bạn bè) |
-| 6 | あんないします | 案内します | ÁN NỘI | hướng dẫn (tham quan, đường đi) | まちを あんないする (dẫn đi tham quan thành phố) |
-| 7 | せつめいします | 説明します | THUYẾT MINH | giải thích | いみを せつめいする (giải thích ý nghĩa) |
-| 8 | いれます | — | — | pha (trà, cà phê) | コーヒーを いれる (pha cà phê) |
-| 9 | おじいさん | — | — | ông (của người khác / gọi ông mình) | おじいさんと さんぽする (đi dạo cùng ông) |
-| 10 | おばあさん | — | — | bà (của người khác / gọi bà mình) | おばあさんが くれた とけい (chiếc đồng hồ bà cho tôi) |
-| 11 | じゅんび | 準備 | CHUẨN BỊ | sự chuẩn bị | パーティーの じゅんびをする (chuẩn bị cho bữa tiệc) |
-| 12 | いみ | 意味 | Ý VỊ | ý nghĩa | ことばの いみ (ý nghĩa của từ) |
+| 1 | くれます | — | `kư-rê-ma-sư` | cho, tặng (người khác cho TÔI / gia đình tôi) | ともだちが ほんを くれました (Bạn đã tặng sách cho tôi) |
+| 2 | つれていきます | 連れて行きます | `tsư-rê-tê:-ki-ma-sư` | dẫn đi (người/động vật) | こどもを こうえんへ つれていく (dẫn con đi công viên) |
+| 3 | つれてきます | 連れて来ます | `tsư-rê-tê-ki-ma-sư` | dẫn đến | ともだちを うちへ つれてくる (dẫn bạn đến nhà) |
+| 4 | おくります | 送ります | `ô-kư-ri-ma-sư` | đưa tiễn (người), gửi (đồ) | ひとを えきまで おくる (tiễn người ra ga) |
+| 5 | しょうかいします | 紹介します | `shô:-ka-i-shi-ma-sư` | giới thiệu | ともだちを しょうかいする (giới thiệu bạn bè) |
+| 6 | あんないします | 案内します | `an-na-i-shi-ma-sư` | hướng dẫn (tham quan, đường đi) | まちを あんないする (dẫn đi tham quan thành phố) |
+| 7 | せつめいします | 説明します | `sê-tsư-mê:-shi-ma-sư` | giải thích | いみを せつめいする (giải thích ý nghĩa) |
+| 8 | いれます | — | `i-rê-ma-sư` | pha (trà, cà phê) | コーヒーを いれる (pha cà phê) |
+| 9 | おじいさん | — | `ô-ji-i-san` | ông (của người khác / gọi ông mình) | おじいさんと さんぽする (đi dạo cùng ông) |
+| 10 | おばあさん | — | `ô-ba:-san` | bà (của người khác / gọi bà mình) | おばあさんが くれた とけい (chiếc đồng hồ bà cho tôi) |
+| 11 | じゅんび | 準備 | `jưn-bi` | sự chuẩn bị | パーティーの じゅんびをする (chuẩn bị cho bữa tiệc) |
+| 12 | いみ | 意味 | `i-mi` | ý nghĩa | ことばの いみ (ý nghĩa của từ) |
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`送・教・作・貸`)
 
-| Kanji | Hán–Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| Kanji | Phiên âm Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
 |---|---|---|---|---|
-| **送** | TỐNG (gửi/tiễn) | おく(る) | ソウ | 送る (おくる: gửi/tiễn), 放送 (ほうそう: phát sóng) |
-| **教** | GIÁO (dạy) | おし(える) | キョウ | 教える (おしえる: dạy/chỉ), 教室 (きょうしつ: phòng học) |
-| **作** | TÁC (làm/tạo) | つく(る) | サク | 作る (つくる: làm/nấu), 作文 (さくぶん: bài tập làm văn) |
-| **貸** | THẢI (cho mượn) | か(す) | タイ | 貸す (かす: cho mượn) |
+| **送** | `sô: / ô-kư-rư` | おく(る) | ソウ | 送る (おくる: gửi/tiễn), 放送 (ほうそう: phát sóng) |
+| **教** | `kiô: / ô-shi-ê-rư` | おし(える) | キョウ | 教える (おしえる: dạy/chỉ), 教室 (きょうしつ: phòng học) |
+| **作** | `sa-kư / tsư-kư-rư` | つく(る) | サク | 作る (つくる: làm/nấu), 作文 (さくぶん: bài tập làm văn) |
+| **貸** | `ta-i / ka-sư` | か(す) | タイ | 貸す (かす: cho mượn) |
 
 ---
 

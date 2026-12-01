@@ -60,29 +60,29 @@
 
 ### A. Từ vựng chủ đề kể chuyện & *Irodori E1* Bài 8–9 (Sự cố, quy tắc & đời sống)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | 取られます | とられます | THỦ | Bị lấy mất | カラスにパンを取られました（bị quạ tha mất bánh） |
-| 2 | こぼします | こぼします | — | Làm đổ, làm sánh | コーヒーをこぼされました（bị làm đổ cà phê lên） |
-| 3 | 噛みます | かみます | GIẢO | Cắn, nhai | 犬に噛まれました（bị chó cắn） |
-| 4 | 押します | おします | ÁP | Xô đẩy, ấn | 後ろの人に押されました（bị người phía sau đẩy） |
-| 5 | 笑います | わらいます | TIẾU | Cười (nhạo) | みんなに笑われました（bị mọi người cười） |
-| 6 | 謝ります | あやまります | TẠ | Xin lỗi | 何度も謝られました（được/bị xin lỗi nhiều lần） |
-| 7 | 案内します | あんないします | ÁN NỘI | Hướng dẫn, dẫn đường | 駅まで案内しました（dẫn đường ra tới ga） |
-| 8 | 騒ぎます | さわぎます | TAO | Làm ồn, ồn ào | 隣で騒がれました（bị hàng xóm làm ồn） |
-| 9 | 原料 | げんりょう | NGUYÊN LIỆU | Nguyên liệu (biến đổi chất) | お米から作られます（được làm từ gạo） |
-| 10 | 材料 | ざいりょう | TÀI LIỆU | Vật liệu (giữ nguyên hình chất) | 木で作られます（được làm bằng gỗ） |
-| 11 | 迷惑 | めいわく | MÊ HOẶC | Sự phiền phức | 迷惑をかけます（gây phiền phức） |
-| 12 | 災難 | さいなん | TAI NẠN | Chuyện xui xẻo, tai ương | それは災難でしたね（thật là xui xẻo quá nhỉ） |
+| 1 | 取られます | とられます | `tô-ra-rê-ma-sư` | Bị lấy mất | カラスにパンを取られました（bị quạ tha mất bánh） |
+| 2 | こぼします | こぼします | `kô-bô-shi-ma-sư` | Làm đổ, làm sánh | コーヒーをこぼされました（bị làm đổ cà phê lên） |
+| 3 | 噛みます | かみます | `ka-mi-ma-sư` | Cắn, nhai | 犬に噛まれました（bị chó cắn） |
+| 4 | 押します | おします | `ô-shi-ma-sư` | Xô đẩy, ấn | 後ろの人に押されました（bị người phía sau đẩy） |
+| 5 | 笑います | わらいます | `wa-ra-i-ma-sư` | Cười (nhạo) | みんなに笑われました（bị mọi người cười） |
+| 6 | 謝ります | あやまります | `a-ya-ma-ri-ma-sư` | Xin lỗi | 何度も謝られました（được/bị xin lỗi nhiều lần） |
+| 7 | 案内します | あんないします | `an-na-i-shi-ma-sư` | Hướng dẫn, dẫn đường | 駅まで案内しました（dẫn đường ra tới ga） |
+| 8 | 騒ぎます | さわぎます | `sa-wa-gi-ma-sư` | Làm ồn, ồn ào | 隣で騒がれました（bị hàng xóm làm ồn） |
+| 9 | 原料 | げんりょう | `gên-riô:` | Nguyên liệu (biến đổi chất) | お米から作られます（được làm từ gạo） |
+| 10 | 材料 | ざいりょう | `za-i-riô:` | Vật liệu (giữ nguyên hình chất) | 木で作られます（được làm bằng gỗ） |
+| 11 | 迷惑 | めいわく | `mê:-wa-kư` | Sự phiền phức | 迷惑をかけます（gây phiền phức） |
+| 12 | 災難 | さいなん | `sa-i-nan` | Chuyện xui xẻo, tai ương | それは災難でしたね（thật là xui xẻo quá nhỉ） |
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **笑** | ショウ / わら（う）・え（む） | TIẾU | Cười | 笑う（わらう）、笑顔（えがお） |
-| **泣** | キュウ / な（く） | KHẤP | Khóc | 泣く（なく）、泣き声（なきごえ） |
-| **怒** | ド / おこ（る） | NỘ | Tức giận | 怒る（おこる）、怒り（いかり） |
-| **謝** | シャ / あやま（る） | TẠ | Xin lỗi, cảm tạ | 謝る（あやまる）、感謝（かんしゃ） |
+| **笑** | ショウ / わら（う）・え（む） | `shô:, wa-ra-ư` | Cười | 笑う（わらう）、笑顔（えがお） |
+| **泣** | キュウ / な（く） | `kiư:, na-kư` | Khóc | 泣く（なく）、泣き声（なきごえ） |
+| **怒** | ド / おこ（る） | `dô, ô-kô-rư` | Tức giận | 怒る（おこる）、怒り（いかり） |
+| **謝** | シャ / あやま（る） | `sha, a-ya-ma-rư` | Xin lỗi, cảm tạ | 謝る（あやまる）、感謝（かんしゃ） |
 
 ---
 

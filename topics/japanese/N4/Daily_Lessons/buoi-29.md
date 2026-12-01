@@ -62,30 +62,30 @@
 
 ### A. Từ vựng chủ đề Bài 39 (Minna II)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | 安心します | あんしんします | AN TÂM | Yên tâm | それを聞いて安心しました（nghe vậy tôi yên tâm rồi） |
-| 2 | びっくりします | びっくりします | — | Giật mình, ngạc nhiên | ニュースを見てびっくりしました（xem tin xong giật mình） |
-| 3 | がっかりします | がっかりします | — | Thất vọng | 試験に落ちてがっかりしました（rớt thi nên thất vọng） |
-| 4 | 複雑（な） | ふくざつ（な） | PHỨC TẠP | Phức tạp | 説明が複雑で分からない（giải thích phức tạp nên không hiểu） |
-| 5 | 恥ずかしい | はずかしい | SỈ | Xấu hổ, ngại ngùng | 間違えて恥ずかしいです（làm sai nên ngại quá） |
-| 6 | 遅刻します | ちこくします | TRÌ KHẮC | Đi muộn | 会社に遅刻しました（đi làm muộn） |
-| 7 | 地震 | じしん | ĐỊA CHẤN | Động đất | 地震でビルが倒れました（nhà sập vì động đất） |
-| 8 | 台風 | たいふう | ĐÀI PHONG | Bão | 台風で木が倒れました（cây đổ vì bão） |
-| 9 | 火事 | かじ | HỎA SỰ | Hỏa hoạn, cháy | 火事で家が焼けました（nhà bị cháy vì hỏa hoạn） |
-| 10 | 事故 | じこ | SỰ CỐ | Tai nạn, sự cố | 事故で電車が遅れました（tàu trễ vì tai nạn） |
-| 11 | 途中 | とちゅう | ĐỒ TRUNG | Giữa đường, giữa chừng | 帰る途中で（trên đường về） |
-| 12 | 大勢 | おおぜい | ĐẠI THẾ | Đông người | 大勢の人が集まりました（đông người tụ tập） |
-| 13 | 助かります | たすかります | TRỢ | Đỡ quá, được cứu giúp | 手伝ってもらえて助かります（được giúp nên đỡ quá） |
+| 1 | 安心します | あんしんします | `an-shin-shi-ma-sư` | Yên tâm | それを聞いて安心しました（nghe vậy tôi yên tâm rồi） |
+| 2 | びっくりします | びっくりします | `bik-kư-ri-shi-ma-sư` | Giật mình, ngạc nhiên | ニュースを見てびっくりしました（xem tin xong giật mình） |
+| 3 | がっかりします | がっかりします | `gak-ka-ri-shi-ma-sư` | Thất vọng | 試験に落ちてがっかりしました（rớt thi nên thất vọng） |
+| 4 | 複雑（な） | ふくざつ（な） | `phư-kư-za-tsư-na` | Phức tạp | 説明が複雑で分からない（giải thích phức tạp nên không hiểu） |
+| 5 | 恥ずかしい | はずかしい | `ha-zư-ka-shi-i` | Xấu hổ, ngại ngùng | 間違えて恥ずかしいです（làm sai nên ngại quá） |
+| 6 | 遅刻します | ちこくします | `chi-kô-kư-shi-ma-sư` | Đi muộn | 会社に遅刻しました（đi làm muộn） |
+| 7 | 地震 | じしん | `ji-shin` | Động đất | 地震でビルが倒れました（nhà sập vì động đất） |
+| 8 | 台風 | たいふう | `ta-i-phư:` | Bão | 台風で木が倒れました（cây đổ vì bão） |
+| 9 | 火事 | かじ | `ka-ji` | Hỏa hoạn, cháy | 火事で家が焼けました（nhà bị cháy vì hỏa hoạn） |
+| 10 | 事故 | じこ | `ji-kô` | Tai nạn, sự cố | 事故で電車が遅れました（tàu trễ vì tai nạn） |
+| 11 | 途中 | とちゅう | `tô-chư:` | Giữa đường, giữa chừng | 帰る途中で（trên đường về） |
+| 12 | 大勢 | おおぜい | `ô:-zê:` | Đông người | 大勢の人が集まりました（đông người tụ tập） |
+| 13 | 助かります | たすかります | `ta-sư-ka-ri-ma-sư` | Đỡ quá, được cứu giúp | 手伝ってもらえて助かります（được giúp nên đỡ quá） |
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **安** | アン / やす（い） | AN | Yên tâm, rẻ | 安心（あんしん）、安全（あんぜん） |
-| **心** | シン / こころ | TÂM | Trái tim, tấm lòng | 安心（あんしん）、心配（しんぱい） |
-| **事** | ジ / こと | SỰ | Việc, sự việc | 事故（じこ）、火事（かじ）、仕事（しごと） |
-| **遅** | チ / おく（れる）・おそ（い） | TRÌ | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
+| **安** | アン / やす（い） | `an, ya-sư-i` | Yên tâm, rẻ | 安心（あんしん）、安全（あんぜん） |
+| **心** | シン / こころ | `shin, kô-kô-rô` | Trái tim, tấm lòng | 安心（あんしん）、心配（しんぱい） |
+| **事** | ジ / こと | `ji, kô-tô` | Việc, sự việc | 事故（じこ）、火事（かじ）、仕事（しごと） |
+| **遅** | チ / おく（れる）・おそ（い） | `chi, ô-kư-rê-rư` | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
 
 ---
 

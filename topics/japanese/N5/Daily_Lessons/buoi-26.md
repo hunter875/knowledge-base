@@ -67,29 +67,29 @@
 
 ### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 10 & Irodori — Căn phòng & Khu phố)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `へや` | 部屋 | BỘ ỐC | căn phòng | わたしの部屋（へや）（phòng của tôi） |
-| 2 | `ベッド` | — | — | cái giường | ベッドの下（した）（dưới gầm giường） |
-| 3 | `ほんだな` | 本棚 | BẢN BẰNG | giá sách | 部屋（へや）に本棚（ほんだな）があります（Trong phòng có giá sách） |
-| 4 | `れいぞうこ` | 冷蔵庫 | LÃNH TÀNG KHỐ | tủ lạnh | 冷蔵庫（れいぞうこ）の中（なか）（trong tủ lạnh） |
-| 5 | `こうえん` | 公園 | CÔNG VIÊN | công viên | 大（おお）きい公園（こうえん）（công viên lớn） |
-| 6 | `きっさてん` | 喫茶店 | KHIẾT TRÀ ĐIẾM | quán cà phê | 駅（えき）の前（まえ）の喫茶店（きっさてん）（quán cà phê trước ga） |
-| 7 | `ほんや` | 本屋 | BẢN ỐC | hiệu sách | スーパーの隣（となり）の本屋（ほんや）（hiệu sách cạnh siêu thị） |
-| 8 | `のりば` | 乗り場 | THỪA TRƯỜNG | bến đỗ, điểm đón xe | タクシー乗（の）り場（ば）（bến đón taxi） |
-| 9 | `ちか` | 地下 | ĐỊA HẠ | tầng hầm | 地下（ちか）１階（いっかい）（tầng hầm B1） |
-| 10 | `ひろい` | 広い | QUẢNG | rộng | 広（ひろ）い部屋（へや）（căn phòng rộng） |
-| 11 | `せまい` | 狭い | HIỆP | hẹp, chật | 少（すこ）し狭（せま）いです（hơi chật một chút） |
-| 12 | `〜や〜など` | — | — | ~ và ~ v.v. (liệt kê mẫu) | パンや牛乳（ぎゅうにゅう）など（bánh mì, sữa v.v.） |
+| 1 | `へや` | 部屋 | `hê-ya` | căn phòng | わたしの部屋（へや）（phòng của tôi） |
+| 2 | `ベッド` | — | `bêd-dô` | cái giường | ベッドの下（した）（dưới gầm giường） |
+| 3 | `ほんだな` | 本棚 | `hôn-da-na` | giá sách | 部屋（へや）に本棚（ほんだな）があります（Trong phòng có giá sách） |
+| 4 | `れいぞうこ` | 冷蔵庫 | `rê:-zô:-kô` | tủ lạnh | 冷蔵庫（れいぞうこ）の中（なか）（trong tủ lạnh） |
+| 5 | `こうえん` | 公園 | `kô:-ên` | công viên | 大（おお）きい公園（こうえん）（công viên lớn） |
+| 6 | `きっさてん` | 喫茶店 | `kis-sa-tên` | quán cà phê | 駅（えき）の前（まえ）の喫茶店（きっさてん）（quán cà phê trước ga） |
+| 7 | `ほんや` | 本屋 | `hôn-ya` | hiệu sách | スーパーの隣（となり）の本屋（ほんや）（hiệu sách cạnh siêu thị） |
+| 8 | `のりば` | 乗り場 | `nô-ri-ba` | bến đỗ, điểm đón xe | タクシー乗（の）り場（ば）（bến đón taxi） |
+| 9 | `ちか` | 地下 | `chi-ka` | tầng hầm | 地下（ちか）１階（いっかい）（tầng hầm B1） |
+| 10 | `ひろい` | 広い | `hi-rô-i` | rộng | 広（ひろ）い部屋（へや）（căn phòng rộng） |
+| 11 | `せまい` | 狭い | `sê-ma-i` | hẹp, chật | 少（すこ）し狭（せま）いです（hơi chật một chút） |
+| 12 | `〜や〜など` | — | `ya-na-dô` | ~ và ~ v.v. (liệt kê mẫu) | パンや牛乳（ぎゅうにゅう）など（bánh mì, sữa v.v.） |
 
 ### 2.2. Củng cố Kanji địa điểm & sinh hoạt (Ôn & Mở rộng Bài 10)
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **駅** | DỊCH | `えき` | — | nhà ga | 駅（えき）（nhà ga）、駅前（えきまえ）（trước nhà ga） |
-| **店** | ĐIẾM | `てん` | `みせ` | cửa hàng | 店（みせ）（cửa hàng）、喫茶店（きっさてん）（quán cà phê） |
-| **屋** | ỐC | `おく` | `や` | tiệm, nhà | 本屋（ほんや）（hiệu sách）、花屋（はなや）（tiệm hoa）、部屋（へや）（phòng） |
-| **間** | GIAN | `かん・けん` | `あいだ・ま` | khoảng, giữa | 間（あいだ）（ở giữa）、時間（じかん）（thời gian） |
+| **駅** | `ê-ki` | `えき` | — | nhà ga | 駅（えき）（nhà ga）、駅前（えきまえ）（trước nhà ga） |
+| **店** | `tên / mi-sê` | `てん` | `みせ` | cửa hàng | 店（みせ）（cửa hàng）、喫茶店（きっさてん）（quán cà phê） |
+| **屋** | `ô-kư / ya` | `おく` | `や` | tiệm, nhà | 本屋（ほんや）（hiệu sách）、花屋（はなや）（tiệm hoa）、部屋（へや）（phòng） |
+| **間** | `kan / a-i-da` | `かん・けん` | `あいだ・ま` | khoảng, giữa | 間（あいだ）（ở giữa）、時間（じかん）（thời gian） |
 
 ---
 

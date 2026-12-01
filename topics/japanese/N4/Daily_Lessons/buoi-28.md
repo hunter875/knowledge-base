@@ -67,29 +67,29 @@
 
 ### A. Từ vựng nối câu & kể chuyện (dùng khi đọc Tadoku & Retelling)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | ある日 | あるひ | NHẬT | Một ngày nọ | ある日、不思議なことがありました（một ngày nọ có chuyện kỳ lạ xảy ra） |
-| 2 | 奥 | おく | ÁO | Sâu bên trong | 森の奥（もりの おく — sâu trong rừng） |
-| 3 | 一生懸命 | いっしょうけんめい | NHẤT SINH HUYỀN MỆNH | Hết sức, chăm chỉ | 一生懸命作ります（làm hết sức mình） |
-| 4 | 広がります | ひろがります | QUẢNG | Lan tỏa, trải rộng | いい匂いが広がります（mùi thơm lan tỏa） |
-| 5 | 匂い | におい | — | Mùi (thường là mùi hương) | 甘い匂い（mùi ngọt ngào） |
-| 6 | せっかく | せっかく | — | Cất công, mãi mới... | せっかく作ったのに（cất công làm thế mà...） |
-| 7 | なんと | なんと | — | Vậy mà, không ngờ rằng | なんと、財布がありませんでした（không ngờ lại chẳng có ví） |
-| 8 | 手ぶら | てぶら | THỦ | Tay không | 手ぶらで行きます（đi tay không） |
-| 9 | びっくりします | びっくりします | — | Giật mình, ngạc nhiên | それを聞いてびっくりしました（nghe vậy tôi giật mình） |
-| 10 | 感動します | かんどうします | CẢM ĐỘNG | Cảm động | その話に感動しました（cảm động trước câu chuyện đó） |
-| 11 | 登場人物 | とうじょうじんぶつ | ĐĂNG TRƯỜNG NHÂN VẬT | Nhân vật xuất hiện | 登場人物は2人です（có 2 nhân vật） |
-| 12 | あらすじ | あらすじ | — | Tóm tắt cốt truyện | 物語のあらすじを話します（kể tóm tắt cốt truyện） |
+| 1 | ある日 | あるひ | `a-rư-hi` | Một ngày nọ | ある日、不思議なことがありました（một ngày nọ có chuyện kỳ lạ xảy ra） |
+| 2 | 奥 | おく | `ô-kư` | Sâu bên trong | 森の奥（もりの おく — sâu trong rừng） |
+| 3 | 一生懸命 | いっしょうけんめい | `is-shô:-kên-mê:` | Hết sức, chăm chỉ | 一生懸命作ります（làm hết sức mình） |
+| 4 | 広がります | ひろがります | `hi-rô-ga-ri-ma-sư` | Lan tỏa, trải rộng | いい匂いが広がります（mùi thơm lan tỏa） |
+| 5 | 匂い | におい | `ni-ô-i` | Mùi (thường là mùi hương) | 甘い匂い（mùi ngọt ngào） |
+| 6 | せっかく | せっかく | `sêk-ka-kư` | Cất công, mãi mới... | せっかく作ったのに（cất công làm thế mà...） |
+| 7 | なんと | なんと | `nan-tô` | Vậy mà, không ngờ rằng | なんと、財布がありませんでした（không ngờ lại chẳng có ví） |
+| 8 | 手ぶら | てぶら | `tê-bư-ra` | Tay không | 手ぶらで行きます（đi tay không） |
+| 9 | びっくりします | びっくりします | `bik-kư-ri-shi-ma-sư` | Giật mình, ngạc nhiên | それを聞いてびっくりしました（nghe vậy tôi giật mình） |
+| 10 | 感動します | かんどうします | `kan-dô:-shi-ma-sư` | Cảm động | その話に感動しました（cảm động trước câu chuyện đó） |
+| 11 | 登場人物 | とうじょうじんぶつ | `tô:-jô:-jin-bư-tsư` | Nhân vật xuất hiện | 登場人物は2人です（có 2 nhân vật） |
+| 12 | あらすじ | あらすじ | `a-ra-sư-ji` | Tóm tắt cốt truyện | 物語のあらすじを話します（kể tóm tắt cốt truyện） |
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **感** | カン | CẢM | Cảm giác, cảm động | 感動（かんどう）、感想（かんそう） |
-| **動** | ドウ / うご（く・かす） | ĐỘNG | Chuyển động | 動く（うごく）、動物（どうぶつ） |
-| **物** | ブツ・モツ / もの | VẬT | Đồ vật, câu chuyện | 物語（ものがたり）、動物（どうぶつ） |
-| **語** | ゴ / かた（る） | NGỮ | Ngôn ngữ, kể chuyện | 物語（ものがたり）、日本語（にほんご） |
+| **感** | カン | `kan` | Cảm giác, cảm động | 感動（かんどう）、感想（かんそう） |
+| **動** | ドウ / うご（く・かす） | `dô:, ư-gô-kư` | Chuyển động | 動く（うごく）、動物（どうぶつ） |
+| **物** | ブツ・モツ / もの | `bư-tsư` | Đồ vật, câu chuyện | 物語（ものがたり）、動物（どうぶつ） |
+| **語** | ゴ / かた（る） | `gô, ka-ta-rư` | Ngôn ngữ, kể chuyện | 物語（ものがたり）、日本語（にほんご） |
 
 ---
 

@@ -67,29 +67,29 @@
 
 > Xem thêm bảng biến âm chi tiết `本・匹・杯・冊` tại: [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `〜ほん（ぽん・ぼん）` | 〜本 | BẢN | ~ cái, chai, cây (vật dài) | ペンを３本（さんぼん）（3 cây bút）、ビールを１本（いっぽん）（1 chai bia） |
-| 2 | `〜さつ` | 〜冊 | SÁCH | ~ cuốn, quyển (sách, vở) | 本（ほん）を２冊（にさつ）買（か）います（mua 2 cuốn sách） |
-| 3 | `〜はい（ぱい・ばい）` | 〜杯 | BÔI | ~ cốc, ly, bát (đồ uống, cơm) | コーヒーを２杯（にはい）ください（cho 2 cốc cà phê） |
-| 4 | `きって` | 切手 | THIẾT THỦ | tem thư | 切手（きって）を５枚（ごまい）買（か）います（mua 5 con tem） |
-| 5 | `はがき` | — | — | bưu thiếp | はがきを１枚（いちまい）（1 tấm bưu thiếp） |
-| 6 | `ふうとう` | 封筒 | PHONG ĐỒNG | phong bì | 封筒（ふうとう）を買（か）います（mua phong bì） |
-| 7 | `にもつ` | 荷物 | HÀ VẬT | hành lý, bưu kiện | 荷物（にもつ）を送（おく）ります（gửi bưu kiện） |
-| 8 | `ふなびん` | 船便 | THUYỀN TIỆN | đường biển (gửi bưu điện) | 船便（ふなびん）で送（おく）ります（gửi đường biển） |
-| 9 | `こうくうびん` | 航空便 | HÀNG KHÔNG TIỆN | đường hàng không | 航空便（こうくうびん）でどのくらいかかりますか（gửi máy bay mất bao lâu?） |
-| 10 | `おねがいします` | お願いします | NGUYỆN | làm ơn cho tôi / nhờ anh | これを２つお願（ねが）いします（cho tôi 2 cái này） |
-| 11 | `おつり` | — | — | tiền thối, tiền thừa | ２００円（にひゃくえん）のおつりです（tiền thừa 200 yên ạ） |
-| 12 | `かしこまりました` | — | — | tôi đã rõ ạ (nhân viên nói) | はい、かしこまりました（vâng, tôi rõ rồi ạ） |
+| 1 | `〜ほん（ぽん・ぼん）` | 〜本 | `hôn-pôn, bôn` | ~ cái, chai, cây (vật dài) | ペンを３本（さんぼん）（3 cây bút）、ビールを１本（いっぽん）（1 chai bia） |
+| 2 | `〜さつ` | 〜冊 | `sa-tsư` | ~ cuốn, quyển (sách, vở) | 本（ほん）を２冊（にさつ）買（か）います（mua 2 cuốn sách） |
+| 3 | `〜はい（ぱい・ばい）` | 〜杯 | `ha-i-pa-i, ba-i` | ~ cốc, ly, bát (đồ uống, cơm) | コーヒーを２杯（にはい）ください（cho 2 cốc cà phê） |
+| 4 | `きって` | 切手 | `kit-tê` | tem thư | 切手（きって）を５枚（ごまい）買（か）います（mua 5 con tem） |
+| 5 | `はがき` | — | `ha-ga-ki` | bưu thiếp | はがきを１枚（いちまい）（1 tấm bưu thiếp） |
+| 6 | `ふうとう` | 封筒 | `phư:-tô:` | phong bì | 封筒（ふうとう）を買（か）います（mua phong bì） |
+| 7 | `にもつ` | 荷物 | `ni-mô-tsư` | hành lý, bưu kiện | 荷物（にもつ）を送（おく）ります（gửi bưu kiện） |
+| 8 | `ふなびん` | 船便 | `phư-na-bin` | đường biển (gửi bưu điện) | 船便（ふなびん）で送（おく）ります（gửi đường biển） |
+| 9 | `こうくうびん` | 航空便 | `kô:-kư:-bin` | đường hàng không | 航空便（こうくうびん）でどのくらいかかりますか（gửi máy bay mất bao lâu?） |
+| 10 | `おねがいします` | お願いします | `ô-nê-ga-i-shi-ma-sư` | làm ơn cho tôi / nhờ anh | これを２つお願（ねが）いします（cho tôi 2 cái này） |
+| 11 | `おつり` | — | `ô-tsư-ri` | tiền thối, tiền thừa | ２００円（にひゃくえん）のおつりです（tiền thừa 200 yên ạ） |
+| 12 | `かしこまりました` | — | `ka-shi-kô-ma-ri-ma-shi-ta` | tôi đã rõ ạ (nhân viên nói) | はい、かしこまりました（vâng, tôi rõ rồi ạ） |
 
 ### 2.2. Ôn & Củng cố Kanji số đếm và mua sắm (Bài 11)
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **本** | BẢN | `ほん` | `もと` | sách, vật dài, gốc | 本（ほん）（sách）、１本（いっぽん）（1 cây/chai）、日本（にほん）（Nhật Bản） |
-| **円** | VIÊN | `えん` | `まる（い）` | yên Nhật, hình tròn | １００円（ひゃくえん）（100 yên）、全部（ぜんぶ）で千円（せんえん） |
-| **買** | MÃI | `ばい` | `か（う）` | mua | 買（か）います（mua）、買（か）い物（もの）（việc mua sắm） |
-| **全** | TOÀN | `ぜん` | `まった（く）・すべ（て）` | toàn bộ | 全部（ぜんぶ）（toàn bộ）、全然（ぜんぜん）（hoàn toàn không） |
+| **本** | `hôn / mô-tô` | `ほん` | `もと` | sách, vật dài, gốc | 本（ほん）（sách）、１本（いっぽん）（1 cây/chai）、日本（にほん）（Nhật Bản） |
+| **円** | `ên / ma-rư-i` | `えん` | `まる（い）` | yên Nhật, hình tròn | １００円（ひゃくえん）（100 yên）、全部（ぜんぶ）で千円（せんえん） |
+| **買** | `ba-i / ka-ư` | `ばい` | `か（う）` | mua | 買（か）います（mua）、買（か）い物（もの）（việc mua sắm） |
+| **全** | `zên / mat-ta-kư` | `ぜん` | `まった（く）・すべ（て）` | toàn bộ | 全部（ぜんぶ）（toàn bộ）、全然（ぜんぜん）（hoàn toàn không） |
 
 ---
 

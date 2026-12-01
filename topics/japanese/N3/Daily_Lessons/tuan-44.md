@@ -33,49 +33,49 @@
 1. **Ôn lại:** `手段`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅだん** · Hán–Việt: **THỦ ĐOẠN** — Nghĩa: **phương tiện, đường lối, thước đo**
+Cách đọc: **しゅだん** · Phiên âm: `shư-dan` — Nghĩa: **phương tiện, đường lối, thước đo**
 </details>
 
 2. **Ôn lại:** `食欲`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょくよく** · Hán–Việt: **THỰC DỤC** — Nghĩa: **sự thèm ăn (đối với thực phẩm)**
+Cách đọc: **しょくよく** · Phiên âm: `shô-kư-yô-kư` — Nghĩa: **sự thèm ăn (đối với thực phẩm)**
 </details>
 
 3. **Ôn lại:** `睡眠`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すいみん** · Hán–Việt: **THỤY MIÊN** — Nghĩa: **ngủ**
+Cách đọc: **すいみん** · Phiên âm: `sư-i-min` — Nghĩa: **ngủ**
 </details>
 
 4. **Ôn lại:** `末`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すえ** · Hán–Việt: **MẠT** — Nghĩa: **sự kết thúc của bột**
+Cách đọc: **すえ** · Phiên âm: `sư-ê` — Nghĩa: **sự kết thúc của bột**
 </details>
 
 5. **Ôn lại:** `作法`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さほう** · Hán–Việt: **TÁC PHÁP** — Nghĩa: **cách cư xử, phép lịch sự, phép tắc**
+Cách đọc: **さほう** · Phiên âm: `sa-hô:` — Nghĩa: **cách cư xử, phép lịch sự, phép tắc**
 </details>
 
 6. **Ôn lại:** `幸せ`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しあわせ** · Hán–Việt: **HẠNH** — Nghĩa: **hạnh phúc, phước lành**
+Cách đọc: **しあわせ** · Phiên âm: `shi-a-wa-sê` — Nghĩa: **hạnh phúc, phước lành**
 </details>
 
 7. **Ôn lại:** `就職`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅうしょく** · Hán–Việt: **TỰU CHỨC** — Nghĩa: **tìm việc làm**
+Cách đọc: **しゅうしょく** · Phiên âm: `shư:-shô-kư` — Nghĩa: **tìm việc làm**
 </details>
 
 8. **Ôn lại:** `手術`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅじゅつ** · Hán–Việt: **THỦ THUẬT** — Nghĩa: **phẫu thuật**
+Cách đọc: **しゅじゅつ** · Phiên âm: `shư-jư-tsư` — Nghĩa: **phẫu thuật**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

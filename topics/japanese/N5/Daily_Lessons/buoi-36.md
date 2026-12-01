@@ -75,20 +75,20 @@
 
 ### 2.1. Tổng kết 12 Từ/Cụm dễ nhầm nhất Tuần 6
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Điểm phải nhớ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Điểm phải nhớ |
 |---:|---|---|---|---|---|
-| 1 | ほしい | 欲しい | DỤC | muốn có | Luôn đi với trợ từ **`が`** (`じかんが ほしい`) |
-| 2 | おなかが すきました | お腹が空きました | PHÚC KHÔNG | đói bụng rồi | Luôn dùng quá khứ `ました` |
-| 3 | のどが かわきました | 喉が渇きました | HẦU KHÁT | khát nước rồi | Luôn dùng quá khứ `ました` |
-| 4 | いきます (I*) | 行きます | HÀNH | đi | Ngoại lệ thể `て` → **`いって`** |
-| 5 | かえります (I) | 帰ります | QUY | về | Nhóm I → **`かえって`** (không phải `かえて`) |
-| 6 | はいります (I) | 入ります | NHẬP | vào | Nhóm I → **`はいって`** (`へやに はいります`) |
-| 7 | かります (II*) | 借ります | TÁ | mượn | Nhóm II đặc biệt → **`かりて`** |
-| 8 | かします (I) | 貸します | THẢI | cho mượn | Nhóm I → **`かして`** |
-| 9 | しって います | 知っています | TRI | biết | Phủ định là **`しりません`** |
-| 10 | すんで います | 住んでいます | TRÚ | đang sống | Luôn dùng trợ từ **`に`** (`とうきょうに`) |
-| 11 | けっこんして います | 結婚しています | KẾT HÔN | đã kết hôn | Phủ định: `けっこんして いません` (chưa kết hôn) |
-| 12 | うって います | 売っています | MẠI | có bán | `この みせで ふくを うって います` |
+| 1 | ほしい | 欲しい | `hô-shi-i` | muốn có | Luôn đi với trợ từ **`が`** (`じかんが ほしい`) |
+| 2 | おなかが すきました | お腹が空きました | `ô-na-ka-ga sư-ki-ma-shi-ta` | đói bụng rồi | Luôn dùng quá khứ `ました` |
+| 3 | のどが かわきました | 喉が渇きました | `nô-dô-ga ka-wa-ki-ma-shi-ta` | khát nước rồi | Luôn dùng quá khứ `ました` |
+| 4 | いきます (I*) | 行きます | `i-ki-ma-sư` | đi | Ngoại lệ thể `て` → **`いって`** |
+| 5 | かえります (I) | 帰ります | `ka-ê-ri-ma-sư` | về | Nhóm I → **`かえって`** (không phải `かえて`) |
+| 6 | はいります (I) | 入ります | `ha-i-ri-ma-sư` | vào | Nhóm I → **`はいって`** (`へやに はいります`) |
+| 7 | かります (II*) | 借ります | `ka-ri-ma-sư` | mượn | Nhóm II đặc biệt → **`かりて`** |
+| 8 | かします (I) | 貸します | `ka-shi-ma-sư` | cho mượn | Nhóm I → **`かして`** |
+| 9 | しって います | 知っています | `shit-tê i-ma-sư` | biết | Phủ định là **`しりません`** |
+| 10 | すんで います | 住んでいます | `sưn-dê i-ma-sư` | đang sống | Luôn dùng trợ từ **`に`** (`とうきょうに`) |
+| 11 | けっこんして います | 結婚しています | `kêk-kôn-shi-tê i-ma-sư` | đã kết hôn | Phủ định: `けっこんして いません` (chưa kết hôn) |
+| 12 | うって います | 売っています | `ưt-tê i-ma-sư` | có bán | `この みせで ふくを うって います` |
 
 ### 2.2. Bài Test Tốc độ: 20 Động từ "bẫy" sang thể `て` (Hoàn thành trong 60 giây)
 

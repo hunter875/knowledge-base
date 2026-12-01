@@ -66,20 +66,20 @@
 
 ### 2.1. Bảng 10 ngày đặc biệt trong tháng (`1日 → 10日`) & Từ vựng lịch trình
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ thực tế |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ thực tế |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | ついたち / ふつか | 1日 / 2日 | NHẤT / NHỊ NHẬT | ngày 1 / ngày 2 | 1月（いちがつ） 1日に 帰ります *(về vào 1/1)* |
-| 2 | みっか / よっか | 3日 / 4日 | TAM / TỨ NHẬT | ngày 3 / ngày 4 | 4月（しがつ） 4日に 来ました *(đến vào 4/4)* |
-| 3 | いつか / むいか | 5日 / 6日 | NGŨ / LỤC NHẬT | ngày 5 / ngày 6 | 5月（ごがつ） 5日は 休みです *(5/5 là ngày nghỉ)* |
-| 4 | なのか / ようか | 7日 / 8日 | THẤT / BÁT NHẬT | ngày 7 / ngày 8 | 7月（しちがつ） 7日 *(ngày 7 tháng 7)* |
-| 5 | ここのか / とおか | 9日 / 10日 | CỬU / THẬP NHẬT | ngày 9 / ngày 10 | 9月（くがつ） 10日 *(ngày 10 tháng 9)* |
-| 6 | じゅうよっか / はつか | 14日 / 20日 | THẬP TỨ / NHỊ THẬP | ngày 14 / ngày 20 | 20日（はつか）に 戻（もど）ります / 帰ります *(về ngày 20)* |
-| 7 | にじゅうよっか / なんにち | 24日 / 何日 | NHỊ THẬP TỨ / HÀ NHẬT | ngày 24 / ngày mấy | きょうは 何月（なんがつ） 何日（なんにち）ですか *(hôm nay mùng mấy tháng mấy?)* |
-| 8 | たんじょうび | 誕生日 | ĐẢN SINH NHẬT | sinh nhật | 誕生日は 10月（じゅうがつ） 2日です *(sinh nhật là 2/10)* |
-| 9 | いつ | — | — | khi nào | いつ 国（くに）へ 帰りますか *(khi nào về nước?)* |
-| 10 | つぎの | 次の | THỨ | tiếp theo | 次の 駅（えき） *(ga tiếp theo)* |
-| 11 | ふつう / きゅうこう / とっきゅう | 普通 / 急行 / 特急 | PHỔ THÔNG / CẤP HÀNH / ĐẶC CẤP | tàu thường / tốc hành / tốc hành đặc biệt | 急行で 行きます *(đi bằng tàu tốc hành)* |
-| 12 | ～ばんせん | ～番線 | PHIÊN TUYẾN | sân ga số ~ | 3番線（さんばんせん）から 出（で）ます / 3番線です *(ở sân ga số 3)* |
+| 1 | ついたち / ふつか | 1日 / 2日 | `tsư-i-ta-chi, phư-tsư-ka` | ngày 1 / ngày 2 | 1月（いちがつ） 1日に 帰ります *(về vào 1/1)* |
+| 2 | みっか / よっか | 3日 / 4日 | `mik-ka, yôk-ka` | ngày 3 / ngày 4 | 4月（しがつ） 4日に 来ました *(đến vào 4/4)* |
+| 3 | いつか / むいか | 5日 / 6日 | `i-tsư-ka, mư-i-ka` | ngày 5 / ngày 6 | 5月（ごがつ） 5日は 休みです *(5/5 là ngày nghỉ)* |
+| 4 | なのか / ようか | 7日 / 8日 | `na-nô-ka, yô:-ka` | ngày 7 / ngày 8 | 7月（しちがつ） 7日 *(ngày 7 tháng 7)* |
+| 5 | ここのか / とおか | 9日 / 10日 | `kô-kô-nô-ka, tô:-ka` | ngày 9 / ngày 10 | 9月（くがつ） 10日 *(ngày 10 tháng 9)* |
+| 6 | じゅうよっか / はつか | 14日 / 20日 | `jư:-yôk-ka, ha-tsư-ka` | ngày 14 / ngày 20 | 20日（はつか）に 戻（もど）ります / 帰ります *(về ngày 20)* |
+| 7 | にじゅうよっか / なんにち | 24日 / 何日 | `ni-jư:-yôk-ka, nan-ni-chi` | ngày 24 / ngày mấy | きょうは 何月（なんがつ） 何日（なんにち）ですか *(hôm nay mùng mấy tháng mấy?)* |
+| 8 | たんじょうび | 誕生日 | `tan-jô:-bi` | sinh nhật | 誕生日は 10月（じゅうがつ） 2日です *(sinh nhật là 2/10)* |
+| 9 | いつ | — | `i-tsư` | khi nào | いつ 国（くに）へ 帰りますか *(khi nào về nước?)* |
+| 10 | つぎの | 次の | `tsư-gi-nô` | tiếp theo | 次の 駅（えき） *(ga tiếp theo)* |
+| 11 | ふつう / きゅうこう / とっきゅう | 普通 / 急行 / 特急 | `phư-tsư:, kiư:-kô:, tôk-kiư:` | tàu thường / tốc hành / tốc hành đặc biệt | 急行で 行きます *(đi bằng tàu tốc hành)* |
+| 12 | ～ばんせん | ～番線 | `~ban-sên` | sân ga số ~ | 3番線（さんばんせん）から 出（で）ます / 3番線です *(ở sân ga số 3)* |
 
 > **Cảnh báo dễ nhầm:** Tháng 4 (`しがつ`), Tháng 7 (`しちがつ`), Tháng 9 (`くがつ`). Ngày 4 (`よっか`), Ngày 8 (`ようか`) — phân biệt rõ âm ngắt `っ` ở ngày 4 và trường âm `う` ở ngày 8!
 

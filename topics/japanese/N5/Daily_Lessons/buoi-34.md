@@ -80,18 +80,18 @@
 
 ### 2.1. Từ vựng bổ trợ Bài 14 (Nhóm động từ giao tiếp đời thường)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | みせます (II) | 見せます | KIẾN | cho xem | しゃしんを みせて ください (cho tôi xem ảnh) |
-| 2 | おしえます (II) | 教えます | GIÁO | dạy, chỉ (đường, địa chỉ) | じゅうしょを おしえて ください (chỉ tôi địa chỉ) |
-| 3 | すわります (I) | 座ります | TỌA | ngồi | ここに すわって ください (mời ngồi ở đây) |
-| 4 | たちます (I) | 立ちます | LẬP | đứng | たって ください (hãy đứng lên) |
-| 5 | はいります (I) | 入ります | NHẬP | bước vào | きっさてんに はいります (vào quán cà phê) |
-| 6 | でます (II) | 出ます | XUẤT | đi ra | へやを でます (ra khỏi phòng) |
-| 7 | コピーします (III) | — | — | photo, sao chép | しりょうを コピーします (photo tài liệu) |
-| 8 | じゅうしょ | 住所 | TRÚ SỞ | địa chỉ | じゅうしょを かきます (viết địa chỉ) |
-| 9 | ちず | 地図 | ĐỊA ĐỒ | bản đồ | ちずを みます (xem bản đồ) |
-| 10 | しお / さとう | 塩 / 砂糖 | DIÊM / SA ĐƯỜNG | muối / đường | しおを とって ください (lấy giùm muối) |
+| 1 | みせます (II) | 見せます | `mi-sê-ma-sư` | cho xem | しゃしんを みせて ください (cho tôi xem ảnh) |
+| 2 | おしえます (II) | 教えます | `ô-shi-ê-ma-sư` | dạy, chỉ (đường, địa chỉ) | じゅうしょを おしえて ください (chỉ tôi địa chỉ) |
+| 3 | すわります (I) | 座ります | `sư-wa-ri-ma-sư` | ngồi | ここに すわって ください (mời ngồi ở đây) |
+| 4 | たちます (I) | 立ちます | `ta-chi-ma-sư` | đứng | たって ください (hãy đứng lên) |
+| 5 | はいります (I) | 入ります | `ha-i-ri-ma-sư` | bước vào | きっさてんに はいります (vào quán cà phê) |
+| 6 | でます (II) | 出ます | `dê-ma-sư` | đi ra | へやを でます (ra khỏi phòng) |
+| 7 | コピーします (III) | — | `kô-pi:-shi-ma-sư` | photo, sao chép | しりょうを コピーします (photo tài liệu) |
+| 8 | じゅうしょ | 住所 | `jư:-shô` | địa chỉ | じゅうしょを かきます (viết địa chỉ) |
+| 9 | ちず | 地図 | `chi-zư` | bản đồ | ちずを みます (xem bản đồ) |
+| 10 | しお / さとう | 塩 / 砂糖 | `shi-ô, sa-tô:` | muối / đường | しおを とって ください (lấy giùm muối) |
 
 ### 2.2. Thử thách Tốc độ: 50 Động từ N5 → Thể `て` (Bấm giờ 2 phút/vòng!)
 

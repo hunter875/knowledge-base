@@ -33,25 +33,25 @@
 1. **Ôn lại:** `参考`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さんこう** · Hán–Việt: **THAM KHẢO** — Nghĩa: **tham khảo, tư vấn**
+Cách đọc: **さんこう** · Phiên âm: `san-kô:` — Nghĩa: **tham khảo, tư vấn**
 </details>
 
 2. **Ôn lại:** `住宅`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅうたく** · Hán–Việt: **TRÚ TRẠCH** — Nghĩa: **cư dân, nhà ở**
+Cách đọc: **じゅうたく** · Phiên âm: `jư:-ta-kư` — Nghĩa: **cư dân, nhà ở**
 </details>
 
 3. **Ôn lại:** `進学`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんがく** · Hán–Việt: **TIẾN HỌC** — Nghĩa: **vào đại học**
+Cách đọc: **しんがく** · Phiên âm: `shin-ga-kư` — Nghĩa: **vào đại học**
 </details>
 
 4. **Ôn lại:** `進歩`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんぽ** · Hán–Việt: **TIẾN BỘ** — Nghĩa: **cải thiện, tiến bộ, phát triển**
+Cách đọc: **しんぽ** · Phiên âm: `shin-pô` — Nghĩa: **cải thiện, tiến bộ, phát triển**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

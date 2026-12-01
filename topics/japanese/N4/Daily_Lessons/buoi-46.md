@@ -79,29 +79,29 @@ Chuyên gia nói rằng "Điều quan trọng là uống nước đều đặn t
 
 ### 2.1. Từ vựng đọc báo *NHK Easy* & Kể lại tin tức (12 cụm)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **ニュース** | `ニュース` | - | tin tức, bản tin | ニュースによると *(theo bản tin thì...)* |
-| 2 | **記事** | `きじ` | KÝ SỰ | bài báo | 短い記事を読む *(đọc bài báo ngắn)* |
-| 3 | **調査する** | `ちょうさする` | ĐIỀU TRA | khảo sát, điều tra | 会社が調査する *(công ty khảo sát)* |
-| 4 | **発表する** | `はっぴょうする` | PHÁT BIỂU | công bố, phát biểu | 結果を発表する *(công bố kết quả)* |
-| 5 | **専門家** | `せんもんか` | CHUYÊN MÔN GIA | chuyên gia | 専門家の意見 *(ý kiến của chuyên gia)* |
-| 6 | **増える** | `ふえる` | TĂNG | tăng lên (tự động từ) | 観光客が増える *(khách du lịch tăng lên)* |
-| 7 | **減る** | `へる` | GIẢM | giảm xuống (tự động từ) | 人口が減る *(dân số giảm xuống)* |
-| 8 | **値段** | `ねだん` | TRỊ ĐOẠN | giá cả | 値段が上がる *(giá tăng lên)* |
-| 9 | **人気がある** | `にんきがある` | NHÂN KHÍ | được ưa chuộng, nổi tiếng | 若者に人気がある *(được giới trẻ ưa chuộng)* |
-| 10 | **売れる** | `うれる` | MẠI | bán chạy (tự động từ) | 本がよく売れている *(sách đang bán rất chạy)* |
-| 11 | **関係** | `かんけい` | QUAN HỆ | mối liên hệ, quan hệ | 健康と関係がある *(có liên quan đến sức khỏe)* |
-| 12 | **最近** | `さいきん` | TỐI CẬN | dạo gần đây | 最近のニュース *(tin tức gần đây)* |
+| 1 | **ニュース** | `ニュース` | `niư:-sư` | tin tức, bản tin | ニュースによると *(theo bản tin thì...)* |
+| 2 | **記事** | `きじ` | `ki-ji` | bài báo | 短い記事を読む *(đọc bài báo ngắn)* |
+| 3 | **調査する** | `ちょうさする` | `chô:-sa-sư-rư` | khảo sát, điều tra | 会社が調査する *(công ty khảo sát)* |
+| 4 | **発表する** | `はっぴょうする` | `hap-piô:-sư-rư` | công bố, phát biểu | 結果を発表する *(công bố kết quả)* |
+| 5 | **専門家** | `せんもんか` | `sên-môn-ka` | chuyên gia | 専門家の意見 *(ý kiến của chuyên gia)* |
+| 6 | **増える** | `ふえる` | `phư-ê-rư` | tăng lên (tự động từ) | 観光客が増える *(khách du lịch tăng lên)* |
+| 7 | **減る** | `へる` | `hê-rư` | giảm xuống (tự động từ) | 人口が減る *(dân số giảm xuống)* |
+| 8 | **値段** | `ねだん` | `nê-dan` | giá cả | 値段が上がる *(giá tăng lên)* |
+| 9 | **人気がある** | `にんきがある` | `nin-ki-ga:-rư` | được ưa chuộng, nổi tiếng | 若者に人気がある *(được giới trẻ ưa chuộng)* |
+| 10 | **売れる** | `うれる` | `ư-rê-rư` | bán chạy (tự động từ) | 本がよく売れている *(sách đang bán rất chạy)* |
+| 11 | **関係** | `かんけい` | `kan-kê:` | mối liên hệ, quan hệ | 健康と関係がある *(có liên quan đến sức khỏe)* |
+| 12 | **最近** | `さいきん` | `sa-i-kin` | dạo gần đây | 最近のニュース *(tin tức gần đây)* |
 
 ### 2.2. Kanji mục tiêu (4 chữ N4 — Hay gặp trên *NHK Easy*)
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **発** | **PHÁT** | 9 | `はつ・ほつ` | - | 発表 (`はっぴょう`), 出発 (`しゅっぱつ`), 発見 (`はっけん`) |
-| **表** | **BIỂU** | 8 | `ひょう` | `おもて, あらわ.す` | 発表 (`はっぴょう`), 表 (`おもて`) |
-| **記** | **KÝ** | 10 | `き` | `しる.す` | 記事 (`きじ`), 日記 (`にっき`), 記入 (`きにゅう`) |
-| **専** | **CHUYÊN** | 9 | `せん` | `もっぱ.ら` | 専門家 (`せんもんか`), 専門 (`せんもん`) |
+| **発** | `ha-tsư` | 9 | `はつ・ほつ` | - | 発表 (`はっぴょう`), 出発 (`しゅっぱつ`), 発見 (`はっけん`) |
+| **表** | `hiô: / ô-mô-tê` | 8 | `ひょう` | `おもて, あらわ.す` | 発表 (`はっぴょう`), 表 (`おもて`) |
+| **記** | `ki / shi-rư-sư` | 10 | `き` | `しる.す` | 記事 (`きじ`), 日記 (`にっき`), 記入 (`きにゅう`) |
+| **専** | `sên / môp-pa-ra` | 9 | `せん` | `もっぱ.ら` | 専門家 (`せんもんか`), 専門 (`せんもん`) |
 
 ---
 

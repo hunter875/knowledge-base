@@ -60,29 +60,29 @@
 
 ### A. 12 Cụm từ vựng trọng tâm Minna Bài 28
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 売(う)れます | うれます | MẠI | Bán chạy | パンがよく売(う)れる (Bánh mì bán rất chạy) |
-| 2 | 踊(おど)ります | おどります | DŨNG | Nhảy múa, khiêu vũ | 音楽(おんがく)に合(あ)わせて踊(おど)る (Nhảy theo nhạc) |
-| 3 | かみます | かみます | — | Nhai, cắn | よくかんで食(た)べる (Nhai kỹ khi ăn) |
-| 4 | 選(えら)びます | えらびます | TUYỂN | Chọn lựa | プレゼントを選(えら)ぶ (Chọn quà) |
-| 5 | 通(かよ)います | かよいます | THÔNG | Đi lại đều đặn (đi học/làm) | 大学(だいがく)に通(かよ)う (Đi học đại học) |
-| 6 | メモします | めもします | — | Ghi chú | 大切(たいせつ)なことをメモする (Ghi chú điều quan trọng) |
-| 7 | まじめな | まじめな | — | Nghiêm túc, chăm chỉ | まじめな学生(がくせい) (Học sinh chăm chỉ) |
-| 8 | 熱心(ねっしん)な | ねっしんな | NHIỆT TÂM | Nhiệt tình, say mê | 熱心(ねっしん)に勉強(べんきょう)する (Học tập say mê) |
-| 9 | 偉(えら)い | えらい | VĨ | Giỏi giang, vĩ đại, đáng khen | アルバイトしながら勉強(べんきょう)して偉(えら)いね (Vừa làm thêm vừa học thật đáng khen) |
-| 10 | ちょうどいい | ちょうどいい | — | Vừa vặn, vừa đúng lúc | 大きさ(おおきさ)がちょうどいい (Kích cỡ vừa vặn) |
-| 11 | 景色(けしき) | けしき | CẢNH SẮC | Phong cảnh | 景色(けしき)がきれい (Phong cảnh đẹp) |
-| 12 | それに・それで | それに / それで | — | Hơn nữa / Vì thế | 安(やす)いし、それにおいしい (Vừa rẻ, hơn nữa lại ngon) |
+| 1 | 売(う)れます | うれます | `ư-rê-ma-sư` | Bán chạy | パンがよく売(う)れる (Bánh mì bán rất chạy) |
+| 2 | 踊(おど)ります | おどります | `ô-dô-ri-ma-sư` | Nhảy múa, khiêu vũ | 音楽(おんがく)に合(あ)わせて踊(おど)る (Nhảy theo nhạc) |
+| 3 | かみます | かみます | `ka-mi-ma-sư` | Nhai, cắn | よくかんで食(た)べる (Nhai kỹ khi ăn) |
+| 4 | 選(えら)びます | えらびます | `ê-ra-bi-ma-sư` | Chọn lựa | プレゼントを選(えら)ぶ (Chọn quà) |
+| 5 | 通(かよ)います | かよいます | `ka-yô-i-ma-sư` | Đi lại đều đặn (đi học/làm) | 大学(だいがく)に通(かよ)う (Đi học đại học) |
+| 6 | メモします | めもします | `mê-mô-shi-ma-sư` | Ghi chú | 大切(たいせつ)なことをメモする (Ghi chú điều quan trọng) |
+| 7 | まじめな | まじめな | `ma-ji-mê-na` | Nghiêm túc, chăm chỉ | まじめな学生(がくせい) (Học sinh chăm chỉ) |
+| 8 | 熱心(ねっしん)な | ねっしんな | `nês-shin-na` | Nhiệt tình, say mê | 熱心(ねっしん)に勉強(べんきょう)する (Học tập say mê) |
+| 9 | 偉(えら)い | えらい | `ê-ra-i` | Giỏi giang, vĩ đại, đáng khen | アルバイトしながら勉強(べんきょう)して偉(えら)いね (Vừa làm thêm vừa học thật đáng khen) |
+| 10 | ちょうどいい | ちょうどいい | `chô:-dô-i-i` | Vừa vặn, vừa đúng lúc | 大きさ(おおきさ)がちょうどいい (Kích cỡ vừa vặn) |
+| 11 | 景色(けしき) | けしき | `kê-shi-ki` | Phong cảnh | 景色(けしき)がきれい (Phong cảnh đẹp) |
+| 12 | それに・それで | それに / それで | `sô-rê-ni, sô-rê-dê` | Hơn nữa / Vì thế | 安(やす)いし、それにおいしい (Vừa rẻ, hơn nữa lại ngon) |
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :---: | :--- | :--- | :--- |
-| **売** | MẠI | バイ | う(る)・う(れる) | 売(う)る (bán), 売(う)れる (bán chạy), 売店(ばいてん) (quầy bán hàng) |
-| **選** | TUYỂN | セン | えら(ぶ) | 選(えら)ぶ (chọn), 選手(せんしゅ) (tuyển thủ) |
-| **通** | THÔNG | ツウ | とお(る)・かよ(う) | 通(かよ)う (đi lại thường xuyên), 通勤(つうきん) (đi làm), 通(とお)る (đi qua) |
-| **景** | CẢNH | ケイ | — | 景色(けしき) (phong cảnh), 風景(ふうけい) (phong cảnh) |
+| **売** | `ba-i / ư-rư` | バイ | う(る)・う(れる) | 売(う)る (bán), 売(う)れる (bán chạy), 売店(ばいてん) (quầy bán hàng) |
+| **選** | `sên / ê-ra-bư` | セン | えら(ぶ) | 選(えら)ぶ (chọn), 選手(せんしゅ) (tuyển thủ) |
+| **通** | `tsư: / tô:-rư` | ツウ | とお(る)・かよ(う) | 通(かよ)う (đi lại thường xuyên), 通勤(つうきん) (đi làm), 通(とお)る (đi qua) |
+| **景** | `kê:` | ケイ | — | 景色(けしき) (phong cảnh), 風景(ふうけい) (phong cảnh) |
 
 ---
 

@@ -72,27 +72,27 @@
 
 ### B. Từ vựng bổ trợ & cụm hay đi kèm điều kiện
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | 交差点 | こうさてん | GIAO XOA ĐIỂM | Ngã tư | 交差点を右へ曲がります（rẽ phải ở ngã tư） |
-| 2 | 信号 | しんごう | TÍN HIỆU | Đèn giao thông | 信号を渡ります（しんごうを わたります — băng qua đèn tín hiệu） |
-| 3 | 角 | かど | GIÁC | Góc đường | あの角を曲がります（rẽ ở góc đường kia） |
-| 4 | 橋 | はし | KIỀU | Cây cầu | 橋を渡ります（はしを わたります — qua cầu） |
-| 5 | 故障 | こしょう | CỐ CHƯỚNG | Sự hỏng hóc | 故障しています（đang bị hỏng） |
-| 6 | 具合 | ぐあい | CỤ HỢP | Tình trạng (sức khỏe/máy) | 体の具合が悪い（không khỏe trong người） |
-| 7 | 申し込み | もうしこみ | THÂN NHẬP | Việc đăng ký | 申し込みを締め切ります（đóng đơn đăng ký） |
-| 8 | 連絡します | れんらくします | LIÊN LẠC | Liên lạc | 着いたら連絡します（tới nơi sẽ liên lạc） |
-| 9 | 相談します | そうだんします | TƯƠNG ĐÀM | Thảo luận, hỏi ý kiến | 先生に相談します（hỏi ý kiến thầy/cô） |
-| 10 | 役に立ちます | やくにたちます | DỊCH LẬP | Có ích, hữu dụng | 仕事に役に立ちます（có ích cho công việc） |
+| 1 | 交差点 | こうさてん | `kô:-sa-tên` | Ngã tư | 交差点を右へ曲がります（rẽ phải ở ngã tư） |
+| 2 | 信号 | しんごう | `shin-gô:` | Đèn giao thông | 信号を渡ります（しんごうを わたります — băng qua đèn tín hiệu） |
+| 3 | 角 | かど | `ka-dô` | Góc đường | あの角を曲がります（rẽ ở góc đường kia） |
+| 4 | 橋 | はし | `ha-shi` | Cây cầu | 橋を渡ります（はしを わたります — qua cầu） |
+| 5 | 故障 | こしょう | `kô-shô:` | Sự hỏng hóc | 故障しています（đang bị hỏng） |
+| 6 | 具合 | ぐあい | `gư-a-i` | Tình trạng (sức khỏe/máy) | 体の具合が悪い（không khỏe trong người） |
+| 7 | 申し込み | もうしこみ | `mô:-shi-kô-mi` | Việc đăng ký | 申し込みを締め切ります（đóng đơn đăng ký） |
+| 8 | 連絡します | れんらくします | `rên-ra-kư-shi-ma-sư` | Liên lạc | 着いたら連絡します（tới nơi sẽ liên lạc） |
+| 9 | 相談します | そうだんします | `sô:-dan-shi-ma-sư` | Thảo luận, hỏi ý kiến | 先生に相談します（hỏi ý kiến thầy/cô） |
+| 10 | 役に立ちます | やくにたちます | `ya-kư-ni-ta-chi-ma-sư` | Có ích, hữu dụng | 仕事に役に立ちます（có ích cho công việc） |
 
 ### C. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **正** | セイ・ショウ / ただ（しい） | CHÍNH | Đúng, ngay thẳng | 正しい（ただしい）、正月（しょうがつ） |
-| **変** | ヘン / か（わる）・か（える） | BIẾN | Thay đổi, kỳ lạ | 変わる（かわる）、大変（たいへん） |
-| **治** | ジ・チ / なお（る）・なお（す） | TRỊ | Chữa trị, khỏi bệnh | 治る（なおる）、政治（せいじ） |
-| **直** | チョク / なお（る）・すぐ | TRỰC | Sửa chữa, ngay lập tức | 直る（なおる）、直接（ちょくせつ） |
+| **正** | セイ・ショウ / ただ（しい） | `sê:` | Đúng, ngay thẳng | 正しい（ただしい）、正月（しょうがつ） |
+| **変** | ヘン / か（わる）・か（える） | `hên, ka-wa-rư` | Thay đổi, kỳ lạ | 変わる（かわる）、大変（たいへん） |
+| **治** | ジ・チ / なお（る）・なお（す） | `ji` | Chữa trị, khỏi bệnh | 治る（なおる）、政治（せいじ） |
+| **直** | チョク / なお（る）・すぐ | `chô-kư, na-ô-rư` | Sửa chữa, ngay lập tức | 直る（なおる）、直接（ちょくせつ） |
 
 ---
 

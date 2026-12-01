@@ -65,29 +65,29 @@
 
 ### 2.1. Từ vựng Thực chiến (Miêu tả cảm nhận & Irodori E2 Bài 3–4)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **雰囲気** | `ふんいき` | PHÂN VI KHÍ | bầu không khí, không gian quán | 雰囲気が いい 店（みせ） (quán có không gian dễ chịu) |
-| 2 | **人気がある** | `にんきがある` | NHÂN KHÍ | nổi tiếng, được ưa chuộng | 若者（わかもの）に 人気がある (được giới trẻ ưa chuộng) |
-| 3 | **混む** | `こむ` | HỖN | đông đúc, tắc nghẽn | 週末（しゅうまつ）は 混みそうだ (cuối tuần có vẻ sẽ đông) |
-| 4 | **咲く** | `さく` | TIẾU | nở (hoa) | もうすぐ 桜（さくら）が 咲きそうだ (hoa anh đào sắp nở rồi) |
-| 5 | **梅雨** | `つゆ` | MAI VŨ | mùa mưa (tháng 6 ở Nhật) | 梅雨の 季節（きせつ）は 雨が多い (mùa mưa hay có mưa) |
-| 6 | **紅葉** | `こうよう` | HỒNG DIỆP | lá đỏ (mùa thu) | 秋（あき）に 紅葉を 見（み）に行く (đi ngắm lá đỏ vào mùa thu) |
-| 7 | **優しい** | `やさしい` | ƯU | hiền lành, dịu dàng | 優しそうな 先生（せんせい） (thầy giáo trông có vẻ hiền) |
-| 8 | **厳しい** | `きびしい` | NGHIÊM | nghiêm khắc | ちょっと 厳しそうな 部長（ぶちょう） (trưởng phòng trông hơi nghiêm) |
-| 9 | **退屈な** | `たいくつな` | THOÁI KHUẤT | buồn chán | 退屈そうに して いる (trông có vẻ đang buồn chán) |
-| 10 | **残念な** | `ざんねんな` | TÀN NIỆM | đáng tiếc | 残念そうな 顔（かお）を する (làm vẻ mặt đầy tiếc nuối) |
-| 11 | **柔らかい** | `やわらかい` | NHU | mềm (thịt, bánh) | 柔らかそうな お肉（にく） (miếng thịt trông có vẻ mềm) |
-| 12 | **ガソリン** | `ガソリン` | - | xăng | ガソリンが なくなりそうだ (sắp hết xăng rồi) |
+| 1 | **雰囲気** | `ふんいき` | `phưn-i-ki` | bầu không khí, không gian quán | 雰囲気が いい 店（みせ） (quán có không gian dễ chịu) |
+| 2 | **人気がある** | `にんきがある` | `nin-ki-ga:-rư` | nổi tiếng, được ưa chuộng | 若者（わかもの）に 人気がある (được giới trẻ ưa chuộng) |
+| 3 | **混む** | `こむ` | `kô-mư` | đông đúc, tắc nghẽn | 週末（しゅうまつ）は 混みそうだ (cuối tuần có vẻ sẽ đông) |
+| 4 | **咲く** | `さく` | `sa-kư` | nở (hoa) | もうすぐ 桜（さくら）が 咲きそうだ (hoa anh đào sắp nở rồi) |
+| 5 | **梅雨** | `つゆ` | `tsư-yư` | mùa mưa (tháng 6 ở Nhật) | 梅雨の 季節（きせつ）は 雨が多い (mùa mưa hay có mưa) |
+| 6 | **紅葉** | `こうよう` | `kô:-yô:` | lá đỏ (mùa thu) | 秋（あき）に 紅葉を 見（み）に行く (đi ngắm lá đỏ vào mùa thu) |
+| 7 | **優しい** | `やさしい` | `ya-sa-shi-i` | hiền lành, dịu dàng | 優しそうな 先生（せんせい） (thầy giáo trông có vẻ hiền) |
+| 8 | **厳しい** | `きびしい` | `ki-bi-shi-i` | nghiêm khắc | ちょっと 厳しそうな 部長（ぶちょう） (trưởng phòng trông hơi nghiêm) |
+| 9 | **退屈な** | `たいくつな` | `ta-i-kư-tsư-na` | buồn chán | 退屈そうに して いる (trông có vẻ đang buồn chán) |
+| 10 | **残念な** | `ざんねんな` | `zan-nên-na` | đáng tiếc | 残念そうな 顔（かお）を する (làm vẻ mặt đầy tiếc nuối) |
+| 11 | **柔らかい** | `やわらかい` | `ya-wa-ra-ka-i` | mềm (thịt, bánh) | 柔らかそうな お肉（にく） (miếng thịt trông có vẻ mềm) |
+| 12 | **ガソリン** | `ガソリン` | `ga-sô-rin` | xăng | ガソリンが なくなりそうだ (sắp hết xăng rồi) |
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **季** | QUÝ | `き` | - | Mùa — 季節（きせつ: mùa）, 四季（しき: bốn mùa） |
-| **節** | TIẾT | `せつ, せち` | `ふし` | Tiết khí, dịp — 季節（きせつ: mùa）, 調節（ちょうせつ: điều chỉnh） |
-| **優** | ƯU | `ゆう` | `やさ.しい, すぐ.れる` | Dịu dàng, ưu tú — 優しい（やさしい: hiền lành）, 優秀（ゆうしゅう: ưu tú） |
-| **厳** | NGHIÊM | `げん, ごん` | `きび.しい, おごそ.か` | Nghiêm khắc — 厳しい（きびしい: nghiêm khắc） |
+| **季** | `ki` | `き` | - | Mùa — 季節（きせつ: mùa）, 四季（しき: bốn mùa） |
+| **節** | `sê-tsư / phư-shi` | `せつ, せち` | `ふし` | Tiết khí, dịp — 季節（きせつ: mùa）, 調節（ちょうせつ: điều chỉnh） |
+| **優** | `yư: / ya-sa-shi-i` | `ゆう` | `やさ.しい, すぐ.れる` | Dịu dàng, ưu tú — 優しい（やさしい: hiền lành）, 優秀（ゆうしゅう: ưu tú） |
+| **厳** | `gên / ki-bi-shi-i` | `げん, ごん` | `きび.しい, おごそ.か` | Nghiêm khắc — 厳しい（きびしい: nghiêm khắc） |
 
 ---
 

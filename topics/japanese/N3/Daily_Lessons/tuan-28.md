@@ -33,49 +33,49 @@
 1. **Ôn lại:** `直に`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じかに** · Hán–Việt: **TRỰC** — Nghĩa: **ngay lập tức, sẵn sàng, trực tiếp**
+Cách đọc: **じかに** · Phiên âm: `ji-ka-ni` — Nghĩa: **ngay lập tức, sẵn sàng, trực tiếp**
 </details>
 
 2. **Ôn lại:** `直`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じき** · Hán–Việt: **TRỰC** — Nghĩa: **ngay lập tức, sớm, không lâu nữa**
+Cách đọc: **じき** · Phiên âm: `ji-ki` — Nghĩa: **ngay lập tức, sớm, không lâu nữa**
 </details>
 
 3. **Ôn lại:** `事情`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じじょう** · Hán–Việt: **SỰ TÌNH** — Nghĩa: **hoàn cảnh, lý do**
+Cách đọc: **じじょう** · Phiên âm: `ji-jô:` — Nghĩa: **hoàn cảnh, lý do**
 </details>
 
 4. **Ôn lại:** `主婦`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅふ** · Hán–Việt: **CHỦ PHỤ** — Nghĩa: **bà nội trợ**
+Cách đọc: **しゅふ** · Phiên âm: `shư-phư` — Nghĩa: **bà nội trợ**
 </details>
 
 5. **Ôn lại:** `賛成`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さんせい** · Hán–Việt: **TÁN THÀNH** — Nghĩa: **sự chấp thuận, thỏa thuận**
+Cách đọc: **さんせい** · Phiên âm: `san-sê:` — Nghĩa: **sự chấp thuận, thỏa thuận**
 </details>
 
 6. **Ôn lại:** `示す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しめす** · Hán–Việt: **THỊ** — Nghĩa: **biểu thị**
+Cách đọc: **しめす** · Phiên âm: `shi-mê-sư` — Nghĩa: **biểu thị**
 </details>
 
 7. **Ôn lại:** `種類`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅるい** · Hán–Việt: **CHỦNG LOẠI** — Nghĩa: **chủng loại, đa dạng**
+Cách đọc: **しゅるい** · Phiên âm: `shư-rư-i` — Nghĩa: **chủng loại, đa dạng**
 </details>
 
 8. **Ôn lại:** `情報`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じょうほう** · Hán–Việt: **TÌNH BÁO** — Nghĩa: **thông tin**
+Cách đọc: **じょうほう** · Phiên âm: `jô:-hô:` — Nghĩa: **thông tin**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

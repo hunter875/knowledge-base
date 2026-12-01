@@ -80,31 +80,31 @@
 
 ### 2.1. Từ vựng Minna Bài 16 theo cụm dùng ngay
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | のります (I) | 乗ります | THỪA | lên (xe, tàu) | でんしゃ**に** のります (lên tàu điện) |
-| 2 | おります (II*) | 降ります | GIÁNG | xuống (xe, tàu) | バス**を** おります (xuống xe buýt) |
-| 3 | のりかえます (II) | 乗り換えます | THỪA HOÁN | chuyển (tàu, xe) | えきで でんしゃに のりかえます (chuyển tàu ở ga) |
-| 4 | あびます (II*) | 浴びます | DỤC | tắm (vòi sen) | シャワーを あびます (tắm vòi sen) |
-| 5 | いれます (II) | 入れます | NHẬP | bỏ vào, cho vào | かばんに ほんを いれます (bỏ sách vào cặp) |
-| 6 | だします (I) | 出します | XUẤT | lấy ra, nộp | おかねを だします (rút/lấy tiền ra) |
-| 7 | おろします (I) | 下ろします | HẠ | rút (tiền) | ぎんこうで おかねを おろします (rút tiền ở ngân hàng) |
-| 8 | はいります (I) | 入ります | NHẬP | vào (trường học) | だいがくに はいります (vào đại học) |
-| 9 | でます (II) | 出ます | XUẤT | tốt nghiệp, ra khỏi | だいがくを でます (tốt nghiệp đại học) |
-| 10 | おします (I) | 押します | ÁP | ấn, bấm (nút) | ボタンを おします (bấm nút) |
-| 11 | わかい | 若い | NHƯỢC | trẻ | わかい ひと (người trẻ) |
-| 12 | ながい / みじかい | 長い / 短い | TRƯỜNG / ĐOẢN | dài / ngắn | かみが ながいです (tóc dài) |
-| 13 | あかるい / くらい | 明るい / 暗い | MINH / ÁM | sáng / tối | あかるい へや (căn phòng sáng sủa) |
-| 14 | どうやって | — | — | bằng cách nào | どうやって いきますか (đi bằng cách nào?) |
+| 1 | のります (I) | 乗ります | `nô-ri-ma-sư` | lên (xe, tàu) | でんしゃ**に** のります (lên tàu điện) |
+| 2 | おります (II*) | 降ります | `ô-ri-ma-sư` | xuống (xe, tàu) | バス**を** おります (xuống xe buýt) |
+| 3 | のりかえます (II) | 乗り換えます | `nô-ri-ka-ê-ma-sư` | chuyển (tàu, xe) | えきで でんしゃに のりかえます (chuyển tàu ở ga) |
+| 4 | あびます (II*) | 浴びます | `a-bi-ma-sư` | tắm (vòi sen) | シャワーを あびます (tắm vòi sen) |
+| 5 | いれます (II) | 入れます | `i-rê-ma-sư` | bỏ vào, cho vào | かばんに ほんを いれます (bỏ sách vào cặp) |
+| 6 | だします (I) | 出します | `da-shi-ma-sư` | lấy ra, nộp | おかねを だします (rút/lấy tiền ra) |
+| 7 | おろします (I) | 下ろします | `ô-rô-shi-ma-sư` | rút (tiền) | ぎんこうで おかねを おろします (rút tiền ở ngân hàng) |
+| 8 | はいります (I) | 入ります | `ha-i-ri-ma-sư` | vào (trường học) | だいがくに はいります (vào đại học) |
+| 9 | でます (II) | 出ます | `dê-ma-sư` | tốt nghiệp, ra khỏi | だいがくを でます (tốt nghiệp đại học) |
+| 10 | おします (I) | 押します | `ô-shi-ma-sư` | ấn, bấm (nút) | ボタンを おします (bấm nút) |
+| 11 | わかい | 若い | `wa-ka-i` | trẻ | わかい ひと (người trẻ) |
+| 12 | ながい / みじかい | 長い / 短い | `na-ga-i, mi-ji-ka-i` | dài / ngắn | かみが ながいです (tóc dài) |
+| 13 | あかるい / くらい | 明るい / 暗い | `a-ka-rư-i, kư-ra-i` | sáng / tối | あかるい へや (căn phòng sáng sủa) |
+| 14 | どうやって | — | `dô:-yat-tê` | bằng cách nào | どうやって いきますか (đi bằng cách nào?) |
 
 ### 2.2. Kanji mục tiêu hôm nay (`学・校・本・語`)
 
-| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| Kanji | Phiên âm Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
 |---|---|---|---|---|
-| **学** | HỌC | ガク | まな（ぶ） | học — **大学**（だいがく: đại học）, **学生**（がくせい: học sinh/sinh viên） |
-| **校** | HIỆU | コウ | — | trường học — **学校**（がっこう: trường học）, **高校**（こうこう: trường cấp 3） |
-| **本** | BẢN | ホン | もと | sách, gốc — **本**（ほん: sách）, **日本**（にほん: Nhật Bản） |
-| **語** | NGỮ | ゴ | かた（る） | ngôn ngữ — **日本語**（にほんご: tiếng Nhật）, **英語**（えいご: tiếng Anh） |
+| **学** | `ga-kư / ma-na-bư` | ガク | まな（ぶ） | học — **大学**（だいがく: đại học）, **学生**（がくせい: học sinh/sinh viên） |
+| **校** | `kô:` | コウ | — | trường học — **学校**（がっこう: trường học）, **高校**（こうこう: trường cấp 3） |
+| **本** | `hôn / mô-tô` | ホン | もと | sách, gốc — **本**（ほん: sách）, **日本**（にほん: Nhật Bản） |
+| **語** | `gô / ka-ta-rư` | ゴ | かた（る） | ngôn ngữ — **日本語**（にほんご: tiếng Nhật）, **英語**（えいご: tiếng Anh） |
 
 ---
 

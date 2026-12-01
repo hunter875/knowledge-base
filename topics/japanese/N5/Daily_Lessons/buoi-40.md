@@ -61,29 +61,29 @@
 
 ### 2.1. Từ vựng chủ đề Quy định công ty & trường học (Minna Bài 17)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `おぼえます` | 覚えます | GIÁC | nhớ, ghi nhớ | ルールを覚えます (nhớ quy định) |
-| 2 | `わすれます` | 忘れます | VONG | quên | 傘（かさ）を忘れます (quên ô) |
-| 3 | `なくします` | なくします | - | làm mất | 鍵（かぎ）をなくします (làm mất chìa khóa) |
-| 4 | `はらいます` | 払います | PHẤT | trả tiền, thanh toán | カードで払います (trả bằng thẻ) |
-| 5 | `かえします` | 返します | PHẢN | trả lại (đồ mượn) | 図書館（としょかん）へ本を返します (trả sách cho thư viện) |
-| 6 | `でかけます` | 出かけます | XUẤT | ra ngoài | 朝（あさ）8時に出かけます (ra ngoài lúc 8h sáng) |
-| 7 | `ぬぎます` | 脱ぎます | THOÁT | cởi (giày, áo) | ここで靴（くつ）を脱ぎます (cởi giày ở đây) |
-| 8 | `もっていきます` | 持って行きます | TRÌ HÀNH | mang đi | 弁当（べんとう）を持って行きます (mang cơm hộp đi) |
-| 9 | `ざんぎょうします` | 残業します | TÀN NGHIỆP | làm thêm giờ, tăng ca | 今日（きょう）は残業しなければなりません (hôm nay phải tăng ca) |
-| 10 | `しゅっちょうします` | 出張します | XUẤT TRƯƠNG | đi công tác | 来週（らいしゅう）大阪（おおさか）へ出張します (tuần sau đi công tác Osaka) |
-| 11 | `たいせつ（な）` | 大切（な） | ĐẠI THIẾT | quan trọng, quý giá | 大切なパスポート (hộ chiếu quan trọng) |
-| 12 | `きんえん` | 禁煙 | CẤM YÊN | cấm hút thuốc | この部屋（へや）は禁煙です (phòng này cấm hút thuốc) |
+| 1 | `おぼえます` | 覚えます | `ô-bô-ê-ma-sư` | nhớ, ghi nhớ | ルールを覚えます (nhớ quy định) |
+| 2 | `わすれます` | 忘れます | `wa-sư-rê-ma-sư` | quên | 傘（かさ）を忘れます (quên ô) |
+| 3 | `なくします` | なくします | `na-kư-shi-ma-sư` | làm mất | 鍵（かぎ）をなくします (làm mất chìa khóa) |
+| 4 | `はらいます` | 払います | `ha-ra-i-ma-sư` | trả tiền, thanh toán | カードで払います (trả bằng thẻ) |
+| 5 | `かえします` | 返します | `ka-ê-shi-ma-sư` | trả lại (đồ mượn) | 図書館（としょかん）へ本を返します (trả sách cho thư viện) |
+| 6 | `でかけます` | 出かけます | `dê-ka-kê-ma-sư` | ra ngoài | 朝（あさ）8時に出かけます (ra ngoài lúc 8h sáng) |
+| 7 | `ぬぎます` | 脱ぎます | `nư-gi-ma-sư` | cởi (giày, áo) | ここで靴（くつ）を脱ぎます (cởi giày ở đây) |
+| 8 | `もっていきます` | 持って行きます | `môt-tê:-ki-ma-sư` | mang đi | 弁当（べんとう）を持って行きます (mang cơm hộp đi) |
+| 9 | `ざんぎょうします` | 残業します | `zan-giô:-shi-ma-sư` | làm thêm giờ, tăng ca | 今日（きょう）は残業しなければなりません (hôm nay phải tăng ca) |
+| 10 | `しゅっちょうします` | 出張します | `shưt-chô:-shi-ma-sư` | đi công tác | 来週（らいしゅう）大阪（おおさか）へ出張します (tuần sau đi công tác Osaka) |
+| 11 | `たいせつ（な）` | 大切（な） | `ta-i-sê-tsư-na` | quan trọng, quý giá | 大切なパスポート (hộ chiếu quan trọng) |
+| 12 | `きんえん` | 禁煙 | `kin-ên` | cấm hút thuốc | この部屋（へや）は禁煙です (phòng này cấm hút thuốc) |
 
 ### 2.2. Kanji mục tiêu buổi học
 
-| Kanji | Hán–Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| Kanji | Phiên âm Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :---: | :---: | :--- | :--- | :--- |
-| **忘** | VONG | 7 | `ぼう` | `わす.れる` | 忘れる (`わすれる`: quên), 忘れ物 (`わすれもの`: đồ bỏ quên) |
-| **返** | PHẢN | 7 | `へん` | `かえ.す` | 返す (`かえす`: trả lại), 返事 (`へんじ`: hồi âm) |
-| **払** | PHẤT | 5 | `ふつ` | `はら.う` | 払う (`はらう`: trả tiền), 支払う (`しはらう`: chi trả) |
-| **禁** | CẤM | 13 | `きん` | - | 禁煙 (`きんえん`: cấm hút thuốc), 禁止 (`きんし`: nghiêm cấm) |
+| **忘** | `bô: / wa-sư-rê-rư` | 7 | `ぼう` | `わす.れる` | 忘れる (`わすれる`: quên), 忘れ物 (`わすれもの`: đồ bỏ quên) |
+| **返** | `hên / ka-ê-sư` | 7 | `へん` | `かえ.す` | 返す (`かえす`: trả lại), 返事 (`へんじ`: hồi âm) |
+| **払** | `phư-tsư / ha-ra-ư` | 5 | `ふつ` | `はら.う` | 払う (`はらう`: trả tiền), 支払う (`しはらう`: chi trả) |
+| **禁** | `kin` | 13 | `きん` | - | 禁煙 (`きんえん`: cấm hút thuốc), 禁止 (`きんし`: nghiêm cấm) |
 
 ---
 

@@ -62,29 +62,29 @@
 
 ### A. 12 Cụm từ vựng đời sống (Minna Bài 26 + Irodori E1 Bài 1)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 引(ひ)っ越(こ)します | ひっこします | DẪN VIỆT | Chuyển nhà | 東京(とうきょう)に引(ひ)っ越(こ)す (Chuyển nhà đến Tokyo) |
-| 2 | 困(こま)ります | こまります | KHỐN | Gặp khó khăn, bối rối | 困(こま)ったことがある (Có chuyện khó khăn) |
-| 3 | 出(だ)し方(かた) | だしかた | XUẤT PHƯƠNG | Cách mang ra / đổ rác | ごみの出(だ)し方(かた) (Cách vứt rác) |
-| 4 | 燃(も)えないごみ | もえないごみ | NHIÊN | Rác không cháy được | 燃(も)えないごみを分(わ)ける (Phân loại rác không cháy được) |
-| 5 | 瓶(びん)・缶(かん) | びん・かん | BÌNH / QUÁN | Chai thủy tinh / Lon | 瓶(びん)と缶(かん)は別(べつ)に捨(す)てる (Vứt riêng chai và lon) |
-| 6 | 電池(でんち) | でんち | ĐIỆN TRÌ | Pin | 古(ふる)い電池(でんち) (Pin cũ) |
-| 7 | 管理人(かんりにん) | かんりにん | QUẢN LÝ NHÂN | Người quản lý (tòa nhà) | マンションの管理人(かんりにん) (Bác quản lý chung cư) |
-| 8 | 隣(となり) | となり | LÂN | Bên cạnh, hàng xóm | 隣(となり)の部屋(へや) (Phòng bên cạnh) |
-| 9 | 助(たす)かります | たすかります | TRỢ | May quá / Được giúp đỡ | ありがとうございます、助(たす)かりました (Cảm ơn, bạn giúp tôi nhiều quá) |
-| 10 | 故障(こしょう) | こしょう | CỐ CHƯỚNG | Hỏng hóc (máy móc) | エアコンの故障(こしょう) (Điều hòa bị hỏng) |
-| 11 | 修理(しゅうり)します | しゅうりします | TU LÝ | Sửa chữa | パソコンを修理(しゅうり)に出(だ)す (Mang máy tính đi sửa) |
-| 12 | 相談(そうだん)します | そうだんします | TƯƠNG ĐÀM | Bàn bạc, xin tư vấn | 先生(せんせい)に相談(そうだん)する (Hỏi ý kiến / tư vấn thầy cô) |
+| 1 | 引(ひ)っ越(こ)します | ひっこします | `hik-kô-shi-ma-sư` | Chuyển nhà | 東京(とうきょう)に引(ひ)っ越(こ)す (Chuyển nhà đến Tokyo) |
+| 2 | 困(こま)ります | こまります | `kô-ma-ri-ma-sư` | Gặp khó khăn, bối rối | 困(こま)ったことがある (Có chuyện khó khăn) |
+| 3 | 出(だ)し方(かた) | だしかた | `da-shi-ka-ta` | Cách mang ra / đổ rác | ごみの出(だ)し方(かた) (Cách vứt rác) |
+| 4 | 燃(も)えないごみ | もえないごみ | `mô-ê-na-i-gô-mi` | Rác không cháy được | 燃(も)えないごみを分(わ)ける (Phân loại rác không cháy được) |
+| 5 | 瓶(びん)・缶(かん) | びん・かん | `bin, kan` | Chai thủy tinh / Lon | 瓶(びん)と缶(かん)は別(べつ)に捨(す)てる (Vứt riêng chai và lon) |
+| 6 | 電池(でんち) | でんち | `dên-chi` | Pin | 古(ふる)い電池(でんち) (Pin cũ) |
+| 7 | 管理人(かんりにん) | かんりにん | `kan-ri-nin` | Người quản lý (tòa nhà) | マンションの管理人(かんりにん) (Bác quản lý chung cư) |
+| 8 | 隣(となり) | となり | `tô-na-ri` | Bên cạnh, hàng xóm | 隣(となり)の部屋(へや) (Phòng bên cạnh) |
+| 9 | 助(たす)かります | たすかります | `ta-sư-ka-ri-ma-sư` | May quá / Được giúp đỡ | ありがとうございます、助(たす)かりました (Cảm ơn, bạn giúp tôi nhiều quá) |
+| 10 | 故障(こしょう) | こしょう | `kô-shô:` | Hỏng hóc (máy móc) | エアコンの故障(こしょう) (Điều hòa bị hỏng) |
+| 11 | 修理(しゅうり)します | しゅうりします | `shư:-ri-shi-ma-sư` | Sửa chữa | パソコンを修理(しゅうり)に出(だ)す (Mang máy tính đi sửa) |
+| 12 | 相談(そうだん)します | そうだんします | `sô:-dan-shi-ma-sư` | Bàn bạc, xin tư vấn | 先生(せんせい)に相談(そうだん)する (Hỏi ý kiến / tư vấn thầy cô) |
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :---: | :--- | :--- | :--- |
-| **住** | TRÚ | ジュウ | す(む) | 住所(じゅうしょ) (địa chỉ), 住(す)む (sống) |
-| **転** | CHUYỂN | テン | ころ(がる) | 自転車(じてんしゃ) (xe đạp), 運転(うんてん) (lái xe) |
-| **運** | VẬN | ウン | はこ(ぶ) | 運動(うんどう) (vận động), 運転(うんてん) (lái xe), 運(はこ)ぶ (vận chuyển) |
-| **動** | ĐỘNG | ドウ | うご(く) | 運動会(うんどうかい) (hội thao), 動物(どうぶつ) (động vật), 動(うご)く (chuyển động) |
+| **住** | `jư: / sư-mư` | ジュウ | す(む) | 住所(じゅうしょ) (địa chỉ), 住(す)む (sống) |
+| **転** | `tên / kô-rô-ga-rư` | テン | ころ(がる) | 自転車(じてんしゃ) (xe đạp), 運転(うんてん) (lái xe) |
+| **運** | `ưn / ha-kô-bư` | ウン | はこ(ぶ) | 運動(うんどう) (vận động), 運転(うんてん) (lái xe), 運(はこ)ぶ (vận chuyển) |
+| **動** | `dô: / ư-gô-kư` | ドウ | うご(く) | 運動会(うんどうかい) (hội thao), 動物(どうぶつ) (động vật), 動(うご)く (chuyển động) |
 
 ---
 

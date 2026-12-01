@@ -77,29 +77,29 @@
 
 ### B. 12 Cụm từ vựng trọng tâm Tuần 17 (Bài 37–39)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | 褒められます | ほめられます | BAO | Được khen | 先生に褒められました（được thầy khen） |
-| 2 | 叱られます | しかられます | SẤT | Bị mắng | 親に叱られました（bị bố mẹ mắng） |
-| 3 | 招待されます | しょうたいされます | CHIÊU ĐÃI | Được mời | 結婚式に招待されました（được mời đám cưới） |
-| 4 | 踏まれます | ふまれます | ĐẠP | Bị giẫm lên | 足を踏まれました（bị giẫm vào chân） |
-| 5 | 育てます | そだてます | DỤC | Trồng, nuôi | 花を育てるのが好き（thích trồng hoa） |
-| 6 | 電源 | でんげん | ĐIỆN NGUYÊN | Nguồn điện | 電源を切るのを忘れた（quên tắt nguồn） |
-| 7 | 入院／退院 | にゅういん／たいいん | NHẬP/THOÁI VIỆN | Nhập viện / Xuất viện | 退院したのを知っていますか（biết chuyện đã xuất viện chưa） |
-| 8 | 安心します | あんしんします | AN TÂM | Yên tâm | 声を聞いて安心した（nghe giọng nên yên tâm） |
-| 9 | がっかりします | がっかりします | — | Thất vọng | 試合に負けてがっかりした（thua trận nên thất vọng） |
-| 10 | 遅刻します | ちこくします | TRÌ KHẮC | Đi muộn | 事故で遅刻しました（đi muộn vì tai nạn） |
-| 11 | 途中 | とちゅう | ĐỒ TRUNG | Giữa đường | 帰る途中で会った（gặp trên đường về） |
-| 12 | 季節の変わり目 | きせつの かわりめ | QUÝ TIẾT | Giao mùa | 季節の変わり目なので（vì đang giao mùa nên...） |
+| 1 | 褒められます | ほめられます | `hô-mê-ra-rê-ma-sư` | Được khen | 先生に褒められました（được thầy khen） |
+| 2 | 叱られます | しかられます | `shi-ka-ra-rê-ma-sư` | Bị mắng | 親に叱られました（bị bố mẹ mắng） |
+| 3 | 招待されます | しょうたいされます | `shô:-ta-i-sa-rê-ma-sư` | Được mời | 結婚式に招待されました（được mời đám cưới） |
+| 4 | 踏まれます | ふまれます | `phư-ma-rê-ma-sư` | Bị giẫm lên | 足を踏まれました（bị giẫm vào chân） |
+| 5 | 育てます | そだてます | `sô-da-tê-ma-sư` | Trồng, nuôi | 花を育てるのが好き（thích trồng hoa） |
+| 6 | 電源 | でんげん | `dên-gên` | Nguồn điện | 電源を切るのを忘れた（quên tắt nguồn） |
+| 7 | 入院／退院 | にゅういん／たいいん | `niư:-in-ta-i-in` | Nhập viện / Xuất viện | 退院したのを知っていますか（biết chuyện đã xuất viện chưa） |
+| 8 | 安心します | あんしんします | `an-shin-shi-ma-sư` | Yên tâm | 声を聞いて安心した（nghe giọng nên yên tâm） |
+| 9 | がっかりします | がっかりします | `gak-ka-ri-shi-ma-sư` | Thất vọng | 試合に負けてがっかりした（thua trận nên thất vọng） |
+| 10 | 遅刻します | ちこくします | `chi-kô-kư-shi-ma-sư` | Đi muộn | 事故で遅刻しました（đi muộn vì tai nạn） |
+| 11 | 途中 | とちゅう | `tô-chư:` | Giữa đường | 帰る途中で会った（gặp trên đường về） |
+| 12 | 季節の変わり目 | きせつの かわりめ | `ki-sê-tsư-nô ka-wa-ri-mê` | Giao mùa | 季節の変わり目なので（vì đang giao mùa nên...） |
 
 ### C. Ôn 4 Kanji trọng tâm Tuần 17
 
-| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **建** | ケン / た（てる） | KIẾN | Xây dựng | 建てる（たてる）、建物（たてもの） |
-| **忘** | ボウ / わす（れる） | VONG | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
-| **感** | カン | CẢM | Cảm giác | 感動（かんどう）、感想（かんそう） |
-| **遅** | チ / おく（れる）・おそ（い） | TRÌ | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
+| **建** | ケン / た（てる） | `kên, ta-tê-rư` | Xây dựng | 建てる（たてる）、建物（たてもの） |
+| **忘** | ボウ / わす（れる） | `bô:, wa-sư-rê-rư` | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
+| **感** | カン | `kan` | Cảm giác | 感動（かんどう）、感想（かんそう） |
+| **遅** | チ / おく（れる）・おそ（い） | `chi, ô-kư-rê-rư` | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
 
 ---
 

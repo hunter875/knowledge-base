@@ -67,32 +67,32 @@
 
 ### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 8 — Miêu tả thành phố & món ăn)
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `まち` | 町 | ĐINH | thành phố, thị trấn | にぎやかな町（まち）（thành phố náo nhiệt） |
-| 2 | `たべもの` | 食べ物 | THỰC VẬT | đồ ăn, thức ăn | ベトナムの食べ物（たべもの）（đồ ăn Việt Nam） |
-| 3 | `ところ` | 所 | SỞ | nơi, chỗ | 静（しず）かな所（ところ）（nơi yên tĩnh） |
-| 4 | `せいかつ` | 生活 | SINH HOẠT | cuộc sống, sinh hoạt | 日本（にほん）の生活（せいかつ）（cuộc sống ở Nhật） |
-| 5 | `にぎやか（な）` | — | — | náo nhiệt, đông vui | 東京（とうきょう）はにぎやかです（Tokyo rất náo nhiệt） |
-| 6 | `ゆうめい（な）` | 有名 | HỮU DANH | nổi tiếng | 有名（ゆうめい）な料理（りょうり）（món ăn nổi tiếng） |
-| 7 | `しんせつ（な）` | 親切 | THÂN THIẾT | thân thiện, tốt bụng | 親切（しんせつ）な人（ひと）（người tốt bụng） |
-| 8 | `べんり（な）` | 便利 | TIỆN LỢI | tiện lợi | 便利（べんり）な町（まち）（thành phố tiện lợi） |
-| 9 | `おいしい` | — | — | ngon | とてもおいしいです（rất ngon） |
-| 10 | `からい` | 辛い | TÂN | cay | 少（すこ）し辛（から）いです（hơi cay một chút） |
-| 11 | `あまい` | 甘い | CAM | ngọt | 甘（あま）いケーキ（bánh ngọt） |
-| 12 | `どう` | — | — | như thế nào | 日本（にほん）の生活（せいかつ）はどうですか（Cuộc sống ở Nhật thế nào?） |
-| 13 | `どんな` | — | — | như thế nào (+ Danh từ) | どんな町（まち）ですか（Là thành phố như thế nào?） |
-| 14 | `そして` | — | — | và, hơn nữa | 安（やす）いです。そして、おいしいです（Rẻ. Và ngon nữa） |
+| 1 | `まち` | 町 | `ma-chi` | thành phố, thị trấn | にぎやかな町（まち）（thành phố náo nhiệt） |
+| 2 | `たべもの` | 食べ物 | `ta-bê-mô-nô` | đồ ăn, thức ăn | ベトナムの食べ物（たべもの）（đồ ăn Việt Nam） |
+| 3 | `ところ` | 所 | `tô-kô-rô` | nơi, chỗ | 静（しず）かな所（ところ）（nơi yên tĩnh） |
+| 4 | `せいかつ` | 生活 | `sê:-ka-tsư` | cuộc sống, sinh hoạt | 日本（にほん）の生活（せいかつ）（cuộc sống ở Nhật） |
+| 5 | `にぎやか（な）` | — | `ni-gi-ya-ka-na` | náo nhiệt, đông vui | 東京（とうきょう）はにぎやかです（Tokyo rất náo nhiệt） |
+| 6 | `ゆうめい（な）` | 有名 | `yư:-mê:-na` | nổi tiếng | 有名（ゆうめい）な料理（りょうり）（món ăn nổi tiếng） |
+| 7 | `しんせつ（な）` | 親切 | `shin-sê-tsư-na` | thân thiện, tốt bụng | 親切（しんせつ）な人（ひと）（người tốt bụng） |
+| 8 | `べんり（な）` | 便利 | `bên-ri-na` | tiện lợi | 便利（べんり）な町（まち）（thành phố tiện lợi） |
+| 9 | `おいしい` | — | `ô-i-shi-i` | ngon | とてもおいしいです（rất ngon） |
+| 10 | `からい` | 辛い | `ka-ra-i` | cay | 少（すこ）し辛（から）いです（hơi cay một chút） |
+| 11 | `あまい` | 甘い | `a-ma-i` | ngọt | 甘（あま）いケーキ（bánh ngọt） |
+| 12 | `どう` | — | `dô:` | như thế nào | 日本（にほん）の生活（せいかつ）はどうですか（Cuộc sống ở Nhật thế nào?） |
+| 13 | `どんな` | — | `dôn-na` | như thế nào (+ Danh từ) | どんな町（まち）ですか（Là thành phố như thế nào?） |
+| 14 | `そして` | — | `sô-shi-tê` | và, hơn nữa | 安（やす）いです。そして、おいしいです（Rẻ. Và ngon nữa） |
 
 ### 2.2. Ôn & Củng cố Kanji mục tiêu (Bài 8 — Cặp tính chất & Địa điểm)
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **大** | ĐẠI | `だい・たい` | `おお（きい）` | lớn | 大（おお）きい（lớn）、大学（だいがく）（đại học） |
-| **小** | TIỂU | `しょう` | `ちい（さい）` | nhỏ | 小（ちい）さい（nhỏ）、小学校（しょうがっこう）（trường tiểu học） |
-| **新** | TÂN | `しん` | `あたら（しい）` | mới | 新（あたら）しい（mới）、新聞（しんぶん）（báo chí） |
-| **古** | CỔ | `こ` | `ふる（い）` | cũ, cổ | 古（ふる）い（cũ）、古本（ふるほん）（sách cũ） |
-| **町** | ĐINH | `ちょう` | `まち` | thị trấn, khu phố | 町（まち）（thành phố/thị trấn）、町長（ちょうちょう）（thị trưởng） |
+| **大** | `da-i / ô:-ki-i` | `だい・たい` | `おお（きい）` | lớn | 大（おお）きい（lớn）、大学（だいがく）（đại học） |
+| **小** | `shô: / chi-i-sa-i` | `しょう` | `ちい（さい）` | nhỏ | 小（ちい）さい（nhỏ）、小学校（しょうがっこう）（trường tiểu học） |
+| **新** | `shin / a-ta-ra-shi-i` | `しん` | `あたら（しい）` | mới | 新（あたら）しい（mới）、新聞（しんぶん）（báo chí） |
+| **古** | `kô / phư-rư-i` | `こ` | `ふる（い）` | cũ, cổ | 古（ふる）い（cũ）、古本（ふるほん）（sách cũ） |
+| **町** | `chô: / ma-chi` | `ちょう` | `まち` | thị trấn, khu phố | 町（まち）（thành phố/thị trấn）、町長（ちょうちょう）（thị trưởng） |
 
 ---
 

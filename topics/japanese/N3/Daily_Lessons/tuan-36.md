@@ -33,49 +33,49 @@
 1. **Ôn lại:** `参加`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さんか** · Hán–Việt: **THAM GIA** — Nghĩa: **sự tham gia**
+Cách đọc: **さんか** · Phiên âm: `san-ka` — Nghĩa: **sự tham gia**
 </details>
 
 2. **Ôn lại:** `資源`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しげん** · Hán–Việt: **TƯ NGUỒN** — Nghĩa: **tài nguyên**
+Cách đọc: **しげん** · Phiên âm: `shi-gên` — Nghĩa: **tài nguyên**
 </details>
 
 3. **Ôn lại:** `時刻`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じこく** · Hán–Việt: **THỜI KHẮC** — Nghĩa: **thời gian, giờ**
+Cách đọc: **じこく** · Phiên âm: `ji-kô-kư` — Nghĩa: **thời gian, giờ**
 </details>
 
 4. **Ôn lại:** `事実`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じじつ** · Hán–Việt: **SỰ THỰC** — Nghĩa: **sự thật**
+Cách đọc: **じじつ** · Phiên âm: `ji-ji-tsư` — Nghĩa: **sự thật**
 </details>
 
 5. **Ôn lại:** `上等`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じょうとう** · Hán–Việt: **THƯỢNG ĐẲNG** — Nghĩa: **hạng nhất, rất tốt**
+Cách đọc: **じょうとう** · Phiên âm: `jô:-tô:` — Nghĩa: **hạng nhất, rất tốt**
 </details>
 
 6. **Ôn lại:** `女王`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じょおう** · Hán–Việt: **NỮ VƯƠNG** — Nghĩa: **nữ hoàng**
+Cách đọc: **じょおう** · Phiên âm: `jô:-ư` — Nghĩa: **nữ hoàng**
 </details>
 
 7. **Ôn lại:** `人種`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じんしゅ** · Hán–Việt: **NHÂN CHỦNG** — Nghĩa: **chủng tộc (của con người)**
+Cách đọc: **じんしゅ** · Phiên âm: `jin-shư` — Nghĩa: **chủng tộc (của con người)**
 </details>
 
 8. **Ôn lại:** `表す`
 <details>
 <summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あらわす** · Hán–Việt: **BIỂU** — Nghĩa: **bày tỏ, thể hiện**
+Cách đọc: **あらわす** · Phiên âm: `a-ra-wa-sư` — Nghĩa: **bày tỏ, thể hiện**
 </details>
 
 *(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*

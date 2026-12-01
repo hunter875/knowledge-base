@@ -80,32 +80,32 @@
 
 ### 2.1. Từ vựng Minna Bài 13 theo cụm dùng ngay
 
-| STT | Từ vựng (Kana) | Kanji | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | あそびます | 遊びます | DU | chơi, đi chơi | ともだちと あそびます (chơi với bạn) |
-| 2 | およぎます | 泳ぎます | VỊNH | bơi | プールで およぎます (bơi ở hồ bơi) |
-| 3 | むかえます | 迎えます | NGHÊNH | đón | くうこうへ むかえに いきます (đi ra sân bay đón) |
-| 4 | つかれます | 疲れます | BÌ | mệt | しごとで つかれました (mệt vì công việc) |
-| 5 | けっこんします | 結婚します | KẾT HÔN | kết hôn | らいねん けっこんしたいです (muốn kết hôn năm sau) |
-| 6 | かいものします | 買い物します | MÃI VẬT | mua sắm | デパートへ かいものに いきます (đi trung tâm thương mại mua sắm) |
-| 7 | しょくじします | 食事します | THỰC SỰ | dùng bữa, ăn cơm | かぞくと しょくじします (dùng bữa với gia đình) |
-| 8 | さんぽします | 散歩します | TẢN BỘ | đi dạo | こうえんを さんぽします (đi dạo trong công viên) |
-| 9 | たいへん［な］ | 大変［な］ | ĐẠI BIẾN | vất vả, khó khăn | しごとが たいへんです (công việc vất vả) |
-| 10 | ほしい | 欲しい | DỤC | muốn có (đồ vật/người) | じかんが ほしいです (tôi muốn có thời gian) |
-| 11 | ひろい | 広い | QUẢNG | rộng | ひろい へや (căn phòng rộng) |
-| 12 | せまい | 狭い | HIỆP | hẹp, chật | せまい みち (con đường hẹp) |
-| 13 | おなかが すきます | お腹が空きます | PHÚC KHÔNG | đói bụng | おなかが すきました (đói bụng rồi) |
-| 14 | のどが かわきます | 喉が渇きます | HẦU KHÁT | khát nước | のどが かわきました (khát nước rồi) |
+| 1 | あそびます | 遊びます | `a-sô-bi-ma-sư` | chơi, đi chơi | ともだちと あそびます (chơi với bạn) |
+| 2 | およぎます | 泳ぎます | `ô-yô-gi-ma-sư` | bơi | プールで およぎます (bơi ở hồ bơi) |
+| 3 | むかえます | 迎えます | `mư-ka-ê-ma-sư` | đón | くうこうへ むかえに いきます (đi ra sân bay đón) |
+| 4 | つかれます | 疲れます | `tsư-ka-rê-ma-sư` | mệt | しごとで つかれました (mệt vì công việc) |
+| 5 | けっこんします | 結婚します | `kêk-kôn-shi-ma-sư` | kết hôn | らいねん けっこんしたいです (muốn kết hôn năm sau) |
+| 6 | かいものします | 買い物します | `ka-i-mô-nô-shi-ma-sư` | mua sắm | デパートへ かいものに いきます (đi trung tâm thương mại mua sắm) |
+| 7 | しょくじします | 食事します | `shô-kư-ji-shi-ma-sư` | dùng bữa, ăn cơm | かぞくと しょくじします (dùng bữa với gia đình) |
+| 8 | さんぽします | 散歩します | `san-pô-shi-ma-sư` | đi dạo | こうえんを さんぽします (đi dạo trong công viên) |
+| 9 | たいへん［な］ | 大変［な］ | `ta-i-hên-na` | vất vả, khó khăn | しごとが たいへんです (công việc vất vả) |
+| 10 | ほしい | 欲しい | `hô-shi-i` | muốn có (đồ vật/người) | じかんが ほしいです (tôi muốn có thời gian) |
+| 11 | ひろい | 広い | `hi-rô-i` | rộng | ひろい へや (căn phòng rộng) |
+| 12 | せまい | 狭い | `sê-ma-i` | hẹp, chật | せまい みち (con đường hẹp) |
+| 13 | おなかが すきます | お腹が空きます | `ô-na-ka-ga sư-ki-ma-sư` | đói bụng | おなかが すきました (đói bụng rồi) |
+| 14 | のどが かわきます | 喉が渇きます | `nô-dô-ga ka-wa-ki-ma-sư` | khát nước | のどが かわきました (khát nước rồi) |
 
 > **Mẹo nhớ cực nhanh:** `おなかが すきました` (đói bụng) và `のどが かわきました` (khát nước) luôn dùng **quá khứ `～ました`** để diễn tả trạng thái hiện tại đang đói / đang khát!
 
 ### 2.2. Kanji mục tiêu hôm nay (`火・土・金`)
 
-| Kanji | Hán–Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| Kanji | Phiên âm Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
 |---|---|---|---|---|
-| **火** | HỎA | カ | ひ | lửa — **火曜日**（かようび: Thứ Ba）, **火事**（かじ: hỏa hoạn）, **花火**（はなび: pháo hoa） |
-| **土** | THỔ | ド・ト | つち | đất — **土曜日**（どようび: Thứ Bảy）, **お土産**（おみやげ: quà lưu niệm） |
-| **金** | KIM | キン・コン | かね | vàng, tiền — **金曜日**（きんようび: Thứ Sáu）, **お金**（おかね: tiền）, **お金持ち**（おかねもち: người giàu） |
+| **火** | `ka / hi` | カ | ひ | lửa — **火曜日**（かようび: Thứ Ba）, **火事**（かじ: hỏa hoạn）, **花火**（はなび: pháo hoa） |
+| **土** | `dô / tsư-chi` | ド・ト | つち | đất — **土曜日**（どようび: Thứ Bảy）, **お土産**（おみやげ: quà lưu niệm） |
+| **金** | `kin / ka-nê` | キン・コン | かね | vàng, tiền — **金曜日**（きんようび: Thứ Sáu）, **お金**（おかね: tiền）, **お金持ち**（おかねもち: người giàu） |
 
 ---
 

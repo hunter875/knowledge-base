@@ -47,31 +47,31 @@
 
 ### 1.1. Từ vựng Bài 50B & Công sở hoàn thiện (15 từ)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **差し上げます** | `さしあげます` | SAI THƯỢNG | biếu, tặng (khiêm nhường của `あげます`) |
-| 2 | **存じ上げております** | `ぞんじあげております` | TỒN THƯỢNG | biết (người — khiêm nhường của `知っています`) |
-| 3 | **江戸東京博物館** | `えどとうきょうはくぶつかん` | GIANG HỘ ĐÔNG KINH BÁC VẬT QUÁN | Bảo tàng Edo-Tokyo |
-| 4 | **放送します** | `ほうそうします` | PHÓNG TỐNG | phát sóng |
-| 5 | **撮ります** | `とります` | TOÁT | quay (video), chụp (ảnh) |
-| 6 | **賞金** | `しょうきん` | THƯỞNG KIM | tiền thưởng |
-| 7 | **自然** | `しぜん` | TỰ NHIÊN | thiên nhiên |
-| 8 | **きりん** | `きりん` | - | hươu cao cổ |
-| 9 | **ぞう** | `ぞう` | TƯỢNG | con voi |
-| 10 | **ころ** | `ころ` | - | khoảng thời gian, hồi (ví dụ: `子どものころ`) |
-| 11 | **かないます** | `かないます` | DIỆP | trở thành hiện thực (ước mơ: `夢がかなう`) |
-| 12 | **一言** | `ひとこと` | NHẤT NGÔN | một lời, vài lời |
-| 13 | **心から** | `こころから` | TÂM | từ tận đáy lòng |
-| 14 | **感謝します** | `かんしゃします` | CẢM TẠ | cảm tạ, biết ơn |
-| 15 | **返事** | `へんじ` | PHẢN SỰ | sự trả lời, hồi âm |
+| 1 | **差し上げます** | `さしあげます` | `sa-shi-a-gê-ma-sư` | biếu, tặng (khiêm nhường của `あげます`) |
+| 2 | **存じ上げております** | `ぞんじあげております` | `zôn-ji-a-gê-tê-ô-ri-ma-sư` | biết (người — khiêm nhường của `知っています`) |
+| 3 | **江戸東京博物館** | `えどとうきょうはくぶつかん` | `ê-dô-tô:-kiô:-ha-kư-bư-tsư-kan` | Bảo tàng Edo-Tokyo |
+| 4 | **放送します** | `ほうそうします` | `hô:-sô:-shi-ma-sư` | phát sóng |
+| 5 | **撮ります** | `とります` | `tô-ri-ma-sư` | quay (video), chụp (ảnh) |
+| 6 | **賞金** | `しょうきん` | `shô:-kin` | tiền thưởng |
+| 7 | **自然** | `しぜん` | `shi-zên` | thiên nhiên |
+| 8 | **きりん** | `きりん` | `ki-rin` | hươu cao cổ |
+| 9 | **ぞう** | `ぞう` | `zô:` | con voi |
+| 10 | **ころ** | `ころ` | `kô-rô` | khoảng thời gian, hồi (ví dụ: `子どものころ`) |
+| 11 | **かないます** | `かないます` | `ka-na-i-ma-sư` | trở thành hiện thực (ước mơ: `夢がかなう`) |
+| 12 | **一言** | `ひとこと` | `hi-tô-kô-tô` | một lời, vài lời |
+| 13 | **心から** | `こころから` | `kô-kô-rô-ka-ra` | từ tận đáy lòng |
+| 14 | **感謝します** | `かんしゃします` | `kan-sha-shi-ma-sư` | cảm tạ, biết ơn |
+| 15 | **返事** | `へんじ` | `hên-ji` | sự trả lời, hồi âm |
 
 ### 1.2. Kanji chặng cuối (3 chữ)
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **感** | **CẢM** | 13 | `かん` | `-` | **感謝** (`かんしゃ` — cảm tạ), **感動** (`かんどう` — cảm động) |
-| **謝** | **TẠ** | 17 | `しゃ` | `あやま.る` | **感謝** (`かんしゃ`), **謝る** (`あやまる` — xin lỗi) |
-| **夢** | **MỘNG** | 13 | `む` | `ゆめ` | **夢** (`ゆめ` — giấc mơ, ước mơ) |
+| **感** | `kan` | 13 | `かん` | `-` | **感謝** (`かんしゃ` — cảm tạ), **感動** (`かんどう` — cảm động) |
+| **謝** | `sha / a-ya-ma-rư` | 17 | `しゃ` | `あやま.る` | **感謝** (`かんしゃ`), **謝る** (`あやまる` — xin lỗi) |
+| **夢** | `mư / yư-mê` | 13 | `む` | `ゆめ` | **夢** (`ゆめ` — giấc mơ, ước mơ) |
 
 ---
 

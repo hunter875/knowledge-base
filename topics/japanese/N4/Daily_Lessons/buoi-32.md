@@ -67,29 +67,29 @@
 
 ### 2.1. Từ vựng Thực chiến (Minna Bài 40 bổ sung + Irodori E2 Bài 1–2)
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **引っ越す** | `ひっこす` | DẪN VIỆT | chuyển nhà | 東京（とうきょう）へ 引っ越して 来（き）た (chuyển nhà đến Tokyo) |
-| 2 | **この辺** | `このへん` | BIÊN | quanh đây, khu vực này | この辺に 病院（びょういん）は ありますか (quanh đây có bệnh viện không) |
-| 3 | **新鮮な** | `しんせんな` | TÂN TIÊN | tươi sống, mới mẻ | 新鮮な 魚（さかな）が 買（か）える (có thể mua cá tươi) |
-| 4 | **燃えるゴミ** | `もえるゴミ` | NHIÊN | rác đốt được | 燃えるゴミを 出（だ）す (đem rác đốt được đi đổ) |
-| 5 | **相談する** | `そうだんする` | TƯƠNG ĐÀM | bàn bạc, hỏi ý kiến | 友達（ともだち）に 相談する (hỏi ý kiến bạn bè) |
-| 6 | **趣味** | `しゅみ` | THÚ VỊ | sở thích | 趣味は 写真（しゃしん）を 撮（と）ることです (sở thích là chụp ảnh) |
-| 7 | **特技** | `とくぎ` | ĐẶC KỸ | sở trường, tài lẻ | 特技は 料理（りょうり）です (sở trường là nấu ăn) |
-| 8 | **出身** | `しゅっしん` | XUẤT THÂN | quê quán, xuất thân | ベトナムの ハノイ出身です (quê ở Hà Nội, Việt Nam) |
-| 9 | **成績** | `せいせき` | THÀNH TÍCH | thành tích, điểm số | 試験（しけん）の 成績が いい (thành tích thi tốt) |
-| 10 | **事情** | `じじょう` | SỰ TÌNH | hoàn cảnh, lý do riêng | いろいろな 事情が あって (vì có nhiều hoàn cảnh riêng) |
-| 11 | **様子** | `ようす` | DẠNG TỬ | tình hình, dáng vẻ | 町（まち）の 様子を 見（み）て みる (xem thử tình hình khu phố) |
-| 12 | **助かる** | `たすかる` | TRỢ | được cứu giúp, đỡ quá | 教（おし）えて もらって 助かりました (được chỉ giúp thật đỡ quá) |
+| 1 | **引っ越す** | `ひっこす` | `hik-kô-sư` | chuyển nhà | 東京（とうきょう）へ 引っ越して 来（き）た (chuyển nhà đến Tokyo) |
+| 2 | **この辺** | `このへん` | `kô-nô-hên` | quanh đây, khu vực này | この辺に 病院（びょういん）は ありますか (quanh đây có bệnh viện không) |
+| 3 | **新鮮な** | `しんせんな` | `shin-sên-na` | tươi sống, mới mẻ | 新鮮な 魚（さかな）が 買（か）える (có thể mua cá tươi) |
+| 4 | **燃えるゴミ** | `もえるゴミ` | `mô-ê-rư-gô-mi` | rác đốt được | 燃えるゴミを 出（だ）す (đem rác đốt được đi đổ) |
+| 5 | **相談する** | `そうだんする` | `sô:-dan-sư-rư` | bàn bạc, hỏi ý kiến | 友達（ともだち）に 相談する (hỏi ý kiến bạn bè) |
+| 6 | **趣味** | `しゅみ` | `shư-mi` | sở thích | 趣味は 写真（しゃしん）を 撮（と）ることです (sở thích là chụp ảnh) |
+| 7 | **特技** | `とくぎ` | `tô-kư-gi` | sở trường, tài lẻ | 特技は 料理（りょうり）です (sở trường là nấu ăn) |
+| 8 | **出身** | `しゅっしん` | `shưs-shin` | quê quán, xuất thân | ベトナムの ハノイ出身です (quê ở Hà Nội, Việt Nam) |
+| 9 | **成績** | `せいせき` | `sê:-sê-ki` | thành tích, điểm số | 試験（しけん）の 成績が いい (thành tích thi tốt) |
+| 10 | **事情** | `じじょう` | `ji-jô:` | hoàn cảnh, lý do riêng | いろいろな 事情が あって (vì có nhiều hoàn cảnh riêng) |
+| 11 | **様子** | `ようす` | `yô:-sư` | tình hình, dáng vẻ | 町（まち）の 様子を 見（み）て みる (xem thử tình hình khu phố) |
+| 12 | **助かる** | `たすかる` | `ta-sư-ka-rư` | được cứu giúp, đỡ quá | 教（おし）えて もらって 助かりました (được chỉ giúp thật đỡ quá) |
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **引** | DẪN | `いん` | `ひ.く, ひ.ける` | Kéo, dời — 引っ越す（ひっこす: chuyển nhà）, 辞書を引く（じしょをひく: tra từ điển） |
-| **越** | VIỆT | `えつ` | `こ.す, こ.える` | Vượt qua — 引っ越す（ひっこす: chuyển nhà）, 越える（こえる: vượt qua） |
-| **相** | TƯƠNG | `そう, しょう` | `あい` | Lẫn nhau — 相談（そうだん: thảo luận）, 相手（あいて: đối phương） |
-| **談** | ĐÀM | `だん` | - | Trò chuyện — 相談（そうだん: bàn bạc）, 冗談（じょうだん: nói đùa） |
+| **引** | `in / hi-kư` | `いん` | `ひ.く, ひ.ける` | Kéo, dời — 引っ越す（ひっこす: chuyển nhà）, 辞書を引く（じしょをひく: tra từ điển） |
+| **越** | `ê-tsư / kô-sư` | `えつ` | `こ.す, こ.える` | Vượt qua — 引っ越す（ひっこす: chuyển nhà）, 越える（こえる: vượt qua） |
+| **相** | `sô: / a-i` | `そう, しょう` | `あい` | Lẫn nhau — 相談（そうだん: thảo luận）, 相手（あいて: đối phương） |
+| **談** | `dan` | `だん` | - | Trò chuyện — 相談（そうだん: bàn bạc）, 冗談（じょうだん: nói đùa） |
 
 ---
 
