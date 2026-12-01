@@ -2,214 +2,202 @@
 
 [← Ngày 92](./buoi-20.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 94 →](./buoi-22.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 35 (**Ngày A**) — **Thể Điều kiện `～ば`**, `～なら`, `～ば～ほど`.
+> **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 35, Ngày A):** Làm chủ cách chia **Thể Điều kiện `～ば`**, mẫu gợi ý theo ngữ cảnh `～なら`, và cấu trúc tỷ lệ thuận **`～ば～ほど` (càng... càng...)**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **13 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Ôn hết thẻ đến hạn trên **Anki** (ưu tiên từ vựng Bài 34 và Kanji đã học).
+- [ ] Nhắc lại nhanh 2 mẫu Bài 34: `～とおりに` (làm theo đúng...) và `～あとで` (sau khi...).
+- [ ] Phản xạ miệng 5 câu sau từ Việt → Nhật (không nhìn đáp án trước):
+
+1. Xin hãy viết giống y hệt như tôi nói.
+2. Sau khi ăn tối xong, tôi thường đi dạo một chút.
+3. Tôi đã uống cà phê mà không cho đường.
+4. Sách hướng dẫn này có viết cách lắp ráp không?
+5. Sau khi kiểm tra kỹ rồi hãy nộp báo cáo nhé.
+
+<details>
+<summary>Đáp án phản xạ Bước 0</summary>
+
+1. わたしが言うとおりに、書いてください。（わたしが いう とおりに、かいて ください。）
+2. 晩ごはんを食べたあとで、よく少し散歩します。（ばんごはんを たべた あとで、よく すこし さんぽします。）
+3. 砂糖を入れないで、コーヒーを飲みました。（さとうを いれないで、コーヒーを のみました。）
+4. この説明書に組み立て方が書いてありますか。（この せつめいしょに くみたてかたが かいて ありますか。）
+5. よく確認したあとで、レポートを出してくださいね。（よく かくにんした あとで、レポートを だして くださいね。）
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (13 từ · 4 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại mẫu (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+**Tình huống:** Lan hỏi chị Sato (đồng nghiệp người Nhật) kinh nghiệm du lịch Hokkaido vào mùa xuân.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **最近** | `さいきん` | TỐI CẬN | gần đây, hiện nay, trong những năm gần đây, gần đây nhất, mới nhất |
-| 2 | **近所** | `きんじょ` | CẬN SỞ | khu phố |
-| 3 | **滑る** | `すべる` | GỘT | trượt |
-| 4 | **残る** | `のこる` | TÀN | ở lại (v.i.), bị bỏ lại |
-| 5 | **枝** | `えだ` | CHI | cành |
-| 6 | **盗む** | `ぬすむ` | ĐẠO | ăn trộm, cướp |
-| 7 | **人形** | `にんぎょう` | NHÂN HÌNH | búp bê, hình |
-| 8 | **失礼** | `しつれい` | THẤT LỄ | bất lịch sự, Xin lỗi |
-| 9 | **林** | `はやし` | LÂM | rừng |
-| 10 | **郊外** | `こうがい` | GIAO NGOẠI | vùng ngoại ô |
-| 11 | **喜ぶ** | `よろこぶ` | HỈ | vui mừng |
-| 12 | **しっかり** | `しっかり` | - | vững chắc, ổn định |
-| 13 | **支度** | `したくする` | CHI ĐỘ | chuẩn bị |
+- **ラン：** 佐藤さん、春休みに北海道へ行きたいんですが、いつ行けばいいですか。
+- **佐藤：** 桜が見たいなら、5月の初めがいいですよ。東京よりずっと遅いですから。
+- **ラン：** そうですか。天気はどうですか。まだ寒いですか。
+- **佐藤：** 晴れていれば暖かいですけど、風が吹けばかなり寒くなりますよ。上着を持って行ったほうがいいです。
+- **ラン：** 分かりました。ホテルは早く予約したほうがいいですよね。
+- **佐藤：** ええ、早ければ早いほど安いですよ。航空券も早めに取ったほうがいいです。
+- **ラン：** ありがとうございます！北海道は調べれば調べるほど面白そうですね。
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+<details>
+<summary>Bản dịch tiếng Việt & Ghi chú ngữ cảnh</summary>
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **図** | **ĐỒ** | 7 | `ず, と` | `え, はか.る` | Bản đồ, Bản vẽ, Kế hoạch, Phi thường |
-| **有** | **HỮU** | 6 | `ゆう, う` | `あ.る` | Sở hữu, có, tồn tại, xảy ra |
-| **近** | **CẬN** | 7 | `きん, こん` | `ちか.い` | Gần, Sớm, Tương tự, Tương đương |
-| **夏** | **HẠ** | 10 | `か, が, げ` | `なつ` | Mùa hè |
+- **Lan:** Chị Sato ơi, kỳ nghỉ xuân em muốn đi Hokkaido, nên đi khi nào thì được ạ?
+- **Sato:** Nếu muốn ngắm hoa anh đào thì đầu tháng 5 là đẹp đấy. Vì muộn hơn ở Tokyo nhiều mà.
+- **Lan:** Vậy ạ. Thời tiết thế nào ạ? Vẫn còn lạnh chứ ạ?
+- **Sato:** Nếu trời nắng thì ấm, nhưng nếu gió thổi thì sẽ trở nên khá lạnh đấy. Em nên mang theo áo khoác.
+- **Lan:** Em hiểu rồi ạ. Khách sạn thì nên đặt sớm phải không chị?
+- **Sato:** Ừ, càng sớm càng rẻ đấy. Vé máy bay cũng nên đặt sớm một chút.
+- **Lan:** Em cảm ơn chị! Hokkaido càng tìm hiểu càng thấy thú vị chị nhỉ.
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
+**Điểm cần chú ý:** `いつ行けばいいですか` (xin lời khuyên), `見たいなら` (bắt lấy chủ đề người nghe nêu ra), `早ければ早いほど` & `調べれば調べるほど` (càng... càng...).
 
-### 12. ～ば (Nếu... thì - Điều kiện giả định)
-- **Công thức:** Nhóm I: `う`→`え+ば` | Nhóm II: `る`→`れば` | `する`→`すれば`, `来る`→`くれば` | `Aい`: bỏ `い`+`ければ` | `Aな/N`: + `なら(ば)`
-- **Chức năng:** Diễn tả điều kiện cần và đủ mang tính giả định chung hoặc logic; hay đi với `どうすればいいですか`.
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### A. Từ vựng chủ đề Bài 35 (Minna II)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | --- | --- | --- | --- | --- |
+| 1 | 咲きます | さきます | TIẾU | Nở (hoa) | 桜が咲きます（さくらが さきます — hoa anh đào nở） |
+| 2 | 変わります | かわります | BIẾN | Thay đổi | 色が変わります（いろが かわります — đổi màu） |
+| 3 | 困ります | こまります | KHỐN | Gặp rắc rối, khó xử | 困ったときに（こまった ときに — lúc gặp khó khăn） |
+| 4 | 付けます | つけます | PHÓ | Đánh dấu, gắn thêm | 丸を付けます（まるを つけます — khoanh tròn） |
+| 5 | 治ります | なおります | TRỊ | Khỏi (bệnh) | 病気が治ります（びょうきが なおります — khỏi bệnh） |
+| 6 | 直ります | なおります | TRỰC | Được sửa xong (đồ vật) | 故障が直ります（こしょうが なおります — hết hỏng） |
+| 7 | クリックします | クリックします | — | Nhấp chuột | ここをクリックします（nhấp chuột vào đây） |
+| 8 | 入力します | にゅうりょくします | NHẬP LỰC | Nhập dữ liệu | パスワードを入力します（nhập mật khẩu） |
+| 9 | 正しい | ただしい | CHÍNH | Đúng, chính xác | 正しい答え（ただしい こたえ — đáp án đúng） |
+| 10 | 珍しい | めずらしい | TRÂN | Hiếm, quý lạ | 珍しい料理（めずらしい りょうり — món ăn lạ） |
+| 11 | 向こう | むこう | HƯỚNG | Phía bên kia | 川の向こう（かわの むこう — bên kia sông） |
+| 12 | 島 | しま | ĐẢO | Hòn đảo | 小さな島（ちいさな しま — hòn đảo nhỏ） |
+| 13 | 港 | みなと | CẢNG | Bến cảng | 港に着きます（みなとに つきます — đến cảng） |
+| 14 | 関係 | かんけい | QUAN HỆ | Mối quan hệ | 人間関係（にんげんかんけい — quan hệ giữa người với người） |
+
+### B. Kanji mục tiêu hôm nay (4 chữ)
+
+| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | --- | --- | --- | --- |
+| **春** | シュン / はる | XUÂN | Mùa xuân | 春休み（はるやすみ）、青春（せいしゅん） |
+| **夏** | カ / なつ | HẠ | Mùa hạ | 夏休み（なつやすみ）、真夏（まなつ） |
+| **秋** | シュウ / あき | THU | Mùa thu | 秋風（あきかぜ）、今秋（こんしゅう） |
+| **冬** | トウ / ふゆ | ĐÔNG | Mùa đông | 冬休み（ふゆやすみ）、真冬（まふゆ） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Cách chia Thể Điều kiện `～ば` (Nếu...)
+
+| Loại từ | Quy tắc chia | Ví dụ |
+| --- | --- | --- |
+| **Động từ Nhóm I** | Đổi cột **い** (hoặc cột **う** ở thể từ điển) → cột **え** + **ば** | 書きます → 書け**ば** ／ 急ぎます → 急げ**ば** |
+| **Động từ Nhóm II** | Bỏ **ます** (hoặc bỏ **る**) + **れば** | 食べます → 食べ**れば** ／ 見ます → 見**れば** |
+| **Động từ Nhóm III** | します → **すれば** ／ 来ます → **くれば** | 勉強します → 勉強**すれば** |
+| **Tính từ đuôi い** | Bỏ **い** + **ければ** (`いい` → `よければ`) | 安い → 安**ければ** ／ いい → **よければ** |
+| **Tính từ đuôi な / Danh từ** | + **なら** (hoặc **であれば**) | 暇 → 暇**なら** ／ 雨 → 雨**なら** |
+| **Phủ định (`～ない`)** | Bỏ **い** + **なければ** | 行かない → 行か**なければ** |
+
+### 2. Mẫu gợi ý theo thông tin vừa nghe: `Danh từ / Thể thông thường + なら`
+- **Ý nghĩa:** "Nếu nói về [chủ đề người kia vừa nhắc đến] thì..." — dùng để đưa ra lời khuyên, đề xuất dựa trên điều đối phương vừa nói.
+- **Ví dụ:** 「温泉に行きたいんですが…」「温泉**なら**、箱根がいいですよ。」(Nếu đi suối nước nóng thì Hakone tuyệt lắm.)
+
+### 3. Cấu trúc tỷ lệ thuận: `～ば ～ほど` (Càng... càng...)
+- **Công thức:** `[Thể ば] + [Thể từ điển / Tính từ] + ほど`
 - **Ví dụ:**
-  1. 安ければ、そのパソコンを買いたいです。
-     *(Nếu rẻ thì tôi muốn mua chiếc máy tính đó.)*
-  2. 駅までどうやって行けばいいですか。
-     *(Tôi nên đi đến nhà ga bằng cách nào thì được ạ?)*
+  - 日本語は勉強**すれば**勉強する**ほど**、面白くなります。(Tiếng Nhật càng học càng trở nên thú vị.)
+  - 部屋は広**ければ**広い**ほど**いいです。(Phòng càng rộng càng tốt.)
 
-### 15. ～なら (Nếu là... thì...)
-- **Công thức:** `V/Aい/Aな・N [Thể thông thường, bỏ だ]` + `なら`
-- **Chức năng:** Tiếp nhận thông tin hoặc chủ đề đối phương vừa nêu để đưa ra lời khuyên, đề xuất phù hợp.
-- **Ví dụ:**
-  1. 京都へ行くなら、秋が一番きれいですよ。
-     *(Nếu bạn đi Kyoto thì mùa thu là đẹp nhất đấy.)*
-  2. 部長なら、さっき会議室へ行きましたよ。
-     *(Nếu bạn tìm trưởng phòng thì lúc nãy ông ấy vừa sang phòng họp rồi.)*
+### Lỗi người Việt hay sai
+- **Lỗi 1:** Dùng `～ば` với vế sau là câu mệnh lệnh/ý chí khi vế trước là động từ hành động của chính mình.
+  - ❌ `明日雨が降れば、出かけません。` (Nghe hơi gượng nếu diễn tả ý định cá nhân; với `～ば`, vế sau nên là kết quả khách quan, trạng thái, khả năng, hoặc lời khuyên chung như `～ばいいですか`).
+  - ✅ `薬を飲めば、すぐ治りますよ。` (Uống thuốc thì sẽ mau khỏi thôi — kết quả tự nhiên).
+- **Lỗi 2:** Quên chia bất quy tắc của `いい` → hay chia nhầm thành ❌ `いければ`. Đúng phải là ✅ `よければ`.
 
----
+### Drill thực hành (6 câu — Viết sang tiếng Nhật)
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+1. Nếu ấn nút này thì tiền thừa sẽ ra.
+2. Nếu trời không mưa thì ngày mai chúng ta đi công viên nhé. (dùng `～ば`)
+3. Em muốn mua máy ảnh tốt, nên mua ở đâu thì được ạ? (dùng `～ばいいですか`)
+4. Nếu là món ăn Việt Nam thì phở là nổi tiếng nhất. (dùng `～なら`)
+5. Càng luyện tập nhiều thì tiếng Nhật càng giỏi lên. (dùng `～ば～ほど`)
+6. Nếu có thời gian thì hãy đọc cuốn sách này nhé. (dùng `～ば`)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `贈り物`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà**
-</details>
+<summary>Đáp án Drill Bước 3</summary>
 
-2. **Ôn lại:** `ご主人`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごしゅじん** · Hán–Việt: **CHỦ NHÂN** — Nghĩa: **chồng (của bạn, cô ấy)**
-</details>
+1. このボタンを押せば、お釣りが出ます。（この ボタンを おせば、おつりが でます。）
+2. 雨が降らなければ、明日公園へ行きましょう。（あめが ふらなければ、あした こうえんへ いきましょう。）
+3. いいカメラを買いたいんですが、どこで買えばいいですか。（いい カメラを かいたいんですが、どこで かえば いいですか。）
+4. ベトナム料理なら、フォーが一番有名です。（ベトナムりょうりなら、フォーが いちばん ゆうめいです。）
+5. 練習すればするほど、日本語が上手になります。（れんしゅうすれば するほど、にほんごが じょうずに なります。）
+6. 時間があれば、この本を読んでくださいね。（じかんが あれば、この ほんを よんで くださいね。）
 
-3. **Ôn lại:** `乗り物`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **のりもの** · Hán–Việt: **THỪA VẬT** — Nghĩa: **xe cộ**
-</details>
-
-4. **Ôn lại:** `着物`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもの** · Hán–Việt: **TRƯỚC VẬT** — Nghĩa: **kimono, Trang phục truyền thống Nhật Bản**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `最近`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さいきん** · Hán–Việt: **TỐI CẬN** — Nghĩa: **gần đây, hiện nay, trong những năm gần đây, gần đây nhất, mới nhất**
-</details>
-
-2. **Việt → Nhật:** *khu phố*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **近所** (`きんじょ`) · Hán–Việt: **CẬN SỞ**
-</details>
-
-3. **Nhật → Việt:** `滑る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt**
-</details>
-
-4. **Việt → Nhật:** *ở lại (v.i.), bị bỏ lại*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **残る** (`のこる`) · Hán–Việt: **TÀN**
-</details>
-
-5. **Nhật → Việt:** `枝`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **えだ** · Hán–Việt: **CHI** — Nghĩa: **cành**
-</details>
-
-6. **Việt → Nhật:** *ăn trộm, cướp*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **盗む** (`ぬすむ`) · Hán–Việt: **ĐẠO**
-</details>
-
-7. **Nhật → Việt:** `人形`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にんぎょう** · Hán–Việt: **NHÂN HÌNH** — Nghĩa: **búp bê, hình**
-</details>
-
-8. **Việt → Nhật:** *bất lịch sự, Xin lỗi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **失礼** (`しつれい`) · Hán–Việt: **THẤT LỄ**
-</details>
-
-9. **Nhật → Việt:** `林`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はやし** · Hán–Việt: **LÂM** — Nghĩa: **rừng**
-</details>
-
-10. **Việt → Nhật:** *vùng ngoại ô*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **郊外** (`こうがい`) · Hán–Việt: **GIAO NGOẠI**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **図** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐỒ** · On: `ず, と` · Kun: `え, はか.る` · Nghĩa: **Bản đồ, Bản vẽ, Kế hoạch, Phi thường**
-</details>
-
-2. Chữ **有** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HỮU** · On: `ゆう, う` · Kun: `あ.る` · Nghĩa: **Sở hữu, có, tồn tại, xảy ra**
-</details>
-
-3. Chữ **近** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CẬN** · On: `きん, こん` · Kun: `ちか.い` · Nghĩa: **Gần, Sớm, Tương tự, Tương đương**
-</details>
-
-4. Chữ **夏** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HẠ** · On: `か, が, げ` · Kun: `なつ` · Nghĩa: **Mùa hè**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Ngữ pháp & Hệ thống hóa (15p):** Mở [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) kiểm tra lại cột **Thể Điều kiện (`ば形`)** và đọc nhanh mục điều kiện trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Nghe & Nhại (25p):** Nghe audio Minna Bài 35 (Bunkei, Reibun, Kaiwa) 2 lượt không nhìn chữ, sau đó Shadowing 3 lượt đến khi nói trôi chảy đuôi `～ければ～ほど`.
+- **Đọc (15p):** Luyện đọc 1 đoạn ngắn trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) để giữ tốc độ đọc hiểu.
+- **Viết & Nói (25p):** Viết 6 câu tiếng Nhật về chủ đề *"Lời khuyên cho bạn bè muốn du lịch Việt Nam"*, bắt buộc dùng ít nhất:
+  - 2 câu có `～ば` (hoặc `～ばいいですか`)
+  - 2 câu có `～なら`
+  - 2 câu có `～ば～ほど`
+  - Sau đó ghi âm đọc to bài viết và ghi mọi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài viết & sửa cách dùng ば・なら・ばほど</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 93.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật bản xứ chuyên luyện thi JLPT N4. Hãy chấm đoạn văn 6 câu dưới đây của tôi về chủ đề "Lời khuyên du lịch Việt Nam" sử dụng cấu trúc ～ば, ～なら, ～ば～ほど:
+
+[DÁN BÀI VIẾT CỦA BẠN VÀO ĐÂY]
+
+Yêu cầu chấm:
+1. Kiểm tra xem cách chia thể ～ば (động từ, tính từ い/な, phủ định) có chính xác không.
+2. Kiểm tra xem có câu nào dùng ～ば bị gượng (do vế sau mang ý chí cá nhân) cần đổi sang ～たら hoặc ～なら không.
+3. Sửa lại thành tiếng Nhật tự nhiên trình độ N4 (kèm Furigana trong ngoặc đơn).
+4. Chỉ ra tối đa 3 lỗi trọng tâm để tôi ghi vào Sổ Lỗi Sai.
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Chọn đáp án đúng nhất cho mỗi câu sau:
+
+1. 説明書をよく（　　　）、使い方が分かりますよ。
+   - A. 読めば　B. 読まば　C. 読むば　D. 読いれば
+2. 「安いパソコンを買いたいんですが…」「安いパソコン（　　　）、秋葉原がいいですよ。」
+   - A. ば　B. なら　C. ほど　D. と
+3. 駅に（　　　）近いほど、家賃が高くなります。
+   - A. 近くて　B. 近いなら　C. 近ければ　D. 近かったば
+4. 天気が（　　　）、海へ泳ぎに行きたいです。
+   - A. いければ　B. よければ　C. いいば　D. よくば
+5. パスワードを（　　　）、ログインできません。
+   - A. 入力しなければ　B. 入力しれば　C. 入力さないなら　D. 入力ないば
+
+<details>
+<summary>Đáp án Mini-Test 5 câu</summary>
+
+1. **A. 読めば** (`読む` thuộc nhóm I → đổi `む` thành `め` + `ば`).
+2. **B. なら** (bắt lấy chủ đề "máy tính rẻ" mà đối phương vừa nói để gợi ý địa điểm).
+3. **C. 近ければ** (cấu trúc `～ば～ほど`: `近い` → `近ければ近いほど`).
+4. **B. よければ** (`いい` là tính từ bất quy tắc, thể điều kiện là `よければ`).
+5. **A. 入力しなければ** (phủ định `入力しない` → bỏ `い` thêm `ければ`).
+
 </details>
 
 ---

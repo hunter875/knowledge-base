@@ -6,202 +6,191 @@
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **14 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Mở **Anki** xử lý hết 100% thẻ đến hạn (ưu tiên thẻ Bài 37–39 về Bị động, Danh từ hóa `の`, Nguyên nhân `て・ので`).
+- [ ] Đọc to 5 câu phản xạ dưới đây từ Việt → Nhật trong vòng 5 giây/câu rồi mới mở đáp án kiểm tra.
 
----
+### Phản xạ nhanh Việt → Nhật (Ôn Bài 37–39)
 
-## 2. Kiến thức Trọng tâm (14 từ · 4 Kanji)
+1. Hôm qua vì trời mưa to nên tàu điện đã bị trễ.
+2. Tôi đã bị trưởng phòng khen vì báo cáo rất dễ hiểu.
+3. Nghe tin bạn đỗ đại học, tôi đã rất yên tâm.
+4. Tôi đã quên mất việc gửi bức thư đó.
+5. Ở Nhật, vì động đất thường xuyên xảy ra nên việc chuẩn bị trước là cần thiết.
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **発音** | `はつおん` | PHÁT ÂM | phát âm |
-| 2 | **答** | `こたえ` | ĐÁP | trả lời, đáp lại |
-| 3 | **音** | `おと` | ÂM | âm thanh, nốt nhạc |
-| 4 | **この間** | `このあいだ` | GIAN | ngày nọ, gần đây |
-| 5 | **ワープロ** | `ワープロ` | - | trình xử lý văn bản |
-| 6 | **格好** | `かっこう` | CÁCH HẢO | dáng vẻ, tư thế |
-| 7 | **倍** | `ばい` | BỘI | đôi |
-| 8 | **糸** | `いと` | MỊCH | chủ đề |
-| 9 | **もし** | `もし` | - | nếu |
-| 10 | **サラダ** | `サラダ` | - | xà lách |
-| 11 | **市民** | `しみん` | THỊ DÂN | công dân |
-| 12 | **留守** | `るす` | LƯU THÚ | vắng mặt, không ở nhà |
-| 13 | **揺れる** | `ゆれる` | DAO | lắc lư |
-| 14 | **大学生** | `だいがくせい` | ĐẠI HỌC SINH | sinh viên đại học |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **早** | **TẢO** | 6 | `そう, さっ` | `はや.い, はや, はや-, はや.まる, はや.める, さ-` | Sớm, nhanh |
-| **音** | **ÂM** | 9 | `おん, いん, -のん` | `おと, ね` | Âm thanh, tiếng ồn |
-| **答** | **ĐÁP** | 12 | `とう` | `こた.える, こた.え` | Giải pháp, đáp án |
-| **族** | **TỘC** | 11 | `ぞく` | `-` | Bộ lạc, Gia đình |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 14. ～と (Hễ... thì tất yếu...)
-- **Công thức:** `V-る / V-ない` + `と`
-- **Chức năng:** Diễn tả quy luật tự nhiên, cơ chế máy móc, chỉ đường, hoặc thói quen tất yếu (vế sau không dùng ý chí, nhờ vả).
-- **Ví dụ:**
-  1. このボタンを押すと、お釣りが出ます。
-     *(Hễ bấm nút này thì tiền thừa sẽ chạy ra.)*
-  2. まっすぐ行って右に曲がると、左側に郵便局があります。
-     *(Đi thẳng rồi rẽ phải, bạn sẽ thấy bưu điện ở bên trái.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `空気`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くうき** · Hán–Việt: **KHÔNG KHÍ** — Nghĩa: **không khí, khí quyển**
-</details>
+<summary>Đáp án phản xạ nhanh (Bấm để kiểm tra)</summary>
 
-2. **Ôn lại:** `空港`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **くうこう** · Hán–Việt: **KHÔNG CẢNG** — Nghĩa: **sân bay**
-</details>
+1. きのうは 大雨（おおあめ）**だったので**、電車（でんしゃ）が 遅（おく）れました。
+2. レポートが わかりやすかったので、部長（ぶちょう）に **ほめられました**。
+3. 大学（だいがく）に 合格（ごうかく）したと **聞（き）いて**、安心（あんしん）しました。
+4. その 手紙（てがみ）を 出（だ）す **のを** 忘（わす）れて しまいました。
+5. 日本（にほん）では 地震（じしん）が よく 起（お）きる **ので**、準備（じゅんび）が 必要（ひつよう）です。
 
-3. **Ôn lại:** `教育`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょういく** · Hán–Việt: **GIÁO DỤC** — Nghĩa: **giáo dục**
-</details>
-
-4. **Ôn lại:** `空く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あく** · Hán–Việt: **KHÔNG** — Nghĩa: **mở ra, trở nên trống rỗng (trống)**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `発音`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はつおん** · Hán–Việt: **PHÁT ÂM** — Nghĩa: **phát âm**
-</details>
-
-2. **Việt → Nhật:** *trả lời, đáp lại*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **答** (`こたえ`) · Hán–Việt: **ĐÁP**
-</details>
-
-3. **Nhật → Việt:** `音`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おと** · Hán–Việt: **ÂM** — Nghĩa: **âm thanh, nốt nhạc**
-</details>
-
-4. **Việt → Nhật:** *ngày nọ, gần đây*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **この間** (`このあいだ`) · Hán–Việt: **GIAN**
-</details>
-
-5. **Nhật → Việt:** `ワープロ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ワープロ** — Nghĩa: **trình xử lý văn bản**
-</details>
-
-6. **Việt → Nhật:** *dáng vẻ, tư thế*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **格好** (`かっこう`) · Hán–Việt: **CÁCH HẢO**
-</details>
-
-7. **Nhật → Việt:** `倍`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばい** · Hán–Việt: **BỘI** — Nghĩa: **đôi**
-</details>
-
-8. **Việt → Nhật:** *chủ đề*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **糸** (`いと`) · Hán–Việt: **MỊCH**
-</details>
-
-9. **Nhật → Việt:** `もし`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もし** — Nghĩa: **nếu**
-</details>
-
-10. **Việt → Nhật:** *xà lách*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **サラダ** (`サラダ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **早** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TẢO** · On: `そう, さっ` · Kun: `はや.い, はや, はや-, はや.まる, はや.める, さ-` · Nghĩa: **Sớm, nhanh**
-</details>
-
-2. Chữ **音** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ÂM** · On: `おん, いん, -のん` · Kun: `おと, ね` · Nghĩa: **Âm thanh, tiếng ồn**
-</details>
-
-3. Chữ **答** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐÁP** · On: `とう` · Kun: `こた.える, こた.え` · Nghĩa: **Giải pháp, đáp án**
-</details>
-
-4. Chữ **族** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TỘC** · On: `ぞく` · Kun: `-` · Nghĩa: **Bộ lạc, Gia đình**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+**Tình huống:** Nam và đồng nghiệp người Nhật (Suzuki) nói chuyện về một nhà hàng mới mở gần công ty và kiểm tra lịch tiệc chào mừng nhân viên mới.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **ナム：** 鈴木（すずき）さん、駅（えき）の 前（まえ）に 新（あたら）しい ラーメン屋（や）が できたのを 知（し）っていますか。
+> **鈴木：** ええ、知（し）っていますよ。でも、おいしい**かどうか** まだ わかりません。
+> **ナム：** じゃ、今日（きょう）の 昼休（ひるやす）みに いっしょに 食（た）べに **行（い）って みませんか**。
+> **鈴木：** いいですね。あ、その 前（まえ）に、来週（らいしゅう）の 歓迎会（かんげいかい）が **何時（なんじ）に 始（はじ）まるか** 確認（かくにん）して おきましょう。
+> **ナム：** そうでしたね。何人（なんにん） 参加（さんか）する**か**、メールを **見（み）て みます**。
+> **鈴木：** ありがとうございます。田中（たなか）さんが 来（こ）られる**かどうか**も 調（しら）べて ください。
+> **ナム：** わかりました。すぐ 確認（かくにん）して みせますね。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bản dịch tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+- **Nam:** Anh Suzuki ơi, anh có biết trước ga vừa mở một quán ramen mới không?
+- **Suzuki:** Ừ, tôi biết chứ. Nhưng mà có ngon **hay không** thì tôi vẫn chưa biết.
+- **Nam:** Vậy giờ nghỉ trưa hôm nay chúng ta cùng đi ăn **thử** nhé?
+- **Suzuki:** Hay đấy. À, trước đó hãy xác nhận sẵn xem tiệc chào mừng tuần sau **bắt đầu lúc mấy giờ** đi.
+- **Nam:** Đúng rồi nhỉ. Để tôi **xem thử** email xem có **bao nhiêu người tham gia**.
+- **Suzuki:** Cảm ơn bạn. Hãy tra luôn xem anh Tanaka **có đến được hay không** nhé.
+- **Nam:** Tôi hiểu rồi. Tôi sẽ kiểm tra ngay.
+
+*Chú ý cách người Nhật lồng câu hỏi thẳng vào giữa câu bằng thể thông thường + `か` (có từ để hỏi) hoặc `かどうか` (câu hỏi Có/Không).*
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Minna Bài 40 theo Cụm thực chiến
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **数える** | `かぞえる` | SỐ | đếm | 人数（にんずう）を 数える (đếm số người) |
+| 2 | **測る・量る** | `はかる` | TRẮC・LƯỢNG | đo (chiều dài, nhiệt độ) / cân | 熱（ねつ）を 測る (đo sốt) / 重（おも）さを 量る (cân trọng lượng) |
+| 3 | **確かめる** | `たしかめる` | XÁC | xác nhận, kiểm chứng | 時間（じかん）を 確かめる (xác nhận lại thời gian) |
+| 4 | **合う** | `あう` | HỢP | vừa (kích cỡ), hợp | サイズが 合う (vừa kích cỡ) |
+| 5 | **出発する** | `しゅっぱつする` | XUẤT PHÁT | xuất phát, khởi hành | 朝（あさ） 8時（じ）に 出発する (khởi hành lúc 8h sáng) |
+| 6 | **到着する** | `とうちゃくする` | ĐÁO TRƯỚC | đến nơi | 空港（くうこう）に 到着する (đến sân bay) |
+| 7 | **酔う** | `よう` | TÚY | say (rượu, xe) | 車（くるま）に 酔う (say xe) / お酒（さけ）に 酔う (say rượu) |
+| 8 | **間違い** | `まちがい` | GIAN VI | lỗi sai, sự nhầm lẫn | 間違いが あるかどうか 調（しら）べる (kiểm tra xem có lỗi sai không) |
+| 9 | **傷** | `きず` | THƯƠNG | vết thương, vết xước | 傷が 付（つ）いて いないか 見（み）る (xem có bị trầy xước không) |
+| 10 | **ズボン** | `ズボン` | - | quần dài | ズボンを はいて みる (mặc thử quần) |
+| 11 | **長さ・重さ** | `ながさ・おもさ` | TRƯỜNG・TRỌNG | chiều dài / trọng lượng | 荷物の 重さを 量る (cân trọng lượng hành lý) |
+| 12 | **忘年会** | `ぼうねんかい` | VONG NIÊN HỘI | tiệc tất niên | 忘年会に 参加（さんか）する (tham gia tiệc tất niên) |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :--- | :--- | :--- |
+| **試** | THÍ | `し` | `こころ.みる, ため.す` | Thử — 試験（しけん: kỳ thi）, 試す（ためす: thử nghiệm） |
+| **験** | NGHIỆM | `けん` | - | Kiểm nghiệm — 経験（けいけん: kinh nghiệm）, 実験（じっけん: thí nghiệm） |
+| **確** | XÁC | `かく` | `たし.か, たし.かめる` | Chắc chắn — 確認（かくにん: xác nhận）, 確かめる（たしかめる: kiểm chứng） |
+| **発** | PHÁT | `はつ, ほつ` | - | Phát ra — 出発（しゅっぱつ: xuất phát）, 発音（はつおん: phát âm） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Công thức cốt lõi
+
+1. **Câu hỏi lồng có từ để hỏi:** `[Câu có từ để hỏi — Thể thông thường] + か` + Động từ (`わかります / 知っています / 調べます / 確かめます...`)
+   - Lưu ý: Danh từ & Tính từ đuôi `な` **BỎ `だ`** trước `か`.
+   - Ví dụ: 会議（かいぎ）が **いつ 終（お）わるか** わかりません。*(Tôi không biết cuộc họp kết thúc lúc nào.)*
+   - Ví dụ: 彼（かれ）が **どんな 人（ひと）か** 知（し）って いますか。*(Bạn có biết anh ấy là người thế nào không? — bỏ `だ` sau `人`)*
+
+2. **Câu hỏi lồng Có/Không (`～かどうか`):** `[Thể thông thường] + かどうか` + Động từ
+   - Lưu ý: Danh từ & Tính từ đuôi `な` cũng **BỎ `だ`** trước `かどうか`.
+   - Ví dụ: 明日（あした） 雨（あめ）が **降（ふ）るかどうか** わかりません。*(Tôi không biết ngày mai trời có mưa hay không.)*
+   - Ví dụ: この 料理（りょうり）が **辛（から）いかどうか** 聞（き）いて みましょう。*(Hãy hỏi thử xem món này có cay hay không.)*
+
+3. **Làm thử cái gì đó (`～てみます`):** `V-て + みます`
+   - Chức năng: Thử làm một hành động để xem kết quả/cảm giác ra sao. Chia như động từ nhóm II (`みて・みた・みない`).
+   - Ví dụ: この 靴（くつ）を **はいて みても** いいですか。*(Tôi đi thử đôi giày này có được không?)*
+
+### 3.2. Lỗi người Việt hay sai
+
+- **Sai 1 — Quên bỏ `だ` với Danh từ / Tính từ `な`:**
+  - ❌ これが 本当（ほんとう）**だ**かどうか わかりません。
+  - ✅ これが 本当（ほんとう）かどうか わかりません。
+- **Sai 2 — Giữ nguyên thể `ます / です` trong câu hỏi lồng:**
+  - ❌ 何時（なんじ）に **始まります**か 教えてください。
+  - ✅ 何時（なんじ）に **始まる**か 教えてください。
+- **Sai 3 — Dùng trợ từ `は` thay vì `が` cho chủ ngữ bên trong câu hỏi lồng:**
+  - Trong mệnh đề câu hỏi lồng, chủ ngữ luôn đi với **`が`** (ví dụ: 会議**が** いつ 始まるか).
+
+### 3.3. Drill 6 câu (Chuyển đổi & Đặt câu)
+
+1. Ghép thành câu hỏi lồng: 「飛行機（ひこうき）は 何時（なんじ）に 到着（とうちゃく）しますか」＋ 調べて ください。
+2. Ghép thành câu hỏi lồng: 「田中（たなか）さんは 日本語（にほんご）が 上手（じょうず）ですか」＋ わかりません。
+3. Ghép thành câu hỏi lồng: 「間違い（まちがい）が ありますか」＋ 確かめます。
+4. Chia sang `～てみます`: 日本（にほん）の 納豆（なっとう）を （食べます → ...） たいです。
+5. Chia sang `～てみます`: サイズが 合うかどうか、この シャツを （着ます → ...） も いいですか。
+6. Dịch sang tiếng Nhật: *Tôi không biết địa chỉ này có đúng hay không.*
+
+<details>
+<summary>Đáp án Drill 6 câu</summary>
+
+1. 飛行機（ひこうき）**が** 何時（なんじ）に **到着（とうちゃく）するか** 調べて ください。
+2. 田中（たなか）さん**が** 日本語（にほんご）が **上手（じょうず）かどうか** わかりません。 *(Bỏ `だ` sau `上手`)*
+3. 間違い（まちがい）が **あるかどうか** 確かめます。
+4. 日本（にほん）の 納豆（なっとう）を **食べて みたい**です。
+5. サイズが 合うかどうか、この シャツを **着て みても** いいですか。
+6. この 住所（じゅうしょ）が **正（ただ）しいかどうか** わかりません。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing (25p):** Nghe audio Minna Bài 40 phần Kaiwa & Mondai. Đọc đuổi (Shadowing) đoạn hội thoại Bước 1 ít nhất 5 lần, chú ý ngữ điệu hạ giọng ở `～か / ～かどうか` (không lên giọng như câu hỏi trực tiếp).
+- **Nói (20p):** Tự đặt 5 câu hỏi xác nhận thông tin thực tế trong cửa hàng quần áo / nhà ga bằng `～かどうか` và `～てみてもいいですか`. Tham khảo thêm tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
+- **Đọc & Đối chiếu ngữ pháp (15p):** Rà lại cách dùng thể thông thường lồng ghép tại [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Viết (20p):** Viết 6 câu mô tả 3 việc bạn muốn **làm thử (`～てみたい`)** khi sống ở Nhật và 3 điều bạn **chưa biết (`～か / ～かどうか わかりません`)**. Ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Prompt AI Chấm bài & Sửa lỗi (Bấm mở để copy)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 103.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học Minna Bài 40 (Ngày A): Câu hỏi lồng (～か / ～かどうか) và ～てみます.
+Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
+1. Kiểm tra kỹ lỗi: có quên bỏ だ sau danh từ/tính từ な trước か/かどうか không? Có dùng nhầm trợ từ は thay vì が trong mệnh đề lồng không?
+2. Sửa lại thành câu tự nhiên chuẩn người Nhật (ghi kèm Furigana hoặc Hiragana, không dùng Romaji).
+3. Đặt cho mình 3 câu hỏi tình huống để mình phản xạ trả lời bằng ～かどうか và ～てみます.
+
+[Dán 6 câu của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Chọn đáp án đúng nhất cho mỗi câu sau:
+
+1. 荷物の 重さが 20キロ 以上（いじょう） （　　） 量って ください。
+   - A. ですかどうか　B. だかどうか　C. かどうか　D. なかどうか
+2. パーティーが 何時に （　　） 知っていますか。
+   - A. 始まりますか　B. 始まるか　C. 始まったかどうか　D. 始まるかどうか
+3. とても おいしそうなので、一口（ひとくち） 食べて （　　）。
+   - A. おきます　B. しまいます　C. みます　D. あります
+4. 田中さんが 今日 会社へ （　　） わかりません。
+   - A. 来るか　B. 来るかどうか　C. 来ますかどうか　D. 来てかどうか
+5. この 漢字の 読み方が （　　） 先生に 聞いて みます。
+   - A. 正しいか　B. 正しいかどうか　C. 正しいだかどうか　D. 正しくかどうか
+
+<details>
+<summary>Đáp án & Giải thích Mini-Test (Bấm để chấm điểm — Đạt ≥ 4/5 mới qua ngày)</summary>
+
+1. **C** (`かどうか`) — `20キロ以上` là danh từ, bỏ `だ` trước `かどうか`.
+2. **B** (`始まるか`) — Có từ để hỏi `何時に` nên chỉ dùng `か` (không dùng `かどうか`), chia thể thông thường `始まる`.
+3. **C** (`みます`) — `食べて みます`: ăn thử một miếng.
+4. **B** (`来るかどうか`) — Câu hỏi Có/Không (có đến công ty hay không) → thể thông thường `来る` + `かどうか`.
+5. **B** (`正しいかどうか`) — Tính từ đuôi `い` giữ nguyên `い` + `かどうか` (hỏi xem có đúng hay không).
+
 </details>
 
 ---

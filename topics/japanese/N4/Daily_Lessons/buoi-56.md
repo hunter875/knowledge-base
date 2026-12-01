@@ -2,56 +2,118 @@
 
 [← Ngày 131–132](./buoi-55.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 137–138 →](./buoi-57.md)
 
-> **Mục tiêu trọng tâm:** Vá điểm yếu theo `Error Log` + Nghe *Minna II Choukai Tasuku 25* + Hội thoại 5–10 phút.
+> **Mục tiêu trọng tâm:** **Chu kỳ Vá lỗi & Bứt tốc (4 ngày)** — Vá triệt để điểm yếu theo [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) + Luyện nghe chuyên sâu *Minna II Choukai Tasuku 25* + Hội thoại 5–10 phút + Chiến đấu **[Đề thi thử N4 số 03](../10_Mock_Exams/de-thi-thu-n4-so-03.md) & [Đề thi thử N4 số 04](../10_Mock_Exams/de-thi-thu-n4-so-04.md)**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p mỗi ngày)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả toàn bộ thẻ Anki đến hạn** (ưu tiên các thẻ mới tạo từ lỗi sai Đề 01 & 02).
+- [ ] **Phản xạ 5 câu bẫy hay gặp trong Đề thi thử** (nói to đáp án trong 5 giây):
+
+1. *Dạng rút gọn hay gặp trong Nghe hiểu:* `食べておく` và `忘れてしまった` khi nói nhanh thành gì?
+<details>
+<summary>Xem đáp án</summary>
+**食べとく** (`たべとく`) và **忘れちゃった** (`わすれちゃった`).
+</details>
+
+2. *Câu hỏi ghép sao (`★`):* `昨日のパーティーは（ 1. 楽しく　2. 思った　3. ほど　4. なかった ）です。` — Thứ tự đúng là gì?
+<details>
+<summary>Xem đáp án</summary>
+**2 → 3 → 1 → 4**: 昨日のパーティーは **思った ほど 楽しく なかった** です。*(Bữa tiệc hôm qua không vui như tôi đã nghĩ.)*
+</details>
+
+3. *Phân biệt:* `まだ来ていません` khác gì với `もう来ませんでした`?
+<details>
+<summary>Xem đáp án</summary>
+**まだ来ていません** = *vẫn chưa đến* (khả năng sắp đến). Trong tiếng Nhật **KHÔNG** dùng `もう + phủ định quá khứ` để nói "chưa đến"; `もう来ません` nghĩa là *sẽ không đến nữa*.
+</details>
+
+4. *Tự/Tha động từ:* Khi nói *Bức tranh đang được treo sẵn trên tường (có chủ đích của ai đó)*, dùng `掛けてあります` hay `掛かっています`?
+<details>
+<summary>Xem đáp án</summary>
+Có chủ đích chuẩn bị trước → Tha động từ + `てある`: **壁に絵が掛けてあります。** (Nếu chỉ mô tả trạng thái tự nhiên trước mắt thì dùng `掛かっています`).
+</details>
+
+5. *Phản xạ giao tiếp 5–10 phút:* Khi muốn nhờ người Nhật nói chậm lại hoặc nhắc lại một cách lịch sự, nói thế nào?
+<details>
+<summary>Xem đáp án</summary>
+**すみません、もう少しゆっくり話していただけませんか。** / **もう一度お願いできますか。**
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Vá triệt để Điểm yếu theo `Error Log` (Ngày 133 — 120p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+Mở [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) và thực hiện **chiến dịch vá lỗi có trọng tâm** (không ôn dàn trải những phần bạn đã đạt > 85%):
+
+- [ ] **Nếu yếu Từ vựng / Kanji:** Lập danh sách toàn bộ từ/Kanji sai từ Đề 01–02 → chia theo nhóm nghĩa → tự kiểm tra viết/đọc 3 vòng liên tiếp cho đến khi đạt 100%.
+- [ ] **Nếu yếu Ngữ pháp / Chia thể / Ghép sao (`★`):**
+  - Rà lại mục sai trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) và [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md).
+  - Với bài ghép sao (`★`): luyện mẹo **khóa cụm cố định** (phó từ hô ứng `きっと～だろう`, `全然～ない`, `もし～たら`, `～ほど～ない`, `～ために`, mệnh đề định ngữ đứng trước danh từ).
+- [ ] **Nếu yếu Đọc hiểu:** Đọc lại 2 bài khó trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) theo quy trình: *Đọc câu hỏi trước → Khoanh từ khóa → Đọc đoạn chứa từ khóa → Loại trừ 3 đáp án sai*.
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Nghe chuyên sâu *Minna II Choukai Tasuku 25* & Phá bẫy Nghe hiểu (Ngày 134 — 90p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+*Minna no Nihongo II — Choukai Tasuku 25* là tài liệu vàng giúp tai bạn làm quen với tốc độ thật, câu hỏi bẫy và tình huống công sở/đời sống chuẩn N4:
 
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
+- [ ] **Chọn 5–6 bài nghe trọng tâm** (ưu tiên Bài 35–50: Điều kiện, Bị động, Sai khiến, Truyền đạt, Kính ngữ).
+- [ ] **4 dạng bẫy Nghe hiểu N4 cần ghi nhớ:**
+  1. **Bẫy đổi ý phút chót:** Hai người bàn 3 phương án (A, B, C) → cuối cùng chốt bằng `じゃあ、～にしましょう` hoặc `やっぱり～のほうがいいかな`.
+  2. **Bẫy phủ định / từ chối lịch sự:** Người Nhật hiếm khi nói thẳng `いいえ、できません`, mà nói `ちょっと…` / `それはいいんですけど…` / `また今度…` → **đều mang nghĩa TỪ CHỐI!**
+  3. **Bẫy đối tượng thực hiện:** Nghe kỹ xem **người nam hay người nữ** là người làm hành động (`私がやっておきますよ` vs `お願いしてもいいですか`).
+  4. **Bẫy dạng nói rút gọn (`口語`):** `～ている` → `～てる`, `～ておく` → `～とく`, `～てしまう` → `～ちゃう`, `～なければならない` → `～なきゃ`.
+- [ ] **Shadowing 25 phút:** Chọn 2 đoạn hội thoại dài nhất trong *Choukai Tasuku 25*, nghe và nhại lại liên tục không nhìn chữ.
+
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Luyện Hội thoại 5–10 phút (Ngày 134 — 45p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+- [ ] Mở [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md), chọn **2 kịch bản** (1 đời sống + 1 công sở) để luyện hội thoại liên tục **5–10 phút** (có thể nói với bạn học, giáo viên hoặc dùng chế độ Voice/Chat AI đóng vai đối tác Nhật).
+- [ ] **Tiêu chuẩn đạt cho hội thoại 5–10 phút:**
+  - Biết cách **phản hồi tự nhiên (`相槌`)**: `そうなんですね`, `なるほど`, `それは大変でしたね`, `よかったですね`.
+  - Biết **hỏi ngược lại** để duy trì cuộc trò chuyện (không chỉ trả lời cộc lốc 1 câu rồi im lặng).
+  - Xử lý được tình huống phát sinh (đổi lịch hẹn, giải thích lý do trễ, nhờ giúp đỡ lịch sự).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+---
+
+## Bước 4: Thi thử Bấm giờ thật — Đề số 03 (Ngày 135) & Đề số 04 (Ngày 136)
+
+Áp dụng toàn bộ chiến thuật vừa vá vào 2 đề thi thử tiếp theo trong [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
+
+- [ ] **Ngày 135 (115p thi + 60p sửa bài):** Làm trọn vẹn **[Đề thi thử N4 số 03](../10_Mock_Exams/de-thi-thu-n4-so-03.md)** bấm giờ thật + Audio MP3.
+- [ ] **Ngày 136 (115p thi + 60p sửa bài):** Làm trọn vẹn **[Đề thi thử N4 số 04](../10_Mock_Exams/de-thi-thu-n4-so-04.md)** bấm giờ thật + Audio MP3.
+
+### Bảng đối chiếu tiến bộ (So với Đề 01–02)
+
+| Đề thi | Từ vựng (`%`) | Ngữ pháp (`%`) | Đọc hiểu (`%`) | Nghe hiểu (`%`) | Tổng (`%`) | So với Đề 01–02 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Đề số 03** | `___%` | `___%` | `___%` | `___%` | `___%` | `+___% / -___%` |
+| **Đề số 04** | `___%` | `___%` | `___%` | `___%` | `___%` | `+___% / -___%` |
+
+> **Mục tiêu giai đoạn này:** Điểm tổng chạm ngưỡng **70–75% trở lên**, không có kỹ năng nào dưới 60%, và **giảm ít nhất một nửa số lỗi lặp lại** từng ghi ở Đề 01–02.
+
+---
+
+## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Đóng vai Hội thoại + Sửa đề (30p)
+
+- [ ] Ghi các lỗi mới (và đánh dấu `[LẶP LẠI]` cho các lỗi cũ vẫn còn mắc) vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+- [ ] Viết nhanh 5–6 câu luyện tập vào sổ tay hoặc chọn 1 đề trong [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) để giữ tay viết.
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI đóng vai Hội thoại 5–10 phút & Vá lỗi Đề 03–04</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 133–136.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là người bản xứ Nhật Bản (đồng thời là giáo viên JLPT N4). Hãy đóng vai đồng nghiệp / cấp trên / nhân viên cửa hàng để hội thoại với mình trong 8-10 lượt (chủ đề: [điền chủ đề, ví dụ: xin đổi lịch họp hoặc đi khám bệnh/mua hàng đổi trả]).
+Quy tắc:
+1. Chỉ nói tiếng Nhật tự nhiên ở trình độ N4 (KHÔNG dùng Romaji).
+2. Sau mỗi câu trả lời của mình, tiếp tục mạch hội thoại tự nhiên, đồng thời ghi chú ngắn ở cuối tin nhắn (bằng tiếng Việt) nếu mình dùng sai trợ từ, chia thể hoặc kính ngữ.
+3. Kết thúc hội thoại, tổng kết cho mình 3 điểm tốt và 3 điểm cần cải thiện.
+Hãy mở lời trước bằng tiếng Nhật!
 ```
+
 </details>
 
 ---

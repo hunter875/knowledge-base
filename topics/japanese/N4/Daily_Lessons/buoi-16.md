@@ -2,243 +2,181 @@
 
 [← Ngày 87](./buoi-15.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 89 →](./buoi-17.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 32 (**Ngày B**) — Roleplay xin và đưa lời khuyên sức khỏe/học tập.
+> **Mục tiêu trọng tâm:** Minna Bài 32 (**Ngày B**) — Thực chiến **Roleplay xin và đưa lời khuyên** về sức khỏe / phương pháp học tập + Nắm sắc thái khuyên bảo lịch sự trong đời sống thực tế.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Quét hết thẻ **Anki** đến hạn.
+- [ ] Phản xạ nhanh 5 câu **Việt → Nhật** trong 5 giây/câu:
+
+1. Vì bị cảm nên bạn nên uống nhiều nước ấm nhé.
+2. Trước khi ngủ thì không nên xem điện thoại quá nhiều.
+3. Chiều nay chắc là trời sẽ tạnh mưa đấy.
+4. Tôi tìm mãi không thấy kính, có khi để quên ở quán cà phê rồi.
+5. Đừng cố quá sức nhé, bạn nên xin nghỉ một ngày đi.
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. 風邪（かぜ）を引（ひ）いたんですから、温（あたた）かい水（みず）をたくさん飲（の）んだほうがいいですよ。
+2. 寝（ね）る前（まえ）に、あまりスマホを見（み）ないほうがいいですよ。
+3. 午後（ごご）は雨（あめ）がやむでしょう。
+4. 眼鏡（めがね）が見つからないんです。喫茶店（きっさてん）に忘（わす）れたかもしれません。
+5. 無理（むり）をしないで、一日（いちにち）休（やす）みを取（と）ったほうがいいですよ。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (18 từ · 4 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+> **Tình huống:** Mai xin lời khuyên từ tiền bối (Sato) về việc học nghe tiếng Nhật mãi không tiến bộ và gần đây hay bị mất ngủ vì lo lắng kỳ thi N4.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+**マイ：** 佐藤（さとう）さん、ちょっと相談（そうだん）があるんですが、今（いま）よろしいですか。
+**佐藤：** いいですよ。どうしましたか。
+**マイ：** 来月（らいげつ）N4の試験（しけん）があるんですが、聴解（ちょうかい）がなかなか上手（じょうず）にならなくて…。どうしたらいいでしょうか。
+**佐藤：** そうですねえ。毎日（まいにち）１５分（ふん）だけでも、日本語（にほんご）の音声（おんせい）を聞（き）きながら声（こえ）に出（だ）して練習（れんしゅう）したほうがいいですよ。
+**マイ：** シャドーイングですね！やってみます。あと、最近（さいきん）心配（しんぱい）でよく眠（ねむ）れないんです。
+**佐藤：** それはストレスかもしれませんね。寝（ね）る前（まえ）にコーヒーを飲（の）まないほうがいいですよ。それより、温（あたた）かいミルクを飲（の）むとよく眠（ねむ）れるでしょう。
+**マイ：** わかりました。アドバイスありがとうございます！
+
+<details>
+<summary>Xem bản dịch Tiếng Việt</summary>
+
+- **Mai:** Anh Sato ơi, em có chuyện muốn xin lời khuyên một chút, bây giờ anh có tiện không ạ?
+- **Sato:** Được chứ. Có chuyện gì thế?
+- **Mai:** Tháng sau có kỳ thi N4 rồi mà phần nghe hiểu của em mãi không giỏi lên được... Em nên làm thế nào ạ?
+- **Sato:** Để xem nào. Dù chỉ 15 phút mỗi ngày thôi, em nên vừa nghe âm thanh tiếng Nhật vừa đọc thành tiếng để luyện tập nhé.
+- **Mai:** Là Shadowing đúng không ạ! Em sẽ thử làm xem. Với lại gần đây em lo lắng nên không ngủ ngon được.
+- **Sato:** Có khi là do căng thẳng đấy. Trước khi ngủ em không nên uống cà phê đâu nhé. Thay vào đó uống sữa ấm chắc sẽ dễ ngủ hơn đấy.
+- **Mai:** Em hiểu rồi ạ. Cảm ơn lời khuyên của anh rất nhiều!
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng chủ đề Sức khỏe, Học tập & Xin lời khuyên (Bài 32 mở rộng)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **相談する** | `そうだんする` | TƯƠNG ĐÀM | bàn bạc, xin lời khuyên | 先生（せんせい）に相談（そうだん）する *(xin lời khuyên thầy/cô)* |
+| 2 | **アドバイス** | `アドバイス` | - | lời khuyên | アドバイスをもらう *(nhận được lời khuyên)* |
+| 3 | **ストレス** | `ストレス` | - | căng thẳng, stress | ストレスがたまる *(bị tích tụ căng thẳng)* |
+| 4 | **眠る** | `ねむる` | MIÊN | ngủ (chìm vào giấc ngủ) | よく眠（ねむ）れない *(không ngủ ngon được)* |
+| 5 | **声に出す** | `こえにだす` | THANH XUẤT | đọc/nói thành tiếng | 声（こえ）に出（だ）して読（よ）む *(đọc thành tiếng)* |
+| 6 | **体調** | `たいちょう` | THỂ ĐIỀU | tình trạng sức khỏe | 体調（たいちょう）が悪（わる）い *(sức khỏe không tốt)* |
+| 7 | **胃が痛い** | `いがいたい` | VỊ THỐNG | đau dạ dày | ストレスで胃（い）が痛（いた）い *(đau dạ dày vì căng thẳng)* |
+| 8 | **栄養** | `えいよう` | DINH DƯỠNG | dinh dưỡng | 栄養（えいよう）のバランス *(cân bằng dinh dưỡng)* |
+| 9 | **習慣** | `しゅうかん` | TẬP QUÁN | thói quen | 早寝早起（はやねはやお）きの習慣（しゅうかん） *(thói quen ngủ sớm dậy sớm)* |
+| 10 | **なかなか〜ない** | `なかなか〜ない` | - | mãi mà không ~ | 漢字（かんじ）がなかなか覚（おぼ）えられない *(mãi không nhớ được Kanji)* |
+| 11 | **それより** | `それより` | - | thay vì thế, hơn thế nữa | それより、少（すこ）し休（やす）んだほうがいい *(thay vì thế nên nghỉ chút đi)* |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **止む** | `やむ` | CHỈ | chấm dứt, dừng lại |
-| 2 | **止める** | `やめる` | CHỈ | kết thúc, dừng lại |
-| 3 | **止める** | `とめる` | CHỈ | dừng lại (cái gì đó) |
-| 4 | **終わり** | `おわり` | CHUNG | kết thúc |
-| 5 | **特に** | `とくに` | ĐẶC | đặc biệt |
-| 6 | **特急** | `とっきゅう` | ĐẶC CẤP | Limited Express (tàu nhanh hơn Express) |
-| 7 | **特別** | `とくべつ` | ĐẶC BIỆT | đặc biệt |
-| 8 | **かまう** | `` | - | quan tâm đến, quan tâm tới |
-| 9 | **申し上げる** | `もうしあげる` | THÂN THƯỢNG | (khiêm tốn)nói, kể |
-| 10 | **レジ** | `レジ` | - | đăng ký |
-| 11 | **コンサート** | `コンサート` | - | buổi hòa nhạc |
-| 12 | **連れる** | `つれる` | LIÊN | dẫn dắt, dẫn dắt (một người) |
-| 13 | **～ちゃん** | `～ちゃん` | - | hậu tố chỉ người quen (nữ) |
-| 14 | **濡れる** | `ぬれる` | NHỤA | bị ướt |
-| 15 | **ソフト** | `ソフト` | - | mềm mại, mũ mềm, phần mềm |
-| 16 | **舟** | `ふね` | CHU | tàu, thuyền |
-| 17 | **過ぎる** | `すぎる` | QUÁ | vượt quá |
-| 18 | **遊び** | `あそび` | DU | chơi |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **特** | **ĐẶC** | 10 | `とく` | `-` | Đặc biệt |
-| **問** | **VẤN** | 11 | `もん` | `と.う, と.い, とん` | Hỏi, Vấn Đề |
-| **止** | **CHỈ** | 4 | `し` | `と.まる, -ど.まり, と.める, -と.める, -ど.め, とど.める, とど.め, とど.まる, や.める, や.む, -や.む, よ.す, -さ.す, -さ.し` | Dừng lại |
-| **終** | **CHUNG** | 11 | `しゅう` | `お.わる, -お.わる, おわ.る, お.える, つい, つい.に` | Kết thúc |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 10. ～たほうがいい / ～ないほうがいい (Lời khuyên nên / không nên)
-- **Công thức:** `V-た` + `ほうがいい` (nên) | `V-ない` + `ほうがいい` (không nên)
-- **Chức năng:** Đưa ra lời khuyên trực tiếp, thường dùng với bạn bè, người thân hoặc đồng nghiệp ngang hàng (tránh dùng trực tiếp với cấp trên).
-- **Ví dụ:**
-  1. 熱があるなら、今日は無理をしないで早く寝たほうがいいですよ。
-     *(Nếu bị sốt thì hôm nay bạn đừng cố sức, nên đi ngủ sớm đi.)*
-  2. 暗い部屋でスマホを見ないほうがいいです。目に悪いですよ。
-     *(Không nên xem điện thoại trong phòng tối. Hại mắt lắm đấy.)*
-
-### 11. ～かもしれない (Có lẽ, có khả năng)
-- **Công thức:** `V/Aい/Aな・N (bỏ だ)` + `かもしれない`
-- **Chức năng:** Phỏng đoán một khả năng có thể xảy ra (độ chắc chắn khoảng 50% hoặc thấp hơn).
-- **Ví dụ:**
-  1. 道路が混んでいるので、少し遅れるかもしれません。
-     *(Vì đường đang đông nên có lẽ tôi sẽ đến muộn một chút.)*
-  2. 田中さんは今日、風邪で休んでいるかもしれません。
-     *(Có lẽ hôm nay anh Tanaka nghỉ làm vì bị cảm rồi.)*
+| **相** | **TƯƠNG** | `そう・しょう` | `あい` | 相談（そうだん）*(bàn bạc)* · 相手（あいて）*(đối phương)* |
+| **談** | **ĐÀM** | `だん` | `-` | 相談（そうだん）*(bàn bạc, tư vấn)* · 冗談（じょうだん）*(nói đùa)* |
+| **痛** | **THỐNG** | `つう` | `いたい・いたむ` | 痛い（いたい）*(đau)* · 頭痛（ずつう）*(đau đầu)* |
+| **眠** | **MIÊN** | `みん` | `ねむる・ねむい` | 眠る（ねむる）*(ngủ)* · 眠い（ねむい）*(buồn ngủ)* · 睡眠（すいみん）*(giấc ngủ)* |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 3.1. Bộ khung 3 bước Xin & Đưa lời khuyên tự nhiên (Roleplay chuẩn Nhật)
+1. **Mở lời xin tư vấn (lịch sự):**
+   - `ちょっと相談（そうだん）があるんですが、今（いま）よろしいですか。` *(Tôi có chuyện muốn hỏi ý kiến một chút, giờ bạn có tiện không?)*
+   - `～んですが、どうしたらいいでしょうか。` *(Tôi đang gặp vấn đề ~, tôi nên làm sao đây?)*
+2. **Đưa lời khuyên (nhẹ nhàng, không áp đặt):**
+   - Cách 1 (Khuyên trực tiếp nhưng thân thiện): `～たほうがいいですよ。` / `～ないほうがいいですよ。`
+   - Cách 2 (Gợi ý mềm mại hơn — rất hợp nói với người lạ/cấp trên): `～たらどうですか。` *(Thử làm ~ xem sao?)*
+3. **Đáp lại lời khuyên:**
+   - `そうですね。やってみます！` *(Đúng thật nhỉ. Tôi sẽ thử làm xem!)*
+   - `アドバイスありがとうございます。` *(Cảm ơn lời khuyên của bạn.)*
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+### 3.2. Ôn chắc phó từ đi cặp: `きっと` / `たぶん` / `もしかしたら`
+- **きっと ～ でしょう** *(Chắc chắn là ~ — độ tin cậy rất cao ~90%)*
+- **たぶん ～ でしょう** *(Có lẽ là ~ — độ tin cậy ~70%)*
+- **もしかしたら ～ かもしれません** *(Nhỡ đâu / Biết đâu chừng ~ — độ tin cậy thấp ~30%)*
 
-1. **Ôn lại:** `帰り`
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng `きっと` đi với `かもしれません`: Sai `きっと雨かもしれません` (mâu thuẫn giữa "chắc chắn" và "có khi"). Hãy ghép cặp chuẩn: `きっと～でしょう` và `もしかしたら～かもしれません`.
+
+### 3.3. Drill thực hành nhanh (6 câu)
+
+Hoàn thành hội thoại xin & đưa lời khuyên sau:
+1. Tôi muốn nhớ nhiều Kanji hơn, tôi nên làm thế nào ạ? (`どうしたらいいでしょうか`)
+2. Mỗi ngày bạn nên viết và đọc thành tiếng 5 chữ Kanji nhé.
+3. Gần đây tôi bị đau dạ dày mãi không khỏi. (`なかなか～ない`)
+4. Nhỡ đâu là do căng thẳng đấy. Bạn không nên ăn đồ cay đâu nhé.
+5. Chắc chắn lần này bạn sẽ đỗ N4 thôi! (`きっと～でしょう`)
+6. Đúng nhỉ, tôi sẽ thử làm xem. Cảm ơn lời khuyên của bạn!
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かえり** · Hán–Việt: **QUY** — Nghĩa: **trở lại, quay trở lại**
-</details>
+<summary>Xem đáp án Drill</summary>
 
-2. **Ôn lại:** `浅い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あさい** · Hán–Việt: **THIỂN** — Nghĩa: **nông cạn, hời hợt**
-</details>
+1. もっと漢字（かんじ）を覚（おぼ）えたいんですが、どうしたらいいでしょうか。
+2. 毎日（まいにち）５つ漢字（かんじ）を声（こえ）に出（だ）して書（か）いたほうがいいですよ。
+3. 最近（さいきん）、胃（い）が痛（いた）くて、なかなか治（なお）らないんです。
+4. もしかしたらストレスかもしれませんよ。辛（から）いものは食（た）べないほうがいいですよ。
+5. 今度（こんど）はきっとN4に合格（ごうかく）するでしょう！
+6. そうですね、やってみます。アドバイスありがとうございます！
 
-3. **Ôn lại:** `褒める`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **khen ngợi, nói những điều tốt đẹp**
-</details>
-
-4. **Ôn lại:** `都`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **と** · Hán–Việt: **ĐÔ** — Nghĩa: **đô thị**
-</details>
-
-5. **Ôn lại:** `意見`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いけん** · Hán–Việt: **Ý KIẾN** — Nghĩa: **ý kiến, quan điểm, ý tưởng**
-</details>
-
-6. **Ôn lại:** `運転手`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うんてんしゅ** · Hán–Việt: **VẬN CHUYỂN THỦ** — Nghĩa: **lái xe (theo nghề nghiệp)**
-</details>
-
-7. **Ôn lại:** `今度`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こんど** · Hán–Việt: **KIM ĐỘ** — Nghĩa: **bây giờ, lúc này, tương lai gần, một ngày nào đó, lần sau**
-</details>
-
-8. **Ôn lại:** `注意`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちゅうい** · Hán–Việt: **CHÚ Ý** — Nghĩa: **thận trọng, chú ý**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `止む`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やむ** · Hán–Việt: **CHỈ** — Nghĩa: **chấm dứt, dừng lại**
-</details>
-
-2. **Việt → Nhật:** *kết thúc, dừng lại*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **止める** (`やめる`) · Hán–Việt: **CHỈ**
-</details>
-
-3. **Nhật → Việt:** `止める`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とめる** · Hán–Việt: **CHỈ** — Nghĩa: **dừng lại (cái gì đó)**
-</details>
-
-4. **Việt → Nhật:** *kết thúc*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **終わり** (`おわり`) · Hán–Việt: **CHUNG**
-</details>
-
-5. **Nhật → Việt:** `特に`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とくに** · Hán–Việt: **ĐẶC** — Nghĩa: **đặc biệt**
-</details>
-
-6. **Việt → Nhật:** *Limited Express (tàu nhanh hơn Express)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **特急** (`とっきゅう`) · Hán–Việt: **ĐẶC CẤP**
-</details>
-
-7. **Nhật → Việt:** `特別`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とくべつ** · Hán–Việt: **ĐẶC BIỆT** — Nghĩa: **đặc biệt**
-</details>
-
-8. **Việt → Nhật:** *quan tâm đến, quan tâm tới*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **かまう** (``)
-</details>
-
-9. **Nhật → Việt:** `申し上げる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もうしあげる** · Hán–Việt: **THÂN THƯỢNG** — Nghĩa: **(khiêm tốn)nói, kể**
-</details>
-
-10. **Việt → Nhật:** *đăng ký*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **レジ** (`レジ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **特** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐẶC** · On: `とく` · Kun: `-` · Nghĩa: **Đặc biệt**
-</details>
-
-2. Chữ **問** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VẤN** · On: `もん` · Kun: `と.う, と.い, とん` · Nghĩa: **Hỏi, Vấn Đề**
-</details>
-
-3. Chữ **止** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHỈ** · On: `し` · Kun: `と.まる, -ど.まり, と.める, -と.める, -ど.め, とど.める, とど.め, とど.まる, や.める, や.む, -や.む, よ.す, -さ.す, -さ.し` · Nghĩa: **Dừng lại**
-</details>
-
-4. Chữ **終** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHUNG** · On: `しゅう` · Kun: `お.わる, -お.わる, おわ.る, お.える, つい, つい.に` · Nghĩa: **Kết thúc**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Roleplay Nói 2 chiều (35p):** Đóng cả 2 vai (hoặc luyện cùng AI theo Prompt bên dưới) cho 2 tình huống:
+  - *Tình huống 1 (Sức khỏe):* Bạn hay bị đau đầu và mất ngủ → xin lời khuyên từ đồng nghiệp.
+  - *Tình huống 2 (Học tập):* Bạn muốn cải thiện phản xạ nói tiếng Nhật → đưa lời khuyên cho đàn em.
+- **Đọc hiểu ngắn (20p):** Đọc lại bài hội thoại Bước 1, tự tóm tắt lại 3 lời khuyên của anh Sato bằng 3 câu ngắn không nhìn văn bản.
+- **Hệ thống hóa (25p):** Tra cứu lại các thể ngắn tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md), thêm cụm từ sức khỏe/tư vấn vào [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md) và cập nhật [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI đóng vai đối tác Roleplay Xin & Đưa lời khuyên</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 88.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Hãy đóng vai một người bạn Nhật đang bị mất ngủ và mệt mỏi vì công việc bận rộn (trình độ JLPT N4).
+- Bạn sẽ kể vấn đề của mình và hỏi tôi "どうしたらいいでしょうか".
+- Tôi sẽ hỏi thăm và đưa ra ít nhất 3 lời khuyên dùng ～たほうがいい / ～ないほうがいい / ～かもしれません / ～でしょう.
+- Sau 5 lượt hội thoại, hãy chấm điểm độ tự nhiên, sửa lỗi ngữ pháp và nhận xét ngắn gọn bằng tiếng Việt (không dùng Romaji).
+Hãy bắt đầu trước bằng 1-2 câu tiếng Nhật!
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. （　　）明日（あした）は雪（ゆき）が降（ふ）るかもしれません。
+   A. きっと　B. もしかしたら　C. ぜひ　D. ぜんぜん
+2. 日本語（にほんご）が上手（じょうず）になりたいんですが、（　　）いいでしょうか。
+   A. どうしたら　B. どうして　C. どんな　D. どちらが
+3. 薬（くすり）を飲（の）んでも、熱（ねつ）が（　　）下（さ）がりません。
+   A. きっと　B. もうすぐ　C. なかなか　D. 十分（じゅうぶん）
+4. 田中（たなか）さんは毎日（まいにち）３時間（じかん）練習（れんしゅう）しているから、（　　）試合（しあい）に勝（か）つでしょう。
+   A. なかなか　B. あまり　C. きっと　D. もしかしたら
+5. 仕事（しごと）が忙（いそが）しくて、最近（さいきん）（　　）がたまっています。
+   A. アドバイス　B. ストレス　C. 習慣（しゅうかん）　D. 栄養（えいよう）
+
+<details>
+<summary>Xem đáp án Mini-Test</summary>
+
+1. **B. もしかしたら** (Đi cặp chuẩn với `～かもしれません`)
+2. **A. どうしたら** (`どうしたらいいでしょうか`: tôi nên làm thế nào thì tốt?)
+3. **C. なかなか** (`なかなか～ない`: mãi mà không ~)
+4. **C. きっと** (Đi cặp chuẩn với `～でしょう` khi có căn cứ rõ ràng)
+5. **B. ストレス** (`ストレスがたまる`: bị tích tụ căng thẳng)
+
 </details>
 
 ---

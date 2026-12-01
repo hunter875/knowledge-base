@@ -2,227 +2,189 @@
 
 [← Ngày 81](./buoi-09.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 83 →](./buoi-11.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 29 (**Ngày B**) — Kể lại một lần lỡ làm hỏng/quên đồ + Shadowing 20p.
+> **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 29 (Ngày B): Ứng dụng thuần thục Tự động từ + `ています` và `～てしまいました` để kể lại một lần lỡ làm hỏng / đánh rơi / quên đồ trên tàu kết hợp **Shadowing 20 phút**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **11 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành 100% thẻ Anki đến hạn (14 Tự động từ Bài 29 + 4 Kanji Ngày 81).
+- [ ] Nhẩm nhanh 4 động từ hỏng/vỡ/gãy/rách kèm danh từ mẫu: `いすが壊(こわ)れる`, `皿(さら)が割(わ)れる`, `傘(かさ)が折(お)れる`, `紙(かみ)が破(やぶ)れる`.
+- [ ] Phản xạ 5 câu Việt → Nhật từ Ngày 81:
 
----
+1. Cửa sổ đang đóng.
+2. Đường hôm nay vắng lắm (đang rất thoáng).
+3. Áo sơ mi của bạn bị dính bẩn kìa.
+4. Tôi lỡ quên chìa khóa ở trong phòng mất rồi!
+5. Tôi đã đọc xong hết cuốn sách mượn ở thư viện rồi.
 
-## 2. Kiến thức Trọng tâm (11 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **下りる** | `おりる` | HẠ | xuống, đi, đi xuống |
-| 2 | **部長** | `ぶちょう` | BỘ TRƯỞNG | trưởng phòng (bộ phận) quản lý |
-| 3 | **さっき** | `さっき` | - | cách đây không lâu |
-| 4 | **予定** | `よてい` | DỰ ĐỊNH | kế hoạch, sự sắp xếp, lịch trình |
-| 5 | **テニス** | `テニス` | - | quần vợt |
-| 6 | **校長** | `こうちょう` | HIỆU TRƯỞNG | hiệu trưởng |
-| 7 | **客** | `きゃく` | KHÁCH | khách, khách hàng |
-| 8 | **生活** | `せいかつする` | SINH HOẠT | sinh hoạt, cuộc sống, sống |
-| 9 | **夫** | `おっと` | PHU | chồng |
-| 10 | **向かう** | `むかう` | HƯỚNG | đối mặt, đi về phía |
-| 11 | **先輩** | `せんぱい` | TIÊN BỐI | thành viên cao cấp của một nhóm |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **朝** | **TRIÊU** | 12 | `ちょう` | `あさ` | Buổi sáng, Triều đại, Chế độ, Kỷ nguyên |
-| **犬** | **KHUYỂN** | 4 | `けん` | `いぬ, いぬ-` | Con chó |
-| **兄** | **HUYNH** | 5 | `けい, きょう` | `あに` | Anh Cả |
-| **曜** | **DIỆU** | 18 | `よう` | `-` | Ngày thường |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 7. ～てしまう (Hoàn thành hết / Lỡ làm điều đáng tiếc)
-- **Công thức:** `V-て` + `しまう` (Văn nói rút gọn: `～ちゃう / ～じゃう`)
-- **Chức năng:** (1) Làm xong hoàn toàn việc gì; (2) Lỡ làm việc gì ngoài ý muốn kèm cảm giác tiếc nuối.
-- **Ví dụ:**
-  1. この小説は面白かったので、一日で全部読んでしまいました。
-     *(Cuốn tiểu thuyết này hay quá nên tôi đã đọc hết sạch trong một ngày.)*
-  2. うっかりして、電車に傘を忘れてしまいました。
-     *(Lơ đãng quá nên tôi lỡ để quên ô trên tàu mất rồi.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `運動`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うんどうする** · Hán–Việt: **VẬN ĐỘNG** — Nghĩa: **tập thể dục**
-</details>
+<summary>Xem đáp án phản xạ Bước 0</summary>
 
-2. **Ôn lại:** `大事`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいじ** · Hán–Việt: **ĐẠI SỰ** — Nghĩa: **vấn đề quan trọng, có giá trị, nghiêm túc**
-</details>
+1. 窓(まど)が閉(し)まっています。
+2. 今日(きょう)は道(みち)がとてもすいています。
+3. シャツが汚(よご)れていますよ。
+4. 部屋(へや)の中(なか)に鍵(かぎ)を忘(わす)れてしまいました！
+5. 図書館(としょかん)で借(か)りた本(ほん)はもう全部(ぜんぶ)読(よ)んでしまいました。
 
-3. **Ôn lại:** `動物園`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうぶつえん** · Hán–Việt: **ĐỘNG VẬT VIÊN** — Nghĩa: **sở thú**
-</details>
-
-4. **Ôn lại:** `用事`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようじ** · Hán–Việt: **DỤNG SỰ** — Nghĩa: **kinh doanh để chăm sóc, nhiệm vụ, việc vặt**
-</details>
-
-5. **Ôn lại:** `～会`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～かい** · Hán–Việt: **HỘI** — Nghĩa: **~ cuộc họp**
-</details>
-
-6. **Ôn lại:** `機会`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きかい** · Hán–Việt: **CƠ HỘI** — Nghĩa: **cơ hội**
-</details>
-
-7. **Ôn lại:** `時代`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じだい** · Hán–Việt: **THỜI ĐẠI** — Nghĩa: **thời đại, thời kỳ**
-</details>
-
-8. **Ôn lại:** `会議室`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かいぎしつ** · Hán–Việt: **HỘI NGHỊ THẤT** — Nghĩa: **phòng họp**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `下りる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi, đi xuống**
-</details>
-
-2. **Việt → Nhật:** *trưởng phòng (bộ phận) quản lý*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **部長** (`ぶちょう`) · Hán–Việt: **BỘ TRƯỞNG**
-</details>
-
-3. **Nhật → Việt:** `さっき`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さっき** — Nghĩa: **cách đây không lâu**
-</details>
-
-4. **Việt → Nhật:** *kế hoạch, sự sắp xếp, lịch trình*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **予定** (`よてい`) · Hán–Việt: **DỰ ĐỊNH**
-</details>
-
-5. **Nhật → Việt:** `テニス`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **テニス** — Nghĩa: **quần vợt**
-</details>
-
-6. **Việt → Nhật:** *hiệu trưởng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **校長** (`こうちょう`) · Hán–Việt: **HIỆU TRƯỞNG**
-</details>
-
-7. **Nhật → Việt:** `客`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きゃく** · Hán–Việt: **KHÁCH** — Nghĩa: **khách, khách hàng**
-</details>
-
-8. **Việt → Nhật:** *sinh hoạt, cuộc sống, sống*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **生活** (`せいかつする`) · Hán–Việt: **SINH HOẠT**
-</details>
-
-9. **Nhật → Việt:** `夫`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おっと** · Hán–Việt: **PHU** — Nghĩa: **chồng**
-</details>
-
-10. **Việt → Nhật:** *đối mặt, đi về phía*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **向かう** (`むかう`) · Hán–Việt: **HƯỚNG**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **朝** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRIÊU** · On: `ちょう` · Kun: `あさ` · Nghĩa: **Buổi sáng, Triều đại, Chế độ, Kỷ nguyên**
-</details>
-
-2. Chữ **犬** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHUYỂN** · On: `けん` · Kun: `いぬ, いぬ-` · Nghĩa: **Con chó**
-</details>
-
-3. Chữ **兄** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HUYNH** · On: `けい, きょう` · Kun: `あに` · Nghĩa: **Anh Cả**
-</details>
-
-4. Chữ **曜** (18 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DIỆU** · On: `よう` · Kun: `-` · Nghĩa: **Ngày thường**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+Đọc to đoạn hội thoại khi **Hùng (フン)** đến phòng thất lạc đồ của nhà ga báo mất ví (tình huống kinh điển của Minna Bài 29):
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **フン：** すみません、さっき電車(でんしゃ)の中(なか)に財布(さいふ)を忘(わす)れてしまったんですが…。
+> **駅員(えきいん)：** それは大変(たいへん)ですね。どんな財布(さいふ)ですか。
+> **フン：** 黒(くろ)くて小(ちい)さい財布(さいふ)です。外(そと)に小(ちい)さいポケットが付(つ)いています。
+> **駅員(えきいん)：** 中(なか)に何(なに)が入(はい)っていますか。
+> **フン：** 現金(げんきん)が5千円(せんえん)ぐらいと、学生証(がくせいしょう)が入(はい)っています。
+> **駅員(えきいん)：** ちょっと待(ま)ってくださいね。…あ、ありましたよ！これですか。
+> **フン：** ああ、それです！よかった！本当(ほんとう)にありがとうございます。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt</summary>
+
+- **Hùng:** Xin lỗi, lúc nãy tôi lỡ để quên ví ở trên tàu mất rồi ạ...
+- **Nhân viên nhà ga:** Thế thì nguy quá nhỉ. Chiếc ví trông như thế nào ạ?
+- **Hùng:** Là một chiếc ví nhỏ màu đen. Bên ngoài có gắn một ngăn túi nhỏ ạ.
+- **Nhân viên nhà ga:** Bên trong có đựng gì không ạ?
+- **Hùng:** Có khoảng 5 nghìn yên tiền mặt và thẻ sinh viên ở trong ạ.
+- **Nhân viên nhà ga:** Anh vui lòng đợi một chút nhé. ...À, có đây rồi! Có phải cái này không?
+- **Hùng:** Ôi, đúng nó rồi! May quá! Thật sự cảm ơn anh rất nhiều ạ.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### A. 12 Cụm từ vựng mở rộng chủ đề Sự cố & Đồ thất lạc (Minna Bài 29)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | 落(お)とします | おとします | LẠC | Đánh rơi (Tha động từ) | 財布(さいふ)を落(お)とす (Đánh rơi ví) |
+| 2 | 落(お)ちます | おちます | LẠC | Rơi xuống (Tự động từ) | 鍵(かぎ)が落(お)ちている (Chìa khóa đang rơi trên đất) |
+| 3 | かかります | かかります | — | Được khóa (Tự động từ) | 鍵(かぎ)がかかっています (Cửa đang khóa) |
+| 4 | 忘(わす)れ物(もの) | わすれもの | VONG VẬT | Đồ để quên | 忘(わす)れ物(もの)センター (Trung tâm đồ thất lạc) |
+| 5 | 駅員(えきいん) | えきいん | DỊCH VIÊN | Nhân viên nhà ga | 駅員(えきいん)さんに聞(き)く (Hỏi nhân viên nhà ga) |
+| 6 | 網棚(あみだな) | あみだな | VÕNG BẰNG | Giá để hành lý trên tàu | 網棚(あみだな)に荷物(にもつ)を置(お)く (Đặt hành lý lên giá) |
+| 7 | 書類(しょるい) | しょるい | THƯ LOẠI | Giấy tờ, tài liệu | 大切(たいせつ)な書類(しょるい) (Tài liệu quan trọng) |
+| 8 | 学生証(がくせいしょう) | がくせいしょう | HỌC SINH CHỨNG | Thẻ sinh viên | 学生証(がくせいしょう)を見(み)せる (Xuất trình thẻ sinh viên) |
+| 9 | 地震(じしん) | じしん | ĐỊA CHẤN | Động đất | 地震(じしん)で電車(でんしゃ)が止(と)まる (Tàu dừng vì động đất) |
+| 10 | 間違(まちが)えます | まちがえます | GIAN VI | Làm nhầm | 道(みち)を間違(まちが)えてしまった (Lỡ đi nhầm đường mất rồi) |
+| 11 | うっかり | うっかり | — | Sơ ý, lơ đễnh | うっかり忘(わす)れてしまった (Sơ ý quên mất) |
+| 12 | よかった | よかった | — | May quá! | 見(み)つかってよかった！ (Tìm thấy rồi may quá!) |
+
+### B. 4 Kanji N4 mục tiêu hôm nay
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- |
+| **落** | LẠC | ラク | お(ちる)・お(とす) | 落(お)ちる (rơi), 落(お)とす (đánh rơi), 落(お)とし物(もの) (đồ đánh rơi) |
+| **忘** | VONG | ボウ | わす(れる) | 忘(わす)れる (quên), 忘(わす)れ物(もの) (đồ để quên) |
+| **地** | ĐỊA | チ・ジ | — | 地震(じしん) (động đất), 地図(ちず) (bản đồ), 地下鉄(ちかてつ) (tàu điện ngầm) |
+| **震** | CHẤN | シン | ふる(える) | 地震(じしん) (động đất) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Phân biệt cặp siêu dễ nhầm: `鍵(かぎ)がかかっています` vs `鍵(かぎ)をかけます`
+
+- **`鍵(かぎ)がかかっています`** (Tự động từ): Cửa **đang ở trạng thái đã khóa** (mình vặn tay nắm thấy không mở được).
+- **`鍵(かぎ)をかけます`** (Tha động từ): Hành động **tra chìa vào khóa cửa**.
+- Tương tự với `落(お)ちています` (đang rơi nằm trên mặt đất) vs `落(お)としました` (tôi đã làm rơi):
+  - あ、道(みち)にハンカチが**落(お)ちています**よ。(A, có chiếc khăn tay đang rơi trên đường kìa!)
+  - さっき、駅(えき)で切符(きっぷ)を**落(お)としてしまいました**。(Lúc nãy ở ga tôi lỡ đánh rơi vé mất rồi.)
+
+### 2. Cấu trúc miêu tả đồ vật khi báo mất đồ (3 bước chuẩn Nhật)
+
+Khi cần mô tả một đồ vật bị mất (ví, ô, túi xách), hãy dùng combo 3 câu ngắn của Bài 29:
+1. **Màu sắc / Kích cỡ:** `黒(くろ)くて大(おお)きいかばんです。`
+2. **Đặc điểm gắn kèm (`が付(つ)いています`):** `外(そと)にポケットが二(ふた)つ付(つ)いています。`
+3. **Đồ bên trong (`が入(はい)っています`):** `中(なか)にパソコンと書類(しょるい)が入(はい)っています。`
+
+### 3. Lỗi người Việt hay sai
+
+1. **Nhầm `見(み)つかります` (Tự động từ: được tìm thấy) và `見(み)つけます` (Tha động từ: tìm ra):**
+   - 財布(さいふ)**が**見(み)つかりました！(Cái ví đã được tìm thấy rồi — dùng rất nhiều khi báo tin mừng.)
+2. **Dùng `～てしまいました` cho việc tốt/vui một cách vô lý:** Nếu không mang nghĩa "hoàn tất 100%", tránh gắn `てしまいました` vào việc tích cực kẻo nghe như đang hối hận!
+
+### 4. Bài tập Drill (6 câu)
+
+Chọn đáp án đúng nhất cho các tình huống sau:
+
+1. 会議室(かいぎしつ)に入(はい)ろうとしましたが、鍵(かぎ)が（かかって / かけて）いました。
+2. 机(つくえ)の下(した)にペンが（落(お)ちて / 落(お)として）いますよ。
+3. 網棚(あみだな)に荷物(にもつ)を（忘(わす)れてしまいました / 忘(わす)れています）。
+4. 道(みち)を（間違(まちが)えてしまって / 間違(まちが)えていて）、遅刻(ちこく)しました。
+5. 無(な)くした鍵(かぎ)がやっと（見(み)つけました / 見(み)つかりました）。
+6. このコートには大(おお)きいポケットが（付(つ)けて / 付(つ)いて）います。
+
+<details>
+<summary>Xem đáp án Drill Bước 3</summary>
+
+1. **かかって** (`鍵(かぎ)がかかっています` = cửa đang khóa)
+2. **落(お)ちて** (`ペンが落(お)ちています` = cây bút đang rơi dưới gầm bàn)
+3. **忘(わす)れてしまいました** (Lỡ để quên hành lý trên giá mất rồi)
+4. **間違(まちが)えてしまって** (Vì lỡ đi nhầm đường nên đã bị muộn)
+5. **見(み)つかりました** (Tự động từ + trợ từ `が`: Chìa khóa bị mất cuối cùng cũng đã được tìm thấy)
+6. **付(つ)いて** (`ポケットが付(つ)いています` = Có gắn túi)
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Shadowing 20 phút (BẮT BUỘC):** Mở Audio phần Hội thoại (`会話`) Bài 29 Minna (tình huống quên đồ trên tàu). Chạy Shadowing đuổi theo tốc độ gốc 15 phút, 5 phút cuối tự ghi âm lại đoạn hội thoại báo mất đồ ở Bước 1.
+- **Luyện nói kể chuyện (25p):** Tự kể lại trong 60–90 giây về **một lần bạn lỡ làm hỏng đồ, đi nhầm đường hoặc để quên đồ quan trọng**. Yêu cầu bắt buộc:
+  - Dùng ít nhất 2 câu `～てしまいました` (thể hiện sự tiếc nuối).
+  - Dùng ít nhất 2 câu `Tự động từ + ています` (tả trạng thái đồ vật hoặc đặc điểm của món đồ đó).
+  - Kết thúc bằng cảm xúc (`本当(ほんとう)に困(こま)りました` hoặc `見(み)つかってよかったです`).
+- **Viết & Đối chiếu (35p):** Viết bài kể chuyện trên thành một đoạn văn 8 câu. Tra cứu lại [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md), [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md). Ghi ngay những cặp Tự/Tha động từ bạn vẫn còn hay lộn vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài kể chuyện sự cố (Bài 29 — Ngày B)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 82.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Dưới đây là đoạn văn kể lại một lần tôi lỡ làm hỏng/quên đồ dùng Tự động từ + ています và ～てしまいました:
+1. Kiểm tra kỹ lỗi Tự động từ vs Tha động từ, lỗi trợ từ が/を và cách chia てしまいました.
+2. Sửa lại thành một đoạn văn mạch lạc, tự nhiên ở trình độ N4 (có Furigana).
+3. Hãy đóng vai nhân viên nhà ga (駅員(えきいん)) hỏi tôi 3 câu về món đồ tôi để quên để tôi luyện phản xạ trả lời.
+Bài viết của tôi: [Dán bài viết vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. あ、道(みち)に1000円(えん)が（　　）いますよ！
+   - A. 落(お)として　B. 落(お)ちて　C. 落(お)ちって　D. 落(お)とって
+2. 急(いそ)いでいたので、電車(でんしゃ)を（　　）しまいました。
+   - A. 間違(まちが)えて　B. 間違(まちが)って　C. 間違(まちが)いて　D. 間違(まちが)われて
+3. このバッグの中(なか)にパソコンと書類(しょるい)が（　　）います。
+   - A. 入(い)れて　B. 入(はい)って　C. 入(い)って　D. 入(はい)れて
+4. 昨日(きのう)の（　　）で、壁(かべ)の時計(とけい)が落(お)ちて割(わ)れてしまいました。
+   - A. 季節(きせつ)　B. 経験(けいけん)　C. 地震(じしん)　D. 景色(けしき)
+5. Câu nào sau đây diễn tả đúng nghĩa "Tôi đã tìm thấy chiếc ví bị mất rồi (may quá!)"?
+   - A. 財布(さいふ)が見(み)つかりました。よかった！
+   - B. 財布(さいふ)を見(み)つかりました。よかった！
+   - C. 財布(さいふ)が見(み)つかってしまいました。よかった！
+   - D. 財布(さいふ)が落(お)としてしまいました。よかった！
+
+<details>
+<summary>Xem đáp án Mini-Test Bước 5</summary>
+
+1. **B. 落(お)ちて** (Tự động từ `落(お)ちる` Nhóm II → `落(お)ちています`)
+2. **A. 間違(まちが)えて** (`電車(でんしゃ)を間違(まちが)える` = đi nhầm tàu)
+3. **B. 入(はい)って** (Tự động từ `入(はい)る` Nhóm I → `入(はい)っています` = đang ở bên trong)
+4. **C. 地震(じしん)** ("Vì trận động đất hôm qua...")
+5. **A. 財布(さいふ)が見(み)つかりました。よかった！** (`財布(さいふ)が見(み)つかる` + không dùng `てしまいました` cho tin vui)
+
 </details>
 
 ---

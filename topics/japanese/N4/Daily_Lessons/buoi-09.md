@@ -2,210 +2,201 @@
 
 [← Ngày 80](./buoi-08.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 82 →](./buoi-10.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 29 (**Ngày A**) — Tự động từ + `ています`, hoàn tất/tiếc nuối `～てしまいます`.
+> **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 29 (Ngày A): Làm chủ cấu trúc **Tự động từ + `ています`** (miêu tả trạng thái kết quả đang hiển hiện trước mắt) và mẫu câu **`Vて + しまいます`** (hoàn tất dứt điểm hoặc tiếc nuối / lỡ làm hỏng việc).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành 100% thẻ Anki đến hạn (Bài 28 + Kanji Ngày 80).
+- [ ] Nhắc lại khái niệm cốt lõi: **Tha động từ** đi với `を` (có tác động của con người: `ドアを開(あ)けます`), còn **Tự động từ** đi với `が` (diễn tả bản thân sự vật thay đổi/ở trạng thái nào đó: `ドアが開(あ)きます`).
+- [ ] Phản xạ 5 câu Việt → Nhật từ Bài 28:
 
----
+1. Tôi thích mùa xuân vì thời tiết vừa ấm áp vừa có hoa anh đào đẹp.
+2. Anh ấy vừa lái xe vừa nghe radio.
+3. Quán này lương giờ cũng tốt, bầu không khí cũng vui vẻ nữa.
+4. Hôm nay tôi vừa đau bụng, hơn nữa lại có nhiều việc nên xin phép về trước.
+5. Vừa đi bộ vừa xem điện thoại rất nguy hiểm.
 
-## 2. Kiến thức Trọng tâm (18 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **運動** | `うんどうする` | VẬN ĐỘNG | tập thể dục |
-| 2 | **大事** | `だいじ` | ĐẠI SỰ | vấn đề quan trọng, có giá trị, nghiêm túc |
-| 3 | **動物園** | `どうぶつえん` | ĐỘNG VẬT VIÊN | sở thú |
-| 4 | **用事** | `ようじ` | DỤNG SỰ | kinh doanh để chăm sóc, nhiệm vụ, việc vặt |
-| 5 | **事務所** | `じむしょ` | SỰ VỤ SỞ | văn phòng |
-| 6 | **事** | `こと` | SỰ | sự việc, vấn đề, sự thật |
-| 7 | **事故** | `じこ` | SỰ CỐ | tai nạn |
-| 8 | **オートバイ** | `オートバイ` | - | xe máy (lit: auto-bi(ke)) |
-| 9 | **寂しい** | `さびしい` | TỊCH | cô đơn, lẻ loi |
-| 10 | **棚** | `たな` | BẰNG | kệ, giá đỡ |
-| 11 | **飾る** | `かざる` | SỨC | trang trí, tô điểm |
-| 12 | **～(て) しまう** | `～(て) しまう` | - | kết thúc ~ |
-| 13 | **あんな** | `あんな` | - | như vậy, như thế |
-| 14 | **消しゴム** | `けしゴム` | TIÊU | cục tẩy |
-| 15 | **塗る** | `ぬる` | ĐỒ | sơn, trát |
-| 16 | **動く** | `うごく` | ĐỘNG | di chuyển |
-| 17 | **悲しい** | `かなしい` | BI | buồn |
-| 18 | **汚れる** | `よごれる` | Ô | trở nên bẩn thỉu |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **事** | **SỰ** | 8 | `じ, ず` | `こと, つか.う, つか.える` | Vấn đề, Điều, Sự thật, Kinh doanh |
-| **動** | **ĐỘNG** | 11 | `どう` | `うご.く, うご.かす` | Di chuyển, chuyển động, thay đổi, nhầm lẫn |
-| **少** | **THIỂU** | 4 | `しょう` | `すく.ない, すこ.し` | Ít |
-| **写** | **TẢ** | 5 | `しゃ, じゃ` | `うつ.す, うつ.る, うつ-, うつ.し` | Sao chép, được chụp ảnh, mô tả |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 7. ～てしまう (Hoàn thành hết / Lỡ làm điều đáng tiếc)
-- **Công thức:** `V-て` + `しまう` (Văn nói rút gọn: `～ちゃう / ～じゃう`)
-- **Chức năng:** (1) Làm xong hoàn toàn việc gì; (2) Lỡ làm việc gì ngoài ý muốn kèm cảm giác tiếc nuối.
-- **Ví dụ:**
-  1. この小説は面白かったので、一日で全部読んでしまいました。
-     *(Cuốn tiểu thuyết này hay quá nên tôi đã đọc hết sạch trong một ngày.)*
-  2. うっかりして、電車に傘を忘れてしまいました。
-     *(Lơ đãng quá nên tôi lỡ để quên ô trên tàu mất rồi.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `床屋`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とこや** · Hán–Việt: **SÀNG ỐC** — Nghĩa: **tiệm cắt tóc (cửa hàng)**
-</details>
+<summary>Xem đáp án phản xạ Bước 0</summary>
 
-2. **Ôn lại:** `屋上`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくじょう** · Hán–Việt: **ỐC THƯỢNG** — Nghĩa: **mái nhà**
-</details>
+1. 暖(あたた)かいし、桜(さくら)もきれいだし、私(わたし)は春(はる)が好(す)きです。
+2. 彼(かれ)はラジオを聞(き)きながら、車(くるま)を運転(うんてん)します。
+3. この店(みせ)は時給(じきゅう)もいいし、雰囲気(ふんいき)も楽(たの)しいです。
+4. 今日(きょう)はおなかも痛(いた)いし、それに仕事(しごと)も多(おお)いので、お先(さき)に失礼(しつれい)します。
+5. スマホを見(み)ながら歩(ある)くのはとても危(あぶ)ないです。
 
-3. **Ôn lại:** `思う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもう** · Hán–Việt: **TƯ** — Nghĩa: **suy nghĩ, cảm nhận**
-</details>
-
-4. **Ôn lại:** `住所`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅうしょ** · Hán–Việt: **TRÚ SỞ** — Nghĩa: **địa chỉ, nơi cư trú**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `運動`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うんどうする** · Hán–Việt: **VẬN ĐỘNG** — Nghĩa: **tập thể dục**
-</details>
-
-2. **Việt → Nhật:** *vấn đề quan trọng, có giá trị, nghiêm túc*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **大事** (`だいじ`) · Hán–Việt: **ĐẠI SỰ**
-</details>
-
-3. **Nhật → Việt:** `動物園`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうぶつえん** · Hán–Việt: **ĐỘNG VẬT VIÊN** — Nghĩa: **sở thú**
-</details>
-
-4. **Việt → Nhật:** *kinh doanh để chăm sóc, nhiệm vụ, việc vặt*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **用事** (`ようじ`) · Hán–Việt: **DỤNG SỰ**
-</details>
-
-5. **Nhật → Việt:** `事務所`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じむしょ** · Hán–Việt: **SỰ VỤ SỞ** — Nghĩa: **văn phòng**
-</details>
-
-6. **Việt → Nhật:** *sự việc, vấn đề, sự thật*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **事** (`こと`) · Hán–Việt: **SỰ**
-</details>
-
-7. **Nhật → Việt:** `事故`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じこ** · Hán–Việt: **SỰ CỐ** — Nghĩa: **tai nạn**
-</details>
-
-8. **Việt → Nhật:** *xe máy (lit: auto-bi(ke))*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **オートバイ** (`オートバイ`)
-</details>
-
-9. **Nhật → Việt:** `寂しい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さびしい** · Hán–Việt: **TỊCH** — Nghĩa: **cô đơn, lẻ loi**
-</details>
-
-10. **Việt → Nhật:** *kệ, giá đỡ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **棚** (`たな`) · Hán–Việt: **BẰNG**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **事** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **SỰ** · On: `じ, ず` · Kun: `こと, つか.う, つか.える` · Nghĩa: **Vấn đề, Điều, Sự thật, Kinh doanh**
-</details>
-
-2. Chữ **動** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐỘNG** · On: `どう` · Kun: `うご.く, うご.かす` · Nghĩa: **Di chuyển, chuyển động, thay đổi, nhầm lẫn**
-</details>
-
-3. Chữ **少** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THIỂU** · On: `しょう` · Kun: `すく.ない, すこ.し` · Nghĩa: **Ít**
-</details>
-
-4. Chữ **写** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TẢ** · On: `しゃ, じゃ` · Kun: `うつ.す, うつ.る, うつ-, うつ.し` · Nghĩa: **Sao chép, được chụp ảnh, mô tả**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+Đọc to đoạn hội thoại giữa **Minh (ミン)** và **chị Sato (佐藤(さとう))** khi đến văn phòng vào buổi sáng:
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **ミン：** あれ、会議室(かいぎしつ)の電気(でんき)がついていますよ。だれか中(なか)にいるんでしょうか。
+> **佐藤(さとう)：** いいえ、だれもいませんよ。昨日(きのう)、だれかが消(け)し忘(わす)れたんですね。あ、窓(まど)も開(あ)いていますね。
+> **ミン：** 本当(ほんとう)だ！すぐ閉(し)めてきます。…あ、大変(たいへん)！
+> **佐藤(さとう)：** どうしたんですか。
+> **ミン：** 机(つくえ)の上(うえ)のコップが落(お)ちて、割(わ)れてしまいました！
+> **佐藤(さとう)：** けがはありませんか。危(あぶ)ないから触(さわ)らないでください。今(いま)ほうきを持(も)ってきますね。
+> **ミン：** すみません、うっかり手(て)が当(あ)たってしまったんです。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt</summary>
+
+- **Minh:** Ơ, đèn phòng họp đang bật kìa chị. Có ai ở trong đó chăng?
+- **Sato:** Không đâu, chẳng có ai cả. Chắc hôm qua ai đó quên tắt đấy. À, cửa sổ cũng đang mở kìa.
+- **Minh:** Đúng thật! Để em đi đóng ngay ạ. ...Á, chết rồi!
+- **Sato:** Có chuyện gì thế?
+- **Minh:** Cái cốc trên bàn bị rơi xuống và vỡ mất rồi!
+- **Sato:** Bạn có bị thương không? Nguy hiểm lắm nên đừng chạm vào nhé. Để chị mang chổi ra ngay.
+- **Minh:** Em xin lỗi, em lỡ sơ ý quẹt tay trúng mất.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### A. 14 Tự động từ cốt lõi của Minna Bài 29 (Học theo cặp trạng thái!)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa (Tự động từ) | Cụm / Ví dụ trạng thái (`～ています`) |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | 開(あ)きます | あきます | KHAI | (Cửa) mở | ドアが開(あ)いています (Cửa đang mở) |
+| 2 | 閉(し)まります | しまります | BẾ | (Cửa) đóng | 窓(まど)が閉(し)まっています (Cửa sổ đang đóng) |
+| 3 | つきます | つきます | — | (Đèn) bật sáng | 電気(でんき)がついています (Đèn đang sáng) |
+| 4 | 消(き)えます | きえます | TIÊU | (Đèn) tắt | 電気(でんき)が消(き)えています (Đèn đang tắt) |
+| 5 | 込(こ)みます | こみます | — | Đông đúc, tắc | 道(みち)が込(こ)んでいます (Đường đang tắc/đông) |
+| 6 | すきます | すきます | — | Vắng, thoáng | 電車(でんしゃ)がすいています (Tàu đang vắng) |
+| 7 | 壊(こわ)れます | こわれます | HOẠI | Bị hỏng (máy móc/ghế) | いすが壊(こわ)れています (Cái ghế bị hỏng) |
+| 8 | 割(わ)れます | われます | CÁT | Bị vỡ (thủy tinh/bát) | コップが割(わ)れています (Cái cốc bị vỡ) |
+| 9 | 折(お)れます | おれます | CHIẾT | Bị gãy (cây/xương/ô) | 木(き)の枝(えだ)が折(お)れています (Cành cây bị gãy) |
+| 10 | 破(やぶ)れます | やぶれます | PHÁ | Bị rách (giấy/áo) | 紙(かみ)が破(やぶ)れています (Tờ giấy bị rách) |
+| 11 | 汚(よご)れます | よごれます | Ô | Bị bẩn | シャツが汚(よご)れています (Áo sơ mi bị bẩn) |
+| 12 | 付(つ)きます | つきます | PHÓ | Có gắn (túi áo/nút) | ポケットが付(つ)いています (Có gắn túi áo) |
+| 13 | 外(はず)れます | はずれます | NGOẠI | Bị tuột, bung (cúc áo) | ボタンが外(はず)れています (Cúc áo bị tuột) |
+| 14 | 止(と)まります | とまります | CHỈ | Dừng lại (xe/đồng hồ) | 時計(とけい)が止(と)まっています (Đồng hồ bị chết/dừng) |
+
+### B. 4 Kanji N4 mục tiêu hôm nay
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- |
+| **消** | TIÊU | ショウ | き(える)・け(す) | 消(き)える (tắt), 消(け)す (tắt đi), 消(け)しゴム (cục tẩy) |
+| **壊** | HOẠI | カイ | こわ(れる)・こわ(す) | 壊(こわ)れる (bị hỏng), 壊(こわ)す (làm hỏng) |
+| **割** | CÁT | カツ | わ(れる)・わ(る) | 割(わ)れる (bị vỡ), 割(わ)る (làm vỡ), 割引(わりびき) (giảm giá) |
+| **折** | CHIẾT | セツ | お(れる)・お(る) | 折(お)れる (bị gãy), 折(お)る (bẻ gãy), 折(お)り紙(がみ) (nghệ thuật gấp giấy) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Tự động từ + `ています` — Miêu tả trạng thái kết quả (CỰC QUAN TRỌNG)
+
+- Ở N5, `Vています` thường mang nghĩa "đang làm..." (`食(た)べています` = đang ăn).
+- Nhưng với các **Tự động từ chỉ sự biến đổi tức thời** (`開(あ)く・閉(し)まる・つく・消(き)える・壊(こわ)れる・割(わ)れる・汚(よご)れる・止(と)まる`), **`Danh từ + が + Tự động từ(て) + います`** KHÔNG dịch là "đang vỡ/đang hỏng", mà diễn tả **TRẠNG THÁI KẾT QUẢ đang tồn tại ngay trước mắt người nói**!
+  - コップが割(わ)れています。(Cái cốc **đang trong tình trạng bị vỡ** — tức là đã vỡ rồi và mảnh vỡ vẫn đang ở đó.)
+  - 窓(まど)が開(あ)いています。(Cửa sổ **đang mở**.)
+  - ズボンが汚(よご)れていますよ。(Quần bạn **bị dính bẩn** kìa.)
+- **Khi muốn nhấn mạnh chủ đề đang nói tới:** Đổi `が` thành `は` (`このいすは壊(こわ)れています` — Cái ghế này bị hỏng rồi).
+
+### 2. Mẫu câu `Vて + しまいます` — 2 sắc thái bắt buộc phân biệt
+
+1. **Hoàn tất trọn vẹn 100% (làm xong hết, không còn sót lại):**
+   - この本(ほん)はもう全部(ぜんぶ)読(よ)んでしまいました。(Cuốn sách này tôi đã đọc xong hết rồi.)
+   - 宿題(しゅくだい)をしてしまいます。(Tôi sẽ làm cho xong nốt bài tập.)
+2. **Tiếc nuối, hối hận, ngoài ý muốn ("lỡ ... mất rồi"):**
+   - 電車(でんしゃ)に傘(かさ)を忘(わす)れてしまいました。(Tôi lỡ quên ô trên tàu mất rồi!)
+   - パソコンが壊(こわ)れてしまいました。(Máy tính bị hỏng mất rồi!)
+   - *(Lưu ý: Văn nói thân mật rút gọn `てしまう → ちゃう`, `でしまう → じゃう`, ví dụ `忘(わす)れちゃった` = quên mất tiêu rồi).*
+
+### 3. Lỗi người Việt hay sai (RẤT HAY MẮC!)
+
+1. **Dùng Tha động từ + `ています` để tả trạng thái đồ vật:**
+   - ❌ `ドアを開(あ)けています` (SAI nếu muốn nói "Cửa đang mở" — câu này nghĩa là "Ai đó đang đứng cầm tay nắm mở cửa"!).
+   - ✅ **`ドアが開(あ)いています`** (ĐÚNG — dùng Tự động từ + `ています`!).
+2. **Dùng nhầm trợ từ `を` với Tự động từ:**
+   - ❌ `電気(でんき)をついています` (SAI).
+   - ✅ **`電気(でんき)がついています`** (Tự động từ đi với **`が`**!).
+3. **Nhầm `割(わ)れる` / `壊(こわ)れる` / `折(お)れる` / `破(やぶ)れる`:**
+   - `壊(こわ)れる`: máy móc, bàn ghế, đồ chơi (hỏng).
+   - `割(わ)れる`: đồ cứng dễ vỡ như kính, bát đĩa, cốc (vỡ).
+   - `折(お)れる`: vật dài cứng như xương, cành cây, cán ô, chìa khóa (gãy).
+   - `破(やぶ)れる`: vật mỏng như giấy, quần áo, túi nilon (rách).
+
+### 4. Bài tập Drill (6 câu)
+
+Chọn Tự động từ đúng và chia sang `～ています` hoặc `～てしまいました`:
+
+1. 会議室(かいぎしつ)の窓(まど)が（開(あ)ける / 開(あ)く）＋ `ています`。
+2. このコピー機(き)は（壊(こわ)す / 壊(こわ)れる）＋ `ています`。
+3. 電車(でんしゃ)の中(なか)に財布(さいふ)を（忘(わす)れる）＋ `てしまいました`。
+4. 強(つよ)い風(かぜ)で傘(かさ)が（折(お)れる / 割(わ)れる）＋ `てしまいました`。
+5. あ、シャツのボタンが（外(はず)れる / 破(やぶ)れる）＋ `ています`よ。
+6. 宿題(しゅくだい)はもう全部(ぜんぶ)（する）＋ `てしまいました`。
+
+<details>
+<summary>Xem đáp án Drill Bước 3</summary>
+
+1. 窓(まど)が**開(あ)いています**。 (Tự động từ `開(あ)く`)
+2. このコピー機(き)は**壊(こわ)れています**。 (Tự động từ `壊(こわ)れる`)
+3. 財布(さいふ)を**忘(わす)れてしまいました**。 (Tiếc nuối — lỡ quên mất)
+4. 傘(かさ)が**折(お)れてしまいました**。 (Cán ô bị gãy → `折(お)れる`)
+5. ボタンが**外(はず)れています**よ。 (Cúc áo bị tuột → `外(はず)れる`)
+6. もう全部(ぜんぶ)**してしまいました**。 (Hoàn tất 100%)
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Khoanh vùng Tự/Tha động từ (20p):** Mở ngay [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) và đánh dấu 10 cặp quan trọng nhất của Bài 29 (`開(あ)く/開(あ)ける`, `閉(し)まる/閉(し)める`, `つく/つける`, `消(き)える/消(け)す`, `壊(こわ)れる/壊(こわ)す`, `割(わ)れる/割(わ)る`, `折(お)れる/折(お)る`, `破(やぶ)れる/破(やぶ)る`, `汚(よご)れる/汚(よご)す`, `止(と)まる/止(と)める`). Xem thêm [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Nghe (20p):** Nghe Audio Minna Bài 29 (文型・例文・会話) 3 lần. Chú ý ngữ điệu thất vọng/tiếc nuối khi người Nhật nói `～てしまいました`.
+- **Nói (20p):** Quan sát xung quanh nhà/phòng bạn và mô tả 5 trạng thái bằng `Tự động từ + ています` (đèn đang bật/tắt, cửa đang mở/đóng, đồ vật nào bị bẩn/hỏng/dừng). Sau đó nói 3 câu về việc bạn đã làm xong hết hoặc lỡ làm sai trong tuần này bằng `～てしまいました`.
+- **Viết & Cập nhật lỗi (20p):** Viết 6 câu (3 câu Tự động từ + `ています`, 3 câu `～てしまいました`), nhờ AI chấm và ghi lỗi vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Tự động từ + ています & てしまいます (Bài 29 — Ngày A)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 81.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy kiểm tra 6 câu tôi viết theo Bài 29 (Tự động từ + ています và ～てしまいました):
+1. Kiểm tra cực kỹ xem tôi có nhầm Tự động từ với Tha động từ, hoặc nhầm trợ từ が/を không.
+2. Kiểm tra xem tôi đã chọn đúng động từ 壊(こわ)れる / 割(わ)れる / 折(お)れる / 破(やぶ)れる cho từng loại đồ vật chưa.
+3. Tạo thêm 5 câu trắc nghiệm chọn Tự động từ vs Tha động từ để tôi luyện tập ngay.
+Bài làm của tôi: [Dán 6 câu vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. あ、かばんが開(あ)いて（　　）よ。財布(さいふ)が落(お)ちますよ。
+   - A. あります　B. います　C. きます　D. しまいます
+2. 道(みち)がとても（　　）いますから、電車(でんしゃ)で行(い)きましょう。
+   - A. 込(こ)めて　B. 込(こ)んで　C. 込(こ)まれて　D. 込(こ)って
+3. 大切(たいせつ)なノートが雨(あめ)で（　　）しまいました。
+   - A. 割(わ)れて　B. 折(お)れて　C. 破(やぶ)れて　D. 外(はず)れて
+4. 冷蔵庫(れいぞうこ)のケーキは、弟(おとうと)が全部(ぜんぶ)（　　）しまいました。
+   - A. 食(た)べて　B. 食(た)べる　C. 食(た)べた　D. 食(た)べ
+5. Chọn câu đúng để diễn tả "Đèn trong phòng đang tắt":
+   - A. 部屋(へや)の電気(でんき)を消(け)しています。
+   - B. 部屋(へや)の電気(でんき)が消(け)しています。
+   - C. 部屋(へや)の電気(でんき)が消(き)えています。
+   - D. 部屋(へや)の電気(でんき)を消(き)えています。
+
+<details>
+<summary>Xem đáp án Mini-Test Bước 5</summary>
+
+1. **B. います** (`かばんが開(あ)いています` = Túi đang mở kìa)
+2. **B. 込(こ)んで** (`込(こ)みます` là Nhóm I đuôi `み` → `込(こ)んで`)
+3. **C. 破(やぶ)れて** (Giấy/vở bị rách → `破(やぶ)れる`)
+4. **A. 食(た)べて** (`Vて + しまいました` — ăn sạch hết mất rồi)
+5. **C. 部屋(へや)の電気(でんき)が消(き)えています。** (Tự động từ `消(き)える` + trợ từ `が` + `ています`)
+
 </details>
 
 ---

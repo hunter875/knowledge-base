@@ -2,234 +2,213 @@
 
 [← Ngày 112](./buoi-40.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 114 (Tổng ôn Tuần 19) →](./buoi-42.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 45 (**Ngày A**) — Trường hợp `～場合は`, tương phản bất ngờ `～のに`.
+> **Mục tiêu trọng tâm:** Minna Bài 45 (**Ngày A**) — Cách xử lý tình huống giả định `～場合は` và diễn tả sự tương phản bất ngờ / tiếc nuối `～のに`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn (đọc thành tiếng, không dịch thầm).
+- [ ] Ôn nhanh 5 câu phản xạ Việt → Nhật từ Bài 44 (`～すぎる`, `～やすい・にくい`, `～く・にします`). Bấm mở đáp án sau khi tự nói trong 5 giây.
+
+1. Cái cốc này dễ vỡ nên hãy cẩn thận nhé.
+<details>
+<summary>Đáp án</summary>
+
+このコップは割れやすいですから、気をつけてください。
+</details>
+
+2. Vì hôm qua uống quá nhiều rượu nên sáng nay tôi bị đau đầu.
+<details>
+<summary>Đáp án</summary>
+
+きのうお酒を飲みすぎたので、けさ頭が痛いです。
+</details>
+
+3. Tóc hơi dài rồi, làm ơn cắt ngắn đi một chút giúp tôi.
+<details>
+<summary>Đáp án</summary>
+
+髪が少し長くなりましたから、短くしてください。
+</details>
+
+4. Căn phòng này sáng và rất dễ sống.
+<details>
+<summary>Đáp án</summary>
+
+この部屋は明るくて、とても住みやすいです。
+</details>
+
+5. Giày mới đẹp nhưng hơi khó đi.
+<details>
+<summary>Đáp án</summary>
+
+新しい靴はきれいですが、ちょっと歩きにくいです。
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (18 từ · 4 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại mẫu (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+**Tình huống:** Nam gọi điện báo nghỉ và hỏi quy trình xử lý sự cố với chị quản lý Sato tại công ty.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **売り場** | `うりば` | MẠI TRƯỜNG | nơi bán đồ |
-| 2 | **～家** | `～か` | GIA | người chuyên về ~ |
-| 3 | **場合** | `ばあい` | TRƯỜNG HỢP | trường hợp, tình huống |
-| 4 | **飛行場** | `ひこうじょう` | PHI HÀNH TRƯỜNG | sân bay |
-| 5 | **場所** | `ばしょ` | TRƯỜNG SỞ | địa điểm |
-| 6 | **講堂** | `こうどう` | GIẢNG ĐƯỜNG | khán phòng |
-| 7 | **駐車場** | `ちゅうしゃじょう` | TRÚ XA TRƯỜNG | bãi đậu xe |
-| 8 | **無くなる** | `なくなる` | VÔ | biến mất, lạc lối |
-| 9 | **電灯** | `でんとう` | ĐIỆN ĐĂNG | đèn điện |
-| 10 | **とうとう** | `とうとう` | - | cuối cùng |
-| 11 | **倒れる** | `たおれる` | ĐẢO | sụp đổ |
-| 12 | **騒ぐ** | `さわぐ` | TAO | gây ồn ào, kêu la |
-| 13 | **いただく** | `頂く` | - | -- cách diễn đạt cực kỳ khiêm tốn của たべる và のむ, cách diễn đạt khiêm tốn dành cho もらう -- |
-| 14 | **眠る** | `ねむる` | MIÊN | đi ngủ |
-| 15 | **召し上がる** | `めしあがる` | CHỊU THƯỢNG | -- dạng kính ngữ của 食べる (たべる) và 飲む (のむ) -- |
-| 16 | **触る** | `さわる` | XÚC | chạm vào, cảm nhận |
-| 17 | **比べる** | `くらべる` | TỶ | so sánh |
-| 18 | **光る** | `ひかる` | QUANG | tỏa sáng, lấp lánh |
+> **ナム：** 佐藤さん、すみません。もし会社に遅れる**場合は**、どうすればいいですか。
+> **佐藤：** 遅れる**場合は**、必ず始業の30分前までに電話で連絡してください。
+> **ナム：** わかりました。実は、今朝早く家を出た**のに**、電車の事故で止まってしまったんです。
+> **佐藤：** それは大変ですね。急いでいる**のに**、電車が遅れると本当に困りますよね。
+> **ナム：** ええ、せっかく準備した**のに**、朝の会議に間に合いそうにありません。
+> **佐藤：** 大丈夫ですよ。会議に間に合わない**場合は**、私が代わりに資料を配っておきますから。
+> **ナム：** 本当にありがとうございます！駅に着いたら、すぐ連絡します。
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+- **Nhiệm vụ:** Đọc to hội thoại 3 lần, gạch chân các cụm đi trước `場合は` và `のに` để cảm nhận sắc thái.
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+<details>
+<summary>Xem bản dịch Tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+- **Nam:** Chị Sato ơi, xin lỗi chị. Nếu trong trường hợp bị trễ làm thì em phải làm thế nào ạ?
+- **Sato:** Trong trường hợp đi trễ, nhất định phải gọi điện liên lạc trước giờ bắt đầu làm việc 30 phút nhé.
+- **Nam:** Em hiểu rồi ạ. Thật ra, sáng nay em đã ra khỏi nhà sớm vậy mà tàu lại bị dừng vì tai nạn mất rồi ạ.
+- **Sato:** Thế thì vất vả quá nhỉ. Đang vội thế mà tàu lại trễ thì đúng là rắc rối thật đấy.
+- **Nam:** Vâng, mất công chuẩn bị kỹ thế mà có vẻ em không kịp cuộc họp sáng rồi ạ.
+- **Sato:** Không sao đâu. Trong trường hợp không kịp họp, chị sẽ phát tài liệu trước thay em.
+- **Nam:** Em cảm ơn chị nhiều lắm ạ! Hễ tới ga em sẽ liên lạc ngay.
+
+**Ghi chú:** `～場合は` mang sắc thái trang trọng, dùng nhiều trong nội quy, hướng dẫn xử lý sự cố. `～のに` luôn hàm chứa cảm xúc bất ngờ, thất vọng hoặc trách móc nhẹ của người nói.
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Minna Bài 45 (Học theo cụm thực chiến)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **場合** | `ばあい` | TRƯỜNG HỢP | trường hợp | 遅れる場合は連絡する *(trường hợp trễ thì liên lạc)* |
+| 2 | **謝る** | `あやまる` | TẠ | xin lỗi | 相手に謝る *(xin lỗi đối phương)* |
+| 3 | **合う** | `あう` | HỢP | gặp phải (tai nạn/rắc rối) | 事故に合う *(gặp tai nạn)* |
+| 4 | **信じる** | `しんじる` | TÍN | tin tưởng | 友達を信じる *(tin tưởng bạn bè)* |
+| 5 | **用意する** | `よういする` | DỤNG Ý | chuẩn bị sẵn | 書類を用意する *(chuẩn bị sẵn giấy tờ)* |
+| 6 | **キャンセルする** | `キャンセルする` | - | hủy bỏ | 予約をキャンセルする *(hủy đặt chỗ)* |
+| 7 | **うまくいく** | `うまくいく` | - | suôn sẻ, trôi chảy | 仕事がうまくいく *(công việc suôn sẻ)* |
+| 8 | **保証書** | `ほしょうしょ` | BẢO CHỨNG THƯ | giấy bảo hành | 保証書を見せる *(xuất trình giấy bảo hành)* |
+| 9 | **領収書** | `りょうしゅうしょ` | LĨNH THÂU THƯ | hóa đơn, biên lai | 領収書をもらう *(nhận hóa đơn)* |
+| 10 | **点** | `てん` | ĐIỂM | điểm số | テストで90点を取る *(đạt 90 điểm bài thi)* |
+| 11 | **急に** | `きゅうに` | CẤP | đột nhiên, bất ngờ | 急に雨が降り出す *(đột nhiên trời đổ mưa)* |
+| 12 | **せっかく** | `せっかく` | - | mất công, cất công | せっかく作ったのに *(mất công làm thế mà...)* |
+
+### 2.2. Kanji mục tiêu (4 chữ N4)
+
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **場** | **TRƯỜNG** | 12 | `じょう, ちょう` | `ば` | Vị trí, địa điểm |
-| **転** | **CHUYỂN** | 11 | `てん` | `ころ.がる, ころ.げる, ころ.がす, ころ.ぶ, まろ.ぶ, うたた, うつ.る, くる.めく` | Xoay chuyển, quay lại, thay đổi |
-| **堂** | **ĐƯỜNG** | 11 | `どう` | `-` | Phòng công cộng, Hội trường |
-| **家** | **GIA** | 10 | `か, け` | `いえ, や, うち` | Nhà, Tổ ấm, Gia đình, Chuyên nghiệp |
+| **場** | **TRƯỜNG** | 12 | `じょう` | `ば` | 場合 (`ばあい`), 場所 (`ばしょ`), 工場 (`こうじょう`) |
+| **合** | **HỢP** | 6 | `ごう・がっ` | `あ.う` | 場合 (`ばあい`), 間に合う (`まにあう`), 試合 (`しあい`) |
+| **信** | **TÍN** | 9 | `しん` | - | 信じる (`しんじる`), 信号 (`しんごう`), 自信 (`じしん`) |
+| **急** | **CẤP** | 9 | `きゅう` | `いそ.ぐ` | 急に (`きゅうに`), 急ぐ (`いそぐ`), 急行 (`きゅうこう`) |
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
+---
 
-### 23. ～のに (Mặc dù... vậy mà...)
-- **Công thức:** `V/Aい [Thể thông thường]` + `のに` | `Aな/N` + `なのに`
-- **Chức năng:** Nối hai vế trái ngược nhau, thể hiện sự ngạc nhiên, bất ngờ hoặc tiếc nuối/bất mãn của người nói.
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Điểm ngữ pháp cốt lõi
+
+**1. `Thể thường / Aな + な / N + の` + `場合は、` (Trong trường hợp... thì...)**
+- **Chức năng:** Nêu một tình huống giả định cụ thể (thường là sự cố, ngoại lệ) ở vế 1, và cách xử lý hoặc kết quả ở vế 2.
 - **Ví dụ:**
-  1. 一生懸命勉強したのに、テストの結果がよくありませんでした。
-     *(Mặc dù đã học hành chăm chỉ thế mà kết quả bài kiểm tra lại không tốt.)*
-  2. 約束したのに、彼は時間通りに来ませんでした。
-     *(Đã hẹn rồi vậy mà anh ấy lại không đến đúng giờ.)*
+  - 雨が降る**場合は**、試合を中止します。*(Trong trường hợp trời mưa, trận đấu sẽ bị hủy.)*
+  - 領収書が必要な**場合は**、店員に言ってください。*(Trong trường hợp cần hóa đơn, hãy nói với nhân viên.)*
+  - 故障の**場合は**、保証書を持って来てください。*(Trong trường hợp hỏng hóc, hãy mang theo giấy bảo hành.)*
 
----
+**2. `Thể thường / Aな + な / N + な` + `のに、` (Mặc dù... vậy mà lại...)**
+- **Chức năng:** Diễn tả kết quả ở vế 2 đi ngược lại hoàn toàn với dự đoán từ vế 1, kèm theo **cảm xúc bất ngờ, thất vọng, bực bội hoặc tiếc nuối**.
+- **Ví dụ:**
+  - 毎日勉強した**のに**、テストでいい点が取れませんでした。*(Mặc dù ngày nào cũng học, vậy mà không đạt điểm tốt trong bài thi.)*
+  - 今日は日曜日**なのに**、会社へ行かなければなりません。*(Hôm nay là Chủ nhật vậy mà vẫn phải đi làm.)*
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+### 3.2. Lỗi người Việt hay sai (Bẫy kinh điển)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+- **Bẫy 1 — Chia sai tính từ đuôi な và danh từ trước `場合は` vs `のに`:**
+  - Trước `場合は`: Danh từ dùng `の` (`火事の場合は`), tính từ `な` dùng `な` (`ひまな場合は`).
+  - Trước `のに`: Cả tính từ `な` **và Danh từ** đều dùng **`な`** (`休みなのに`, KHÔNG nói `休みののに` hay `休みだのに`).
+- **Bẫy 2 — Dùng `のに` với câu mệnh lệnh / rủ rê / ý chí ở vế 2:**
+  - Sai: 雨が降っている**のに**、出かけましょう。
+  - Đúng: 雨が降っている**けれど / が**、出かけましょう。*(Vế 2 của `のに` chỉ nêu sự thật khách quan đã/đang xảy ra, KHÔNG đi với `～てください`, `～ましょう`, `～つもりです`.)*
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+### 3.3. Drill biến đổi & hoàn thành câu (6 câu)
 
-1. **Ôn lại:** `試合`
+Chuyển hoặc ghép câu sang tiếng Nhật dùng `場合は` hoặc `のに`:
+
+1. Trong trường hợp quên mật khẩu, hãy liên lạc với quản trị viên (管理者 - `かんりしゃ`).
+2. Mặc dù đã uống thuốc nhưng cơn sốt vẫn chưa hạ (熱が下がる).
+3. Trong trường hợp hủy đặt phòng khách sạn, sẽ tốn phí (お金がかかる).
+4. Hôm nay là sinh nhật tôi vậy mà chẳng ai nhớ cả.
+5. Trong trường hợp bị ốm (病気), hãy nghỉ học.
+6. Cất công mua quà tặng vậy mà anh ấy lại không thích.
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しあい** · Hán–Việt: **THÍ HỢP** — Nghĩa: **trận đấu, trò chơi, cuộc thi**
-</details>
+<summary>Đáp án Drill (Tự nói trước khi mở)</summary>
 
-2. **Ôn lại:** `小鳥`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ことり** · Hán–Việt: **TIỂU ĐIỂU** — Nghĩa: **con chim nhỏ**
-</details>
-
-3. **Ôn lại:** `腕`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うで** · Hán–Việt: **OẢN** — Nghĩa: **cánh tay (liên quan đến cơ thể)**
-</details>
-
-4. **Ôn lại:** `あげる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あげる** — Nghĩa: **cho**
-</details>
-
-5. **Ôn lại:** `試験`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しけん** · Hán–Việt: **THÍ NGHIỆM** — Nghĩa: **một kỳ thi**
-</details>
-
-6. **Ôn lại:** `退院`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たいいんする** · Hán–Việt: **THOÁI VIỆN** — Nghĩa: **rời bệnh viện**
-</details>
-
-7. **Ôn lại:** `経験`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいけんする** · Hán–Việt: **KINH NGHIỆM** — Nghĩa: **kinh nghiệm**
-</details>
-
-8. **Ôn lại:** `入院`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にゅういんする** · Hán–Việt: **NHẬP VIỆN** — Nghĩa: **nhập viện**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `売り場`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うりば** · Hán–Việt: **MẠI TRƯỜNG** — Nghĩa: **nơi bán đồ**
-</details>
-
-2. **Việt → Nhật:** *người chuyên về ~*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～家** (`～か`) · Hán–Việt: **GIA**
-</details>
-
-3. **Nhật → Việt:** `場合`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばあい** · Hán–Việt: **TRƯỜNG HỢP** — Nghĩa: **trường hợp, tình huống**
-</details>
-
-4. **Việt → Nhật:** *sân bay*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **飛行場** (`ひこうじょう`) · Hán–Việt: **PHI HÀNH TRƯỜNG**
-</details>
-
-5. **Nhật → Việt:** `場所`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばしょ** · Hán–Việt: **TRƯỜNG SỞ** — Nghĩa: **địa điểm**
-</details>
-
-6. **Việt → Nhật:** *khán phòng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **講堂** (`こうどう`) · Hán–Việt: **GIẢNG ĐƯỜNG**
-</details>
-
-7. **Nhật → Việt:** `駐車場`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちゅうしゃじょう** · Hán–Việt: **TRÚ XA TRƯỜNG** — Nghĩa: **bãi đậu xe**
-</details>
-
-8. **Việt → Nhật:** *biến mất, lạc lối*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **無くなる** (`なくなる`) · Hán–Việt: **VÔ**
-</details>
-
-9. **Nhật → Việt:** `電灯`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **でんとう** · Hán–Việt: **ĐIỆN ĐĂNG** — Nghĩa: **đèn điện**
-</details>
-
-10. **Việt → Nhật:** *cuối cùng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **とうとう** (`とうとう`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **場** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRƯỜNG** · On: `じょう, ちょう` · Kun: `ば` · Nghĩa: **Vị trí, địa điểm**
-</details>
-
-2. Chữ **転** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHUYỂN** · On: `てん` · Kun: `ころ.がる, ころ.げる, ころ.がす, ころ.ぶ, まろ.ぶ, うたた, うつ.る, くる.めく` · Nghĩa: **Xoay chuyển, quay lại, thay đổi**
-</details>
-
-3. Chữ **堂** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐƯỜNG** · On: `どう` · Kun: `-` · Nghĩa: **Phòng công cộng, Hội trường**
-</details>
-
-4. Chữ **家** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **GIA** · On: `か, け` · Kun: `いえ, や, うち` · Nghĩa: **Nhà, Tổ ấm, Gia đình, Chuyên nghiệp**
+1. パスワードを忘れた**場合は**、管理者に連絡してください。
+2. 薬を飲んだ**のに**、熱が下がりません。
+3. ホテルの予約をキャンセルする**場合は**、お金がかかります。
+4. 今日は私の誕生日**なのに**、だれも覚えていません。
+5. 病気の**場合は**、学校を休んでください。
+6. せっかくプレゼントを買った**のに**、彼は喜びませんでした（好きじゃありませんでした）。
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Nghe & Nhắc lại (25p):** Nghe audio Minna Bài 45 (Bunkei, Reibun, Kaiwa), shadowing 3 lượt không nhìn sách; chú ý ngữ điệu nhấn xuống ở `のに` để thể hiện sự tiếc nuối.
+- **Đọc (15p):** Đọc lại quy định xử lý sự cố trong sách Minna Bài 45 và tra nhanh bảng chia thể nếu cần tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+- **Nói (20p):** Thực hành 1 tình huống báo cáo sự cố/xin nghỉ trong [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md), bắt buộc chèn ít nhất 2 câu `場合は` và 2 câu `のに`.
+- **Viết & Chốt lỗi (20p):** Viết 6 câu mô tả các quy định xử lý khi gặp sự cố (mất ví, hỏng máy, đi trễ) và 3 câu phàn nàn nhẹ dùng `のに`. Ghi mọi lỗi sai chia `な/の` vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài Viết & Nói (Copy gửi AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 113.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật bản ngữ đang chấm bài trình độ JLPT N4 (Minna Bài 45: ～場合は và ～のに).
+Hãy kiểm tra đoạn văn/câu trả lời dưới đây của tôi theo 4 tiêu chí:
+1. Cách nối thể (đặc biệt N + の場合は và N + なのに).
+2. Sắc thái tự nhiên: tôi có vô tình dùng ～のに với câu mệnh lệnh/rủ rê hay sai ngữ cảnh không?
+3. Từ vựng và trợ từ.
+4. Viết lại phiên bản tự nhiên nhất của người Nhật (chỉ dùng Kanji trình độ N4-N5, có cách đọc kana cho từ khó, không dùng Romaji).
+
+Bài làm của tôi:
+[Dán 6–9 câu của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Chọn đáp án đúng nhất cho mỗi câu sau:
+
+1. 火事（　　）場合は、エレベーターを使わないでください。
+   - A. な　B. の　C. だ　D. で
+2. せっかく早く起きた（　　）、バスに乗り遅れてしまいました。
+   - A. ので　B. 場合は　C. のに　D. から
+3. ここは静か（　　）のに、どうして勉強に集中できないんだろう。
+   - A. の　B. だ　C. な　D. に
+4. パソコンの調子が悪い（　　）は、再起動してみてください。
+   - A. 場合　B. のに　C. ため　D. こと
+5. Chọn câu **SAI** về mặt ngữ pháp tiếng Nhật:
+   - A. 高いレストランなのに、あまりおいしくなかったです。
+   - B. 何度も説明したのに、彼はわかってくれませんでした。
+   - C. 雨が降っているのに、傘を持って行きなさい。
+   - D. 会議に遅れる場合は、メールをください。
+
+<details>
+<summary>Xem đáp án & Giải thích chi tiết</summary>
+
+1. **B (`の`)** — `火事` là danh từ nên nối với `場合は` bằng `の`.
+2. **C (`のに`)** — Diễn tả sự tương phản tiếc nuối đi kèm với `せっかく` (mất công dậy sớm thế mà lại lỡ xe buýt).
+3. **C (`な`)** — `静か` là tính từ đuôi `な`, giữ nguyên `な` trước `のに`.
+4. **A (`場合`)** — "Trong trường hợp máy tính trục trặc, hãy thử khởi động lại."
+5. **C** — **SAI** vì vế sau của `のに` không được dùng câu mệnh lệnh (`持って行きなさい`). Đúng phải dùng `雨が降っているから` hoặc `雨が降っているのに、どうして傘を持たないの？`.
 </details>
 
 ---

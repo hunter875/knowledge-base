@@ -2,106 +2,202 @@
 
 [← Ngày 101](./buoi-29.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 103 →](./buoi-31.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 39 (**Ngày B**) + Kiểm tra Bài 37–39 + Phân biệt `から` vs `ので`.
+> **Mục tiêu trọng tâm (Minna Bài 39 Ngày B + Tổng ôn Tuần 17):** Phân biệt sắc thái **`から` vs `ので`**, **Kiểm tra tổng hợp Bài 37–39** (Thể Bị động `受身形`, Danh từ hóa `の`, Nguyên nhân `て・で・ので`), và chốt gọn toàn bộ kiến thức Tuần 17.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Ôn sạch toàn bộ thẻ **Anki** của Tuần 17 (Bài 37, 38, 39 + 16 Kanji tuần này).
+- [ ] Mở [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) đọc lại những lỗi mình hay mắc ở Thể Bị động, `の` vs `こと`, và `なくて` vs `ないで`.
+- [ ] Phản xạ miệng 5 câu tổng hợp Bài 37–39 (Việt → Nhật):
+
+1. Hôm qua tôi bị mắc mưa trên đường về nhà.
+2. Việc nấu ăn cùng bạn bè rất vui.
+3. Tôi đã quên khóa cửa trước khi đi làm.
+4. Vì nghe tin bạn khỏe mạnh nên tôi rất yên tâm.
+5. Vì phòng này nóng nên tôi mở cửa sổ nhé.
+
+<details>
+<summary>Đáp án phản xạ Bước 0</summary>
+
+1. 昨日、家へ帰る途中で雨に降られました。（きのう、いえへ かえる とちゅうで あめに ふられました。）
+2. 友達と一緒に料理を作るのは、とても楽しいです。（ともだちと いっしょに りょうりを つくるのは、とても たのしいです。）
+3. 会社へ行く前に、鍵を掛けるのを忘れました。（かいしゃへ いく まえに、かぎを かけるのを わすれました。）
+4. あなたが元気だと聞いて、とても安心しました。（あなたが げんきだと きいて、とても あんしんしました。）
+5. この部屋は暑いので、窓を開けますね。（この へやは あついので、まどを あけますね。）
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại đối chiếu `から` vs `ので` (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+**Tình huống:** Hai cuộc hội thoại cùng chủ đề "về sớm", một với **sếp** (dùng `ので`) và một với **bạn thân** (dùng `から`).
+
+**Đoạn A (Với sếp — Lịch sự, khách quan):**
+- **ナム：** 部長、申し訳ありません。少し熱があるので、今日は早退させていただいてもよろしいでしょうか。
+- **部長：** ええ、もちろんです。季節の変わり目なので、気をつけてくださいね。
+- **ナム：** ありがとうございます。ご心配をおかけして、すみません。
+
+**Đoạn B (Với bạn thân — Chủ quan, rủ rê/mệnh lệnh thoải mái):**
+- **ケン：** ナム、もうすぐ雨が降りそうだから、早く帰ろうよ！
+- **ナム：** うん、そうだね。あ、でも傘を持ってくるのを忘れちゃったから、駅まで走ろう！
+- **ケン：** 大丈夫、俺の傘が大きいから、一緒に入ろう。
+
+<details>
+<summary>Bản dịch tiếng Việt & Tại sao Đoạn A dùng ので, Đoạn B dùng から?</summary>
+
+- **Đoạn A:**
+  - **Nam:** Thưa giám đốc, em xin lỗi. Vì hơi sốt (`熱があるので`) nên hôm nay em xin phép về sớm được không ạ?
+  - **Giám đốc:** Ừ, đương nhiên rồi. Vì đang giao mùa (`季節の変わり目なので`) nên em nhớ giữ gìn sức khỏe nhé.
+  - **Nam:** Em cảm ơn giám đốc. Em xin lỗi đã làm giám đốc lo lắng (`ご心配をおかけして`).
+- **Đoạn B:**
+  - **Ken:** Nam ơi, trời sắp mưa rồi đấy (`降りそうだから`), về nhanh thôi nào!
+  - **Nam:** Ừ, đúng rồi. À nhưng mình lỡ quên mang ô mất rồi (`忘れちゃったから`), chạy ra ga đi!
+  - **Ken:** Không sao, ô của mình to lắm (`大きいから`), che chung đi.
+
+**Kết luận:** Với sếp, xin lỗi, giải thích khách quan → **`ので`** nghe nhã nhặn, tránh cảm giác "đổ lỗi/biện minh". Với bạn thân, suy đoán (`～そう`), rủ rê (`～よう`), mệnh lệnh → **`から`** tự nhiên và mạnh mẽ hơn.
+
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Bảng phân biệt `から` vs `ので` & Tổng hợp Từ vựng/Kanji Tuần 17 (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### A. Bảng Vàng phân biệt `から` vs `ので` (Đích ngắm hay ra thi JLPT N4)
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| Tiêu chí | `～から` | `～ので` |
+| --- | --- | --- |
+| **Sắc thái cốt lõi** | **Chủ quan**, nhấn mạnh lý do của người nói | **Khách quan, lịch sự, mềm mại**, nhấn mạnh kết quả tự nhiên |
+| **Cách nối với Danh từ / Tính từ `な`** | `N / Aな + だから` (hoặc `ですから`) | `N / Aな + なので` (KHÔNG dùng `だので`) |
+| **Dùng khi xin phép / xin lỗi / từ chối cấp trên** | ⚠️ Hơi cứng, dễ nghe như đang biện minh | ✅ **Rất chuẩn & lịch sự** (`用事があるので、失礼します`) |
+| **Vế sau là Mệnh lệnh / Cấm đoán / Rủ rê mạnh (`～しろ / ～な / ～ましょう / ～てください` mạnh)** | ✅ **Dùng thoải mái** (`危ないから、入るな！`) | ❌ **Tránh dùng** (chỉ hợp với lời nhờ vả rất nhẹ như `～ていただけますか`) |
+| **Vế sau là suy đoán cá nhân (`～だろう / ～かもしれない / ～と思う`)** | ✅ **Rất tự nhiên** (`雲が多いから、雨が降ると思う`) | ⚠️ Ít dùng hơn (thường vế sau là sự thật khách quan) |
 
-1. **Ôn lại:** `ガソリンスタンド`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ガソリンスタンド** — Nghĩa: **trạm xăng, trạm dịch vụ**
-</details>
+### B. 12 Cụm từ vựng trọng tâm Tuần 17 (Bài 37–39)
 
-2. **Ôn lại:** `慣れる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なれる** · Hán–Việt: **QUEN** — Nghĩa: **phát triển quen với**
-</details>
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | --- | --- | --- | --- | --- |
+| 1 | 褒められます | ほめられます | BAO | Được khen | 先生に褒められました（được thầy khen） |
+| 2 | 叱られます | しかられます | SẤT | Bị mắng | 親に叱られました（bị bố mẹ mắng） |
+| 3 | 招待されます | しょうたいされます | CHIÊU ĐÃI | Được mời | 結婚式に招待されました（được mời đám cưới） |
+| 4 | 踏まれます | ふまれます | ĐẠP | Bị giẫm lên | 足を踏まれました（bị giẫm vào chân） |
+| 5 | 育てます | そだてます | DỤC | Trồng, nuôi | 花を育てるのが好き（thích trồng hoa） |
+| 6 | 電源 | でんげん | ĐIỆN NGUYÊN | Nguồn điện | 電源を切るのを忘れた（quên tắt nguồn） |
+| 7 | 入院／退院 | にゅういん／たいいん | NHẬP/THOÁI VIỆN | Nhập viện / Xuất viện | 退院したのを知っていますか（biết chuyện đã xuất viện chưa） |
+| 8 | 安心します | あんしんします | AN TÂM | Yên tâm | 声を聞いて安心した（nghe giọng nên yên tâm） |
+| 9 | がっかりします | がっかりします | — | Thất vọng | 試合に負けてがっかりした（thua trận nên thất vọng） |
+| 10 | 遅刻します | ちこくします | TRÌ KHẮC | Đi muộn | 事故で遅刻しました（đi muộn vì tai nạn） |
+| 11 | 途中 | とちゅう | ĐỒ TRUNG | Giữa đường | 帰る途中で会った（gặp trên đường về） |
+| 12 | 季節の変わり目 | きせつの かわりめ | QUÝ TIẾT | Giao mùa | 季節の変わり目なので（vì đang giao mùa nên...） |
 
-3. **Ôn lại:** `間に合う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **kịp thời cho**
-</details>
+### C. Ôn 4 Kanji trọng tâm Tuần 17
 
-4. **Ôn lại:** `予約`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よやく** · Hán–Việt: **DỰ ƯỚC** — Nghĩa: **đặt phòng**
-</details>
+| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | --- | --- | --- | --- |
+| **建** | ケン / た（てる） | KIẾN | Xây dựng | 建てる（たてる）、建物（たてもの） |
+| **忘** | ボウ / わす（れる） | VONG | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
+| **感** | カン | CẢM | Cảm giác | 感動（かんどう）、感想（かんそう） |
+| **遅** | チ / おく（れる）・おそ（い） | TRÌ | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
 
-5. **Ôn lại:** `熱`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねつ** · Hán–Việt: **NHIỆT** — Nghĩa: **sốt, nhiệt độ**
-</details>
-
-6. **Ôn lại:** `表`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもて** · Hán–Việt: **BIỂU** — Nghĩa: **bề mặt, đằng trước, bên ngoài**
-</details>
-
-7. **Ôn lại:** `～様`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～さま** · Hán–Việt: **DẠNG** — Nghĩa: **Ông, bà, bà.**
-</details>
-
-8. **Ôn lại:** `沸かす`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わかす** · Hán–Việt: **PHÍ** — Nghĩa: **đun sôi**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Kiểm tra tổng hợp Bài 37–39 (10 câu chấm điểm — 30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+*Làm độc lập không mở sách (Mục tiêu ≥ 8/10 mới qua cổng Tuần 17).*
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+1. 満員電車で隣の人に足を（　　　）。
+   - A. 踏みました　B. 踏まれました　C. 踏ませました　D. 踏めました
+2. この小説は夏目漱石（　　　）書かれました。
+   - A. に　B. で　C. から　D. によって
+3. 日本の豆腐は大豆（　　　）作られます。
+   - A. で　B. から　C. に　D. によって
+4. 私は料理を（　　　）のがあまり上手ではありません。
+   - A. 作る　B. 作って　C. 作った　D. 作り
+5. ゴミを（　　　）のを忘れて、家を出ました。
+   - A. 出した　B. 出して　C. 出す　D. 出します
+6. 私の趣味は週末に山へ登る（　　　）です。
+   - A. の　B. こと　C. のは　D. のが
+7. 友達に会え（　　　）、とても残念でした。
+   - A. ないで　B. なくて　C. ないて　D. なかったで
+8. 明日は大事な会議が（　　　）ので、今日は早く寝ます。
+   - A. あるな　B. あって　C. ある　D. あった
+9. ここは交通が（　　　）ので、住みやすいです。
+   - A. 便利　B. 便利だ　C. 便利な　D. 便利の
+10. 危ない（　　　）、ここに入らないでください！*(Mệnh lệnh/cảnh báo mạnh)*
+    - A. ので　B. て　C. から　D. のに
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Đáp án & Giải thích bài Kiểm tra Bài 37–39</summary>
+
+1. **B. 踏まれました** (bị giẫm vào chân → Thể Bị động `踏む` → `踏まれる`).
+2. **D. によって** (tác giả viết tiểu thuyết → bắt buộc dùng `によって`).
+3. **B. から** (đậu phụ làm từ đậu nành đã qua chế biến đổi chất → dùng `から`).
+4. **A. 作る** (`Vる + のが上手／下手です`).
+5. **C. 出す** (quên chưa đổ rác → `Vる + のを忘れる`).
+6. **B. こと** (định nghĩa sở thích trước `です` → bắt buộc dùng `こと`).
+7. **B. なくて** (nguyên nhân phủ định dẫn đến cảm xúc tiếc nuối → dùng `なくて`, không dùng `ないで`).
+8. **C. ある** (động từ trước `ので` chia thể thông thường `あるので`).
+9. **C. 便利な** (tính từ `な` trước `ので` thêm `な`: `便利なので`).
+10. **C. から** (vế sau là lời cảnh báo/mệnh lệnh mạnh → dùng `から` tự nhiên hơn `ので`).
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Hệ thống hóa Tuần 17 (15p):** Rà soát lại toàn bộ bảng chia Thể Bị động trong [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và 3 cặp so sánh lớn của tuần trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) (`に` vs `によって`, `の` vs `こと`, `から` vs `ので`).
+- **Đọc hiểu tổng ôn (20p):** Làm trọn vẹn 1 bài đọc trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) (bấm giờ 10 phút), sau đó kiểm tra đáp án và phân tích cấu trúc câu dài.
+- **Viết & Nói tổng hợp Bài 37–39 (30p):** Viết 1 đoạn văn ngắn (8 câu) kể về **"Một rắc rối gần đây bạn gặp phải và cách bạn giải quyết"**, bắt buộc lồng ghép đủ:
+  - 1 câu Thể Bị động (`受身形`)
+  - 1 câu Danh từ hóa `の` (`～のを忘れました` hoặc `～のは…です`)
+  - 1 câu nguyên nhân cảm xúc `～て／～なくて`
+  - 1 câu nguyên nhân lịch sự `～ので`
+  - Đọc to 2 lần để kiểm tra độ trôi chảy.
+- **Chốt Sổ Lỗi Sai (15p):** Tổng hợp các lỗi sai Tuần 17 vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) trước khi bước sang Tuần 18 (Bài 40–42).
+
+<details>
+<summary>Prompt AI chấm bài Tổng ôn Tuần 17 (Bài 37–39)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 102 (Tổng ôn Tuần 17).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Đây là đoạn văn tổng ôn Tuần 17 (8 câu) tôi viết để kết hợp Thể Bị động (Bài 37), Danh từ hóa の (Bài 38), và Nguyên nhân て・ので (Bài 39):
+
+[DÁN ĐOẠN VĂN CỦA BẠN VÀO ĐÂY]
+
+Hãy chấm bài và phản hồi giúp tôi:
+1. Kiểm tra tính chính xác của cả 3 mảng ngữ pháp Bài 37–39 (và cách phân biệt から vs ので nếu tôi có dùng).
+2. Chỉ ra những lỗi trợ từ hoặc diễn đạt kiểu dịch từ tiếng Việt sang.
+3. Chấm điểm trên thang 10 và viết lại bản hoàn chỉnh trình độ N4+ (có Furigana) để tôi luyện đọc.
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt Tuần 17 — Mini-Test 5 câu (15p)
+
+1. 昨日、犬に手を（　　　）、病院へ行きました。
+   - A. 噛んで　B. 噛まれて　C. 噛ませて　D. 噛めて
+2. 田中さんが来月転勤する（　　　）を知っていますか。
+   - A. の　B. のは　C. のが　D. のを
+3. 風邪をひいて（　　　）ので、今日のパーティーは欠席します。
+   - A. いる　B. いたな　C. いるな　D. いって
+4. テストの結果が（　　　）、とてもがっかりしました。
+   - A. 悪いので　B. 悪くて　C. 悪いから　D. 悪かったて *(Chọn dạng thể て chỉ nguyên nhân cảm xúc)*
+5. ここは静か（　　　）、勉強するのにぴったりです。
+   - A. だので　B. なので　C. のので　D. でので
+
+<details>
+<summary>Đáp án Mini-Test 5 câu</summary>
+
+1. **B. 噛まれて** (bị chó cắn vào tay → `噛む` nhóm I → `噛まれる` → `噛まれて`).
+2. **D. のを** (`～のを知っていますか`).
+3. **A. いる** (đang bị cảm → `風邪をひいているので`).
+4. **B. 悪くて** (tính từ `い` chia thể `て` chỉ nguyên nhân dẫn tới cảm xúc thất vọng `がっかりしました`).
+5. **B. なので** (tính từ `な` `静か` + `なので`).
+
 </details>
 
 ---

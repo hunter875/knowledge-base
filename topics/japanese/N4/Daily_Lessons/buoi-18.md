@@ -2,106 +2,179 @@
 
 [← Ngày 89](./buoi-17.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 91 →](./buoi-19.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 33 (**Ngày B**) + Kiểm tra Bài 31–33 + Cập nhật bảng `Collocations`.
+> **Mục tiêu trọng tâm:** Minna Bài 33 (**Ngày B** — Trích dẫn lời nhắn `～と言っていました / ～と伝えていただけませんか`) + Tổng ôn & Kiểm tra **Bài 31–33** + Cập nhật bảng `Collocations`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Quét sạch thẻ **Anki** đến hạn của cả Tuần 15 (Bài 31–33).
+- [ ] Phản xạ nhanh 5 câu tổng hợp **Việt → Nhật** trong 5 giây/câu:
+
+1. Biển báo kia có viết là "Cấm chụp ảnh".
+2. "Cấm chụp ảnh" có nghĩa là "Đừng chụp ảnh ở đây".
+3. Cuối tuần này tôi đang định đi thăm bạn ở Osaka.
+4. Trời lạnh rồi, bạn nên mặc áo khoác ấm vào nhé.
+5. Nhỡ đâu tàu sẽ bị trễ vì tuyết rơi nhiều đấy.
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. あの看板（かんばん）に「撮影禁止（さつえいきんし）」と書（か）いてあります。
+2. 「撮影禁止（さつえいきんし）」は「ここで写真（しゃしん）を撮（と）るな」という意味（いみ）です。
+3. 今週末（こんしゅうまつ）、大阪（おおさか）の友達（ともだち）に会（あ）いに行（い）こうと思（おも）っています。
+4. 寒（さむ）くなりましたから、暖（あたた）かいコートを着（き）たほうがいいですよ。
+5. もしかしたら、大雪（おおゆき）で電車（でんしゃ）が遅（おく）れるかもしれません。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+> **Tình huống:** Gọi điện đến công ty nhưng đồng nghiệp (anh Takahashi) đang ra ngoài. Nhân viên trực điện thoại nhận lời nhắn — mẫu giao tiếp cực hay xuất hiện trong đề Nghe JLPT N4!
+
+**受付（うけつけ）：** はい、さくら商事（しょうじ）でございます。
+**ナム：** もしもし、ABC会社（がいしゃ）のナムと申（もう）します。高橋（たかはし）さんはいらっしゃいますか。
+**受付：** 申（もう）し訳（わけ）ございません。高橋（たかはし）は今（いま）、席（せき）を外（はず）しております。
+**ナム：** そうですか。では、すみませんが、高橋（たかはし）さんに「明日（あした）の会議（かいぎ）は３時（じ）からになった」と伝（つた）えていただけませんか。
+**受付：** かしこまりました。「明日（あした）の会議（かいぎ）は３時（じ）からになった」ですね。
+**ナム：** はい、お願（ねが）いします。あ、高橋（たかはし）さんは何時（なんじ）ごろ戻（もど）られますか。
+**受付：** さっき「２時（じ）ごろ戻（もど）る」と言（い）っていましたよ。
+
+<details>
+<summary>Xem bản dịch Tiếng Việt</summary>
+
+- **Lễ tân:** Vâng, công ty Thương mại Sakura xin nghe ạ.
+- **Nam:** Alô, tôi là Nam ở công ty ABC. Xin hỏi anh Takahashi có ở đó không ạ?
+- **Lễ tân:** Thành thật xin lỗi anh. Hiện tại anh Takahashi đang rời khỏi chỗ ngồi ạ.
+- **Nam:** Vậy à. Thế thì làm phiền chị nhắn lại với anh Takahashi giúp tôi là "Cuộc họp ngày mai đã đổi sang từ 3 giờ" được không ạ?
+- **Lễ tân:** Tôi rõ rồi ạ. "Cuộc họp ngày mai đổi sang từ 3 giờ", đúng không ạ?
+- **Nam:** Vâng, nhờ chị nhé. À, khoảng mấy giờ anh Takahashi sẽ quay lại ạ?
+- **Lễ tân:** Lúc nãy anh ấy có nói là "Khoảng 2 giờ sẽ quay lại" đấy ạ.
+
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Từ vựng chủ đề Nhắn tin, Gọi điện & Collocations Tuần 15
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **席を外す** | `せきをはずす` | TỊCH NGOẠI | rời khỏi chỗ ngồi | 今（いま）、席（せき）を外（はず）しています *(hiện đang rời khỏi chỗ)* |
+| 2 | **伝える** | `つたえる` | TRUYỀN | nhắn lại, truyền đạt | 部長（ぶちょう）に伝（つた）えていただけませんか *(nhờ anh nhắn lại trưởng phòng)* |
+| 3 | **折り返す** | `おりかえす` | CHIẾT PHẢN | gọi lại (điện thoại) | 後（あと）で折（お）り返（かえ）し電話（でんわ）します *(lát nữa tôi sẽ gọi lại)* |
+| 4 | **伝言** | `でんごん` | TRUYỀN NGÔN | lời nhắn | 伝言（でんごん）をお願（ねが）いします *(cho tôi gửi lời nhắn)* |
+| 5 | **ルールを守る** | `ルールをまもる` | THỦ | tuân thủ quy tắc | 会社（かいしゃ）のルールを守（まも）る *(tuân thủ nội quy công ty)* |
+| 6 | **約束を守る** | `やくそくをまもる` | ƯỚC THÚC THỦ | giữ lời hứa | 必（かなら）ず約束（やくそく）を守（まも）る *(nhất định giữ lời hứa)* |
+| 7 | **時間がたつ** | `じかんがたつ` | THỜI GIAN | thời gian trôi qua | もう３時間（じかん）もたった *(đã trôi qua tận 3 tiếng rồi)* |
+| 8 | **休みを取る** | `やすみをとる` | HƯU THỦ | xin nghỉ phép | 来週（らいしゅう）、休（やす）みを取（と）る予定（よてい） *(dự kiến tuần tới xin nghỉ)* |
+| 9 | **試験に合格する** | `しけんにごうかくする` | THÍ NGHIỆM HỢP CÁCH | thi đỗ kỳ thi | N4の試験（しけん）に合格（ごうかく）する *(đỗ kỳ thi N4)* |
+| 10 | **風邪を引く** | `かぜをひく` | PHONG TÀ DẪN | bị cảm lạnh | 寒（さむ）くて風邪（かぜ）を引（ひ）いた *(lạnh quá nên bị cảm)* |
+| 11 | **無理をする** | `むりをする` | VÔ LÝ | làm quá sức | 無理（むり）をしないほうがいい *(không nên làm quá sức)* |
 
-1. **Ôn lại:** `美術館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **びじゅつかん** · Hán–Việt: **MỈ THUẬT QUÁN** — Nghĩa: **phòng trưng bày nghệ thuật, bảo tàng nghệ thuật**
-</details>
+### 2.2. Kanji mục tiêu N4 (4 chữ — Ôn chắc & Mở rộng Tuần 15)
 
-2. **Ôn lại:** `旅館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りょかん** · Hán–Việt: **LỮ QUÁN** — Nghĩa: **một quán trọ Nhật Bản**
-</details>
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :--- | :--- | :--- | :--- |
+| **伝** | **TRUYỀN** | `でん` | `つたえる・つたわる` | 伝える（つたえる）*(nhắn lại)* · 伝言（でんごん）*(lời nhắn)* |
+| **席** | **TỊCH** | `せき` | `-` | 席（せき）*(chỗ ngồi)* · 出席（しゅっせき）*(tham dự)* · 欠席（けっせき）*(vắng mặt)* |
+| **守** | **THỦ** | `しゅ` | `まもる` | 守る（まもる）*(tuân thủ, bảo vệ)* · 留守（るす）*(vắng nhà)* |
+| **戻** | **LỆ** | `れい` | `もどる・もどす` | 戻る（もどる）*(quay lại)* · 戻す（もどす）*(đưa về chỗ cũ)* |
 
-3. **Ôn lại:** `大体`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ, trong hầu hết các trường hợp, nói chung, bắt đầu bằng (giống như もともと)**
-</details>
-
-4. **Ôn lại:** `字`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じ** · Hán–Việt: **TỰ** — Nghĩa: **thư, nhân vật**
-</details>
-
-5. **Ôn lại:** `帰り`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かえり** · Hán–Việt: **QUY** — Nghĩa: **trở lại, quay trở lại**
-</details>
-
-6. **Ôn lại:** `浅い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あさい** · Hán–Việt: **THIỂN** — Nghĩa: **nông cạn, hời hợt**
-</details>
-
-7. **Ôn lại:** `褒める`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ほめる** · Hán–Việt: **BAO** — Nghĩa: **khen ngợi, nói những điều tốt đẹp**
-</details>
-
-8. **Ôn lại:** `都`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **と** · Hán–Việt: **ĐÔ** — Nghĩa: **đô thị**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+### 3.1. Nhờ nhắn lại & Thuật lại lời người khác (Minna Bài 33 phần 2)
+- **Thuật lại lời ai đó đã nói:** `Thể thường + と言（い）っていました`
+  - Ví dụ: 田中（たなか）さんは「明日（あした）休（やす）む」と言（い）っていました。*(Anh Tanaka đã nói là ngày mai sẽ nghỉ.)*
+- **Nhờ nhắn lại (lịch sự):** `Thể thường + と伝（つた）えていただけませんか`
+  - Ví dụ: ミラーさんに「後（あと）で電話（でんわ）をください」と伝（つた）えていただけませんか。*(Chị có thể nhắn lại với anh Miller là lát nữa gọi điện cho tôi được không?)*
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+### 3.2. Ma trận Tổng ôn Ngữ pháp Tuần 15 (Bài 31–33)
+
+| Mẫu câu | Bài | Chức năng cốt lõi | Lưu ý chia thể |
+| :--- | :---: | :--- | :--- |
+| `V(ý chí) と思っています` | 31 | Ý định đã nung nấu | Nhóm I: `う→おう`, Nhóm II: `よう`, `しよう・来よう` |
+| `～つもりです / ～予定です` | 31 | Quyết tâm / Lịch trình | `V-る/ない + つもり` · `V-る / Nの + 予定` |
+| `～たほうがいい / ～ないほうがいい` | 32 | Đưa lời khuyên | Khẳng định dùng thể `た`, phủ định dùng thể `ない` |
+| `～でしょう / ～かもしれません` | 32 | Phỏng đoán chắc / không chắc | **Bỏ `だ`** với Danh từ và Tính từ đuôi `な` |
+| `命令形 / 禁止形` | 33 | Mệnh lệnh / Cấm đoán | Cấm đoán luôn là **`V-từ điển + な`** |
+| `～と書いてある / ～という意味` | 33 | Đọc & giải thích biển báo | Trước `と` luôn để trích dẫn hoặc Thể thường |
+
+### 3.3. Drill Tổng hợp Bài 31–33 (6 câu)
+
+Chọn dạng đúng để hoàn thành câu:
+1. 部長（ぶちょう）に「明日（あした）の朝（あさ）１０時（じ）に（来る → `＿＿＿＿` ）」と伝（つた）えていただけませんか。*(thể lịch sự nhẹ hoặc thể thường)*
+2. さっき山田（やまだ）さんは「もうすぐ（戻る → `＿＿＿＿` ）」と言（い）っていましたよ。
+3. 試験（しけん）まであと１か月（げつ）だから、毎日（まいにち）単語（たんご）を（覚える → `＿＿＿＿＿＿` ）つもりです。
+4. 熱（ねつ）が高（たか）いので、今日（きょう）は会社（かいしゃ）を（休む → `＿＿＿＿＿＿＿＿＿＿` ）ですよ。
+5. あの公園（こうえん）は日曜日（にちようび）は（静か → `＿＿＿＿＿＿＿＿＿＿` ）。*(có lẽ yên tĩnh)*
+6. 「非常口（ひじょうぐち）」は「火事（かじ）や地震（じしん）のとき、ここから（逃げる → `＿＿＿＿` ）」という意味（いみ）です。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem đáp án Drill</summary>
+
+1. 来（く）る *(hoặc `来（き）てください` nếu là lời nhờ)*
+2. 戻（もど）る
+3. 覚（おぼ）える
+4. 休（やす）んだほうがいい
+5. 静（しず）かかもしれません *(hoặc `静（しず）かでしょう`)*
+6. 逃（に）げろ
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Cập nhật bảng Collocations (25p):** Mở [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md), bổ sung đầy đủ 11 cụm từ cốt lõi của Tuần 15 (`席を外す・ルールを守る・休みを取る・試験に合格する・風邪を引く・無理をする...`) và đánh dấu những cụm hay dùng nhất.
+- **Kiểm tra tổng hợp Tuần 15 (25p):** Làm phần Ôn tập cuối Bài 33 (*Mondai*) và rà soát toàn bộ 3 thể mới học tuần này (**Ý chí · Mệnh lệnh · Cấm đoán**) trên [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+- **Luyện Nói tình huống gọi điện (20p):** Đọc to lại hội thoại Bước 1, sau đó tự đổi nội dung lời nhắn thành 2 tình huống mới: (1) Xin nghỉ phép ngày mai vì bị cảm; (2) Báo tàu bị trễ 15 phút.
+- **Tổng kết lỗi sai Tuần 15 (10p):** Ghi 3 lỗi hay lặp lại nhất trong tuần vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI kiểm tra tổng hợp Tuần 15 (Bài 31–33)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 90 (Tổng ôn Tuần 15).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên JLPT N4. Hãy ra cho tôi 1 bài kiểm tra ngắn gồm 6 câu dịch Việt → Nhật bao phủ đủ kiến thức Bài 31–33:
+- 2 câu về Thể Ý chí / つもり / 予定
+- 2 câu về ～たほうがいい / でしょう / かもしれません
+- 2 câu về biển báo (～という意味です) và nhờ nhắn lại (～と伝えていただけませんか).
+Đừng đưa đáp án vội! Hãy chờ tôi trả lời xong rồi mới chấm điểm và sửa lỗi bằng tiếng Việt (không dùng Romaji).
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+**Kiểm tra tổng hợp Tuần 15 (Bài 31–33):**
+
+1. 将来（しょうらい）、自分（じぶん）のレストランを（　　）と思（おも）っています。
+   A. 開（ひら）く　B. 開（ひら）こう　C. 開（ひら）けよう　D. 開（ひら）け
+2. 佐藤（さとう）さんは「午後（ごご）３時（じ）に駅（えき）で待（ま）っている」（　　）言（い）っていましたよ。
+   A. を　B. が　C. と　D. で
+3. 部長（ぶちょう）に「明日（あした）は休（やす）みます」と（　　）いただけませんか。
+   A. 伝（つた）えて　B. 守（まも）って　C. 外（はず）して　D. 騒（さわ）いで
+4. 今晩（こんばん）は星（ほし）がたくさん見（み）えるから、明日（あした）はきっと（　　）でしょう。
+   A. 晴（は）れだ　B. 晴（は）れな　C. 晴（は）れ　D. 晴（は）れの
+5. 図書館（としょかん）の中（なか）で（　　）！
+   A. 話（はな）さないな　B. 話（はな）すな　C. 話（はな）せな　D. 話（はな）しな
+
+<details>
+<summary>Xem đáp án Mini-Test</summary>
+
+1. **B. 開こう** (`開く` Nhóm I → Thể Ý chí `開こう`)
+2. **C. と** (`～と言っていました`)
+3. **A. 伝えて** (`～と伝えていただけませんか`: nhờ nhắn lại)
+4. **C. 晴れ** (Danh từ bỏ `だ` trước `でしょう`)
+5. **B. 話すな** (Thể Cấm đoán: `V-từ điển + な`)
+
 </details>
 
 ---

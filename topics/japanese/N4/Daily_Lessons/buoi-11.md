@@ -2,241 +2,189 @@
 
 [← Ngày 82](./buoi-10.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 84 (Tổng ôn Tuần 14) →](./buoi-12.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 30 (**Ngày A**) — Trạng thái có chủ ý `～てあります`, làm trước `～ておきます`.
+> **Mục tiêu trọng tâm:** Minna Bài 30 (**Ngày A**) — Miêu tả trạng thái có chủ ý `～てあります`, làm sẵn trước một việc `～ておきます` và phân biệt rõ `～ています` vs `～てあります`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn (ưu tiên thẻ Bài 28–29).
+- [ ] Đọc to 5 câu phản xạ dưới đây từ **Việt → Nhật** trong tối đa 5 giây/câu trước khi mở đáp án.
+
+1. Ôi, cửa sổ đang mở kìa! *(tự động từ — trạng thái tự nhiên)*
+2. Vì trời nóng nên tôi đã lỡ uống hết sạch nước ép rồi.
+3. Chiếc ly này bị vỡ mất rồi.
+4. Tôi lỡ để quên ví trên xe buýt mất rồi.
+5. Điện trong phòng đang sáng kìa.
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. あっ、窓（まど）が開（あ）いていますよ！
+2. 暑（あつ）かったので、ジュースを全部（ぜんぶ）飲（の）んでしまいました。
+3. このコップ、割（わ）れていますよ。
+4. バスに財布（さいふ）を忘（わす）れてしまいました。
+5. 部屋（へや）の電気（でんき）がついていますよ。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (16 từ · 4 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+> **Tình huống:** Đồng nghiệp Sato và Minh đang kiểm tra phòng họp trước khi khách hàng đến. Đọc to 2 lần để cảm nhận sắc thái giữa `～てあります` và `～ておきます`.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+**佐藤（さとう）：** ミンさん、会議室（かいぎしつ）の準備（じゅんび）はもう終（お）わりましたか。
+**ミン：** はい、テーブルの上（うえ）に資料（しりょう）が並（なら）べてあります。
+**佐藤：** ありがとう。ホワイトボードに今日（きょう）の予定（よてい）も書（か）いてありますね。
+**ミン：** はい、さっき書（か）きました。それに、冷蔵庫（れいぞうこ）に冷（つめ）たいお茶（ちゃ）も入（い）れておきました。
+**佐藤：** 助（たす）かります！エアコンはつけてありますか。
+**ミン：** まだです。お客様（きゃくさま）が来（く）る前（まえ）につけておきますね。
+**佐藤：** お願（ねが）いします。あ、会議（かいぎ）が終（お）わったら、いすを元（もと）の場所（ばしょ）に戻（もど）しておいてください。
+
+<details>
+<summary>Xem bản dịch Tiếng Việt & Phân tích nhanh</summary>
+
+- **Sato:** Anh Minh, việc chuẩn bị phòng họp đã xong chưa?
+- **Minh:** Vâng, trên bàn đã được xếp sẵn tài liệu rồi ạ. *(trạng thái kết quả của hành động có chủ ý)*
+- **Sato:** Cảm ơn nhé. Trên bảng trắng cũng đã viết sẵn lịch trình hôm nay rồi nhỉ.
+- **Minh:** Vâng, tôi mới viết lúc nãy. Hơn nữa, tôi cũng đã cho sẵn trà lạnh vào tủ lạnh rồi. *(chuẩn bị trước cho lát nữa)*
+- **Sato:** May quá, đỡ cho tôi nhiều lắm! Điều hòa đã được bật sẵn chưa?
+- **Minh:** Vẫn chưa ạ. Trước khi khách đến tôi sẽ bật sẵn nhé.
+- **Sato:** Nhờ anh nhé. À, sau khi họp xong, anh hãy xếp ghế lại về chỗ cũ sẵn giúp tôi nhé.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng trọng tâm Minna Bài 30 (Học theo cụm)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **貼る** | `はる` | THIẾP | dán | 壁（かべ）にポスターを貼（は）る *(dán áp phích lên tường)* |
+| 2 | **掛ける** | `かける` | QUẢI | treo | 壁（かべ）にカレンダーを掛（か）ける *(treo lịch lên tường)* |
+| 3 | **飾る** | `かざる` | SỨC | trang trí | 玄関（げんかん）に花（はな）を飾（かざ）る *(trang trí hoa ở lối vào)* |
+| 4 | **並べる** | `ならべる` | TỊNH | xếp thành hàng | 机（つくえ）の上（うえ）に資料（しりょう）を並（なら）べる *(xếp tài liệu lên bàn)* |
+| 5 | **植える** | `うえる` | THỰC | trồng (cây) | 庭（にわ）に木（き）を植（う）える *(trồng cây trong vườn)* |
+| 6 | **戻す** | `もどす` | LỆ | trả lại, đưa về chỗ cũ | 本（ほん）を棚（たな）に戻（もど）す *(cất sách lại lên kệ)* |
+| 7 | **まとめる** | `まとめる` | - | tổng hợp, thu gọn | レポートをまとめる *(tổng hợp báo cáo)* |
+| 8 | **片づける** | `かたづける` | PHIẾN | dọn dẹp | 部屋（へや）をきれいに片（かた）づける *(dọn phòng sạch sẽ)* |
+| 9 | **しまう** | `しまう` | - | cất vào trong | 道具（どうぐ）を引（ひ）き出（だ）しにしまう *(cất dụng cụ vào ngăn kéo)* |
+| 10 | **決める** | `きめる` | QUYẾT | quyết định | 旅行（りょこう）の日程（にってい）を決（き）める *(quyết định lịch trình du lịch)* |
+| 11 | **予習する** | `よしゅうする` | DỰ TẬP | chuẩn bị bài trước | 新（あたら）しい言葉（ことば）を予習（よしゅう）しておく *(xem trước từ mới)* |
+| 12 | **復習する** | `ふくしゅうする` | PHỤC TẬP | ôn tập lại bài | 習（なら）った文法（ぶんぽう）を復習（ふくしゅう）する *(ôn lại ngữ pháp đã học)* |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **親** | `おや` | THÂN | cha mẹ |
-| 2 | **親切** | `しんせつ` | THÂN THIẾT | lòng tốt |
-| 3 | **海岸** | `かいがん` | HẢI NGÀN | bờ biển |
-| 4 | **今夜** | `こんや` | KIM DẠ | tối nay |
-| 5 | **自由** | `じゆう` | TỰ DO | tự do |
-| 6 | **お土産** | `おみやげ` | THỔ SẢN | quà lưu niệm |
-| 7 | **片付ける** | `かたづける` | PHIẾN PHÓ | đến (dọn dẹp) dọn dẹp (v.t.), cất đi |
-| 8 | **上がる** | `あがる` | THƯỢNG | đi lên |
-| 9 | **冷える** | `ひえる` | LẠNH | trở nên lạnh lẽo, nguội đi |
-| 10 | **スーパー (マーケット)** | `スーパー (マーケット)` | - | siêu thị |
-| 11 | **チェックする** | `チェックする` | - | kiểm tra |
-| 12 | **似る** | `にる` | TỰ | giống, giống như |
-| 13 | **手袋** | `てぶくろ` | THỦ ĐÃY | găng tay |
-| 14 | **点く** | `つく` | ĐIỂM | được bắt đầu, được bật lên |
-| 15 | **指輪** | `ゆびわ` | CHỈ LUÂN | (ngón tay) nhẫn |
-| 16 | **続く** | `つづく` | TỤC | còn tiếp tục |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **夜** | **DẠ** | 8 | `や` | `よ, よる` | Đêm, Buổi tối |
-| **自** | **TỰ** | 6 | `じ, し` | `みずか.ら, おの.ずから, おの.ずと` | Chính mình |
-| **親** | **THÂN** | 16 | `しん` | `おや, おや-, した.しい, した.しむ` | Cha mẹ, Thân mật, Thân nhân, Quen thuộc |
-| **海** | **HẢI** | 9 | `かい` | `うみ` | Biển, đại dương |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 5. ～てある (Trạng thái có sẵn do ai đó làm)
-- **Công thức:** `N が` + `Tha động từ (Thể て)` + `ある`
-- **Chức năng:** Miêu tả trạng thái kết quả của một hành động có chủ đích do ai đó đã làm trước đó.
-- **Ví dụ:**
-  1. 机の上に会議の資料が並べてあります。
-     *(Trên bàn đã có xếp sẵn tài liệu cuộc họp.)*
-  2. カレンダーに今月の予定が書いてありますよ。
-     *(Trên lịch có ghi sẵn lịch trình tháng này đấy.)*
-
-### 6. ～ておく (Làm sẵn trước để chuẩn bị)
-- **Công thức:** `V-て` + `おく` (Văn nói rút gọn: `～とく`)
-- **Chức năng:** Làm trước một việc để chuẩn bị cho sự kiện sắp tới, hoặc giữ nguyên trạng thái hiện tại.
-- **Ví dụ:**
-  1. 明日のお客さんのために、部屋を掃除しておきます。
-     *(Tôi sẽ dọn sẵn phòng cho vị khách ngày mai.)*
-  2. 資料は後で使うので、そのまま置いておいてください。
-     *(Tài liệu lát nữa sẽ dùng nên cứ để nguyên ở đó nhé.)*
+| **予** | **DỰ** | `よ` | `-` | 予定（よてい）*(dự định)* · 予習（よしゅう）*(soạn bài)* · 予約（よやく）*(đặt trước)* |
+| **習** | **TẬP** | `しゅう` | `ならう` | 練習（れんしゅう）*(luyện tập)* · 復習（ふくしゅう）*(ôn tập)* · 習う（ならう）*(học)* |
+| **決** | **QUYẾT** | `けつ` | `きめる・きまる` | 決める（きめる）*(quyết định)* · 決まる（きまる）*(được quyết định)* |
+| **置** | **TRÍ** | `ち` | `おく` | 置く（おく）*(đặt, để)* · 位置（いち）*(vị trí)* |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 3.1. `N が V(tha động từ)-て あります` — Trạng thái kết quả có chủ ý
+- **Cấu trúc:** `Địa điểm に + Danh từ が + Tha động từ thể て + あります`
+- **Ý nghĩa:** Ai đó đã cố tình làm một việc gì vì một mục đích nào đó, và hiện tại kết quả của hành động đó vẫn còn giữ nguyên.
+- **Ví dụ:** 机（つくえ）の上（うえ）にメモが置（お）いてあります。*(Trên bàn có đặt sẵn tờ ghi chú.)*
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+### 3.2. Phân biệt cốt lõi: `～ています` vs `～てあります`
 
-1. **Ôn lại:** `下りる`
+| Tiêu chí | `Tự động từ + ています` (Bài 29) | `Tha động từ + てあります` (Bài 30) |
+| :--- | :--- | :--- |
+| **Loại động từ** | Tự động từ (`開く・つく・割れる`) | Tha động từ (`開ける・つける・書く`) |
+| **Sắc thái** | Chỉ nêu **hiện tượng khách quan** trước mắt, không quan tâm ai làm hay vì sao | Nhấn mạnh **có người cố tình làm** vì một mục đích (đón khách, thông gió, chuẩn bị...) |
+| **Ví dụ so sánh** | 窓（まど）が開（あ）いています。*(Cửa sổ đang mở — chỉ thấy vậy thôi)* | 窓（まど）が開（あ）けてあります。*(Cửa sổ được mở sẵn — ai đó cố tình mở cho thoáng)* |
+
+### 3.3. `V-て おきます` — Làm sẵn trước / Để nguyên trạng thái
+- **Cấu trúc:** `Động từ thể て + おきます` (Văn nói thân mật hay rút gọn thành `～とく / ～どく`).
+- **3 sắc thái chính:**
+  1. **Chuẩn bị trước** cho việc sắp xảy ra: 旅行（りょこう）の前（まえ）に、切符（きっぷ）を買（か）っておきます。*(Trước chuyến đi, tôi mua sẵn vé.)*
+  2. **Làm xong việc hậu kỳ** cho lần sau dùng: 使（つか）ったら、元（もと）の所（ところ）にしまっておいてください。*(Dùng xong thì cất sẵn lại chỗ cũ nhé.)*
+  3. **Để nguyên đó** tạm thời: まだ使（つか）いますから、そのままにしておいてください。*(Tôi vẫn còn dùng nên cứ để nguyên như vậy nhé.)*
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng nhầm trợ từ `を` thay vì `が` với `～てあります` trong câu miêu tả địa điểm: Sai `テーブルの上に花がを飾ってあります` → Đúng: `テーブルの上に花が飾ってあります` *(Trừ khi đã đưa chủ đề lên đầu câu với `は`: 資料はもうコピーしてあります)*.
+> - Quên dùng **Tha động từ** trước `てあります`: Sai `電気がついてあります` → Đúng: `電気がつけてあります`.
+
+### 3.4. Drill thực hành nhanh (6 câu)
+
+Chuyển đổi hoặc hoàn thành câu dùng `～てあります` hoặc `～ておきます`:
+1. 壁（かべ）に・地図（ちず）・貼（は）る *(miêu tả trạng thái có sẵn)*
+2. 会議（かいぎ）の前（まえ）に・資料（しりょう）・コピーする *(làm sẵn trước)*
+3. ノートに・電話番号（でんわばんごう）・書（か）く *(miêu tả trạng thái đã ghi sẵn)*
+4. お客（きゃく）さんが来（く）る前（まえ）に・部屋（へや）・片（かた）づける *(làm sẵn trước)*
+5. 冷蔵庫（れいぞうこ）に・ビール・冷（ひ）やす *(miêu tả trạng thái đã ướp lạnh sẵn)*
+6. 使（つか）い終（お）わったら・はさみ・引（ひ）き出（だ）しにしまう *(làm gọn cho lần sau — thể nhờ vả `～てください`)*
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi, đi xuống**
-</details>
+<summary>Xem đáp án Drill</summary>
 
-2. **Ôn lại:** `部長`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶちょう** · Hán–Việt: **BỘ TRƯỞNG** — Nghĩa: **trưởng phòng (bộ phận) quản lý**
-</details>
+1. 壁（かべ）に地図（ちず）が貼（は）ってあります。
+2. 会議（かいぎ）の前（まえ）に、資料（しりょう）をコピーしておきます。
+3. ノートに電話番号（でんわばんごう）が書（か）いてあります。
+4. お客（きゃく）さんが来（く）る前（まえ）に、部屋（へや）を片（かた）づけておきます。
+5. 冷蔵庫（れいぞうこ）にビールが冷（ひ）やしてあります。
+6. 使（つか）い終（お）わったら、はさみを引（ひ）き出（だ）しにしまっておいてください。
 
-3. **Ôn lại:** `さっき`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さっき** — Nghĩa: **cách đây không lâu**
-</details>
-
-4. **Ôn lại:** `予定`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よてい** · Hán–Việt: **DỰ ĐỊNH** — Nghĩa: **kế hoạch, sự sắp xếp, lịch trình**
-</details>
-
-5. **Ôn lại:** `床屋`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とこや** · Hán–Việt: **SÀNG ỐC** — Nghĩa: **tiệm cắt tóc (cửa hàng)**
-</details>
-
-6. **Ôn lại:** `屋上`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくじょう** · Hán–Việt: **ỐC THƯỢNG** — Nghĩa: **mái nhà**
-</details>
-
-7. **Ôn lại:** `思う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもう** · Hán–Việt: **TƯ** — Nghĩa: **suy nghĩ, cảm nhận**
-</details>
-
-8. **Ôn lại:** `住所`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅうしょ** · Hán–Việt: **TRÚ SỞ** — Nghĩa: **địa chỉ, nơi cư trú**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `親`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おや** · Hán–Việt: **THÂN** — Nghĩa: **cha mẹ**
-</details>
-
-2. **Việt → Nhật:** *lòng tốt*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **親切** (`しんせつ`) · Hán–Việt: **THÂN THIẾT**
-</details>
-
-3. **Nhật → Việt:** `海岸`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かいがん** · Hán–Việt: **HẢI NGÀN** — Nghĩa: **bờ biển**
-</details>
-
-4. **Việt → Nhật:** *tối nay*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **今夜** (`こんや`) · Hán–Việt: **KIM DẠ**
-</details>
-
-5. **Nhật → Việt:** `自由`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゆう** · Hán–Việt: **TỰ DO** — Nghĩa: **tự do**
-</details>
-
-6. **Việt → Nhật:** *quà lưu niệm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お土産** (`おみやげ`) · Hán–Việt: **THỔ SẢN**
-</details>
-
-7. **Nhật → Việt:** `片付ける`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かたづける** · Hán–Việt: **PHIẾN PHÓ** — Nghĩa: **đến (dọn dẹp) dọn dẹp (v.t.), cất đi**
-</details>
-
-8. **Việt → Nhật:** *đi lên*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **上がる** (`あがる`) · Hán–Việt: **THƯỢNG**
-</details>
-
-9. **Nhật → Việt:** `冷える`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひえる** · Hán–Việt: **LẠNH** — Nghĩa: **trở nên lạnh lẽo, nguội đi**
-</details>
-
-10. **Việt → Nhật:** *siêu thị*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **スーパー (マーケット)** (`スーパー (マーケット)`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **夜** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DẠ** · On: `や` · Kun: `よ, よる` · Nghĩa: **Đêm, Buổi tối**
-</details>
-
-2. Chữ **自** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TỰ** · On: `じ, し` · Kun: `みずか.ら, おの.ずから, おの.ずと` · Nghĩa: **Chính mình**
-</details>
-
-3. Chữ **親** (16 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THÂN** · On: `しん` · Kun: `おや, おや-, した.しい, した.しむ` · Nghĩa: **Cha mẹ, Thân mật, Thân nhân, Quen thuộc**
-</details>
-
-4. Chữ **海** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **HẢI** · On: `かい` · Kun: `うみ` · Nghĩa: **Biển, đại dương**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Nghe & Nói (35p):** Nghe lại phần Hội thoại & Mẫu câu Minna Bài 30 (Audio), thực hiện **Shadowing** 15 phút. Sau đó nhìn quanh phòng của bạn và nói thành tiếng 5 câu mô tả đồ vật đang được đặt/treo/dán sẵn bằng `～てあります`.
+- **Đọc & Tra cứu (15p):** Ôn nhanh cách chia thể `て` tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và ghi thêm các cụm động từ mới vào [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md).
+- **Viết Output (20p):** Viết 6 câu kể về những việc bạn cần **chuẩn bị sẵn** (`～ておきます`) trước một chuyến du lịch hoặc trước kỳ thi JLPT N4.
+- **Chốt lỗi (10p):** Cập nhật mọi lỗi nhầm Tự/Tha động từ hoặc trợ từ `が / を` vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài Viết & Phản xạ Bài 30</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 83.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật chuyên luyện JLPT N4. Hãy chấm 6 câu tiếng Nhật tôi viết về chủ đề "Chuẩn bị trước chuyến đi / kỳ thi" sử dụng ～てあります và ～ておきます:
+1. Kiểm tra tôi có dùng đúng Tha động từ với ～てあります không.
+2. Kiểm tra trợ từ が / を / に.
+3. Sửa thành câu tự nhiên như người Nhật hay nói và giải thích ngắn gọn bằng tiếng Việt (không dùng Romaji).
+Bài viết của tôi:
+[Dán 6 câu của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Chọn đáp án đúng nhất cho từng câu dưới đây:
+
+1. 机（つくえ）の上（うえ）に、明日（あした）の予定（よてい）が書（か）いて（　　）。
+   A. います　B. あります　C. おきます　D. しまいます
+2. パーティーの前（まえ）に、飲（の）み物（もの）を買（か）って（　　）ましょう。
+   A. あり　B. い　C. おき　D. しまい
+3. あっ、ドアが（　　）ありますよ。だれかもう来（き）たのかな。
+   A. 開（あ）いて　B. 開（あ）けて　C. 閉（し）まって　D. ついて
+4. 授業（じゅぎょう）の前（まえ）に、新（あたら）しい漢字（かんじ）を（　　）おきました。
+   A. 復習（ふくしゅう）して　B. 予習（よしゅう）して　C. 片（かた）づけて　D. 戻（もど）して
+5. まだ本（ほん）を読（よ）んでいますから、電気（でんき）はその（　　）しておいてください。
+   A. ままに　B. ところに　C. まえに　D. あとに
+
+<details>
+<summary>Xem đáp án Mini-Test</summary>
+
+1. **B. あります** (`書いてあります`: được viết sẵn)
+2. **C. おき** (`買っておきましょう`: hãy mua sẵn trước)
+3. **B. 開けて** (Đi với `てあります` bắt buộc phải là Tha động từ `開ける`)
+4. **B. 予習して** (Trước giờ học là soạn bài trước `予習`, sau giờ học mới là `復習`)
+5. **A. ままに** (`そのままにしておいてください`: hãy cứ để nguyên như vậy)
+
 </details>
 
 ---

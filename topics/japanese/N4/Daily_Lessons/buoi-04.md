@@ -2,210 +2,196 @@
 
 [← Ngày 75](./buoi-03.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 77 →](./buoi-05.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 27 (**Ngày A**) — **Thể Khả năng (`可能形`)**, `見えます・聞こえます`, `しか`.
+> **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 27 (Ngày A): Làm chủ hoàn toàn **Thể Khả năng (`可能形(かのうけい)`)**, phân biệt rạch ròi `見(み)えます・聞(き)こえます` với `見(み)られます・聞(き)けます` và dùng chuẩn trợ từ giới hạn `しか～ない`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành 100% thẻ Anki đến hạn (Bài 26 + Kanji Ngày 75).
+- [ ] Nhẩm lại cách nói năng lực ở N5 (`V辞書形 + ことができます`) — hôm nay ta sẽ nâng cấp lên **Thể Khả năng** ngắn gọn và tự nhiên hơn gấp nhiều lần!
+- [ ] Phản xạ 5 câu Việt → Nhật từ Bài 26:
 
----
+1. Tôi muốn mua quà cho mẹ, nên mua gì thì tốt ạ?
+2. Rác cháy được thì nên vứt vào thứ mấy ạ?
+3. Vì hôm qua bận việc nên tôi đã không thể đến bữa tiệc.
+4. Xin lỗi, chị có thể chỉ giúp em cách sử dụng máy này được không ạ?
+5. Cảm ơn bác rất nhiều, bác giúp cháu nhiều quá!
 
-## 2. Kiến thức Trọng tâm (18 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **予習** | `よしゅう` | DỰ TẬP | chuẩn bị bài học (cho lớp) |
-| 2 | **台風** | `たいふう` | ĐÀI PHONG | cơn bão |
-| 3 | **始める** | `はじめる` | THỦY | bắt đầu |
-| 4 | **～始める** | `～はじめる` | THỦY | bắt đầu làm ~ |
-| 5 | **習慣** | `しゅうかん` | TẬP QUEN | phong tục (liên quan đến văn hóa) |
-| 6 | **復習** | `ふくしゅう` | PHỤC TẬP | xem lại (bài học), ôn tập |
-| 7 | **貿易** | `ぼうえき` | MẬU DỊCH | thương mại |
-| 8 | **済む** | `すむ` | TẾ | kết thúc |
-| 9 | **焼ける** | `やける` | THIÊU | đốt, nướng |
-| 10 | **湖** | `みずうみ` | HỒ | hồ |
-| 11 | **打つ** | `うつ` | ĐẢ | đánh |
-| 12 | **冷房** | `れいぼう` | LẠNH PHÒNG | làm mát, điều hòa không khí |
-| 13 | **工場** | `こうじょう` | CÔNG TRƯỜNG | nhà máy |
-| 14 | **または** | `または` | - | hoặc, nếu không thì |
-| 15 | **寝坊** | `ねぼう` | TẨM PHƯỜNG | ngủ muộn |
-| 16 | **例えば** | `たとえば` | LỆ | chẳng hạn, ví dụ: |
-| 17 | **～軒** | `～けん` | HIÊN | quầy tính tiền nhà ở |
-| 18 | **指** | `ゆび` | CHỈ | ngón tay |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **習** | **TẬP** | 11 | `しゅう, じゅ` | `なら.う, なら.い` | Tìm hiểu |
-| **始** | **THỦY** | 8 | `し` | `はじ.める, -はじ.める, はじ.まる` | Bắt đầu |
-| **作** | **TÁC** | 7 | `さく, さ` | `つく.る, つく.り, -づく.り` | Chế tạo, Sản xuất, Chuẩn bị, Xây dựng |
-| **風** | **PHONG** | 9 | `ふう, ふ` | `かぜ, かざ-, -かぜ` | Gió, Khí, Phong, Cách |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 2. Thể khả năng: V-られる / V-える (Có thể làm gì)
-- **Công thức:** Nhóm I: đuôi `う` → `え` + `る` | Nhóm II: bỏ `る` + `られる` | `する` → `できる`, `来る` → `こられる`. Trợ từ `を` thường đổi thành `が`.
-- **Chức năng:** Diễn tả năng lực bản thân hoặc điều kiện khách quan cho phép thực hiện hành động.
-- **Ví dụ:**
-  1. 毎日練習したので、ひらがなもカタカナも読めるようになりました。
-     *(Vì luyện tập mỗi ngày nên tôi đã có thể đọc được cả Hiragana lẫn Katakana.)*
-  2. このアプリを使えば、スマホで簡単に予約できます。
-     *(Nếu dùng ứng dụng này thì có thể đặt lịch dễ dàng trên điện thoại.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `足りる`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たりる** · Hán–Việt: **TÚC** — Nghĩa: **là đủ**
-</details>
+<summary>Xem đáp án phản xạ Bước 0</summary>
 
-2. **Ôn lại:** `～員`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～いん** · Hán–Việt: **VIÊN** — Nghĩa: **thành viên của ~**
-</details>
+1. 母(はは)にプレゼントを買(か)いたいんですが、何(なに)を買(か)ったらいいですか。
+2. 燃(も)えるごみは何曜日(なんようび)に出(だ)したらいいですか。
+3. 昨日(きのう)は用事(ようじ)があったんです（それで、パーティーに行(い)けませんでした）。
+4. すみません、この機械(きかい)の使(つか)い方(かた)を教(おし)えていただけませんか。
+5. ありがとうございます。助(たす)かりました！
 
-3. **Ôn lại:** `公務員`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こうむいん** · Hán–Việt: **CÔNG VỤ VIÊN** — Nghĩa: **nhân viên chính phủ, công chức**
-</details>
-
-4. **Ôn lại:** `店員`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てんいん** · Hán–Việt: **ĐIẾM VIÊN** — Nghĩa: **thư ký, nhân viên cửa hàng**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `予習`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よしゅう** · Hán–Việt: **DỰ TẬP** — Nghĩa: **chuẩn bị bài học (cho lớp)**
-</details>
-
-2. **Việt → Nhật:** *cơn bão*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **台風** (`たいふう`) · Hán–Việt: **ĐÀI PHONG**
-</details>
-
-3. **Nhật → Việt:** `始める`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はじめる** · Hán–Việt: **THỦY** — Nghĩa: **bắt đầu**
-</details>
-
-4. **Việt → Nhật:** *bắt đầu làm ~*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～始める** (`～はじめる`) · Hán–Việt: **THỦY**
-</details>
-
-5. **Nhật → Việt:** `習慣`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅうかん** · Hán–Việt: **TẬP QUEN** — Nghĩa: **phong tục (liên quan đến văn hóa)**
-</details>
-
-6. **Việt → Nhật:** *xem lại (bài học), ôn tập*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **復習** (`ふくしゅう`) · Hán–Việt: **PHỤC TẬP**
-</details>
-
-7. **Nhật → Việt:** `貿易`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぼうえき** · Hán–Việt: **MẬU DỊCH** — Nghĩa: **thương mại**
-</details>
-
-8. **Việt → Nhật:** *kết thúc*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **済む** (`すむ`) · Hán–Việt: **TẾ**
-</details>
-
-9. **Nhật → Việt:** `焼ける`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やける** · Hán–Việt: **THIÊU** — Nghĩa: **đốt, nướng**
-</details>
-
-10. **Việt → Nhật:** *hồ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **湖** (`みずうみ`) · Hán–Việt: **HỒ**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **習** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TẬP** · On: `しゅう, じゅ` · Kun: `なら.う, なら.い` · Nghĩa: **Tìm hiểu**
-</details>
-
-2. Chữ **始** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THỦY** · On: `し` · Kun: `はじ.める, -はじ.める, はじ.まる` · Nghĩa: **Bắt đầu**
-</details>
-
-3. Chữ **作** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TÁC** · On: `さく, さ` · Kun: `つく.る, つく.り, -づく.り` · Nghĩa: **Chế tạo, Sản xuất, Chuẩn bị, Xây dựng**
-</details>
-
-4. Chữ **風** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **PHONG** · On: `ふう, ふ` · Kun: `かぜ, かざ-, -かぜ` · Nghĩa: **Gió, Khí, Phong, Cách**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+Đọc to đoạn hội thoại giữa **Hùng (フン)** và **Yamada (山田(やまだ))** khi đến thăm căn hộ mới của Hùng:
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **山田(やまだ)：** フンさんの新(あたら)しい部屋(へや)、広(ひろ)くてきれいですね！
+> **フン：** ええ、窓(まど)から富士山(ふじさん)が見(み)えるんですよ。ほら、あそこです。
+> **山田(やまだ)：** わあ、本当(ほんとう)だ！とてもよく見(み)えますね。それに静(しず)かですね。
+> **フン：** 朝(あさ)は鳥(とり)の声(こえ)も聞(き)こえます。
+> **山田(やまだ)：** いいですね。ところで、フンさんは料理(りょうり)が作(つく)れますか。
+> **フン：** いえ、まだ簡単(かんたん)な料理(りょうり)しか作(つく)れません。
+> **山田(やまだ)：** じゃ、今度(こんど)いっしょに日本料理(にほんりょうり)を作(つく)りましょう。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt</summary>
+
+- **Yamada:** Phòng mới của Hùng rộng và đẹp quá nhỉ!
+- **Hùng:** Vâng, từ cửa sổ có thể nhìn thấy núi Phú Sĩ đấy ạ. Kia kìa, chỗ đằng kia.
+- **Yamada:** Oa, thật luôn! Nhìn thấy rõ quá nhỉ. Hơn nữa lại yên tĩnh nữa.
+- **Hùng:** Buổi sáng còn nghe thấy cả tiếng chim hót nữa ạ.
+- **Yamada:** Thích quá nhỉ. À mà, Hùng có biết nấu ăn không?
+- **Hùng:** Không ạ, tôi mới chỉ nấu được những món đơn giản thôi.
+- **Yamada:** Vậy lần tới chúng ta cùng nhau nấu món Nhật nhé.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### A. 12 Cụm từ vựng trọng tâm Minna Bài 27
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | 飼(か)います | かいます | TỰ | Nuôi (thú cưng) | 犬(いぬ)を飼(か)う (Nuôi chó) |
+| 2 | 建(た)てます | たてます | KIẾN | Xây dựng | 家(いえ)を建(た)てる (Xây nhà) |
+| 3 | 走(はし)ります | はしります | TẨU | Chạy | 公園(こうえん)を走(はし)る (Chạy bộ trong công viên) |
+| 4 | 取(と)ります | とります | THỦ | Xin nghỉ / Lấy | 休(やす)みを取(と)る (Xin nghỉ phép) |
+| 5 | 見(み)えます | みえます | KIẾN | Nhìn thấy (tự lọt vào mắt) | 山(やま)が見(み)える (Nhìn thấy núi) |
+| 6 | 聞(き)こえます | きこえます | VĂN | Nghe thấy (tự lọt vào tai) | 音(おと)が聞(き)こえる (Nghe thấy âm thanh) |
+| 7 | できます | できます | — | Hoàn thành, xây xong | 新(あたら)しい駅(えき)ができる (Nhà ga mới được xây xong) |
+| 8 | 開(ひら)きます | ひらきます | KHAI | Mở (lớp học, hội nghị) | 教室(きょうしつ)を開(ひら)く (Mở lớp học) |
+| 9 | 声(こえ) | こえ | THANH | Giọng nói, tiếng kêu | 鳥(とり)の声(こえ) (Tiếng chim) |
+| 10 | 音(おと) | おと | ÂM | Âm thanh (đồ vật, tiếng động) | ピアノの音(おと) (Tiếng đàn piano) |
+| 11 | 道具(どうぐ) | どうぐ | ĐẠO CỤ | Dụng cụ | 料理(りょうり)の道具(どうぐ) (Dụng cụ nấu ăn) |
+| 12 | 夢(ゆめ) | ゆめ | MỘNG | Giấc mơ, ước mơ | 将来(しょうらい)の夢(ゆめ) (Ước mơ tương lai) |
+
+### B. 4 Kanji N4 mục tiêu hôm nay
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- |
+| **建** | KIẾN | ケン | た(てる)・た(つ) | 建物(たてもの) (tòa nhà), 建(た)てる (xây dựng) |
+| **走** | TẨU | ソウ | はし(る) | 走(はし)る (chạy), 競争(きょうそう) (cạnh tranh) |
+| **声** | THANH | セイ | こえ | 声(こえ) (giọng nói), 大声(おおごえ) (giọng to) |
+| **音** | ÂM | オン | おと・ね | 音楽(おんがく) (âm nhạc), 音(おと) (âm thanh), 発音(はつおん) (phát âm) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Bảng chia Thể Khả năng (`可能形(かのうけい)`) — BẮT BUỘC THUỘC LÒNG
+
+> **Lưu ý vàng:** Sau khi chia sang Thể Khả năng, **tất cả các động từ đều trở thành Động từ Nhóm II** (chia `ます・ない・て・た` như Nhóm II: `書(か)ける → 書(か)けます・書(か)けない・書(か)けた`).
+
+| Nhóm | Quy tắc chia | Thể `ます` | Thể Từ điển | Thể Khả năng (ngắn) | Thể Khả năng (lịch sự) |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **Nhóm I** | Đổi âm hàng `い` (trước `ます`) sang hàng **`え`** + `ます` / `る` | 書(か)きます<br>話(はな)します<br>泳(およ)ぎます<br>買(か)います<br>待(ま)ちます | 書(か)く<br>話(はな)す<br>泳(およ)ぐ<br>買(か)う<br>待(ま)つ | 書(か)ける<br>話(はな)せる<br>泳(およ)げる<br>買(か)える<br>待(ま)てる | 書(か)けます<br>話(はな)せます<br>泳(およ)げます<br>買(か)えます<br>待(ま)てます |
+| **Nhóm II** | Bỏ `ます` (hoặc `る`) + **`られます` / `られる`** | 食(た)べます<br>見(み)ます<br>覚(おぼ)えます | 食(た)べる<br>見(み)る<br>覚(おぼ)える | 食(た)べられる<br>見(み)られる<br>覚(おぼ)えられる | 食(た)べられます<br>見(み)られます<br>覚(おぼ)えられます |
+| **Nhóm III** | Học thuộc 2 ngoại lệ | します<br>来(き)ます | する<br>来(く)る | **できる**<br>**来(こ)られる** | **できます**<br>**来(こ)られます** |
+
+- **Trợ từ đi kèm Thể Khả năng:** Trợ từ `を` của câu thường sẽ chuyển thành **`が`**!
+  - `日本語(にほんご)を話(はな)します` → `日本語(にほんご)`**`が`**`話(はな)せます`。
+
+### 2. Phân biệt `見(み)えます・聞(き)こえます` vs `見(み)られます・聞(き)けます`
+
+- **`見(み)えます` / `聞(き)こえます`:** Hình ảnh/âm thanh **tự lọt vào mắt/tai** một cách tự nhiên (không phụ thuộc chủ ý, do tầm nhìn/môi trường).
+  - 窓(まど)から海(うみ)が見(み)えます。(Từ cửa sổ nhìn thấy biển.)
+  - 隣(となり)の部屋(へや)から音楽(おんがく)が聞(き)こえます。(Từ phòng bên nghe thấy tiếng nhạc.)
+- **`見(み)られます` / `聞(き)けます`:** **Có điều kiện/cơ hội** để chủ động xem/nghe (có vé, có thời gian, có thiết bị).
+  - この映画館(えいがかん)で日本の映画(えいが)が見(み)られます。(Ở rạp này có thể xem phim Nhật.)
+
+### 3. Giới hạn phủ định: `Danh từ + しか + Vない` ("Chỉ ... thôi")
+
+- **Quy tắc:** `しか` **BẮT BUỘC** đi với thể phủ định (`～ません・～ない`), mang sắc thái "ít ỏi, không đủ". Thay thế cho `を・が`.
+  - ローマ字(じ)しか書(か)けません。(Tôi chỉ viết được chữ Latinh thôi.)
+  - 500円(えん)しかありません。(Tôi chỉ có mỗi 500 yên thôi.)
+
+### 4. Lỗi người Việt hay sai
+
+1. **Quên đổi trợ từ `を` thành `が`:** Nói `漢字(かんじ)を書(か)けます` (nghe không chuẩn bằng **`漢字(かんじ)が書(か)けます`**).
+2. **Dùng `しか` với câu khẳng định:** Nói `10分(ぷん)しかあります` (SAI hoàn toàn!). Phải là **`10分(ぷん)しかありません`** (hoặc dùng khẳng định với `だけ`: `10分(ぷん)だけあります`).
+
+### 5. Bài tập Drill (6 câu)
+
+1. Chia sang Thể Khả năng (lịch sự): `読(よ)みます` / `作(つく)ります` / `運転(うんてん)します` / `来(き)ます` / `寝(ね)ます`.
+2. Đổi câu sang Thể Khả năng: `私は漢字を読みます。` → ...
+3. Chọn đúng: ここから東京(とうきょう)タワーが（見(み)えます / 見(み)られます）。
+4. Chọn đúng: 図書館(としょかん)で新聞(しんぶん)が（読(よ)めます / 読(よ)みます）。
+5. Điền `だけ` hoặc `しか`: 昨日(きのう)は3時間(じかん)（　　）寝(ね)られませんでした。
+6. Chọn đúng: 風(かぜ)の音(おと)が（聞(き)けます / 聞(き)こえます）。
+
+<details>
+<summary>Xem đáp án Drill Bước 3</summary>
+
+1. 読(よ)めます / 作(つく)れます / 運転(うんてん)できます / 来(こ)られます / 寝(ね)られます
+2. 私(わたし)は漢字(かんじ)**が**読(よ)めます。
+3. **見(み)えます** (Tự lọt vào tầm mắt từ vị trí này)
+4. **読(よ)めます** (Có thể đọc báo ở thư viện)
+5. **しか** (Vì động từ phía sau là phủ định `寝(ね)られませんでした`)
+6. **聞(き)こえます** (Tiếng gió tự lọt vào tai)
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Tra cứu & củng cố (15p):** Mở [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) cột **Thể Khả năng (`可能形`)** và đọc to 20 động từ liên tiếp. Xem mục phân biệt `見える/見られる` và `だけ/しか` tại [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md). Tham khảo thêm [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md).
+- **Nghe (25p):** Nghe Audio Minna Bài 27 (文型・例文・会話) 3 lần và lặp lại theo băng.
+- **Nói (20p):** Nhìn xung quanh phòng bạn ngay bây giờ và nói to 6 câu:
+  - 2 câu về thứ nhìn thấy/nghe thấy từ phòng (`～が見(み)えます / 聞(き)こえます`).
+  - 2 câu về việc bạn có thể làm (`～ができます / ～がV可能形`).
+  - 2 câu dùng `しか～ません` (ví dụ: chỉ ngủ được 6 tiếng, chỉ nấu được món đơn giản).
+- **Viết & Ghi lỗi (20p):** Viết 6 câu trên ra giấy, nhờ AI chấm rồi cập nhật lỗi vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI kiểm tra Thể Khả năng (Bài 27 — Ngày A)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 76.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy kiểm tra 6 câu tôi vừa viết dùng Thể Khả năng, 見(み)えます・聞(き)こえます và しか～ません:
+1. Kiểm tra kỹ việc chia động từ Nhóm I/II/III sang 可能形 và đổi trợ từ を → が.
+2. Kiểm tra sự nhầm lẫn giữa 見(み)えます/見(み)られます và しか/だけ.
+3. Cho tôi thêm 5 câu tiếng Việt để tôi dịch ngược sang tiếng Nhật nhằm luyện phản xạ Thể Khả năng.
+Bài làm của tôi: [Dán 6 câu vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 田中(たなか)さんはピアノ（　　）弾(ひ)けます。
+   - A. を　B. が　C. に　D. で
+2. 明日(あした)は忙(いそが)しいので、パーティーに（　　）。
+   - A. 来(き)られません　B. 来(こ)られません　C. 来(く)られません　D. 来(こ)れません
+3. ここから海(うみ)が（　　）よ。
+   - A. 見(み)られます　B. 見(み)ます　C. 見(み)えます　D. 見(み)せます
+4. 財布(さいふ)の中(なか)に100円(えん)（　　）ありません。
+   - A. だけ　B. しか　C. でも　D. まで
+5. 駅(えき)の前(まえ)に新(あたら)しいスーパーが（　　）。
+   - A. 建(た)てました　B. できました　C. 開(ひら)きました　D. 作(つく)れました
+
+<details>
+<summary>Xem đáp án Mini-Test Bước 5</summary>
+
+1. **B. が** (Thể Khả năng dùng trợ từ `が`)
+2. **B. 来(こ)られません** (`来(く)る` → `来(こ)られる` → `来(こ)られません`)
+3. **C. 見(み)えます** (Tự nhiên nhìn thấy biển từ đây)
+4. **B. しか** (`しか` đi với phủ định `ありません`)
+5. **B. できました** (`スーパーができました` = Siêu thị mới đã được xây xong/mở ra)
+
 </details>
 
 ---

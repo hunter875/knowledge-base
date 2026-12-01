@@ -2,201 +2,192 @@
 
 [← Ngày 110](./buoi-38.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 112 →](./buoi-40.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 44 (**Ngày A**) — Quá mức `～すぎます`, dễ/khó `～やすい・にくい`, `～にします`.
+> **Mục tiêu trọng tâm:** Minna Bài 44 (**Ngày A**) — Quá mức `～すぎます`, dễ/khó `～やすい・にくい`, quyết định/làm cho `～にします / ～く・にします`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Xử lý hết 100% thẻ **Anki** đến hạn (ưu tiên ôn lại thẻ Bài 43 vừa học).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật dưới đây trước khi mở đáp án.
 
----
+### Phản xạ nhanh Việt → Nhật (Ôn Bài 43)
 
-## 2. Kiến thức Trọng tâm (16 từ · 3 Kanji)
+1. Trời tối sầm lại rồi, trông như sắp mưa đến nơi.
+2. Món bánh này trông có vẻ không ngọt lắm.
+3. Anh Sato trông có vẻ rất hiền lành.
+4. Tôi ra siêu thị mua rau một chút rồi quay lại ngay.
+5. Công việc hôm nay trông vẫn chưa có dấu hiệu sắp xong.
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **心配** | `しんぱいする` | TÂM PHỐI | lo lắng, quan tâm |
-| 2 | **熱心** | `ねっしん` | NHIỆT TÂM | sự nhiệt tình |
-| 3 | **立てる** | `たてる` | LẬP | đứng (cái gì) lên, dựng lên (cái gì) |
-| 4 | **心** | `こころ` | TÂM | trái tim, tâm trí |
-| 5 | **役に立つ** | `やくにたつ` | DỊCH LẬP | có ích |
-| 6 | **祖母** | `そぼ` | TỔ MẪU | bà ngoại |
-| 7 | **聞こえる** | `きこえる` | VĂN | có thể nghe được |
-| 8 | **高校; 高等学校** | `こうこう; こうとうがっこう` | CAO HIỆU CAO ĐẲNG HỌC HIỆU | trung học, trường trung học phổ thông |
-| 9 | **おっしゃる** | `おっしゃる` | - | -- cách biểu đạt kính ngữ của いう -- |
-| 10 | **変える** | `かえる` | BIẾN | thay đổi |
-| 11 | **一生懸命** | `いっしょうけんめい` | NHẤT SINH HUYỀN MỆNH | rất chăm chỉ (như trong "làm việc chăm chỉ"), với nỗ lực tối đa |
-| 12 | **漬ける** | `つける` | TÍ | ngâm, làm ẩm |
-| 13 | **遠慮** | `えんりょする` | VIỄN LỰ | kiềm chế, dự trữ, do dự |
-| 14 | **直る** | `なおる` | TRỰC | cần được sửa chữa |
-| 15 | **テキスト** | `テキスト` | - | văn bản, sách văn bản |
-| 16 | **探す** | `さがす` | THÁM | tìm kiếm |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **秋** | **THU** | 9 | `しゅう` | `あき, とき` | Mùa thu |
-| **心** | **TÂM** | 4 | `しん` | `こころ, -ごころ` | Tâm, Trí, Tâm Cấp Tiến (số 61) |
-| **立** | **LẬP** | 5 | `りつ, りゅう, りっとる` | `た.つ, -た.つ, た.ち-, た.てる, -た.てる, た.て-, たて-, -た.て, -だ.て, -だ.てる` | Đứng lên, dựng lên, dựng đứng |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 17. ～ように (Để đạt trạng thái / khả năng)
-- **Công thức:** `V-khả năng / V-ない / Tự động từ` + `ように`
-- **Chức năng:** Diễn tả mục đích là một trạng thái hoặc năng lực không thể dùng ý chí thực hiện ngay lập tức (thường đi với động từ khả năng, phủ định).
-- **Ví dụ:**
-  1. 後ろの席の人にも聞こえるように、大きい声で話しました。
-     *(Tôi đã nói giọng to để người ngồi hàng ghế sau cũng có thể nghe thấy.)*
-  2. 忘れないように、スマホにメモしておきます。
-     *(Tôi sẽ ghi chú vào điện thoại để không bị quên.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `試験`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しけん** · Hán–Việt: **THÍ NGHIỆM** — Nghĩa: **một kỳ thi**
-</details>
+<summary>Đáp án phản xạ nhanh (Bấm để kiểm tra)</summary>
 
-2. **Ôn lại:** `退院`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たいいんする** · Hán–Việt: **THOÁI VIỆN** — Nghĩa: **rời bệnh viện**
-</details>
+1. 空（そら）が 暗（くら）く なって、今（いま）にも 雨（あめ）が **降（ふ）りそう**です。
+2. この ケーキは あまり **甘（あま）くなさそう**です。
+3. 佐藤（さとう）さんは とても **優（やさ）しそう**です。
+4. ちょっと スーパーで 野菜（やさい）を **買（か）って きます**。
+5. 今日（きょう）の 仕事（しごと）は まだ **終（お）わりそうに ありません**。
 
-3. **Ôn lại:** `経験`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいけんする** · Hán–Việt: **KINH NGHIỆM** — Nghĩa: **kinh nghiệm**
-</details>
-
-4. **Ôn lại:** `入院`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にゅういんする** · Hán–Việt: **NHẬP VIỆN** — Nghĩa: **nhập viện**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `心配`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんぱいする** · Hán–Việt: **TÂM PHỐI** — Nghĩa: **lo lắng, quan tâm**
-</details>
-
-2. **Việt → Nhật:** *sự nhiệt tình*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **熱心** (`ねっしん`) · Hán–Việt: **NHIỆT TÂM**
-</details>
-
-3. **Nhật → Việt:** `立てる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たてる** · Hán–Việt: **LẬP** — Nghĩa: **đứng (cái gì) lên, dựng lên (cái gì)**
-</details>
-
-4. **Việt → Nhật:** *trái tim, tâm trí*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **心** (`こころ`) · Hán–Việt: **TÂM**
-</details>
-
-5. **Nhật → Việt:** `役に立つ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やくにたつ** · Hán–Việt: **DỊCH LẬP** — Nghĩa: **có ích**
-</details>
-
-6. **Việt → Nhật:** *bà ngoại*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **祖母** (`そぼ`) · Hán–Việt: **TỔ MẪU**
-</details>
-
-7. **Nhật → Việt:** `聞こえる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きこえる** · Hán–Việt: **VĂN** — Nghĩa: **có thể nghe được**
-</details>
-
-8. **Việt → Nhật:** *trung học, trường trung học phổ thông*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **高校; 高等学校** (`こうこう; こうとうがっこう`) · Hán–Việt: **CAO HIỆU CAO ĐẲNG HỌC HIỆU**
-</details>
-
-9. **Nhật → Việt:** `おっしゃる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おっしゃる** — Nghĩa: **-- cách biểu đạt kính ngữ của いう --**
-</details>
-
-10. **Việt → Nhật:** *thay đổi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **変える** (`かえる`) · Hán–Việt: **BIẾN**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **秋** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THU** · On: `しゅう` · Kun: `あき, とき` · Nghĩa: **Mùa thu**
-</details>
-
-2. Chữ **心** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TÂM** · On: `しん` · Kun: `こころ, -ごころ` · Nghĩa: **Tâm, Trí, Tâm Cấp Tiến (số 61)**
-</details>
-
-3. Chữ **立** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **LẬP** · On: `りつ, りゅう, りっとる` · Kun: `た.つ, -た.つ, た.ち-, た.てる, -た.てる, た.て-, たて-, -た.て, -だ.て, -だ.てる` · Nghĩa: **Đứng lên, dựng lên, dựng đứng**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+**Tình huống:** Minh đi mua giày thể thao và cắt tóc cùng bạn (Takahashi), trao đổi về cảm giác đi thử và chọn kiểu dáng.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **店員：** お客様（きゃくさま）、こちらの 靴（くつ）は いかがですか。
+> **ミン：** うーん、デザインは いいんですが、ちょっと **大（おお）きすぎます**ね。もう 少（すこ）し 小（ちい）さい サイズは ありますか。
+> **店員：** かしこまりました。では、こちらを どうぞ。とても 軽（かる）くて **歩（ある）きやすい**ですよ。
+> **ミン：** あ、本当（ほんとう）だ！さっきのより ずっと **はきやすい**ですね。じゃ、**これに します**。
+> *(Sau đó tại tiệm cắt tóc)*
+> **高橋：** ミンさん、今日（きょう）は どんな 髪型（かみがた）に しますか。
+> **ミン：** 夏（なつ）なので、もう 少（すこ）し **短（みじか）く して** ください。洗（あら）いやすいし、乾（かわ）きやすいですから。
+> **高橋：** いいですね。でも、短（みじか）く **しすぎない**ように 気（き）を つけて くださいね。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bản dịch tiếng Việt & Ghi chú ngữ cảnh</summary>
+
+- **Nhân viên:** Quý khách thấy đôi giày này thế nào ạ?
+- **Minh:** Ừm, thiết kế đẹp nhưng hơi **quá to** (`大きすぎます`). Có cỡ nhỏ hơn một chút không?
+- **Nhân viên:** Vâng ạ. Vậy mời anh thử đôi này. Nó rất nhẹ và **dễ đi** (`歩きやすい`) lắm ạ.
+- **Minh:** À, thật đấy! **Dễ xỏ/đi** (`はきやすい`) hơn đôi lúc nãy nhiều. Vậy **tôi chọn đôi này** (`これにします`).
+- **Takahashi:** Minh ơi, hôm nay cậu định cắt kiểu tóc nào?
+- **Minh:** Vì là mùa hè nên làm **ngắn hơn** (`短くして`) một chút giúp tôi. Vừa dễ gội (`洗いやすい`) lại vừa dễ khô (`乾きやすい`).
+- **Takahashi:** Hay đấy. Nhưng cẩn thận kẻo cắt **quá ngắn** (`短くしすぎない`) nhé!
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Minna Bài 44 theo Cụm thực chiến
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **泣く** | `なく` | KHẤP | khóc | 映画（えいが）を 見（み）て 泣く (xem phim mà khóc) |
+| 2 | **笑う** | `わらう` | TIẾU | cười | 大きい 声（こえ）で 笑う (cười lớn tiếng) |
+| 3 | **乾く** | `かわく` | CAN | khô (quần áo, tóc) | 洗濯物（せんたくもの）が 乾きやすい (đồ giặt dễ khô) |
+| 4 | **濡れる** | `ぬれる` | NHU | bị ướt | 雨（あめ）に 濡れる (bị ướt mưa) |
+| 5 | **滑る** | `すべる` | HOẠT | trượt (chân, tuyết) | 道（みち）が 滑りやすい (đường dễ bị trượt) |
+| 6 | **調節する** | `ちょうせつする` | ĐIỀU TIẾT | điều chỉnh (nhiệt độ, âm lượng) | エアコンの 温度（おんど）を 調節する (chỉnh nhiệt độ điều hòa) |
+| 7 | **安全（な）** | `あんぜん（な）` | AN TOÀN | an toàn | 安全な 町（まち） (thành phố an toàn) |
+| 8 | **丁寧（な）** | `ていねい（な）` | ĐINH NINH | lịch sự, tỉ mỉ | 丁寧に 書（か）く (viết cẩn thận) |
+| 9 | **濃い・薄い** | `こい・うすい` | NỒNG・BẠC | đậm / nhạt (vị, màu) | 味（あじ）が 濃すぎる (vị mặn/đậm quá) |
+| 10 | **空気** | `くうき` | KHÔNG KHÍ | không khí | 部屋（へや）の 空気を 入れ替える (thay không khí trong phòng) |
+| 11 | **量** | `りょう` | LƯỢNG | số lượng, định lượng | ご飯（はん）の 量を 減（へ）らす (giảm lượng cơm) |
+| 12 | **倍** | `ばい` | BỘI | gấp đôi, số lần | 値段（ねだん）が 2倍（にばい）に なる (giá tăng gấp đôi) |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :--- | :--- | :--- |
+| **過** | QUÁ | `か` | `す.ぎる, す.ごす` | Quá mức, trải qua — 食べ過ぎる（たべすぎる: ăn quá nhiều）, 過去（かこ: quá khứ） |
+| **易** | DỊCH | `い, えき` | `やさ.しい` | Dễ dàng — 使いやすい（つかいやすい: dễ dùng）, 貿易（ぼうえき: thương mại） |
+| **笑** | TIẾU | `しょう` | `わら.う, え.む` | Cười — 笑う（わらう: cười）, 笑顔（えがお: khuôn mặt cười） |
+| **泣** | KHẤP | `きゅう` | `な.く` | Khóc — 泣く（なく: khóc） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Công thức cốt lõi
+
+1. **Làm quá mức / Quá... (`～すぎます`):**
+   - `V-ます (bỏ ます) + すぎます` (`食べすぎます`: ăn quá nhiều, `飲みすぎました`: đã uống quá chén)
+   - `Tính từ い (bỏ い) + すぎます` (`高すぎます`: đắt quá, `大きすぎます`: to quá)
+   - `Tính từ な (bỏ な) + すぎます` (`静かすぎます`: yên tĩnh quá)
+   - **Lưu ý:** Thường mang sắc thái **tiêu cực / vượt mức tốt**. Chia như động từ nhóm II (`すぎて・すぎた・すぎない`).
+
+2. **Dễ làm gì / Khó làm gì (`～やすいです / ～にくいです`):**
+   - `V-ます (bỏ ます) + やすいです` *(dễ...)* / `+ にくいです` *(khó...)*
+   - Chia như **Tính từ đuôi `い`** (`使いやすいです / 使いやすくないです / 使いやすいペン`).
+   - Ví dụ: この ペンは とても **書（か）きやすい**です。*(Cây bút này rất dễ viết.)*
+   - Ví dụ: この 漢字（かんじ）は 複雑（ふくざつ）で **覚（おぼ）えにくい**です。*(Chữ Kanji này phức tạp nên khó nhớ.)*
+
+3. **Làm cho trở nên... / Chọn... (`～く / ～にします`):**
+   - `Tính từ い (bỏ い) + く します` (`音を 大きく します`: vặn to tiếng lên)
+   - `Tính từ な (bỏ な) + に します` (`部屋を きれいに します`: dọn phòng cho sạch)
+   - `Danh từ + に します` (`コーヒーに します`: tôi chọn cà phê — dùng khi gọi món, mua hàng, chốt lịch).
+
+### 3.2. Lỗi người Việt hay sai
+
+- **Sai 1 — Dùng `～すぎます` để khen tích cực như tiếng Việt ("ngon quá!", "đẹp quá!"):**
+  - ❌ この ケーキは おいしすぎます！ *(Trong văn chuẩn N4, `すぎます` mang nghĩa vượt mức gây khó chịu; nếu muốn khen "rất ngon" hãy dùng `とても おいしいです` hoặc `すごく おいしいです`!)*
+- **Sai 2 — Nhầm `～く/～にします` (chủ động tác động) với `～く/～なります` (tự nhiên biến đổi):**
+  - 部屋（へや）を きれいに **します**。 *(Tôi dọn làm cho phòng sạch — tha động từ, có `を`)*
+  - 部屋が きれいに **なりました**。 *(Phòng đã trở nên sạch sẽ — tự động từ, có `が`)*
+
+### 3.3. Drill 6 câu (Chia thể & Đặt câu)
+
+1. Chia sang `～すぎます`: ① 昨日 お酒を （飲みます → ...） ました。　② この 部屋は （狭い → ...） ます。
+2. Chia sang `～やすい / ～にくい`: この 町は 交通（こうつう）が 便利で、（住みます → ...）いです。
+3. Chia sang `～やすい / ～にくい`: この 薬は 苦（にが）くて、（飲みます → ...）いです。
+4. Chuyển sang `～く/～にします`: テレビの 音が 小さいですから、もう少し （大きい → ...） してください。
+5. Chuyển sang `～にします`: 晩ご飯は カレーと ラーメンと どちらに しますか。→ （カレー → ...）。
+6. Dịch sang tiếng Nhật: *Cái cốc thủy tinh này rất dễ vỡ nên hãy cẩn thận nhé.*
+
+<details>
+<summary>Đáp án Drill 6 câu</summary>
+
+1. ① **飲（の）みすぎ**ました　② **狭（せま）すぎ**ます
+2. **住（す）みやす**いです *(dễ sống)*
+3. **飲（の）みにく**いです *(khó uống)*
+4. もう少し **大（おお）きく** して ください。
+5. **カレーに します**。
+6. この ガラスの コップは **割（わ）れやすい**ですから、気（き）を つけて ください。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe & Shadowing (25p):** Nghe audio Minna Bài 44. Shadowing đoạn hội thoại Bước 1 ít nhất 5 lần, đặc biệt luyện bật miệng nhanh các cụm `大きすぎます`, `歩きやすい`, `これにします`, `短くしてください`.
+- **Nói (20p):** Tập đóng vai khách hàng đi cắt tóc hoặc mua quần áo (chê kích cỡ/màu sắc bằng `～すぎます`, khen bằng `～やすい`, chốt món bằng `～にします`). Tham khảo thêm tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
+- **Đọc & Đối chiếu (15p):** Xem lại sự khác nhau giữa `～く/～にします` và `～く/～なります` tại [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Viết (20p):** Viết 6 câu: 2 câu phàn nàn về thói quen quá mức của bản thân (`～すぎる`), 2 câu nhận xét đồ vật/môn học (`～やすい・にくい`), 2 câu yêu cầu điều chỉnh (`～く/～にしてください`). Ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Prompt AI Chấm bài & Sửa lỗi (Bấm mở để copy)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 111.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học Minna Bài 44 (Ngày A): ～すぎます, ～やすい・にくい, ～く/～にします.
+Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
+1. Kiểm tra xem mình có dùng nhầm ～すぎます cho ý khen tích cực không, có nhầm ～にします với ～なります không.
+2. Sửa lại thành câu tự nhiên chuẩn người Nhật (không dùng Romaji).
+3. Cho mình 3 tình huống ở tiệm cắt tóc / nhà hàng để mình luyện nói câu yêu cầu bằng ～く/～にしてください và ～にします.
+
+[Dán 6 câu của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 昨日、晩ご飯を （　　）て、おなかが 痛く なりました。
+   - A. 食べるすぎ　B. 食べすぎ　C. 食べたすぎ　D. 食べてすぎ
+2. この 辞書は 字（じ）が 大きくて、とても （　　）です。
+   - A. 見るやすい　B. 見やすい　C. 見てやすい　D. 見たやすい
+3. 部屋が 暑いですから、エアコンの 温度を もう少し （　　） して ください。
+   - A. 低いに　B. 低く　C. 低い　D. 低くて
+4. 店員：「お飲み物は いかがなさいますか。」— 客：「じゃ、アイスコーヒー（　　）。」
+   - A. を します　B. が します　C. に します　D. に なります
+5. 雨の 日は この 階段（かいだん）が （　　）ですから、気をつけて ください。
+   - A. 滑りやすい　B. 滑るやすい　C. 滑りにくい　D. 滑ってやすい
+
+<details>
+<summary>Đáp án & Giải thích Mini-Test (Bấm để chấm điểm — Đạt ≥ 4/5 mới qua ngày)</summary>
+
+1. **B** (`食べすぎ`) — `V-ます (bỏ ます) + すぎます` → thể `て`: `食べすぎて`.
+2. **B** (`見やすい`) — `見ます` bỏ `ます` → `見` + `やすい` (dễ nhìn).
+3. **B** (`低く`) — Tính từ `い` (`低い`) bỏ `い` + `く します` (hạ thấp nhiệt độ xuống).
+4. **C** (`に します`) — Chốt chọn đồ uống/món ăn dùng `Danh từ + にします`.
+5. **A** (`滑りやすい`) — Ngày mưa cầu thang **dễ bị trượt** (`滑ります` → `滑りやすい`).
+
 </details>
 
 ---

@@ -2,106 +2,193 @@
 
 [← Ngày 113](./buoi-41.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 115 →](./buoi-43.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 45 (**Ngày B**) + Kiểm tra Bài 43–45 + Cập nhật `Error Log`.
+> **Mục tiêu trọng tâm:** Minna Bài 45 (**Ngày B**) — Củng cố thực chiến + Kiểm tra tổng hợp **Bài 43–45** (`～そうです` trông có vẻ, `～て来ます`, `～すぎる`, `～やすい・にくい`, `～場合は`, `～のに`) + Cập nhật `Error Log`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Dọn sạch toàn bộ thẻ **Anki** đến hạn trong tuần 19.
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật trộn lẫn kiến thức Bài 43–45 (nói to trong 5 giây/câu).
+
+1. Trời có vẻ sắp mưa rồi, mau mang áo mưa vào đi.
+<details>
+<summary>Đáp án</summary>
+
+雨が降りそうですから、早くレインコートを着てください。
+</details>
+
+2. Tôi đi mua chút đồ uống rồi quay lại ngay.
+<details>
+<summary>Đáp án</summary>
+
+ちょっと飲み物を買って来ます。
+</details>
+
+3. Trong trường hợp làm mất thẻ ngân hàng, phải gọi điện ngay lập tức.
+<details>
+<summary>Đáp án</summary>
+
+キャッシュカードをなくした場合は、すぐ電話しなければなりません。
+</details>
+
+4. Cái áo sơ mi này kích cỡ quá lớn so với tôi.
+<details>
+<summary>Đáp án</summary>
+
+このシャツは私には大きすぎます。
+</details>
+
+5. Dù đã hẹn lúc 3 giờ thế mà anh ấy vẫn chưa tới.
+<details>
+<summary>Đáp án</summary>
+
+3時に約束したのに、彼はまだ来ていません。
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Đoạn văn tổng hợp (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+**Tình huống:** Nhật ký một ngày cuối tuần nhiều sự cố nhưng đáng nhớ của Minh.
+
+> 先週の日曜日、友達と山へ登りに行きました。朝、家を出るときは天気がよかった**のに**、山の近くに着いたら急に雲が多くなって、雨が降り**そうに**なりました。
+> 雨が降る**場合は**中止する約束でしたが、せっかく遠くまで来た**のに**帰るのはもったいないと思って、少しだけ登ることにしました。
+> 道はぬれていてとても歩き**にくかった**です。それに、荷物をたくさん入れ**すぎた**ので、すぐ疲れてしまいました。
+> 途中で「ちょっと休んで**来ます**」と言って、小さい店に入りました。そこで飲んだ温かいお茶はおいし**そうで**、本当に体があたたまりました。
+
+- **Nhiệm vụ:** Đọc trôi chảy đoạn văn trong vòng 45 giây, tự xác định 6 mẫu ngữ pháp Bài 43–45 xuất hiện trong bài.
+
+<details>
+<summary>Xem bản dịch Tiếng Việt & Phân tích mẫu câu</summary>
+
+Chủ nhật tuần trước, tôi đã đi leo núi cùng bạn. Lúc sáng ra khỏi nhà thời tiết đẹp thế mà, khi đến gần núi mây đột nhiên kéo đến nhiều, trông có vẻ sắp mưa.
+Chúng tôi đã hẹn rằng trong trường hợp trời mưa thì sẽ hủy, nhưng nghĩ rằng cất công đi xa thế mà lại quay về thì phí quá nên đã quyết định leo một chút thôi.
+Đường bị ướt nên rất khó đi. Hơn nữa, vì tôi nhét quá nhiều hành lý nên đã nhanh chóng bị mệt.
+Giữa đường tôi nói "Tôi đi nghỉ một chút rồi quay lại" rồi bước vào một cửa hàng nhỏ. Trà nóng uống ở đó trông thật ngon, và quả thực đã làm ấm cơ thể.
+
+**Các mẫu câu đã dùng:** `よかったのに` (B45), `降りそうに` (B43), `降る場合は` (B45), `歩きにくかった` (B44), `入れすぎた` (B44), `休んで来ます` (B43), `おいしそうで` (B43).
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Mở rộng Từ vựng Bài 45 & Cụm xử lý sự cố (12 cụm)
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **非常口** | `ひじょうぐち` | PHI THƯỜNG KHẨU | lối thoát hiểm | 非常口を確認する *(kiểm tra lối thoát hiểm)* |
+| 2 | **避難する** | `ひなんする` | TỊ NẠN | sơ tán, lánh nạn | 公園へ避難する *(sơ tán ra công viên)* |
+| 3 | **救急車** | `きゅうきゅうしゃ` | CỨU CẤP XA | xe cứu thương | 救急車を呼ぶ *(gọi xe cứu thương)* |
+| 4 | **警察** | `けいさつ` | CẢNH SÁT | cảnh sát | 警察に届ける *(trình báo cảnh sát)* |
+| 5 | **地震** | `じしん` | ĐỊA CHẤN | động đất | 大きな地震が起きる *(xảy ra động đất lớn)* |
+| 6 | **火事** | `かじ` | HỎA SỰ | hỏa hoạn | 火事が起きた場合 *(trường hợp xảy ra hỏa hoạn)* |
+| 7 | **停電** | `ていでん` | ĐÌNH ĐIỆN | mất điện | 急に停電になる *(đột nhiên bị mất điện)* |
+| 8 | **楽しみ** | `たのしみ` | LẠC | niềm vui, sự mong đợi | 旅行を楽しみにする *(mong chờ chuyến du lịch)* |
+| 9 | **無理をする** | `むりをする` | VÔ LÝ | cố quá sức | 無理をしないで休む *(không cố quá sức mà nghỉ ngơi)* |
+| 10 | **無駄にする** | `むだにする` | VÔ ĐÀ | lãng phí | 時間を無駄にする *(lãng phí thời gian)* |
+| 11 | **中止する** | `ちゅうしする` | TRUNG CHỈ | hủy bỏ, ngừng lại | イベントを中止する *(hủy sự kiện)* |
+| 12 | **確認する** | `かくにんする` | XÁC NHẬN | xác nhận, kiểm tra | スケジュールを確認する *(kiểm tra lịch trình)* |
 
-1. **Ôn lại:** `売り場`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うりば** · Hán–Việt: **MẠI TRƯỜNG** — Nghĩa: **nơi bán đồ**
-</details>
+### 2.2. Kanji mục tiêu (4 chữ N4 — Chủ đề Tình huống & Hành động)
 
-2. **Ôn lại:** `～家`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～か** · Hán–Việt: **GIA** — Nghĩa: **người chuyên về ~**
-</details>
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| **地** | **ĐỊA** | 6 | `ち・じ` | - | 地震 (`じしん`), 地図 (`ちず`), 地下鉄 (`ちかてつ`) |
+| **止** | **CHỈ** | 4 | `し` | `と.まる, と.める` | 中止 (`ちゅうし`), 止まる (`とまる`), 禁止 (`きんし`) |
+| **無** | **VÔ** | 12 | `む・ぶ` | `な.い` | 無理 (`むり`), 無料 (`むりょう`), 無駄 (`むだ`) |
+| **理** | **LÝ** | 11 | `り` | - | 無理 (`むり`), 料理 (`りょうり`), 理由 (`りゆう`) |
 
-3. **Ôn lại:** `場合`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばあい** · Hán–Việt: **TRƯỜNG HỢP** — Nghĩa: **trường hợp, tình huống**
-</details>
-
-4. **Ôn lại:** `飛行場`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひこうじょう** · Hán–Việt: **PHI HÀNH TRƯỜNG** — Nghĩa: **sân bay**
-</details>
-
-5. **Ôn lại:** `心配`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんぱいする** · Hán–Việt: **TÂM PHỐI** — Nghĩa: **lo lắng, quan tâm**
-</details>
-
-6. **Ôn lại:** `熱心`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねっしん** · Hán–Việt: **NHIỆT TÂM** — Nghĩa: **sự nhiệt tình**
-</details>
-
-7. **Ôn lại:** `立てる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たてる** · Hán–Việt: **LẬP** — Nghĩa: **đứng (cái gì) lên, dựng lên (cái gì)**
-</details>
-
-8. **Ôn lại:** `心`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こころ** · Hán–Việt: **TÂM** — Nghĩa: **trái tim, tâm trí**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Tổng ôn Ngữ pháp Bài 43–45, Lỗi hay sai & Drill (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+### 3.1. Bảng chốt nhanh 6 mẫu Tuần 19
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+| Bài | Mẫu câu | Cách nối nhanh | Sắc thái cốt lõi |
+| :---: | :--- | :--- | :--- |
+| **43** | `～そうです` | `V-ます` / `Aい (bỏ い)` / `Aな` | **Trông có vẻ** (nhìn trực quan) · Lưu ý: `いい → よさそう`, `ない → なさそう` |
+| **43** | `～て来ます` | `V-て + 来ます` | Đi làm gì đó rồi **quay lại chỗ cũ** |
+| **44** | `～すぎる` | `V-ます` / `Aい (bỏ い)` / `Aな` | **Quá mức** (thường mang nghĩa tiêu cực) |
+| **44** | `～やすい・にくい` | `V-ます` | **Dễ / Khó** làm gì (tính chất của sự vật) |
+| **45** | `～場合は` | `Thể thường` / `Aな+な` / `N+の` | **Trong trường hợp...** (giả định, quy định) |
+| **45** | `～のに` | `Thể thường` / `Aな+な` / `N+な` | **Mặc dù... thế mà** (bất ngờ, tiếc nuối) |
+
+### 3.2. Lỗi người Việt hay nhầm nhất Tuần 19
+
+- **Nhầm `～そうです` (trông có vẻ) với tính từ `いい`:** Không nói `いそうです`, bắt buộc đổi thành **`よさそうです`** (trông có vẻ tốt).
+- **Nhầm `～のに` với `～ても`:**
+  - `～ても`: Giả định chưa xảy ra hoặc điều kiện chung (Dù trời có mưa đi nữa tôi vẫn đi → `雨が降っても行きます`).
+  - `～のに`: Sự việc **đã/đang xảy ra thật** gây bất ngờ/tiếc nuối (Trời đang mưa thế mà anh ta vẫn đi ra ngoài → `雨が降っているのに、出かけました`).
+
+### 3.3. Drill tổng hợp Bài 43–45 (6 câu)
+
+Điền dạng đúng của từ trong ngoặc vào chỗ trống:
+
+1. このかばんはポケットが多くて、とても（使う → ＿＿＿＿＿＿）です。
+2. おなかいっぱい（食べる → ＿＿＿＿＿＿）て、動けません。
+3. この問題はとても難しくて、私には（できない → ＿＿＿＿＿＿）そうです。
+4. 地震が（起きる → ＿＿＿＿＿＿）場合は、机の下に入ってください。
+5. （日曜日 → ＿＿＿＿＿＿）のに、会社へ行かなければなりません。
+6. ちょっと郵便局へ手紙を（出す → ＿＿＿＿＿＿）来ます。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Đáp án Drill</summary>
+
+1. **使いやすい** *(nhiều túi nên rất dễ dùng)*
+2. **食べすぎ** *(ăn quá no đến mức không cử động nổi)*
+3. **できなさ** *(dạng phủ định `ない` → `なさそう`)*
+4. **起きた** *(hoặc `起きる` — trong trường hợp động đất xảy ra)*
+5. **日曜日な** *(danh từ trước `のに` bắt buộc dùng `な`)*
+6. **出して** *(đi gửi thư rồi quay lại)*
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Kiểm tra Tuần 19 (80p)
+
+- **Kiểm tra nhanh Bài 43–45 (25p):** Tự làm bài tập Mondai cuối Bài 43, 44, 45 trong sách Minna II (bấm giờ 25 phút, không mở sách).
+- **Nghe (20p):** Nghe lại 3 bài Mondai Nghe của Bài 43–45, chép chính tả những câu nghe chưa rõ.
+- **Nói (15p):** Mở [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md), tự đóng vai nhân viên mới hỏi quy định khi có động đất / hỏng thiết bị / đi muộn, đồng thời ôn bảng chia thể tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+- **Cập nhật Sổ Lỗi Sai (20p):** Tổng kết toàn bộ lỗi sai Tuần 19 (đặc biệt lỗi chia `よさそう`, `N + なのに`, `V-ます + やすい`) vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI tổng kiểm tra Tuần 19 (Copy gửi AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 114 (Tổng ôn Tuần 19).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Tôi vừa học xong Minna no Nihongo II Bài 43, 44, 45 (～そうです trông có vẻ, ～て来ます, ～すぎる, ～やすい・にくい, ～場合は, ～のに).
+Hãy đóng vai giáo viên chấm bài và đặt cho tôi 5 câu hỏi tình huống thực tế (mỗi lần 1 câu) bằng tiếng Nhật N4 để tôi trả lời.
+Sau mỗi câu trả lời của tôi:
+1. Chỉ ra lỗi sai ngữ pháp/trợ từ nếu có.
+2. Gợi ý cách diễn đạt tự nhiên hơn (không dùng Romaji).
+3. Chuyển sang câu hỏi tiếp theo.
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. このケーキは甘（　　）ので、半分しか食べられませんでした。
+   - A. やすい　B. すぎる　C. そうな　D. すぎた
+2. ボタンが（　　）そうだから、気をつけて。
+   - A. 取れる　B. 取れ　C. 取る　D. 取り
+3. 雨が降って（　　）、試合は中止になりませんでした。
+   - A. 場合は　B. のに　C. いるのに　D. いて
+4. 連絡が（　　）場合は、もう一度メールを送ってください。
+   - A. ない　B. なさ　C. なくて　D. なかったの
+5. 部屋が（　　）なったので、電気をつけました。
+   - A. 暗い　B. 暗く　C. 暗いに　D. 暗くて
+
+<details>
+<summary>Xem đáp án & Giải thích</summary>
+
+1. **D (`すぎた`)** — Vì cái bánh này đã quá ngọt nên tôi chỉ ăn được một nửa (thì quá khứ khớp với `食べられませんでした`).
+2. **B (`取れ`)** — `取れる` (tự động từ: bị rơi/tuột ra) chia về `V-ます` bỏ `ます` → `取れそう` (trông sắp tuột nút rồi).
+3. **C (`いるのに`)** — Đang mưa thế mà trận đấu vẫn không bị hủy (`V-ている + のに`).
+4. **A (`ない`)** — Thể thông thường phủ định `連絡がない + 場合は` (trường hợp không có liên lạc).
+5. **B (`暗く`)** — Tính từ đuôi `い` + `なります` → đổi `い` thành `く` (`暗くなりました`).
 </details>
 
 ---

@@ -2,207 +2,200 @@
 
 [← Ngày 96 (Tổng ôn Tuần 16)](./buoi-24.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 98 →](./buoi-26.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 37 (**Ngày A**) — **Thể Bị động (`受身形`)** (trực tiếp, gián tiếp, tạo ra bởi `によって`).
+> **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 37, Ngày A):** Chinh phục **Thể Bị động (`受身形`)** — nắm chắc bảng chia 3 nhóm động từ và 4 mẫu câu bị động cốt lõi: **bị động trực tiếp**, **bị động gián tiếp (bị làm phiền)**, **bị động vật chủ**, và **được sáng tạo bởi `によって`**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **15 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Ôn hết thẻ đến hạn trên **Anki** (nhất là thẻ sai từ Tuần 16).
+- [ ] Nhắc lại nhanh cách chia **Thể ない** vì Nhóm I của Thể Bị động dùng chính gốc cột **あ** của Thể ない!
+- [ ] Phản xạ miệng 5 câu Việt → Nhật:
 
----
+1. Tôi cố gắng không ăn quá nhiều đồ ngọt.
+2. Cuối cùng tôi cũng đã có thể nói chuyện bằng tiếng Nhật qua điện thoại.
+3. Hãy kiểm tra lại địa chỉ để không gửi nhầm thư.
+4. Nếu có thắc mắc thì hãy hỏi nhân viên nhé.
+5. Càng sống ở Nhật lâu thì tôi càng thích văn hóa Nhật.
 
-## 2. Kiến thức Trọng tâm (15 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **利用** | `りよう` | LỢI DỤNG | sử dụng |
-| 2 | **用** | `よう` | DỤNG | việc vặt, nhiệm vụ, công việc (để lo) |
-| 3 | **研究室** | `けんきゅうしつ` | NGHIÊN CỨU THẤT | văn phòng giáo sư, phòng thí nghiệm |
-| 4 | **研究** | `けんきゅう` | NGHIÊN CỨU | nghiên cứu, điều tra |
-| 5 | **申す** | `もうす` | THÂN | -- cách diễn đạt cực kỳ khiêm tốn (khiêm tốn) của 言う (いう) -- |
-| 6 | **嘘** | `うそ` | HƯ | nói dối |
-| 7 | **たまに** | `たまに` | - | thỉnh thoảng |
-| 8 | **だめ** | `だめ` | - | vô ích, không tốt, vô vọng |
-| 9 | **お見舞い** | `おみまい` | KIẾN VŨ | Kêu gọi người bệnh, thăm hỏi |
-| 10 | **草** | `くさ` | THẢO | cỏ |
-| 11 | **法律** | `ほうりつ` | PHÁP LUẬT | pháp luật |
-| 12 | **参る** | `まいる` | THAM | cách diễn đạt khiêm tốn dành cho 行く và 来る |
-| 13 | **タイプ** | `タイプ` | - | loại, phong cách |
-| 14 | **噛む** | `かむ` | GIẢO | cắn, nhai |
-| 15 | **展覧会** | `てんらんかい` | TRIỂN LÃM HỘI | triển lãm |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **貸** | **THẢI** | 12 | `たい` | `か.す, か.し-, かし-` | Cho vay |
-| **究** | **CỨU** | 7 | `きゅう, く` | `きわ.める` | Nghiên cứu, học tập |
-| **用** | **DỤNG** | 5 | `よう` | `もち.いる` | Sử dụng, Kinh doanh, Dịch vụ |
-| **古** | **CỔ** | 5 | `こ` | `ふる.い, ふる-, -ふる.す` | Cũ |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 20. Thể bị động: V-られる (Bị / Được tác động)
-- **Công thức:** Nhóm I: `う`→`あ+れる` (`う`→`われる`) | Nhóm II: `る`→`られる` | `する`→`される`, `来る`→`こられる`
-- **Chức năng:** Diễn tả chủ ngữ chịu tác động từ người/vật khác (thường kèm sắc thái bị làm phiền, hoặc câu khách quan về sáng chế/xây dựng).
-- **Ví dụ:**
-  1. 満員電車で隣の人に足を踏まれました。
-     *(Tôi bị người bên cạnh giẫm lên chân trên chuyến tàu đông nghịt.)*
-  2. このお寺は500年前に建てられました。
-     *(Ngôi chùa này được xây dựng từ 500 năm trước.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `社長`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゃちょう** · Hán–Việt: **XÃ TRƯỞNG** — Nghĩa: **chủ tịch của một công ty**
-</details>
+<summary>Đáp án phản xạ Bước 0</summary>
 
-2. **Ôn lại:** `招待`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうたいする** · Hán–Việt: **CHIÊU ĐÃI** — Nghĩa: **lời mời**
-</details>
+1. 甘いものを食べすぎないようにしています。（あまい ものを たべすぎないように しています。）
+2. やっと日本語で電話で話せるようになりました。（やっと にほんごで でんわで はなせるように なりました。）
+3. 間違えて送らないように、住所を確認してください。（まちがえて おくらないように、じゅうしょを かくにんして ください。）
+4. 分からないことがあったら、係の人に聞いてくださいね。（わからない ことが あったら、かかりの ひとに きいて くださいね。）
+5. 日本に長く住めば住むほど、日本の文化が好きになります。（にほんに ながく すめば すむほど、にほんの ぶんかが すきに なります。）
 
-3. **Ôn lại:** `新聞社`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しんぶんしゃ** · Hán–Việt: **TÂN VĂN XÃ** — Nghĩa: **công ty báo chí**
-</details>
-
-4. **Ôn lại:** `神社`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じんじゃ** · Hán–Việt: **THẦN XÃ** — Nghĩa: **Đền thờ Thần đạo**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `利用`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りよう** · Hán–Việt: **LỢI DỤNG** — Nghĩa: **sử dụng**
-</details>
-
-2. **Việt → Nhật:** *việc vặt, nhiệm vụ, công việc (để lo)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **用** (`よう`) · Hán–Việt: **DỤNG**
-</details>
-
-3. **Nhật → Việt:** `研究室`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんきゅうしつ** · Hán–Việt: **NGHIÊN CỨU THẤT** — Nghĩa: **văn phòng giáo sư, phòng thí nghiệm**
-</details>
-
-4. **Việt → Nhật:** *nghiên cứu, điều tra*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **研究** (`けんきゅう`) · Hán–Việt: **NGHIÊN CỨU**
-</details>
-
-5. **Nhật → Việt:** `申す`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **もうす** · Hán–Việt: **THÂN** — Nghĩa: **-- cách diễn đạt cực kỳ khiêm tốn (khiêm tốn) của 言う (いう) --**
-</details>
-
-6. **Việt → Nhật:** *nói dối*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **嘘** (`うそ`) · Hán–Việt: **HƯ**
-</details>
-
-7. **Nhật → Việt:** `たまに`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たまに** — Nghĩa: **thỉnh thoảng**
-</details>
-
-8. **Việt → Nhật:** *vô ích, không tốt, vô vọng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **だめ** (`だめ`)
-</details>
-
-9. **Nhật → Việt:** `お見舞い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おみまい** · Hán–Việt: **KIẾN VŨ** — Nghĩa: **Kêu gọi người bệnh, thăm hỏi**
-</details>
-
-10. **Việt → Nhật:** *cỏ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **草** (`くさ`) · Hán–Việt: **THẢO**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **貸** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THẢI** · On: `たい` · Kun: `か.す, か.し-, かし-` · Nghĩa: **Cho vay**
-</details>
-
-2. Chữ **究** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CỨU** · On: `きゅう, く` · Kun: `きわ.める` · Nghĩa: **Nghiên cứu, học tập**
-</details>
-
-3. Chữ **用** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DỤNG** · On: `よう` · Kun: `もち.いる` · Nghĩa: **Sử dụng, Kinh doanh, Dịch vụ**
-</details>
-
-4. Chữ **古** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CỔ** · On: `こ` · Kun: `ふる.い, ふる-, -ふる.す` · Nghĩa: **Cũ**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+**Tình huống:** Lan kể cho chị Yamada nghe về một ngày xui xẻo của mình ở tàu điện.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **山田：** ランさん、なんだか疲れていますね。何かあったんですか。
+- **ラン：** ええ、今朝は本当に大変でした。満員電車で隣の人に足を踏まれたんです。
+- **山田：** わあ、痛かったでしょう！
+- **ラン：** しかも、駅を出たら急に雨に降られて、新しい服が濡れてしまいました。
+- **山田：** それは災難でしたね…。会社には間に合いましたか。
+- **ラン：** 少し遅れてしまって、課長に注意されました。でも、午後になって企画書を部長に褒められたので、少し元気が出ました！
+- **山田：** よかったですね。このビルのデザインも有名な建築家によって設計されたそうですし、気持ちを切り替えて頑張りましょう！
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bản dịch tiếng Việt & Ghi chú Thể Bị động</summary>
+
+- **Yamada:** Lan ơi, trông em có vẻ mệt mỏi thế. Có chuyện gì à?
+- **Lan:** Vâng, sáng nay thật sự vất vả lắm ạ. Trên tàu điện đông nghẹt em **bị người bên cạnh giẫm vào chân** (`足を踏まれた`).
+- **Yamada:** Chà, chắc đau lắm nhỉ!
+- **Lan:** Hơn nữa, vừa ra khỏi ga thì bất ngờ **bị mưa rơi trúng** (`雨に降られて`), bộ quần áo mới bị ướt mất tiêu.
+- **Yamada:** Thật là xui xẻo quá... Em có kịp giờ đến công ty không?
+- **Lan:** Em bị trễ một chút nên **bị trưởng phòng nhắc nhở** (`課長に注意されました`). Nhưng sang buổi chiều em **được giám đốc khen** (`部長に褒められた`) bản kế hoạch nên thấy có tinh thần lại một chút rồi ạ!
+- **Yamada:** Thế thì tốt quá. Thiết kế tòa nhà này cũng nghe nói **được thiết kế bởi** (`によって設計された`) một kiến trúc sư nổi tiếng đấy, mình đổi tâm trạng rồi cố gắng lên nào!
+
+</details>
+
+---
+
+## Bước 2: Bảng chia Thể Bị động (`受身形`), Từ vựng & Kanji mục tiêu (45p)
+
+### A. Bảng chia Thể Bị động (`受身形`) cực rõ (Lưu ý: Thể Bị động chia xong trở thành Động từ Nhóm II!)
+
+| Nhóm động từ | Quy tắc chia từ thể ます / từ điển | Ví dụ gốc | Thể Bị động (Thể từ điển) | Thể Bị động (Thể ます) |
+| --- | --- | --- | --- | --- |
+| **Nhóm I** | Đổi cột **い** (hoặc **う**) → cột **あ** + **れる** *(Riêng đuôi `い/う` → **`わ`** + `れる`!)* | 叱ります *(mắng)*<br>踏みます *(giẫm)*<br>言います *(nói)* | 叱**られる**<br>踏**まれる**<br>言**われる** | 叱**られます**<br>踏**まれます**<br>言**われます** |
+| **Nhóm II** | Bỏ **ます** (hoặc bỏ **る**) + **られる** | 褒めます *(khen)*<br>見ます *(nhìn)*<br>食べます *(ăn)* | 褒め**られる**<br>見**られる**<br>食べ**られる** | 褒め**られます**<br>見**られます**<br>食べ**られます** |
+| **Nhóm III** | します → **される**<br>来ます → **こられる** | 招待します *(mời)*<br>注意します *(nhắc nhở)*<br>来ます *(đến)* | 招待**される**<br>注意**される**<br>**こられる** | 招待**されます**<br>注意**されます**<br>**こられます** |
+
+> **Mẹo nhớ siêu tốc:** Nhóm I = **Cột あ + れる** (y hệt gốc Thể ない, chỉ thay `ない` bằng `れる`). Nhóm II = **られる** (trùng dạng với Thể khả năng, phân biệt dựa vào trợ từ `に` và ngữ cảnh!). Nhóm III = **される / こられる**.
+
+### B. Từ vựng chủ đề Bài 37 (Minna II)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | --- | --- | --- | --- | --- |
+| 1 | 褒めます | ほめます | BAO | Khen ngợi | 先生に褒められます（được thầy khen） |
+| 2 | 叱ります | しかります | SẤT | Mắng | 母に叱られました（bị mẹ mắng） |
+| 3 | 誘います | さそいます | DỤ | Rủ rê | 友達に映画に誘われました（được bạn rủ đi xem phim） |
+| 4 | 招待します | しょうたいします | CHIÊU ĐÃI | Mời (tiệc/cưới) | 結婚式に招待されました（được mời dự đám cưới） |
+| 5 | 頼みます | たのみます | LẠI | Nhờ vả | 部長に仕事を頼まれました（được sếp giao/nhờ việc） |
+| 6 | 注意します | ちゅういします | CHÚ Ý | Nhắc nhở, cảnh báo | 課長に注意されました（bị trưởng phòng nhắc nhở） |
+| 7 | 盗みます | ぬすみます | ĐẠO | Ăn trộm | 財布を盗まれました（bị lấy trộm ví） |
+| 8 | 踏みます | ふみます | ĐẠP | Giẫm, đạp lên | 足を踏まれました（bị giẫm vào chân） |
+| 9 | 壊します | こわします | HOẠI | Làm hỏng, phá vỡ | パソコンを壊されました（bị làm hỏng máy tính） |
+| 10 | 汚します | よごします | Ô | Làm bẩn | 服を汚されました（bị làm bẩn quần áo） |
+| 11 | 行います | おこないます | HÀNH | Tổ chức, tiến hành | 会議が行われます（cuộc họp được tổ chức） |
+| 12 | 輸出します | ゆしゅつします | DU XUẤT | Xuất khẩu | 日本の車は世界へ輸出されています（xe Nhật được xuất khẩu ra thế giới） |
+| 13 | 発見します | はっけんします | PHÁT KIỆN | Phát hiện | 新しい星が発見されました（ngôi sao mới được phát hiện） |
+| 14 | 設計します | せっけいします | THIẾT KẾ | Thiết kế | 建築家によって設計されました（được thiết kế bởi kiến trúc sư） |
+
+### C. Kanji mục tiêu hôm nay (4 chữ)
+
+| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | --- | --- | --- | --- |
+| **建** | ケン / た（てる・つ） | KIẾN | Xây dựng | 建物（たてもの）、建築（けんちく） |
+| **発** | ハツ・ホツ | PHÁT | Phát ra, khởi hành | 発見（はっけん）、出発（しゅっぱつ） |
+| **開** | カイ / ひら（く）・あ（く） | KHAI | Mở ra, tổ chức | 開く（ひらく）、開始（かいし） |
+| **盗** | トウ / ぬす（む） | ĐẠO | Ăn trộm | 盗む（ぬすむ）、強盗（ごうとう） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Bị động trực tiếp: `[Người chịu tác động] は [Người làm] に [V bị động]`
+- **Ví dụ:** 私は部長**に**褒められました。(Tôi đã được giám đốc khen.)
+
+### 2. Bị động sở hữu / bị làm phiền (Bị động gián tiếp — ĐẶC SẢN tiếng Nhật!):
+- **Sở hữu bị tác động:** `[Tôi] は [Người làm] に [Bộ phận cơ thể / Đồ vật của tôi] を [V bị động]`
+  - 私は弟**に**パソコン**を**壊されました。(Tôi bị em trai làm hỏng máy tính.)
+- **Bị làm phiền bởi tự động từ (`降る`, `泣く`, `死ぬ`, `来られる`):**
+  - 私は雨**に**降られました。(Tôi bị dính mưa / bị mưa rơi làm ướt.)
+  - 夜中に隣の部屋の人**に**騒がれました。(Nửa đêm tôi bị người phòng bên làm ồn.)
+
+### 3. Bị động vật chủ & Tác giả sáng tạo (`によって`):
+- Khi chủ ngữ là **sự kiện/sản phẩm** (không cần nêu người làm):
+  - オリンピックは4年に一度**開かれます**。(Thế vận hội được tổ chức 4 năm một lần.)
+- Khi nêu **tác giả phát minh, viết sách, thiết kế, xây dựng** → BẮT BUỘC dùng **`によって`** (không dùng `に`):
+  - 電話はベル**によって**発明されました。(Điện thoại được phát minh bởi Bell.)
+
+### Lỗi người Việt hay sai
+- **Lỗi 1:** Dùng sai trợ từ `を` thành `が` trong câu bị động sở hữu.
+  - ❌ `私は泥棒に財布が盗まれました。`
+  - ✅ `私は泥棒に財布を盗まれました。` (Chủ ngữ là `私は`, còn `財布` là tân ngữ chịu tác động nên dùng `を`!).
+- **Lỗi 2:** Dùng `に` thay vì `によって` với các động từ sáng tạo (`書く`, `発明する`, `発見する`, `設計する`, `作る`).
+  - ❌ `この小説は有名な作家に書かれました。` → ✅ `この小説は有名な作家によって書かれました。`
+
+### Drill thực hành (6 câu — Viết sang tiếng Nhật)
+
+1. Hôm qua tôi đã bị mẹ mắng.
+2. Tôi đã bị ai đó giẫm vào chân trên tàu điện.
+3. Tôi đã bị em gái đọc mất cuốn nhật ký (`日記`).
+4. Trên đường về tôi bị mắc mưa.
+5. Cuộc họp sẽ được tổ chức vào sáng mai.
+6. Ngôi chùa này được xây dựng bởi một người thợ mộc nổi tiếng. (`大工` — だいく)
+
+<details>
+<summary>Đáp án Drill Bước 3</summary>
+
+1. 昨日、私は母に叱られました。（きのう、わたしは ははに しかられました。）
+2. 電車の中で、誰かに足を踏まれました。（でんしゃの なかで、だれかに あしを ふまれました。）
+3. 私は妹に日記を読まれました。（わたしは いもうとに にっきを よまれました。）
+4. 帰る途中で、雨に降られました。（かえる とちゅうで、あめに ふられました。）
+5. 会議は明日の朝、行われます。（かいぎは あしたの あさ、おこなわれます。）
+6. このお寺は有名な大工によって建てられました。（この おてらは ゆうめいな だいくによって たてられました。）
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Hệ thống hóa (15p):** Đối chiếu bảng chia Thể Bị động ở Bước 2 với [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và đọc mục `に` vs `によって` trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Nghe & Nhại (25p):** Nghe audio Minna Bài 37 (Bunkei, Reibun, Kaiwa) 2 lượt, sau đó Shadowing 3 lượt (luyện phản xạ bật nhanh đuôi `～れました / ～られました / ～されました`).
+- **Đọc (15p):** Đọc 1 đoạn trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) và tìm tất cả động từ bị động (nếu có).
+- **Viết & Nói (25p):** Viết 6 câu kể về những chuyện vui/buồn bạn từng gặp (2 câu bị động trực tiếp, 2 câu bị động sở hữu/bị làm phiền, 2 câu bị động vật chủ / `によって`). Ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Thể Bị động (受身形)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 97.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm 6 câu sử dụng Thể Bị động (受身形) dưới đây của tôi:
+
+[DÁN 6 CÂU CỦA BẠN VÀO ĐÂY]
+
+Hãy kiểm tra kỹ:
+1. Cách chia động từ sang Thể Bị động (Nhóm I/II/III, đặc biệt đuôi う → われる).
+2. Cách dùng trợ từ は・に・を và によって trong từng loại câu bị động.
+3. Có câu nào trong tiếng Nhật tự nhiên nên dùng câu chủ động hoặc ～てもらいました thay vì bị động không?
+4. Sửa bài kèm Furigana và giải thích ngắn gọn bằng tiếng Việt.
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 私は友達（　　　）パーティーに招待されました。
+   - A. を　B. が　C. に　D. で
+2. 弟に大切な時計を（　　　）。
+   - A. 壊しました　B. 壊されました　C. 壊れました　D. 壊させました
+3. 昨夜、赤ちゃんに一晩中（　　　）、全然寝られませんでした。
+   - A. 泣いて　B. 泣けて　C. 泣かれて　D. 泣かされて
+4. この絵はピカソ（　　　）描かれました。
+   - A. に　B. で　C. から　D. によって
+5. 日本のアニメは世界中の人（　　　）見られています。
+   - A. を　B. に　C. へ　D. と
+
+<details>
+<summary>Đáp án Mini-Test 5 câu</summary>
+
+1. **C. に** (người thực hiện hành động mời → trợ từ `に`).
+2. **B. 壊されました** (tôi bị em trai làm hỏng đồng hồ → bị động của tha động từ `壊す` là `壊される`).
+3. **C. 泣かれて** (bị động gián tiếp gây phiền: bị em bé khóc suốt đêm → `泣く` nhóm I → `泣かれる`).
+4. **D. によって** (tác giả sáng tác tranh/sách/phát minh → bắt buộc dùng `によって`).
+5. **B. に** (được mọi người trên thế giới xem — không phải sáng tác nên dùng `に`).
+
 </details>
 
 ---

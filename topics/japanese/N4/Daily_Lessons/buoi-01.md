@@ -1,59 +1,185 @@
 # N4 — Ngày 73
 
-*(Đầu lộ trình)* | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 74 →](./buoi-02.md)
+*(Đầu lộ trình N4)* | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 74 →](./buoi-02.md)
 
-> **Mục tiêu trọng tâm:** Rà soát toàn bộ thể `て・ない・た・辞書形` + kiểm tra 100 Kanji N5.
-
----
-
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
-
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+> **Mục tiêu trọng tâm:** Rà soát toàn bộ 4 thể cốt lõi của động từ (`て・ない・た・辞書形(じしょけい)`), củng cố nền tảng chia 3 nhóm động từ và tổng kiểm tra 100 Kanji N5 trước khi bước vào Minna no Nihongo II.
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+- [ ] Hoàn thành 100% thẻ đến hạn trên Anki (bộ N5 Core & 100 Kanji N5).
+- [ ] Đọc to 3 lần quy tắc phân biệt Động từ Nhóm I, Nhóm II và Nhóm III (đặc biệt nhớ 7 động từ "ngoại lệ" đuôi `いる・える` nhưng thuộc Nhóm I: `帰(かえ)る・走(はし)る・入(はい)る・切(き)る・知(し)る・要(い)る・滑(すべ)る`).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật dưới đây (nói thành tiếng trước khi mở đáp án):
 
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
----
-
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
-
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+1. Xin hãy viết tên vào đây.
+2. Xin đừng chụp ảnh ở trong bảo tàng.
+3. Tôi đã từng leo núi Phú Sĩ một lần.
+4. Sở thích của tôi là nghe nhạc và nấu ăn.
+5. Trước khi đi ngủ, tôi luôn đọc sách khoảng 30 phút.
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem đáp án phản xạ Bước 0</summary>
 
-```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 73.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
-```
+1. ここに名前(なまえ)を書(か)いてください。
+2. 美術館(びじゅつかん)の中(なか)で写真(しゃしん)を撮(と)らないでください。
+3. 富士山(ふじさん)に一度(いちど)登(のぼ)ったことがあります。
+4. 私(わたし)の趣味(しゅみ)は音楽(おんがく)を聞(き)くことと料理(りょうり)を作(つく)ることです。
+5. 寝(ね)る前(まえ)に、いつも30分(ぷん)ぐらい本(ほん)を読(よ)みます。
+
 </details>
 
 ---
 
-*(Đầu lộ trình)* | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 74 →](./buoi-02.md)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
+
+Đọc to đoạn nhật ký mở đầu hành trình N4 dưới đây (chú ý các dạng chia thể `辞書形(じしょけい)・て形(けい)・ない形(けい)・た形(けい)`):
+
+> 今日(きょう)からN4の勉強(べんきょう)を始(はじ)めることにした。
+> N5のテキストは全部(ぜんぶ)終(お)わったが、まだ動詞(どうし)の活用(かつよう)をときどき間違(まちが)える。
+> それで、新(あたら)しい課(か)に入(はい)る前(まえ)に、基本(きほん)をしっかり復習(ふくしゅう)しようと思(おも)っている。
+> 毎日(まいにち)忘(わす)れないで漢字(かんじ)を書(か)いたり、声(こえ)を出(だ)して読(よ)んだりするつもりだ。
+> 日本語(にほんご)が上手(じょうず)になったら、日本(にほん)の会社(かいしゃ)で働(はたら)きたい。
+> 難(むずか)しくても、あきらめないで最後(さいご)まで頑張(がんば)ろう。
+
+<details>
+<summary>Xem bản dịch tiếng Việt & Phân tích thể động từ</summary>
+
+- Từ hôm nay, tôi đã quyết định bắt đầu học N4. (`始(はじ)める` — thể từ điển + `ことにした` — thể `た`)
+- Giáo trình N5 đã học xong hết rồi, nhưng tôi vẫn thỉnh thoảng nhầm cách chia động từ. (`終(お)わった` — thể `た`, `間違(まちが)える` — thể từ điển)
+- Vì thế, trước khi bước vào bài mới, tôi đang định ôn tập thật chắc phần cơ bản. (`入(はい)る` — thể từ điển, `復習(ふくしゅう)しよう` — thể ý chí, `思(おも)っている` — thể `て` + `いる`)
+- Tôi dự định mỗi ngày không quên viết Kanji và đọc thành tiếng. (`忘(わす)れないで` — thể `ない`, `書(か)いたり・読(よ)んだり` — thể `た` + `り`)
+- Khi tiếng Nhật giỏi lên, tôi muốn làm việc ở một công ty Nhật. (`なったら` — thể `た` + `ら`)
+- Dù có khó đi nữa, hãy cố gắng đến cùng mà không bỏ cuộc. (`あきらめないで` — thể `ない`)
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### A. 12 Cụm từ vựng cốt lõi về Học tập & Ôn tập
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | 動詞(どうし) | どうし | ĐỘNG TỪ | Động từ | 動詞(どうし)をグループに分(わ)ける (Chia động từ theo nhóm) |
+| 2 | 活用(かつよう) | かつよう | HOẠT DỤNG | Sự chia thể | 動詞(どうし)の活用(かつよう)を覚(おぼ)える (Nhớ cách chia động từ) |
+| 3 | 復習(ふくしゅう) | ふくしゅう | PHỤC TẬP | Ôn tập | 習(なら)ったことを復習(ふくしゅう)する (Ôn lại điều đã học) |
+| 4 | 予習(よしゅう) | よしゅう | DỰ TẬP | Chuẩn bị bài trước | 明日(あした)の授業(じゅぎょう)を予習(よしゅう)する (Xem trước bài học ngày mai) |
+| 5 | 基本(きほん) | きほん | CƠ BẢN | Cơ bản, nền tảng | 基本(きほん)をしっかり固(かた)める (Củng cố chắc nền tảng) |
+| 6 | 間違(まちが)える | まちがえる | GIAN VI | Làm nhầm, sai | 漢字(かんじ)の読(よ)み方(かた)を間違(まちが)える (Đọc nhầm cách đọc Kanji) |
+| 7 | 覚(おぼ)える | おぼえる | GIÁC | Ghi nhớ | 新(あたら)しい言葉(ことば)を覚(おぼ)える (Nhớ từ vựng mới) |
+| 8 | 忘(わす)れる | わすれる | VONG | Quên | 宿題(しゅくだい)を忘(わす)れないでください (Đừng quên bài tập nhé) |
+| 9 | 確認(かくにん)する | かくにんする | XÁC NHẬN | Kiểm tra, xác nhận | もういちど答(こた)えを確認(かくにん)する (Kiểm tra lại đáp án lần nữa) |
+| 10 | 声(こえ)を出(だ)す | こえをだす | THANH XUẤT | Đọc thành tiếng | 声(こえ)を出(だ)して例文(れいぶん)を読(よ)む (Đọc to câu ví dụ) |
+| 11 | 目標(もくひょう) | もくひょう | MỤC TIÊU | Mục tiêu | 毎日(まいにち)の目標(もくひょう)を決(き)める (Đặt mục tiêu mỗi ngày) |
+| 12 | あきらめる | あきらめる | — | Bỏ cuộc | 難(むずか)しくてもあきらめない (Dù khó cũng không bỏ cuộc) |
+
+### B. Rà soát 4 chữ Kanji hay nhầm từ N5 → N4
+
+| Kanji | Hán–Việt | Âm On (音読(おんよ)み) | Âm Kun (訓読(くんよ)み) | Từ ghép trọng tâm |
+| :---: | :---: | :--- | :--- | :--- |
+| **習** | TẬP | シュウ | なら(う) | 復習(ふくしゅう) (ôn tập), 予習(よしゅう) (chuẩn bị bài), 習(なら)う (học) |
+| **漢** | HÁN | カン | — | 漢字(かんじ) (chữ Hán) |
+| **字** | TỰ | ジ | あざ | 文字(もじ) (chữ viết), 名前(なまえ)の字(じ) (chữ trong tên) |
+| **終** | CHUNG | シュウ | お(わる)・お(える) | 終(お)わる (kết thúc), 終電(しゅうでん) (chuyến tàu cuối) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Hệ thống 4 thể nền tảng (Bắt buộc thuộc lòng trước Bài 26)
+
+| Nhóm | Thể lịch sự (`ます`) | Thể Từ điển (`辞書形(じしょけい)`) | Thể `ない` | Thể `て` | Thể `た` |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **Nhóm I** | 書(か)きます | 書(か)く | 書(か)かない | 書(か)いて | 書(か)いた |
+| **Nhóm I (đuôi い)** | 買(か)います | 買(か)う | 買(か)わない | 買(か)って | 買(か)った |
+| **Nhóm I (ngoại lệ)** | 行(い)きます | 行(い)く | 行(い)かない | 行(い)って | 行(い)った |
+| **Nhóm II** | 食(た)べます | 食(た)べる | 食(た)べない | 食(た)べて | 食(た)べた |
+| **Nhóm III** | します / 来(き)ます | する / 来(く)る | しない / 来(こ)ない | して / 来(き)て | した / 来(き)た |
+
+### 2. Lỗi người Việt hay sai nhất khi chuyển lên N4
+
+1. **Nhầm đuôi `う` sang thể `ない`:** Nhiều bạn chia `買(か)います` → `買(か)あない` (SAI). Đúng phải là **`買(か)わない`** (hàng `い` chuyển sang `わ`, không phải `あ`).
+2. **Nhầm động từ Nhóm I có đuôi `いる・える` sang Nhóm II:**
+   - `帰(かえ)ります` → `帰(かえ)って` (KHÔNG phải `帰(かえ)て`).
+   - `入(はい)ります` → `入(はい)らない` (KHÔNG phải `入(はい)ない`).
+   - `知(し)ります` → `知(し)った` (KHÔNG phải `知(し)た`).
+3. **Quên đổi cách đọc của `来(く)る`:** `来(き)ます` → `来(く)る` → `来(こ)ない` → `来(き)て` → `来(き)た`.
+
+### 3. Bài tập Drill (6 câu)
+
+Chia các động từ trong ngoặc sang đúng thể yêu cầu:
+
+1. ここで待(ま)つ → (Thể `て`) + ください。
+2. 明日(あした)は会社(かいしゃ)へ行(い)く → (Thể `ない`) + てもいいです。
+3. 昨日(きのう)の夜(よる)、早(はや)く帰(かえ)る → (Thể `た`)。
+4. 部屋(へや)に入(はい)る → (Thể `辞書形(じしょけい)`) + 前(まえ)に、ノックしてください。
+5. まだ昼(ひる)ごはんを食(た)べる → (Thể `て`) + いません。
+6. 友達(ともだち)が家(いえ)へ来(く)る → (Thể `ない`) + と言(い)いました。
+
+<details>
+<summary>Xem đáp án Drill Bước 3</summary>
+
+1. ここで**待(ま)って**ください。 (Nhóm I: `つ` → `って`)
+2. 明日(あした)は会社(かいしゃ)へ**行(い)かなくても**いいです。 (Nhóm I: `く` → `かない`)
+3. 昨日(きのう)の夜(よる)、早(はや)く**帰(かえ)った**。 (Nhóm I ngoại lệ: `る` → `った`)
+4. 部屋(へや)に**入(はい)る**前(まえ)に、ノックしてください。 (Thể từ điển giữ nguyên)
+5. まだ昼(ひる)ごはんを**食(た)べて**いません。 (Nhóm II: bỏ `る` + `て`)
+6. 友達(ともだち)が家(いえ)へ**来(こ)ない**と言(い)いました。 (Nhóm III: `来(く)る` → `来(こ)ない`)
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Hệ thống hóa (20p):** Mở [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) để đánh dấu 4 cột đã thuộc (`辞書形・ない・て・た`) và xem trước tổng quan 6 thể sẽ học ở N4. Tham khảo thêm [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) và [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Kiểm tra 100 Kanji N5 (25p):** Lấy giấy trắng viết lại đọc/nghĩa của 30 chữ Kanji N5 bạn hay quên nhất (nhóm thời gian, phương hướng, động từ cơ bản). Ghi ngay các chữ sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+- **Nói (15p):** Ghi âm 60 giây giới thiệu bản thân và mục tiêu học N4 của bạn (dùng ít nhất 1 câu `～ことがあります`, 1 câu `～まえに`, 1 câu `～たいです`).
+- **Viết (20p):** Viết một đoạn ngắn 6 câu về thói quen học tiếng Nhật mỗi ngày của bạn, sau đó dùng Prompt bên dưới để AI chấm lỗi chia thể.
+
+<details>
+<summary>Prompt AI chấm bài & kiểm tra chia thể N5 → N4</summary>
+
+```text
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm đoạn văn 6 câu dưới đây về thói quen học tiếng Nhật của tôi:
+1. Kiểm tra kỹ lỗi chia thể động từ (辞書形, て形, ない形, た形) và lỗi trợ từ.
+2. Sửa lại thành tiếng Nhật tự nhiên ở mức đầu N4 (có Furigana dạng 漢字(かんじ)).
+3. Ra thêm cho tôi 10 động từ Nhóm I (bao gồm cả ngoại lệ đuôi いる・える) để tôi tập chia nhanh cả 4 thể.
+Đây là bài viết của tôi: [Dán bài viết vào đây]
+```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+Chọn đáp án đúng nhất cho 5 câu sau:
+
+1. ここに車(くるま)を（　　）ないでください。
+   - A. 止(と)め　B. 止(と)まら　C. 止(と)める　D. 止(と)めて
+2. 電気(でんき)を（　　）から、部屋(へや)を出(で)ました。
+   - A. 消(け)って　B. 消(け)いて　C. 消(け)して　D. 消(け)んで
+3. 田中(たなか)さんはまだ（　　）いません。
+   - A. 来(く)て　B. 来(こ)て　C. 来(き)て　D. 来(き)って
+4. 切符(きっぷ)を（　　）のを忘(わす)れました。
+   - A. 買(か)わ　B. 買(か)う　C. 買(か)い　D. 買(か)った
+5. Cách đọc đúng của từ `復習` là gì?
+   - A. よしゅう　B. れんしゅう　C. ふくしゅう　D. べんきょう
+
+<details>
+<summary>Xem đáp án Mini-Test Bước 5</summary>
+
+1. **A. 止(と)め** (`止(と)める` là Tha động từ Nhóm II: "đỗ xe" → `止(と)めないでください`)
+2. **C. 消(け)して** (`消(け)す` là Nhóm I đuôi `す` → `して`)
+3. **C. 来(き)て** (`来(く)る` chia thể `て` là `来(き)て`)
+4. **B. 買(か)う** (Quên làm việc gì đó: `V辞書形 + のを忘(わす)れる`)
+5. **C. ふくしゅう** (`復習(ふくしゅう)` = ôn tập)
+
+</details>
+
+---
+
+*(Đầu lộ trình N4)* | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 74 →](./buoi-02.md)

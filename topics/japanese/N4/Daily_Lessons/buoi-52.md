@@ -2,227 +2,192 @@
 
 [← Ngày 123](./buoi-51.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 125–126 →](./buoi-53.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 50 (**Ngày B**) — Hoàn tất 50 bài Minna no Nihongo I & II!
+> **Mục tiêu trọng tâm:** Minna Bài 50 (**Ngày B**) — **Hoàn tất trọn vẹn 50 bài Minna no Nihongo I & II!** Làm chủ **Bảng đối chiếu Tôn kính ngữ (`尊敬語`) vs Khiêm nhường ngữ (`謙譲語`)**, nguyên tắc Trong–Ngoài (`内・外`) và ứng dụng giao tiếp công sở thực chiến.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả toàn bộ thẻ Anki đến hạn** (chú ý các động từ Khiêm nhường ngữ mới nạp ở Ngày 123).
+- [ ] **Phản xạ 5 câu tổng hợp** (chuyển ngay sang Khiêm nhường ngữ trong 5 giây):
+
+1. *Tôi tên là Nam, đến từ Hà Nội ạ.*
+<details>
+<summary>Xem đáp án</summary>
+**ハノイから参りましたナムと申します。** (`ハノイから まいりました ナムと もうします。`)
+</details>
+
+2. *Tôi đã xem bức ảnh thầy gửi rồi ạ.*
+<details>
+<summary>Xem đáp án</summary>
+**先生が送ってくださった写真を拝見しました。** (`せんせいが おくってくださった しゃしんを はいけんしました。`)
+</details>
+
+3. *Để tôi giải thích cách sử dụng chiếc máy này cho ngài ạ.*
+<details>
+<summary>Xem đáp án</summary>
+**この機械の使い方をご説明します。** (`この きかいの つかいかたを ごせつめいします。`)
+</details>
+
+4. *Chiều mai 2 giờ tôi xin phép đến văn phòng của ngài ạ.*
+<details>
+<summary>Xem đáp án</summary>
+**明日の午後2時に事務所へ伺います。** (`あしたの ごご にじに じむしょへ うかがいます。`)
+</details>
+
+5. *Nhà vệ sinh ở cuối hành lang bên phải ạ.* (Dùng `ございます`)
+<details>
+<summary>Xem đáp án</summary>
+**お手洗いは廊下の突き当たりの右にございます。** (`おてあらいは ろうかの つきあたりの みぎに ございます。`)
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (16 từ · 3 Kanji)
+## Bước 1: Nạp Từ vựng & Kanji chặng cuối Minna — Bài 50B (40p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+### 1.1. Từ vựng Bài 50B & Công sở hoàn thiện (15 từ)
 
 | STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **柔道** | `じゅうどう` | NHU ĐẠO | judo |
-| 2 | **水道** | `すいどう` | THỦY ĐẠO | dịch vụ cấp nước, đường nước |
-| 3 | **気持ち** | `きもち` | KHÍ TRÌ | cảm giác, tâm trạng |
-| 4 | **お金持ち** | `かねもち; おかねもち` | KIM TRÌ | người giàu |
-| 5 | **道具** | `どうぐ` | ĐẠO CỤ | công cụ |
-| 6 | **すると** | `すると` | - | và sau đó |
-| 7 | **日記** | `にっき` | NHẬT KÝ | nhật ký, tạp chí |
-| 8 | **もうすぐ** | `もうすぐ` | - | rất sớm, trong chốc lát, ngày |
-| 9 | **増える** | `ふえる` | TĂNG | tăng lên, nhân lên |
-| 10 | **乗り換える** | `のりかえる` | THỪA HOÁN | chuyển (xe lửa), đổi (xe buýt, xe lửa, v.v.) |
-| 11 | **差し上げる** | `さしあげる` | SAI THƯỢNG | -- cách diễn đạt khiêm tốn của あげる -- |
-| 12 | **形** | `かたち` | HÌNH | hình dạng |
-| 13 | **ファックス** | `ファックス` | - | fax |
-| 14 | **～学部** | `～がくぶ` | HỌC BỘ | khoa của một trường đại học |
-| 15 | **遅れる** | `おくれる` | TRÌ | trở nên muộn màng |
-| 16 | **返事** | `へんじ` | PHẢN SỰ | trả lời |
+| 1 | **差し上げます** | `さしあげます` | SAI THƯỢNG | biếu, tặng (khiêm nhường của `あげます`) |
+| 2 | **存じ上げております** | `ぞんじあげております` | TỒN THƯỢNG | biết (người — khiêm nhường của `知っています`) |
+| 3 | **江戸東京博物館** | `えどとうきょうはくぶつかん` | GIANG HỘ ĐÔNG KINH BÁC VẬT QUÁN | Bảo tàng Edo-Tokyo |
+| 4 | **放送します** | `ほうそうします` | PHÓNG TỐNG | phát sóng |
+| 5 | **撮ります** | `とります` | TOÁT | quay (video), chụp (ảnh) |
+| 6 | **賞金** | `しょうきん` | THƯỞNG KIM | tiền thưởng |
+| 7 | **自然** | `しぜん` | TỰ NHIÊN | thiên nhiên |
+| 8 | **きりん** | `きりん` | - | hươu cao cổ |
+| 9 | **ぞう** | `ぞう` | TƯỢNG | con voi |
+| 10 | **ころ** | `ころ` | - | khoảng thời gian, hồi (ví dụ: `子どものころ`) |
+| 11 | **かないます** | `かないます` | DIỆP | trở thành hiện thực (ước mơ: `夢がかなう`) |
+| 12 | **一言** | `ひとこと` | NHẤT NGÔN | một lời, vài lời |
+| 13 | **心から** | `こころから` | TÂM | từ tận đáy lòng |
+| 14 | **感謝します** | `かんしゃします` | CẢM TẠ | cảm tạ, biết ơn |
+| 15 | **返事** | `へんじ` | PHẢN SỰ | sự trả lời, hồi âm |
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+### 1.2. Kanji chặng cuối (3 chữ)
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **持** | **TRÌ** | 9 | `じ` | `も.つ, -も.ち, も.てる` | Giữ, Có |
-| **道** | **ĐẠO** | 12 | `どう, とう` | `みち, いう` | Đường bộ, đường phố, quận, hành trình |
-| **計** | **KẾ** | 9 | `けい` | `はか.る, はか.らう` | Âm mưu, kế hoạch, sơ đồ, biện pháp |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 28. Kính ngữ nhập môn (Tôn kính ngữ & Khiêm nhường ngữ)
-- **Công thức:**
-  - **Tôn kính ngữ (nâng hành động người trên):** `お + V-ます + になる` / Dạng đặc biệt: `行く・来る・いる` → `いらっしゃる`, `言う` → `おっしゃる`, `見る` → `ご覧になる`
-  - **Khiêm nhường ngữ (hạ hành động bản thân):** `お + V-ます + する` (`ご + Danh động từ + する`) / Dạng đặc biệt: `行く・来る` → `参る`, `いる` → `おる`, `言う` → `申す`
-- **Chức năng:** Thể hiện sự tôn trọng với cấp trên, khách hàng, thầy cô trong môi trường công sở và xã giao lịch sự.
-- **Ví dụ:**
-  1. 社長はもうお帰りになりましたか。(Tôn kính ngữ)
-     *(Giám đốc đã về rồi phải không ạ?)*
-  2. 重そうですね。私がお持ちしましょうか。(Khiêm nhường ngữ)
-     *(Trông nặng quá ạ. Để tôi xách giúp ngài nhé?)*
+| **感** | **CẢM** | 13 | `かん` | `-` | **感謝** (`かんしゃ` — cảm tạ), **感動** (`かんどう` — cảm động) |
+| **謝** | **TẠ** | 17 | `しゃ` | `あやま.る` | **感謝** (`かんしゃ`), **謝る** (`あやまる` — xin lỗi) |
+| **夢** | **MỘNG** | 13 | `む` | `ゆめ` | **夢** (`ゆめ` — giấc mơ, ước mơ) |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Bảng Đối chiếu Toàn diện Tôn kính ngữ vs Khiêm nhường ngữ (50p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+Đây là **bảng tổng kết quan trọng nhất của toàn bộ Minna II (Bài 49 & 50)**. Hãy nhìn ngang từng hàng để phân biệt rạch ròi: **ai là người làm hành động?**
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+### 2.1. Bảng đối chiếu 12 động từ sống còn
 
-1. **Ôn lại:** `通る`
+| Nghĩa | Thể thường (`普通形`) | Tôn kính ngữ (`尊敬語` — Người trên làm) | Khiêm nhường ngữ (`謙譲語` — Mình làm) |
+| :--- | :--- | :--- | :--- |
+| **đi** | 行く | いらっしゃる | 参る / 伺う (đến chỗ người trên) |
+| **đến** | 来る | いらっしゃる / お越しになる | 参る |
+| **ở / có mặt** | いる | いらっしゃる | おる |
+| **ăn / uống** | 食べる・飲む | 召し上がる (`めしあがる`) | いただく |
+| **nói** | 言う | おっしゃる | 申す (`もうす`) / 申し上げる |
+| **làm** | する | なさる | いたす |
+| **xem / đọc** | 見る | ご覧になる (`ごらんになる`) | 拝見する (`はいけんする`) |
+| **biết** | 知っている | ご存じだ (`ごぞんじだ`) | 存じております (`ぞんじております`) |
+| **hỏi / nghe** | 聞く | お聞きになる | 伺う (`うかがう`) |
+| **gặp** | 会う | お会いになる | お目にかかる (`おめにかかる`) |
+| **tặng / cho** | あげる / くれる | 下さる (`くださる` — người trên cho mình) | 差し上げる (`さしあげる` — mình biếu người trên) |
+| **nhận** | もらう | *(không dùng)* | いただく |
+
+### 2.2. Nguyên tắc Trong – Ngoài (`内・外`) trong công ty Nhật (Cực hay ra thi N4–N3!)
+
+Khi bạn gọi điện cho **khách hàng công ty khác (`外` — người ngoài)** để nói về **Giám đốc công ty mình (`内` — người trong nhà)**:
+- **TUYỆT ĐỐI KHÔNG dùng Tôn kính ngữ cho sếp mình trước mặt khách hàng!**
+- Phải hạ sếp mình xuống ngang phe mình (dùng **Khiêm nhường ngữ** hoặc gọi họ không kèm `さん` / `社長` ở một số ngữ cảnh trang trọng):
+  - ❌ Sai (trước khách hàng): 社長は今いらっしゃいません。
+  - ✅ Đúng (trước khách hàng): **社長の田中は今、席を外しております。** *(Giám đốc Tanaka bên tôi hiện đang rời khỏi chỗ ngồi ạ — dùng `おります`!)*
+
+> Đối chiếu thêm các cặp dễ nhầm khác tại: [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) · [Bảng Chia 10 Thể Động từ](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+
+---
+
+## Bước 3: Bài tập Phân biệt Tôn kính vs Khiêm nhường (35p)
+
+Chọn đáp án đúng nhất cho 6 câu chuẩn đề thi JLPT N4:
+
+1. 先生、こちらの資料をもう（　）か。
+   - A. 拝見しました　B. ご覧になりました　C. 伺いました　D. 申しました
+2. 明日、私が空港までお迎えに（　）。
+   - A. いらっしゃいます　B. なさいます　C. 参ります　D. 召し上がります
+3. *(Trả lời điện thoại khách hàng công ty ngoài)* 申し訳ありません。部長の山田はただいま外出して（　）。
+   - A. いらっしゃいます　B. おります　C. なさいます　D. くださいます
+4. 社長のお名前は以前からよく（　）。
+   - A. ご存じです　B. 存じております　C. おっしゃいます　D. ご覧になります
+5. このケーキは先生から（　）ものです。
+   - A. 差し上げた　B. くださった　C. いただいた　D. 召し上がった
+6. どうぞ、あちらの席で少し（　）ください。
+   - A. お待ち　B. お待ちになって　C. 伺って　D. 拝見して
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とおる** · Hán–Việt: **THÔNG** — Nghĩa: **đi ngang qua, đi qua**
-</details>
+<summary>Bấm xem đáp án & giải thích chi tiết (6 câu)</summary>
 
-2. **Ôn lại:** `西洋`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せいよう** · Hán–Việt: **TÂY DƯƠNG** — Nghĩa: **phương Tây, các nước phương Tây**
-</details>
+1. **B (`ご覧になりました`)** — Chủ ngữ là `先生` (người trên xem) → dùng Tôn kính ngữ của `見る`.
+2. **C (`参ります`)** — Chủ ngữ là `私` (mình đi đón) → dùng Khiêm nhường ngữ của `行く`.
+3. **B (`おります`)** — Nguyên tắc Trong–Ngoài (`内・外`): nói với khách hàng bên ngoài về trưởng phòng công ty mình → phải dùng Khiêm nhường ngữ `おります`.
+4. **B (`存じております`)** — Chủ ngữ là mình (tôi biết tên Giám đốc) → dùng Khiêm nhường ngữ của `知っている`.
+5. **C (`いただいた`)** — Có trợ từ `先生から` (nhận TỪ thầy) → chủ ngữ ngầm là mình nhận → `いただく`. (Nếu là `先生が` thì mới dùng `くださった`).
+6. **A (`お待ち` → `お待ちください`)** — Cấu trúc mời lịch sự chuẩn: `お + V-ます + ください`.
 
-3. **Ôn lại:** `通う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かよう** · Hán–Việt: **THÔNG** — Nghĩa: **đi tới đi lui, đi lại**
-</details>
-
-4. **Ôn lại:** `交通`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こうつう** · Hán–Việt: **GIAO THÔNG** — Nghĩa: **giao thông, vận tải**
-</details>
-
-5. **Ôn lại:** `地震`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じしん** · Hán–Việt: **ĐỊA CHẤN** — Nghĩa: **trận động đất**
-</details>
-
-6. **Ôn lại:** `点`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てん** · Hán–Việt: **ĐIỂM** — Nghĩa: **điểm, thứ hạng, dấu chấm**
-</details>
-
-7. **Ôn lại:** `痩せる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やせる** · Hán–Việt: **SẤU** — Nghĩa: **giảm cân**
-</details>
-
-8. **Ôn lại:** `～(に) よると`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～(に) よると** — Nghĩa: **theo ~**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `柔道`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅうどう** · Hán–Việt: **NHU ĐẠO** — Nghĩa: **judo**
-</details>
-
-2. **Việt → Nhật:** *dịch vụ cấp nước, đường nước*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **水道** (`すいどう`) · Hán–Việt: **THỦY ĐẠO**
-</details>
-
-3. **Nhật → Việt:** `気持ち`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, tâm trạng**
-</details>
-
-4. **Việt → Nhật:** *người giàu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **お金持ち** (`かねもち; おかねもち`) · Hán–Việt: **KIM TRÌ**
-</details>
-
-5. **Nhật → Việt:** `道具`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **どうぐ** · Hán–Việt: **ĐẠO CỤ** — Nghĩa: **công cụ**
-</details>
-
-6. **Việt → Nhật:** *và sau đó*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **すると** (`すると`)
-</details>
-
-7. **Nhật → Việt:** `日記`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **にっき** · Hán–Việt: **NHẬT KÝ** — Nghĩa: **nhật ký, tạp chí**
-</details>
-
-8. **Việt → Nhật:** *rất sớm, trong chốc lát, ngày*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **もうすぐ** (`もうすぐ`)
-</details>
-
-9. **Nhật → Việt:** `増える`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ふえる** · Hán–Việt: **TĂNG** — Nghĩa: **tăng lên, nhân lên**
-</details>
-
-10. **Việt → Nhật:** *chuyển (xe lửa), đổi (xe buýt, xe lửa, v.v.)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **乗り換える** (`のりかえる`) · Hán–Việt: **THỪA HOÁN**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **持** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRÌ** · On: `じ` · Kun: `も.つ, -も.ち, も.てる` · Nghĩa: **Giữ, Có**
-</details>
-
-2. Chữ **道** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐẠO** · On: `どう, とう` · Kun: `みち, いう` · Nghĩa: **Đường bộ, đường phố, quận, hành trình**
-</details>
-
-3. Chữ **計** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KẾ** · On: `けい` · Kun: `はか.る, はか.らう` · Nghĩa: **Âm mưu, kế hoạch, sơ đồ, biện pháp**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Đọc hiểu & Nghe thực chiến — Tốt nghiệp 50 Bài Minna! (40p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+### Bài đọc ngắn: Lời cảm ơn khi tốt nghiệp khóa học tiếng Nhật
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> 皆さん、こんにちは。ベトナムから**参りました**ナムと**申します**。
+> 今日、無事に50課まで勉強を終えることができ、**心から感謝しております**。
+> 日本へ来たばかりのころ、日本語がほとんど話せず、毎日とても**緊張しておりました**。
+> しかし、先生方がいつも優しく教えて**くださった**おかげで、今は日本の会社で働くという**夢がかないました**。
+> これからもっと勉強して、日本の社会で役に立つように頑張りたいと**存じます**。
+> 本当にありがとうございました。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bấm xem bản dịch tham khảo</summary>
+
+*Xin chào mọi người. Tôi tên là Nam, đến từ Việt Nam ạ.*
+*Hôm nay đã có thể hoàn thành trọn vẹn việc học đến tận bài 50, tôi xin chân thành cảm ơn từ tận đáy lòng.*
+*Hồi mới đến Nhật, tôi hầu như không nói được tiếng Nhật nên ngày nào cũng rất căng thẳng.*
+*Thế nhưng, nhờ các thầy cô luôn tận tình chỉ dạy, bây giờ ước mơ được làm việc tại một công ty Nhật của tôi đã trở thành hiện thực.*
+*Từ nay về sau, tôi xin cố gắng học tập nhiều hơn nữa để trở thành người có ích trong xã hội Nhật Bản.*
+*Xin chân thành cảm ơn rất nhiều.*
+
+</details>
+
+- [ ] **Shadowing & Đọc diễn cảm (20p):** Đọc to bài phát biểu trên 5 lần như thể chính bạn đang đứng phát biểu bế giảng khóa 50 bài Minna!
+- [ ] **Đọc mở rộng (20p):** Đọc thêm 1 bài trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) để rèn tốc độ đọc hiểu đoạn văn dài.
+
+---
+
+## Bước 5: Output Thực chiến + Cột mốc Hoàn tất 50 bài Minna! (30p)
+
+> 🎉 **CHÚC MỪNG CỘT MỐC LỚN!** Bạn đã chính thức hoàn thành toàn bộ **50 bài Minna no Nihongo I & II (N5 + N4)**! Từ ngày mai (Ngày 125), ta bước vào giai đoạn **Tổng ôn hệ thống & Chiến đấu 10 Đề thi thử N4**!
+
+- [ ] **Roleplay 5 phút:** Chọn 1 kịch bản công sở trong [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) (xin nghỉ phép / gọi điện cho khách hàng / báo cáo sếp) và thực hành nói trọn vẹn bằng kính ngữ.
+- [ ] **Viết 1 đoạn 6–8 câu:** Tự viết bài phát biểu ngắn bằng kính ngữ cảm ơn thầy cô/đồng nghiệp hoặc giới thiệu bản thân khi phỏng vấn xin việc (tham khảo thêm đề tại [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md)).
+- [ ] **Cập nhật [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md):** Đánh dấu 3 động từ kính ngữ bạn còn hay khựng nhất để ôn kỹ trong đợt Tổng ôn ngày mai.
+
+<details>
+<summary>🤖 Bấm mở để copy Prompt AI chấm bài Tôn kính vs Khiêm nhường (Ngày 124)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 124.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Mình vừa hoàn thành xong toàn bộ 50 bài Minna no Nihongo I & II (trọng tâm hôm nay là đối chiếu Tôn kính ngữ 尊敬語 và Khiêm nhường ngữ 謙譲語 + nguyên tắc 内・外).
+Hãy chấm bài phát biểu / hội thoại ngắn dưới đây của mình:
+1. Kiểm tra tính nhất quán giữa Tôn kính ngữ, Khiêm nhường ngữ và Lịch sự ngữ.
+2. Chỉ ra các lỗi sai trợ từ hoặc dùng sai ngôi chủ ngữ.
+3. Sửa lại thành bản tự nhiên, trang trọng chuẩn Nhật (kèm cách đọc Hiragana, KHÔNG dùng Romaji).
+4. Đóng vai khách hàng công ty đối tác gọi điện tìm sếp mình (3 lượt thoại) để mình luyện nguyên tắc 内・外.
+[Dán đoạn văn của bạn vào đây]
 ```
+
 </details>
 
 ---

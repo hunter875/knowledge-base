@@ -6,228 +6,183 @@
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành 100% thẻ **Anki** đến hạn (đặc biệt các từ Bài 40 vừa nạp hôm qua: `数える`, `測る`, `確かめる`, `酔う`, `傷`).
+- [ ] Phản xạ 5 câu Việt → Nhật dưới đây thật nhanh, tập trung cấu trúc `～か / ～かどうか` và `～てみます`.
 
----
+### Phản xạ nhanh Việt → Nhật (Ôn Bài 40 Ngày A)
 
-## 2. Kiến thức Trọng tâm (16 từ · 4 Kanji)
+1. Hãy kiểm tra xem có vết xước nào trên máy ảnh này hay không.
+2. Tôi không biết chuyến bay sẽ khởi hành lúc mấy giờ.
+3. Vì không biết có vừa cỡ hay không, tôi mặc thử chiếc quần này được không?
+4. Tôi đã uống thử rượu Nhật lần đầu tiên, nhưng không bị say.
+5. Hãy hỏi anh Yamada thử xem anh ấy có tham gia tiệc tất niên hay không.
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **昼間** | `ひるま` | TRÚ GIAN | ban ngày, trong ngày |
-| 2 | **不便** | `ふべん` | BẤT TIỆN | sự bất tiện |
-| 3 | **送る** | `おくる` | TỐNG | gửi đi |
-| 4 | **放送** | `ほうそうする` | PHÓNG TỐNG | phát sóng |
-| 5 | **昼休み** | `ひるやすみ` | TRÚ HƯU | nghỉ trưa |
-| 6 | **葉** | `は` | DIỆP | lá |
-| 7 | **押し入れ** | `おしいれ` | ÁP NHẬP | tủ quần áo |
-| 8 | **失敗** | `しっぱい` | THẤT BẠI | thất bại, sai lầm |
-| 9 | **ガソリン** | `ガソリン` | - | xăng |
-| 10 | **パパ** | `パパ` | - | bố |
-| 11 | **会議** | `かいぎ` | HỘI NGHỊ | cuộc họp kinh doanh, hội nghị |
-| 12 | **珍しい** | `めずらしい` | TRÂN | khác thường, hiếm có |
-| 13 | **関係** | `かんけい` | QUAN HỆ | quan hệ(tàu), kết nối |
-| 14 | **準備** | `じゅんびする` | CHUẨN BỊ | chuẩn bị |
-| 15 | **盛ん** | `さかん` | THỊNH | thịnh vượng, năng động |
-| 16 | **笑う** | `わらう` | TIẾU | cười |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **不** | **BẤT** | 4 | `ふ, ぶ` | `-` | Tiêu cực, Không-, Xấu |
-| **送** | **TỐNG** | 9 | `そう` | `おく.る` | Hộ tống, phái đi |
-| **悪** | **ÁC** | 11 | `あく, お` | `わる.い, わる-, あ.し, にく.い, -にく.い, ああ, いずくに, いずくんぞ, にく.む` | Xấu, Phó, Rascal, Sai |
-| **昼** | **TRÚ** | 9 | `ちゅう` | `ひる` | Ban ngày, buổi trưa |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 14. ～と (Hễ... thì tất yếu...)
-- **Công thức:** `V-る / V-ない` + `と`
-- **Chức năng:** Diễn tả quy luật tự nhiên, cơ chế máy móc, chỉ đường, hoặc thói quen tất yếu (vế sau không dùng ý chí, nhờ vả).
-- **Ví dụ:**
-  1. このボタンを押すと、お釣りが出ます。
-     *(Hễ bấm nút này thì tiền thừa sẽ chạy ra.)*
-  2. まっすぐ行って右に曲がると、左側に郵便局があります。
-     *(Đi thẳng rồi rẽ phải, bạn sẽ thấy bưu điện ở bên trái.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `発音`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はつおん** · Hán–Việt: **PHÁT ÂM** — Nghĩa: **phát âm**
-</details>
+<summary>Đáp án phản xạ nhanh (Bấm để kiểm tra)</summary>
 
-2. **Ôn lại:** `答`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こたえ** · Hán–Việt: **ĐÁP** — Nghĩa: **trả lời, đáp lại**
-</details>
+1. この カメラに 傷（きず）が **あるかどうか** 確かめて ください。
+2. 飛行機（ひこうき）が **何時（なんじ）に 出発（しゅっぱつ）するか** わかりません。
+3. サイズが **合うかどうか** わからないので、この ズボンを **はいて みても** いいですか。
+4. 初（はじ）めて 日本酒（にほんしゅ）を **飲（の）んで みました**が、酔（よ）いませんでした。
+5. 山田（やまだ）さんが 忘年会（ぼうねんかい）に **参加（さんか）するかどうか** 聞（き）いて みて ください。
 
-3. **Ôn lại:** `音`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おと** · Hán–Việt: **ÂM** — Nghĩa: **âm thanh, nốt nhạc**
-</details>
-
-4. **Ôn lại:** `この間`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **このあいだ** · Hán–Việt: **GIAN** — Nghĩa: **ngày nọ, gần đây**
-</details>
-
-5. **Ôn lại:** `ガソリンスタンド`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ガソリンスタンド** — Nghĩa: **trạm xăng, trạm dịch vụ**
-</details>
-
-6. **Ôn lại:** `慣れる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なれる** · Hán–Việt: **QUEN** — Nghĩa: **phát triển quen với**
-</details>
-
-7. **Ôn lại:** `間に合う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まにあう** · Hán–Việt: **GIAN HỢP** — Nghĩa: **kịp thời cho**
-</details>
-
-8. **Ôn lại:** `予約`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よやく** · Hán–Việt: **DỰ ƯỚC** — Nghĩa: **đặt phòng**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `昼間`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひるま** · Hán–Việt: **TRÚ GIAN** — Nghĩa: **ban ngày, trong ngày**
-</details>
-
-2. **Việt → Nhật:** *sự bất tiện*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **不便** (`ふべん`) · Hán–Việt: **BẤT TIỆN**
-</details>
-
-3. **Nhật → Việt:** `送る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくる** · Hán–Việt: **TỐNG** — Nghĩa: **gửi đi**
-</details>
-
-4. **Việt → Nhật:** *phát sóng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **放送** (`ほうそうする`) · Hán–Việt: **PHÓNG TỐNG**
-</details>
-
-5. **Nhật → Việt:** `昼休み`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひるやすみ** · Hán–Việt: **TRÚ HƯU** — Nghĩa: **nghỉ trưa**
-</details>
-
-6. **Việt → Nhật:** *lá*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **葉** (`は`) · Hán–Việt: **DIỆP**
-</details>
-
-7. **Nhật → Việt:** `押し入れ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おしいれ** · Hán–Việt: **ÁP NHẬP** — Nghĩa: **tủ quần áo**
-</details>
-
-8. **Việt → Nhật:** *thất bại, sai lầm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **失敗** (`しっぱい`) · Hán–Việt: **THẤT BẠI**
-</details>
-
-9. **Nhật → Việt:** `ガソリン`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ガソリン** — Nghĩa: **xăng**
-</details>
-
-10. **Việt → Nhật:** *bố*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **パパ** (`パパ`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **不** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **BẤT** · On: `ふ, ぶ` · Kun: `-` · Nghĩa: **Tiêu cực, Không-, Xấu**
-</details>
-
-2. Chữ **送** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TỐNG** · On: `そう` · Kun: `おく.る` · Nghĩa: **Hộ tống, phái đi**
-</details>
-
-3. Chữ **悪** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ÁC** · On: `あく, お` · Kun: `わる.い, わる-, あ.し, にく.い, -にく.い, ああ, いずくに, いずくんぞ, にく.む` · Nghĩa: **Xấu, Phó, Rascal, Sai**
-</details>
-
-4. Chữ **昼** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRÚ** · On: `ちゅう` · Kun: `ひる` · Nghĩa: **Ban ngày, buổi trưa**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại Irodori E2 Bài 1–2 (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+**Tình huống:** Lan mới chuyển đến khu phố mới ở Nhật, hỏi chuyện chị hàng xóm (Sato) về các cửa hàng tiện lợi, quán ăn ngon và quy định trong khu vực (chủ đề *Irodori Elementary 2* Bài 1–2: Tự giới thiệu sâu hơn & Nói về khu phố đang sống).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **ラン：** 佐藤（さとう）さん、先週（せんしゅう） こちらに 引（ひ）っ越（こ）して 来（き）た ランです。よろしく お願（ねが）いします。
+> **佐藤：** こちらこそ。もう この 町（まち）の 生活（せいかつ）に 慣（な）れましたか。
+> **ラン：** まだ わからないことが 多（おお）くて……。すみません、この 辺（へん）に 安（やす）い スーパーが **あるかどうか** 知（し）って いますか。
+> **佐藤：** 駅（えき）の 北口（きたぐち）に 「マルエツ」が ありますよ。野菜（やさい）が 新鮮（しんせん）で 安（やす）いです。
+> **ラン：** そうですか。今度（こんど） **行（い）って みます**！それから、燃（も）える ゴミは **何曜日（なんようび）に 出（だ）すか** 教（おし）えて いただけませんか。
+> **佐藤：** 火曜日（かようび）と 金曜日（きんようび）の 朝（あさ） 8時（じ）までですよ。
+> **ラン：** 助（たす）かりました！もし ゴミの 出（だ）し方（かた）に 間違い（まちがい）が **ないかどうか** 心配（しんぱい）な ときは、また 相談（そうだん）しても いいですか。
+> **佐藤：** もちろんですよ。いつでも 聞（き）いて くださいね。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bản dịch tiếng Việt & Điểm sáng giao tiếp</summary>
+
+- **Lan:** Chào chị Sato, em là Lan, mới chuyển nhà đến đây tuần trước. Rất mong nhận được sự giúp đỡ của chị.
+- **Sato:** Tôi cũng vậy. Bạn đã quen với cuộc sống ở khu phố này chưa?
+- **Lan:** Vẫn còn nhiều điều em chưa biết lắm... Xin lỗi, chị có biết quanh đây **có siêu thị nào giá rẻ hay không** ạ?
+- **Sato:** Ở cửa Bắc nhà ga có siêu thị Maruetsu đấy. Rau vừa tươi vừa rẻ.
+- **Lan:** Vậy ạ. Lần tới em sẽ **đi thử**! Ngoài ra, chị có thể chỉ giúp em rác đốt được **đổ vào thứ mấy** không ạ?
+- **Sato:** Trước 8 giờ sáng thứ Ba và thứ Sáu nhé.
+- **Lan:** Chị giúp em nhiều quá! Nếu lúc nào lo lắng không biết cách phân loại rác **có bị sai sót gì hay không**, em hỏi chị thêm được không ạ?
+- **Sato:** Tất nhiên rồi. Lúc nào cứ hỏi tôi nhé.
+
+*Cụm ăn điểm trong thực tế: `助かりました` (Cảm ơn, bạn giúp tôi nhiều lắm), `～教えていただけませんか` (Bạn có thể vui lòng chỉ giúp tôi... không?).*
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Thực chiến (Minna Bài 40 bổ sung + Irodori E2 Bài 1–2)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **引っ越す** | `ひっこす` | DẪN VIỆT | chuyển nhà | 東京（とうきょう）へ 引っ越して 来（き）た (chuyển nhà đến Tokyo) |
+| 2 | **この辺** | `このへん` | BIÊN | quanh đây, khu vực này | この辺に 病院（びょういん）は ありますか (quanh đây có bệnh viện không) |
+| 3 | **新鮮な** | `しんせんな` | TÂN TIÊN | tươi sống, mới mẻ | 新鮮な 魚（さかな）が 買（か）える (có thể mua cá tươi) |
+| 4 | **燃えるゴミ** | `もえるゴミ` | NHIÊN | rác đốt được | 燃えるゴミを 出（だ）す (đem rác đốt được đi đổ) |
+| 5 | **相談する** | `そうだんする` | TƯƠNG ĐÀM | bàn bạc, hỏi ý kiến | 友達（ともだち）に 相談する (hỏi ý kiến bạn bè) |
+| 6 | **趣味** | `しゅみ` | THÚ VỊ | sở thích | 趣味は 写真（しゃしん）を 撮（と）ることです (sở thích là chụp ảnh) |
+| 7 | **特技** | `とくぎ` | ĐẶC KỸ | sở trường, tài lẻ | 特技は 料理（りょうり）です (sở trường là nấu ăn) |
+| 8 | **出身** | `しゅっしん` | XUẤT THÂN | quê quán, xuất thân | ベトナムの ハノイ出身です (quê ở Hà Nội, Việt Nam) |
+| 9 | **成績** | `せいせき` | THÀNH TÍCH | thành tích, điểm số | 試験（しけん）の 成績が いい (thành tích thi tốt) |
+| 10 | **事情** | `じじょう` | SỰ TÌNH | hoàn cảnh, lý do riêng | いろいろな 事情が あって (vì có nhiều hoàn cảnh riêng) |
+| 11 | **様子** | `ようす` | DẠNG TỬ | tình hình, dáng vẻ | 町（まち）の 様子を 見（み）て みる (xem thử tình hình khu phố) |
+| 12 | **助かる** | `たすかる` | TRỢ | được cứu giúp, đỡ quá | 教（おし）えて もらって 助かりました (được chỉ giúp thật đỡ quá) |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :--- | :--- | :--- |
+| **引** | DẪN | `いん` | `ひ.く, ひ.ける` | Kéo, dời — 引っ越す（ひっこす: chuyển nhà）, 辞書を引く（じしょをひく: tra từ điển） |
+| **越** | VIỆT | `えつ` | `こ.す, こ.える` | Vượt qua — 引っ越す（ひっこす: chuyển nhà）, 越える（こえる: vượt qua） |
+| **相** | TƯƠNG | `そう, しょう` | `あい` | Lẫn nhau — 相談（そうだん: thảo luận）, 相手（あいて: đối phương） |
+| **談** | ĐÀM | `だん` | - | Trò chuyện — 相談（そうだん: bàn bạc）, 冗談（じょうだん: nói đùa） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Mở rộng Bài 40: Danh từ hóa Tính từ với `～さ` & Hỏi xác nhận lịch sự
+
+1. **Biến Tính từ thành Danh từ chỉ mức độ (`～さ`):**
+   - `Tính từ い (bỏ い) + さ` / `Tính từ な (bỏ な) + さ`
+   - Ví dụ: 高（たか）い → 高**さ** *(chiều cao)* ｜ 重（おも）い → 重**さ** *(trọng lượng)* ｜ 大切（たいせつ）な → 大切**さ** *(tầm quan trọng)* ｜ 便利（べんり）な → 便利**さ** *(sự tiện lợi)*.
+   - Dùng cực nhiều khi đi với câu hỏi lồng: 富士山の **高さが どれぐらいか** 知っていますか。*(Bạn có biết độ cao núi Phú Sĩ khoảng bao nhiêu không?)*
+
+2. **Mẫu hỏi xác nhận thông tin lịch sự trong công sở/đời sống:**
+   - `～か / ～かどうか、教えて いただけませんか。` *(Bạn có thể vui lòng cho tôi biết ... không?)*
+   - `～か / ～かどうか、確認（かくにん）しても いいですか。` *(Tôi có thể xác nhận xem ... được không?)*
+
+### 3.2. Lỗi người Việt hay sai
+
+- **Sai 1 — Nhầm `どう` (như thế nào) với `かどうか` (có... hay không):**
+  - ❌ この 町（まち）は どう 住（す）みやすいか 教えてください。
+  - ✅ この 町（まち）が **住みやすいかどうか** 教えてください。*(Hỏi có dễ sống hay không → dùng `かどうか`)*
+- **Sai 2 — Thêm `さ` vào những tính từ không chỉ mức độ đo đếm được hoặc giữ nguyên `い`:**
+  - ❌ 長いさ (Sai) → ✅ **長さ**（ながさ）
+  - ❌ いいさ (Sai) → ✅ **よさ** *(ưu điểm, mặt tốt — ngoại lệ của `いい`)*
+
+### 3.3. Drill 6 câu (Chuyển đổi & Hỏi xác nhận)
+
+1. Biến đổi sang danh từ `～さ`: ① 広い → (　　)　② 深い → (　　)　③ 静かな → (　　)
+2. Hoàn thành câu: この カバンの （重い → ...） を 量って ください。
+3. Viết câu hỏi xác nhận lịch sự: *Anh có thể cho tôi biết quán này mở cửa đến mấy giờ không?*
+4. Viết câu hỏi xác nhận lịch sự: *Tôi muốn xác nhận xem có thể thanh toán bằng thẻ tín dụng hay không.*
+5. Dịch sang tiếng Nhật: *Vì chưa từng ăn món này, tôi muốn thử một lần xem ngon hay không.*
+6. Sửa lỗi sai trong câu sau: 「田中さんは 来週 休みだかどうか 聞きました。」
+
+<details>
+<summary>Đáp án Drill 6 câu</summary>
+
+1. ① **広（ひろ）さ** (độ rộng)　② **深（ふか）さ** (độ sâu)　③ **静（しず）かさ** (sự yên tĩnh)
+2. この カバンの **重（おも）さ**を 量（はか）って ください。
+3. この 店（みせ）が **何時（なんじ）まで 開（あ）いているか**、教（おし）えて いただけませんか。
+4. クレジットカードで **払（はら）えるかどうか**、確認（かくにん）したいです。
+5. この 料理（りょうり）を まだ 食（た）べたことが ないので、おいしい**かどうか** 一度（いちど） 食（た）べて **みたい**です。
+6. Sửa 2 lỗi (`は` → `が`, bỏ `だ`): 「田中さん**が** 来週 **休みかどうか** 聞きました。」
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Roleplay Nói (30p):** Đóng vai khách hàng / nhân viên mới gọi điện hoặc hỏi trực tiếp lễ tân để xác nhận 4 thông tin: ① Giờ mở cửa (`何時に開くか`), ② Có chỗ đậu xe hay không (`駐車場があるかどうか`), ③ Có cần đặt trước hay không (`予約が必要かどうか`), ④ Xin phép dùng thử dịch vụ (`使ってみてもいいですか`). Tham khảo kịch bản tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
+- **Nghe Irodori E2 Bài 1–2 (25p):** Nghe audio bài giới thiệu bản thân mở rộng và nói về nơi ở trong *Irodori Elementary 2*. Chú ý cách nối câu bằng `～て` và hỏi thăm về khu phố.
+- **Đọc & Ôn ngữ pháp (10p):** Xem lại mục câu hỏi lồng trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Viết (15p):** Viết một đoạn ngắn (6–8 câu) giới thiệu khu phố bạn đang sống (gồm quán ăn/siêu thị gần nhà, điểm tốt `よさ`, và 1 điều bạn muốn thử làm). Ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Prompt AI Chấm bài & Đóng vai Roleplay (Bấm mở để copy)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 104.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình luyện Minna Bài 40 (Ngày B) và Irodori Elementary 2 Bài 1-2.
+Hãy làm 2 việc giúp mình:
+1. Chấm đoạn văn giới thiệu khu phố mình viết bên dưới (chỉ rõ lỗi trợ từ, cách dùng ～か / ～かどうか, danh từ hóa ～さ và sửa tự nhiên, không dùng Romaji).
+2. Sau khi chấm xong, hãy đóng vai nhân viên lễ tân trung tâm thể thao ở Nhật để mình tập Roleplay hỏi xác nhận 3 thông tin (giờ mở cửa, có lớp cho người mới hay không, có được tập thử 1 buổi không). Bắt đầu bằng một câu chào ngắn bằng tiếng Nhật.
+
+[Dán đoạn văn của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. この 川（かわ）の （　　）は どのぐらいですか。
+   - A. 深い　B. 深く　C. 深さ　D. 深いさ
+2. すみません、ここに 名前を 書く （　　） 教えて いただけませんか。
+   - A. か　B. かどうか　C. だかどうか　D. のか
+3. 新しい 靴を 買う 前に、一度 （　　） ほうが いいですよ。
+   - A. はいた みた　B. はいて みた　C. はく みた　D. はいて みる
+4. 荷物が もう 届いた （　　）、メールで 確認します。
+   - A. か　B. どうか　C. かどうか　D. だかどうか
+5. 部屋（へや）の （　　）を 測って から、カーテンを 買います。
+   - A. 広い　B. 広さ　C. 広くて　D. 広く
+
+<details>
+<summary>Đáp án & Giải thích Mini-Test (Bấm để chấm điểm — Đạt ≥ 4/5 mới qua ngày)</summary>
+
+1. **C** (`深さ`) — Độ sâu của con sông (danh từ hóa tính từ `深い` → `深さ`).
+2. **B** (`かどうか`) — Hỏi xác nhận Có/Không: có viết tên vào đây hay không.
+3. **B** (`はいて みた`) — Kết hợp `V-てみる` + `V-た ほうがいい` (nên đi thử trước khi mua).
+4. **C** (`かどうか`) — Kiểm tra xem hành lý đã tới nơi hay chưa (`届いたかどうか`).
+5. **B** (`広さ`) — Đo độ rộng của căn phòng rồi mới mua rèm.
+
 </details>
 
 ---

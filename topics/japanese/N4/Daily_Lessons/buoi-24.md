@@ -2,106 +2,187 @@
 
 [← Ngày 95](./buoi-23.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 97 →](./buoi-25.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 36 (**Ngày B**) + Kiểm tra Bài 34–36 + Nói 2 phút về sự tiến bộ bản thân.
+> **Mục tiêu trọng tâm (Minna Bài 36 Ngày B + Tổng ôn Tuần 16):** Hoàn thiện Bài 36, **Kiểm tra tổng hợp Bài 34–36** (`～とおりに`, `～あとで`, `～ないで`, `～ば / なら / ばほど`, `～ように / ようになる / ようにする`), và thực hành **Nói liên tục 2 phút về sự tiến bộ của bản thân**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Ôn sạch toàn bộ thẻ **Anki** của Tuần 16 (Bài 34, 35, 36 + 12 Kanji tuần này).
+- [ ] Quét nhanh 1 phút các lỗi đã ghi trong [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) tuần này.
+- [ ] Phản xạ miệng 5 câu tổng hợp Bài 34–36 (Việt → Nhật):
+
+1. Xin hãy làm theo đúng như hình vẽ này.
+2. Tôi đã ra khỏi nhà mà không khóa cửa.
+3. Nếu ấn nút đỏ này thì máy sẽ dừng lại.
+4. Tôi cố gắng mỗi ngày học thuộc 10 từ mới.
+5. Gần đây tôi đã có thể nói chuyện bằng tiếng Nhật nhiều hơn trước.
+
+<details>
+<summary>Đáp án phản xạ Bước 0</summary>
+
+1. この図のとおりに、作ってください。（この ずの とおりに、つくって ください。）
+2. 鍵をかけないで、家を出ました。（かぎを かけないで、いえを でました。）
+3. この赤いボタンを押せば、機械が止まります。（この あかい ボタンを おせば、きかいが とまります。）
+4. 毎日新しい言葉を10個覚えるようにしています。（まいにち あたらしい ことばを じゅっこ おぼえるように しています。）
+5. 最近、前より日本語で話せるようになりました。（さいきん、まえより にほんごで はなせるように なりました。）
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Bài nói mẫu 2 phút (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+**Chủ đề:** *Sự tiến bộ của bản thân sau 3 tháng học tiếng Nhật* (Đọc to thành tiếng 2 lần để lấy nhịp trước khi tự chuẩn bị bài nói của mình).
+
+> みなさん、こんにちは。今日は、私の日本語の勉強について話したいと思います。
+> 3か月前、日本語を勉強し始めたころは、ひらがなを読むのも大変でしたし、日本人の話すスピードが速くて、ほとんど分かりませんでした。
+> でも、毎日少しずつでも続けられるように、寝る前に必ず30分勉強するようにしています。分からない言葉があったら、すぐ辞書で調べて、ノートに書くようにしています。
+> そのおかげで、最近は簡単なニュースやアニメが少し分かるようになりました。それに、先生に教えてもらったとおりに発音を練習すればするほど、話すのが楽しくなってきました。
+> これからも毎日欠かさず勉強して、来年までにJLPTのN4に合格できるようになりたいです。聞いてくださって、ありがとうございました。
+
+<details>
+<summary>Bản dịch tiếng Việt & Khung sườn bài nói 2 phút</summary>
+
+> Xin chào mọi người. Hôm nay tôi muốn nói về việc học tiếng Nhật của bản thân.
+> 3 tháng trước, lúc mới bắt đầu học tiếng Nhật, đến cả việc đọc Hiragana cũng vất vả, mà tốc độ nói của người Nhật lại nhanh nên tôi hầu như không hiểu gì.
+> Thế nhưng, để có thể duy trì mỗi ngày dù chỉ một chút, tôi luôn cố gắng học 30 phút trước khi đi ngủ. Hễ có từ nào không hiểu thì tôi lập tức tra từ điển và cố gắng ghi vào vở.
+> Nhờ vậy, gần đây tôi đã bắt đầu hiểu được một chút tin tức đơn giản và anime. Hơn nữa, càng luyện phát âm theo đúng như cô giáo đã dạy thì việc nói tiếng Nhật càng trở nên thú vị.
+> Từ nay về sau tôi cũng sẽ học đều đặn không bỏ sót ngày nào, và mong muốn đến năm sau có thể đỗ JLPT N4. Cảm ơn mọi người đã lắng nghe.
+
+**Khung 4 phần chuẩn (2 phút ≈ 180–220 chữ Nhật):**
+1. **Mở bài (15s):** Giới thiệu chủ đề (`～について話したいと思います`).
+2. **Quá khứ (30s):** Lúc mới bắt đầu khó khăn ra sao (`～始めたころは…`).
+3. **Nỗ lực & Thay đổi (55s):** Dùng `～ように`, `～ようにしています`, `～ようになりました`, `～ば～ほど`.
+4. **Mục tiêu tương lai & Kết bài (20s):** Dùng `～ようになりたいです` + lời cảm ơn.
+
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Tổng hợp Từ vựng trọng tâm & Kanji Tuần 16 (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### A. 12 Cụm từ vựng cốt lõi Bài 34–36 cần dùng được khi Nói/Viết
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | --- | --- | --- | --- | --- |
+| 1 | 説明書 | せつめいしょ | THUYẾT MINH THƯ | Sách hướng dẫn | 説明書のとおりに（theo đúng sách hướng dẫn） |
+| 2 | 組み立てます | くみたてます | TỔ LẬP | Lắp ráp | 棚を組み立てます（lắp ráp cái kệ） |
+| 3 | 確認します | かくにんします | XÁC NHẬN | Xác nhận, kiểm tra | 内容をよく確認します（kiểm tra kỹ nội dung） |
+| 4 | 発音 | はつおん | PHÁT ÂM | Phát âm | 発音を練習します（luyện phát âm） |
+| 5 | 復習します | ふくしゅうします | PHỤC TẬP | Ôn tập | 習ったことを復習します（ôn lại điều đã học） |
+| 6 | 続けます | つづけます | TỤC | Tiếp tục | 毎日勉強を続けます（tiếp tục học mỗi ngày） |
+| 7 | 慣れます | なれます | QUÁN | Quen với | 日本の生活に慣れます（quen với cuộc sống ở Nhật） |
+| 8 | 困ります | こまります | KHỐN | Gặp rắc rối | 道に迷って困ります（bị lạc đường nên rất rối） |
+| 9 | 治ります | なおります | TRỊ | Khỏi bệnh | 風邪が治ります（khỏi cảm cúm） |
+| 10 | 直ります | なおります | TRỰC | Hết hỏng, được sửa | パソコンが直ります（máy tính hết hỏng） |
+| 11 | 習慣 | しゅうかん | TẬP QUÁN | Thói quen | いい習慣を作ります（tạo thói quen tốt） |
+| 12 | おかげで | おかげで | — | Nhờ vào... | 先生のおかげで（nhờ có thầy/cô） |
 
-1. **Ôn lại:** `景色`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けしき** · Hán–Việt: **CẢNH SẮC** — Nghĩa: **phong cảnh**
-</details>
+### B. Ôn 4 Kanji trọng tâm Tuần 16 (dễ nhầm lẫn)
 
-2. **Ôn lại:** `焼く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やく** · Hán–Việt: **THIÊU** — Nghĩa: **nướng**
-</details>
+| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Phân biệt nhanh |
+| :---: | --- | --- | --- | --- |
+| **治** | ジ・チ / なお（る） | TRỊ | Khỏi (bệnh/vết thương) | Có bộ Thủy `氵` → trị bệnh (`病気が治る`) |
+| **直** | チョク / なお（る） | TRỰC | Sửa (đồ vật/lỗi sai) | Thẳng thắn, sửa ngay ngắn (`機械が直る`) |
+| **習** | シュウ / なら（う） | TẬP | Học, luyện tập | `習慣` (thói quen), `練習` (luyện tập) |
+| **慣** | カン / な（れる） | QUÁN | Quen thuộc | Có bộ Tâm đứng `忄` → quen trong lòng (`慣れる`) |
 
-3. **Ôn lại:** `下宿`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **げしゅく** · Hán–Việt: **HẠ TÚC** — Nghĩa: **chỗ ở, nhà trọ**
-</details>
-
-4. **Ôn lại:** `内`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うち** · Hán–Việt: **NỘI** — Nghĩa: **bên trong**
-</details>
-
-5. **Ôn lại:** `最近`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さいきん** · Hán–Việt: **TỐI CẬN** — Nghĩa: **gần đây, hiện nay, trong những năm gần đây, gần đây nhất, mới nhất**
-</details>
-
-6. **Ôn lại:** `近所`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きんじょ** · Hán–Việt: **CẬN SỞ** — Nghĩa: **khu phố**
-</details>
-
-7. **Ôn lại:** `滑る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すべる** · Hán–Việt: **GỘT** — Nghĩa: **trượt**
-</details>
-
-8. **Ôn lại:** `残る`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **のこる** · Hán–Việt: **TÀN** — Nghĩa: **ở lại (v.i.), bị bỏ lại**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Kiểm tra tổng hợp Bài 34–36 (10 câu chấm điểm — 30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+*Làm độc lập không mở sách (Mục tiêu ≥ 8/10 mới qua cổng Tuần 16).*
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+1. 先生の言った（　　　）、書いてください。
+   - A. ように　B. とおりに　C. なら　D. あとで
+2. 朝ごはんを（　　　）、会社へ行ってしまいました。
+   - A. 食べなくて　B. 食べないで　C. 食べないと　D. 食べなければ
+3. 仕事を（　　　）あとで、友達と映画を見に行きます。
+   - A. 終わる　B. 終わって　C. 終わった　D. 終われば
+4. 値段は（　　　）安いほどいいです。
+   - A. 安くて　B. 安かったら　C. 安いなら　D. 安ければ
+5. 「京都へ旅行に行きたいんです。」「京都（　　　）、秋が一番きれいですよ。」
+   - A. と　B. ば　C. なら　D. ほど
+6. 風邪を引かない（　　　）、暖かい服を着て出かけます。
+   - A. とおりに　B. ように　C. あとで　D. なら
+7. 毎日ギターを練習したら、上手に（　　　）。
+   - A. 弾くようになりました　B. 弾けるようになりました　C. 弾くようにします　D. 弾けるようにしています
+8. 体に悪いですから、お酒はできるだけ（　　　）ようにしています。
+   - A. 飲まない　B. 飲めない　C. 飲まなくて　D. 飲まず
+9. このボタンを押す（　　　）、ドアが開きます。
+   - A. なら　B. と　C. ように　D. あとで
+10. 大学を卒業し（　　　）、日本へ留学したいです。
+    - A. れば　B. ると　C. たら　D. るなら
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Đáp án & Giải thích bài Kiểm tra Bài 34–36</summary>
+
+1. **B. とおりに** (làm theo đúng nguyên mẫu điều thầy nói).
+2. **B. 食べないで** (làm V2 mà không làm V1 — không ăn sáng mà đã đi làm).
+3. **C. 終わった** (`Vた + あとで`).
+4. **D. 安ければ** (`～ば～ほど`).
+5. **C. なら** (phản hồi theo chủ đề "Kyoto" đối phương vừa nhắc).
+6. **B. ように** (mục đích "để không bị cảm").
+7. **B. 弾けるようになりました** (sự thay đổi năng lực: trở nên có thể chơi giỏi).
+8. **A. 飲まない** (cố gắng không uống → `Vない + ようにしています`).
+9. **B. と** (thao tác máy móc, kết quả tất yếu).
+10. **C. たら** (trình tự hoàn thành tốt nghiệp rồi mới du học + ý muốn `たい`).
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng — Nói 2 phút & Prompt AI chấm bài (80p)
+
+- **Chuẩn bị dàn ý (15p):** Lập dàn ý 4 gạch đầu dòng (tiếng Nhật từ khóa, KHÔNG viết thành kịch bản đọc từng chữ) về **sự tiến bộ của chính bạn** (trong việc học tiếng Nhật, nấu ăn, thể thao hoặc công việc).
+- **Luyện Nói 2 phút & Ghi âm (25p):**
+  - Bấm đồng hồ 2 phút, nói liên tục bằng tiếng Nhật (cố gắng lồng ghép ít nhất 3 mẫu của Tuần 16: `～とおりに`, `～ば～ほど`, `～ように`, `～ようになる`, `～ようにしています`).
+  - Ghi âm lại, nghe lại 1 lượt để tự bắt lỗi ngập ngừng, sai trợ từ hoặc sai chia thể (đối chiếu [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- **Đọc hiểu tổng ôn (20p):** Làm trọn vẹn 1 bài đọc trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) trong thời gian giới hạn 10 phút, sau đó tra từ và phân tích câu khó.
+- **Tổng kết Sổ Lỗi Sai (20p):** Ghi toàn bộ câu sai của bài kiểm tra Bước 3 và lỗi khi nói vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Nói 2 phút (Transcript) & Đánh giá Tuần 16</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 96 (Tổng ôn Tuần 16).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo đánh giá năng lực nói tiếng Nhật trình độ JLPT N4. Dưới đây là bản chép lại (transcript) bài nói 2 phút của tôi về chủ đề "Sự tiến bộ của bản thân":
+
+[DÁN BÀI NÓI CỦA BẠN VÀO ĐÂY]
+
+Hãy đánh giá giúp tôi theo 4 tiêu chí:
+1. Độ chính xác ngữ pháp (đặc biệt các mẫu Bài 34–36: ～とおりに, ～ば・たら・なら, ～ように, ～ようになる, ～ようにする).
+2. Độ tự nhiên của từ vựng và liên kết câu.
+3. Chấm điểm trên thang 10 và viết lại phiên bản mượt mà hơn (trình độ N4+, có Furigana) để tôi luyện Shadowing.
+4. Gợi ý 2 câu hỏi follow-up bằng tiếng Nhật như một cuộc phỏng vấn thật để tôi tập trả lời ứng biến.
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt Tuần 16 — Mini-Test 5 câu (15p)
+
+1. 忘れない（　　　）、スマホにアラームをセットしました。
+   - A. とおりに　B. ように　C. ほど　D. あとで
+2. 日本の料理は作れば作る（　　　）、上手になります。
+   - A. とおりに　B. ように　C. ほど　D. なら
+3. 雨が（　　　）、タクシーで帰りましょう。
+   - A. 降ると　B. 降ったら　C. 降るように　D. 降ったあとで
+4. 醤油を（　　　）、そのまま食べてください。
+   - A. つけないで　B. つけなくて　C. つかないで　D. つけなければ
+5. 最近、漢字の新聞が少しずつ（　　　）ようになりました。
+   - A. 読む　B. 読める　C. 読んで　D. 読んだ
+
+<details>
+<summary>Đáp án Mini-Test 5 câu</summary>
+
+1. **B. ように** (để không quên).
+2. **C. ほど** (`作れば作るほど` — càng nấu càng giỏi).
+3. **B. 降ったら** (nếu mưa + rủ rê `ましょう`).
+4. **A. つけないで** (nhóm II `つける` → `つけないで` = không chấm nước tương mà ăn trực tiếp).
+5. **B. 読める** (đã trở nên **có thể đọc** được từng chút một).
+
 </details>
 
 ---

@@ -2,106 +2,176 @@
 
 [← Ngày 107](./buoi-35.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 109 →](./buoi-37.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 42 (**Ngày B**) + Kiểm tra phân biệt `ために` vs `ように` & Bài 40–42.
+> **Mục tiêu trọng tâm:** Minna Bài 42 (**Ngày B**) + Kiểm tra phân biệt `ために` vs `ように` & Tổng ôn Bài 40–42.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Xả sạch 100% thẻ **Anki** đến hạn của cả Tuần 18 (Bài 40–42).
+- [ ] Phản xạ nhanh 5 câu tổng hợp Việt → Nhật của 3 bài 40, 41, 42 trong vòng 5 giây/câu.
+
+### Phản xạ nhanh Việt → Nhật (Tổng ôn Bài 40–42)
+
+1. Tôi không biết anh Yamada có đến bữa tiệc hay không.
+2. Tôi đã được trưởng phòng chỉ dạy rất tận tình.
+3. Để đỗ kỳ thi JLPT N4, mỗi ngày tôi đều học 2 tiếng.
+4. Cái túi này rất tiện cho việc đi mua sắm.
+5. Hãy viết thật to để mọi người đều có thể nhìn thấy.
+
+<details>
+<summary>Đáp án phản xạ nhanh (Bấm để kiểm tra)</summary>
+
+1. 山田（やまだ）さんが パーティーに **来（く）るかどうか** わかりません。
+2. 私（わたし）は 部長（ぶちょう）に 丁寧（ていねい）に **教（おし）えて いただきました**。
+3. N4に **合格（ごうかく）する ために**、毎日（まいにち） 2時間（にじかん） 勉強（べんきょう）して います。
+4. この バッグは 買（か）い物（もの）に **行（い）く のに** とても 便利（べんり）です。
+5. みんなに **見（み）える ように**、大（おお）きく 書（か）いて ください。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Đoạn văn tổng hợp Bài 40–42 (20p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+**Tình huống:** Bài chia sẻ kinh nghiệm học tiếng Nhật của một du học sinh Việt Nam chuẩn bị thi N4.
+
+> 私（わたし）は 日本（にほん）の 大学（だいがく）へ **入（はい）る ために**、2年前（にねんまえ）に 日本へ 来（き）ました。初（はじ）めは 授業（じゅぎょう）が **わかるかどうか** とても 不安（ふあん）でした。そこで、日本語（にほんご）が じょうずに **話（はな）せる ように**、毎日（まいにち） ニュースを 聞（き）いて シャドーイングを **して みました**。また、わからない 言葉（ことば）を 調（しら）べる **のに**、スマホの 辞書（じしょ）アプリが とても 役（やく）に 立（た）ちました。さらに、学校（がっこう）の 先生（せんせい）が 放課後（ほうかご）に 作文（さくぶん）を 直（なお）して **くださいました**。先生（せんせい）の おかげで、今（いま）は 日本人（にほんじん）と 楽（たの）しく 話（はな）せるように なりました。来月（らいげつ）の 試験（しけん）に 合格（ごうかく）する **ために**、最後（さいご）まで 頑張（がんば）ります。
+
+<details>
+<summary>Bản dịch tiếng Việt & Phân tích 4 điểm ngữ pháp Tuần 18</summary>
+
+*Để vào đại học Nhật Bản (`入るために` — mục đích có ý chí), tôi đã sang Nhật 2 năm trước. Ban đầu tôi rất lo lắng không biết liệu mình có hiểu bài giảng hay không (`わかるかどうか` — câu hỏi lồng). Vì vậy, để có thể nói tiếng Nhật giỏi (`話せるように` — thể khả năng → bắt buộc `ように`), tôi đã thử nghe tin tức và shadowing mỗi ngày (`してみました`). Ngoài ra, ứng dụng từ điển trên điện thoại rất có ích cho việc tra từ không hiểu (`調べるのに` — công dụng). Hơn nữa, thầy giáo ở trường đã sửa bài văn cho tôi sau giờ học (`直してくださいました` — bề trên làm cho tôi). Nhờ có thầy, bây giờ tôi đã có thể trò chuyện vui vẻ với người Nhật. Để đỗ kỳ thi tháng sau (`合格するために`), tôi sẽ cố gắng đến phút cuối.*
+
+</details>
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Bảng Phân biệt `ために` vs `ように` Cực Sắc & Từ vựng Mở rộng (45p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 2.1. Bảng So sánh Tối thượng: `～ために` vs `～ように` vs `～のに`
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| Tiêu chí | `～ために` (Bài 42) | `～ように` (Bài 36) | `～のに` (Bài 42) |
+| :--- | :--- | :--- | :--- |
+| **Loại động từ đứng trước** | **Động từ CÓ Ý CHÍ** (`買う・行く・留学する・合格する`) hoặc **Danh từ + の** | **Động từ KHÔNG Ý CHÍ**: Thể khả năng (`話せる・見える`), Tự động từ (`届く・治る`), Thể phủ định (`忘れない・遅れない`) | **V-る** (chủ yếu diễn tả hành động sử dụng / tiêu tốn) |
+| **Chủ ngữ 2 vế** | **PHẢI GIỐNG NHAU** (cùng 1 người làm cả 2 vế) | **Có thể KHÁC NHAU** (Ví dụ: *Tôi nói to để **mọi người** nghe thấy*) | Không giới hạn (thường chủ ngữ là đồ vật / việc) |
+| **Vế sau thường là gì?** | Hành động nỗ lực có chủ đích | Hành động chuẩn bị, điều chỉnh để trạng thái kia đạt được | `使います / 便利です / 役に立ちます / いいです / かかります / 必要です` |
+| **Ví dụ chuẩn** | 家（いえ）を **買（か）う ために** 貯金（ちょきん）する。 | 家が **買（か）える ように** 貯金する。 / 忘（わす）れ**ない ように** メモする。 | この 本（ほん）は 漢字（かんじ）を **覚（おぼ）える のに** いい。 |
 
-1. **Ôn lại:** `力`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちから** · Hán–Việt: **LỰC** — Nghĩa: **sức mạnh, quyền lực**
-</details>
+> **Quy tắc chọn nhanh trong 2 giây khi đi thi JLPT N4:**
+> 1. Vế sau có `使う・便利・役に立つ・かかる・必要` → Chốt ngay **`のに`**.
+> 2. Vế trước là **Thể `ない`** (`忘れない・風邪をひかない`) hoặc **Thể khả năng** (`話せる・見える・聞こえる`) hoặc **khác chủ ngữ** → Chốt ngay **`ように`**.
+> 3. Vế trước là **Danh từ + `の`** hoặc **Động từ ý chí rõ ràng** (cùng chủ ngữ) → Chốt ngay **`ために`**.
 
-2. **Ôn lại:** `文法`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんぽう** · Hán–Việt: **VĂN PHÁP** — Nghĩa: **ngữ pháp**
-</details>
+### 2.2. Từ vựng Bổ sung Bài 42 & Tổng ôn Tuần 18
 
-3. **Ôn lại:** `文学`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんがく** · Hán–Việt: **VĂN HỌC** — Nghĩa: **văn học**
-</details>
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **放課後** | `ほうかご` | PHÓNG KHÓA HẬU | sau giờ tan học | 放課後に 質問（しつもん）する (hỏi bài sau giờ học) |
+| 2 | **ローン** | `ローン` | - | khoản vay trả góp | ローンを 払（はら）う (trả tiền vay) |
+| 3 | **ボーナス** | `ボーナス` | - | tiền thưởng | ボーナスを 貯金（ちょきん）する (tiết kiệm tiền thưởng) |
+| 4 | **セット** | `セット` | - | bộ, suất ăn combo | コーヒーと ケーキの セット (suất cà phê và bánh ngọt) |
+| 5 | **文化** | `ぶんか` | VĂN HÓA | văn hóa | 日本の 文化を 勉強（べんきょう）する (học văn hóa Nhật) |
+| 6 | **法律** | `ほうりつ` | PHÁP LUẬT | pháp luật | 法律を 守（まも）る (tuân thủ pháp luật) |
+| 7 | **戦争** | `せんそう` | CHIẾN TRANH | chiến tranh | 戦争が ないように 祈（いの）る (cầu mong không có chiến tranh) |
+| 8 | **体温計** | `たいおんけい` | THỂ ÔN KẾ | nhiệt kế đo thân nhiệt | 体温計で 熱（ねつ）を 測（はか）る (đo sốt bằng nhiệt kế) |
+| 9 | **ふろしき** | `ふろしき` | - | khăn vuông gói đồ (Nhật) | ふろしきは ものを 包（つつ）む のに 使う (khăn furoshiki dùng để gói đồ) |
+| 10 | **やかん** | `やかん` | - | ấm đun nước | やかんで お湯（ゆ）を 沸（わ）かす (đun sôi nước bằng ấm) |
 
-4. **Ôn lại:** `文化`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんか** · Hán–Việt: **VĂN HÓA** — Nghĩa: **văn hóa**
-</details>
+### 2.3. Kanji mục tiêu N4 (4 chữ — Tổng ôn nhóm Học tập & Đời sống)
 
-5. **Ôn lại:** `地理`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÝ** — Nghĩa: **địa lý**
-</details>
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :--- | :--- | :--- |
+| **目** | MỤC | `もく, ぼく` | `め` | Mắt, mục tiêu — 目的（もくてき: mục đích）, 目標（もくひょう: mục tiêu） |
+| **的** | ĐÍCH | `てき` | `まと` | Đích, tính chất — 目的（もくてき: mục đích）, 具体的（ぐたいてき: cụ thể） |
+| **役** | DỊCH | `やく, えき` | - | Vai trò, có ích — 役に立つ（やくにたつ: có ích）, 市役所（しやくしょ: tòa thị chính） |
+| **平** | BÌNH | `へい, びょう` | `たい.ら, ひら` | Bằng phẳng, hòa bình — 平和（へいわ: hòa bình）, 平日（へいじつ: ngày thường） |
 
-6. **Ôn lại:** `無理`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むり** · Hán–Việt: **VÔ LÝ** — Nghĩa: **vô lý, không thể**
-</details>
-
-7. **Ôn lại:** `世界`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せかい** · Hán–Việt: **THẾ GIỚI** — Nghĩa: **thế giới**
-</details>
-
-8. **Ôn lại:** `楽む`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たのしむ** · Hán–Việt: **LẠC** — Nghĩa: **thưởng thức**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Bẫy đề thi Bài 40–42 & Drill 6 câu (30p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+### 3.1. 3 Cái bẫy kinh điển của JLPT N4 trong Tuần 18
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+1. **Bẫy `ために` vs `ように` với cặp động từ `合格する` vs `合格できる`:**
+   - 試験に **合格する ために** 勉強します。 *(Ý chí → `ために`)*
+   - 試験に **合格できる ように** 勉強します。 *(Khả năng → `ように`)*
+   - Tuyệt đối không viết `合格できる ために`!
+2. **Bẫy `～ために` còn mang nghĩa "vì (nguyên nhân)" với Danh từ:**
+   - Bài 42 học `ために` chỉ **mục đích**, nhưng lên N3/N4 nâng cao đôi khi gặp `事故（じこ）の ために 電車（でんしゃ）が 止（と）まった` (Vì tai nạn nên tàu dừng). Hãy nhìn ngữ cảnh: nếu vế trước là sự cố/thiên tai ngoài ý muốn → đó là nguyên nhân.
+3. **Bẫy nối 2 mẫu `か / かどうか` + `Cho–Nhận`:**
+   - 部長が 会議に **出席（しゅっせき）されるかどうか**、秘書（ひしょ）に 聞いて **みました**。
+
+### 3.2. Drill 6 câu (Tổng kiểm tra `ために / ように / のに` & Bài 40–41)
+
+Chọn đáp án thích hợp nhất điền vào chỗ trống (`ために / ように / のに / かどうか / いただきました / くださいました`):
+
+1. 後ろの 人にも よく 聞こえる （　　　）、大きい 声で 話して ください。
+2. 子どもに いい 教育（きょういく）を 受けさせる （　　　）、一生懸命 働いて います。
+3. 遅刻（ちこく）しない （　　　）、毎朝 6時に 起きて います。
+4. この はさみは 厚（あつ）い 紙（かみ）を 切る （　　　） とても 便利です。
+5. 明日 天気が いい （　　　）、天気予報（てんきよほう）を 見て みます。
+6. 引っ越しの とき、先輩（せんぱい）が 重い 荷物を 運（はこ）んで （　　　）。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Đáp án Drill 6 câu</summary>
+
+1. **ように** *(Khác chủ ngữ + động từ không ý chí `聞こえる`)*
+2. **ために** *(Động từ có ý chí rõ ràng, cùng chủ ngữ)*
+3. **ように** *(Phủ định `V-ない` luôn đi với `ように`)*
+4. **のに** *(Đi với tính từ đánh giá công dụng `便利です`)*
+5. **かどうか** *(Câu hỏi lồng Có/Không)*
+6. **くださいました** *(Chủ ngữ là `先輩が` — đàn anh làm giúp cho tôi)*
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Tổng kiểm tra Ngữ pháp Tuần 18 (20p):** Mở [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) rà lại toàn bộ cặp `ために vs ように`, `あげる・くれる・もらう` vs `さしあげる・くださる・いただく`.
+- **Nghe & Shadowing (25p):** Shadowing đoạn văn Bước 1 (tổng hợp Bài 40–42) 5 lượt không vấp, sau đó làm 1 bài nghe ngắn ở mức N4.
+- **Nói (15p):** Trả lời thành tiếng câu hỏi phỏng vấn N4: 「どうして 日本語を 勉強して いますか。どんな 勉強法（べんきょうほう）が 役に 立ちましたか。」(Bắt buộc dùng cả `～ために`, `～ように`, `～のに`). Tham khảo thêm tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
+- **Viết & Dọn Sổ Lỗi Sai (20p):** Rà lại toàn bộ lỗi sai Tuần 18 trong [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md), viết lại 5 câu mới đúng hoàn toàn từ các lỗi từng mắc.
+
+<details>
+<summary>🤖 Prompt AI Chấm bài & Thi thử nhanh Tuần 18 (Bấm mở để copy)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 108 (Tổng ôn Tuần 18).
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay là ngày Tổng ôn Tuần 18 (Minna Bài 40-42: ～か/～かどうか, ～てみる, Cho-nhận nâng cao, ～ために vs ～ように vs ～のに).
+Hãy làm 2 việc:
+1. Chấm đoạn trả lời phỏng vấn ngắn (5-6 câu) mình viết bên dưới, chỉ rõ lỗi phân biệt ために/ように/のに và sửa tự nhiên (không dùng Romaji).
+2. Cho mình 5 câu trắc nghiệm phân biệt ために vs ように vs のに có độ khó tương đương đề thi thật JLPT N4 để mình làm ngay.
+
+[Dán đoạn văn của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt tuần — Mini-Test Tổng ôn Bài 40–42 (15p)
+
+1. 漢字が 読める （　　）、毎日 練習して います。
+   - A. ために　B. ように　C. のに　D. ことに
+2. 将来、貿易（ぼうえき）の 仕事を する （　　）、英語を 勉強して います。
+   - A. ために　B. ように　C. のに　D. ことで
+3. この 機械（きかい）は 野菜を 細かく 切る （　　） 使います。
+   - A. ために　B. ように　C. のに　D. ので
+4. 部長に すばらしい 辞書を （　　）。
+   - A. くださいました　B. いただきました　C. さしあげました　D. やりました
+5. 駅まで 歩いて 何分 （　　） 知って いますか。
+   - A. かかりますか　B. かかるかどうか　C. かかるか　D. かかったかどうか
+
+<details>
+<summary>Đáp án & Giải thích Mini-Test (Bấm để chấm điểm — Đạt ≥ 4/5 mới sang Tuần 19)</summary>
+
+1. **B** (`ように`) — `読める` là thể khả năng → bắt buộc dùng `ように`.
+2. **A** (`ために`) — `仕事をする` là động từ ý chí, cùng chủ ngữ → dùng `ために`.
+3. **C** (`のに`) — Công dụng của máy móc (`～のに 使います`).
+4. **B** (`いただきました`) — (Tôi) nhận từ điển từ trưởng phòng (`部長に`).
+5. **C** (`かかるか`) — Có từ để hỏi `何分` nên dùng thể thông thường + `か` (không dùng `かどうか`).
+
 </details>
 
 ---

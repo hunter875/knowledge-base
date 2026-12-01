@@ -2,228 +2,201 @@
 
 [← Ngày 121](./buoi-49.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 123 →](./buoi-51.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 49 (**Ngày B**) — Roleplay nói chuyện với cấp trên/khách hàng + *Irodori E2* Bài 7–8.
+> **Mục tiêu trọng tâm:** Minna Bài 49 (**Ngày B**) — Thực chiến **Roleplay giao tiếp với cấp trên & khách hàng** bằng Tôn kính ngữ (`尊敬語`) + *Irodori E2* Bài 7–8 (Nhờ vả/Mời lịch sự & Nói chuyện văn hóa/lễ nghi nơi công sở).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **17 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Ôn hết thẻ **Anki** đến hạn (ưu tiên Bảng vàng Tôn kính ngữ Bài 49).
+- [ ] Phản xạ 5 câu Việt → Nhật dùng Tôn kính ngữ (nói to trong 5 giây/câu).
+
+1. Xin mời ngài ngồi đợi ở đây một lát ạ.
+<details>
+<summary>Đáp án</summary>
+
+こちらで少々お待ちください（おかけになってお待ちください）。
+</details>
+
+2. Trưởng phòng có biết địa chỉ của khách hàng này không ạ?
+<details>
+<summary>Đáp án</summary>
+
+部長はこのお客さんの住所をご存じですか。
+</details>
+
+3. Giám đốc đã nói là cuộc họp sẽ bắt đầu lúc 2 giờ.
+<details>
+<summary>Đáp án</summary>
+
+社長は会議は2時に始まるとおっしゃいました。
+</details>
+
+4. Cuối tuần thầy thường làm gì ạ?
+<details>
+<summary>Đáp án</summary>
+
+先生は週末いつも何をなさいますか。
+</details>
+
+5. Xin mời ngài xem qua bản tài liệu mới này ạ.
+<details>
+<summary>Đáp án</summary>
+
+こちらの新しい資料をご覧ください（ご覧になってください）。
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (17 từ · 3 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại đón khách & nói chuyện với cấp trên (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+**Tình huống:** Khách hàng (anh Kobayashi) gọi điện/đến công ty tìm Trưởng phòng Sato, Nam đứng ra tiếp đón và hướng dẫn.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **味噌** | `みそ` | VỊ TĂNG | miso, tương đậu |
-| 2 | **味** | `あじ` | VỊ | hương vị |
-| 3 | **興味** | `きょうみ` | HƯNG VỊ | quan tâm (trong cái gì đó) |
-| 4 | **産業** | `さんぎょう` | SẢN NGHIỆP | ngành công nghiệp |
-| 5 | **卒業** | `そつぎょう` | TỐT NGHIỆP | tốt nghiệp |
-| 6 | **趣味** | `しゅみ` | THÚ VỊ | sở thích, trò tiêu khiển |
-| 7 | **合う** | `あう` | HỢP | khớp |
-| 8 | **市** | `し` | THỊ | thành phố |
-| 9 | **久しぶり** | `ひさしぶり` | CỬU | đã lâu lắm rồi, lần đầu tiên sau một thời gian dài |
-| 10 | **警察** | `けいさつ` | CẢNH SÁT | cảnh sát, đồn cảnh sát |
-| 11 | **鏡** | `かがみ` | KẺNG | gương |
-| 12 | **太る** | `ふとる` | THÁI | tăng cân |
-| 13 | **寄る** | `よる` | GỬI | ghé qua |
-| 14 | **壁** | `かべ` | BÍCH | bức tường |
-| 15 | **周り** | `まわり` | CHU | môi trường xung quanh |
-| 16 | **伝える** | `つたえる` | TRUYỀN | truyền đạt (một thông điệp), kể, báo cáo |
-| 17 | **月** | `つき` | NGUYỆT | mặt trăng |
+> **小林：** すみません、ABC株式会社の小林と申しますが、佐藤部長は**いらっしゃいますか**。
+> **ナム：** 小林様ですね。いつもお世話になっております。申し訳ございませんが、佐藤はただいま外出しております。3時ごろ戻る予定です。
+> **小林：** そうですか。では、少し待たせていただけますか。
+> **ナム：** かしこまりました。どうぞ応接室へお入りください。今、お茶をお持ちします。
+> **小林：** ありがとうございます。あ、こちらのパンフレットを見てもいいですか。
+> **ナム：** はい、どうぞ**ご覧ください**。新しい商品のご案内も入っております。
+> **小林：** へえ、佐藤部長が**おっしゃっていた**新商品ですね！ゆっくり見させていただきます。
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+- **Nhiệm vụ:** Đọc to 3 lần theo đúng vai nhân viên chuyên nghiệp; chú ý sự khác biệt cực rõ: nói về **khách** dùng Tôn kính ngữ (`いらっしゃいますか`, `ご覧ください`, `おっしゃっていた`), nói về **người công ty mình với khách ngoài** thì **bỏ kính ngữ** (`佐藤は外出しております`, KHÔNG nói `佐藤部長はいらっしゃいません`!).
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+<details>
+<summary>Xem bản dịch Tiếng Việt & Quy tắc "Nội - Ngoại" (ウチ・ソト)</summary>
+
+- **Kobayashi:** Xin lỗi, tôi tên là Kobayashi từ công ty ABC, Trưởng phòng Sato có ở đây không ạ?
+- **Nam:** Dạ ngài Kobayashi ạ. Cảm ơn ngài đã luôn giúp đỡ chúng tôi. Tôi rất xin lỗi nhưng hiện anh Sato đang đi ra ngoài ạ. Dự kiến khoảng 3 giờ sẽ quay lại.
+- **Kobayashi:** Thế à. Vậy tôi có thể đợi một chút được không?
+- **Nam:** Dạ vâng, tôi hiểu rồi ạ. Xin mời ngài vào phòng tiếp khách ạ. Bây giờ tôi sẽ mang trà ra ngay.
+- **Kobayashi:** Cảm ơn cậu. À, tôi xem quyển tờ rơi này được chứ?
+- **Nam:** Dạ vâng, xin mời ngài cứ xem ạ. Trong đó cũng có phần giới thiệu sản phẩm mới ạ.
+- **Kobayashi:** Ô, đây là sản phẩm mới mà Trưởng phòng Sato đã nói tới phải không! Tôi xin phép xem kỹ nhé.
+
+**Quy tắc vàng ウチ・ソト (Trong nhà - Ngoài ngõ):**
+- Khi nói chuyện **nội bộ** với đồng nghiệp: dùng Tôn kính ngữ cho sếp mình (`佐藤部長は会議室にいらっしゃいます`).
+- Khi nói chuyện với **khách hàng bên ngoài**: sếp mình thuộc nhóm "người nhà" (`ウチ`), nên **bỏ chức danh `部長` và KHÔNG dùng Tôn kính ngữ cho sếp** (`佐藤は今席を外しております`). Đây là chuẩn mực văn hóa Nhật cực kỳ quan trọng!
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Công sở & *Irodori E2* Bài 7–8 (12 cụm thực chiến)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **お世話になる** | `おせわになる` | THẾ THOẠI | được giúp đỡ, chiếu cố | いつもお世話になっております *(cảm ơn đã luôn giúp đỡ)* |
+| 2 | **申し訳ない** | `もうしわけない` | THÂN DỊCH | vô cùng xin lỗi | 申し訳ございません *(thành thật xin lỗi ạ)* |
+| 3 | **外出する** | `がいしゅつする` | NGOẠI XUẤT | đi ra ngoài | ただいま外出しております *(hiện đang ra ngoài)* |
+| 4 | **応接室** | `おうせつしつ` | ỨNG TIẾP THẤT | phòng tiếp khách | 応接室へご案内する *(dẫn vào phòng tiếp khách)* |
+| 5 | **ご案内する** | `ごあんないする` | ÁN NỘI | hướng dẫn | 会場をご案内します *(tôi xin hướng dẫn hội trường)* |
+| 6 | **少々** | `しょうしょう` | THIỂU THIỂU | một chút (trang trọng) | 少々お待ちください *(xin vui lòng đợi một lát)* |
+| 7 | **そちら / こちら** | `そちら / こちら` | - | đằng đó / đằng này (lịch sự) | どうぞこちらへ *(xin mời lối này ạ)* |
+| 8 | **名刺** | `めいし` | DANH THÍCH | danh thiếp | 名刺を交換する *(trao đổi danh thiếp)* |
+| 9 | **確認する** | `かくにんする` | XÁC NHẬN | xác nhận | 内容をご確認ください *(xin vui lòng xác nhận nội dung)* |
+| 10 | **連絡する** | `れんらくする` | LIÊN LẠC | liên lạc | 折り返しご連絡します *(tôi sẽ liên lạc lại ngay)* |
+| 11 | **お疲れ様です** | `おつかれさまです` | BÌ DẠNG | anh/chị vất vả rồi (chào công sở) | 本日もお疲れ様でした *(hôm nay anh/chị đã vất vả rồi)* |
+| 12 | **お先に失礼します** | `おさきにしつれいします` | TIÊN THẤT LỄ | tôi xin phép về trước | 部長、お先に失礼します *(trưởng phòng, em xin phép về trước)* |
+
+### 2.2. Kanji mục tiêu (4 chữ N4)
+
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **業** | **NGHIỆP** | 13 | `ぎょう, ごう` | `わざ` | Kinh doanh, Nghề nghiệp, Nghệ thuật, Biểu diễn |
-| **味** | **VỊ** | 8 | `み` | `あじ, あじ.わう` | Hương vị, vị giác |
-| **勉** | **MIỄN** | 10 | `べん` | `つと.める` | Nỗ lực, khuyến khích, phấn đấu |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 28. Kính ngữ nhập môn (Tôn kính ngữ & Khiêm nhường ngữ)
-- **Công thức:**
-  - **Tôn kính ngữ (nâng hành động người trên):** `お + V-ます + になる` / Dạng đặc biệt: `行く・来る・いる` → `いらっしゃる`, `言う` → `おっしゃる`, `見る` → `ご覧になる`
-  - **Khiêm nhường ngữ (hạ hành động bản thân):** `お + V-ます + する` (`ご + Danh động từ + する`) / Dạng đặc biệt: `行く・来る` → `参る`, `いる` → `おる`, `言う` → `申す`
-- **Chức năng:** Thể hiện sự tôn trọng với cấp trên, khách hàng, thầy cô trong môi trường công sở và xã giao lịch sự.
-- **Ví dụ:**
-  1. 社長はもうお帰りになりましたか。(Tôn kính ngữ)
-     *(Giám đốc đã về rồi phải không ạ?)*
-  2. 重そうですね。私がお持ちしましょうか。(Khiêm nhường ngữ)
-     *(Trông nặng quá ạ. Để tôi xách giúp ngài nhé?)*
+| **案** | **ÁN** | 10 | `あん` | - | 案内 (`あんない`), 提案 (`ていあん`) |
+| **内** | **NỘI** | 4 | `ない` | `うち` | 案内 (`あんない`), 国内 (`こくない`), 内容 (`ないよう`) |
+| **連** | **LIÊN** | 10 | `れん` | `つ.れる` | 連絡 (`れんらく`), 連休 (`れんきゅう`) |
+| **絡** | **LẠC** | 12 | `らく` | `から.む` | 連絡 (`れんらく`) |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 3: Kỹ thuật dùng Kính ngữ thực chiến & Drill (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 3.1. Bộ 5 câu "cứu nguy" khi giao tiếp với khách hàng & sếp
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+Chỉ cần thuộc lòng 5 câu này, bạn đã xử lý trơn tru 80% tình huống công sở N4:
+1. **Chào hỏi / cảm ơn khách:** `いつもお世話になっております。` *(Cảm ơn ngài đã luôn hỗ trợ chúng tôi.)*
+2. **Mời đợi 1 lát:** `少々お待ちください。` *(Xin vui lòng đợi một chút ạ.)*
+3. **Mời ngồi / mời vào:** `どうぞこちらへおかけください / お入りください。` *(Xin mời ngồi / mời vào bên này ạ.)*
+4. **Mời kiểm tra tài liệu:** `こちらの資料をご確認いただけますか / ご覧ください。` *(Xin ngài vui lòng kiểm tra/xem tài liệu này ạ.)*
+5. **Nhận lệnh từ sếp:** `はい、かしこまりました。すぐ確認いたします。` *(Dạ vâng, em rõ rồi ạ. Em sẽ kiểm tra ngay.)*
 
-1. **Ôn lại:** `地震`
+### 3.2. Lỗi người Việt hay sai khi Roleplay với cấp trên/khách hàng
+
+- **Dùng `わかりました` quá nhiều với khách VIP hoặc Giám đốc:** Trong tình huống trang trọng, đổi thành **`かしこまりました`** (vâng, tôi đã rõ ạ) hoặc `承知しました` (`しょうちしました`) để nghe chuyên nghiệp hơn hẳn.
+- **Lẫn lộn `お` và `ご` trong `お/ご～ください`:**
+  - Động từ thuần Nhật (`V-ます`): luôn dùng **`お`** (`お待ちください`, `お書きください`, `お読みください`).
+  - Danh từ gốc Hán 2 chữ (`N-する`): hầu hết dùng **`ご`** (`ご確認ください`, `ご利用ください`, `ご記入ください`). *(Ngoại lệ hay gặp: `お電話ください`, `お返事ください`.)*
+
+### 3.3. Drill Roleplay chuyển đổi lịch sự (6 câu)
+
+Chuyển các câu nói thông thường sau thành câu Tôn kính ngữ lịch sự để nói với khách hàng / cấp trên:
+
+1. ここでちょっと待ってください。
+2. この紙に住所と名前を記入してください。
+3. 自由にこのwifiを利用してください。
+4. 部長、今ひまですか。ちょっと話があります。
+5. 社長、コーヒーを飲みますか。
+6. 先生は昨日何時に帰りましたか。
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じしん** · Hán–Việt: **ĐỊA CHẤN** — Nghĩa: **trận động đất**
-</details>
+<summary>Đáp án Drill</summary>
 
-2. **Ôn lại:** `点`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てん** · Hán–Việt: **ĐIỂM** — Nghĩa: **điểm, thứ hạng, dấu chấm**
-</details>
-
-3. **Ôn lại:** `痩せる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やせる** · Hán–Việt: **SẤU** — Nghĩa: **giảm cân**
-</details>
-
-4. **Ôn lại:** `～(に) よると`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～(に) よると** — Nghĩa: **theo ~**
-</details>
-
-5. **Ôn lại:** `別`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **べつ** · Hán–Việt: **BIỆT** — Nghĩa: **sự khác biệt, khác biệt**
-</details>
-
-6. **Ôn lại:** `赤ちゃん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あかちゃん** · Hán–Việt: **XÍCH** — Nghĩa: **em bé, trẻ sơ sinh**
-</details>
-
-7. **Ôn lại:** `赤ん坊`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あかんぼう** · Hán–Việt: **XÍCH PHƯỜNG** — Nghĩa: **em bé**
-</details>
-
-8. **Ôn lại:** `別れる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **わかれる** · Hán–Việt: **BIỆT** — Nghĩa: **chia tay, tách ra**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `味噌`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みそ** · Hán–Việt: **VỊ TĂNG** — Nghĩa: **miso, tương đậu**
-</details>
-
-2. **Việt → Nhật:** *hương vị*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **味** (`あじ`) · Hán–Việt: **VỊ**
-</details>
-
-3. **Nhật → Việt:** `興味`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょうみ** · Hán–Việt: **HƯNG VỊ** — Nghĩa: **quan tâm (trong cái gì đó)**
-</details>
-
-4. **Việt → Nhật:** *ngành công nghiệp*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **産業** (`さんぎょう`) · Hán–Việt: **SẢN NGHIỆP**
-</details>
-
-5. **Nhật → Việt:** `卒業`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そつぎょう** · Hán–Việt: **TỐT NGHIỆP** — Nghĩa: **tốt nghiệp**
-</details>
-
-6. **Việt → Nhật:** *sở thích, trò tiêu khiển*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **趣味** (`しゅみ`) · Hán–Việt: **THÚ VỊ**
-</details>
-
-7. **Nhật → Việt:** `合う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あう** · Hán–Việt: **HỢP** — Nghĩa: **khớp**
-</details>
-
-8. **Việt → Nhật:** *thành phố*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **市** (`し`) · Hán–Việt: **THỊ**
-</details>
-
-9. **Nhật → Việt:** `久しぶり`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひさしぶり** · Hán–Việt: **CỬU** — Nghĩa: **đã lâu lắm rồi, lần đầu tiên sau một thời gian dài**
-</details>
-
-10. **Việt → Nhật:** *cảnh sát, đồn cảnh sát*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **警察** (`けいさつ`) · Hán–Việt: **CẢNH SÁT**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **業** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NGHIỆP** · On: `ぎょう, ごう` · Kun: `わざ` · Nghĩa: **Kinh doanh, Nghề nghiệp, Nghệ thuật, Biểu diễn**
-</details>
-
-2. Chữ **味** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VỊ** · On: `み` · Kun: `あじ, あじ.わう` · Nghĩa: **Hương vị, vị giác**
-</details>
-
-3. Chữ **勉** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **MIỄN** · On: `べん` · Kun: `つと.める` · Nghĩa: **Nỗ lực, khuyến khích, phấn đấu**
+1. こちらで**少々お待ちください**。
+2. こちらの用紙に住所とお名前を**ご記入ください**。
+3. どうぞご自由にこちらのWi-Fiを**ご利用ください**。
+4. 部長、今**お時間よろしいでしょうか**（おひまでいらっしゃいますか）。少しお話があるのですが。
+5. 社長、コーヒーを**召し上がりますか**（お飲みになりますか）。
+6. 先生は昨日何時に**お帰りになりましたか**（帰られましたか）。
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Nghe & Đọc *Irodori E2* Bài 7–8 (30p):** Học *Irodori Sơ cấp 2* Bài 7–8 (giao tiếp lịch sự nơi công sở, hỏi han, mời mọc, nhờ vả khách hàng/cấp trên). Shadowing ít nhất 2 đoạn hội thoại công sở.
+- **Nói Roleplay thực chiến (25p):** Mở [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md), chọn 2 kịch bản (1: Đón khách hàng đến văn phòng; 2: Báo cáo và hỏi ý kiến Trưởng phòng) và nói thành tiếng hoàn chỉnh không nhìn kịch bản. Tra lại chia thể nếu cần tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+- **Viết & Chốt lỗi (25p):** Viết 1 đoạn hội thoại ngắn (6–8 lượt lời) giữa bạn và khách hàng đến công ty lần đầu (chào hỏi, mời vào phòng họp, mời trà, nhờ xác nhận tài liệu). Cập nhật toàn bộ lỗi nhầm `お/ご` và `ウチ・ソト` vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI đóng vai Khách hàng/Cấp trên luyện Roleplay (Copy gửi AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 122.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Hãy đóng vai một khách hàng quan trọng người Nhật (小林様) lần đầu đến thăm văn phòng công ty tôi để gặp Trưởng phòng Sato.
+Tôi sẽ đóng vai nhân viên tiếp đón (trình độ JLPT N4, đang luyện Tôn kính ngữ Bài 49).
+Quy tắc:
+1. Bạn bắt đầu bằng 1 câu chào hỏi ở quầy lễ tân.
+2. Sau mỗi câu trả lời của tôi, hãy phản hồi tiếp theo đúng vai khách hàng, ĐỒNG THỜI ghi chú ngắn ở cuối (trong dấu ngoặc) sửa lỗi Tôn kính ngữ / quy tắc ウチ・ソト nếu tôi dùng sai (không dùng Romaji).
+3. Chơi khoảng 5 lượt rồi tổng kết điểm mạnh và lỗi cần sửa cho tôi.
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. こちらの書類の内容を（　　）ください。
+   - A. お確認　B. ご確認　C. 確認になり　D. ご確認になり
+2. お客様、どうぞこちらへ（　　）ください。
+   - A. ご入り　B. お入り　C. 入りになって　D. いらっしゃり
+3. Khi nói chuyện với **khách hàng công ty khác**, câu nào sau đây là **ĐÚNG** chuẩn lịch sự Nhật Bản khi nói rằng Trưởng phòng công ty mình (Sato) đang không có mặt?
+   - A. 佐藤部長は今いらっしゃいません。
+   - B. 佐藤部長は今お休みになっています。
+   - C. 佐藤はただいま席を外しております。
+   - D. 佐藤様はいま外出なさっています。
+4. 部長、この問題についてどう（　　）か。
+   - A. 思われます　B. ご思いになります　C. おっしゃいます　D. 召し上がります
+5. A:「コーヒーをもう一杯いかがですか。」B:「はい、（　　）。」
+   - A. 召し上がります　B. いただきます　C. お飲みになります　D. いらっしゃいます
+
+<details>
+<summary>Xem đáp án & Giải thích</summary>
+
+1. **B (`ご確認`)** — `確認` là danh từ gốc Hán 2 chữ → dùng **`ご + N + ください`** (`ご確認ください`).
+2. **B (`お入り`)** — `入る` là động từ thuần Nhật → dùng **`お + V-ます + ください`** (`お入りください`).
+3. **C** — Theo quy tắc `ウチ・ソト`, khi nói với khách hàng bên ngoài về người công ty mình, phải bỏ chức danh `部長` và dùng Khiêm nhường ngữ/cách nói hạ mình (`佐藤はただいま席を外しております`).
+4. **A (`思われます`)** — Tôn kính ngữ của `思います` là `思われます` (hoặc `お思いになります`, không dùng `ご思い`).
+5. **B (`いただきます`)** — Người trả lời nói về hành động của **chính mình** nên KHÔNG được dùng Tôn kính ngữ (`召し上がります` / `お飲みになります`), mà phải dùng `いただきます` (tôi xin phép nhận/uống).
 </details>
 
 ---

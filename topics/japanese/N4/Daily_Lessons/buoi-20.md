@@ -2,234 +2,179 @@
 
 [← Ngày 91](./buoi-19.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 93 →](./buoi-21.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 34 (**Ngày B**) — Giải thích hướng dẫn từng bước + *Irodori E1* Bài 6–7.
+> **Mục tiêu trọng tâm:** Minna Bài 34 (**Ngày B**) — Giải thích hướng dẫn từng bước (nấu ăn / chỉ đường / cách sử dụng đồ vật) + Thực chiến *Irodori E1* Bài 6–7 (Chỉ đường, mô tả khu phố & đi ăn nhà hàng).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn.
+- [ ] Phản xạ nhanh 5 câu **Việt → Nhật** trong 5 giây/câu:
+
+1. Hãy viết đúng theo như ví dụ này nhé.
+2. Sau khi tan làm, tôi hay đi tập gym.
+3. Hôm nay tôi đi làm mà không mang theo ô.
+4. Sau khi rửa tay sạch sẽ thì hãy bắt đầu nấu ăn.
+5. Hãy lắp ráp chiếc bàn này theo đúng sách hướng dẫn nhé.
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. この例（れい）のとおりに書（か）いてください。
+2. 仕事（しごと）のあとで、よくジムへ行（い）きます。
+3. 今日（きょう）は傘（かさ）を持（も）たないで、会社（かいしゃ）へ行（い）きました。
+4. 手（て）をきれいに洗（あら）ったあとで、料理（りょうり）を始（はじ）めてください。
+5. 説明書（せつめいしょ）のとおりに、このテーブルを組（く）み立（た）ててください。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (18 từ · 4 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+> **Tình huống:** Lan hướng dẫn bạn Nhật (Yuki) cách làm món gỏi cuốn Việt Nam đơn giản từng bước một — mẫu bài nói mô tả quy trình kết hợp *Irodori E1* Bài 6–7.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+**ユキ：** ランさん、生春巻（なまはるま）きの作（つく）り方（かた）を教（おし）えてくれる？
+**ラン：** いいよ！とても簡単（かんたん）だよ。まず、野菜（やさい）とえびをきれいに洗（あら）ってね。
+**ユキ：** うん、洗（あら）ったよ。次（つぎ）はどうするの？
+**ラン：** えびをゆでたあとで、ライスペーパーを少（すこ）し水（みず）につけるの。
+**ユキ：** どのくらいつけるの？
+**ラン：** ５秒（びょう）ぐらいでいいよ。長（なが）くつけないで、すぐお皿（さら）の上（うえ）に置（お）いてね。それから、私（わたし）がやるとおりに野菜（やさい）とえびを巻（ま）くの。
+**ユキ：** わあ、きれいにできた！最後（さいご）にタレをつけて食（た）べるんだね。おいしそう！
+
+<details>
+<summary>Xem bản dịch Tiếng Việt</summary>
+
+- **Yuki:** Lan ơi, cậu dạy tớ cách làm món gỏi cuốn được không?
+- **Lan:** Được chứ! Dễ lắm luôn. Trước hết cậu rửa sạch rau và tôm nhé.
+- **Yuki:** Ừ, tớ rửa xong rồi. Tiếp theo làm gì nữa?
+- **Lan:** Sau khi luộc tôm xong, cậu nhúng bánh tráng vào nước một chút nhé.
+- **Yuki:** Nhúng khoảng bao lâu thế?
+- **Lan:** Khoảng 5 giây là được rồi. Đừng nhúng lâu mà đặt ngay lên đĩa nhé. Sau đó cuốn rau và tôm đúng như tớ làm ấy.
+- **Yuki:** Chà, làm đẹp quá đi! Cuối cùng chấm nước sốt rồi ăn nhỉ. Trông ngon quá!
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng chủ đề Hướng dẫn từng bước, Chỉ đường & Ẩm thực (*Irodori E1* Bài 6–7 + Minna 34)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **混ぜる** | `まぜる` | HỖN | trộn đều | 卵（たまご）と砂糖（さとう）を混（ま）ぜる *(trộn trứng với đường)* |
+| 2 | **ゆでる** | `ゆでる` | - | luộc | お湯（ゆ）で野菜（やさい）をゆでる *(luộc rau bằng nước sôi)* |
+| 3 | **焼く** | `やく` | THIÊU | nướng, rán áp chảo | フライパンで肉（にく）を焼（や）く *(áp chảo thịt bằng chảo)* |
+| 4 | **炒める** | `いためる` | SAO | xào | 野菜（やさい）を強火（つよび）で炒（いた）める *(xào rau trên lửa lớn)* |
+| 5 | **巻く** | `まく` | QUYỂN | cuốn, cuộn | のりでご飯（はん）を巻（ま）く *(cuộn cơm bằng rong biển)* |
+| 6 | **真っ直ぐ行く** | `まっすぐいく` | CHÂN TRỰC HÀNH | đi thẳng | この道（みち）を真（ま）っ直（す）ぐ行（い）く *(đi thẳng con đường này)* |
+| 7 | **角を曲がる** | `かどをまがる` | GIÁC KHÚC | rẽ ở góc đường | 二（ふた）つ目（め）の角（かど）を右（みぎ）へ曲（ま）がる *(rẽ phải ở góc thứ 2)* |
+| 8 | **交差点** | `こうさてん` | GIAO XOA ĐIỂM | ngã tư | 交差点（こうさてん）を渡（わた）る *(băng qua ngã tư)* |
+| 9 | **信号** | `しんごう` | TÍN HIỆU | đèn giao thông | 信号（しんごう）を左（ひだり）へ曲（ま）がる *(rẽ trái ở đèn giao thông)* |
+| 10 | **突き当たり** | `つきあたり` | ĐỘT ĐƯƠNG | cuối đường (ngõ cụt/ngã ba chữ T) | 突（つ）き当（あ）たりを右（みぎ）へ行（い）く *(đến cuối đường rẽ phải)* |
+| 11 | **おすすめ** | `おすすめ` | - | món gợi ý, đề xuất | この店（みせ）のおすすめは何（なん）ですか *(món đặc trưng/gợi ý của quán là gì?)* |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **贈り物** | `おくりもの` | TẶNG VẬT | một món quà |
-| 2 | **ご主人** | `ごしゅじん` | CHỦ NHÂN | chồng (của bạn, cô ấy) |
-| 3 | **乗り物** | `のりもの` | THỪA VẬT | xe cộ |
-| 4 | **着物** | `きもの` | TRƯỚC VẬT | kimono, Trang phục truyền thống Nhật Bản |
-| 5 | **下着** | `したぎ` | HẠ TRƯỚC | đồ lót |
-| 6 | **忘れ物** | `わすれもの` | VONG VẬT | Bài viết bị mất, điều gì đó bị lãng quên |
-| 7 | **見物** | `けんぶつ` | KIẾN VẬT | tham quan |
-| 8 | **沸く** | `わく` | PHÍ | đun sôi, làm nóng |
-| 9 | **おつり** | `おつり` | - | thay đổi, số tiền còn lại được trả lại cho người mua |
-| 10 | **暖房** | `だんぼう` | NOÃN PHÒNG | sưởi ấm |
-| 11 | **エスカレーター** | `エスカレーター` | - | thang cuốn |
-| 12 | **ジャム** | `ジャム` | - | mứt |
-| 13 | **汽車** | `きしゃ` | KHÍ XA | tàu (hơi nước) |
-| 14 | **森** | `もり` | SÂM | rừng |
-| 15 | **サンダル** | `サンダル` | - | dép |
-| 16 | **いくら～ても** | `いくら～ても` | - | dù người ta có thể bao nhiêu ~ |
-| 17 | **迎える** | `むかえる` | NGHÊNH | chào đón, gặp gỡ, chào hỏi |
-| 18 | **彼ら** | `かれら` | BỈ | họ (thường là nam giới) |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **野** | **DÃ** | 11 | `や, しょ` | `の, の-` | Đồng bằng, cánh đồng, mộc mạc, cuộc sống dân sự |
-| **物** | **VẬT** | 8 | `ぶつ, もつ` | `もの, もの-` | Vật, vật chất |
-| **着** | **TRƯỚC** | 12 | `ちゃく, じゃく` | `き.る, -ぎ, き.せる, -き.せ, つ.く, つ.ける` | Don, Đến, Mặc, Quầy Mua Quần Áo |
-| **主** | **CHỦ** | 5 | `しゅ, す, しゅう` | `ぬし, おも, あるじ` | Chủ, Chính |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 17. ～ように (Để đạt trạng thái / khả năng)
-- **Công thức:** `V-khả năng / V-ない / Tự động từ` + `ように`
-- **Chức năng:** Diễn tả mục đích là một trạng thái hoặc năng lực không thể dùng ý chí thực hiện ngay lập tức (thường đi với động từ khả năng, phủ định).
-- **Ví dụ:**
-  1. 後ろの席の人にも聞こえるように、大きい声で話しました。
-     *(Tôi đã nói giọng to để người ngồi hàng ghế sau cũng có thể nghe thấy.)*
-  2. 忘れないように、スマホにメモしておきます。
-     *(Tôi sẽ ghi chú vào điện thoại để không bị quên.)*
+| **焼** | **THIÊU** | `しょう` | `やく・やける` | 焼く（やく）*(nướng)* · 焼肉（やきにく）*(thịt nướng)* |
+| **角** | **GIÁC** | `かく` | `かど・つの` | 角（かど）*(góc đường)* · 三角（さんかく）*(hình tam giác)* |
+| **交** | **GIAO** | `こう` | `まじわる・まぜる` | 交差点（こうさてん）*(ngã tư)* · 交通（こうつう）*(giao thông)* |
+| **信** | **TÍN** | `しん` | `-` | 信号（しんごう）*(đèn giao thông)* · 信じる（しんじる）*(tin tưởng)* |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 3.1. Bộ khung 4 bước Giải thích hướng dẫn / Quy trình (Nấu ăn, sử dụng máy móc)
+Để hướng dẫn ai đó làm một việc gì thật mạch lạc ở trình độ N4, hãy ghép khung sau:
+1. **Bước 1 (`まず`):** `まず、～て／～てください。` *(Trước hết, hãy làm ~)*
+2. **Bước 2 (`～たあとで`):** `～たあとで、～てください。` *(Sau khi làm xong bước 1, hãy làm bước 2)*
+3. **Lưu ý quan trọng (`～ないで` / `～とおりに`):** `～ないで、～てください。` *(Đừng làm X mà hãy làm Y)* · `私（わたし）がやるとおりに～てください。` *(Hãy làm đúng như tôi làm)*
+4. **Bước cuối (`最後（さいご）に`):** `最後（さいご）に、～たら出来上（できあ）がりです！` *(Cuối cùng, làm ~ là hoàn thành!)*
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+### 3.2. Bộ khung Chỉ đường chuẩn *Irodori E1* Bài 6 (`～を真っ直ぐ行って、～を曲がると…`)
+- **Cấu trúc vàng:** `この道（みち）を真（ま）っ直（す）ぐ行（い）って、` → `二（ふた）つ目（め）の信号（しんごう）を右（みぎ）へ曲（ま）がると、` → `左側（ひだりがわ）にあります。`
+- **Lưu ý trợ từ khi chỉ đường:**
+  - Đi qua / rẽ ở / băng qua một điểm → luôn dùng trợ từ **`を`** (`道を行く`, `角を曲がる`, `橋を渡る`, `交差点を渡る`).
+  - Hướng rẽ (trái / phải) → dùng **`に`** hoặc **`へ`** (`右に曲がる / 左へ曲がる`).
 
-1. **Ôn lại:** `起こす`
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng nhầm trợ từ `で` thay vì `を` khi nói "rẽ ở góc đường / băng qua ngã tư": Sai `角で右に曲がる` → Đúng: **`角を右に曲がる`** / **`交差点を渡る`**.
+
+### 3.3. Drill thực hành nhanh (6 câu)
+
+Hoàn thành các câu hướng dẫn và chỉ đường sau:
+1. Trước hết hãy rửa rau, sau khi rửa xong thì cắt nhỏ.
+2. Sau khi trộn trứng với sữa, hãy rán bằng chảo.
+3. Đừng cho muối mà hãy chấm nước tương rồi ăn nhé.
+4. Đi thẳng con đường này, sau đó rẽ trái ở đèn giao thông thứ hai.
+5. Băng qua ngã tư thì bưu điện nằm ở bên tay phải. (`～と、～があります`)
+6. Món gợi ý của nhà hàng này là gì vậy ạ?
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おこす** · Hán–Việt: **KHỞI** — Nghĩa: **đánh thức (ai đó) dậy**
-</details>
+<summary>Xem đáp án Drill</summary>
 
-2. **Ôn lại:** `開く`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひらく** · Hán–Việt: **KHAI** — Nghĩa: **mở, tổ chức (một sự kiện)**
-</details>
+1. まず野菜（やさい）を洗（あら）って、洗（あら）ったあとで細（こま）かく切（き）ってください。
+2. 卵（たまご）と牛乳（ぎゅうにゅう）を混（ま）ぜたあとで、フライパンで焼（や）いてください。
+3. 塩（しお）を入（い）れないで、しょうゆをつけて食（た）べてください。
+4. この道（みち）を真（ま）っ直（す）ぐ行（い）って、二（ふた）つ目（め）の信号（しんごう）を左（ひだり）へ曲（ま）がってください。
+5. 交差点（こうさてん）を渡（わた）ると、右側（みぎがわ）に郵便局（ゆうびんきょく）があります。
+6. このレストランのおすすめは何（なん）ですか。
 
-3. **Ôn lại:** `決まる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập, đã sửa (v.i.)**
-</details>
-
-4. **Ôn lại:** `食事`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょくじする** · Hán–Việt: **THỰC SỰ** — Nghĩa: **bữa ăn**
-</details>
-
-5. **Ôn lại:** `美術館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **びじゅつかん** · Hán–Việt: **MỈ THUẬT QUÁN** — Nghĩa: **phòng trưng bày nghệ thuật, bảo tàng nghệ thuật**
-</details>
-
-6. **Ôn lại:** `旅館`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りょかん** · Hán–Việt: **LỮ QUÁN** — Nghĩa: **một quán trọ Nhật Bản**
-</details>
-
-7. **Ôn lại:** `大体`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **だいたい** · Hán–Việt: **ĐẠI THỂ** — Nghĩa: **xấp xỉ, trong hầu hết các trường hợp, nói chung, bắt đầu bằng (giống như もともと)**
-</details>
-
-8. **Ôn lại:** `字`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じ** · Hán–Việt: **TỰ** — Nghĩa: **thư, nhân vật**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `贈り物`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おくりもの** · Hán–Việt: **TẶNG VẬT** — Nghĩa: **một món quà**
-</details>
-
-2. **Việt → Nhật:** *chồng (của bạn, cô ấy)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ご主人** (`ごしゅじん`) · Hán–Việt: **CHỦ NHÂN**
-</details>
-
-3. **Nhật → Việt:** `乗り物`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **のりもの** · Hán–Việt: **THỪA VẬT** — Nghĩa: **xe cộ**
-</details>
-
-4. **Việt → Nhật:** *kimono, Trang phục truyền thống Nhật Bản*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **着物** (`きもの`) · Hán–Việt: **TRƯỚC VẬT**
-</details>
-
-5. **Nhật → Việt:** `下着`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **したぎ** · Hán–Việt: **HẠ TRƯỚC** — Nghĩa: **đồ lót**
-</details>
-
-6. **Việt → Nhật:** *Bài viết bị mất, điều gì đó bị lãng quên*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **忘れ物** (`わすれもの`) · Hán–Việt: **VONG VẬT**
-</details>
-
-7. **Nhật → Việt:** `見物`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんぶつ** · Hán–Việt: **KIẾN VẬT** — Nghĩa: **tham quan**
-</details>
-
-8. **Việt → Nhật:** *đun sôi, làm nóng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **沸く** (`わく`) · Hán–Việt: **PHÍ**
-</details>
-
-9. **Nhật → Việt:** `おつり`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おつり** — Nghĩa: **thay đổi, số tiền còn lại được trả lại cho người mua**
-</details>
-
-10. **Việt → Nhật:** *sưởi ấm*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **暖房** (`だんぼう`) · Hán–Việt: **NOÃN PHÒNG**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **野** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DÃ** · On: `や, しょ` · Kun: `の, の-` · Nghĩa: **Đồng bằng, cánh đồng, mộc mạc, cuộc sống dân sự**
-</details>
-
-2. Chữ **物** (8 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VẬT** · On: `ぶつ, もつ` · Kun: `もの, もの-` · Nghĩa: **Vật, vật chất**
-</details>
-
-3. Chữ **着** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRƯỚC** · On: `ちゃく, じゃく` · Kun: `き.る, -ぎ, き.せる, -き.せ, つ.く, つ.ける` · Nghĩa: **Don, Đến, Mặc, Quầy Mua Quần Áo**
-</details>
-
-4. Chữ **主** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHỦ** · On: `しゅ, す, しゅう` · Kun: `ぬし, おも, あるじ` · Nghĩa: **Chủ, Chính**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Luyện Nói hướng dẫn từng bước (30p):** Chọn 1 trong 2 chủ đề và nói liên tục 1.5–2 phút theo khung 4 bước (Mục 3.1):
+  - *Chủ đề A:* Hướng dẫn cách nấu 1 món ăn đơn giản (mì gói, trứng rán, phở cuốn...).
+  - *Chủ đề B:* Chỉ đường từ nhà ga gần nhất về nhà bạn (hoặc quán ăn yêu thích).
+- **Nghe & Đọc *Irodori E1* Bài 6–7 (25p):** Luyện nghe chỉ đường trên bản đồ và cách gọi món/hỏi món đặc trưng ở quán ăn Nhật.
+- **Hệ thống hóa (25p):** Ôn nhanh các thể liên kết tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md), thêm cụm từ chỉ đường & nấu ăn vào [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md) và ghi lỗi sai trợ từ `を / で` khi chỉ đường vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài Nói / Viết Hướng dẫn từng bước</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 92.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm đoạn hướng dẫn từng bước (nấu ăn hoặc chỉ đường) tôi viết bên dưới:
+1. Kiểm tra tính mạch lạc của các từ nối trình tự (まず、～たあとで、～ないで、～とおりに、最後に).
+2. Kiểm tra trợ từ chỉ đường (を / に / へ) nếu là bài chỉ đường, hoặc động từ nấu ăn nếu là bài nấu ăn.
+3. Gợi ý bản sửa tự nhiên như người bản xứ và giải thích bằng tiếng Việt (không dùng Romaji).
+Bài của tôi:
+[Dán đoạn hướng dẫn của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 二（ふた）つ目（め）の角（かど）（　　）右（みぎ）へ曲（ま）がってください。
+   A. で　B. を　C. に　D. が
+2. 野菜（やさい）を（　　）あとで、肉（にく）と一緒（いっしょ）に炒（いた）めます。
+   A. 切（き）る　B. 切（き）って　C. 切（き）った　D. 切（き）らない
+3. あの信号（しんごう）を左（ひだり）へ曲（ま）がる（　　）、すぐ左側（ひだりがわ）にコンビニがあります。
+   A. と　B. ながら　C. あとで　D. ないで
+4. 砂糖（さとう）を入れすぎ（　　）、少（すこ）しだけ入（い）れてください。
+   A. なくて　B. ないで　C. ないと　D. なかった
+5. お湯（ゆ）でパスタを１０分（ぷん）ぐらい（　　）ください。
+   A. 焼（や）いて　B. 炒（いた）めて　C. ゆでて　D. 巻（ま）いて
+
+<details>
+<summary>Xem đáp án Mini-Test</summary>
+
+1. **B. を** (`角を右へ曲がる`: rẽ phải ở góc đường)
+2. **C. 切った** (`V-た あとで`)
+3. **A. と** (`～と、～があります`: hễ rẽ trái ở đèn giao thông kia thì sẽ thấy ngay...)
+4. **B. ないで** (`V-ないで`: đừng cho quá nhiều đường mà chỉ cho một chút thôi)
+5. **C. ゆでて** (`お湯でゆでる`: luộc bằng nước sôi)
+
 </details>
 
 ---

@@ -2,106 +2,121 @@
 
 [← Ngày 127–130](./buoi-54.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 133–136 →](./buoi-56.md)
 
-> **Mục tiêu trọng tâm:** **Đề thi thử N4 số 1** (*JLPT Official Workbook*, bấm giờ 115p) → Chấm & phân tích lỗi.
+> **Mục tiêu trọng tâm:** **Chiến dịch Đề thi thử N4 số 01 & 02** — Thi thử bấm giờ chuẩn phòng thi JLPT (đủ 3 phần + Audio MP3) tại [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → Chấm điểm, phân tích tận gốc từng câu sai và lập bản đồ điểm yếu.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p mỗi ngày)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] **Xả nhanh Anki đến hạn** (không học nhồi kiến thức mới trước giờ thi để giữ đầu óc tỉnh táo).
+- [ ] **Làm nóng 5 câu phản xạ tốc độ** (chuẩn bị nhịp độ cho phòng thi — 5 giây/câu):
+
+1. *Chọn từ đúng:* 窓が（開いています / 開けています）。
+<details>
+<summary>Xem đáp án</summary>
+**窓が開いています。** (`まどが あいています` — Tự động từ + `ている` chỉ trạng thái cửa đang mở).
+</details>
+
+2. *Chọn trợ từ đúng:* 私は兄（に / を）パソコンを壊されました。
+<details>
+<summary>Xem đáp án</summary>
+**私は兄にパソコンを壊されました。** (`に` chỉ tác nhân gây ra hành động bị động).
+</details>
+
+3. *Phân biệt:* `病院` (`びょういん`) và `美容院` (`びよういん`) nghĩa là gì?
+<details>
+<summary>Xem đáp án</summary>
+**病院** (`びょういん`): bệnh viện · **美容院** (`びよういん`): tiệm làm tóc / thẩm mỹ viện.
+</details>
+
+4. *Chọn dạng đúng:* 社長はもう（お帰りになりました / お帰りしました）か。
+<details>
+<summary>Xem đáp án</summary>
+**社長はもうお帰りになりましたか。** (Tôn kính ngữ dùng cho Giám đốc).
+</details>
+
+5. *Mẹo Nghe hiểu:* Khi câu hỏi là `女の人はこのあと、まず何をしますか` (*Người nữ ngay sau đây TRƯỚC TIÊN sẽ làm gì?*), cần đặc biệt chú ý từ khóa nào?
+<details>
+<summary>Xem đáp án</summary>
+Chú ý các từ chỉ trình tự và đổi ý ở cuối hội thoại: **`まず`** (trước tiên), **`その前に`** (trước đó), **`やっぱり`** (suy đi tính lại thì...), **`じゃあ、そうします`** (vậy tôi làm thế).
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 1: Thiết lập Phòng thi Giả lập Chuẩn JLPT N4 (15p)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+Trước khi bấm giờ làm bài, hãy chuẩn bị đúng chuẩn như đi thi thật:
+- [ ] Tắt toàn bộ thông báo điện thoại, để chế độ máy bay (chỉ giữ đồng hồ bấm giờ và file Audio MP3).
+- [ ] Chuẩn bị giấy nháp, bút chì và đồng hồ đếm ngược.
+- [ ] Mở sẵn link đề thi trong [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
+  - **Ngày 131:** [Đề thi thử N4 số 01](../10_Mock_Exams/de-thi-thu-n4-so-01.md)
+  - **Ngày 132:** [Đề thi thử N4 số 02](../10_Mock_Exams/de-thi-thu-n4-so-02.md)
+
+### Bảng phân bổ thời gian chuẩn phòng thi JLPT N4
+
+| Phần thi | Thời gian bấm giờ | Chiến thuật phân bổ phút |
+| :--- | :---: | :--- |
+| **1. Kiến thức ngôn ngữ — Từ vựng (`文字・語彙`)** | **25 phút** | Mỗi câu tối đa 30–40 giây. Câu nào không biết, khoanh tạm rồi đi tiếp, tuyệt đối không sa lầy. |
+| **2. Ngữ pháp & Đọc hiểu (`文法・読解`)** | **55 phút** | Ngữ pháp làm gọn trong **15–18 phút** (kể cả bài điền đoạn văn). Dành trọn **35–40 phút** cho Đọc hiểu (đọc câu hỏi trước → định vị đoạn → đọc kỹ câu chứa đáp án). |
+| **3. Nghe hiểu (`聴解`)** | **35 phút** | Mở Audio MP3 chạy liền 1 mạch **KHÔNG DỪNG, KHÔNG TUA LẠI**. Vừa nghe vừa ghi chú nhanh bằng ký hiệu/số/từ khóa (người nam `男`, người nữ `女`, thời gian, hành động). |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 2: Thi thử Bấm giờ thật — Đề số 01 (Ngày 131) & Đề số 02 (Ngày 132) (115p/đề)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+- [ ] **Ngày 131:** Làm trọn vẹn **[Đề thi thử N4 số 01](../10_Mock_Exams/de-thi-thu-n4-so-01.md)** đủ 3 phần trong 115 phút liên tục (nghỉ giữa các phần tối đa 5 phút).
+- [ ] **Ngày 132:** Làm trọn vẹn **[Đề thi thử N4 số 02](../10_Mock_Exams/de-thi-thu-n4-so-02.md)** đủ 3 phần trong 115 phút liên tục.
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+> ⚠️ **Kỷ luật sắt:** Không tra từ điển, không mở tài liệu, không tua lại Audio. Đề số 01 & 02 là **thước đo chẩn đoán thực lực thật** — điểm thấp ở bước này là cực kỳ quý giá vì giúp bạn thấy rõ lỗ hổng trước kỳ thi thật!
 
-1. **Ôn lại:** `競争`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きょうそう** · Hán–Việt: **CẠNH TRANH** — Nghĩa: **cuộc thi**
-</details>
-
-2. **Ôn lại:** `うん`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うん** — Nghĩa: **vâng (thân mật), được rồi (ok)**
-</details>
-
-3. **Ôn lại:** `寺`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **てら** · Hán–Việt: **TỰ** — Nghĩa: **Chùa Phật giáo**
-</details>
-
-4. **Ôn lại:** `けんかする`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けんかする** — Nghĩa: **cãi nhau**
-</details>
-
-5. **Ôn lại:** `柔道`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じゅうどう** · Hán–Việt: **NHU ĐẠO** — Nghĩa: **judo**
-</details>
-
-6. **Ôn lại:** `水道`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **すいどう** · Hán–Việt: **THỦY ĐẠO** — Nghĩa: **dịch vụ cấp nước, đường nước**
-</details>
-
-7. **Ôn lại:** `気持ち`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きもち** · Hán–Việt: **KHÍ TRÌ** — Nghĩa: **cảm giác, tâm trạng**
-</details>
-
-8. **Ôn lại:** `お金持ち`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かねもち; おかねもち** · Hán–Việt: **KIM TRÌ** — Nghĩa: **người giàu**
-</details>
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 3: Chấm điểm & Phân loại Tận gốc 4 Loại Lỗi sai (60p/đề)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+Sau khi hết giờ, mở phần đáp án để chấm điểm thô và điền vào bảng theo dõi cá nhân:
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+| Đề thi | Từ vựng (`%`) | Ngữ pháp (`%`) | Đọc hiểu (`%`) | Nghe hiểu (`%`) | Tổng (`%`) | Thời gian dư/thiếu |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Đề số 01** | `___%` | `___%` | `___%` | `___%` | `___%` | `___ phút` |
+| **Đề số 02** | `___%` | `___%` | `___%` | `___%` | `___%` | `___ phút` |
+
+**Với MỖI câu sai (và cả câu đoán mò trúng), hãy dán nhãn 1 trong 4 nguyên nhân gốc:**
+1. **`[LỖI TỪ VỰNG / KANJI]`** — Không biết từ đó hoặc đọc nhầm trường âm/biến âm. → *Cách vá:* Tạo ngay thẻ Anki mới kèm ví dụ câu.
+2. **`[LỖI NGỮ PHÁP / CHIA THỂ]`** — Nhầm Tự/Tha động từ, nhầm `そう/よう/らしい`, nhầm Kính ngữ, sai bài ghép sao (`★`). → *Cách vá:* Mở ngay [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) và [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) đọc lại ngay lập tức.
+3. **`[LỖI ĐỌC HIỂU]`** — Hiểu sai câu hỏi phủ định (`正しくないもの`), bị lừa bởi bẫy đối lập (`しかし・ところが`), hoặc thiếu giờ nên đọc lướt. → *Cách vá:* Gạch chân đúng câu chứa đáp án trong bài đọc để thấy rõ vì sao 3 phương án kia sai.
+4. **`[LỖI NGHE HIỂU]`** — Không bắt kịp tốc độ, bị lừa bởi câu nói đổi ý ở cuối, hoặc nghe lướt mất dạng rút gọn (`～ちゃう`, `～とく`, `～てる`).
+
+---
+
+## Bước 4: Mổ xẻ Kỹ năng Nghe hiểu & Đọc hiểu từ Đề vừa làm (40p/đề)
+
+- [ ] **Xử lý câu Nghe sai (25p):** Với các câu Nghe hiểu bị sai trong Đề 01 & 02:
+  1. Nghe lại 1 lần không nhìn kịch bản (xem có tự nhận ra bẫy không).
+  2. Mở Script/giải thích, khoanh tròn đúng **từ khóa chốt đáp án** và **từ khóa bẫy**.
+  3. **Shadowing lại đúng các đoạn nghe sai đó 3–5 lần** để tai quen hẳn tốc độ và cách nối âm.
+- [ ] **Xử lý bài Đọc sai (15p):** Đọc to thành tiếng 1 đoạn văn trung văn/trường văn mà bạn làm sai hoặc tốn thời gian nhất, xác định rõ chủ ngữ – vị ngữ của các câu dài có mệnh đề định ngữ.
+
+---
+
+## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Phân tích Chuyên sâu (25p)
+
+- [ ] Ghi toàn bộ lỗi sai của Đề số 01 & 02 vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) theo đúng 4 nhãn ở Bước 3.
+- [ ] Chốt **TOP 3 điểm yếu lớn nhất** của bạn sau 2 đề đầu tiên để dành trọn Ngày 133–136 vá sạch chúng!
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>🤖 Bấm mở để copy Prompt AI phân tích câu sai Đề thi thử N4 số 01 & 02</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 131–132.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là chuyên gia luyện thi JLPT N4. Mình vừa làm xong Đề thi thử N4 số 01 và số 02.
+Dưới đây là điểm số từng phần và danh sách các câu mình làm sai (kèm đáp án mình đã chọn và đáp án đúng):
+[Dán điểm số và các câu sai của bạn vào đây]
+
+Hãy giúp mình:
+1. Giải thích cặn kẽ vì sao đáp án đúng là đúng và vì sao lựa chọn của mình bị dính bẫy (chỉ dùng tiếng Việt và tiếng Nhật Kanji/Kana, KHÔNG dùng Romaji).
+2. Chỉ ra 3 lỗ hổng kiến thức lớn nhất mình cần ưu tiên vá ngay trong 4 ngày tới.
+3. Tạo thêm cho mình 5 câu luyện tập tương tự đúng vào 3 lỗ hổng đó để mình kiểm tra lại ngay.
 ```
+
 </details>
 
 ---

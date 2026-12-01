@@ -2,242 +2,185 @@
 
 [← Ngày 79](./buoi-07.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 81 →](./buoi-09.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 28 (**Ngày B**) — Nói 90s giải thích lý do chọn công việc/sở thích + *Irodori E1* Bài 2–3.
+> **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 28 (Ngày B): Luyện nói liền mạch **90 giây** giải thích lý do chọn công việc / sở thích bằng `～し、～し` và thực hành nghe–nói tình huống giao tiếp theo *Irodori Elementary 1 — Bài 2 & Bài 3*.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **17 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành 100% thẻ Anki đến hạn (từ vựng & Kanji Bài 28).
+- [ ] Nhẩm lại phân biệt nhanh: `～し、～し、それに～` (thêm lý do) vs `～し、～し、それで～` (dẫn ra kết quả).
+- [ ] Phản xạ 5 câu Việt → Nhật từ Ngày 79:
 
----
+1. Tôi vừa nghe nhạc vừa dọn dẹp phòng.
+2. Cửa hàng này vừa rẻ, lại vừa gần nhà ga nên lúc nào cũng đông.
+3. Anh ấy vừa chăm chỉ, lại vừa nói được tiếng Nhật nữa.
+4. Tôi vừa đi làm thêm vừa theo học tại trường tiếng Nhật.
+5. Hôm nay trời vừa lạnh, hơn nữa lại có mưa, vì thế tôi không ra ngoài.
 
-## 2. Kiến thức Trọng tâm (17 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **床屋** | `とこや` | SÀNG ỐC | tiệm cắt tóc (cửa hàng) |
-| 2 | **屋上** | `おくじょう` | ỐC THƯỢNG | mái nhà |
-| 3 | **思う** | `おもう` | TƯ | suy nghĩ, cảm nhận |
-| 4 | **住所** | `じゅうしょ` | TRÚ SỞ | địa chỉ, nơi cư trú |
-| 5 | **思い出す** | `おもいだす` | TƯ XUẤT | nhớ lại |
-| 6 | **植える** | `うえる` | THỰC | trồng |
-| 7 | **皆** | `みな` | GIAI | mọi người |
-| 8 | **砂** | `すな` | SA | cát |
-| 9 | **夢** | `ゆめ` | MỘNG | một giấc mơ |
-| 10 | **ビル** | `ビル` | - | (viết tắt) tòa nhà |
-| 11 | **間** | `あいだ` | GIAN | không gian, khoảng |
-| 12 | **泣く** | `なく` | KHẮP | khóc |
-| 13 | **規則** | `きそく` | QUY TẮC | quy tắc, quy định |
-| 14 | **踏む** | `ふむ` | ĐẠP | giẫm lên |
-| 15 | **考える** | `かんがえる` | KHẢO | suy nghĩ (về), để xem xét |
-| 16 | **つもり** | `つもり` | - | ý định, kế hoạch |
-| 17 | **レポート; リポート** | `レポート; リポート` | - | báo cáo |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **思** | **TƯ** | 9 | `し` | `おも.う, おもえら.く, おぼ.す` | Hãy suy nghĩ |
-| **住** | **TRÚ** | 7 | `じゅう, ぢゅう, ちゅう` | `す.む, す.まう, -ず.まい` | Ở, Cư trú, Sống |
-| **屋** | **ỐC** | 9 | `おく` | `や` | Mái nhà, Nhà cửa, Cửa hàng, Đại lý |
-| **質** | **CHẤT** | 15 | `しつ, しち, ち` | `たち, ただ.す, もと, わりふ` | Chất, Phẩm chất, Vật chất, Tính khí |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 3. ～ながら (Vừa làm A vừa làm B)
-- **Công thức:** `V-ます (bỏ ます)` + `ながら` + `V2`
-- **Chức năng:** Diễn tả cùng một chủ thể thực hiện đồng thời hai hành động; hành động chính nằm ở vế sau (`V2`).
-- **Ví dụ:**
-  1. 音楽を聴きながら、ジョギングをするのが好きです。
-     *(Tôi thích vừa nghe nhạc vừa chạy bộ.)*
-  2. コーヒーを飲みながら、来週の予定について話しましょう。
-     *(Chúng ta hãy vừa uống cà phê vừa nói về lịch trình tuần sau nhé.)*
-
-### 4. ～し、～し (Liệt kê nhiều lý do hoặc đặc điểm)
-- **Công thức:** `V/Aい/Aな・N(だ) [Thể thông thường]` + `し`
-- **Chức năng:** Liệt kê từ hai lý do hoặc tính chất trở lên cùng chiều để đưa ra kết luận.
-- **Ví dụ:**
-  1. このレストランは安いし、美味しいし、駅からも近いです。
-     *(Nhà hàng này vừa rẻ, vừa ngon, lại còn gần nhà ga nữa.)*
-  2. 今日は雨も降っているし、寒いし、家でゆっくり休みましょう。
-     *(Hôm nay trời vừa mưa lại vừa lạnh, ở nhà nghỉ ngơi thong thả thôi.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `～会`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～かい** · Hán–Việt: **HỘI** — Nghĩa: **~ cuộc họp**
-</details>
+<summary>Xem đáp án phản xạ Bước 0</summary>
 
-2. **Ôn lại:** `機会`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きかい** · Hán–Việt: **CƠ HỘI** — Nghĩa: **cơ hội**
-</details>
+1. 音楽(おんがく)を聞(き)きながら、部屋(へや)を掃除(そうじ)します。
+2. この店(みせ)は安(やす)いし、駅(えき)からも近(ちか)いし、いつも込(こ)んでいます。
+3. 彼(かれ)はまじめだし、日本語(にほんご)も話(はな)せるんです。
+4. アルバイトをしながら、日本語学校(にほんごがっこう)に通(かよ)っています。
+5. 今日(きょう)は寒(さむ)いし、それに雨(あめ)も降(ふ)っています。それで、出(で)かけません。
 
-3. **Ôn lại:** `時代`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じだい** · Hán–Việt: **THỜI ĐẠI** — Nghĩa: **thời đại, thời kỳ**
-</details>
-
-4. **Ôn lại:** `会議室`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かいぎしつ** · Hán–Việt: **HỘI NGHỊ THẤT** — Nghĩa: **phòng họp**
-</details>
-
-5. **Ôn lại:** `再来週`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さらいしゅう** · Hán–Việt: **TÁI LAI CHU** — Nghĩa: **tuần sau tiếp theo**
-</details>
-
-6. **Ôn lại:** `説明`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せつめい** · Hán–Việt: **THUYẾT MINH** — Nghĩa: **giải thích**
-</details>
-
-7. **Ôn lại:** `明日`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あす** · Hán–Việt: **MINH NHẬT** — Nghĩa: **ngày mai**
-</details>
-
-8. **Ôn lại:** `花見`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はなみ** · Hán–Việt: **HOA KIẾN** — Nghĩa: **ngắm hoa anh đào**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `床屋`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とこや** · Hán–Việt: **SÀNG ỐC** — Nghĩa: **tiệm cắt tóc (cửa hàng)**
-</details>
-
-2. **Việt → Nhật:** *mái nhà*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **屋上** (`おくじょう`) · Hán–Việt: **ỐC THƯỢNG**
-</details>
-
-3. **Nhật → Việt:** `思う`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもう** · Hán–Việt: **TƯ** — Nghĩa: **suy nghĩ, cảm nhận**
-</details>
-
-4. **Việt → Nhật:** *địa chỉ, nơi cư trú*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **住所** (`じゅうしょ`) · Hán–Việt: **TRÚ SỞ**
-</details>
-
-5. **Nhật → Việt:** `思い出す`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おもいだす** · Hán–Việt: **TƯ XUẤT** — Nghĩa: **nhớ lại**
-</details>
-
-6. **Việt → Nhật:** *trồng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **植える** (`うえる`) · Hán–Việt: **THỰC**
-</details>
-
-7. **Nhật → Việt:** `皆`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みな** · Hán–Việt: **GIAI** — Nghĩa: **mọi người**
-</details>
-
-8. **Việt → Nhật:** *cát*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **砂** (`すな`) · Hán–Việt: **SA**
-</details>
-
-9. **Nhật → Việt:** `夢`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ゆめ** · Hán–Việt: **MỘNG** — Nghĩa: **một giấc mơ**
-</details>
-
-10. **Việt → Nhật:** *(viết tắt) tòa nhà*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ビル** (`ビル`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **思** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TƯ** · On: `し` · Kun: `おも.う, おもえら.く, おぼ.す` · Nghĩa: **Hãy suy nghĩ**
-</details>
-
-2. Chữ **住** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRÚ** · On: `じゅう, ぢゅう, ちゅう` · Kun: `す.む, す.まう, -ず.まい` · Nghĩa: **Ở, Cư trú, Sống**
-</details>
-
-3. Chữ **屋** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ỐC** · On: `おく` · Kun: `や` · Nghĩa: **Mái nhà, Nhà cửa, Cửa hàng, Đại lý**
-</details>
-
-4. Chữ **質** (15 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHẤT** · On: `しつ, しち, ち` · Kun: `たち, ただ.す, もと, わりふ` · Nghĩa: **Chất, Phẩm chất, Vật chất, Tính khí**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+Đọc to đoạn hội thoại theo phong cách *Irodori E1 Bài 2–3* (trò chuyện về thời tiết theo mùa và lý do chọn sở thích / công việc):
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **鈴木(すずき)：** ミンさん、日本(にほん)の季節(きせつ)の中(なか)でいつが一番(いちばん)好(す)きですか。
+> **ミン：** 私(わたし)は秋(あき)が一番(いちばん)好(す)きです。
+> **鈴木(すずき)：** どうして秋(あき)が好(す)きなんですか。
+> **ミン：** 涼(すず)しくて過(す)ごしやすいし、紅葉(こうよう)もきれいだし、それに果物(くだもの)もおいしいからです。
+> **鈴木(すずき)：** たしかにそうですね！秋(あき)はよく出(で)かけるんですか。
+> **ミン：** ええ、休(やす)みの日(ひ)はよくカメラを持(も)って散歩(さんぽ)しています。写真(しゃしん)を撮(と)りながら歩(ある)くのがとても楽(たの)しいんです。
+> **鈴木(すずき)：** すてきな趣味(しゅみ)ですね。今度(こんど)ぜひ写真(しゃしん)を見(み)せてください。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem bản dịch tiếng Việt</summary>
+
+- **Suzuki:** Minh ơi, trong các mùa ở Nhật bạn thích mùa nào nhất?
+- **Minh:** Tôi thích mùa thu nhất ạ.
+- **Suzuki:** Sao bạn lại thích mùa thu thế?
+- **Minh:** Bởi vì trời vừa mát mẻ dễ chịu, lá đỏ cũng đẹp, hơn nữa trái cây cũng ngon nữa ạ.
+- **Suzuki:** Đúng thật nhỉ! Mùa thu bạn có hay đi chơi ra ngoài không?
+- **Minh:** Vâng, ngày nghỉ tôi hay mang máy ảnh đi dạo. Vừa chụp ảnh vừa đi bộ rất vui ạ.
+- **Suzuki:** Sở thích thật tuyệt vời. Lần tới nhất định cho tôi xem ảnh nhé.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### A. 12 Cụm từ vựng mở rộng (Minna Bài 28 + Irodori E1 Bài 2–3)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| 1 | 季節(きせつ) | きせつ | QUÝ TIẾT | Mùa (trong năm) | 四(よっ)つの季節(きせつ) (Bốn mùa) |
+| 2 | 過(す)ごしやすい | すごしやすい | QUÁ | Dễ chịu, dễ sống | 涼(すず)しくて過(す)ごしやすい (Mát mẻ dễ chịu) |
+| 3 | 紅葉(こうよう) | こうよう | HỒNG DIỆP | Lá đỏ mùa thu | 紅葉(こうよう)を見(み)に行(い)く (Đi ngắm lá đỏ) |
+| 4 | 梅雨(つゆ) | つゆ | MAI VŨ | Mùa mưa (tháng 6 ở Nhật) | 梅雨(つゆ)の時期(じき) (Thời kỳ mùa mưa) |
+| 5 | 給料(きゅうりょう) | きゅうりょう | CẤP LIỆU | Tiền lương | 給料(きゅうりょう)がいい (Lương cao/tốt) |
+| 6 | ボーナス | ぼーなす | — | Tiền thưởng | ボーナスが出(で)る (Có tiền thưởng) |
+| 7 | 残業(ざんぎょう) | ざんぎょう | TÀN NGHIỆP | Tăng ca, làm thêm giờ | 残業(ざんぎょう)が少(すく)ない (Ít tăng ca) |
+| 8 | 経験(けいけん) | けいけん | KINH NGHIỆM | Kinh nghiệm | いい経験(けいけん)になる (Trở thành kinh nghiệm tốt) |
+| 9 | 雰囲気(ふんいき) | ふんいき | PHÂN VI KHÍ | Bầu không khí | 職場(しょくば)の雰囲気(ふんいき)がいい (Không khí nơi làm việc tốt) |
+| 10 | ストレス | すとれす | — | Căng thẳng, áp lực | ストレスがたまる (Bị tích tụ stress) |
+| 11 | リラックスします | りらっくすします | — | Thư giãn | お風呂(ふろ)でリラックスする (Thư giãn trong bồn tắm) |
+| 12 | たしかに | たしかに | — | Đúng thật là, quả thực | たしかにそうですね (Đúng thật là như vậy nhỉ) |
+
+### B. 4 Kanji N4 mục tiêu hôm nay
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- |
+| **季** | QUÝ | キ | — | 季節(きせつ) (mùa), 四季(しき) (bốn mùa) |
+| **節** | TIẾT | セツ | ふし | 季節(きせつ) (mùa), 調節(ちょうせつ) (điều chỉnh) |
+| **経** | KINH | ケイ | へ(る)・た(つ) | 経験(けいけん) (kinh nghiệm), 経済(けいざい) (kinh tế) |
+| **験** | NGHIỆM | ケン | — | 経験(けいけん) (kinh nghiệm), 試験(しけん) (kỳ thi) |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Mẫu câu chốt lý do đầy đủ: `～し、～し、それに～からです`
+
+- Khi trả lời câu hỏi `どうして～んですか` (Tại sao bạn chọn công việc / sở thích / mùa này?), nối chuỗi `～し、～し` kết thúc bằng **`からです`** sẽ tạo thành câu trả lời phỏng vấn / giao tiếp cực kỳ mạch lạc:
+  - どうしてこの会社(かいしゃ)を選(えら)んだんですか。
+  - → 給料(きゅうりょう)もいいし、残業(ざんぎょう)も少(すく)ないし、それに先輩(せんぱい)も親切(しんせつ)だからです。(Bởi vì lương tốt, ít tăng ca, hơn nữa các anh chị đi trước cũng thân thiện ạ.)
+
+### 2. Dùng `～し、～し` để từ chối khéo (Ngữ dụng học thực tế)
+
+- Người Nhật rất hay dùng `～し、～し` + bỏ lửng cuối câu (hoặc `ちょっと...`) để từ chối nhẹ nhàng mà không làm mất lòng đối phương:
+  - 今日(きょう)は仕事(しごと)も残(のこ)っているし、ちょっと疲(つか)れているし…。(Hôm nay tôi vẫn còn việc dở, lại hơi mệt nữa nên...)
+
+### 3. Lỗi người Việt hay sai
+
+1. **Lặp lại `から` sau mỗi vế `し`:** Nói `安(やす)いしから、おいしいしから` là SAI hoàn toàn! Chỉ đặt 1 chữ `からです` duy nhất ở cuối câu (hoặc kết thúc bằng `んです` mà không cần `から`).
+2. **Đọc sai âm `雰囲気(ふんいき)`:** Rất nhiều người đọc nhầm thành `ふいんき`. Cách đọc chuẩn từ điển là **`ふんいき`**.
+
+### 4. Bài tập Drill (6 câu)
+
+Hoàn thành các câu giải thích lý do chọn công việc / sở thích sau:
+
+1. どうしてこのアルバイトを選(えら)んだんですか。→ 家(いえ)から（近(ちか)い → ...）、（時給(じきゅう)もいい → ...）からです。
+2. どうして日本(にほん)で働(はたら)きたいんですか。→ 日本(にほん)の文化(ぶんか)が（好(す)き → ...）、いい経験(けいけん)に（なる → ...）からです。
+3. どうして夏(なつ)が嫌(きら)いなんですか。→ 暑(あつ)いし、（雨(あめ)も多(おお)い → ...）。
+4. 音楽(おんがく)を（聴(き)く → `ながら`）料理(りょうり)をすると、リラックスできます。
+5. 職場(しょくば)の（ふんいき → viết Kanji）がとてもいいです。
+6. Nối 2 ý thành 1 câu có `それで`: 昨日(きのう)は残業(ざんぎょう)があった / 電車(でんしゃ)も遅(おく)れた / 家(いえ)に着(つ)いたのは11時(じ)だった。
+
+<details>
+<summary>Xem đáp án Drill Bước 3</summary>
+
+1. 家(いえ)から**近(ちか)いし**、**時給(じきゅう)もいいし**（hoặc `時給(じきゅう)もいい`）からです。
+2. 日本(にほん)の文化(ぶんか)が**好(す)きだし**、いい経験(けいけん)に**なる**からです。
+3. 暑(あつ)いし、**雨(あめ)も多(おお)いんです**（hoặc `雨(あめ)も多(おお)いからです`）。
+4. 音楽(おんがく)を**聴(き)きながら**
+5. **雰囲気(ふんいき)**
+6. 昨日(きのう)は残業(ざんぎょう)もあったし、電車(でんしゃ)も遅(おく)れました。**それで**、家(いえ)に着(つ)いたのは11時(じ)でした。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe *Irodori Elementary 1* — Bài 2 & Bài 3 (30p):** Nghe hội thoại về thời tiết/mùa yêu thích (Bài 2) và nói về thị trấn/nơi sống (Bài 3). Ghi chép 5 tính từ/cụm từ miêu tả thời tiết và môi trường sống bạn thấy hay nhất.
+- **Thử thách Nói 90 giây (25p):** Bấm đồng hồ 90 giây, nói không dừng về chủ đề **"Lý do tôi chọn công việc / ngành học / sở thích hiện tại"**. Cấu trúc dàn ý:
+  1. Giới thiệu công việc/sở thích của bạn là gì.
+  2. Nêu 3 lý do bằng `～し、～し、それに～からです`.
+  3. Nêu 1 thói quen bạn làm song song bằng `Vながら`.
+  4. Kết luận mục tiêu tương lai.
+- **Viết & Chỉnh sửa (25p):** Chép lại bài nói 90 giây thành văn bản, đối chiếu lại [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md), [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md), [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) và ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài nói 90 giây (Bài 28 — Ngày B)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 80.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giám khảo luyện nói JLPT N4. Dưới đây là bản chép bài nói 90 giây của tôi về lý do chọn công việc/sở thích:
+1. Kiểm tra tính mạch lạc khi dùng ～し、～し、それに、それで và ～ながら.
+2. Chỉ ra các chỗ diễn đạt còn mang tư duy tiếng Việt và gợi ý cách nói tự nhiên kiểu Nhật (có Furigana).
+3. Đặt 2 câu hỏi nối tiếp (follow-up questions) như trong phỏng vấn để tôi tập phản xạ.
+Bài nói của tôi: [Dán nội dung vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. どうしてこのアパートに決(き)めたんですか。→ 駅(えき)から近(ちか)いし、部屋(へや)も（　　）からです。
+   - A. きれい　B. きれいな　C. きれいだ　D. きれいで
+2. すみません、今日(きょう)はちょっと用事(ようじ)もあるし、頭(あたま)も（　　）し…。
+   - A. 痛(いた)い　B. 痛(いた)いだ　C. 痛(いた)くて　D. 痛(いた)く
+3. 日本(にほん)で働(はたら)くのは大変(たいへん)ですが、いい（　　）になります。
+   - A. 景色(けしき)　B. 経験(けいけん)　C. 季節(きせつ)　D. 給料(きゅうりょう)
+4. Cách đọc đúng của từ `雰囲気` là gì?
+   - A. ふいんき　B. ふんいき　C. ぶんいき　D. ぷんいき
+5. Chọn câu tự nhiên nhất khi nói "Tôi vừa làm bài tập vừa uống trà":
+   - A. 宿題(しゅくだい)をしながら、お茶(ちゃ)を飲(の)みます。
+   - B. お茶(ちゃ)を飲(の)みながら、宿題(しゅくだい)をします。
+   - C. お茶(ちゃ)を飲(の)んでながら、宿題(しゅくだい)をします。
+   - D. お茶(ちゃ)を飲(の)むながら、宿題(しゅくだい)をします。
+
+<details>
+<summary>Xem đáp án Mini-Test Bước 5</summary>
+
+1. **C. きれいだ** (`きれい` là Tính từ đuôi `な` → `きれいだからです`)
+2. **A. 痛(いた)い** (Tính từ đuôi `い` + `し` giữ nguyên, không thêm `だ`)
+3. **B. 経験(けいけん)** ("Trở thành một kinh nghiệm tốt")
+4. **B. ふんいき**
+5. **B. お茶(ちゃ)を飲(の)みながら、宿題(しゅくだい)をします。** (Làm bài tập là hành động chính đứng sau `ながら`, uống trà là hành động phụ đi kèm)
+
 </details>
 
 ---

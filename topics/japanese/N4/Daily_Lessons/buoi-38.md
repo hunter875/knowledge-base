@@ -2,232 +2,187 @@
 
 [← Ngày 109](./buoi-37.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 111 →](./buoi-39.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 43 (**Ngày B**) — Miêu tả cảm nhận bề ngoài + *Irodori E2* Bài 3–4.
+> **Mục tiêu trọng tâm:** Minna Bài 43 (**Ngày B**) — Miêu tả cảm nhận bề ngoài + *Irodori Elementary 2* Bài 3–4.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **16 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Xử lý hết 100% thẻ **Anki** đến hạn (kiểm tra kỹ các cặp tự động từ Bài 43: `増える・減る`, `上がる・下がる`, `切れる・取れる・落ちる`).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật dưới đây trước khi mở đáp án.
 
----
+### Phản xạ nhanh Việt → Nhật (Ôn Bài 43 Ngày A)
 
-## 2. Kiến thức Trọng tâm (16 từ · 4 Kanji)
+1. Quả táo này trông có vẻ rất ngọt nhỉ.
+2. Chiếc túi này trông có vẻ hơi nặng, tôi xách hộ bạn nhé?
+3. Hôm nay trông anh Tanaka có vẻ không có thời gian lắm.
+4. Tôi ra máy bán hàng tự động mua nước một chút rồi quay lại ngay.
+5. Dây giày của bạn sắp tuột ra rồi kìa.
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **試験** | `しけん` | THÍ NGHIỆM | một kỳ thi |
-| 2 | **退院** | `たいいんする` | THOÁI VIỆN | rời bệnh viện |
-| 3 | **経験** | `けいけんする` | KINH NGHIỆM | kinh nghiệm |
-| 4 | **入院** | `にゅういんする` | NHẬP VIỆN | nhập viện |
-| 5 | **～町** | `～ちょう` | ĐINH | thị trấn ~ |
-| 6 | **坂** | `さか` | PHẲNG | sườn dốc, đồi |
-| 7 | **訪ねる** | `たずねる` | PHỎNG | đến thăm |
-| 8 | **季節** | `きせつ` | QUÍ TIẾT | mùa (liên quan đến thời tiết) |
-| 9 | **お祝い** | `おいわい` | CHÚC | chúc mừng, lễ kỷ niệm |
-| 10 | **ベル** | `ベル` | - | chuông |
-| 11 | **これから** | `これから` | - | từ giờ trở đi, sau này |
-| 12 | **数学** | `すうがく` | SỐ HỌC | toán học |
-| 13 | **中々** | `なかなか` | TRUNG | rất, đáng kể, khá |
-| 14 | **星** | `ほし` | TINH | sao |
-| 15 | **この頃** | `このごろ` | KHOẢNH | ngày nay |
-| 16 | **連絡** | `れんらく` | LIÊN LẠC | giao tiếp, liên lạc, kết nối |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **験** | **NGHIỆM** | 18 | `けん, げん` | `あかし, しるし, ため.す, ためし` | Xác minh, Hiệu lực, Thử nghiệm |
-| **強** | **CƯỜNG** | 11 | `きょう, ごう` | `つよ.い, つよ.まる, つよ.める, し.いる, こわ.い` | Mạnh mẽ |
-| **町** | **ĐINH** | 7 | `ちょう` | `まち` | Thị trấn, làng, khu phố, đường phố |
-| **院** | **VIỆN** | 10 | `いん` | `-` | Viện, chùa, dinh thự |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 24. ～そうだ (Trông có vẻ - Phỏng đoán trực quan)
-- **Công thức:** `V-ます (bỏ ます)` / `Aい (bỏ い)` / `Aな (bỏ な)` + `そうだ` *(Ngoại lệ: `いい` → `よさそうだ`, `ない` → `なさそうだ`)*
-- **Chức năng:** Dự đoán điều sắp xảy ra hoặc nhận xét tính chất dựa trên những gì mắt thấy tai nghe ngay trước mắt.
-- **Ví dụ:**
-  1. 空が暗くなってきましたね。今にも雨が降りそうです。
-     *(Trời tối sầm lại rồi nhỉ. Trông như sắp mưa đến nơi rồi.)*
-  2. このケーキ、とても美味しそうですね。
-     *(Cái bánh kem này trông có vẻ ngon quá nhỉ.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `運転`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うんてんする** · Hán–Việt: **VẬN CHUYỂN** — Nghĩa: **lái xe**
-</details>
+<summary>Đáp án phản xạ nhanh (Bấm để kiểm tra)</summary>
 
-2. **Ôn lại:** `運ぶ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はこぶ** · Hán–Việt: **VẬN** — Nghĩa: **vận chuyển**
-</details>
+1. この りんごは とても **甘（あま）そう**ですね。
+2. この カバンは ちょっと **重（おも）そう**ですね。持（も）ちましょうか。
+3. 今日（きょう）の 田中（たなか）さんは あまり 時間（じかん）が **なさそう**です。
+4. ちょっと 自動販売機（じどうはんばいき）で 飲（の）み物（もの）を **買（か）って きます**。
+5. 靴（くつ）の ひもが **ほどけそう**ですよ（hoặc **取れそう**ですよ）。
 
-3. **Ôn lại:** `集める`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **あつめる** · Hán–Việt: **TẬP** — Nghĩa: **thu thập, tập hợp (v.t.), tập hợp**
-</details>
-
-4. **Ôn lại:** `出発`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しゅっぱつする** · Hán–Việt: **XUẤT PHÁT** — Nghĩa: **khởi hành**
-</details>
-
-5. **Ôn lại:** `力`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちから** · Hán–Việt: **LỰC** — Nghĩa: **sức mạnh, quyền lực**
-</details>
-
-6. **Ôn lại:** `文法`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんぽう** · Hán–Việt: **VĂN PHÁP** — Nghĩa: **ngữ pháp**
-</details>
-
-7. **Ôn lại:** `文学`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんがく** · Hán–Việt: **VĂN HỌC** — Nghĩa: **văn học**
-</details>
-
-8. **Ôn lại:** `文化`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶんか** · Hán–Việt: **VĂN HÓA** — Nghĩa: **văn hóa**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `試験`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しけん** · Hán–Việt: **THÍ NGHIỆM** — Nghĩa: **một kỳ thi**
-</details>
-
-2. **Việt → Nhật:** *rời bệnh viện*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **退院** (`たいいんする`) · Hán–Việt: **THOÁI VIỆN**
-</details>
-
-3. **Nhật → Việt:** `経験`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいけんする** · Hán–Việt: **KINH NGHIỆM** — Nghĩa: **kinh nghiệm**
-</details>
-
-4. **Việt → Nhật:** *nhập viện*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **入院** (`にゅういんする`) · Hán–Việt: **NHẬP VIỆN**
-</details>
-
-5. **Nhật → Việt:** `～町`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～ちょう** · Hán–Việt: **ĐINH** — Nghĩa: **thị trấn ~**
-</details>
-
-6. **Việt → Nhật:** *sườn dốc, đồi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **坂** (`さか`) · Hán–Việt: **PHẲNG**
-</details>
-
-7. **Nhật → Việt:** `訪ねる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たずねる** · Hán–Việt: **PHỎNG** — Nghĩa: **đến thăm**
-</details>
-
-8. **Việt → Nhật:** *mùa (liên quan đến thời tiết)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **季節** (`きせつ`) · Hán–Việt: **QUÍ TIẾT**
-</details>
-
-9. **Nhật → Việt:** `お祝い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おいわい** · Hán–Việt: **CHÚC** — Nghĩa: **chúc mừng, lễ kỷ niệm**
-</details>
-
-10. **Việt → Nhật:** *chuông*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **ベル** (`ベル`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **験** (18 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NGHIỆM** · On: `けん, げん` · Kun: `あかし, しるし, ため.す, ためし` · Nghĩa: **Xác minh, Hiệu lực, Thử nghiệm**
-</details>
-
-2. Chữ **強** (11 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CƯỜNG** · On: `きょう, ごう` · Kun: `つよ.い, つよ.まる, つよ.める, し.いる, こわ.い` · Nghĩa: **Mạnh mẽ**
-</details>
-
-3. Chữ **町** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐINH** · On: `ちょう` · Kun: `まち` · Nghĩa: **Thị trấn, làng, khu phố, đường phố**
-</details>
-
-4. Chữ **院** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **VIỆN** · On: `いん` · Kun: `-` · Nghĩa: **Viện, chùa, dinh thự**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại Irodori E2 Bài 3–4 (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+**Tình huống:** Lan và đồng nghiệp người Nhật (Suzuki) nói chuyện về mùa xuân, thời tiết và chọn quán ăn ngon để đi ăn cuối tuần (chủ đề *Irodori Elementary 2* Bài 3–4: Mùa/Thời tiết & Gợi ý quán ăn).
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> **鈴木：** ランさん、もうすぐ 春（はる）ですね。桜（さくら）が 咲（さ）くのが 楽（たの）しみです。
+> **ラン：** そうですね。でも、今日（きょう）は 風（かぜ）が 強（つよ）くて、まだ 寒（さむ）いですね。
+> **鈴木：** ええ。午後（ごご）から もっと **寒（さむ）く なりそう**ですよ。
+> **ラン：** ところで、今度（こんど）の 土曜日（どようび）に お花見（はなみ）の あと、どこかへ 食べに 行（い）きませんか。
+> **鈴木：** いいですね！駅（えき）の 近（ちか）くに できた 和食（わしょく）の 店（みせ）は どうですか。写真（しゃしん）を 見（み）たら、天（てん）ぷらが サクサクで **おいしそう**でしたよ。
+> **ラン：** わあ、いい雰囲気（ふんいき）ですね！でも、人気（にんき）が ありそうだから、混（こ）むかもしれませんね。
+> **鈴木：** じゃ、私（わたし）が 予約（よやく）できるかどうか 電話（でんわ）して **みます**ね。
+> **ラン：** ありがとうございます！私（わたし）も ガイドブックを **借（か）りて きます**。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bản dịch tiếng Việt & Điểm sáng giao tiếp</summary>
+
+- **Suzuki:** Lan ơi, sắp đến mùa xuân rồi nhỉ. Tôi háo hức chờ hoa anh đào nở quá.
+- **Lan:** Đúng thế nhỉ. Nhưng hôm nay gió mạnh nên trời vẫn còn lạnh.
+- **Suzuki:** Ừ. Từ chiều có vẻ trời sẽ **trở nên lạnh hơn** đấy (`寒くなりそうです`).
+- **Lan:** Nhân tiện, thứ Bảy tới sau khi ngắm hoa anh đào, chúng ta đi đâu ăn nhé?
+- **Suzuki:** Hay đấy! Quán đồ Nhật mới mở gần ga thì sao? Tôi xem ảnh thấy món tempura giòn rụm **trông ngon lắm** đấy.
+- **Lan:** Ôi, không gian đẹp quá! Nhưng vì **trông có vẻ nổi tiếng** (`人気がありそう`) nên chắc sẽ đông đấy nhỉ.
+- **Suzuki:** Vậy để tôi gọi điện hỏi **thử** xem có đặt bàn được không nhé.
+- **Lan:** Cảm ơn anh! Tôi cũng sẽ đi mượn sách hướng dẫn về (`借りてきます`).
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Thực chiến (Miêu tả cảm nhận & Irodori E2 Bài 3–4)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **雰囲気** | `ふんいき` | PHÂN VI KHÍ | bầu không khí, không gian quán | 雰囲気が いい 店（みせ） (quán có không gian dễ chịu) |
+| 2 | **人気がある** | `にんきがある` | NHÂN KHÍ | nổi tiếng, được ưa chuộng | 若者（わかもの）に 人気がある (được giới trẻ ưa chuộng) |
+| 3 | **混む** | `こむ` | HỖN | đông đúc, tắc nghẽn | 週末（しゅうまつ）は 混みそうだ (cuối tuần có vẻ sẽ đông) |
+| 4 | **咲く** | `さく` | TIẾU | nở (hoa) | もうすぐ 桜（さくら）が 咲きそうだ (hoa anh đào sắp nở rồi) |
+| 5 | **梅雨** | `つゆ` | MAI VŨ | mùa mưa (tháng 6 ở Nhật) | 梅雨の 季節（きせつ）は 雨が多い (mùa mưa hay có mưa) |
+| 6 | **紅葉** | `こうよう` | HỒNG DIỆP | lá đỏ (mùa thu) | 秋（あき）に 紅葉を 見（み）に行く (đi ngắm lá đỏ vào mùa thu) |
+| 7 | **優しい** | `やさしい` | ƯU | hiền lành, dịu dàng | 優しそうな 先生（せんせい） (thầy giáo trông có vẻ hiền) |
+| 8 | **厳しい** | `きびしい` | NGHIÊM | nghiêm khắc | ちょっと 厳しそうな 部長（ぶちょう） (trưởng phòng trông hơi nghiêm) |
+| 9 | **退屈な** | `たいくつな` | THOÁI KHUẤT | buồn chán | 退屈そうに して いる (trông có vẻ đang buồn chán) |
+| 10 | **残念な** | `ざんねんな` | TÀN NIỆM | đáng tiếc | 残念そうな 顔（かお）を する (làm vẻ mặt đầy tiếc nuối) |
+| 11 | **柔らかい** | `やわらかい` | NHU | mềm (thịt, bánh) | 柔らかそうな お肉（にく） (miếng thịt trông có vẻ mềm) |
+| 12 | **ガソリン** | `ガソリン` | - | xăng | ガソリンが なくなりそうだ (sắp hết xăng rồi) |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :--- | :--- | :--- |
+| **季** | QUÝ | `き` | - | Mùa — 季節（きせつ: mùa）, 四季（しき: bốn mùa） |
+| **節** | TIẾT | `せつ, せち` | `ふし` | Tiết khí, dịp — 季節（きせつ: mùa）, 調節（ちょうせつ: điều chỉnh） |
+| **優** | ƯU | `ゆう` | `やさ.しい, すぐ.れる` | Dịu dàng, ưu tú — 優しい（やさしい: hiền lành）, 優秀（ゆうしゅう: ưu tú） |
+| **厳** | NGHIÊM | `げん, ごん` | `きび.しい, おごそ.か` | Nghiêm khắc — 厳しい（きびしい: nghiêm khắc） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Phủ định của `～そうです` & Miêu tả trạng thái nâng cao
+
+1. **Dạng phủ định "Trông có vẻ KHÔNG...":**
+   - **Với Tính từ (`い / な`):** `Tính từ い (bỏ い) + さそう` → Phủ định là **`～くなさそうです`** / **`～じゃなさそうです`**.
+     - Ví dụ: この 料理は あまり **おいしくなさそう**です。*(Món này trông có vẻ không ngon lắm.)*
+     - Ví dụ: 彼（かれ）は あまり **元気（げんき）じゃなさそう**です。*(Anh ấy trông có vẻ không khỏe lắm.)*
+   - **Với Động từ:** `V-ます (bỏ ます) + そうにもありません / そうにありません` *(Chẳng có dấu hiệu gì là sắp...)*
+     - Ví dụ: 雨は まだ **やみそうに ありません**。*(Mưa trông vẫn chưa có dấu hiệu tạnh.)*
+
+2. **Kết hợp `～そう` với `な + Danh từ` và `に + Động từ`:**
+   - `うれしそう**な** 顔（かお）` *(khuôn mặt trông vui vẻ)*
+   - `おいしそう**に** 食（た）べて います` *(đang ăn trông rất ngon miệng)*
+
+### 3.2. Lỗi người Việt hay sai
+
+- **Sai 1 — Viết `おいしくないそう` thay vì `おいしくなさそう`:**
+  - Vì `ない` khi nối `そう` biến thành **`なさそう`**, nên phủ định tính từ `い` phải là **`～くなさそう`** (`辛くなさそう`, `高くなさそう`).
+- **Sai 2 — Nhầm `V-てきます` (đi làm rồi quay lại) với `V-ていきます` (làm rồi đi luôn):**
+  - ちょっと トイレに 行って **きます**。✅ *(Đi vệ sinh rồi quay lại chỗ ngồi)*
+  - ちょっと トイレに 行って 行きます。❌ *(Nghe như đi vệ sinh xong bỏ về luôn!)*
+
+### 3.3. Drill 6 câu (Phủ định `～そう` & Miêu tả)
+
+1. Chuyển sang phủ định "trông có vẻ không...": この 問題は （難しい → ...）です。
+2. Chuyển sang phủ định "trông có vẻ không...": あの 店は あまり （暇な → ...）ですね。
+3. Điền `な` hoặc `に`: 子どもが おいしそう（　） アイスを 食べて います。
+4. Điền `な` hoặc `に`: あの 人は とても 優しそう（　） 人ですね。
+5. Hoàn thành câu (chưa có dấu hiệu tạnh): 雪（ゆき）は まだ （やみます → ...） ありません。
+6. Dịch sang tiếng Nhật: *Cái nhà hàng kia trông có vẻ không đắt lắm, chúng ta vào thử đi!*
+
+<details>
+<summary>Đáp án Drill 6 câu</summary>
+
+1. この 問題は **難（むずか）しくなさそう**です。
+2. あの 店は あまり **暇（ひま）じゃなさそう**ですね。
+3. 子どもが おいしそう **に** アイスを 食べて います。 *(Bổ nghĩa động từ `食べています`)*
+4. あの 人は とても 優しそう **な** 人ですね。 *(Bổ nghĩa danh từ `人`)*
+5. 雪は まだ **やみそうに** ありません。
+6. あの レストランは あまり **高（たか）くなさそう**だから、入（はい）って みましょう。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Nghe Irodori E2 Bài 3–4 (25p):** Nghe phần hội thoại về thời tiết các mùa và giới thiệu quán ăn ngon trong *Irodori Elementary 2*. Chú ý cách người Nhật khen đồ ăn/không gian quán bằng `～そう`.
+- **Nói (20p):** Tập miêu tả 1 mùa bạn thích nhất trong năm và 1 quán ăn bạn muốn rủ bạn đi (bắt buộc dùng `～そう`, `～くなさそう`, `～そうに`). Tham khảo mẫu tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
+- **Đọc & Ôn ngữ pháp (15p):** Rà lại các dạng kết hợp của `～そう` trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Viết (20p):** Viết đoạn ngắn (6–8 câu) miêu tả một bức ảnh bạn thích (ai đang làm gì, vẻ mặt trông ra sao `～そうに`, thời tiết trông thế nào). Ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Prompt AI Chấm bài & Sửa lỗi (Bấm mở để copy)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 110.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học Minna Bài 43 (Ngày B) và Irodori Elementary 2 Bài 3-4: Miêu tả cảm nhận bề ngoài (～そう・～くなさそう・～そうな・～そうに).
+Hãy chấm đoạn văn miêu tả bức ảnh / quán ăn mình viết bên dưới:
+1. Kiểm tra kỹ cách chia phủ định (～くなさそう / ～じゃなさそう) và trợ từ な/に sau そう.
+2. Sửa lại thành câu tự nhiên chuẩn người Nhật (không dùng Romaji).
+3. Gợi ý thêm 3 cụm từ miêu tả món ăn / không gian quán ăn người Nhật hay dùng ở trình độ N4.
+
+[Dán đoạn văn của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. この テストは あまり （　　）ですね。
+   - A. 難しくないそう　B. 難しくなさそう　C. 難しいなさそう　D. 難しさそう
+2. 彼女（かのじょ）は とても （　　） 笑（わら）って いました。
+   - A. 幸せそうな　B. 幸せそうに　C. 幸せそうで　D. 幸せなそうに
+3. まだ 仕事が （　　） ありません。
+   - A. 終わりそうに　B. 終わるそうに　C. 終わらないそうに　D. 終わってそうに
+4. 田中さんは 今日 あまり （　　）ですね。体調（たいちょう）が 悪いのでしょうか。
+   - A. 元気ないそう　B. 元気じゃなさそう　C. 元気なさそう　D. 元気じゃないそう
+5. 「あ、財布（さいふ）を 部屋に 忘れました。ちょっと （　　）。」
+   - A. 取って 行きます　B. 取って きます　C. 取って みます　D. 取って しまいます
+
+<details>
+<summary>Đáp án & Giải thích Mini-Test (Bấm để chấm điểm — Đạt ≥ 4/5 mới qua ngày)</summary>
+
+1. **B** (`難しくなさそう`) — Phủ định của tính từ `い` + `そう`: `難しくない` → `難しくなさそう`.
+2. **B** (`幸せそうに`) — Bổ nghĩa cho động từ `笑っていました` → dùng `に`.
+3. **A** (`終わりそうに`) — Mẫu `V-ます (bỏ ます) + そうにありません` (chưa có dấu hiệu sắp xong).
+4. **B** (`元気じゃなさそう`) — Phủ định của tính từ `な` (`元気じゃない`) + `そう` → `元気じゃなさそう`.
+5. **B** (`取って きます`) — Chạy về phòng lấy ví rồi quay lại ngay.
+
 </details>
 
 ---

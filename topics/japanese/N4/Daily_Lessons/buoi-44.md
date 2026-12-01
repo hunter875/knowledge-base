@@ -2,221 +2,196 @@
 
 [← Ngày 115](./buoi-43.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 117 →](./buoi-45.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 46 (**Ngày B**) — Luyện báo cáo tiến độ công việc + *Irodori E2* Bài 5–6.
+> **Mục tiêu trọng tâm:** Minna Bài 46 (**Ngày B**) — Luyện báo cáo tiến độ công việc trôi chảy (`～ところです・～ばかり・～はずです`) + Đọc nghe thực tế *Irodori E2* Bài 5–6 (Ăn uống ngoài hàng & Đi lại/Lên kế hoạch).
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **12 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành 100% thẻ **Anki** đến hạn.
+- [ ] Phản xạ 5 câu báo cáo tiến độ (Việt → Nhật, nói to trong 5 giây/câu).
+
+1. Bây giờ em đang kiểm tra lại email của khách hàng ạ.
+<details>
+<summary>Đáp án</summary>
+
+今、お客さんのメールを確認しているところです。
+</details>
+
+2. Em vừa mới gửi xong báo cáo ngay lúc nãy rồi ạ.
+<details>
+<summary>Đáp án</summary>
+
+たった今、レポートを送ったところです。
+</details>
+
+3. Em sắp bắt đầu làm tài liệu thuyết trình đây ạ.
+<details>
+<summary>Đáp án</summary>
+
+これからプレゼンの資料を作るところです。
+</details>
+
+4. Cái máy in này mới sửa tuần trước mà đã hỏng lại rồi.
+<details>
+<summary>Đáp án</summary>
+
+このプリンターは先週直したばかりなのに、もう壊れてしまいました。
+</details>
+
+5. Vì tàu chạy đúng giờ nên anh ấy chắc chắn sẽ tới trước 9 giờ.
+<details>
+<summary>Đáp án</summary>
+
+電車は時間どおりですから、彼は9時前に着くはずです。
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (12 từ · 3 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại công sở & đời sống (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+**Tình huống:** Sếp Takahashi hỏi tiến độ chuẩn bị đón khách và đặt nhà hàng cho buổi tiệc tối (kết hợp sắc thái công sở + *Irodori E2* Bài 5–6).
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **世話** | `せわする` | THẾ THOẠI | chăm sóc, để chăm sóc |
-| 2 | **アクセサリー** | `アクセサリー` | - | phụ kiện |
-| 3 | **いらっしゃる** | `いらっしゃる` | - | -- cách diễn đạt kính ngữ đối với いく, くる, và いる -- |
-| 4 | **億** | `おく` | ỨC | trăm triệu |
-| 5 | **経済** | `けいざい` | KINH TẾ | kinh tế, tài chính |
-| 6 | **厳しい** | `きびしい` | NGHIÊM | cứng, nghiêm ngặt, nghiêm khắc |
-| 7 | **そんなに** | `そんなに` | - | rất nhiều, như thế |
-| 8 | **一杯** | `いっぱい` | NHẤT BÔI | đầy đủ, đến mức tối đa |
-| 9 | **お祭り** | `おまつり` | TẾ | lễ hội |
-| 10 | **複雑** | `ふくざつ` | PHỨC TẠP | sự phức tạp |
-| 11 | **お子さん** | `おこさん` | TỬ | con (của người khác) (lịch sự) |
-| 12 | **取り替える** | `とりかえる` | THỦ THẾ | trao đổi, thay thế |
+> **高橋：** ナムさん、今日の歓迎会の準備はどうなっていますか。
+> **ナム：** 今、出席者のリストをまとめ**ているところです**。
+> **高橋：** お店の予約はもう終わりましたか。
+> **ナム：** はい、たった今、駅前の居酒屋を予約し**たところです**。先月オープンし**たばかり**の新しい店です。
+> **高橋：** いいですね。地図もみんなに送りましたか。
+> **ナム：** これからメールで送る**ところです**。駅から歩いて3分なので、みんなすぐわかる**はずです**。
+> **高橋：** わかりました。ありがとう。じゃあ、私もあとでメールを確認しますね。
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+- **Nhiệm vụ:** Đọc to 3 lần theo nhịp độ tự nhiên của người đi làm (rõ ràng, không ngắt quãng ở `ているところです` và `たところです`).
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+<details>
+<summary>Xem bản dịch Tiếng Việt & Ghi chú thực tế</summary>
+
+- **Takahashi:** Nam ơi, việc chuẩn bị cho tiệc chào mừng hôm nay tiến triển thế nào rồi?
+- **Nam:** Dạ, hiện tại em đang tổng hợp danh sách người tham dự ạ.
+- **Takahashi:** Việc đặt chỗ nhà hàng đã xong chưa?
+- **Nam:** Dạ rồi, em vừa mới đặt xong quán nhậu trước ga ngay lúc nãy ạ. Đó là quán mới vừa khai trương tháng trước.
+- **Takahashi:** Tốt quá nhỉ. Em đã gửi bản đồ cho mọi người chưa?
+- **Nam:** Bây giờ em sắp gửi qua email đây ạ. Vì đi bộ từ ga mất 3 phút nên mọi người chắc chắn sẽ dễ tìm ra thôi ạ.
+- **Takahashi:** Anh hiểu rồi. Cảm ơn em. Vậy lát nữa anh cũng sẽ kiểm tra email nhé.
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Báo cáo tiến độ & *Irodori E2* Bài 5–6 (12 cụm)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **まとめる** | `まとめる` | - | tổng hợp, tóm gọn | リストをまとめる *(tổng hợp danh sách)* |
+| 2 | **歓迎会** | `かんげいかい` | HOAN NGHÊNH HỘI | tiệc chào mừng | 歓迎会を開く *(tổ chức tiệc chào mừng)* |
+| 3 | **出席する** | `しゅっせきする` | XUẤT TỊCH | tham dự, có mặt | 会議に出席する *(tham dự cuộc họp)* |
+| 4 | **欠席する** | `けっせきする` | KHUYẾT TỊCH | vắng mặt | 急用で欠席する *(vắng mặt vì việc gấp)* |
+| 5 | **予定** | `よてい` | DỰ ĐỊNH | lịch trình, dự định | 予定どおりに進む *(tiến triển đúng lịch)* |
+| 6 | **進捗 / 進む** | `すすむ` | TIẾN | tiến triển, tiến lên | 仕事が順調に進む *(công việc tiến triển thuận lợi)* |
+| 7 | **注文する** | `ちゅうもんする` | CHÚ VĂN | gọi món, đặt hàng | 料理を注文する *(gọi món ăn)* |
+| 8 | **アレルギー** | `アレルギー` | - | dị ứng | エビのアレルギーがある *(bị dị ứng tôm)* |
+| 9 | **苦手** | `にがて` | KHỔ THỦ | kém, không hợp (đồ ăn) | 辛い物が苦手だ *(không ăn được đồ cay)* |
+| 10 | **乗り換える** | `のりかえる` | THỪA HOÁN | đổi tàu/xe | 新宿駅で乗り換える *(đổi tàu ở ga Shinjuku)* |
+| 11 | **時間どおり** | `じかんどおり` | THỜI GIAN | đúng giờ | 時間どおりに到着する *(đến nơi đúng giờ)* |
+| 12 | **ちょうどいい** | `ちょうどいい` | - | vừa vặn, vừa đẹp | 時間がちょうどいい *(thời gian vừa đẹp)* |
+
+### 2.2. Kanji mục tiêu (4 chữ N4)
+
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **世** | **THẾ** | 5 | `せい, せ, そう` | `よ` | Thế hệ, Thế giới, Xã hội, Công cộng |
-| **同** | **ĐỒNG** | 6 | `どう` | `おな.じ` | Giống nhau, Đồng ý, Bình đẳng |
-| **広** | **QUẢNG** | 5 | `こう` | `ひろ.い, ひろ.まる, ひろ.める, ひろ.がる, ひろ.げる` | Rộng, rộng rãi |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 27. ～ところだ / ～ばかりだ (Sắp, đang, vừa mới)
-- **Công thức:** `V-る` + `ところだ` (sắp) | `V-ている` + `ところだ` (đang đúng lúc) | `V-た` + `ところだ` (vừa mới xong tức thì) | `V-た` + `ばかりだ` (vừa mới theo cảm nhận)
-- **Chức năng:** Nhấn mạnh chính xác thời điểm của hành động (`たところ` là vừa mới tính bằng giây/phút; `たばかり` có thể lâu hơn như vài ngày/tuần theo cảm giác người nói).
-- **Ví dụ:**
-  1. 今ちょうどレポートを書き終わったところです。
-     *(Ngay lúc này tôi vừa mới viết xong báo cáo.)*
-  2. 先月日本に来たばかりなので、まだ道がよく分かりません。
-     *(Vì tôi vừa mới sang Nhật tháng trước nên vẫn chưa rành đường sá lắm.)*
+| **席** | **TỊCH** | 10 | `せき` | - | 出席 (`しゅっせき`), 欠席 (`けっせき`), 座席 (`ざせき`) |
+| **予** | **DỰ** | 4 | `よ` | - | 予定 (`よてい`), 予約 (`ようやく`), 天気予報 (`てんきよほう`) |
+| **進** | **TIẾN** | 11 | `しん` | `すす.む, すす.める` | 進む (`すすむ`), 進める (`すすめる`) |
+| **注** | **CHÚ** | 8 | `ちゅう` | `そそ.ぐ` | 注文 (`ちゅうもん`), 注意 (`ちゅうい`) |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 3: Ngữ pháp thực chiến Báo cáo & Drill (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 3.1. Công thức "3 bước báo cáo tiến độ" chuẩn công sở Nhật
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+Khi sếp hoặc đồng nghiệp hỏi `～はどうなっていますか` *(Việc ... tiến triển sao rồi?)*, dùng ngay khung 3 thì của `ところです` + `はずです`:
+1. **Chưa làm, chuẩn bị làm ngay:** `これから + V-る + ところです。` *(Em sắp làm ngay đây ạ.)*
+2. **Đang làm dở:** `今、+ V-ている + ところです。あと～分で終わるはずです。` *(Hiện em đang làm, khoảng ... phút nữa chắc chắn xong.)*
+3. **Vừa làm xong:** `たった今、+ V-た + ところです。` *(Em vừa mới làm xong ngay lúc nãy ạ.)*
 
-1. **Ôn lại:** `ごちそう`
+### 3.2. Kết hợp mượt với *Irodori E2* Bài 5–6 (Gọi món & Di chuyển)
+
+- Báo món ăn bị dị ứng / không ăn được: `私は～が苦手なので、～抜きでお願いします。` *(Tôi không ăn được ..., nên cho tôi loại không có ...)*
+- Xác nhận giờ tàu / thời gian tới: `10時の電車に乗れば、11時には着くはずです。` *(Nếu đi chuyến tàu 10 giờ thì chắc chắn 11 giờ sẽ tới.)*
+
+### 3.3. Lỗi người Việt hay sai khi báo cáo tiến độ
+
+- **Nói `今、作ります` thay vì `今、作っているところです`:** Nếu bạn đang làm dở mà nói `今、作ります`, sếp sẽ hiểu là bạn **chưa hề đụng vào**, bây giờ mới bắt đầu làm!
+- **Dùng `もう終わるはずです` quá tự tin khi chưa chắc chắn:** Nếu chưa có căn cứ rõ ràng về thời gian, hãy thêm ước lượng (`あと1時間くらいで終わる予定です` hoặc `終わると思います`).
+
+### 3.4. Drill thực chiến (6 câu)
+
+Dịch sang tiếng Nhật tự nhiên theo đúng ngữ cảnh:
+
+1. Dạ, bây giờ em đang in tài liệu ạ.
+2. Em vừa mới gọi điện cho anh Yamada xong tức thì.
+3. Quán ăn này vừa mới mở tuần trước nên chắc chắn rất sạch đẹp.
+4. Tôi sắp đi ra ga đón khách đây.
+5. Nếu đổi tàu ở ga Tokyo thì chắc chắn sẽ kịp giờ họp.
+6. Vì tôi mới bắt đầu học tiếng Nhật nửa năm trước nên vẫn chưa nói giỏi.
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごちそう** — Nghĩa: **tiệc, chiêu đãi (ai đó)**
-</details>
+<summary>Đáp án Drill</summary>
 
-2. **Ôn lại:** `値段`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねだん** · Hán–Việt: **TRỊ ĐOẠN** — Nghĩa: **giá**
-</details>
-
-3. **Ôn lại:** `ピアノ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ピアノ** — Nghĩa: **đàn piano**
-</details>
-
-4. **Ôn lại:** `火`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひ** · Hán–Việt: **HỎA** — Nghĩa: **lửa**
-</details>
-
-5. **Ôn lại:** `売り場`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うりば** · Hán–Việt: **MẠI TRƯỜNG** — Nghĩa: **nơi bán đồ**
-</details>
-
-6. **Ôn lại:** `～家`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～か** · Hán–Việt: **GIA** — Nghĩa: **người chuyên về ~**
-</details>
-
-7. **Ôn lại:** `場合`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ばあい** · Hán–Việt: **TRƯỜNG HỢP** — Nghĩa: **trường hợp, tình huống**
-</details>
-
-8. **Ôn lại:** `飛行場`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひこうじょう** · Hán–Việt: **PHI HÀNH TRƯỜNG** — Nghĩa: **sân bay**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `世話`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せわする** · Hán–Việt: **THẾ THOẠI** — Nghĩa: **chăm sóc, để chăm sóc**
-</details>
-
-2. **Việt → Nhật:** *phụ kiện*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **アクセサリー** (`アクセサリー`)
-</details>
-
-3. **Nhật → Việt:** `いらっしゃる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いらっしゃる** — Nghĩa: **-- cách diễn đạt kính ngữ đối với いく, くる, và いる --**
-</details>
-
-4. **Việt → Nhật:** *trăm triệu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **億** (`おく`) · Hán–Việt: **ỨC**
-</details>
-
-5. **Nhật → Việt:** `経済`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **けいざい** · Hán–Việt: **KINH TẾ** — Nghĩa: **kinh tế, tài chính**
-</details>
-
-6. **Việt → Nhật:** *cứng, nghiêm ngặt, nghiêm khắc*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **厳しい** (`きびしい`) · Hán–Việt: **NGHIÊM**
-</details>
-
-7. **Nhật → Việt:** `そんなに`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **そんなに** — Nghĩa: **rất nhiều, như thế**
-</details>
-
-8. **Việt → Nhật:** *đầy đủ, đến mức tối đa*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **一杯** (`いっぱい`) · Hán–Việt: **NHẤT BÔI**
-</details>
-
-9. **Nhật → Việt:** `お祭り`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おまつり** · Hán–Việt: **TẾ** — Nghĩa: **lễ hội**
-</details>
-
-10. **Việt → Nhật:** *sự phức tạp*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **複雑** (`ふくざつ`) · Hán–Việt: **PHỨC TẠP**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **世** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THẾ** · On: `せい, せ, そう` · Kun: `よ` · Nghĩa: **Thế hệ, Thế giới, Xã hội, Công cộng**
-</details>
-
-2. Chữ **同** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐỒNG** · On: `どう` · Kun: `おな.じ` · Nghĩa: **Giống nhau, Đồng ý, Bình đẳng**
-</details>
-
-3. Chữ **広** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **QUẢNG** · On: `こう` · Kun: `ひろ.い, ひろ.まる, ひろ.める, ひろ.がる, ひろ.げる` · Nghĩa: **Rộng, rộng rãi**
+1. 今、資料をコピーしている（印刷している）ところです。
+2. たった今、山田さんに電話したところです。
+3. このレストランは先週オープンしたばかりですから、とてもきれいなはずです。
+4. これから駅へお客さんを迎えに行くところです。
+5. 東京駅で乗り換えれば、会議に間に合うはずです。
+6. 半年前に日本語の勉強を始めたばかりなので、まだ上手に話せません。
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Nghe & Đọc *Irodori E2* Bài 5–6 (30p):** Mở tài liệu *Irodori Sơ cấp 2* (E2) Bài 5 (Gọi món ăn, dị ứng, khẩu vị) và Bài 6 (Lên kế hoạch đi chơi, đổi tàu, báo tiến độ). Nghe và shadowing ít nhất 2 đoạn hội thoại.
+- **Nói Roleplay (25p):** Đóng vai nhân viên báo cáo tiến độ 4 đầu việc cho sếp (1 việc vừa xong, 1 việc đang làm, 1 việc sắp làm, 1 việc dự đoán giờ hoàn thành). Tham khảo thêm tình huống công sở tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) và kiểm tra chia thể tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+- **Viết & Chốt lỗi (25p):** Viết 1 đoạn báo cáo cuối ngày (6–8 câu) gửi sếp qua Slack/Email về tiến độ chuẩn bị một sự kiện hoặc dự án nhỏ. Ghi mọi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài Báo cáo tiến độ (Copy gửi AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 116.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là trưởng nhóm người Nhật tại công ty. Hãy đọc đoạn báo cáo tiến độ (hoặc đoạn hội thoại) bằng tiếng Nhật N4 dưới đây của tôi:
+1. Chấm độ chính xác của ～ところです (3 thì), ～たばかり và ～はずです.
+2. Nhận xét xem văn phong đã đủ lịch sự và rõ ràng trong môi trường công sở Nhật chưa.
+3. Đóng vai sếp và đặt thêm 2 câu hỏi ngắn để tôi luyện phản xạ tiếp (không dùng Romaji).
+
+Bài báo cáo của tôi:
+[Dán đoạn văn 6–8 câu của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. A:「もう昼ごはんを食べましたか。」B:「いいえ、これから（　　）ところです。」
+   - A. 食べた　B. 食べる　C. 食べている　D. 食べない
+2. このパソコンは昨日（　　）ばかりなのに、もう電源が入りません。
+   - A. 買う　B. 買って　C. 買った　D. 買っている
+3. 鍵をかけましたから、どろぼうが入る（　　）ありません。
+   - A. ところが　B. ばかりが　C. はずが　D. 場合が
+4. A:「会議の資料、できましたか。」B:「すみません、今、最後のチェックを（　　）ところです。」
+   - A. する　B. した　C. している　D. しない
+5. 地図を見ながら行ったから、道に迷わなかった（　　）ですが、どうして遅れたんでしょう。
+   - A. ところ　B. ばかり　C. はず　D. のに
+
+<details>
+<summary>Xem đáp án & Giải thích</summary>
+
+1. **B (`食べる`)** — Có `これから` (bây giờ sắp) → `V-る + ところです`.
+2. **C (`買った`)** — `V-た + ばかり` (vừa mới mua hôm qua thế mà...).
+3. **C (`はずが`)** — `～はずがありません` (chắc chắn không đời nào có chuyện trộm vào được).
+4. **C (`している`)** — Có `今` và đang làm dở → `V-ている + ところです`.
+5. **C (`はず`)** — Suy luận theo logic: "Vì đã vừa xem bản đồ vừa đi nên đáng lẽ phải không bị lạc đường chứ, sao lại muộn nhỉ?" (`～はずですが`).
 </details>
 
 ---

@@ -1,59 +1,132 @@
 # N4 — Ngày 143–144
 
-[← Ngày 139–142](./buoi-58.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành cấp độ!)*
+[← Ngày 139–142](./buoi-58.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành N4! → [Mở Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md))*
 
-> **Mục tiêu trọng tâm:** Kiểm tra đầu ra (độc thoại 2–3p, hội thoại 5–10p, viết đoạn 5–10 câu) → **Đạt chuẩn -> Mở [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md)!**
-
----
-
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
-
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **0 từ vựng** + **0 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+> **Mục tiêu trọng tâm:** **Kỳ Kiểm tra Đầu ra Toàn diện JLPT N4 (2 ngày)** — Thi thực chiến 3 kỹ năng sản xuất: **Độc thoại 2–3 phút**, **Hội thoại ứng biến 5–10 phút**, và **Viết đoạn văn 5–10 câu** + đối chiếu **Checklist 10 tiêu chí tốt nghiệp N4** → **Đạt chuẩn -> Chính thức mở khóa [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md)!**
 
 ---
 
-## 2. Kiến thức Trọng tâm (0 từ · 0 Kanji)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p mỗi ngày)
 
-*(Buổi ôn tập / luyện đề: không nạp từ mới — tập trung xả tồn đọng Anki & rà lại các từ từng sai.)*
+- [ ] **Xả toàn bộ thẻ Anki N4 đến hạn** (tận hưởng cảm giác 1.500 từ vựng và 300–350 Kanji N4 đã nằm gọn trong trí nhớ dài hạn!).
+- [ ] **5 câu phản xạ cuối khóa (Kiểm tra tốc độ tư duy trực tiếp bằng tiếng Nhật — 5 giây/câu):**
 
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-*(Ngày tổng ôn / thi thử — hãy mở Anki ôn toàn bộ thẻ đến hạn và rà lại `11_Error_Log/error-log.md`!)*
----
-
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
-
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
-
+1. *Nhờ chăm chỉ luyện tập mỗi ngày, tôi đã có thể nói tiếng Nhật trôi chảy hơn trước rất nhiều.* (`おかげで` + `～ようになりました`)
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Xem đáp án</summary>
+**毎日コツコツ練習したおかげで、前よりずっと流暢に日本語が話せるようになりました。**
+</details>
 
-```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 143–144.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
-```
+2. *Dù có gặp khó khăn ở trình độ N3, tôi cũng quyết không bỏ cuộc.* (`～ても` + `つもり`)
+<details>
+<summary>Xem đáp án</summary>
+**N3の勉強が難しくても、絶対にあきらめないつもりです。**
+</details>
+
+3. *Xin lỗi đã làm phiền ngài, ngài có thể kiểm tra giúp tôi tài liệu này được không ạ?* (`～ていただけませんか`)
+<details>
+<summary>Xem đáp án</summary>
+**お忙しいところ申し訳ありませんが、こちらの資料をご確認いただけませんか。**
+</details>
+
+4. *Vì ngày mai có bài kiểm tra quan trọng nên hôm nay tôi đã ôn tập kỹ sẵn từ sớm rồi.* (`～ておきました`)
+<details>
+<summary>Xem đáp án</summary>
+**明日は大事なテストがあるので、今日のうちにしっかり復習しておきました。**
+</details>
+
+5. *Tôi xin chân thành cảm ơn sự giúp đỡ của mọi người trong suốt thời gian qua.* (Kính ngữ trang trọng)
+<details>
+<summary>Xem đáp án</summary>
+**これまでいろいろとお世話になり、心から感謝しております。**
 </details>
 
 ---
 
-[← Ngày 139–142](./buoi-58.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành cấp độ!)*
+## Bước 1: Bài thi Đầu ra Số 1 — Độc thoại 2–3 Phút (Ngày 143 — 45p)
+
+> **Quy định thi:** Bốc ngẫu nhiên **1 trong 4 đề dưới đây**, có **2 phút lập dàn ý bằng từ khóa** (không viết thành câu đầy đủ), sau đó **bấm ghi âm nói liên tục 2–3 phút** bằng tiếng Nhật.
+
+1. **Đề 1:** `N4まで日本語を勉強して変わったこと、これから挑戦したいこと` *(Những điều đã thay đổi khi học tiếng Nhật đến N4 và thử thách tiếp theo của bạn)*
+2. **Đề 2:** `日本の生活や文化の中で、一番驚いたこと・面白いと思ったこと` *(Điều khiến bạn ngạc nhiên hoặc thấy thú vị nhất về đời sống/văn hóa Nhật)*
+3. **Đề 3:** `最近うまくいかなかった経験と、そこから学んだこと` *(Một trải nghiệm gần đây không suôn sẻ và bài học bạn rút ra)*
+4. **Đề 4:** `もし1か月間の長い休みがあったら、どんな計画を立てますか` *(Nếu có kỳ nghỉ dài 1 tháng, bạn sẽ lập kế hoạch như thế nào?)*
+
+- [ ] **Yêu cầu bắt buộc trong bài nói:** Sử dụng tự nhiên ít nhất **5 cấu trúc N4** (ví dụ: `～ようになる`, `～ようにする`, `～てしまう`, `～おかげで`, `～たら / ～なら`, `～そうです / ～ようです`, thể bị động hoặc khả năng).
+- [ ] Nghe lại bản ghi âm, tự chép lời (hoặc dùng công cụ nhận diện giọng nói tiếng Nhật) để gửi cho **Hội đồng Giám khảo AI** ở Bước 5 chấm điểm.
+
+---
+
+## Bước 2: Bài thi Đầu ra Số 2 — Hội thoại Ứng biến 5–10 Phút (Ngày 143 — 45p)
+
+- [ ] Mở [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md), chọn **1 tình huống công sở (dùng Kính ngữ)** và **1 tình huống đời sống (xử lý sự cố/đổi lịch/hỏi thông tin)**.
+- [ ] Thực hiện hội thoại trực tiếp **5–10 phút liên tục** (với giáo viên, bạn luyện nói, hoặc dùng chế độ Voice/Chat cùng **Prompt Hội đồng Giám khảo AI** ở Bước 5).
+- [ ] **Tiêu chuẩn đậu bài Hội thoại:**
+  - Nghe hiểu được 90% câu hỏi/yêu cầu của đối phương ở tốc độ tự nhiên.
+  - Biết chuyển linh hoạt giữa **thể lịch sự (`です・ます`)** và **Kính ngữ nhập môn (`お～になる`, `お～します`, `参る・申す・いただく・いらっしゃる`)** đúng đối tượng.
+  - Khi quên từ vựng, **biết diễn đạt vòng bằng tiếng Nhật** (`～という意味です`, `～のときに使うものです`) thay vì đứng hình hoặc chêm tiếng Việt.
+
+---
+
+## Bước 3: Bài thi Đầu ra Số 3 — Viết Đoạn văn 5–10 Câu chuẩn N4 (Ngày 144 — 45p)
+
+- [ ] Mở [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md), chọn **2 đề** (1 đề viết Email công việc/xin phép bằng kính ngữ + 1 đề viết đoạn văn bày tỏ quan điểm cá nhân).
+- [ ] **Thời gian bấm giờ:** 20 phút cho mỗi bài (không tra từ điển, viết tay hoặc gõ trực tiếp bằng bộ gõ tiếng Nhật, dùng Kanji đúng trình độ N4).
+- [ ] Tự đọc soát lại bài viết 5 phút cuối: kiểm tra trợ từ (`は/が`, `に/で/を`), Tự/Tha động từ ([40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md)), và sự nhất quán văn phong (`です・ます` không trộn lẫn `だ・である`).
+
+---
+
+## Bước 4: Rà soát Toàn diện — Checklist 10 Tiêu chí Tốt nghiệp N4 (Ngày 144 — 30p)
+
+Hãy trung thực tự đánh giá bản thân theo **10 tiêu chí vàng** dưới đây. **Đạt tối thiểu 8/10 tiêu chí (trong đó BẮT BUỘC đạt tiêu chí #1, #2, #6, #7)** là bạn chính thức đủ chuẩn tốt nghiệp N4!
+
+### 🏆 Checklist 10 Tiêu chí Tốt nghiệp JLPT N4
+
+- [ ] **1. Đề thi thử N4:** Đạt **>= 80% trên ít nhất 3 đề liên tiếp** trong [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) (bấm giờ thật, không kỹ năng nào dưới 70%).
+- [ ] **2. Từ vựng & Kanji:** Thuộc vững **~1.500 từ vựng** và đọc hiểu trôi chảy **300–350 Kanji N4** (không còn nhầm lẫn trường âm, xúc âm, biến âm cơ bản).
+- [ ] **3. Chia 10 thể động từ:** Phản xạ chia dưới 2 giây toàn bộ các thể `ます・て・ない・た・辞書形・可能・意向・条件・受身・使役・使役受身`.
+- [ ] **4. Tự động từ & Tha động từ:** Dùng chính xác trợ từ (`が` vs `を`) và trạng thái (`ている` vs `てある`) cho [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) cốt lõi.
+- [ ] **5. Phân biệt ngữ pháp dễ nhầm:** Không còn lẫn lộn `そう/よう/らしい/はず`, `と/ば/たら/なら`, `ために/ように`, `あげる/くれる/もらう` ([Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)).
+- [ ] **6. Kính ngữ công sở nhập môn:** Phân biệt và sử dụng đúng chủ ngữ giữa Tôn kính ngữ (`尊敬語`) và Khiêm nhường ngữ (`謙譲語`) trong chào hỏi, tiếp khách, email cơ bản.
+- [ ] **7. Đọc hiểu tốc độ:** Đọc mượt các đoạn trung văn/trường văn và tìm kiếm thông tin ([5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) & *Tadoku Level 2*) mà không bị thiếu giờ.
+- [ ] **8. Nghe hiểu thực tế:** Bắt trọn ý chính và né được bẫy đổi ý/rút gọn trong Audio đề thi N4, *Irodori E2* và *Choukai Tasuku 25*.
+- [ ] **9. Sản xuất Nói (Speaking):** Nói được **độc thoại 2–3 phút** có cấu trúc rõ ràng và duy trì **hội thoại ứng biến 5–10 phút** ở chủ đề đời sống/công sở.
+- [ ] **10. Sản xuất Viết (Writing) & Kỷ luật:** Viết được **đoạn văn/email 5–10 câu** đúng ngữ pháp, rõ ý, đồng thời đã xử lý dứt điểm các lỗi lặp lại trong [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+---
+
+## Bước 5: Chấm thi cùng Hội đồng Giám khảo AI & Lễ Mở khóa Lộ trình N3! (30p)
+
+Sử dụng Prompt dưới đây để **Hội đồng Giám khảo AI** chấm điểm chính thức 3 phần thi đầu ra (Độc thoại + Hội thoại + Viết) của bạn:
+
+<details>
+<summary>🎓 Bấm mở để copy Prompt Hội đồng Giám khảo AI — Đánh giá Tốt nghiệp N4</summary>
+
+```text
+Bạn là Hội đồng Giám khảo kỳ thi Tốt nghiệp JLPT N4 (gồm 3 giám khảo: Chuyên gia Ngữ pháp–Kính ngữ, Chuyên gia Giao tiếp Bản xứ, và Chuyên gia Đánh giá Trình độ để lên N3).
+Mình vừa hoàn thành 144 ngày học tiếng Nhật (50 bài Minna I & II + Irodori E1–E2 + 10 Đề thi thử N4).
+Dưới đây là kết quả Kiểm tra đầu ra của mình:
+- Điểm 3 đề thi thử N4 gần nhất: [ghi điểm % của bạn]
+- Bài 1 (Bản chép lời Độc thoại 2-3 phút): [dán bài nói]
+- Bài 2 (Đoạn viết 5-10 câu / Email kính ngữ): [dán bài viết]
+
+Hãy chấm điểm nghiêm khắc theo thang điểm 100 cho từng kỹ năng (Lưu ý: Chỉ dùng tiếng Việt và tiếng Nhật Kanji/Kana, KHÔNG dùng Romaji):
+1. Chấm chi tiết Bài Độc thoại và Bài Viết: chỉ ra mọi lỗi sai ngữ pháp, trợ từ, Tự/Tha động từ, Kính ngữ và viết lại bản mẫu đạt điểm tuyệt đối.
+2. Thực hiện nhanh phần Thi vấn đáp trực tiếp (5 lượt hỏi–đáp bằng tiếng Nhật tình huống công sở/đời sống) để kiểm tra khả năng ứng biến 5-10 phút của mình.
+3. Cuối cùng, đưa ra Phán quyết chính thức: [ĐẠT CHUẨN TỐT NGHIỆP N4 — MỞ KHÓA N3] hoặc [CẦN ÔN BỔ SUNG + danh sách chính xác phần cần ôn].
+```
+
+</details>
+
+---
+
+### 🎉 CHÚC MỪNG BẠN ĐÃ HOÀN THÀNH CHẶNG ĐƯỜNG JLPT N4 (NGÀY 73 → NGÀY 144)!
+
+Bạn đã chinh phục trọn vẹn **50 bài Minna no Nihongo I & II**, **1.500 từ vựng**, **350 Kanji**, **10 Đề thi thử N4** và làm chủ hoàn toàn nền tảng sơ cấp tiếng Nhật!
+Từ đây, cánh cửa **Trung cấp (JLPT N3)** — nơi bạn đọc báo, xem phim không phụ đề cơ bản và làm việc chuyên sâu bằng tiếng Nhật — chính thức rộng mở:
+
+> 🚀 **BƯỚC TIẾP THEO:** Bấm ngay để khởi động chặng đường mới → **[Mở Lịch Học Hằng Ngày JLPT N3](../../N3-LICH-HOC-HANG-NGAY.md)**!
+
+---
+
+[← Ngày 139–142](./buoi-58.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành N4! → [Mở Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md))*

@@ -2,229 +2,194 @@
 
 [← Ngày 117](./buoi-45.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 119 →](./buoi-47.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 47 (**Ngày B**) — Kể lại tin tức vừa đọc được (*NHK Easy* bài siêu ngắn).
+> **Mục tiêu trọng tâm:** Minna Bài 47 (**Ngày B**) — Đọc hiểu và kể lại tin tức vừa đọc được theo phong cách *NHK News Web Easy* (bài siêu ngắn) bằng `～によると、～そうです` và `～ようです`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **11 từ vựng** + **3 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Ôn hết thẻ **Anki** đến hạn (ưu tiên nhóm giác quan `音・声・味・におい` và cụm Bài 47).
+- [ ] Phản xạ nhanh 5 câu Việt → Nhật (nói to trong 5 giây/câu).
+
+1. Theo bản tin sáng nay, nghe nói tháng sau giá rau sẽ tăng.
+<details>
+<summary>Đáp án</summary>
+
+けさのニュースによると、来月野菜の値段が上がるそうです。
+</details>
+
+2. Có mùi gì đó cháy (焦げる - `こげる`) từ nhà bếp.
+<details>
+<summary>Đáp án</summary>
+
+台所から何か焦げるにおいがします。
+</details>
+
+3. Trời tối thế này, hình như sắp có tuyết rồi.
+<details>
+<summary>Đáp án</summary>
+
+こんなに暗いですから、もうすぐ雪が降るようです。
+</details>
+
+4. Nghe nói giáo viên mới rất thân thiện.
+<details>
+<summary>Đáp án</summary>
+
+新しい先生はとても親切だそうです。
+</details>
+
+5. Trong phòng không có ai, hình như mọi người đã về hết rồi.
+<details>
+<summary>Đáp án</summary>
+
+部屋にだれもいません。みんなもう帰ったようです。
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (11 từ · 3 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Bản tin siêu ngắn kiểu *NHK Easy* (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+**Bài đọc mẫu:** *日本の暑い夏と新しい飲み物 (Mùa hè nóng bức ở Nhật và loại đồ uống mới)*
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **お礼** | `おれい` | LỄ | bày tỏ lòng biết ơn, cảm ơn, món quà đánh giá cao, cúi đầu |
-| 2 | **歴史** | `れきし` | LỊCH SỬ | lịch sử |
-| 3 | **席** | `せき` | TỊCH | một chỗ ngồi |
-| 4 | **畳** | `たたみ` | ĐIỆP | chiếu tatami (thảm rơm Nhật Bản) |
-| 5 | **代わり** | `かわり` | ĐẠI | thay thế |
-| 6 | **はっきり** | `はっきり` | - | rõ ràng |
-| 7 | **眠い** | `ねむい` | MIÊN | buồn ngủ |
-| 8 | **～続ける** | `～つづける` | TỤC | tiếp tục làm ~ |
-| 9 | **直す** | `なおす` | TRỰC | sửa (v.t.), sửa chữa |
-| 10 | **アルコール** | `アルコール` | - | rượu |
-| 11 | **美しい** | `うつくしい` | MỈ | xinh đẹp, đáng yêu |
+> 気象庁（きしょうちょう）によると、今年の夏は去年よりさらに暑くなる**そうです**。特に7月と8月は、35度を超える日が多い**そうです**。
+> そのため、コンビニやスーパーでは、塩（しお）が入った冷たい飲み物がよく売れている**ようです**。
+> ある会社が調査したところ、外で働く人の多くが「1日に2リットル以上水を飲む」と答えた**そうです**。
+> 専門家は「のどがかわく前に、こまめに水を飲むことが大切だ」と言っています。今年も熱中症（ねっちゅうしょう）に気をつける必要があり**そうです**。
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+- **Nhiệm vụ:** Đọc to bản tin 2 lần, sau đó **gấp sách/che màn hình** và tập tóm tắt lại 3 ý chính bằng miệng dùng `ニュースによると、～そうです`.
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
+<details>
+<summary>Xem bản dịch Tiếng Việt & Khung kể lại tin tức</summary>
+
+Theo Cục Khí tượng, nghe nói mùa hè năm nay sẽ còn nóng hơn cả năm ngoái. Đặc biệt trong tháng 7 và tháng 8, nghe nói có rất nhiều ngày vượt quá 35 độ.
+Vì lý do đó, tại các cửa hàng tiện lợi và siêu thị, hình như các loại đồ uống lạnh có muối đang bán rất chạy.
+Khi một công ty tiến hành khảo sát, nghe nói phần lớn những người làm việc ngoài trời đã trả lời rằng "một ngày uống hơn 2 lít nước".
+Chuyên gia nói rằng "Điều quan trọng là uống nước đều đặn từng chút một trước khi khát". Năm nay trông có vẻ cũng cần phải chú ý phòng tránh sốc nhiệt.
+
+**Khung kể lại trong 3 câu:**
+1. ニュースによると、今年の夏はとても暑くなるそうです。
+2. だから、スーパーで冷たい飲み物がよく売れているようです。
+3. 専門家の話によると、のどがかわく前に水を飲んだほうがいいそうです。
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng đọc báo *NHK Easy* & Kể lại tin tức (12 cụm)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **ニュース** | `ニュース` | - | tin tức, bản tin | ニュースによると *(theo bản tin thì...)* |
+| 2 | **記事** | `きじ` | KÝ SỰ | bài báo | 短い記事を読む *(đọc bài báo ngắn)* |
+| 3 | **調査する** | `ちょうさする` | ĐIỀU TRA | khảo sát, điều tra | 会社が調査する *(công ty khảo sát)* |
+| 4 | **発表する** | `はっぴょうする` | PHÁT BIỂU | công bố, phát biểu | 結果を発表する *(công bố kết quả)* |
+| 5 | **専門家** | `せんもんか` | CHUYÊN MÔN GIA | chuyên gia | 専門家の意見 *(ý kiến của chuyên gia)* |
+| 6 | **増える** | `ふえる` | TĂNG | tăng lên (tự động từ) | 観光客が増える *(khách du lịch tăng lên)* |
+| 7 | **減る** | `へる` | GIẢM | giảm xuống (tự động từ) | 人口が減る *(dân số giảm xuống)* |
+| 8 | **値段** | `ねだん` | TRỊ ĐOẠN | giá cả | 値段が上がる *(giá tăng lên)* |
+| 9 | **人気がある** | `にんきがある` | NHÂN KHÍ | được ưa chuộng, nổi tiếng | 若者に人気がある *(được giới trẻ ưa chuộng)* |
+| 10 | **売れる** | `うれる` | MẠI | bán chạy (tự động từ) | 本がよく売れている *(sách đang bán rất chạy)* |
+| 11 | **関係** | `かんけい` | QUAN HỆ | mối liên hệ, quan hệ | 健康と関係がある *(có liên quan đến sức khỏe)* |
+| 12 | **最近** | `さいきん` | TỐI CẬN | dạo gần đây | 最近のニュース *(tin tức gần đây)* |
+
+### 2.2. Kanji mục tiêu (4 chữ N4 — Hay gặp trên *NHK Easy*)
+
+| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **弟** | **ĐỆ** | 7 | `てい, だい, で` | `おとうと` | Người em, trung thành phục vụ người lớn tuổi |
-| **重** | **TRỌNG** | 9 | `じゅう, ちょう` | `え, おも.い, おも.り, おも.なう, かさ.ねる, かさ.なる, おも` | Nặng nề, quan trọng, quý trọng, tôn trọng |
-| **借** | **TÁ** | 10 | `しゃく` | `か.りる` | Vay, thuê |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 25. ～そうだ (Nghe nói - Truyền đạt thông tin)
-- **Công thức:** `V/Aい/Aな・N [Thể thông thường]` + `そうだ` (thường đi với `～によると`)
-- **Chức năng:** Truyền đạt lại thông tin nghe được từ người khác, báo đài, dự báo thời tiết.
-- **Ví dụ:**
-  1. 天気予報によると、明日は台風が来るそうです。
-     *(Theo dự báo thời tiết thì nghe nói ngày mai bão sẽ đến.)*
-  2. 田中さんは来月、結婚するそうですよ。
-     *(Nghe nói tháng sau anh Tanaka sẽ kết hôn đấy.)*
-
-### 26. ～ようだ / ～みたいだ (Hình như, có vẻ như)
-- **Công thức:** `V/Aい [Thể thông thường]` + `ようだ` (`Aな+な / N+の`) | `みたいだ` ghép trực tiếp (bỏ `だ` với `Aな/N`).
-- **Chức năng:** Suy đoán chủ quan dựa trên giác quan/tình huống (`みたいだ` dùng nhiều trong văn nói thân mật).
-- **Ví dụ:**
-  1. 部屋の電気が消えていますね。誰もいないようです。
-     *(Đèn phòng đang tắt nhỉ. Hình như không có ai ở trong.)*
-  2. 外で声がしますね。誰か来たみたいです。
-     *(Ngoài kia có tiếng nói kìa. Hình như có ai đó đến rồi.)*
+| **発** | **PHÁT** | 9 | `はつ・ほつ` | - | 発表 (`はっぴょう`), 出発 (`しゅっぱつ`), 発見 (`はっけん`) |
+| **表** | **BIỂU** | 8 | `ひょう` | `おもて, あらわ.す` | 発表 (`はっぴょう`), 表 (`おもて`) |
+| **記** | **KÝ** | 10 | `き` | `しる.す` | 記事 (`きじ`), 日記 (`にっき`), 記入 (`きにゅう`) |
+| **専** | **CHUYÊN** | 9 | `せん` | `もっぱ.ら` | 専門家 (`せんもんか`), 専門 (`せんもん`) |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 3: Kỹ thuật chuyển tin tức sang câu kể & Drill (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 3.1. Công thức 3 bước "Kể lại tin tức vừa đọc" không bị bí từ
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+Khi kể lại một bài báo *NHK Easy* cho bạn bè hoặc đồng nghiệp, chỉ cần bám đúng 3 câu khung:
+1. **Dẫn nguồn + Tin chính:** `さっき読んだニュースによると、～そうです。` *(Theo tin tôi vừa đọc lúc nãy, nghe nói...)*
+2. **Chi tiết / Lý do / Tình trạng:** `それで、～ようです / ～ているそうです。` *(Vì thế, hình như... / nghe nói là đang...)*
+3. **Cảm nghĩ cá nhân:** `それを読んで、～と思いました。` *(Đọc xong tin đó, tôi nghĩ là...)*
 
-1. **Ôn lại:** `知らせる`
+### 3.2. Lỗi người Việt hay sai khi kể lại tin tức
+
+- **Lặp đi lặp lại `～そうです` ở mọi câu khiến đoạn văn khô cứng:** Hãy xen kẽ `～そうです` (thông tin trích trực tiếp), `～と言っていました` (lời phát biểu của chuyên gia/nhân vật) và `～ようです` (xu hướng mình nhận thấy từ bài báo).
+- **Quên đổi thể lịch sự sang thể thông thường trước `そうです`:** Trong báo chí viết `増えました`, khi chuyển thành câu kể **phải** chuyển về `増えたそうです` (KHÔNG viết `増えましたそうです`).
+
+### 3.3. Drill chuyển tin báo chí sang câu kể (6 câu)
+
+Chuyển các mẩu tin sau thành câu kể dùng `～によると、～そうです` hoặc `～ようです`:
+
+1. (Tin TV) 「来週から電車の運賃（うんちん）が上がります。」
+2. (Báo mạng) 「今年は桜（さくら）がいつもより早く咲きました。」
+3. (Dự báo thời tiết) 「週末はきれいな晴れです。」
+4. (Khảo sát) 「最近の若い人はあまりテレビを見ません。」
+5. (Quan sát thấy quán đông nghẹt khách) Quán ramen kia hình như rất nổi tiếng.
+6. (Nghe tiếng vỗ tay từ hội trường) Hình như buổi hòa nhạc vừa mới kết thúc rồi.
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しらせる** · Hán–Việt: **TRI** — Nghĩa: **thông báo**
-</details>
+<summary>Đáp án Drill</summary>
 
-2. **Ôn lại:** `承知`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しょうちする** · Hán–Việt: **THỪA TRI** — Nghĩa: **sự đồng ý, chấp nhận**
-</details>
-
-3. **Ôn lại:** `注射`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちゅうしゃ** · Hán–Việt: **CHÚ XẠ** — Nghĩa: **tiêm**
-</details>
-
-4. **Ôn lại:** `布団`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ふとん** · Hán–Việt: **BỐ ĐOÀN** — Nghĩa: **nệm**
-</details>
-
-5. **Ôn lại:** `ごちそう`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ごちそう** — Nghĩa: **tiệc, chiêu đãi (ai đó)**
-</details>
-
-6. **Ôn lại:** `値段`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねだん** · Hán–Việt: **TRỊ ĐOẠN** — Nghĩa: **giá**
-</details>
-
-7. **Ôn lại:** `ピアノ`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ピアノ** — Nghĩa: **đàn piano**
-</details>
-
-8. **Ôn lại:** `火`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ひ** · Hán–Việt: **HỎA** — Nghĩa: **lửa**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `お礼`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おれい** · Hán–Việt: **LỄ** — Nghĩa: **bày tỏ lòng biết ơn, cảm ơn, món quà đánh giá cao, cúi đầu**
-</details>
-
-2. **Việt → Nhật:** *lịch sử*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **歴史** (`れきし`) · Hán–Việt: **LỊCH SỬ**
-</details>
-
-3. **Nhật → Việt:** `席`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せき** · Hán–Việt: **TỊCH** — Nghĩa: **một chỗ ngồi**
-</details>
-
-4. **Việt → Nhật:** *chiếu tatami (thảm rơm Nhật Bản)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **畳** (`たたみ`) · Hán–Việt: **ĐIỆP**
-</details>
-
-5. **Nhật → Việt:** `代わり`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かわり** · Hán–Việt: **ĐẠI** — Nghĩa: **thay thế**
-</details>
-
-6. **Việt → Nhật:** *rõ ràng*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **はっきり** (`はっきり`)
-</details>
-
-7. **Nhật → Việt:** `眠い`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねむい** · Hán–Việt: **MIÊN** — Nghĩa: **buồn ngủ**
-</details>
-
-8. **Việt → Nhật:** *tiếp tục làm ~*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～続ける** (`～つづける`) · Hán–Việt: **TỤC**
-</details>
-
-9. **Nhật → Việt:** `直す`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **なおす** · Hán–Việt: **TRỰC** — Nghĩa: **sửa (v.t.), sửa chữa**
-</details>
-
-10. **Việt → Nhật:** *rượu*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **アルコール** (`アルコール`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **弟** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐỆ** · On: `てい, だい, で` · Kun: `おとうと` · Nghĩa: **Người em, trung thành phục vụ người lớn tuổi**
-</details>
-
-2. Chữ **重** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TRỌNG** · On: `じゅう, ちょう` · Kun: `え, おも.い, おも.り, おも.なう, かさ.ねる, かさ.なる, おも` · Nghĩa: **Nặng nề, quan trọng, quý trọng, tôn trọng**
-</details>
-
-3. Chữ **借** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TÁ** · On: `しゃく` · Kun: `か.りる` · Nghĩa: **Vay, thuê**
+1. テレビのニュースによると、来週から電車の運賃が上がるそうです。
+2. ネットの記事によると、今年は桜がいつもより早く咲いたそうです。
+3. 天気予報によると、週末はきれいな晴れだそうです。
+4. 調査によると、最近の若い人はあまりテレビを見ないそうです。
+5. あのラーメン屋はとても人気があるようです。
+6. コンサートはちょうど終わったようです。
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Đọc & Nghe *NHK News Web Easy* (30p):** Chọn 1 bài tin siêu ngắn (khoảng 100–150 chữ) trên *NHK Easy*, nghe audio 2 lần (có kèm furigana), gạch chân 3 ý chính.
+- **Nói tóm tắt (20p):** Ghi âm 60 giây kể lại bản tin vừa đọc cho "đồng nghiệp" nghe bằng khung 3 câu ở Bước 3. Luyện thêm phản xạ hội thoại trong [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) và tra nhanh thể thông thường tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+- **Viết & Chốt lỗi (30p):** Viết lại bản tóm tắt tin tức vừa đọc (5–6 câu tiếng Nhật) kèm 1 câu nêu cảm nghĩ cá nhân. Ghi lại mọi lỗi chuyển thể `ます → る/た` vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài Tóm tắt tin tức NHK Easy (Copy gửi AI)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 118.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Tôi vừa đọc một bài tin ngắn và viết lại bằng lời kể trình độ JLPT N4 (sử dụng ～によると、～そうです và ～ようです).
+Hãy giúp tôi:
+1. Kiểm tra lỗi chia thể thông thường trước そうです và ようです.
+2. Chỉnh sửa để đoạn kể chuyện trôi chảy, tự nhiên như người Nhật trò chuyện giờ nghỉ trưa (không dùng Romaji).
+3. Đặt 2 câu hỏi thảo luận ngắn về chủ đề tin tức này để tôi trả lời tiếp.
+
+Đoạn tóm tắt của tôi:
+[Dán 5–6 câu tóm tắt của bạn vào đây]
 ```
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. ネットの記事（　　）、来年新しい駅ができるそうです。
+   - A. について　B. によると　C. にとって　D. のために
+2. 友達の話では、あの映画はとても（　　）そうです。
+   - A. 感動的　B. 感動的な　C. 感動的だ　D. 感動的の
+3. このスープ、少し変な（　　）がします。古くなったのかもしれません。
+   - A. 音　B. 声　C. 味　D. 様子
+4. あの店はいつも行列ができています。料理がとても（　　）ようです。
+   - A. おいし　B. おいしい　C. おいしいの　D. おいしいだ
+5. Chọn câu truyền đạt thông tin **ĐÚNG** ngữ pháp:
+   - A. ニュースによると、明日雨が降りますそうです。
+   - B. ニュースによると、明日雨だそうです。
+   - C. ニュースによると、明日雨のそうです。
+   - D. ニュースによると、明日雨なそうです。
+
+<details>
+<summary>Xem đáp án & Giải thích</summary>
+
+1. **B (`によると`)** — Cụm cố định dẫn nguồn thông tin: `[Nguồn] によると、～そうです`.
+2. **C (`感動的だ`)** — `感動的` là tính từ đuôi `な`, trước `そうです` (nghe nói) bắt buộc thêm `だ`.
+3. **C (`味`)** — Súp có vị lạ (`変な味がします`).
+4. **B (`おいしい`)** — Trước `ようです`, tính từ đuôi `い` giữ nguyên `い` (`おいしいようです`).
+5. **B** — `雨` là danh từ, trước `そうです` (nghe nói) phải là `N + だ + そうです` (`雨だそうです`).
 </details>
 
 ---

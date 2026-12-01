@@ -2,226 +2,187 @@
 
 [← Ngày 84 (Tổng ôn Tuần 14)](./buoi-12.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 86 →](./buoi-14.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 31 (**Ngày A**) — **Thể Ý chí (`意向形`)**, `～つもりです`, `～予定です`.
+> **Mục tiêu trọng tâm:** Minna Bài 31 (**Ngày A**) — Nắm vững cách chia **Thể Ý chí (`意向形`)**, diễn đạt dự định cá nhân `V(ý chí) と思っています`, ý định chắc chắn `～つもりです` và lịch trình dự kiến `～予定です`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **5 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn.
+- [ ] Phản xạ nhanh 5 câu **Việt → Nhật** (dùng kiến thức Bài 29–30, nói to trong 5 giây/câu):
+
+1. Trên bảng trắng có viết sẵn lịch trình tuần này.
+2. Trước khi đi du lịch tôi sẽ đổi sẵn tiền Yên.
+3. Ôi, cửa hàng đóng cửa mất rồi!
+4. Dùng xong thì hãy cất tài liệu lại vào ngăn kéo nhé.
+5. Căn phòng này vừa sáng vừa rộng nên tôi rất thích.
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. ホワイトボードに今週（こんしゅう）の予定（よてい）が書（か）いてあります。
+2. 旅行（りょこう）の前（まえ）に、円（えん）に換（か）えておきます。
+3. あっ、店（みせ）が閉（し）まっていますよ！（／閉（し）まってしまいました！）
+4. 使（つか）い終（お）わったら、資料（しりょう）を引（ひ）き出（だ）しにしまっておいてください。
+5. この部屋（へや）は明（あか）るいし、広（ひろ）いし、とても気（き）に入（い）っています。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (18 từ · 5 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+> **Tình huống:** Lan và Kenji nói chuyện về dự định sau khi tốt nghiệp đại học và kỳ nghỉ hè sắp tới. Chú ý cách dùng `～ようと思っています`, `～つもりです` và `～予定です`.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+**健二（けんじ）：** ランさん、もうすぐ夏休（なつやす）みだね。何（なに）か計画（けいかく）はある？
+**ラン：** うん、国（くに）へ帰（かえ）ろうと思（おも）っているんだ。健二（けんじ）くんは？
+**健二：** ぼくは北海道（ほっかいどう）へ旅行（りょこう）に行（い）くつもりだよ。
+**ラン：** いいなあ！いつ出発（しゅっぱつ）するの？
+**健二：** ８月（がつ）の初（はじ）めに出発（しゅっぱつ）する予定（よてい）だよ。１週間（しゅうかん）ぐらい滞在（たいざい）する予定（よてい）なんだ。
+**ラン：** 楽（たの）しみだね。じゃあ、夏休（なつやす）みの前（まえ）に一度（いちど）みんなでご飯（はん）を食（た）べようよ！
+**健二：** いいね！そうしよう！
+
+<details>
+<summary>Xem bản dịch Tiếng Việt</summary>
+
+- **Kenji:** Lan ơi, sắp đến kỳ nghỉ hè rồi đấy. Cậu có kế hoạch gì chưa?
+- **Lan:** Ừ, tớ đang định sẽ về nước đấy. Còn Kenji thì sao?
+- **Kenji:** Tớ định đi du lịch Hokkaido cậu ạ.
+- **Lan:** Thích thế! Khi nào cậu khởi hành?
+- **Kenji:** Dự kiến đầu tháng 8 tớ sẽ khởi hành. Lịch trình là ở lại khoảng 1 tuần.
+- **Lan:** Háo hức nhỉ. Vậy trước kỳ nghỉ hè cả nhóm mình cùng đi ăn một bữa đi!
+- **Kenji:** Hay đấy! Quyết định vậy đi!
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng trọng tâm Minna Bài 31 (Học theo cụm)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **続ける** | `つづける` | TỤC | tiếp tục | 日本語（にほんご）の勉強（べんきょう）を続（つづ）ける *(tiếp tục học tiếng Nhật)* |
+| 2 | **見つける** | `みつける` | KIẾN | tìm thấy | いい仕事（しごと）を見（み）つける *(tìm thấy công việc tốt)* |
+| 3 | **取る** | `とる` | THỦ | lấy, xin (nghỉ phép) | 休（やす）みを取（と）る *(xin nghỉ phép)* |
+| 4 | **受ける** | `うける` | THỤ | tham gia (kỳ thi) | JLPTの試験（しけん）を受（う）ける *(thi kỳ thi JLPT)* |
+| 5 | **申し込む** | `もうしこむ` | THÂN NHẬP | đăng ký | ツアーに申（もう）し込（こ）む *(đăng ký tour du lịch)* |
+| 6 | **休憩する** | `きゅうけいする` | HƯU KHẾ | nghỉ giải lao | 少（すこ）し休憩（きゅうけい）しよう *(chúng ta nghỉ giải lao chút đi)* |
+| 7 | **残る** | `のこる` | TÀN | ở lại, còn lại | 会社（かいしゃ）に残（のこ）って仕事（しごと）をする *(ở lại công ty làm việc)* |
+| 8 | **卒業する** | `そつぎょうする` | TỐT NGHIỆP | tốt nghiệp | 大学（だいがく）を卒業（そつぎょう）する *(tốt nghiệp đại học)* |
+| 9 | **入学する** | `にゅうがくする` | NHẬP HỌC | nhập học | 大学院（だいがくいん）に入学（にゅうがく）する *(nhập học cao học)* |
+| 10 | **出発する** | `しゅっぱつする` | XUẤT PHÁT | khởi hành | 朝（あさ）８時（じ）に出発（しゅっぱつ）する *(khởi hành lúc 8h sáng)* |
+| 11 | **予定** | `よてい` | DỰ ĐỊNH | dự định, lịch trình | 来週（らいしゅう）の予定（よてい）を立（た）てる *(lập kế hoạch tuần tới)* |
+| 12 | **将来** | `しょうらい` | TƯƠNG LAI | tương lai | 将来（しょうらい）、自分（じぶん）の店（みせ）を持（も）ちたい *(tương lai muốn có cửa hàng riêng)* |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **意見** | `いけん` | Ý KIẾN | ý kiến, quan điểm, ý tưởng |
-| 2 | **運転手** | `うんてんしゅ` | VẬN CHUYỂN THỦ | lái xe (theo nghề nghiệp) |
-| 3 | **今度** | `こんど` | KIM ĐỘ | bây giờ, lúc này, tương lai gần, một ngày nào đó, lần sau |
-| 4 | **注意** | `ちゅうい` | CHÚ Ý | thận trọng, chú ý |
-| 5 | **人口** | `じんこう` | NHÂN KHẨU | dân số |
-| 6 | **一度** | `いちど` | NHẤT ĐỘ | một lần |
-| 7 | **用意** | `ようい` | DỤNG Ý | chuẩn bị |
-| 8 | **決める** | `きめる` | QUYẾT | quyết định (v.t.) |
-| 9 | **尋ねる** | `たずねる` | TẦM | hỏi thăm (giống như 質問する) |
-| 10 | **おかしい** | `おかしい` | - | kỳ lạ, số lẻ, buồn cười |
-| 11 | **割合** | `わりあい` | CÁT HỢP | tỷ lệ |
-| 12 | **変** | `へん` | BIẾN | kỳ lạ, kỳ quặc |
-| 13 | **紹介** | `しょうかい` | THIỆU GIỚI | giới thiệu |
-| 14 | **最後** | `さいご` | TỐI HẬU | cuối cùng, kết thúc |
-| 15 | **ひどい** | `ひどい` | - | khủng khiếp, bất công, tàn nhẫn |
-| 16 | **ケーキ** | `ケーキ` | - | bánh |
-| 17 | **凄い** | `すごい` | THÊ | tuyệt vời |
-| 18 | **君** | `きみ` | QUÂN | bạn (không chính thức dành cho nam giới) |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **意** | **Ý** | 13 | `い` | `-` | Ý, Tâm, Vị |
-| **度** | **ĐỘ** | 9 | `ど, と, たく` | `たび, -た.い` | Độ, Sự xuất hiện, Thời gian, Bộ đếm sự xuất hiện |
-| **口** | **KHẨU** | 3 | `こう, く` | `くち` | Miệng |
-| **手** | **THỦ** | 4 | `しゅ, ず` | `て, て-, -て, た-` | Tay |
-| **春** | **XUÂN** | 9 | `しゅん` | `はる` | Mùa xuân, mùa xuân (mùa) |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 8. ～(よ)うと思っている (Đang dự định làm gì)
-- **Công thức:** `V-ý chí (～おう / ～よう)` + `と思っている`
-- **Chức năng:** Diễn tả dự định cá nhân đã có từ trước và hiện vẫn đang ấp ủ thực hiện.
-- **Ví dụ:**
-  1. 来年の夏休みに、友達と北海道へ旅行しようと思っています。
-     *(Kỳ nghỉ hè năm sau tôi đang dự định đi du lịch Hokkaido cùng bạn.)*
-  2. もっと日本語が上手になりたいので、毎日日記を書こうと思っています。
-     *(Vì muốn giỏi tiếng Nhật hơn nên tôi dự định sẽ viết nhật ký mỗi ngày.)*
-
-### 9. ～つもりだ / ～予定だ (Dự định chắc chắn / Lịch trình đã định)
-- **Công thức:** `V-る / V-ない` + `つもりだ` | `V-る / Nの` + `予定だ`
-- **Chức năng:** `つもりだ` dùng cho ý định quyết tâm cá nhân; `予定だ` dùng cho lịch trình, kế hoạch mang tính khách quan (công việc, tàu xe, sự kiện).
-- **Ví dụ:**
-  1. 大学を卒業したら、日本のIT企業で働くつもりです。
-     *(Sau khi tốt nghiệp đại học, tôi dự định sẽ làm việc tại công ty IT của Nhật.)*
-  2. 会議は午後3時に終わる予定です。
-     *(Cuộc họp dự kiến sẽ kết thúc lúc 3 giờ chiều.)*
+| **続** | **TỤC** | `ぞく` | `つづく・つづける` | 続ける（つづける）*(tiếp tục)* · 続く（つづく）*(tiếp diễn)* |
+| **受** | **THỤ** | `じゅ` | `うける` | 受ける（うける）*(thi, nhận)* · 受付（うけつけ）*(quầy lễ tân)* |
+| **試** | **THÍ** | `し` | `ためす・こころみる` | 試験（しけん）*(kỳ thi)* · 試合（しあい）*(trận đấu)* |
+| **験** | **NGHIỆM** | `けん` | `-` | 試験（しけん）*(kỳ thi)* · 経験（けいけん）*(kinh nghiệm)* |
 
 ---
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+### 3.1. Bảng chia **Thể Ý chí (`意向形`)** — Dạng thông thường của `～ましょう`
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+| Nhóm động từ | Quy tắc chia | Ví dụ (Từ điển → Thể Ý chí) |
+| :--- | :--- | :--- |
+| **Nhóm I** | Đổi âm cuối hàng **う → お + う** | 行（い）**く** → 行**こう** · 飲（の）**む** → 飲**もう** · 話（はな）**す** → 話**そう** · 買（か）**う** → 買**おう** |
+| **Nhóm II** | Bỏ **る** + **よう** | 食（た）べ**る** → 食（た）べ**よう** · 見（み）**る** → 見（み）**よう** · 続（つづ）け**る** → 続（つづ）け**よう** |
+| **Nhóm III** | Học thuộc 2 động từ bất quy tắc | **する** → **しよう** · **来（く）る** → **来（こ）よう** |
 
-1. **Ôn lại:** `下りる`
+- **Cách dùng 1 (Rủ rê thân mật):** ちょっと休憩（きゅうけい）しよう！*(Nghỉ giải lao một chút đi!)*
+- **Cách dùng 2 (`V(ý chí) と思っています`):** Diễn tả **ý định đã nung nấu từ trước** và hiện vẫn giữ ý định đó. (Lưu ý: `～と思います` là mới nảy ra ý định ngay lúc nói).
+
+### 3.2. `V(từ điển / ない) + つもりです` — Ý định chắc chắn
+- Diễn đạt dự định có quyết tâm cao hơn `～ようと思っています`.
+- **Phủ định:** Dùng `V-ない つもりです` *(dự định sẽ không làm)* tự nhiên hơn `V-る つもりはありません`.
+- **Ví dụ:** もうたばこは吸（す）わないつもりです。*(Tôi dự định sẽ không hút thuốc nữa.)*
+
+### 3.3. `V(từ điển) / N の + 予定です` — Lịch trình, dự kiến khách quan
+- Dùng cho kế hoạch đã lên lịch, thời gian biểu (chuyến bay, cuộc họp, lịch công tác).
+- **Ví dụ:** 会議（かいぎ）は３時（じ）に終（お）わる予定（よてい）です。*(Cuộc họp dự kiến kết thúc lúc 3 giờ.)* / 来月（らいげつ）出張（しゅっちょう）の予定（よてい）です。*(Tháng sau tôi có lịch đi công tác.)*
+
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Chia sai động từ Nhóm I đuôi `う`: `買う` → phải là `買おう` *(KHÔNG phải `買よう` hay `買もう`)*.
+> - Dùng `～つもりです` cho việc **không phải ý chí con người** hoặc lịch khách quan: Sai `飛行機は5時に着くつもりです` → Đúng: `飛行機は5時に着く予定です`.
+
+### 3.4. Drill thực hành nhanh (6 câu)
+
+Chia Thể Ý chí và hoàn thành câu:
+1. 明日（あした）は早（はや）く（起きる → `＿＿＿＿＿＿` ）と思（おも）っています。
+2. 仕事（しごと）が終（お）わったら、本屋（ほんや）へ（行く → `＿＿＿＿＿＿` ）と思（おも）っています。
+3. 来年（らいねん）、JLPTのN4を（受ける → `＿＿＿＿＿＿` ）つもりです。
+4. お腹（なか）が痛（いた）いので、今日（きょう）はお酒（さけ）を（飲む → `＿＿＿＿＿＿` ）つもりです。
+5. 来週（らいしゅう）の土曜日（どようび）に（引っ越す → `＿＿＿＿＿＿` ）予定（よてい）です。
+6. 疲（つか）れたね。あそこの喫茶店（きっさてん）で少（すこ）し（休憩する → `＿＿＿＿＿＿` ）！
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おりる** · Hán–Việt: **HẠ** — Nghĩa: **xuống, đi, đi xuống**
-</details>
+<summary>Xem đáp án Drill</summary>
 
-2. **Ôn lại:** `部長`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ぶちょう** · Hán–Việt: **BỘ TRƯỞNG** — Nghĩa: **trưởng phòng (bộ phận) quản lý**
-</details>
+1. 起（お）きよう
+2. 行（い）こう
+3. 受（う）ける
+4. 飲（の）まない
+5. 引（ひ）っ越（こ）す
+6. 休憩（きゅうけい）しよう
 
-3. **Ôn lại:** `さっき`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さっき** — Nghĩa: **cách đây không lâu**
-</details>
-
-4. **Ôn lại:** `予定`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **よてい** · Hán–Việt: **DỰ ĐỊNH** — Nghĩa: **kế hoạch, sự sắp xếp, lịch trình**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `意見`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いけん** · Hán–Việt: **Ý KIẾN** — Nghĩa: **ý kiến, quan điểm, ý tưởng**
-</details>
-
-2. **Việt → Nhật:** *lái xe (theo nghề nghiệp)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **運転手** (`うんてんしゅ`) · Hán–Việt: **VẬN CHUYỂN THỦ**
-</details>
-
-3. **Nhật → Việt:** `今度`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こんど** · Hán–Việt: **KIM ĐỘ** — Nghĩa: **bây giờ, lúc này, tương lai gần, một ngày nào đó, lần sau**
-</details>
-
-4. **Việt → Nhật:** *thận trọng, chú ý*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **注意** (`ちゅうい`) · Hán–Việt: **CHÚ Ý**
-</details>
-
-5. **Nhật → Việt:** `人口`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **じんこう** · Hán–Việt: **NHÂN KHẨU** — Nghĩa: **dân số**
-</details>
-
-6. **Việt → Nhật:** *một lần*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **一度** (`いちど`) · Hán–Việt: **NHẤT ĐỘ**
-</details>
-
-7. **Nhật → Việt:** `用意`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ようい** · Hán–Việt: **DỤNG Ý** — Nghĩa: **chuẩn bị**
-</details>
-
-8. **Việt → Nhật:** *quyết định (v.t.)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **決める** (`きめる`) · Hán–Việt: **QUYẾT**
-</details>
-
-9. **Nhật → Việt:** `尋ねる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たずねる** · Hán–Việt: **TẦM** — Nghĩa: **hỏi thăm (giống như 質問する)**
-</details>
-
-10. **Việt → Nhật:** *kỳ lạ, số lẻ, buồn cười*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **おかしい** (`おかしい`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **意** (13 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **Ý** · On: `い` · Kun: `-` · Nghĩa: **Ý, Tâm, Vị**
-</details>
-
-2. Chữ **度** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **ĐỘ** · On: `ど, と, たく` · Kun: `たび, -た.い` · Nghĩa: **Độ, Sự xuất hiện, Thời gian, Bộ đếm sự xuất hiện**
-</details>
-
-3. Chữ **口** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHẨU** · On: `こう, く` · Kun: `くち` · Nghĩa: **Miệng**
-</details>
-
-4. Chữ **手** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THỦ** · On: `しゅ, ず` · Kun: `て, て-, -て, た-` · Nghĩa: **Tay**
-</details>
-
-5. Chữ **春** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **XUÂN** · On: `しゅん` · Kun: `はる` · Nghĩa: **Mùa xuân, mùa xuân (mùa)**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Luyện chia thể phản xạ (20p):** Mở [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md), chọn 20 động từ bất kỳ (đủ 3 nhóm) và đọc to dạng **Thể Ý chí** trong vòng 1 phút không vấp.
+- **Nghe & Shadowing (25p):** Nghe audio Minna Bài 31 (Mẫu câu + Hội thoại), Shadowing 15 phút, chú ý ngữ điệu rủ rê thân mật (`～よう`).
+- **Viết Output (25p):** Viết đoạn văn ngắn (6–8 câu) về dự định trong 6 tháng tới của bạn, dùng đủ cả 3 mẫu: `～ようと思っています`, `～つもりです`, `～予定です`.
+- **Cập nhật tài liệu (10p):** Ghi cụm từ mới vào [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md) và ghi các động từ chia Thể Ý chí hay bị nhầm vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài Viết kế hoạch 6 tháng tới</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 85.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm đoạn văn 6-8 câu tôi viết về kế hoạch 6 tháng tới sử dụng Thể Ý chí (～ようと思っています), ～つもりです và ～予定です:
+1. Kiểm tra cách chia Thể Ý chí có bị nhầm nhóm I/II/III không.
+2. Kiểm tra tôi có dùng đúng sắc thái giữa つもり (ý chí cá nhân) và 予定 (lịch trình khách quan) không.
+3. Gợi ý bản sửa tự nhiên và giải thích bằng tiếng Việt (không dùng Romaji).
+Bài viết của tôi:
+[Dán đoạn văn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. いつか日本（にほん）で働（はたら）いて（　　）と思（おも）っています。
+   A. 見る　B. 見よう　C. 見て　D. 見ろう
+2. せっかく日本（にほん）へ来（き）たから、いろいろな所（ところ）へ（　　）よ！
+   A. 行（い）くよう　B. 行（い）こう　C. 行（い）きよう　D. 行（い）けよう
+3. 太（ふと）りましたから、来週（らいしゅう）から甘いもの（あまいもの）は（　　）つもりです。
+   A. 食（た）べない　B. 食（た）べよう　C. 食（た）べなかった　D. 食（た）べなくて
+4. 新幹線（しんかんせん）は１０時（じ）に東京駅（とうきょうえき）に着（つ）く（　　）です。
+   A. つもり　B. 予定（よてい）　C. よう　D. ところ
+5. 明日（あした）、パーティーに（　　）と思（おも）っています。
+   A. 来（き）よう　B. 来（く）よう　C. 来（こ）よう　D. 来（こ）ろう
+
+<details>
+<summary>Xem đáp án Mini-Test</summary>
+
+1. **B. 見よう** (`見る` là Nhóm II → `見よう`)
+2. **B. 行こう** (`行く` là Nhóm I → `行こう`)
+3. **A. 食べない** (`V-ない つもりです`: dự định sẽ không ăn)
+4. **B. 予定** (Lịch trình tàu chạy là sự việc khách quan, không dùng `つもり`)
+5. **C. 来よう** (`来る` là Nhóm III bất quy tắc → `来（こ）よう`)
+
 </details>
 
 ---

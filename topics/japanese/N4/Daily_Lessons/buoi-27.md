@@ -2,203 +2,191 @@
 
 [← Ngày 98](./buoi-26.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 100 →](./buoi-28.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 38 (**Ngày A**) — Danh từ hóa bằng `の` (`～のは / ～のが / ～のを`).
+> **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 38, Ngày A):** Làm chủ kỹ thuật **Danh từ hóa động từ bằng `の`** qua 4 mẫu cốt lõi: **`～のは [Tính từ] です`**, **`～のが [Thích/Giỏi/Nhanh/Chậm] です`**, **`～のを忘れました`**, và **`～のを知っていますか`**.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **11 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Ôn hết thẻ đến hạn trên **Anki** (từ vựng Bài 37 + Kanji `笑・泣・怒・謝`).
+- [ ] Ôn lại 3 mẫu N5 dùng danh từ hóa bằng `こと`: `趣味は写真を撮ることです`, `ピアノを弾くことができます`. Hôm nay chúng ta học **`の`** — "anh em song sinh" dùng trong giao tiếp cực kỳ nhiều!
+- [ ] Phản xạ miệng 5 câu Việt → Nhật:
 
----
+1. Sáng nay tôi bị người bên cạnh làm đổ cà phê lên áo.
+2. Rượu vang được làm từ nho.
+3. Tôi đã được anh Yamada dạy tiếng Nhật cho.
+4. Tôi đã bị thầy nhắc nhở vì quên làm bài tập.
+5. Bức tranh này được vẽ bởi một họa sĩ nổi tiếng.
 
-## 2. Kiến thức Trọng tâm (11 từ · 4 Kanji)
-
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **熱** | `ねつ` | NHIỆT | sốt, nhiệt độ |
-| 2 | **表** | `おもて` | BIỂU | bề mặt, đằng trước, bên ngoài |
-| 3 | **～様** | `～さま` | DẠNG | Ông, bà, bà. |
-| 4 | **沸かす** | `わかす` | PHÍ | đun sôi |
-| 5 | **嬉しい** | `うれしい` | HI | được hạnh phúc, vui mừng |
-| 6 | **育てる** | `そだてる` | DỤC | nâng cao (v.t.), để đưa lên |
-| 7 | **彼女** | `かのじょ` | BỈ NỮ | bạn gái, cô ấy |
-| 8 | **～代** | `～だい` | ĐẠI | ~ tuổi, thời kỳ |
-| 9 | **再来月** | `さらいげつ` | TÁI LAI NGUYỆT | tháng sau tiếp theo |
-| 10 | **落る** | `おちる` | LẠC | rơi |
-| 11 | **きっと** | `きっと` | - | chắc chắn |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **公** | **CÔNG** | 4 | `こう, く` | `おおやけ` | Công, Hoàng tử, Quan chức, Chính phủ |
-| **切** | **THIẾT** | 4 | `せつ, さい` | `き.る, -き.る, き.り, -き.り, -ぎ.り, き.れる, -き.れる, き.れ, -き.れ, -ぎ.れ` | Cắt, Sắc Nét |
-| **肉** | **NHỤC** | 6 | `にく` | `しし` | Thịt |
-| **紙** | **CHỈ** | 10 | `し` | `かみ` | Giấy |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 13. ～たら (Nếu / Sau khi...)
-- **Công thức:** `V/Aい/Aな・N [Thể quá khứ た]` + `ら`
-- **Chức năng:** Mẫu điều kiện linh hoạt nhất: dùng cho giả định một lần cụ thể, hoặc hành động xảy ra ngay sau khi điều kiện hoàn tất (dùng được với câu mệnh lệnh, nhờ vả ở vế sau).
-- **Ví dụ:**
-  1. 仕事が終わったら、一緒に飲みに行きませんか。
-     *(Sau khi xong việc, chúng ta cùng đi uống không?)*
-  2. もし雨が降ったら、明日のバーベキューは中止にします。
-     *(Nếu trời mưa thì buổi tiệc nướng ngày mai sẽ hủy.)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `真面目`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **まじめ** · Hán–Việt: **CHÂN DIỆN MỤC** — Nghĩa: **siêng năng, nghiêm túc**
-</details>
+<summary>Đáp án phản xạ Bước 0</summary>
 
-2. **Ôn lại:** `急行`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きゅうこう** · Hán–Việt: **CẤP HÀNH** — Nghĩa: **tàu tốc hành hoặc xe buýt**
-</details>
+1. 今朝、隣の人にシャツにコーヒーをこぼされました。（けさ、となりの ひとに シャツに コーヒーを こぼされました。）
+2. ワインはぶどうから作られます。（ワインは ぶどうから つくられます。）
+3. 山田さんに日本語を教えてもらいました。（やまださんに にほんごを おしえて もらいました。）
+4. 宿題を忘れて、先生に注意されました。（しゅくだいを わすれて、せんせいに ちゅういされました。）
+5. この絵は有名な画家によって描かれました。（この えは ゆうめいな がかによって かかれました。）
 
-3. **Ôn lại:** `仕方`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **しかた** · Hán–Việt: **SĨ PHƯƠNG** — Nghĩa: **cách (làm việc gì đó)**
-</details>
-
-4. **Ôn lại:** `両方`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **りょうほう** · Hán–Việt: **LƯỠNG PHƯƠNG** — Nghĩa: **cả hai bên**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `熱`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ねつ** · Hán–Việt: **NHIỆT** — Nghĩa: **sốt, nhiệt độ**
-</details>
-
-2. **Việt → Nhật:** *bề mặt, đằng trước, bên ngoài*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **表** (`おもて`) · Hán–Việt: **BIỂU**
-</details>
-
-3. **Nhật → Việt:** `～様`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **～さま** · Hán–Việt: **DẠNG** — Nghĩa: **Ông, bà, bà.**
-</details>
-
-4. **Việt → Nhật:** *đun sôi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **沸かす** (`わかす`) · Hán–Việt: **PHÍ**
-</details>
-
-5. **Nhật → Việt:** `嬉しい`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **うれしい** · Hán–Việt: **HI** — Nghĩa: **được hạnh phúc, vui mừng**
-</details>
-
-6. **Việt → Nhật:** *nâng cao (v.t.), để đưa lên*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **育てる** (`そだてる`) · Hán–Việt: **DỤC**
-</details>
-
-7. **Nhật → Việt:** `彼女`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **かのじょ** · Hán–Việt: **BỈ NỮ** — Nghĩa: **bạn gái, cô ấy**
-</details>
-
-8. **Việt → Nhật:** *~ tuổi, thời kỳ*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～代** (`～だい`) · Hán–Việt: **ĐẠI**
-</details>
-
-9. **Nhật → Việt:** `再来月`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **さらいげつ** · Hán–Việt: **TÁI LAI NGUYỆT** — Nghĩa: **tháng sau tiếp theo**
-</details>
-
-10. **Việt → Nhật:** *rơi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **落る** (`おちる`) · Hán–Việt: **LẠC**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **公** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CÔNG** · On: `こう, く` · Kun: `おおやけ` · Nghĩa: **Công, Hoàng tử, Quan chức, Chính phủ**
-</details>
-
-2. Chữ **切** (4 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **THIẾT** · On: `せつ, さい` · Kun: `き.る, -き.る, き.り, -き.り, -ぎ.り, き.れる, -き.れる, き.れ, -き.れ, -ぎ.れ` · Nghĩa: **Cắt, Sắc Nét**
-</details>
-
-3. Chữ **肉** (6 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **NHỤC** · On: `にく` · Kun: `しし` · Nghĩa: **Thịt**
-</details>
-
-4. Chữ **紙** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CHỈ** · On: `し` · Kun: `かみ` · Nghĩa: **Giấy**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Hội thoại mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+**Tình huống:** Lan và chị Suzuki trò chuyện về sở thích trồng cây và những chuyện hay quên trong đời sống hằng ngày.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **鈴木：** ランさん、ベランダの花、すごくきれいですね！花を育てるのが好きなんですか。
+- **ラン：** ええ、大好きなんです。毎日水をやるのは少し大変ですけど、花が咲くのを見るのは本当に楽しいですよ。
+- **鈴木：** いいですね。私もやってみたいんですが、私、うっかり水をやるのを忘れちゃうんですよね…。
+- **ラン：** あはは、最初は誰でもそうですよ。あ、鈴木さんは料理を作るのが上手ですよね。
+- **鈴木：** いやあ、食べるのが好きなだけですよ。ところで、駅前に新しいパン屋さんができたのを知っていますか。
+- **ラン：** えっ、本当ですか！知りませんでした。今度一緒に行きましょう！
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bản dịch tiếng Việt & Ghi chú mẫu danh từ hóa `の`</summary>
+
+- **Suzuki:** Lan ơi, hoa ngoài ban công đẹp quá! Em thích việc trồng hoa lắm à (`花を育てるのが好き`)?
+- **Lan:** Vâng, em thích lắm. Việc tưới nước mỗi ngày thì hơi vất vả một chút (`水をやるのは大変`), nhưng việc ngắm hoa nở thì thật sự rất vui ạ (`見るのは楽しい`).
+- **Suzuki:** Thích nhỉ. Chị cũng muốn thử, nhưng chị lại hay lỡ quên tưới nước lắm (`水をやるのを忘れちゃう`)...
+- **Lan:** Haha, ban đầu ai cũng thế mà chị. À, chị Suzuki nấu ăn giỏi lắm phải không ạ (`料理を作るのが上手`)?
+- **Suzuki:** Đâu có, chỉ là chị thích ăn thôi (`食べるのが好き`). Nhân tiện, em có biết chuyện trước ga mới mở tiệm bánh mì mới không (`できたのを知っていますか`)?
+- **Lan:** Ơ, thật ạ! Em không biết luôn. Hôm nào mình cùng đi chị nhé!
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### A. Từ vựng chủ đề Bài 38 (Minna II)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :-: | --- | --- | --- | --- | --- |
+| 1 | 育てます | そだてます | DỤC | Trồng, nuôi dưỡng | 花を育てます（trồng hoa）／ 子どもを育てます（nuôi con） |
+| 2 | 運びます | はこびます | VẬN | Vận chuyển, khuân vác | 荷物を運びます（khuân hành lý） |
+| 3 | 亡くなります | なくなります | VONG | Qua đời (lịch sự) | 祖父が亡くなりました（ông tôi đã qua đời） |
+| 4 | 入院します | にゅういんします | NHẬP VIỆN | Nhập viện | 病院に入院します（nhập viện） |
+| 5 | 退院します | たいいんします | THOÁI VIỆN | Xuất viện | 来週退院します（tuần sau xuất viện） |
+| 6 | 入れます | いれます | NHẬP | Bật (nguồn điện) | 電源を入れます（でんげんを いれます — bật nguồn） |
+| 7 | 切ります | きります | THIẾT | Tắt (nguồn điện) | 電源を切ります（でんげんを きります — tắt nguồn） |
+| 8 | 掛けます | かけます | QUẢI | Khóa (cửa) | 鍵を掛けます（かぎを かけます — khóa cửa） |
+| 9 | 気持ちがいい | きもちがいい | KHÍ TRÌ | Thoải mái, dễ chịu | 風が気持ちがいい（gió mát dễ chịu） |
+| 10 | 気持ちが悪い | きもちがわるい | KHÍ TRÌ | Khó chịu, buồn nôn | 少し気持ちが悪いです（hơi khó chịu trong người） |
+| 11 | 整理します | せいりします | CHỈNH LÝ | Sắp xếp gọn gàng | 部屋を整理します（dọn sắp xếp phòng） |
+| 12 | うっかり | うっかり | — | Lỡ, sơ ý, đãng trí | うっかり忘れました（lỡ quên mất tiêu） |
+| 13 | 間違えます | まちがえます | GIAN VI | Làm nhầm, sai | 番号を間違えました（bấm nhầm số） |
+
+### B. Kanji mục tiêu hôm nay (4 chữ)
+
+| Kanji | Âm On / Kun | Hán–Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | --- | --- | --- | --- |
+| **育** | イク / そだ（てる・つ） | DỤC | Nuôi dưỡng, giáo dục | 育てる（そだてる）、教育（きょういく） |
+| **運** | ウン / はこ（ぶ） | VẬN | Vận chuyển, vận mệnh | 運ぶ（はこぶ）、運動（うんどう） |
+| **院** | イン | VIỆN | Viện (bệnh viện, học viện) | 入院（にゅういん）、退院（たいいん） |
+| **忘** | ボウ / わす（れる） | VONG | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 1. Danh từ hóa bằng `の` (Biến một hành động / mệnh đề thành Danh từ)
+**Công thức chung:** `Động từ (Thể từ điển / Thể thông thường) + の`
+
+| Mẫu câu | Ý nghĩa | Ví dụ |
+| --- | --- | --- |
+| **`Vる + のは + Tính từ + です`** | Việc làm V thì [vui / khó / vất vả...] | 漢字を書く**のは**難しいです。(Việc viết Kanji thì khó.) |
+| **`Vる + のが + 好き・嫌い・上手・下手・速い・遅い`** | Thích / ghét / giỏi / kém / nhanh / chậm làm việc V | 私は歌を歌う**のが**好きです。(Tôi thích việc hát.)<br>彼は食べる**のが**速いです。(Anh ấy ăn nhanh.) |
+| **`Vる + のを + 忘れました`** | Quên làm việc V | 鍵を掛ける**のを**忘れました。(Tôi quên khóa cửa mất rồi.) |
+| **`[Thể thông thường] + のを知っていますか`** | Bạn có biết chuyện [mệnh đề] không? | 田中さんが結婚した**のを**知っていますか。(Bạn có biết chuyện anh Tanaka đã kết hôn chưa?) |
+
+*Lưu ý với Tính từ `な` và Danh từ trước `のを知っていますか`:* thêm **`な`** (`暇なのを知っていますか`, `明日が休みなのを知っていますか`).
+
+### 2. Cấu trúc nhấn mạnh: `～のは ～です` (Người/nơi/lúc mà... chính là...)
+- **Ví dụ:** 私が住んでいる**のは**東京です。(Nơi tôi đang sống là Tokyo.)
+- 一番楽しかった**のは**京都の旅行です。(Điều vui nhất chính là chuyến du lịch Kyoto.)
+
+### Lỗi người Việt hay sai
+- **Lỗi 1:** Quên thêm `の` trước trợ từ `は / が / を`, ghép thẳng động từ vào trợ từ!
+  - ❌ `日本語を話すは楽しいです。` → ✅ `日本語を話すのは楽しいです。`
+  - ❌ `傘を持って行くを忘れました。` → ✅ `傘を持って行くのを忘れました。`
+- **Lỗi 2:** Dùng `Vた + のを忘れました` thay vì `Vる + のを忘れました` khi muốn nói "quên không làm việc gì đó".
+  - ✅ `メールを送るのを忘れました。` (Quên chưa gửi email — dùng **thể từ điển `Vる`**!).
+
+### Drill thực hành (6 câu — Viết sang tiếng Nhật)
+
+1. Việc đi bộ vào buổi sáng rất tốt cho sức khỏe.
+2. Em gái tôi vẽ tranh rất giỏi.
+3. Anh ấy chạy rất nhanh.
+4. Tôi đã quên tắt nguồn máy tính.
+5. Bạn có biết chuyện anh Minh đã xuất viện hôm qua không?
+6. Món ăn tôi thích nhất là bún chả. (dùng cấu trúc nhấn mạnh `～のは～です`)
+
+<details>
+<summary>Đáp án Drill Bước 3</summary>
+
+1. 朝散歩するのは、健康にとてもいいです。（あさ さんぽするのは、けんこうに とても いいです。）
+2. 妹は絵を描くのがとても上手です。（いもうとは えを かくのが とても じょうずです。）
+3. 彼は走るのがとても速いです。（かれは はしるのが とても はやいです。）
+4. パソコンの電源を切るのを忘れました。（パソコンの でんげんを きるのを わすれました。）
+5. ミンさんが昨日退院したのを知っていますか。（ミンさんが きのう たいいんしたのを しって いますか。）
+6. 私が一番好きなのはブンチャーです。（わたしが いちばん すきなのは ブンチャーです。）
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Hệ thống hóa (15p):** Đọc mục phân biệt **`の` vs `こと`** trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) và ôn nhanh thể thông thường trong [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
+- **Nghe & Nhại (25p):** Nghe audio Minna Bài 38 (Bunkei, Reibun, Kaiwa) 2 lượt, sau đó Shadowing 3 lượt (đặc biệt chú ý nhịp đọc cụm `～のは`, `～のが`, `～のを`).
+- **Đọc (15p):** Đọc 1 đoạn trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) và gạch chân mọi chỗ danh từ hóa bằng `の` hoặc `こと`.
+- **Viết & Nói (25p):** Viết 6 câu tự giới thiệu bản thân nâng cao theo phong cách N4, dùng đủ cả 4 mẫu:
+  - `～のは [Tính từ] です`
+  - `～のが好き／上手／下手です`
+  - `よく～のを忘れます`
+  - `私が一番～のは…です`
+  - Ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>Prompt AI chấm bài Danh từ hóa の (Bài 38)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 99.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm 6 câu tự giới thiệu bản thân dưới đây của tôi sử dụng danh từ hóa の (～のは / ～のが / ～のを / ～のは～です):
+
+[DÁN 6 CÂU CỦA BẠN VÀO ĐÂY]
+
+Yêu cầu chấm:
+1. Kiểm tra xem động từ/tính từ trước の đã chia đúng thể (Vる / Thể thông thường / な trước の với danh từ & tính từ な) chưa.
+2. Kiểm tra trợ từ は / が / を đi sau の có chuẩn với vị ngữ phía sau không.
+3. Sửa bài sang tiếng Nhật tự nhiên (kèm Furigana) và giải thích ngắn gọn bằng tiếng Việt.
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 外国語で手紙を書く（　　　）大変です。
+   - A. は　B. のは　C. のが　D. のを
+2. 彼女はピアノを（　　　）のがとても上手です。
+   - A. 弾く　B. 弾いて　C. 弾いた　D. 弾き
+3. 家を出るとき、窓を（　　　）のを忘れてしまいました。
+   - A. 閉めた　B. 閉めて　C. 閉める　D. 閉め
+4. 来週の月曜日が（　　　）のを知っていますか。
+   - A. 休み　B. 休みの　C. 休みな　D. 休みだ
+5. 私が生まれた（　　　）ハノイです。
+   - A. のは　B. のが　C. のを　D. ことに
+
+<details>
+<summary>Đáp án Mini-Test 5 câu</summary>
+
+1. **B. のは** (việc viết thư bằng ngoại ngữ thì vất vả → `Vる + のは + Tính từ`).
+2. **A. 弾く** (`Vる + のが上手です`).
+3. **C. 閉める** (quên chưa làm việc gì → `Vる + のを忘れました`).
+4. **C. 休みな** (Danh từ trước `の` phải thêm `な`: `休みなのを知っていますか`).
+5. **A. のは** (cấu trúc nhấn mạnh `私が生まれたのはハノイです` — nơi tôi sinh ra là Hà Nội).
+
 </details>
 
 ---

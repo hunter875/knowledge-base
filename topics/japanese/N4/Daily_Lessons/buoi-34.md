@@ -6,232 +6,171 @@
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **18 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành 100% thẻ **Anki** đến hạn (kiểm tra kỹ các từ Bài 41: `お祝い`, `お見舞い`, `取り替える`, `情報`, `興味`).
+- [ ] Phản xạ 5 câu Việt → Nhật trong 5 giây/câu, đặc biệt chú ý **ai là chủ ngữ** trước khi bật ra động từ.
 
----
+### Phản xạ nhanh Việt → Nhật (Góc nhìn Cho–Nhận)
 
-## 2. Kiến thức Trọng tâm (18 từ · 4 Kanji)
+1. Thầy giáo đã dạy cho tôi cách viết Kanji.
+2. Tôi đã được trưởng phòng đưa ra ga bằng ô tô.
+3. Mỗi ngày tôi đều tưới nước cho cây hoa ngoài ban công.
+4. Anh có thể vui lòng chụp giúp chúng tôi một tấm ảnh được không?
+5. Món quà tôi nhận từ giám đốc rất đẹp.
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
-
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **建てる** | `たてる` | KIẾN | xây dựng |
-| 2 | **建て** | `～だて` | KIẾN | ~ nhà ở nhiều tầng, riêng biệt |
-| 3 | **以下** | `いか` | DĨ HẠ | ít hơn, dưới đây |
-| 4 | **以内** | `いない` | DĨ NỘI | bên trong, ít hơn (không nhiều hơn) |
-| 5 | **以外** | `いがい` | DĨ NGOẠI | ngoại trừ |
-| 6 | **以上** | `いじょう` | DĨ THƯỢNG | hơn, đây là tất cả |
-| 7 | **工業** | `こうぎょう` | CÔNG NGHIỆP | (sản xuất) ngành công nghiệp |
-| 8 | **もちろん** | `もちろん` | - | tất nhiên rồi |
-| 9 | **都合** | `つごう` | ĐÔ HỢP | hoàn cảnh, thuận tiện |
-| 10 | **まず** | `まず` | - | đầu tiên (trong tất cả), bắt đầu với |
-| 11 | **案内** | `あんないする` | AN NỘI | thông tin, hướng dẫn |
-| 12 | **うかがう** | `うかがう` | - | hỏi |
-| 13 | **喉** | `のど` | HẦU | cổ họng |
-| 14 | **雲** | `くも` | VÂN | đám mây |
-| 15 | **背中** | `せなか` | BỐI TRUNG | lưng (của cơ thể) |
-| 16 | **全然** | `ぜんぜん` | TOÀN NHIÊN | hoàn toàn không, toàn bộ, hoàn toàn |
-| 17 | **くれる** | `くれる` | - | cho, làm cho |
-| 18 | **～やすい** | `～やすい` | - | dễ làm ~ |
-
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
-
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **工** | **CÔNG** | 3 | `こう, く, ぐ` | `-` | Thủ công, Xây dựng, Katakana E Radical (số 48) |
-| **建** | **KIẾN** | 9 | `けん, こん` | `た.てる, た.て, -だ.て, た.つ` | Xây dựng |
-| **仕** | **SĨ** | 5 | `し, じ` | `つか.える` | Tham dự, làm, chính thức, phục vụ |
-| **以** | **DĨ** | 5 | `い` | `もっ.て` | Bởi vì, xét về, so sánh với |
-
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 28. Kính ngữ nhập môn (Tôn kính ngữ & Khiêm nhường ngữ)
-- **Công thức:**
-  - **Tôn kính ngữ (nâng hành động người trên):** `お + V-ます + になる` / Dạng đặc biệt: `行く・来る・いる` → `いらっしゃる`, `言う` → `おっしゃる`, `見る` → `ご覧になる`
-  - **Khiêm nhường ngữ (hạ hành động bản thân):** `お + V-ます + する` (`ご + Danh động từ + する`) / Dạng đặc biệt: `行く・来る` → `参る`, `いる` → `おる`, `言う` → `申す`
-- **Chức năng:** Thể hiện sự tôn trọng với cấp trên, khách hàng, thầy cô trong môi trường công sở và xã giao lịch sự.
-- **Ví dụ:**
-  1. 社長はもうお帰りになりましたか。(Tôn kính ngữ)
-     *(Giám đốc đã về rồi phải không ạ?)*
-  2. 重そうですね。私がお持ちしましょうか。(Khiêm nhường ngữ)
-     *(Trông nặng quá ạ. Để tôi xách giúp ngài nhé?)*
-
----
-
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
-
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
-
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
-
-1. **Ôn lại:** `地理`
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **ちり** · Hán–Việt: **ĐỊA LÝ** — Nghĩa: **địa lý**
-</details>
+<summary>Đáp án phản xạ nhanh (Bấm để kiểm tra)</summary>
 
-2. **Ôn lại:** `無理`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **むり** · Hán–Việt: **VÔ LÝ** — Nghĩa: **vô lý, không thể**
-</details>
+1. 先生（せんせい）は 私（わたし）に 漢字（かんじ）の 書（か）き方（かた）を **教（おし）えて くださいました**。
+2. 私（わたし）は 部長（ぶちょう）に 駅（えき）まで 車（くるま）で **送（おく）って いただきました**。
+3. 毎日（まいにち）、ベランダの 花（はな）に 水（みず）を **やって います**。
+4. すみませんが、写真（しゃしん）を **撮（と）って くださいませんか**。
+5. 社長（しゃちょう）に **いただいた** プレゼントは とても きれいです。
 
-3. **Ôn lại:** `世界`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **せかい** · Hán–Việt: **THẾ GIỚI** — Nghĩa: **thế giới**
-</details>
-
-4. **Ôn lại:** `楽む`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たのしむ** · Hán–Việt: **LẠC** — Nghĩa: **thưởng thức**
-</details>
-
-5. **Ôn lại:** `発音`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **はつおん** · Hán–Việt: **PHÁT ÂM** — Nghĩa: **phát âm**
-</details>
-
-6. **Ôn lại:** `答`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こたえ** · Hán–Việt: **ĐÁP** — Nghĩa: **trả lời, đáp lại**
-</details>
-
-7. **Ôn lại:** `音`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おと** · Hán–Việt: **ÂM** — Nghĩa: **âm thanh, nốt nhạc**
-</details>
-
-8. **Ôn lại:** `この間`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **このあいだ** · Hán–Việt: **GIAN** — Nghĩa: **ngày nọ, gần đây**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `建てる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **たてる** · Hán–Việt: **KIẾN** — Nghĩa: **xây dựng**
-</details>
-
-2. **Việt → Nhật:** *~ nhà ở nhiều tầng, riêng biệt*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **建て** (`～だて`) · Hán–Việt: **KIẾN**
-</details>
-
-3. **Nhật → Việt:** `以下`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いか** · Hán–Việt: **DĨ HẠ** — Nghĩa: **ít hơn, dưới đây**
-</details>
-
-4. **Việt → Nhật:** *bên trong, ít hơn (không nhiều hơn)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **以内** (`いない`) · Hán–Việt: **DĨ NỘI**
-</details>
-
-5. **Nhật → Việt:** `以外`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **いがい** · Hán–Việt: **DĨ NGOẠI** — Nghĩa: **ngoại trừ**
-</details>
-
-6. **Việt → Nhật:** *hơn, đây là tất cả*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **以上** (`いじょう`) · Hán–Việt: **DĨ THƯỢNG**
-</details>
-
-7. **Nhật → Việt:** `工業`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **こうぎょう** · Hán–Việt: **CÔNG NGHIỆP** — Nghĩa: **(sản xuất) ngành công nghiệp**
-</details>
-
-8. **Việt → Nhật:** *tất nhiên rồi*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **もちろん** (`もちろん`)
-</details>
-
-9. **Nhật → Việt:** `都合`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **つごう** · Hán–Việt: **ĐÔ HỢP** — Nghĩa: **hoàn cảnh, thuận tiện**
-</details>
-
-10. **Việt → Nhật:** *đầu tiên (trong tất cả), bắt đầu với*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **まず** (`まず`)
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **工** (3 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **CÔNG** · On: `こう, く, ぐ` · Kun: `-` · Nghĩa: **Thủ công, Xây dựng, Katakana E Radical (số 48)**
-</details>
-
-2. Chữ **建** (9 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KIẾN** · On: `けん, こん` · Kun: `た.てる, た.て, -だ.て, た.つ` · Nghĩa: **Xây dựng**
-</details>
-
-3. Chữ **仕** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **SĨ** · On: `し, じ` · Kun: `つか.える` · Nghĩa: **Tham dự, làm, chính thức, phục vụ**
-</details>
-
-4. Chữ **以** (5 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **DĨ** · On: `い` · Kun: `もっ.て` · Nghĩa: **Bởi vì, xét về, so sánh với**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 1: Ngữ cảnh thật trước — Đoạn văn mẫu (20p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
+**Tình huống:** Bài nhật ký của một thực tập sinh người Việt kể về tuần đầu tiên bị ốm khi mới sang Nhật, sử dụng dày đặc góc nhìn chủ ngữ cho–nhận.
 
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+> 先月（せんげつ）、私（わたし）は 風邪（かぜ）を ひいて 3日間（みっかかん） 会社（かいしゃ）を 休（やす）みました。一人暮（ひとりぐ）らしなので とても 不安（ふあん）でしたが、同僚（どうりょう）の 鈴木（すずき）さんが お見舞（みま）いに 来（き）て **くれました**。鈴木（すずき）さんは おかゆを 作（つく）って **くれた** うえに、薬（くすり）まで 買（か）って 来（き）て **くれました**。また、部長（ぶちょう）も 心配（しんぱい）して 電話（でんわ）を **くださいました**。「元気（げんき）に なるまで ゆっくり 休（やす）んで ください」と 言（い）って **いただいて**、本当（ほんとう）に 安心（あんしん）しました。今日（きょう）から 仕事（しごと）に 戻（もど）ったので、みんなに ベトナムの お菓子（かし）を 持（も）って 行（い）きました。これからも 周（まわ）りの 人（ひと）に 感謝（かんしゃ）しながら 頑張（がんば）りたいです。
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Bản dịch tiếng Việt & Phân tích góc nhìn chủ ngữ</summary>
+
+*Tháng trước, tôi bị cảm nên đã nghỉ làm 3 ngày. Vì sống một mình nên tôi rất bất an, nhưng anh Suzuki đồng nghiệp đã đến thăm tôi (`来てくれました` — đồng nghiệp ngang hàng → `くれる`). Anh Suzuki không những nấu cháo cho tôi (`作ってくれた`) mà còn đi mua cả thuốc về cho tôi nữa (`買って来てくれました`). Ngoài ra, trưởng phòng cũng lo lắng nên đã gọi điện cho tôi (`電話をくださいました` — cấp trên → `くださる`). Được sếp nói "Cứ nghỉ ngơi thong thả cho đến khi khỏe nhé" (`言っていただいて` — góc nhìn "tôi được nhận"), tôi thật sự rất yên tâm. Từ hôm nay tôi đã quay lại làm việc nên đã mang bánh kẹo Việt Nam đến cho mọi người. Từ nay về sau tôi muốn vừa biết ơn những người xung quanh vừa cố gắng hết mình.*
+
+**Điểm chốt:** Khi chủ ngữ bị ẩn trong câu tiếng Nhật, chính **động từ cuối câu (`くれる / くださる / もらう / いただく`)** là thứ giúp người nghe biết ai là người làm hành động!
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng Thực chiến về Biết ơn, Quà cáp & Giao tiếp công sở
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **一人暮らし** | `ひとりぐらし` | NHẤT NHÂN MỘ | sống một mình | 日本（にほん）で 一人暮らしを している (đang sống một mình ở Nhật) |
+| 2 | **同僚** | `どうりょう` | ĐỒNG LIÊU | đồng nghiệp | 同僚に 手伝（てつだ）って もらう (được đồng nghiệp giúp đỡ) |
+| 3 | **感謝する** | `かんしゃする` | CẢM TẠ | biết ơn, cảm tạ | 先生（せんせい）に 感謝する (biết ơn thầy cô) |
+| 4 | **おかげさまで** | `おかげさまで` | ÂM DẠNG | nhờ ơn (anh/chị) | おかげさまで 元気（げんき）に なりました (nhờ ơn anh tôi đã khỏe rồi) |
+| 5 | **預かる** | `あずかる` | DỰ | giữ hộ, trông hộ | 荷物（にもつ）を 預かって いただく (nhờ giữ hộ hành lý) |
+| 6 | **届ける** | `とどける` | GIỚI | giao đến, gửi tận nơi | 忘（わす）れ物（もの）を 届けて くれる (mang đồ bỏ quên đến cho) |
+| 7 | **紹介する** | `しょうかいする` | THIỆU GIỚI | giới thiệu | いい 病院（びょういん）を 紹介して くださる (giới thiệu bệnh viện tốt cho) |
+| 8 | **案内する** | `あんないする` | ÁN NỘI | hướng dẫn, dẫn đường | 町（まち）を 案内して もらう (được dẫn đi tham quan phố) |
+| 9 | **修理する** | `しゅうりする` | TU LÝ | sửa chữa | パソコンを 修理して いただく (nhờ/được sửa máy tính cho) |
+| 10 | **気に入る** | `きにいる` | KHÍ NHẬP | ưng ý, thích | いただいた カバンが とても 気に入った (rất ưng chiếc cặp được tặng) |
+| 11 | **お返し** | `おかえし` | PHẢN | quà đáp lễ | お祝い（おいわい）の お返しを 贈（おく）る (tặng quà đáp lễ quà mừng) |
+| 12 | **丁寧な** | `ていねいな` | ĐINH NINH | lịch sự, cẩn thận | 丁寧に 説明（せつめい）して くださる (giải thích rất tận tình cho) |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :--- | :--- | :--- |
+| **感** | CẢM | `かん` | - | Cảm thấy — 感謝（かんしゃ: cảm tạ）, 感想（かんそう: cảm tưởng） |
+| **謝** | TẠ | `しゃ` | `あやま.る` | Cảm ơn / Xin lỗi — 感謝（かんしゃ: biết ơn）, 謝る（あやまる: xin lỗi） |
+| **紹** | THIỆU | `しょう` | - | Giới thiệu — 紹介（しょうかい: giới thiệu）, 自己紹介（じこしょうかい: tự giới thiệu） |
+| **介** | GIỚI | `かい` | - | Trung gian — 紹介（しょうかい: giới thiệu）, 介護（かいご: chăm sóc điều dưỡng） |
+
+---
+
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
+
+### 3.1. Quy tắc 2 bước xử lý MỌI câu Cho–Nhận trong bài Đọc/Nghe JLPT N4
+
+1. **Quy tắc "Nhóm nhà mình" (ウチ):**
+   - Trong tiếng Nhật, **`くれる / くださる`** không chỉ dùng khi người khác làm cho **tôi (`私`)**, mà còn dùng khi người ngoài làm cho **người thân trong gia đình tôi** (bố mẹ, anh chị em, con cái tôi).
+   - Ví dụ: 先生は **弟（おとうと）に** 英語（えいご）を 教（おし）えて **くださいました**。*(Thầy giáo đã dạy tiếng Anh cho em trai tôi.)*
+
+2. **Quy tắc đổi góc nhìn trong 1 câu có 2 vế (Rất hay ra thi):**
+   - Trong tiếng Nhật, người nói thích giữ **cùng 1 chủ ngữ** cho cả 2 vế để câu mượt mà.
+   - Ví dụ: （私は）部長に 助けて **いただいて**、本当に うれしかったです。*(Tôi được trưởng phòng giúp đỡ nên thật sự rất vui — cả 2 vế đều lấy `私` làm chủ ngữ!)*
+   - Nếu vế 2 là cảm xúc của tôi (`うれしかった / 安心した / 助かった`), vế 1 ưu tiên dùng **`～て もらって / ～て いただいて`**.
+
+### 3.2. Lỗi người Việt hay sai
+
+- **Sai 1 — Dùng `あげます` khi người ngoài làm cho người thân mình:**
+  - ❌ 山田さんは 私の 母に 花を **あげました**。
+  - ✅ 山田さんは 私の 母に 花を **くれました**。 *(Mẹ tôi thuộc nhóm "nhà mình" → phải dùng `くれる`!)*
+- **Sai 2 — Lẫn lộn người thực hiện hành động khi chủ ngữ bị lược bỏ:**
+  - Câu: 「先生に 辞書を 貸して いただきました。」
+  - Người Việt hay dịch nhầm là *"Tôi cho thầy mượn từ điển"*.
+  - Đúng phải là: *"Tôi **được thầy cho mượn** từ điển"* (vì `いただく` = tôi nhận hành động `貸す` từ thầy).
+
+### 3.3. Drill 6 câu (Chốt góc nhìn chủ ngữ)
+
+1. Xác định **AI là người sửa xe đạp** trong câu: 「兄に 自転車を 直して もらいました。」
+2. Xác định **AI là người dạy nấu ăn** trong câu: 「母に 料理を 教えて あげました。」
+3. Chọn `くれました` hay `あげました`: 友達は 私の 妹（いもうと）に ケーキを 作って （　　　）。
+4. Ghép 2 câu giữ nguyên chủ ngữ `私は`: 「部長は 私に 資料を 見せて くださいました。」＋「私は 助かりました。」
+5. Chọn đúng trợ từ (`は / に`): 課長（　） 丁寧に 説明して くださって、よく わかりました。
+6. Dịch sang tiếng Nhật: *Nhờ được anh Sato giới thiệu, tôi đã tìm thấy một căn hộ rất tốt.*
+
+<details>
+<summary>Đáp án Drill 6 câu</summary>
+
+1. **Anh trai (`兄`)** là người sửa xe đạp *(tôi nhận việc sửa từ anh trai)*.
+2. **Tôi (`私`)** là người dạy nấu ăn cho mẹ *(tôi làm hành động dạy cho mẹ)*.
+3. **くれました** *(Em gái thuộc nhóm gia đình tôi nên bạn làm cho em gái → dùng `くれました`)*.
+4. 私は 部長に 資料を **見せて いただいて**、助かりました。
+5. 課長**が**（hoặc **は**） 丁寧に 説明して くださって、よく わかりました。 *(Vì đuôi là `くださって` nên `課長` phải là chủ ngữ)*
+6. 佐藤（さとう）さんに **紹介（しょうかい）して もらって**、とても いい アパートが 見（み）つかりました。
+
+</details>
+
+---
+
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+
+- **Shadowing chuyên sâu (20p):** Mở đoạn văn mẫu Bước 1 (hoặc audio Minna Bài 41 / Irodori). Quy trình 4 lượt: Nghe không nhìn chữ (3p) → Đọc thầm dò chủ ngữ (3p) → **Shadowing 10p** (bắt chước tốc độ, ngắt nghỉ ở `～てくれて / ～ていただいて`) → Đọc trơn lại không cần audio (4p).
+- **Nói (20p):** Kể thành tiếng trong 1 phút về **một lần bạn gặp khó khăn và được người khác giúp đỡ** (bắt buộc dùng ít nhất 1 câu `～てくれました`, 1 câu `～ていただきました`, và `おかげさまで`). Xem thêm mẫu hội thoại tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
+- **Đọc & Hệ thống hóa (15p):** Đối chiếu lại toàn bộ nhóm Cho–Nhận ở [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
+- **Viết (25p):** Viết một email cảm ơn ngắn (6–8 câu) gửi sếp hoặc thầy cô sau khi được giúp đỡ một việc cụ thể. Ghi lại những lỗi nhầm góc nhìn chủ ngữ vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
+
+<details>
+<summary>🤖 Prompt AI Chấm bài & Kiểm tra góc nhìn chủ ngữ (Bấm mở để copy)</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 106.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình luyện sâu góc nhìn chủ ngữ Cho-Nhận (Bài 41 Ngày B).
+Hãy kiểm tra email cảm ơn mình viết bên dưới:
+1. Chỉ ra mọi chỗ dùng sai cấp bậc lịch sự hoặc sai góc nhìn chủ ngữ (あげる・やる・くれる・くださる・もらう・いただく).
+2. Sửa lại thành một email chuẩn văn phong công sở/trường học Nhật Bản (không dùng Romaji).
+3. Cho mình 4 câu trắc nghiệm bẫy góc nhìn chủ ngữ (ẩn chủ ngữ, chỉ có động từ cuối câu) để mình đoán xem ai là người thực hiện hành động.
+
+[Dán email của bạn vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 田中さんは 私の 子どもに 絵本（えほん）を （　　）。
+   - A. あげました　B. くれました　C. やりました　D. いただきました
+2. 駅で 迷（まよ）ったとき、親切な 人が 道を （　　）。
+   - A. 教えて もらいました　B. 教えて いただきました　C. 教えて くれました　D. 教えて あげました
+3. 先生に 大学を 紹介して （　　）、本当に 感謝して います。
+   - A. くださって　B. くれて　C. いただいて　D. さしあげて
+4. 「部長に カバンを 持って いただきました。」— Ai là người xách cặp?
+   - A. Tôi　B. Trưởng phòng　C. Đồng nghiệp　D. Không xác định được
+5. すみませんが、もう少し ゆっくり 話して （　　）か。
+   - A. もらいません　B. いただきません　C. くださいません　D. やりません
+
+<details>
+<summary>Đáp án & Giải thích Mini-Test (Bấm để chấm điểm — Đạt ≥ 4/5 mới qua ngày)</summary>
+
+1. **B** (`くれました`) — Con tôi thuộc nhóm gia đình tôi (ウチ), người ngoài cho con tôi → dùng `くれました`.
+2. **C** (`教えて くれました`) — Chủ ngữ là `親切な 人が` (người tốt bụng làm cho tôi) → `教えて くれました`.
+3. **C** (`いただいて`) — Vế 1 có `先生に`, vế 2 là cảm xúc của tôi (`感謝しています`) → cùng chủ ngữ `私は` → `いただいて`.
+4. **B** (`Trưởng phòng`) — `部長に ... いただきました` nghĩa là tôi được trưởng phòng xách cặp giúp (dù thực tế ít khi để sếp xách cặp, nhưng về mặt ngữ pháp đây là bẫy kinh điển của JLPT!).
+5. **C** (`くださいません`) — Mẫu nhờ vả lịch sự `～て くださいませんか`.
+
 </details>
 
 ---

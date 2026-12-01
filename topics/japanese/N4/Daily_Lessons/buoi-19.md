@@ -2,205 +2,187 @@
 
 [← Ngày 90 (Tổng ôn Tuần 15)](./buoi-18.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 92 →](./buoi-20.md)
 
-> **Mục tiêu trọng tâm:** Minna Bài 34 (**Ngày A**) — Làm theo đúng mẫu `～とおりに`, sau khi `～あとで`, không làm mà `～ないで`.
+> **Mục tiêu trọng tâm:** Minna Bài 34 (**Ngày A**) — Làm theo đúng mẫu `～とおりに`, diễn đạt trình tự sau khi làm gì `～あとで` và làm việc B trong trạng thái không làm việc A `～ないで`.
 
 ---
 
-## 1. Checklist Thực hành 4 Tiếng (Tick từng bước)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
 
-- [ ] **Phiên 1 — 00–20p:** Ôn hết thẻ **Anki** đến hạn + làm nhanh mục **Spaced Review** bên dưới.
-- [ ] **Phiên 1 — 20–75p:** Học **13 từ vựng** + **4 Kanji** bên dưới (đọc Hán–Việt trước, đọc thành tiếng, ghép thành cụm).
-- [ ] **Phiên 1 — 75–120p:** Học ngữ pháp trọng tâm nhúng sẵn ở Mục 2.3 & mở rộng tại [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
-- [ ] **Phiên 2 — 00–45p:** Tự tạo 15–20 câu mới (Substitution/Transformation) + Đọc thành tiếng 1 đoạn văn.
-- [ ] **Phiên 2 — 45–80p:** Luyện Nghe + Repetition / Shadowing theo hướng dẫn Mục 4 bên dưới.
-- [ ] **Phiên 2 — 80–110p:** Nói tự do / Roleplay + Viết 5–10 câu Output chậm ([5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)).
-- [ ] **Phiên 2 — 110–120p:** Ghi toàn bộ lỗi sai hôm nay vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) & kiểm tra bằng Prompt AI ở Mục 5.
+- [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn.
+- [ ] Phản xạ nhanh 5 câu **Việt → Nhật** trong 5 giây/câu:
+
+1. Biển kia có viết là "Cấm vào".
+2. Làm phiền nhắn lại với anh Yamada là "Lát nữa tôi sẽ gọi lại" được không ạ?
+3. Lúc nãy anh Sato bảo là "Tôi sẽ về lúc 6 giờ".
+4. Chạy mau! Nguy hiểm lắm! *(Thể Mệnh lệnh)*
+5. Vì bị đau họng nên bạn không nên uống nước lạnh đâu nhé.
+
+<details>
+<summary>Xem đáp án 5 câu phản xạ</summary>
+
+1. あの看板（かんばん）に「立入禁止（たちいりきんし）」と書（か）いてあります。
+2. すみませんが、山田（やまだ）さんに「後（あと）で電話（でんわ）します」と伝（つた）えていただけませんか。
+3. さっき佐藤（さとう）さんは「６時（じ）に帰（かえ）る」と言（い）っていましたよ。
+4. 早（はや）く逃（に）げろ！危（あぶ）ないぞ！
+5. 喉（のど）が痛（いた）いんですから、冷（つめ）たい水（みず）を飲（の）まないほうがいいですよ。
+
+</details>
 
 ---
 
-## 2. Kiến thức Trọng tâm (13 từ · 4 Kanji)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại / Đoạn văn mẫu (20p)
 
-### 2.1. Danh sách Từ vựng (Đã Việt hóa + Hán–Việt)
+> **Tình huống:** Cô giáo dạy gấp giấy Origami (hoặc hướng dẫn nấu ăn) đang chỉ từng bước cho học viên. Chú ý cách kết hợp cực tự nhiên của `～とおりに`, `～あとで`, `～ないで`.
 
-| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa Tiếng Việt |
+**先生（せんせい）：** では、これから紙（かみ）で鶴（つる）を折（お）りましょう。私（わたし）がやるとおりに折（お）ってくださいね。
+**ラン：** はい、わかりました。まず三角（さんかく）に折（お）りますか。
+**先生：** ええ。まず、図（ず）のとおりに半分（はんぶん）に折（お）ってください。
+**ラン：** 折（お）りました。次（つぎ）はどうしますか。
+**先生：** 折（お）ったあとで、一度（いちど）開（ひら）いてください。それから、線（せん）のとおりに折（お）ります。
+**ラン：** あっ、ちょっとずれてしまいました。はさみを使（つか）いますか。
+**先生：** いいえ、はさみを使（つか）わないで折（お）りますよ。ゆっくりていねいにやってみましょう。
+
+<details>
+<summary>Xem bản dịch Tiếng Việt</summary>
+
+- **Cô giáo:** Nào, bây giờ chúng ta hãy gấp con hạc bằng giấy nhé. Các em hãy gấp đúng theo như cô làm nhé.
+- **Lan:** Vâng, em hiểu rồi ạ. Trước hết gấp hình tam giác phải không ạ?
+- **Cô giáo:** Ừ. Trước hết, em hãy gấp đôi lại theo đúng như hình vẽ nhé.
+- **Lan:** Em gấp xong rồi. Tiếp theo làm gì ạ?
+- **Cô giáo:** Sau khi gấp xong, em hãy mở ra một lần nhé. Sau đó gấp theo đúng đường kẻ.
+- **Lan:** Ôi, hơi lệch một chút mất rồi. Có dùng kéo không ạ?
+- **Cô giáo:** Không, mình sẽ gấp mà không dùng kéo đâu nhé. Hãy thử làm từ từ, cẩn thận nào.
+
+</details>
+
+---
+
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu (45p)
+
+### 2.1. Từ vựng trọng tâm Minna Bài 34 (Học theo cụm)
+
+| STT | Từ vựng | Cách đọc | Hán–Việt | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **磨く** | `みがく` | MA | đánh (răng), đánh bóng | 歯（は）を磨（みが）く *(đánh răng)* · 靴（くつ）を磨（みが）く *(đánh giày)* |
+| 2 | **組み立てる** | `くみたてる` | TỔ LẬP | lắp ráp | 本棚（ほんだな）を組（く）み立（た）てる *(lắp ráp kệ sách)* |
+| 3 | **折る** | `おる` | CHIẾT | gấp, bẻ gãy | 紙（かみ）を半分（はんぶん）に折（お）る *(gấp đôi tờ giấy)* |
+| 4 | **気がつく** | `きがつく` | KHÍ | nhận ra, phát hiện ra | ミスに気（き）がつく *(nhận ra lỗi sai)* |
+| 5 | **つける** | `つける` | - | chấm (nước tương), bật | しょうゆをつけて食（た）べる *(chấm nước tương rồi ăn)* |
+| 6 | **見つかる** | `みつかる` | KIẾN | được tìm thấy | なくした鍵（かぎ）が見（み）つかった *(chìa khóa bị mất đã tìm thấy)* |
+| 7 | **質問する** | `しつもんする` | CHẤT VẤN | đặt câu hỏi | わからないことを質問（しつもん）する *(hỏi điều chưa hiểu)* |
+| 8 | **さす** | `さす` | - | che (ô) | 傘（かさ）をさして歩（ある）く *(che ô đi bộ)* |
+| 9 | **説明書** | `せつめいしょ` | THUYẾT MINH THƯ | sách hướng dẫn sử dụng | 説明書（せつめいしょ）のとおりに組（く）み立（た）てる *(lắp ráp theo sách hướng dẫn)* |
+| 10 | **図** | `ず` | ĐỒ | hình vẽ, sơ đồ | 図（ず）のとおりに線（せん）を引（ひ）く *(kẻ đường theo hình vẽ)* |
+| 11 | **線** | `せん` | TUYẾN | đường kẻ, tuyến tàu | 線（せん）の上（うえ）を切（き）る *(cắt theo đường kẻ)* |
+| 12 | **調味料** | `ちょうみりょう` | ĐIỀU VỊ LIỆU | gia vị | 調味料（ちょうみりょう）を入（い）れる *(cho gia vị vào)* |
+
+### 2.2. Kanji mục tiêu N4 (4 chữ)
+
+| Kanji | Hán–Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **起こす** | `おこす` | KHỞI | đánh thức (ai đó) dậy |
-| 2 | **開く** | `ひらく` | KHAI | mở, tổ chức (một sự kiện) |
-| 3 | **決まる** | `きまる` | QUYẾT | được thiết lập, đã sửa (v.i.) |
-| 4 | **食事** | `しょくじする` | THỰC SỰ | bữa ăn |
-| 5 | **絹** | `きぬ` | QUYÊN | lụa |
-| 6 | **～おき** | `～おき` | - | sau mỗi ~ |
-| 7 | **途中** | `とちゅう` | ĐỒ TRUNG | trên đường, giữa chừng |
-| 8 | **見える** | `みえる` | KIẾN | được nhìn thấy, -- ý nghĩa động từ lịch sự 来る (くる) -- |
-| 9 | **見つける** | `みつける` | KIẾN | khám phá, tìm thấy (v.t.) |
-| 10 | **簡単** | `かんたん` | GIẢN ĐƠN | đơn giản |
-| 11 | **決して** | `けっして` | QUYẾT | không bao giờ |
-| 12 | **おもちゃ** | `おもちゃ` | - | một món đồ chơi |
-| 13 | **鳴る** | `なる` | MINH | vang lên, vang lên (v.i.) |
+| **説** | **THUYẾT** | `せつ` | `とく` | 説明（せつめい）*(giải thích)* · 説明書（せつめいしょ）*(sách hướng dẫn)* · 小説（しょうせつ）*(tiểu thuyết)* |
+| **組** | **TỔ** | `そ` | `くむ・くみ` | 組み立てる（くみたてる）*(lắp ráp)* · 番組（ばんぐみ）*(chương trình TV)* |
+| **図** | **ĐỒ** | `ず・と` | `はかる` | 図（ず）*(sơ đồ)* · 地図（ちず）*(bản đồ)* · 図書館（としょかん）*(thư viện)* |
+| **質** | **CHẤT** | `しつ` | `-` | 質問（しつもん）*(câu hỏi)* · 品質（ひんしつ）*(chất lượng)* |
 
-### 2.2. Danh sách Kanji (Hán–Việt + Âm On/Kun)
+---
 
-| Kanji | Hán–Việt | Nét | Âm On | Âm Kun | Nghĩa Tiếng Việt |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **開** | **KHAI** | 12 | `かい` | `ひら.く, ひら.き, -びら.き, ひら.ける, あ.く, あ.ける` | Mở ra |
-| **起** | **KHỞI** | 10 | `き` | `お.きる, お.こる, お.こす, おこ.す, た.つ` | Rouse, Dậy đi |
-| **走** | **TẨU** | 7 | `そう` | `はし.る` | Chạy |
-| **旅** | **LỮ** | 10 | `りょ` | `たび` | Chuyến đi, du lịch |
+## Bước 3: Ngữ pháp tối giản, Lỗi người Việt hay sai & Drill (30p)
 
-### 2.3. Mẫu Ngữ pháp Nhúng trực tiếp (Khớp mục tiêu buổi học)
-
-### 17. ～ように (Để đạt trạng thái / khả năng)
-- **Công thức:** `V-khả năng / V-ない / Tự động từ` + `ように`
-- **Chức năng:** Diễn tả mục đích là một trạng thái hoặc năng lực không thể dùng ý chí thực hiện ngay lập tức (thường đi với động từ khả năng, phủ định).
+### 3.1. `V(た / từ điển) / N の + とおりに` — Làm theo đúng như ~
+- **Cách chia:**
+  - `V-た + とおりに` *(theo đúng những gì đã làm/đã nói/đã nghe)*
+  - `V-từ điển + とおりに` *(theo đúng như hành động đang/sẽ làm mẫu)*
+  - `N の + とおりに` *(theo đúng như danh từ N: sách hướng dẫn, sơ đồ, bản đồ...)*
 - **Ví dụ:**
-  1. 後ろの席の人にも聞こえるように、大きい声で話しました。
-     *(Tôi đã nói giọng to để người ngồi hàng ghế sau cũng có thể nghe thấy.)*
-  2. 忘れないように、スマホにメモしておきます。
-     *(Tôi sẽ ghi chú vào điện thoại để không bị quên.)*
+  - 私（わたし）が言（い）った**とおりに**書（か）いてください。*(Hãy viết đúng theo những gì tôi đã nói.)*
+  - 説明書（せつめいしょ）**のとおりに**組（く）み立（た）てました。*(Tôi đã lắp ráp theo đúng sách hướng dẫn.)*
 
----
+### 3.2. `V-た / N の + あとで` — Sau khi làm A thì làm B
+- **Cách chia:** `V-た + あとで` hoặc `N の + あとで`
+- **Lưu ý phân biệt với `V-てから`:** `～てから` nhấn mạnh trình tự liên tiếp không thể đảo ngược (làm xong A rồi mới tới B); còn `～たあとで` đơn thuần nhấn mạnh mốc thời gian "sau khi sự kiện A kết thúc" (dùng được cả với Danh từ: `仕事（しごと）のあとで`).
+- **Ví dụ:** ご飯（はん）を食（た）べ**たあとで**、歯（は）を磨（みが）きます。*(Sau khi ăn cơm xong, tôi đánh răng.)*
 
-## 3. Flashcards Tự kiểm tra (Bấm mở để lật đáp án)
+### 3.3. `V1-ないで、V2` — Làm V2 mà KHÔNG làm V1 (hoặc chọn V2 thay vì V1)
+- **Cách chia:** `V1(thể ない) + で、V2`
+- **2 sắc thái chính:**
+  1. **Trạng thái kèm theo (không làm V1 mà vẫn làm V2):** 辞書（じしょ）を使（つか）わ**ないで**、新聞（しんぶん）を読（よ）みます。*(Tôi đọc báo mà không dùng từ điển.)*
+  2. **Lựa chọn thay thế (không làm V1 mà thay bằng V2):** 日曜日（にちようび）はどこも行（い）か**ないで**、家（いえ）でゆっくり休（やす）みます。*(Chủ nhật tôi không đi đâu cả mà nghỉ ngơi ở nhà.)*
 
-> **Cách học:** Nhìn mặt trước, **nói thành tiếng trong 3–5 giây** rồi mới bấm mở đáp án. Câu nào khựng > 5 giây ghi ngay vào `Error Log`.
+> [!WARNING]
+> **Lỗi người Việt hay sai:**
+> - Dùng nhầm `V-る あとで` thay vì **`V-た あとで`**: Trước `あとで` động từ BẮT BUỘC phải ở **thể `た`**! (Ngược với `まえに` đi với thể từ điển `V-る まえに`).
+> - Quên trợ từ `の` khi ghép Danh từ với `とおりに`: Sai `説明書とおりに` → Đúng: **`説明書のとおりに`** (hoặc nói nối biến âm `説明書どおりに`).
 
-### Ôn nhanh Spaced Review (Từ cũ Buổi N-1 & N-3)
+### 3.4. Drill thực hành nhanh (6 câu)
 
-1. **Ôn lại:** `止む`
+Điền dạng đúng của từ trong ngoặc:
+1. 先生（せんせい）が（言う → `＿＿＿＿＿＿＿＿＿` ）発音（はつおん）してください。*(theo đúng lời cô nói)*
+2. （図 → `＿＿＿＿＿＿＿` ）紙（かみ）を切（き）ってください。*(theo đúng hình vẽ)*
+3. 仕事（しごと）が（終わる → `＿＿＿＿＿＿＿＿＿` ）、飲（の）みに行（い）きましょう。*(sau khi xong việc)*
+4. （会議 → `＿＿＿＿＿＿＿` ）、ちょっと話（はな）しましょう。*(sau cuộc họp)*
+5. 砂糖（さとう）を（入れる → `＿＿＿＿＿＿＿＿` ）、コーヒーを飲（の）みます。*(không cho đường mà uống)*
+6. 雨（あめ）が降（ふ）っているのに、傘（かさ）を（さす → `＿＿＿＿＿＿＿＿` ）出（で）かけました。*(không che ô mà đi ra ngoài)*
+
 <details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やむ** · Hán–Việt: **CHỈ** — Nghĩa: **chấm dứt, dừng lại**
-</details>
+<summary>Xem đáp án Drill</summary>
 
-2. **Ôn lại:** `止める`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **やめる** · Hán–Việt: **CHỈ** — Nghĩa: **kết thúc, dừng lại**
-</details>
+1. 言（い）ったとおりに
+2. 図（ず）のとおりに
+3. 終（お）わったあとで
+4. 会議（かいぎ）のあとで
+5. 入（い）れないで
+6. ささないで
 
-3. **Ôn lại:** `止める`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とめる** · Hán–Việt: **CHỈ** — Nghĩa: **dừng lại (cái gì đó)**
-</details>
-
-4. **Ôn lại:** `終わり`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おわり** · Hán–Việt: **CHUNG** — Nghĩa: **kết thúc**
-</details>
-
-### Flashcard Từ mới buổi này
-
-1. **Nhật → Việt:** `起こす`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **おこす** · Hán–Việt: **KHỞI** — Nghĩa: **đánh thức (ai đó) dậy**
-</details>
-
-2. **Việt → Nhật:** *mở, tổ chức (một sự kiện)*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **開く** (`ひらく`) · Hán–Việt: **KHAI**
-</details>
-
-3. **Nhật → Việt:** `決まる`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きまる** · Hán–Việt: **QUYẾT** — Nghĩa: **được thiết lập, đã sửa (v.i.)**
-</details>
-
-4. **Việt → Nhật:** *bữa ăn*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **食事** (`しょくじする`) · Hán–Việt: **THỰC SỰ**
-</details>
-
-5. **Nhật → Việt:** `絹`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **きぬ** · Hán–Việt: **QUYÊN** — Nghĩa: **lụa**
-</details>
-
-6. **Việt → Nhật:** *sau mỗi ~*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **～おき** (`～おき`)
-</details>
-
-7. **Nhật → Việt:** `途中`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **とちゅう** · Hán–Việt: **ĐỒ TRUNG** — Nghĩa: **trên đường, giữa chừng**
-</details>
-
-8. **Việt → Nhật:** *được nhìn thấy, -- ý nghĩa động từ lịch sự 来る (くる) --*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **見える** (`みえる`) · Hán–Việt: **KIẾN**
-</details>
-
-9. **Nhật → Việt:** `見つける`
-<details>
-<summary>Xem cách đọc & nghĩa</summary>
-Cách đọc: **みつける** · Hán–Việt: **KIẾN** — Nghĩa: **khám phá, tìm thấy (v.t.)**
-</details>
-
-10. **Việt → Nhật:** *đơn giản*
-<details>
-<summary>Xem từ tiếng Nhật</summary>
-Tiếng Nhật: **簡単** (`かんたん`) · Hán–Việt: **GIẢN ĐƠN**
-</details>
-
-### Flashcard Kanji buổi này
-
-1. Chữ **開** (12 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHAI** · On: `かい` · Kun: `ひら.く, ひら.き, -びら.き, ひら.ける, あ.く, あ.ける` · Nghĩa: **Mở ra**
-</details>
-
-2. Chữ **起** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **KHỞI** · On: `き` · Kun: `お.きる, お.こる, お.こす, おこ.す, た.つ` · Nghĩa: **Rouse, Dậy đi**
-</details>
-
-3. Chữ **走** (7 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **TẨU** · On: `そう` · Kun: `はし.る` · Nghĩa: **Chạy**
-</details>
-
-4. Chữ **旅** (10 nét) có âm Hán–Việt, On/Kun và nghĩa gì?
-<details>
-<summary>Xem đáp án Kanji</summary>
-Hán–Việt: **LỮ** · On: `りょ` · Kun: `たび` · Nghĩa: **Chuyến đi, du lịch**
 </details>
 
 ---
 
-## 4. Hướng dẫn Nghe hiểu, Shadowing & Luyện tập Bổ trợ
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Luyện Nghe & Shadowing:** Nghe MP3 **Irodori Elementary 1 & 2** hoặc Audio MP3 có sẵn trong [Kho 10 Đề Thi thử N4](../10_Mock_Exams/_index.md). Quy trình 40p: Nghe lấy ý chính (8p) → Kiểm tra transcript (7p) → **Shadowing 15–20p** → **Retelling** kể lại thành tiếng (5p).
-- **Tài liệu Ngữ pháp:** [28 Mẫu câu N4](../03_Grammar/Sentence_Patterns/mau-cau-n4-thuc-chien.md) · [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) · [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) · [Phân biệt Ngữ pháp](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md)
-- **Tài liệu Nói, Đọc & Viết:** [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) · [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md) · [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) · [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md)
-- **Kiểm tra & Đề thi thử:** [Kho 10 Đề Thi thử N4 (Có Audio MP3)](../10_Mock_Exams/_index.md)
-- **Nhật ký lỗi sai:** [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md)
-
-## 5. Prompt AI Chấm bài & Sửa lỗi (Thay giáo viên kèm riêng)
+- **Luyện chia thể & Phản xạ (20p):** Kiểm tra nhanh thể `た` và thể `ない` tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md). Tự nói to 6 cặp câu đối lập `V-る まえに` vs `V-た あとで` để không bao giờ chia nhầm.
+- **Nghe & Shadowing (25p):** Nghe audio Minna Bài 34 (Mẫu câu + Hội thoại), Shadowing 15 phút (tập ngắt nhịp tự nhiên ngay sau `とおりに、`, `あとで、`, `ないで、`).
+- **Viết Output (25p):** Viết 6 câu mô tả thói quen hàng ngày hoặc cách ăn/nấu một món bạn thích (bắt buộc dùng đủ cả 3 mẫu: `～とおりに`, `～あとで`, `～ないで`).
+- **Cập nhật tài liệu (10p):** Ghi cụm từ mới (`歯を磨く・傘をさす・気がつく...`) vào [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md) và ghi lỗi sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 
 <details>
-<summary>🤖 Bấm mở để copy Prompt chấm câu viết / bài nói hôm nay</summary>
+<summary>Prompt AI chấm bài Viết Bài 34</summary>
 
 ```text
-Bạn là giáo viên tiếng Nhật JLPT N4. Hôm nay mình học mục tiêu: Ngày 91.
-Hãy kiểm tra 5-10 câu tiếng Nhật mình tự đặt dưới đây:
-1. Chỉ ra lỗi sai trợ từ, chia thể động từ, hoặc cách dùng từ chưa tự nhiên.
-2. Viết lại câu chuẩn tự nhiên như người Nhật hay nói (kèm cách đọc Hiragana).
-3. Cho mình 3 câu hỏi phản xạ ngắn bằng tiếng Nhật để mình tập trả lời tiếp.
-[Dán các câu bạn vừa viết vào đây]
+Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm 6 câu tiếng Nhật tôi viết sử dụng ～とおりに, ～あとで và ～ないで:
+1. Kiểm tra thể động từ trước とおりに / あとで (có bị nhầm V-る あとで không) và thể ない trước で.
+2. Kiểm tra trợ từ に / を / の.
+3. Gợi ý cách diễn đạt tự nhiên hơn bằng tiếng Việt (không dùng Romaji).
+Bài viết của tôi:
+[Dán 6 câu vào đây]
 ```
+
+</details>
+
+---
+
+## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+
+1. 朝（あさ）ごはんを（　　）あとで、会社（かいしゃ）へ行（い）きます。
+   A. 食（た）べる　B. 食（た）べて　C. 食（た）べた　D. 食（た）べない
+2. 説明書（せつめいしょ）（　　）とおりに、パソコンを設定（せってい）しました。
+   A. に　B. を　C. の　D. で
+3. しょうゆを（　　）、そのまま食（た）べたほうがおいしいですよ。
+   A. つけて　B. つけないで　C. つけなくて　D. つけないと
+4. 昨日（きのう）は電気（でんき）を（　　）寝（ね）てしまいました。
+   A. 消（け）さないで　B. 消（け）さなくて　C. 消（き）えないで　D. 消（け）して
+5. 私（わたし）が（　　）とおりに、紙（かみ）を折（お）ってください。
+   A. やって　B. やる　C. やろう　D. やれ
+
+<details>
+<summary>Xem đáp án Mini-Test</summary>
+
+1. **C. 食べた** (`V-た あとで`)
+2. **C. の** (`N の とおりに`)
+3. **B. つけないで** (`V-ないで`: không chấm mà cứ ăn nguyên như vậy)
+4. **A. 消さないで** (`消す` là Tha động từ: không tắt đèn mà đi ngủ mất)
+5. **B. やる** (`私がやるとおりに`: đúng như tôi làm)
+
 </details>
 
 ---
