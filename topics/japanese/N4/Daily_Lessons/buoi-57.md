@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Chiến dịch Đề thi thử N4 số 05 & 06** (bấm giờ thật + Audio MP3) tại [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → Chấm điểm và **mổ xẻ chuyên sâu 2 kỹ năng quyết định điểm số: Đọc hiểu (`読解`) & Nghe hiểu (`聴解`)**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15p mỗi ngày)

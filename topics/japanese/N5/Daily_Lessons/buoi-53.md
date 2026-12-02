@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 24 (**Ngày A**) — `くれます` & Bộ ba Cho–Nhận hành động `てあげます・てもらいます・てくれます`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -69,16 +71,16 @@
 
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | くれます | — | `kư-rê-ma-sư` | cho, tặng (người khác cho TÔI / gia đình tôi) | ともだちが ほんを くれました (Bạn đã tặng sách cho tôi) |
+| 1 | くれます | — | — | cho, tặng (người khác cho TÔI / gia đình tôi) | ともだちが ほんを くれました (Bạn đã tặng sách cho tôi) |
 | 2 | つれていきます | 連れて行きます | **LIÊN** | dẫn đi (người/động vật) | こどもを こうえんへ つれていく (dẫn con đi công viên) |
 | 3 | つれてきます | 連れて来ます | **LIÊN** | dẫn đến | ともだちを うちへ つれてくる (dẫn bạn đến nhà) |
 | 4 | おくります | 送ります | **TỐNG** | đưa tiễn (người), gửi (đồ) | ひとを えきまで おくる (tiễn người ra ga) |
 | 5 | しょうかいします | 紹介します | **THIỆU** | giới thiệu | ともだちを しょうかいする (giới thiệu bạn bè) |
 | 6 | あんないします | 案内します | **AN** | hướng dẫn (tham quan, đường đi) | まちを あんないする (dẫn đi tham quan thành phố) |
 | 7 | せつめいします | 説明します | **THUYẾT** | giải thích | いみを せつめいする (giải thích ý nghĩa) |
-| 8 | いれます | — | `i-rê-ma-sư` | pha (trà, cà phê) | コーヒーを いれる (pha cà phê) |
-| 9 | おじいさん | — | `ô-ji-i-san` | ông (của người khác / gọi ông mình) | おじいさんと さんぽする (đi dạo cùng ông) |
-| 10 | おばあさん | — | `ô-ba:-san` | bà (của người khác / gọi bà mình) | おばあさんが くれた とけい (chiếc đồng hồ bà cho tôi) |
+| 8 | いれます | — | — | pha (trà, cà phê) | コーヒーを いれる (pha cà phê) |
+| 9 | おじいさん | — | — | ông (của người khác / gọi ông mình) | おじいさんと さんぽする (đi dạo cùng ông) |
+| 10 | おばあさん | — | — | bà (của người khác / gọi bà mình) | おばあさんが くれた とけい (chiếc đồng hồ bà cho tôi) |
 | 11 | じゅんび | 準備 | **CHUẨN** | sự chuẩn bị | パーティーの じゅんびをする (chuẩn bị cho bữa tiệc) |
 | 12 | いみ | 意味 | **Ý** | ý nghĩa | ことばの いみ (ý nghĩa của từ) |
 

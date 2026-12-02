@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 3 (**Ngày A**) — Chỉ địa điểm (`ここ・そこ・あそこ` / `こちら・そちら・あちら`), hỏi xuất xứ (`どこの N`), hỏi giá tiền (`いくら`) + 4 Kanji (`七・八・九・十`) & hệ thống đọc số đếm 100 → 10.000.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Tự học 4 Tiếng (Tick từng bước)

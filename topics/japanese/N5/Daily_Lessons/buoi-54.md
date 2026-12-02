@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 24 (**Ngày B**) + Kiểm tra cuối tuần tổng hợp Bài 22–24 (Mệnh đề bổ nghĩa · `とき / と` · Cho & Nhận).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

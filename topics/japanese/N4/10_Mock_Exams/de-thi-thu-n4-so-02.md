@@ -12,10 +12,11 @@ tags: [japanese, jlpt, n4, mock-exam, full-length]
 
 [← Đề số 01](./de-thi-thu-n4-so-01.md) | [Mục lục 5 Đề Full N4](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 03 →](./de-thi-thu-n4-so-03.md)
 
-# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 02 (98 CÂU · 115 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 02 (98 CÂU · 115 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 > **Cấu trúc chuẩn JLPT N4 thật:** 98 câu · **115 phút** (Phần 1: 25 phút | Phần 2: 55 phút | Phần 3: 35 phút)  
 > **Thang điểm:** 180 điểm (Kiến thức ngôn ngữ + Đọc hiểu: 120 điểm · Nghe hiểu: 60 điểm)  
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > **Điều kiện đậu:** Tổng ≥ **90/180** và không liệt phần nào (Ngôn ngữ + Đọc hiểu ≥ **38/120**, Nghe hiểu ≥ **19/60**)  
 > **Chủ đề xuyên suốt Đề 02:** Đời sống tại Nhật, thuê nhà, chuyển nhà, thủ tục hành chính & mua sắm online.
 

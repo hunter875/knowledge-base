@@ -1,14 +1,14 @@
 ﻿expression,reading,meaning_vi,meaning,tags
 ああ,ああ,"À!, Ồ!","Ah!, Oh!",JLPT JLPT_4 JLPT_5 JLPT_N5
-会う,あう,"gặp, gặp mặt","to meet, to see",JLPT JLPT_3 JLPT_5 JLPT_N5
+会う,あう,"gặp, gặp gỡ",to meet,JLPT JLPT_3 JLPT_5 JLPT_N5
 青,あお,màu xanh,blue,JLPT JLPT_5 JLPT_N5
 青い,あおい,màu xanh,blue,Genki Genki_Ln.9 JLPT JLPT_5 JLPT_N5
 赤,あか,màu đỏ,red,JLPT JLPT_5 JLPT_N5
 赤い,あかい,màu đỏ,red,Genki Genki_Ln.9 Intermediate_Japanese Intermediate_Japanese_Ln.12 JLPT JLPT_5 JLPT_N5
 明るい,あかるい,"sáng (liên quan đến tính cách hoặc thời tiết), vui vẻ",bright (in reference to personality or weather); cheerful,Genki Genki_Ln.18 Intermediate_Japanese Intermediate_Japanese_Ln.11 JLPT JLPT_5 JLPT_N5
-秋,あき,mùa thu (mùa),fall (season),Genki Genki_Ln.10 Intermediate_Japanese Intermediate_Japanese_Ln.4 JLPT JLPT_3 JLPT_5 JLPT_N5
+秋,あき,mùa thu,"autumn, fall",Genki Genki_Ln.10 Intermediate_Japanese Intermediate_Japanese_Ln.4 JLPT JLPT_3 JLPT_5 JLPT_N5
 開く,あく,"mở ra, trở nên mở ra","to open, to become open",JLPT JLPT_3 JLPT_5 JLPT_N5
-開ける,あける,mở (v.t.),to open (v.t.),Intermediate_Japanese Intermediate_Japanese_Ln.12 JLPT JLPT_3 JLPT_5 JLPT_N5
+開ける,あける,mở (tha động từ),to open (v.t.),Intermediate_Japanese Intermediate_Japanese_Ln.12 JLPT JLPT_3 JLPT_5 JLPT_N5
 上げる,あげる,nâng lên,"to raise, to lift",JLPT JLPT_3 JLPT_5 JLPT_N5
 朝,あさ,buổi sáng,morning,Genki Genki_Ln.3 Intermediate_Japanese Intermediate_Japanese_Ln.2 JLPT JLPT_5 JLPT_N5
 朝御飯,あさごはん,bữa sáng,breakfast,Genki Genki_Ln.3 JLPT JLPT_5 JLPT_N5
@@ -20,20 +20,20 @@
 暖かい,あたたかい,ấm áp,warm,JLPT_N5
 頭,あたま,đầu,head,Intermediate_Japanese Intermediate_Japanese_Ln.2 JLPT JLPT_5 JLPT_N5
 新しい,あたらしい,mới,new,Genki Genki_Ln.5 JLPT JLPT_5 JLPT_N5
-あちら,あちら,lối này (lịch sự),this way (polite),Genki Genki_Ln.20 JLPT JLPT_5 JLPT_N5
-暑い,あつい,"nóng (liên quan đến thời tiết), ấm áp","hot (in reference to weather), warm",Genki Genki_Ln.5 Intermediate_Japanese Intermediate_Japanese_Ln.4 JLPT JLPT_5 JLPT_N5
+あちら,あちら,"phía kia, đằng kia (lịch sự)","that way, over there (polite)",Genki Genki_Ln.20 JLPT JLPT_5 JLPT_N5
+暑い,あつい,"nóng (thời tiết, khí hậu)",hot (weather),Genki Genki_Ln.5 Intermediate_Japanese Intermediate_Japanese_Ln.4 JLPT JLPT_5 JLPT_N5
 熱い,あつい,nóng (vật thể),hot (objects),Genki Genki_Ln.5 JLPT JLPT_5 JLPT_N5
-厚い,あつい,"tốt bụng, ấm áp(có tâm), dày, sâu","kind, warm(hearted), thick, deep",JLPT JLPT_5 JLPT_N5
+厚い,あつい,"dày (đồ vật); nồng hậu, chân tình","thick; kind, warm-hearted",JLPT JLPT_5 JLPT_N5
 あっち,あっち,đằng kia,over there,JLPT JLPT_5 JLPT_N5
 後,あと,"sau đó (sau này), trong tương lai, phần còn lại, kể từ đó",afterwards (later); in the future; the rest; since then,Genki Genki_Ln.18 JLPT JLPT_2 JLPT_3 JLPT_5 JLPT_N5
 あなた,あなた,bạn,you,Genki Genki_Ln.4 JLPT JLPT_5 JLPT_N5
-兄,あに,(của tôi) anh trai (khiêm tốn),(my) older brother (humble),Genki Genki_Ln.14 JLPT JLPT_5 JLPT_N5
-姉,あね,(của tôi) chị gái (khiêm tốn),(my) older sister (humble),Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
-アパート,アパート,căn hộ (viết tắt),apartment (abbr.),Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
+兄,あに,anh trai (của mình),(my) older brother,Genki Genki_Ln.14 JLPT JLPT_5 JLPT_N5
+姉,あね,chị gái (của mình),(my) older sister,Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
+アパート,アパート,"căn hộ, nhà chung cư",apartment,Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
 あの,あの,"đằng kia, như thế, ừm...","that over there; like that, that way; um...",JLPT JLPT_4 JLPT_5 JLPT_N5
 浴びる,あびる,tắm,"to bathe, to shower",JLPT JLPT_3 JLPT_5 JLPT_N5
 危ない,あぶない,"nguy hiểm, nguy kịch","dangerous, critical",Intermediate_Japanese Intermediate_Japanese_Ln.15 JLPT JLPT_5 JLPT_N5
-甘い,あまい,"hào phóng, ngọt ngào","generous, sweet",Genki Genki_Ln.12 JLPT JLPT_5 JLPT_N5
+甘い,あまい,"ngọt (vị); dễ dãi, nhẹ tay (tùy ngữ cảnh)","sweet; lenient, naive",Genki Genki_Ln.12 JLPT JLPT_5 JLPT_N5
 余り,あまり,"không nhiều lắm, dư thừa",not very; surplus,JLPT JLPT_3 JLPT_5 JLPT_N5
 雨,あめ,mưa,rain,Genki Genki_Ln.8 JLPT JLPT_5 JLPT_N5
 飴,あめ,(cứng) kẹo,(hard) candy,JLPT JLPT_5 JLPT_N5
@@ -66,10 +66,10 @@
 犬,いぬ,con chó,dog,Genki Genki_Ln.4 JLPT JLPT_5 JLPT_N5
 今,いま,bây giờ,now,Genki Genki_Ln.1 JLPT JLPT_3 JLPT_5 JLPT_N5
 意味,いみ,ý nghĩa,"meaning, significance",Genki Genki_Ln.12 Intermediate_Japanese Intermediate_Japanese_Ln.2 JLPT JLPT_5 JLPT_N5
-妹,いもうと,em gái (khiêm tốn),younger sister (humble),Genki Genki_Ln.1 Genki_Ln.7 JLPT JLPT_5 JLPT_N5
+妹,いもうと,em gái (của mình),(my) younger sister,Genki Genki_Ln.1 Genki_Ln.7 JLPT JLPT_5 JLPT_N5
 嫌,いや,"khó chịu, đáng ghét","disagreeable, detestable, unpleasant",JLPT JLPT_3 JLPT_5 JLPT_N5
 入口,いりぐち,lối vào,entrance,JLPT JLPT_5 JLPT_N5
-居る,いる,"(khiêm tốn) được (sống), tồn tại","(humble) to be (animate), to exist",JLPT JLPT_5 JLPT_N5
+居る,いる,"ở, có (người, động vật — tồn tại)","to be (animate), to exist",JLPT JLPT_5 JLPT_N5
 要る,いる,cần,to need,JLPT JLPT_5 JLPT_N5
 入れる,いれる,đưa vào,to put in,JLPT JLPT_5 JLPT_N5
 色,いろ,màu sắc,color,Genki Genki_Ln.9 Intermediate_Japanese Intermediate_Japanese_Ln.9 JLPT JLPT_5 JLPT_N5
@@ -82,7 +82,7 @@
 うち,うち,"nhà, căn nhà, chỗ của tôi",home; house; my place,Genki Genki_Ln.3 JLPT JLPT_3 JLPT_5 JLPT_N5
 生まれる,うまれる,sắp được sinh ra,to be born,JLPT JLPT_3 JLPT_5 JLPT_N5
 海,うみ,"biển, bãi biển","sea, beach",Genki Genki_Ln.5 JLPT JLPT_5 JLPT_N5
-売る,うる,bán (v.t.),to sell (v.t.),Genki Genki_Ln.15 Intermediate_Japanese Intermediate_Japanese_Ln.6 JLPT JLPT_3 JLPT_5 JLPT_N5
+売る,うる,bán (tha động từ),to sell (v.t.),Genki Genki_Ln.15 Intermediate_Japanese Intermediate_Japanese_Ln.6 JLPT JLPT_3 JLPT_5 JLPT_N5
 うるさい,うるさい,"ồn ào, khó chịu",noisy; annoying,Genki Genki_Ln.22 JLPT JLPT_3 JLPT_5 JLPT_N5
 上着,うわぎ,áo khoác,"coat, jacket",JLPT JLPT_5 JLPT_N5
 絵,え,"một bức tranh, một bản vẽ",a painting; a picture; a drawing,Genki Genki_Ln.15 JLPT JLPT_3 JLPT_5 JLPT_N5
@@ -151,7 +151,7 @@
 返す,かえす,trả lại một cái gì đó,to return something,JLPT JLPT_3 JLPT_5 JLPT_N5
 帰る,かえる,"trở về, về nhà","to go back, to go home, to return",Intermediate_Japanese Intermediate_Japanese_Ln.1 JLPT JLPT_3 JLPT_5 JLPT_N5
 顔,かお,khuôn mặt (bộ phận cơ thể),face (body part),Genki Genki_Ln.10 Intermediate_Japanese Intermediate_Japanese_Ln.2 JLPT JLPT_3 JLPT_5 JLPT_N5
-かかる,かかる,"cần (lượng thời gian, tiền bạc) (v.i.)","it takes (amount of time, money) (v.i.)",Genki Genki_Ln.10 Intermediate_Japanese Intermediate_Japanese_Ln.1 JLPT JLPT_3 JLPT_5 JLPT_N5
+かかる,かかる,"cần (lượng thời gian, tiền bạc) (tự động từ)","it takes (amount of time, money) (v.i.)",Genki Genki_Ln.10 Intermediate_Japanese Intermediate_Japanese_Ln.1 JLPT JLPT_3 JLPT_5 JLPT_N5
 鍵,かぎ,"một ổ khóa, một chiếc chìa khóa",a lock; a key,Genki Genki_Ln.17 JLPT JLPT_3 JLPT_5 JLPT_N5
 書く,かく,viết,to write,JLPT JLPT_3 JLPT_5 JLPT_N5
 学生,がくせい,sinh viên,student,Genki Genki_Ln.1 JLPT JLPT_5 JLPT_N5
@@ -181,7 +181,7 @@
 借りる,かりる,"mượn, nợ","to borrow, to owe",JLPT JLPT_5 JLPT_N5
 ～がる,～がる,cảm thấy,feel,JLPT JLPT_5 JLPT_N5
 軽い,かるい,"nhẹ, không nghiêm trọng, thứ yếu","light, non-serious, minor",JLPT JLPT_5 JLPT_N5
-カレー,カレー,cà ri (viết tắt của cà ri và cơm),curry (abbr. for curry and rice),Genki Genki_Ln.13 JLPT JLPT_1 JLPT_5 JLPT_N5
+カレー,カレー,"cà ri, cơm cà ri",curry (and rice),Genki Genki_Ln.13 JLPT JLPT_1 JLPT_5 JLPT_N5
 カレンダー,カレンダー,lịch,calendar,JLPT JLPT_5 JLPT_N5
 川; 河,かわ,sông,river,JLPT JLPT_3 JLPT_5 JLPT_N5
 ～側,～がわ,~ bên,~ side,JLPT_N5
@@ -204,14 +204,14 @@
 牛乳,ぎゅうにゅう,sữa,milk,Genki Genki_Ln.18 JLPT JLPT_5 JLPT_N5
 今日,きょう,"hôm nay, ngày này","today, this day",Genki Genki_Ln.3 JLPT JLPT_5 JLPT_N5
 教室,きょうしつ,lớp học,classroom,Intermediate_Japanese Intermediate_Japanese_Ln.3 JLPT JLPT_5 JLPT_N5
-兄弟,きょうだい,"anh chị em (khiêm tốn), anh chị em","siblings (humble), brothers and sisters",Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
+兄弟,きょうだい,anh chị em,"siblings, brothers and sisters",Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
 去年,きょねん,năm ngoái,last year,Genki Genki_Ln.14 Intermediate_Japanese Intermediate_Japanese_Ln.1 JLPT JLPT_5 JLPT_N5
 嫌い,きらい,không thích,dislike,JLPT JLPT_5 JLPT_N5
 切る,きる,"cắt, cúp máy (điện thoại)",to cut; to hang up (a phone),Genki Genki_Ln.8 Intermediate_Japanese Intermediate_Japanese_Ln.12 JLPT JLPT_5 JLPT_N5
 着る,きる,"mặc vào (quần áo trên thắt lưng), mặc",to put on (clothes above your waist); to wear,Genki Genki_Ln.7 Intermediate_Japanese Intermediate_Japanese_Ln.9 JLPT JLPT_5 JLPT_N5
 綺麗,きれい,"xinh xắn, sạch sẽ, ngăn nắp","pretty, clean, tidy",JLPT JLPT_5 JLPT_N5
-キロ; キログラム,キロ; キログラム,(viết tắt) kilo (kg),(abbr.) kilo (kilogram),JLPT JLPT_3 JLPT_5 JLPT_N5
-キロ; キロメートル,キロ; キロメートル,(viết tắt) kilo (km),(abbr.) kilo (kilometer),JLPT JLPT_3 JLPT_5 JLPT_N5
+キロ; キログラム,キロ; キログラム,ki-lô-gam (kg),kilogram (kg),JLPT JLPT_3 JLPT_5 JLPT_N5
+キロ; キロメートル,キロ; キロメートル,ki-lô-mét (km),kilometer (km),JLPT JLPT_3 JLPT_5 JLPT_N5
 銀行,ぎんこう,ngân hàng,bank,Genki Genki_Ln.2 JLPT JLPT_5 JLPT_N5
 金曜日,きんようび,Thứ sáu,Friday,Genki Genki_Ln.4 JLPT JLPT_3 JLPT_5 JLPT_N5
 九,く,chín,nine,JLPT JLPT_3 JLPT_5 JLPT_N5
@@ -404,7 +404,7 @@
 近く,ちかく,"gần đó, trong khu phố",nearby; in the neighborhood,Intermediate_Japanese Intermediate_Japanese_Ln.1 JLPT JLPT_5 JLPT_N5
 地下鉄,ちかてつ,tàu điện ngầm,"underground train, subway",Genki Genki_Ln.10 JLPT JLPT_5 JLPT_N5
 地図,ちず,một bản đồ,a map,Genki Genki_Ln.15 Intermediate_Japanese Intermediate_Japanese_Ln.12 JLPT JLPT_5 JLPT_N5
-父,ちち,(của tôi) cha,(my) father,Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
+父,ちち,"bố, cha (của mình)",(my) father,Genki Genki_Ln.7 JLPT JLPT_5 JLPT_N5
 茶色,ちゃいろ,màu nâu,brown,JLPT JLPT_5 JLPT_N5
 茶碗,ちゃわん,bát cơm,rice bowl,JLPT JLPT_5 JLPT_N5
 ～中,～ちゅう,"trong, trong khi ~ing","during, while ~ing",JLPT JLPT_5 JLPT_N5
@@ -432,7 +432,7 @@
 出口,でぐち,một lối ra,an exit,Intermediate_Japanese Intermediate_Japanese_Ln.7 JLPT JLPT_5 JLPT_N5
 テスト,テスト,kiểm tra,test,Genki Genki_Ln.5 JLPT JLPT_5 JLPT_N5
 では,では,vậy thì,"then, well, so",JLPT JLPT_3 JLPT_5 JLPT_N5
-デパート,デパート,(viết tắt) cửa hàng bách hóa,(abbr.) department store,Genki Genki_Ln.4 JLPT JLPT_5 JLPT_N5
+デパート,デパート,"trung tâm thương mại, cửa hàng bách hóa",department store,Genki Genki_Ln.4 JLPT JLPT_5 JLPT_N5
 でも,でも,"nhưng, tuy nhiên","but, however",JLPT JLPT_3 JLPT_5 JLPT_N5
 出る,でる,"xuất hiện, rời đi","to appear, to leave",JLPT JLPT_5 JLPT_N5
 テレビ,テレビ,truyền hình,"television, TV",Genki Genki_Ln.3 JLPT JLPT_5 JLPT_N5
@@ -490,7 +490,7 @@
 七日,なのか,"bảy ngày, ngày thứ bảy (trong tháng)",seven days; seventh day (of the month),Genki Genki_Ln.13 JLPT JLPT_5 JLPT_N5
 名前,なまえ,tên,name,Genki Genki_Ln.1 JLPT JLPT_5 JLPT_N5
 習う,ならう,học,to learn,Genki Genki_Ln.11 JLPT JLPT_5 JLPT_N5
-並ぶ,ならぶ,"xếp hàng, xếp hàng (v.i.)","to line up, to stand in a line (v.i.)",Intermediate_Japanese Intermediate_Japanese_Ln.7 JLPT JLPT_5 JLPT_N5
+並ぶ,ならぶ,"xếp hàng, đứng thành hàng (tự động từ)","to line up, to stand in a line (v.i.)",Intermediate_Japanese Intermediate_Japanese_Ln.7 JLPT JLPT_5 JLPT_N5
 並べる,ならべる,"đặt (đồ vật) cạnh nhau, xếp hàng",to put (things) side by side; to line up,Intermediate_Japanese Intermediate_Japanese_Ln.15 JLPT JLPT_5 JLPT_N5
 なる,なる,trở thành,to become,Genki Genki_Ln.10 JLPT JLPT_3 JLPT_5 JLPT_N5
 何～,なん～,cái gì vậy ~,what sort of ~,JLPT JLPT_5 JLPT_N5
@@ -540,14 +540,14 @@
 鼻,はな,mũi,nose,JLPT JLPT_5 JLPT_N5
 話,はなし,"nói chuyện (trò chuyện), câu chuyện","talk (chat), story",Genki Genki_Ln.19 JLPT JLPT_5 JLPT_N5
 話す,はなす,nói,to speak,JLPT JLPT_3 JLPT_5 JLPT_N5
-母,はは,(của tôi) mẹ,(my) mother,Genki Genki_Ln.14 JLPT JLPT_5 JLPT_N5
+母,はは,mẹ (của mình),(my) mother,Genki Genki_Ln.14 JLPT JLPT_5 JLPT_N5
 早い,はやい,sớm,early,Genki Genki_Ln.3 JLPT JLPT_5 JLPT_N5
 速い,はやい,nhanh,"fast, quick",Genki Genki_Ln.7 Intermediate_Japanese Intermediate_Japanese_Ln.4 JLPT JLPT_5 JLPT_N5
 春,はる,mùa xuân,spring,Genki Genki_Ln.10 Intermediate_Japanese Intermediate_Japanese_Ln.4 JLPT JLPT_3 JLPT_5 JLPT_N5
 貼る,はる,"dán, gắn lên",to post; to paste; to attach,Genki Genki_Ln.21 Intermediate_Japanese Intermediate_Japanese_Ln.3 JLPT JLPT_3 JLPT_5 JLPT_N5
 晴れ,はれ,thời tiết trong xanh (nắng),clear (sunny) weather,Genki Genki_Ln.12 JLPT JLPT_5 JLPT_N5
 晴れる,はれる,trời nắng,to be sunny,Genki Genki_Ln.19 JLPT JLPT_5 JLPT_N5
-半,はん,"một nửa (ví dụ, にじはん | hai giờ rưỡi)","half (e.g., にじはん | half-past two)",Genki Genki_Ln.1 JLPT JLPT_3 JLPT_5 JLPT_N5
+半,はん,"một nửa (ví dụ, にじはん — hai giờ rưỡi)","half (e.g., にじはん — half-past two)",Genki Genki_Ln.1 JLPT JLPT_3 JLPT_5 JLPT_N5
 晩,ばん,buổi tối,evening,JLPT JLPT_3 JLPT_5 JLPT_N5
 ～番,～ばん,"~st, ~tốt nhất",~st; ~th best,JLPT JLPT_5 JLPT_N5
 パン,パン,bánh mì,bread,Genki Genki_Ln.4 JLPT JLPT_5 JLPT_N5

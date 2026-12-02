@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 46 (**Ngày B**) — Luyện báo cáo tiến độ công việc trôi chảy (`～ところです・～ばかり・～はずです`) + Đọc nghe thực tế *Irodori E2* Bài 5–6 (Ăn uống ngoài hàng & Đi lại/Lên kế hoạch).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

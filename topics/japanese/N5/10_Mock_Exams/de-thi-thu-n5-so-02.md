@@ -12,11 +12,12 @@ tags: [japanese, jlpt, n5, mock-exam, full-length]
 
 [← Đề số 01](./de-thi-thu-n5-so-01.md) | [Mục lục 5 Đề Full N5](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 03 →](./de-thi-thu-n5-so-03.md)
 
-# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 02 (86 CÂU · 90 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 02 (86 CÂU · 90 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 > **Cấu trúc chuẩn kỳ thi JLPT N5 thật:** 86 câu trắc nghiệm · Tổng thời gian **90 phút**  
 > **Chủ đề xuyên suốt Đề 02:** Mua sắm, nhà hàng, du lịch cuối tuần & giao thông  
 > **Thang điểm:** 180 điểm (**Kiến thức ngôn ngữ [Từ vựng + Ngữ pháp + Đọc hiểu]:** 120 điểm, liệt < 38 | **Nghe hiểu:** 60 điểm, liệt < 19 | **Tổng đậu:** ≥ 80/180)
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 
 ---
 

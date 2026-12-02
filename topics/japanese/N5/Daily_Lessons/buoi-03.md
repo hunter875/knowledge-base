@@ -4,6 +4,8 @@
 
 > **Mục tiêu ngày 3:** Làm chủ 3 quy tắc âm thanh đặc biệt của tiếng Nhật (**Âm ghép · Âm ngắt · Trường âm**), cảm thụ chuẩn **Nhịp Mora (拍)** để không nói nhầm nghĩa sống còn (`おばさん` vs `おばあさん`), đọc trôi chảy **30 từ N5 thuần Hiragana (0% Romaji)** dưới 60 giây, và thực hành buổi **Repetition & Shadowing** đầu tiên với Audio Irodori Starter.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Thực chiến 4 Tiếng (Ngày 3)

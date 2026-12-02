@@ -8,20 +8,24 @@
 
 ---
 
-## 1. Lộ trình Thực chiến 4 Tiếng (Ngày 1)
+## 1. Lộ trình Thực chiến 4 Tiếng — Ngày 1 (200p Thực học + 40p Nghỉ ngắn)
 
-### Phiên 1 — Nạp chữ & Phát âm chuẩn (120 phút)
+### Phiên 1 — Nạp chữ & Phát âm chuẩn (100p học + 20p nghỉ = 120 phút)
 - [ ] **00–15p:** Đọc tổng quan 3 hệ chữ Nhật (Hiragana, Katakana, Kanji) và làm quen khẩu hình 5 nguyên âm `あ・い・う・え・お`.
-- [ ] **15–55p:** Học 15 chữ đầu (`あ・か・さ` — 3 hàng). Với mỗi chữ: nhìn hình gợi nhớ → viết tay 5 lần trên giấy ô ly (vừa viết vừa đọc to) → che bảng tự đọc lại.
-- [ ] **55–95p:** Học 10 chữ tiếp theo (`た・な` — 2 hàng). Đặc biệt luyện phân biệt 4 cặp dễ nhầm (`あ/お`, `さ/き`, `ち/さ`, `た/な`).
-- [ ] **95–120p:** Làm bài tập đọc 15 từ Hiragana (Mục 4) — che đáp án, tự đọc thành tiếng, tự bấm giờ (mục tiêu < 90 giây).
+- [ ] **15–50p:** Học 15 chữ đầu (`あ・か・さ` — 3 hàng). Với mỗi chữ: nhìn hình gợi nhớ → viết tay 5 lần trên giấy ô ly (vừa viết vừa đọc to) → che bảng tự đọc lại.
+- [ ] **50–60p:** *Nghỉ ngắn 10 phút* (rời màn hình, uống nước).
+- [ ] **60–90p:** Học 10 chữ tiếp theo (`た・な` — 2 hàng). Luyện phân biệt 4 cặp dễ nhầm (`あ/お`, `さ/き`, `ち/さ`, `た/な`).
+- [ ] **90–110p:** Làm bài tập đọc 15 từ Hiragana (Mục 4) — che đáp án, tự đọc thành tiếng, bấm giờ (mục tiêu < 90 giây).
+- [ ] **110–120p:** *Nghỉ ngắn 10 phút* kết thúc Phiên 1.
 
-### Phiên 2 — Giao tiếp sống còn, Anki & Kiểm tra (120 phút)
-- [ ] **00–35p:** Học 10 câu chào hỏi sống còn (Mục 3). Nghe mẫu phát âm (Irodori Starter Bài 01 hoặc Google Translate/Forvo giọng Nhật) và lặp lại mỗi câu ít nhất 5 lần theo đúng ngữ điệu.
-- [ ] **35–65p:** Cài đặt **Anki** + nạp bộ thẻ **Kaishi 1.5k** + cấu hình FSRS theo đúng hướng dẫn Mục 5.
-- [ ] **65–95p:** Quay lại ôn tốc độ 25 chữ Hiragana (trộn thứ tự ngẫu nhiên, viết chính tả 15 từ ở Mục 4 khi nghe/nhìn nghĩa).
-- [ ] **95–110p:** Làm **Mini-Test 5 câu** (Mục 6) không mở tài liệu.
-- [ ] **110–120p:** Ghi lại các chữ hay đọc nhầm vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+### Phiên 2 — Giao tiếp sống còn, Anki & Kiểm tra (100p học + 20p nghỉ = 120 phút)
+- [ ] **00–30p:** Học 10 câu chào hỏi sống còn (Mục 3). Nghe mẫu phát âm bản ngữ (*Irodori Starter* Bài 01) và lặp lại mỗi câu 5 lần theo đúng ngữ điệu.
+- [ ] **30–50p:** Cài đặt **Anki** + nạp bộ thẻ **Kaishi 1.5k** (hoặc `jlpt-n5-full.csv`) + cấu hình FSRS theo hướng dẫn Mục 5.
+- [ ] **50–60p:** *Nghỉ ngắn 10 phút*.
+- [ ] **60–85p:** Quay lại ôn tốc độ 25 chữ Hiragana (trộn thứ tự ngẫu nhiên, viết chính tả 15 từ ở Mục 4 khi nghe/nhìn nghĩa).
+- [ ] **85–100p:** Làm **Mini-Test 5 câu** (Mục 6) không mở tài liệu.
+- [ ] **100–110p:** Ghi lại các chữ hay đọc nhầm vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
+- [ ] **110–120p:** *Nghỉ ngắn 10 phút* & khóa sổ Ngày 1.
 
 ---
 
@@ -78,7 +82,7 @@ Tiếng Nhật có 5 nguyên âm cốt lõi (`あ・い・う・え・お`), m�
 
 ## 3. 10 Câu Chào hỏi Sống còn (Survival Japanese)
 
-Học thuộc lòng 10 câu này — chỉ riêng 10 câu này đã giúp bạn xoay xở 80% tình huống chào hỏi lịch sự khi bước vào lớp học, công ty hoặc đi du lịch Nhật Bản.
+Đây là 10 câu chào hỏi lịch sự xuất hiện thường xuyên nhất trong lớp học, công sở và giao tiếp đời sống hằng ngày tại Nhật Bản.
 
 | STT | Tiếng Nhật (Kana / Kanji) | Romaji (Chỉ Ngày 1) | Nghĩa tiếng Việt | Ngữ cảnh sử dụng & Bẫy cần tránh |
 | :---: | :--- | :--- | :--- | :--- |
@@ -87,7 +91,7 @@ Học thuộc lòng 10 câu này — chỉ riêng 10 câu này đã giúp bạn 
 | 3 | **こんばんは** | `konbanwa` | Chào buổi tối | Dùng khi trời đã tối. Tương tự trên, chữ cuối viết là **`は`** nhưng đọc là **`wa`**. |
 | 4 | **ありがとうございます** | `arigatō gozaimasu` | Cảm ơn rất nhiều | Dùng cho người lạ, cấp trên, thầy cô. Với bạn thân rút gọn là `ありがとう`. |
 | 5 | **すみません** | `sumimasen` | Xin lỗi / Làm phiền một chút | Câu "vạn năng" nhất tiếng Nhật: dùng để xin lỗi nhẹ, gọi nhân viên quán ăn, hoặc cảm ơn khi ai đó nhường đường/giúp mình. |
-| 6 | **はじめまして** | `hajimemashite` | Rất hân hạnh được gặp (lần đầu) | **CHỈ dùng đúng 1 lần duy nhất** trong đời với một người khi mới gặp lần đầu tiên. |
+| 6 | **はじめまして** | `hajimemashite` | Rất hân hạnh được gặp (lần đầu) | Dùng khi gặp ai đó **lần đầu tiên** (không dùng lại với người đã quen biết nhau trước đó). |
 | 7 | **よろしくおねがいします** | `yoroshiku onegaishimasu` | Rất mong được giúp đỡ / chiếu cố | Luôn nói chốt ở cuối phần tự giới thiệu, hoặc khi nhờ vả/bắt đầu làm việc cùng ai đó. |
 | 8 | **おやすみなさい** | `oyasuminasai` | Chúc ngủ ngon | Dùng trước khi đi ngủ (hoặc chia tay nhau vào đêm muộn). Thân mật: `おやすみ`. |
 | 9 | **さようなら** | `sayōnara` | Tạm biệt | Mang sắc thái chia xa lâu dài (học sinh chào thầy cô cuối ngày hoặc tạm biệt lâu ngày). **Không dùng** với đồng nghiệp/bạn bè ngày mai gặp lại (khi đó dùng `またあした` — hẹn mai gặp!). |

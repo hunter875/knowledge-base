@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Tổng kiểm tra 100% Hiragana & Katakana (Bỏ hẳn Romaji từ hôm nay)**. Đạt từ **90% (36/40 điểm)** trở lên để chính thức mở khóa giáo trình *Minna no Nihongo* Bài 1 vào Ngày 7.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Thực hành 4 Tiếng (Ngày Tổng Kiểm Tra)

@@ -11,12 +11,13 @@ theme: "Đời sống sinh viên & đi làm thêm tại Tokyo"
 tags: [JLPT, N5, mock-exam, full-length]
 ---
 
-# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 01 (86 CÂU · 90 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 01 (86 CÂU · 90 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 [← Mục lục 5 Đề Full N5](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 02 →](./de-thi-thu-n5-so-02.md)
 
 > **Hướng dẫn làm bài chuẩn JLPT N5:**
 > - **Tổng số câu:** 86 câu · **Tổng thời gian:** 90 phút · **Thang điểm:** 180 điểm (**Đậu ≥ 80 điểm**, đồng thời đạt điểm liệt từng phần: Kiến thức ngôn ngữ + Đọc hiểu ≥ 38/120, Nghe hiểu ≥ 19/60).
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > - **Chủ đề xuyên suốt Đề số 01:** Đời sống sinh viên & đi làm thêm tại Tokyo.
 > - **Quy tắc tự chấm:** Bấm giờ nghiêm túc cho từng phần (20 phút / 40 phút / 30 phút), ghi đáp án ra giấy rồi mới mở mục Đáp án & Giải thích ở cuối bài.
 
@@ -306,7 +307,7 @@ tags: [JLPT, N5, mock-exam, full-length]
 3. しても
 4. しなくて
 
-**Câu 43.** わたしは すしを （　　　） ことが あります。
+**Câu 43.** わたしは いちども にほんの すしを （　　　） ことが ありません。
 1. たべる
 2. たべて
 3. たべた
@@ -318,7 +319,7 @@ tags: [JLPT, N5, mock-exam, full-length]
 3. ふった
 4. ふって
 
-**Câu 45.** この コーヒーは とても あついです。（　　　）、おいしいです。
+**Câu 45.** この コーヒーは ちょっと にがいです。（　　　）、とても おいしいです。
 1. ですから
 2. でも
 3. そして
@@ -361,9 +362,9 @@ tags: [JLPT, N5, mock-exam, full-length]
 4. から
 
 **Câu 51.** ここに　＿＿＿　★　＿＿＿　＿＿＿　ください。
-1. なまえ
-2. と
-3. じゅうしょを
+1. ペン
+2. で
+3. なまえを
 4. かいて
 
 ---
@@ -988,9 +989,9 @@ tags: [JLPT, N5, mock-exam, full-length]
 - **Câu 40 (1):** Mẫu câu mong muốn: động từ thể ます bỏ ます + たいです (ねます → ねたいです).
 - **Câu 41 (3):** Mẫu câu liệt kê hành động tiêu biểu ～たり ～たり します (せんたくを したり).
 - **Câu 42 (1):** Mẫu câu bắt buộc "phải làm gì": thể ない bỏ い + ければ なりません (しなければ なりません).
-- **Câu 43 (3):** Mẫu câu diễn tả kinh nghiệm: thể た + ことが あります (たべた ことが あります).
+- **Câu 43 (3):** Mẫu câu diễn tả kinh nghiệm quá khứ (đi với `いちども ～ことが ありません`: chưa từng một lần nào) bắt buộc dùng thể た: `たべた ことが ありません` (không dùng `たべる` vì `Vる + ことがある` mang nghĩa "thỉnh thoảng có lúc", không đi với `いちども～ない`).
 - **Câu 44 (4):** Mẫu câu đang diễn ra: thể て + います (ふる → ふって います: trời đang mưa).
-- **Câu 45 (2):** Liên từ đối lập でも (nhưng). Cà phê này rất nóng, nhưng mà ngon.
+- **Câu 45 (2):** Liên từ đối lập でも (nhưng). Cà phê này hơi đắng (`にがいです`), nhưng mà rất ngon (`とても おいしいです`).
 - **Câu 46 (3):** Mẫu câu "sau khi làm A thì làm B": thể て + から (おわってから: sau khi kết thúc giờ học).
 
 ### 問題 2 (Câu 47 – 51)
@@ -998,7 +999,7 @@ tags: [JLPT, N5, mock-exam, full-length]
 - **Câu 48 (3):** Thứ tự đúng: きのう **しんじゅくで(4) ★にほん(3) の(1) えいがを(2)** みました。(Hôm qua tôi đã xem phim Nhật ở Shinjuku).
 - **Câu 49 (2):** Thứ tự đúng: にちようびに **ともだち(4) と(1) ★こうえんへ(2) あそびに(3)** いきたいです。(Chủ nhật tôi muốn đi chơi công viên cùng bạn).
 - **Câu 50 (3):** Thứ tự đúng: まいあさ **ごはんを(1) ★たべて(3) から(4) だいがくへ(2)** いきます。(Mỗi sáng sau khi ăn cơm xong tôi đi đến trường đại học).
-- **Câu 51 (2):** Thứ tự đúng: ここに **なまえ(1) ★と(2) じゅうしょを(3) かいて(4)** ください。(Hãy viết tên và địa chỉ vào đây).
+- **Câu 51 (2):** Thứ tự đúng duy nhất: ここに **ペン(1) ★で(2) なまえを(3) かいて(4)** ください。(Hãy viết tên vào đây bằng bút).
 
 ### 問題 3 (Câu 52 – 56)
 - **Câu 52 (2):** Trợ từ で chỉ địa điểm diễn ra hành động học tập (とうきょうの だいがくで にほんごを べんきょうして います).

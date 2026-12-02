@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Hoàn thành nốt **21 chữ Katakana cuối (`ハ → ン`)**, trị dứt điểm **4 cặp chữ dễ nhầm nhất**, nắm vững **Katakana mở rộng** (`ファ・ティ・ヴィ...`), đọc trôi chảy **20 từ IT & đời sống**, và thực hành hội thoại chào hỏi — giới thiệu tên (*Irodori Starter* Bài 1–2).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Thực hành 4 Tiếng (Tick từng bước)

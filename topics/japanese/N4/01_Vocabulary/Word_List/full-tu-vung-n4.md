@@ -25,7 +25,7 @@
 | 14 | **パート (タイム)** | `パート (タイム)` | bán thời gian (đặc biệt là nữ nhân viên bán thời gian) | *part time (esp. female part time employees)* |
 | 15 | **開く** | `ひらく` | mở, tổ chức (một sự kiện) | *to open; to hold (an event)* |
 | 16 | **恥ずかしい** | `はずかしい` | xấu hổ | *ashamed, embarrassed* |
-| 17 | **ビル** | `ビル` | (viết tắt) tòa nhà | *(abbr.) building* |
+| 17 | **ビル** | `ビル` | tòa nhà cao tầng | *building* |
 | 18 | **星** | `ほし` | sao | *star* |
 | 19 | **場合** | `ばあい` | trường hợp, tình huống | *case, situation* |
 | 20 | **ぶどう** | `ぶどう` | nho | *grapes* |
@@ -74,7 +74,7 @@
 | 63 | **文化** | `ぶんか` | văn hóa | *culture* |
 | 64 | **払う** | `はらう` | trả tiền | *to pay* |
 | 65 | **冷える** | `ひえる` | trở nên lạnh lẽo, nguội đi | *to grow cold, to cool down* |
-| 66 | **拝見** | `はいけんする` | (khiêm tốn) (lịch sự) nhìn, nhìn vào | *(humble) (polite) seeing, look at* |
+| 66 | **拝見する** | `はいけんする` | xem, đọc (khiêm nhường ngữ của 見る) | *to look at, to see (humble)* |
 | 67 | **程** | `ほど` | mức độ | *degree, extent* |
 | 68 | **ひげ** | `ひげ` | râu | *beard* |
 | 69 | **舟** | `ふね` | tàu, thuyền | *ship, boat* |
@@ -115,7 +115,7 @@
 | 99 | **噛む** | `かむ` | cắn, nhai | *to bite, to chew* |
 | 100 | **～家** | `～か` | người chuyên về ~ | *person who is specialized in ~* |
 | 101 | **季節** | `きせつ` | mùa (liên quan đến thời tiết) | *season (in reference to weather)* |
-| 102 | **決まる** | `きまる` | được thiết lập, đã sửa (v.i.) | *to be set; fixed (v.i.)* |
+| 102 | **決まる** | `きまる` | được quyết định, được ấn định (tự động từ) | *to be decided, to be settled (v.i.)* |
 | 103 | **怖い** | `こわい` | đáng sợ | *scary, frightening* |
 | 104 | **会議室** | `かいぎしつ` | phòng họp | *conference room* |
 | 105 | **飾る** | `かざる` | trang trí, tô điểm | *to decorate, to adorn* |
@@ -123,7 +123,7 @@
 | 107 | **頑張る** | `がんばる` | cố gắng hết sức, kiên trì | *to try one's best, to try hard, to persist* |
 | 108 | **故障** | `こしょうする` | sự cố | *breakdown* |
 | 109 | **気分** | `きぶん` | cảm giác, tâm trạng | *feeling, mood* |
-| 110 | **決める** | `きめる` | quyết định (v.t.) | *to decide (v.t.)* |
+| 110 | **決める** | `きめる` | quyết định (tha động từ) | *to decide (v.t.)* |
 | 111 | **雲** | `くも` | đám mây | *cloud* |
 | 112 | **決して** | `けっして` | không bao giờ | *never* |
 | 113 | **客** | `きゃく` | khách, khách hàng | *guest, customer* |
@@ -158,7 +158,7 @@
 | 142 | **興味** | `きょうみ` | quan tâm (trong cái gì đó) | *interest (in something)* |
 | 143 | **科学** | `かがく` | khoa học | *science* |
 | 144 | **気持ち** | `きもち` | cảm giác, tâm trạng | *feeling, sensation, mood* |
-| 145 | **片付ける** | `かたづける` | đến (dọn dẹp) dọn dẹp (v.t.), cất đi | *to (clean) tidy up (v.t.), to put away* |
+| 145 | **片付ける** | `かたづける` | dọn dẹp, sắp xếp gọn gàng, cất đi (tha động từ) | *to tidy up, to put away (v.t.)* |
 | 146 | **火事** | `かじ` | lửa | *fire* |
 | 147 | **教会** | `きょうかい` | nhà thờ | *church* |
 | 148 | **彼ら** | `かれら` | họ (thường là nam giới) | *they (usually male)* |
@@ -174,7 +174,7 @@
 | 158 | **計画** | `けいかくする` | kế hoạch, dự án, tiến độ | *plan, project, schedule* |
 | 159 | **経済** | `けいざい` | kinh tế, tài chính | *economics, finance, economy* |
 | 160 | **こう** | `こう` | như thế này, thế này | *like this, this way* |
-| 161 | **変わる** | `かわる` | thay đổi (v.i.), bị biến đổi, biến đổi | *to change (v.i.), to be transformed, to vary* |
+| 161 | **変わる** | `かわる` | thay đổi (tự động từ), bị biến đổi, biến đổi | *to change (v.i.), to be transformed, to vary* |
 | 162 | **きっと** | `きっと` | chắc chắn | *surely, definitely, undoubtedly, certainly* |
 | 163 | **お金持ち** | `かねもち; おかねもち` | người giàu | *rich person* |
 | 164 | **帰り** | `かえり` | trở lại, quay trở lại | *return, coming back* |
@@ -197,7 +197,7 @@
 | 181 | **この間** | `このあいだ` | ngày nọ, gần đây | *the other day, recently* |
 | 182 | **格好** | `かっこう` | dáng vẻ, tư thế | *appearance, manner, shape, form, posture* |
 | 183 | **～君** | `～くん` | Ngài (đàn em) ~, chủ nhân ~ | *Mr. (junior) ~, master ~* |
-| 184 | **考える** | `かんがえる` | suy nghĩ (về), để xem xét | *to think (about); to consider* |
+| 184 | **考える** | `かんがえる` | suy nghĩ, cân nhắc, xem xét | *to think (about); to consider* |
 | 185 | **首** | `くび` | cổ | *neck* |
 | 186 | **代わり** | `かわり` | thay thế | *substitute, replacement* |
 | 187 | **工業** | `こうぎょう` | (sản xuất) ngành công nghiệp | *(manufacturing) industry* |
@@ -261,7 +261,7 @@
 | 240 | **再来月** | `さらいげつ` | tháng sau tiếp theo | *the month after next* |
 | 241 | **線** | `せん` | đường dây, dây điện | *line, wire* |
 | 242 | **戦争** | `せんそう` | chiến tranh | *war* |
-| 243 | **調べる** | `しらべる` | kiểm tra, tra cứu, để hỏi, tìm kiếm | *to check; to look up; to inquire; to search* |
+| 243 | **調べる** | `しらべる` | tra cứu, kiểm tra, điều tra | *to check; to look up; to inquire; to search* |
 | 244 | **坂** | `さか` | sườn dốc, đồi | *slope, hill* |
 | 245 | **柔道** | `じゅうどう` | judo | *judo* |
 | 246 | **事務所** | `じむしょ` | văn phòng | *office* |
@@ -282,12 +282,12 @@
 | 261 | **探す** | `さがす` | tìm kiếm | *to search, to seek, to look for* |
 | 262 | **すっかり** | `すっかり` | tất cả, hoàn toàn | *all, completely* |
 | 263 | **寂しい** | `さびしい` | cô đơn, lẻ loi | *lonely, lonesome* |
-| 264 | **育てる** | `そだてる` | nâng cao (v.t.), để đưa lên | *to raise (v.t.); to bring up* |
+| 264 | **育てる** | `そだてる` | nuôi dưỡng, nuôi dạy, trồng trọt (tha động từ) | *to raise (v.t.); to bring up* |
 | 265 | **ジャム** | `ジャム` | mứt | *jam* |
 | 266 | **招待** | `しょうたいする` | lời mời | *invitation* |
 | 267 | **進む** | `すすむ` | tiến lên, tiến tới | *to advance, to proceed* |
 | 268 | **試験** | `しけん` | một kỳ thi | *an exam* |
-| 269 | **差し上げる** | `さしあげる` | -- cách diễn đạt khiêm tốn của あげる -- | *-- humble expression for あげる --* |
+| 269 | **差し上げる** | `さしあげる` | tặng, biếu, dâng (khiêm nhường ngữ của あげる) | *to give (humble of あげる)* |
 | 270 | **祖父** | `そふ` | ông nội | *grandfather* |
 | 271 | **凄い** | `すごい` | tuyệt vời | *terrific, great* |
 | 272 | **生産** | `せいさんする` | sản xuất, để sản xuất | *production; to produce* |
@@ -345,7 +345,7 @@
 | 324 | **水泳** | `すいえい` | bơi lội | *swimming* |
 | 325 | **砂** | `すな` | cát | *sand* |
 | 326 | **全然** | `ぜんぜん` | hoàn toàn không, toàn bộ, hoàn toàn | *not at all; wholly, entirely* |
-| 327 | **下げる** | `さげる` | xuống thấp (v.t.), treo | *to lower (v.t.); to hang* |
+| 327 | **下げる** | `さげる` | hạ xuống, giảm xuống, cúi (đầu); treo (tha động từ) | *to lower; to hang (v.t.)* |
 | 328 | **相談** | `そうだんする` | tư vấn | *consultation* |
 | 329 | **食事** | `しょくじする` | bữa ăn | *meal* |
 | 330 | **生活** | `せいかつする` | sinh hoạt, cuộc sống, sống | *living, life; to live* |
@@ -360,7 +360,7 @@
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa Tiếng Việt | Nghĩa gốc (EN) |
 | :---: | :--- | :--- | :--- | :--- |
 | 336 | **盗む** | `ぬすむ` | ăn trộm, cướp | *to steal; to rob* |
-| 337 | **鳴る** | `なる` | vang lên, vang lên (v.i.) | *to sound, to ring (v.i.)* |
+| 337 | **鳴る** | `なる` | reo, vang lên (chuông, điện thoại) (tự động từ) | *to sound, to ring (v.i.)* |
 | 338 | **苦い** | `にがい` | cay đắng | *bitter* |
 | 339 | **逃げる** | `にげる` | trốn thoát, chạy trốn | *to escape, to run away* |
 | 340 | **なるべく** | `なるべく` | nếu có thể, càng nhiều càng tốt | *if possible, as much as possible* |
@@ -371,10 +371,10 @@
 | 345 | **なさる** | `なさる` | -- cách biểu đạt kính trọng của する -- | *-- honorific expression for する --* |
 | 346 | **熱心** | `ねっしん` | sự nhiệt tình | *enthusiasm* |
 | 347 | **泣く** | `なく` | khóc | *to cry* |
-| 348 | **治る** | `なおる` | trở nên tốt hơn, khỏi bệnh (v.i.) | *to get better; to recover from illness (v.i.)* |
+| 348 | **治る** | `なおる` | trở nên tốt hơn, khỏi bệnh (tự động từ) | *to get better; to recover from illness (v.i.)* |
 | 349 | **熱** | `ねつ` | sốt, nhiệt độ | *fever, temperature* |
 | 350 | **匂い** | `におい` | mùi | *odor, smell* |
-| 351 | **残る** | `のこる` | ở lại (v.i.), bị bỏ lại | *to remain (v.i.), to be left* |
+| 351 | **残る** | `のこる` | ở lại (tự động từ), bị bỏ lại | *to remain (v.i.), to be left* |
 | 352 | **塗る** | `ぬる` | sơn, trát | *to paint, to plaster* |
 | 353 | **乗り物** | `のりもの` | xe cộ | *vehicle* |
 | 354 | **亡くなる** | `なくなる` | qua đời | *to pass away* |
@@ -388,7 +388,7 @@
 | 362 | **なるほど** | `なるほど` | Tôi hiểu rồi, Bây giờ tôi đã hiểu | *I see; I now understand* |
 | 363 | **値段** | `ねだん` | giá | *price* |
 | 364 | **直る** | `なおる` | cần được sửa chữa | *to be fixed* |
-| 365 | **直す** | `なおす` | sửa (v.t.), sửa chữa | *to correct (v.t.); to fix* |
+| 365 | **直す** | `なおす` | sửa (tha động từ), sửa chữa | *to correct (v.t.); to fix* |
 | 366 | **眠い** | `ねむい` | buồn ngủ | *sleepy, drowsy* |
 | 367 | **濡れる** | `ぬれる` | bị ướt | *to get wet* |
 | 368 | **～(に) ついて** | `～(に) ついて` | về, liên quan đến | *about, concerning* |
@@ -422,7 +422,7 @@
 | 391 | **中学校** | `ちゅうがっこう` | học sinh trung học cơ sở | *junior high school pupil* |
 | 392 | **建て** | `～だて` | ~ nhà ở nhiều tầng, riêng biệt | *~ storied, separate housing* |
 | 393 | **動物園** | `どうぶつえん` | sở thú | *zoo* |
-| 394 | **捕まえる** | `つかまえる` | bắt giữ | *to catch, to arrest* |
+| 394 | **捕まえる** | `つかまえる` | bắt giữ, tóm lấy, bắt (taxi) | *to catch, to arrest* |
 | 395 | **だから** | `だから` | vậy, do đó | *so; therefore* |
 | 396 | **畳** | `たたみ` | chiếu tatami (thảm rơm Nhật Bản) | *tatami mat (Japanese straw mat)* |
 | 397 | **丁寧** | `ていねい` | lịch sự, nhã nhặn, cẩn thận | *polite, courteous, careful* |
@@ -437,12 +437,12 @@
 | 406 | **立てる** | `たてる` | đứng (cái gì) lên, dựng lên (cái gì) | *to stand (something) up, to erect (something)* |
 | 407 | **漬ける** | `つける` | ngâm, làm ẩm | *to soak, to moisten, to pickle* |
 | 408 | **～だす** | `～だす` | bắt đầu làm ~ | *to start doing ~* |
-| 409 | **届ける** | `とどける` | giao hàng (v.t.) | *to deliver (v.t.)* |
+| 409 | **届ける** | `とどける` | giao hàng (tha động từ) | *to deliver (v.t.)* |
 | 410 | **確か** | `たしか` | nếu tôi nhớ không lầm, chắc chắn, xác định | *if I remember correctly; certain, definite* |
 | 411 | **連れる** | `つれる` | dẫn dắt, dẫn dắt (một người) | *to lead, to take (a person)* |
 | 412 | **楽む** | `たのしむ` | thưởng thức | *to enjoy* |
 | 413 | **店員** | `てんいん` | thư ký, nhân viên cửa hàng | *clerk; shop-employee* |
-| 414 | **泊まる** | `とまる` | ở lại (qua đêm) (v.i.) | *to stay (over night) (v.i.)* |
+| 414 | **泊まる** | `とまる` | ở lại (qua đêm) (tự động từ) | *to stay (over night) (v.i.)* |
 | 415 | **チェックする** | `チェックする` | kiểm tra | *check* |
 | 416 | **手袋** | `てぶくろ` | găng tay | *glove(s)* |
 | 417 | **都合** | `つごう` | hoàn cảnh, thuận tiện | *circumstances, convenience* |
@@ -464,7 +464,7 @@
 | 433 | **伝える** | `つたえる` | truyền đạt (một thông điệp), kể, báo cáo | *to convey (a message); to tell, to report* |
 | 434 | **道具** | `どうぐ` | công cụ | *tool* |
 | 435 | **特急** | `とっきゅう` | Limited Express (tàu nhanh hơn Express) | *limited express (train faster than an express)* |
-| 436 | **妻** | `つま` | vợ (khiêm tốn) | *wife (humble)* |
+| 436 | **妻** | `つま` | vợ (của mình) | *(my) wife* |
 | 437 | **駐車場** | `ちゅうしゃじょう` | bãi đậu xe | *parking lot* |
 | 438 | **天気予報** | `てんきよほう` | dự báo thời tiết | *weather forecast* |
 | 439 | **尋ねる** | `たずねる` | hỏi thăm (giống như 質問する) | *to inquire (same as 質問する)* |
@@ -519,15 +519,15 @@
 | 483 | **祈る** | `いのる` | cầu nguyện, ước | *to pray; to wish* |
 | 484 | **アルバイト** | `アルバイト` | công việc bán thời gian | *part-time job* |
 | 485 | **起こす** | `おこす` | đánh thức (ai đó) dậy | *to wake (someone) up* |
-| 486 | **致す** | `いたす` | -- cách diễn đạt cực kỳ khiêm tốn của する -- | *-- extra-modest expression for する --* |
+| 486 | **致す** | `いたす` | làm (khiêm nhường ngữ của する) | *to do (humble of する)* |
 | 487 | **赤ちゃん** | `あかちゃん` | em bé, trẻ sơ sinh | *baby, infant* |
 | 488 | **浅い** | `あさい` | nông cạn, hời hợt | *shallow, superficial* |
 | 489 | **嘘** | `うそ` | nói dối | *lie* |
 | 490 | **親** | `おや` | cha mẹ | *a parent* |
 | 491 | **思う** | `おもう` | suy nghĩ, cảm nhận | *to think, to feel* |
 | 492 | **いくら～ても** | `いくら～ても` | dù người ta có thể bao nhiêu ~ | *however much one may ~* |
-| 493 | **受ける** | `うける` | đi (kiểm tra, phỏng vấn, v.v.), để nhận | *to take (an examination, interview, etc.); to receive* |
-| 494 | **行う** | `おこなう` | thực hiện, để tiến hành (thường được sử dụng trong ngôn ngữ viết) | *to carry out; to conduct (typically used in written language)* |
+| 493 | **受ける** | `うける` | nhận; tham dự (kỳ thi, phỏng vấn) | *to take (an examination, interview, etc.); to receive* |
+| 494 | **行う** | `おこなう` | tiến hành, thực hiện, tổ chức (trang trọng/văn viết) | *to carry out; to conduct (typically used in written language)* |
 | 495 | **夫** | `おっと` | chồng | *husband* |
 | 496 | **美しい** | `うつくしい` | xinh đẹp, đáng yêu | *beautiful, lovely* |
 | 497 | **終わり** | `おわり` | kết thúc | *end* |
@@ -541,7 +541,7 @@
 | 505 | **受付** | `うけつけ` | bàn tiếp tân | *reception(ist) desk* |
 | 506 | **内** | `うち` | bên trong | *within, inside* |
 | 507 | **以下** | `いか` | ít hơn, dưới đây | *less than, below* |
-| 508 | **選ぶ** | `えらぶ` | lựa chọn, để chọn | *to choose; to select* |
+| 508 | **選ぶ** | `えらぶ` | chọn, lựa chọn | *to choose; to select* |
 | 509 | **挨拶** | `あいさつする` | chào (ing) | *greet(ing)* |
 | 510 | **以内** | `いない` | bên trong, ít hơn (không nhiều hơn) | *within, less (no more) than* |
 | 511 | **オーバー** | `オーバー` | áo khoác ngoài, quá, vượt quá, cường điệu | *overcoat; over, exceeding, exaggeration* |
@@ -554,19 +554,19 @@
 | 518 | **お土産** | `おみやげ` | quà lưu niệm | *souvenir* |
 | 519 | **お祝い** | `おいわい` | chúc mừng, lễ kỷ niệm | *congratulation, celebration* |
 | 520 | **案内** | `あんないする` | thông tin, hướng dẫn | *information, guidance* |
-| 521 | **おる** | `おる` | -- cách diễn đạt cực kỳ khiêm tốn của いる -- | *-- extra-modest expression for いる --* |
+| 521 | **おる** | `おる` | ở, có mặt (khiêm nhường ngữ của いる) | *to be (humble of いる)* |
 | 522 | **おつり** | `おつり` | thay đổi, số tiền còn lại được trả lại cho người mua | *change; balance of money returned to the purchaser* |
 | 523 | **味** | `あじ` | hương vị | *flavor, taste* |
 | 524 | **踊り** | `おどり` | khiêu vũ | *dance* |
 | 525 | **遠慮** | `えんりょする` | kiềm chế, dự trữ, do dự | *restraint, reserve, hesitate* |
-| 526 | **写す** | `うつす` | sao chép (v.t.), chụp ảnh | *to copy (v.t.); to photograph* |
+| 526 | **写す** | `うつす` | sao chép (tha động từ), chụp ảnh | *to copy (v.t.); to photograph* |
 | 527 | **一杯** | `いっぱい` | đầy đủ, đến mức tối đa | *full, to the utmost* |
 | 528 | **アメリカ** | `アメリカ` | Châu Mỹ, Hoa Kỳ | *America, U.S.A.* |
 | 529 | **おもちゃ** | `おもちゃ` | một món đồ chơi | *a toy* |
 | 530 | **打つ** | `うつ` | đánh | *to hit, to strike* |
 | 531 | **あんな** | `あんな` | như vậy, như thế | *such, like that* |
 | 532 | **謝る** | `あやまる` | xin lỗi | *to apologize* |
-| 533 | **伺う** | `うかがう` | dạng khiêm tốn của 行く (いく), 聞く (きく) và 来る (くる) | *humble form of 行く (いく), 聞く (きく) and 来る (くる)* |
+| 533 | **伺う** | `うかがう` | hỏi, nghe; đến thăm (khiêm nhường ngữ của 聞く・行く・来る) | *to ask/hear; to visit (humble)* |
 | 534 | **押し入れ** | `おしいれ` | tủ quần áo | *closet* |
 | 535 | **うまい** | `うまい` | ngon, khéo léo, may mắn | *delicious; skillful; fortunate* |
 | 536 | **空く** | `あく` | mở ra, trở nên trống rỗng (trống) | *to open, to become empty (vacant)* |
@@ -593,7 +593,7 @@
 | 557 | **遅れる** | `おくれる` | trở nên muộn màng | *to (be) become late* |
 | 558 | **～おき** | `～おき` | sau mỗi ~ | *after every ~* |
 | 559 | **安心** | `あんしん` | an tâm, nhẹ nhõm | *peace of mind, relief* |
-| 560 | **集める** | `あつめる` | thu thập, tập hợp (v.t.), tập hợp | *to collect, to gather (v.t.), to assemble* |
+| 560 | **集める** | `あつめる` | thu thập, sưu tầm, tập hợp (tha động từ) | *to collect, to gather (v.t.)* |
 | 561 | **億** | `おく` | trăm triệu | *hundred million* |
 | 562 | **落す** | `おとす` | đánh rơi, đánh mất | *to drop, to lose* |
 | 563 | **明日** | `あす` | ngày mai | *tomorrow* |
@@ -607,7 +607,7 @@
 | 571 | **安全** | `あんぜん` | an toàn, an ninh | *safety, security* |
 | 572 | **上がる** | `あがる` | đi lên | *to rise, to go up* |
 | 573 | **お陰** | `おかげ` | nhờ hoặc nhờ | *thanks or owing to* |
-| 574 | **集まる** | `あつまる` | thu thập (v.i.), thu thập | *to gather (v.i.), to collect* |
+| 574 | **集まる** | `あつまる` | tập trung, tụ họp (tự động từ) | *to gather, to collect (v.i.)* |
 | 575 | **糸** | `いと` | chủ đề | *thread* |
 | 576 | **嬉しい** | `うれしい` | được hạnh phúc, vui mừng | *to be happy; to be glad* |
 | 577 | **アルコール** | `アルコール` | rượu | *alcohol* |
@@ -667,8 +667,8 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 617 | **漫画** | `まんが` | truyện tranh (sách), phim hoạt hình | *comic (book), cartoon* |
 | 618 | **もし** | `もし` | nếu | *if* |
-| 619 | **申し上げる** | `もうしあげる` | (khiêm tốn)nói, kể | *(humble)to say, to tell* |
-| 620 | **迎える** | `むかえる` | chào đón, gặp gỡ, chào hỏi | *to welcome; to meet; to greet* |
+| 619 | **申し上げる** | `もうしあげる` | thưa, trình bày, nói (khiêm nhường ngữ) | *to say, to tell (humble)* |
+| 620 | **迎える** | `むかえる` | đón, chào đón, bước sang (năm mới) | *to welcome; to meet; to greet* |
 | 621 | **無理** | `むり` | vô lý, không thể | *unreasonable, impossible* |
 | 622 | **間違える** | `まちがえる` | phạm sai lầm | *to make a mistake* |
 | 623 | **昔** | `むかし` | ngày xưa, quá khứ | *old days; past* |
@@ -678,7 +678,7 @@
 | 627 | **森** | `もり` | rừng | *forest* |
 | 628 | **珍しい** | `めずらしい` | khác thường, hiếm có | *unusual, rare* |
 | 629 | **味噌** | `みそ` | miso, tương đậu | *miso, bean paste* |
-| 630 | **申す** | `もうす` | -- cách diễn đạt cực kỳ khiêm tốn (khiêm tốn) của 言う (いう) -- | *-- extra-modest (humble) expression for 言う (いう) --* |
+| 630 | **申す** | `もうす` | nói, tên là (khiêm nhường ngữ của 言う) | *to say, to be called (humble of 言う)* |
 | 631 | **真面目** | `まじめ` | siêng năng, nghiêm túc | *diligent, serious* |
 | 632 | **皆** | `みな` | mọi người | *everyone* |
 | 633 | **港** | `みなと` | bến cảng | *harbor, port* |
@@ -686,21 +686,21 @@
 | 635 | **見える** | `みえる` | được nhìn thấy, -- ý nghĩa động từ lịch sự 来る (くる) -- | *to be visible; -- polite verb meaning 来る (くる) --* |
 | 636 | **まず** | `まず` | đầu tiên (trong tất cả), bắt đầu với | *first (of all), to start with* |
 | 637 | **～まま** | `～まま` | như vậy | *as it is* |
-| 638 | **負ける** | `まける` | thua (một trò chơi) (v.i.), bị đánh bại | *to lose (a game) (v.i.), to be defeated* |
-| 639 | **見つける** | `みつける` | khám phá, tìm thấy (v.t.) | *to discover, to find (v.t.)* |
-| 640 | **息子** | `むすこ` | (khiêm tốn) con trai | *(humble) son* |
+| 638 | **負ける** | `まける` | thua (một trò chơi) (tự động từ), bị đánh bại | *to lose (a game) (v.i.), to be defeated* |
+| 639 | **見つける** | `みつける` | khám phá, tìm thấy (tha động từ) | *to discover, to find (v.t.)* |
+| 640 | **息子** | `むすこ` | con trai (của mình) | *(my) son* |
 | 641 | **最も** | `もっとも` | nhất | *most* |
-| 642 | **見つかる** | `みつかる` | được tìm thấy (v.i.), được khám phá | *to be found (v.i.), to be discovered* |
+| 642 | **見つかる** | `みつかる` | được tìm thấy (tự động từ), được khám phá | *to be found (v.i.), to be discovered* |
 | 643 | **召し上がる** | `めしあがる` | -- dạng kính ngữ của 食べる (たべる) và 飲む (のむ) -- | *-- honorific form of 食べる (たべる) and 飲む (のむ) --* |
 | 644 | **回る、回す** | `まわる、まわす` | đi vòng quanh, quay tròn | *to go around, to revolve* |
 | 645 | **向かう** | `むかう` | đối mặt, đi về phía | *to face, to go towards* |
 | 646 | **虫** | `むし` | côn trùng | *insect* |
-| 647 | **参る** | `まいる` | cách diễn đạt khiêm tốn dành cho 行く và 来る | *humble expression for 行く and 来る* |
+| 647 | **参る** | `まいる` | đi, đến (khiêm nhường ngữ của 行く・来る) | *to go, to come (humble)* |
 | 648 | **間に合う** | `まにあう` | kịp thời cho | *to be in time for* |
 | 649 | **もうすぐ** | `もうすぐ` | rất sớm, trong chốc lát, ngày | *very soon; in a few moments; days* |
 | 650 | **真中** | `まんなか` | giữa, trung tâm | *middle, center* |
-| 651 | **戻る** | `もどる` | trở về (v.i.), quay lại | *to return (v.i.); to come back* |
-| 652 | **娘** | `むすめ` | con gái (khiêm tốn) | *daughter (humble)* |
+| 651 | **戻る** | `もどる` | trở về (tự động từ), quay lại | *to return (v.i.); to come back* |
+| 652 | **娘** | `むすめ` | con gái (của mình) | *(my) daughter* |
 | 653 | **湖** | `みずうみ` | hồ | *lake* |
 | 654 | **～目** | `～め` | số ~ dãy, ~nd, ~th | *number ~ sequence, ~nd; ~th* |
 | 655 | **木綿** | `もめん` | bông | *cotton* |
@@ -724,7 +724,7 @@
 
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa Tiếng Việt | Nghĩa gốc (EN) |
 | :---: | :--- | :--- | :--- | :--- |
-| 666 | **いただく** | `頂く` | -- cách diễn đạt cực kỳ khiêm tốn của たべる và のむ, cách diễn đạt khiêm tốn dành cho もらう -- | *-- extra-modest expression for たべる and のむ; humble expression for もらう --* |
+| 666 | **頂く** | `いただく` | ăn, uống; nhận (khiêm nhường ngữ của 食べる・飲む・もらう) | *to eat/drink; to receive (humble)* |
 
 ## Khác (2 từ)
 

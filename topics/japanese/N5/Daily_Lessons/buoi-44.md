@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 19 (**Ngày B**) — Luyện kể trải nghiệm du lịch/ăn uống 60–90 giây + *Irodori Starter* Bài 15–16.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

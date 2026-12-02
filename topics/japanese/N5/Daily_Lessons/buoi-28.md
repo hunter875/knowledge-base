@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 11 (**Ngày B**) — Roleplay mua hàng, gọi món, gửi bưu phẩm & hỏi số lượng (`〜を〜ください・全部でいくらですか`) + Đọc mở rộng *Tadoku Level 0–1*.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -73,14 +75,14 @@
 | 2 | `〜さつ` | 〜冊 | **SÁCH** | ~ cuốn, quyển (sách, vở) | 本（ほん）を２冊（にさつ）買（か）います（mua 2 cuốn sách） |
 | 3 | `〜はい（ぱい・ばい）` | 〜杯 | **BÔI** | ~ cốc, ly, bát (đồ uống, cơm) | コーヒーを２杯（にはい）ください（cho 2 cốc cà phê） |
 | 4 | `きって` | 切手 | **THIẾT** | tem thư | 切手（きって）を５枚（ごまい）買（か）います（mua 5 con tem） |
-| 5 | `はがき` | — | `ha-ga-ki` | bưu thiếp | はがきを１枚（いちまい）（1 tấm bưu thiếp） |
+| 5 | `はがき` | — | — | bưu thiếp | はがきを１枚（いちまい）（1 tấm bưu thiếp） |
 | 6 | `ふうとう` | 封筒 | **PHONG** | phong bì | 封筒（ふうとう）を買（か）います（mua phong bì） |
 | 7 | `にもつ` | 荷物 | **HÀ** | hành lý, bưu kiện | 荷物（にもつ）を送（おく）ります（gửi bưu kiện） |
 | 8 | `ふなびん` | 船便 | **THUYỀN** | đường biển (gửi bưu điện) | 船便（ふなびん）で送（おく）ります（gửi đường biển） |
 | 9 | `こうくうびん` | 航空便 | **HÀNG** | đường hàng không | 航空便（こうくうびん）でどのくらいかかりますか（gửi máy bay mất bao lâu?） |
 | 10 | `おねがいします` | お願いします | **NGUYỆN** | làm ơn cho tôi / nhờ anh | これを２つお願（ねが）いします（cho tôi 2 cái này） |
-| 11 | `おつり` | — | `ô-tsư-ri` | tiền thối, tiền thừa | ２００円（にひゃくえん）のおつりです（tiền thừa 200 yên ạ） |
-| 12 | `かしこまりました` | — | `ka-shi-kô-ma-ri-ma-shi-ta` | tôi đã rõ ạ (nhân viên nói) | はい、かしこまりました（vâng, tôi rõ rồi ạ） |
+| 11 | `おつり` | — | — | tiền thối, tiền thừa | ２００円（にひゃくえん）のおつりです（tiền thừa 200 yên ạ） |
+| 12 | `かしこまりました` | — | — | tôi đã rõ ạ (nhân viên nói) | はい、かしこまりました（vâng, tôi rõ rồi ạ） |
 
 ### 2.2. Ôn & Củng cố Kanji số đếm và mua sắm (Bài 11)
 
@@ -139,11 +141,18 @@ Chuyển các yêu cầu sau sang tiếng Nhật tự nhiên:
 
 ## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- [ ] **Roleplay 2 tình huống thực tế (25p):**
+- [ ] **Roleplay 2 tình huống + Biến thể bất ngờ (25p):**
   - *Tình huống 1 (Quán cà phê / Cửa hàng tiện lợi):* Tự nói to 1 đoạn hội thoại mua 3 món có lượng từ khác nhau (`〜つ`, `〜本`, `〜杯`), hỏi tổng tiền và thanh toán.
+    - **Biến thể bất ngờ (bắt buộc xử lý không nhìn mẫu):** (a) Nhân viên báo táo chỉ còn 2 quả (`りんごは２つしかありません`); (b) Quán hết cà phê (`コーヒーは今ありません`); (c) Khi tính tiền bạn không mang đủ tiền mặt (`すみません、お金が足りません` — bớt 1 món hoặc hỏi trả thẻ).
   - *Tình huống 2 (Bưu điện):* Tự đóng vai gửi 1 thùng quà về Việt Nam, hỏi thời gian & giá giữa `船便` và `航空便`, rồi chốt chọn 1 cách.
-- [ ] **Đọc mở rộng *Tadoku Level 0–1* (25p):** Đọc 1 truyện *Tadoku Level 0* hoặc bắt đầu thử sức 1 truyện *Level 1* ngắn (chủ đề mua sắm / đi chợ / gia đình). Đọc liền mạch không tra từ điển; ghi lại 3 cụm từ mới gặp vào vở.
-- [ ] **Nghe & Shadowing (15p):** Nghe Hội thoại Bài 11 Minna (`これ、お願（ねが）いします` — gửi bưu kiện ở bưu điện), đọc đuổi theo audio 5 lượt.
+    - **Biến thể bất ngờ:** Phí đường hàng không cao hơn ngân sách dự kiến → hỏi lại giá đường biển và quyết định đổi phương án.
+- [ ] **Đọc mở rộng *Tadoku Level 0–1* (20p):** Đọc 1 truyện *Tadoku Level 0* hoặc bắt đầu thử sức 1 truyện *Level 1* ngắn (chủ đề mua sắm / đi chợ / gia đình). Đọc liền mạch không tra từ điển; ghi lại 3 cụm từ mới gặp vào vở.
+- [ ] **Nghe hiểu chuẩn 5 bước (20p — theo [Lộ trình Nghe N5–N4](../06_Listening/lo-trinh-luyen-nghe-n5-n4.md)):** Dùng Audio bản ngữ Hội thoại Bài 11 Minna (`これ、お願（ねが）いします`) hoặc *Irodori Starter*:
+  1. **Lần 1 (3p):** Nghe không nhìn chữ, trả lời ý chính (*Người nói ở đâu? Muốn làm gì?*).
+  2. **Lần 2 (4p):** Nghe chi tiết (giá tiền, thời gian gửi từng phương thức).
+  3. **Chép chính tả (5p):** Tạm dừng và viết tay bằng Kana 2 câu khó nghe nhất.
+  4. **Đối chiếu Transcript (3p):** Kiểm tra chỗ nghe sót trợ từ/lượng từ.
+  5. **Repetition / Shadowing (5p):** Sau khi đã hiểu 100%, lặp lại từng câu rồi đọc bám sát audio.
 - [ ] **Cập nhật sổ lỗi (15p):** Đối chiếu các biến âm hay vấp với [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md) và ghi các lượng từ hay nhầm vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 
 <details>
@@ -162,24 +171,28 @@ Hãy bắt đầu bằng câu chào khách của nhân viên!
 
 ---
 
-## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
+## Bước 5: Cổng chốt ngày — Mini-Test 7 câu (5 câu bài mới + 2 câu Ôn tích lũy 7 ngày) (15p)
 
-Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
+Làm không nhìn tài liệu (mục tiêu ≥ 6/7 câu đúng):
 
 1. Chọn cách đọc đúng của `３本`: A. `さんほん` ／ B. `さんぼん` ／ C. `さんぽん`
 2. Chọn lượng từ đúng cho `本（ほん）` (sách): きのう本を（ ２枚 ／ ２冊 ／ ２台 ）買（か）いました。
 3. Chọn cách đọc đúng của `１杯`: A. `いちはい` ／ B. `いっばい` ／ C. `いっぱい`
 4. Điền cụm từ còn thiếu: すみません、（ ＿＿＿＿＿＿ ）いくらですか。*(Tổng cộng bao nhiêu tiền ạ?)*
 5. Dịch sang tiếng Nhật: *Cho tôi 2 ly cà phê và 1 cái bánh ngọt nhé.*
+6. *(Ôn tích lũy Tuần 4 — Bài 8/9)* Dịch sang tiếng Nhật: *Quán cà phê kia không yên tĩnh lắm, nhưng cà phê rất ngon.*
+7. *(Ôn tích lũy Tuần 5 — Bài 10)* Điền trợ từ đúng: 机（つくえ）の 上（うえ）（　）本（ほん）（　）３冊（さんさつ）あります。
 
 <details>
-<summary>Xem đáp án & Giải thích Mini-Test</summary>
+<summary>Xem đáp án & Giải thích Mini-Test (7 câu)</summary>
 
 1. **B (`さんぼん`)** — `本` đứng sau số 3 biến âm thành `ぼん`.
 2. **２冊（にさつ）** — Sách, vở, tạp chí đếm bằng `冊`.
 3. **C (`いっぱい`)** — `杯` đứng sau số 1 biến âm thành `っぱい`.
 4. **全部（ぜんぶ）で** — `全部でいくらですか。`
 5. **コーヒーを２杯（にはい）と、ケーキを１つ（ひとつ）お願（ねが）いします（／ください）。**
+6. **あのきっさてんは あまり しずかじゃありませんが、コーヒーは とても おいしいです。** *(Ôn tính từ `な` phủ định + `〜が` nối tương phản — Bài 8).*
+7. **に / が** — `机の上に本が３冊あります。` *(Vị trí tồn tại đi với `に`, vật tồn tại đi với `が` — Bài 10).*
 
 </details>
 

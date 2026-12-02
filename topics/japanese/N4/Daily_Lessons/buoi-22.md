@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 35, Ngày B):** Phân biệt rành mạch **"Tứ đại câu điều kiện" `と・ば・たら・なら`** qua Bảng Vàng so sánh và xử lý trọn vẹn **20 câu tình huống thực tế** chuẩn JLPT N4.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

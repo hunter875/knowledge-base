@@ -10,13 +10,14 @@ theme: "Công nghệ AI, thanh toán không tiền mặt, mạng xã hội & gi�
 tags: [japanese, jlpt, n3, mock-exam, full-length]
 ---
 
-# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 02 (102 CÂU · 140 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 02 (102 CÂU · 140 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 [← Đề số 01](./de-thi-thu-n3-so-01.md) | [Mục lục 5 Đề Full N3](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 03 →](./de-thi-thu-n3-so-03.md)
 
 > **Chủ đề xuyên suốt:** Công nghệ AI, thanh toán không tiền mặt, mạng xã hội & giáo dục hiện đại  
 > **Cấu trúc chuẩn JLPT N3 thật:** 102 câu · 140 phút (Phần 1: 30 phút | Phần 2: 70 phút | Phần 3: 40 phút)  
 > **Thang điểm:** 180 điểm (Kiến thức ngôn ngữ: 60 | Đọc hiểu: 60 | Nghe hiểu: 60) · **Đậu:** Tổng ≥ 95/180 và không phần nào dưới 19/60.
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 
 ---
 

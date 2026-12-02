@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 2 (**Ngày A**) — Phân biệt `これ・それ・あれ` vs `この・その・あの`, câu hỏi lựa chọn `A ですか、B ですか`, trợ từ `の` (nội dung & sở hữu) + 3 Kanji (`四・五・六`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Tự học 4 Tiếng (Tick từng bước)

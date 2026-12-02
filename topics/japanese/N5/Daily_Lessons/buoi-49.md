@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 22 (**Ngày A**) — Mệnh đề bổ nghĩa danh từ (`昨日買った本`) + Kanji bổ sung (`買・売・読・書`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -72,15 +74,15 @@
 | 1 | きます | 着ます | **TRƯỚC** | mặc (phần thân trên: áo sơ mi, áo khoác) | シャツを きる (mặc áo sơ mi) |
 | 2 | はきます | 履きます | **—** | mặc/đi (phần thân dưới: quần, váy, giày) | くつを はく (đi giày) / ズボンを はく (mặc quần) |
 | 3 | かぶります | 被ります | **BỊ** | đội (mũ) | ぼうしを かぶる (đội mũ) |
-| 4 | かけます | — | `ka-kê-ma-sư` | đeo (kính) | めがねを かける (đeo kính) |
+| 4 | かけます | — | — | đeo (kính) | めがねを かける (đeo kính) |
 | 5 | うまれます | 生まれます | **SINH** | được sinh ra | わたしは ハノイで うまれました (Tôi sinh ra ở Hà Nội) |
-| 6 | コート | — | `kô:-tô` | áo khoác dáng dài | くろい コートを きています (đang mặc áo khoác đen) |
-| 7 | スーツ | — | `sư:-tsư` | bộ đồ vest | かいしゃへ いく とき、スーツを きます (Khi đi công ty thì mặc vest) |
-| 8 | セーター | — | `sê:-ta:` | áo len | ははが つくった セーター (chiếc áo len mẹ làm) |
+| 6 | コート | — | — | áo khoác dáng dài | くろい コートを きています (đang mặc áo khoác đen) |
+| 7 | スーツ | — | — | bộ đồ vest | かいしゃへ いく とき、スーツを きます (Khi đi công ty thì mặc vest) |
+| 8 | セーター | — | — | áo len | ははが つくった セーター (chiếc áo len mẹ làm) |
 | 9 | ぼうし | 帽子 | **MÃO** | cái mũ | あかい ぼうしを かぶっている ひと (người đang đội mũ đỏ) |
 | 10 | めがね | 眼鏡 | **NHẢN** | mắt kính | めがねを かけている せんせい (giáo viên đang đeo kính) |
-| 11 | よく | — | `yô-kư` | thường xuyên, hay | よく いく レストラン (nhà hàng hay đi) |
-| 12 | おめでとうございます | — | `ô-mê-dê-tô:-gô-za-i-ma-sư` | xin chúc mừng | おたんじょうび おめでとうございます (Chúc mừng sinh nhật) |
+| 11 | よく | — | — | thường xuyên, hay | よく いく レストラン (nhà hàng hay đi) |
+| 12 | おめでとうございます | — | — | xin chúc mừng | おたんじょうび おめでとうございます (Chúc mừng sinh nhật) |
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`買・売・読・書`)
 

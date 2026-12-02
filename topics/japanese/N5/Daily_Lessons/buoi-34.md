@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 14 (**Ngày B**) — **Luyện phản xạ chia tốc độ 50 động từ sang thể `て` không vấp** (mục tiêu dưới 2 giây/từ) + Mở rộng mẫu đề nghị giúp đỡ `Vましょうか`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -88,7 +90,7 @@
 | 4 | たちます (I) | 立ちます | **LẬP** | đứng | たって ください (hãy đứng lên) |
 | 5 | はいります (I) | 入ります | **NHẬP** | bước vào | きっさてんに はいります (vào quán cà phê) |
 | 6 | でます (II) | 出ます | **XUẤT** | đi ra | へやを でます (ra khỏi phòng) |
-| 7 | コピーします (III) | — | `kô-pi:-shi-ma-sư` | photo, sao chép | しりょうを コピーします (photo tài liệu) |
+| 7 | コピーします (III) | — | — | photo, sao chép | しりょうを コピーします (photo tài liệu) |
 | 8 | じゅうしょ | 住所 | **TRÚ** | địa chỉ | じゅうしょを かきます (viết địa chỉ) |
 | 9 | ちず | 地図 | **ĐỊA** | bản đồ | ちずを みます (xem bản đồ) |
 | 10 | しお / さとう | 塩 / 砂糖 | **DIÊM** | muối / đường | しおを とって ください (lấy giùm muối) |

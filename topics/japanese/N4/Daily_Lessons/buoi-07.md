@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 28 (Ngày A): Thành thạo mẫu câu làm song song 2 hành động `Vます(bỏ ます) + ながら`, mẫu câu liệt kê nhiều lý do/đặc điểm `～し、～し`, và cấu trúc mô tả thói quen hiện tại `Vています`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

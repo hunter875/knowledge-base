@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 37, Ngày A):** Chinh phục **Thể Bị động (`受身形`)** — nắm chắc bảng chia 3 nhóm động từ và 4 mẫu câu bị động cốt lõi: **bị động trực tiếp**, **bị động gián tiếp (bị làm phiền)**, **bị động vật chủ**, và **được sáng tạo bởi `によって`**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

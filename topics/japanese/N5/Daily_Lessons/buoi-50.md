@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 22 (**Ngày B**) — Miêu tả người/vật bằng mệnh đề + *Tadoku Level 1* (đọc 2 truyện ngắn không tra từ điển).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -68,15 +70,15 @@
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
 | 1 | やちん | 家賃 | **GIA** | tiền thuê nhà | やちんが やすい へや (căn phòng tiền thuê rẻ) |
-| 2 | うーん | — | `ư:n` | ừm... (lúc suy nghĩ) | うーん、ちょっと たかいですね (Ừm, hơi đắt nhỉ) |
-| 3 | ダイニングキッチン | — | `da-i-nin-gư-kit-chin` | phòng ăn kết hợp bếp | ひろい ダイニングキッチン (phòng ăn liền bếp rộng) |
+| 2 | うーん | — | — | ừm... (lúc suy nghĩ) | うーん、ちょっと たかいですね (Ừm, hơi đắt nhỉ) |
+| 3 | ダイニングキッチン | — | — | phòng ăn kết hợp bếp | ひろい ダイニングキッチン (phòng ăn liền bếp rộng) |
 | 4 | わしつ | 和室 | **HÒA** | phòng kiểu Nhật (trải chiếu tatami) | わしつに ふとんを しきます (trải nệm futon ở phòng kiểu Nhật) |
 | 5 | おしいれ | 押し入れ | **ÁP** | tủ âm tường kiểu Nhật | おしいれに ふとんを いれます (cất nệm vào tủ âm tường) |
 | 6 | ふとん | 布団 | **BỐ** | chăn nệm kiểu Nhật | あたたかい ふとん (chăn nệm ấm áp) |
-| 7 | アパート | — | `a-pa:-tô` | nhà trọ / chung cư thấp tầng | えきから ちかい アパート (nhà trọ gần ga) |
-| 8 | こちら | — | `kô-chi-ra` | phía này, đây (lịch sự của ここ / この) | こちらが あたらしい へやです (Đây là căn phòng mới) |
+| 7 | アパート | — | — | nhà trọ / chung cư thấp tầng | えきから ちかい アパート (nhà trọ gần ga) |
+| 8 | こちら | — | — | phía này, đây (lịch sự của ここ / この) | こちらが あたらしい へやです (Đây là căn phòng mới) |
 | 9 | ばんりのちょうじょう | 万里の長城 | **VẠN** | Vạn Lý Trường Thành | ばんりのちょうじょうへ いきたいです (Tôi muốn đi Vạn Lý Trường Thành) |
-| 10 | どんな〜 | — | `dôn-na` | ...như thế nào | どんな ひとが すきですか (Bạn thích người như thế nào?) |
+| 10 | どんな〜 | — | — | ...như thế nào | どんな ひとが すきですか (Bạn thích người như thế nào?) |
 | 11 | ところ | 所 | **SỞ** | nơi, chỗ | しずかな ところに すみたいです (Tôi muốn sống ở nơi yên tĩnh) |
 | 12 | もの | 物 | **VẬT** | đồ vật, thứ | きのう かった もの (đồ đã mua hôm qua) |
 

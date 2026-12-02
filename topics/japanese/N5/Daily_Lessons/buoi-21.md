@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 8 (**Ngày A**) — Phân biệt & chia thì hiện tại (khẳng định / phủ định) của **Tính từ đuôi `い`** và **Tính từ đuôi `な`**, cách dùng tính từ bổ nghĩa cho danh từ + 4 Kanji mục tiêu (`大・小・新・古`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 31 (**Ngày A**) — Nắm vững cách chia **Thể Ý chí (`意向形`)**, diễn đạt dự định cá nhân `V(ý chí) と思っています`, ý định chắc chắn `～つもりです` và lịch trình dự kiến `～予定です`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna Bài 39 Ngày B + Tổng ôn Tuần 17):** Phân biệt sắc thái **`から` vs `ので`**, **Kiểm tra tổng hợp Bài 37–39** (Thể Bị động `受身形`, Danh từ hóa `の`, Nguyên nhân `て・で・ので`), và chốt gọn toàn bộ kiến thức Tuần 17.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

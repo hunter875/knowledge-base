@@ -11,9 +11,9 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **作法** | `さほう` | cách cư xử, phép lịch sự, phép tắc | *manners, etiquette, propriety* |
 | 2 | **様々** | `さまざま` | đa dạng | *varied, various* |
-| 3 | **冷ます** | `さます` | nguội, để nguội | *to cool, to let cool* |
-| 4 | **覚ます** | `さます` | thức tỉnh | *to awaken* |
-| 5 | **冷める** | `さめる` | trở nên mát mẻ, hao mòn | *to become cool, to wear off* |
+| 3 | **冷ます** | `さます` | làm nguội, để cho nguội (tha động từ) | *to cool, to let cool* |
+| 4 | **覚ます** | `さます` | đánh thức, làm tỉnh giấc / tỉnh táo (tha động từ) | *to awaken* |
+| 5 | **冷める** | `さめる` | nguội đi (đồ ăn/uống); nguội lạnh (tình cảm, hứng thú) (tự động từ) | *to become cool, to wear off* |
 | 6 | **覚める** | `さめる` | thức dậy | *to wake, to wake up* |
 | 7 | **左右** | `さゆう` | trái và phải, ảnh hưởng | *left and right; influence* |
 | 8 | **皿** | `さら` | cái đĩa | *plate, dish* |
@@ -90,7 +90,7 @@
 | 79 | **自慢** | `じまん` | niềm tự hào, khoe khoang | *pride, boast* |
 | 80 | **地味** | `じみ` | trầm lặng, giản dị, bảo thủ | *quiet, plain, conservative* |
 | 81 | **示す** | `しめす` | biểu thị | *to show, to indicate* |
-| 82 | **占める** | `しめる` | chiếm lấy, để giải thích | *to take up; to account for* |
+| 82 | **占める** | `しめる` | chiếm, chiếm tỷ lệ | *to take up; to account for* |
 | 83 | **湿る** | `しめる` | bị ướt, bị ẩm | *to be wet, to be damp* |
 | 84 | **下** | `しも` | dưới | *under, below, beneath* |
 | 85 | **霜** | `しも` | sương giá | *frost* |
@@ -251,7 +251,7 @@
 | 240 | **すなわち** | `すなわち` | tức là, ví dụ: | *that is, namely, e.g.* |
 | 241 | **スピーチ** | `スピーチ` | bài phát biểu | *speech* |
 | 242 | **全て** | `すべて` | tất cả, toàn bộ, hoàn toàn | *all, the whole, entirely* |
-| 243 | **済ませる** | `すませる` | sắp hoàn thành | *to be finished* |
+| 243 | **済ませる** | `すませる` | hoàn thành, làm cho xong | *to be finished* |
 | 244 | **角** | `すみ` | góc | *corner* |
 | 245 | **墨** | `すみ` | mực | *ink* |
 | 246 | **すみません (かん)** | `すみません (かん)` | xin lỗi | *sorry, excuse me* |
@@ -328,8 +328,8 @@
 | 317 | **桜** | `さくら` | hoa anh đào, cây anh đào | *cherry blossom, cherry tree* |
 | 318 | **酒** | `さけ` | rượu, rượu sake | *alcohol, sake* |
 | 319 | **叫ぶ** | `さけぶ` | hét lên, khóc | *to shout, to cry* |
-| 320 | **避ける** | `さける` | tránh (tiếp xúc cơ thể), để tránh, ngăn chặn | *to avoid (physical contact); to ward off, to avert* |
-| 321 | **支える** | `ささえる` | ủng hộ, giữ vững, duy trì | *support, hold, sustain* |
+| 320 | **避ける** | `さける` | tránh, né tránh, phòng tránh | *to avoid (physical contact); to ward off, to avert* |
+| 321 | **支える** | `ささえる` | chống đỡ, ủng hộ, nuôi sống (gia đình) | *support, hold, sustain* |
 | 322 | **刺さる** | `ささる` | dính vào, bị mắc kẹt | *to stick, to be stuck* |
 | 323 | **刺す** | `さす` | chích, cắn (ví dụ: bọ), đâm | *to sting, to bite (e.g., bug), to prick, to stab* |
 | 324 | **指す** | `さす` | chỉ | *to point,* |
@@ -337,7 +337,7 @@
 | 326 | **注す** | `さす` | rót (uống), phục vụ (đồ uống) | *to pour (drink), to serve (drinks)* |
 | 327 | **射す** | `さす` | tỏa sáng, tấn công | *to shine, to strike* |
 | 328 | **座席** | `ざせき` | chỗ ngồi | *seat* |
-| 329 | **誘う** | `さそう` | mời (ai đó làm việc gì cùng bạn), để cám dỗ, để thu hút | *to invite (someone to do something with you); to tempt, to lure* |
+| 329 | **誘う** | `さそう` | rủ, mời (ai đó đi cùng); lôi cuốn | *to invite (someone to do something with you); to tempt, to lure* |
 | 330 | **札** | `さつ` | hóa đơn, ghi chú | *bill, note* |
 | 331 | **作家** | `さっか` | tác giả, nhà văn, tiểu thuyết gia | *author, writer, novelist* |
 | 332 | **作曲** | `さっきょく` | sáng tác (của âm nhạc) | *composition (of music)* |
@@ -504,7 +504,7 @@
 | 488 | **あちこち** | `あちこち` | đây đó | *here and there* |
 | 489 | **扱う** | `あつかう` | xử lý, giải quyết | *to treat, to handle, to deal with* |
 | 490 | **集まり** | `あつまり` | tụ tập, hội họp, sưu tầm | *gathering, meeting, collection* |
-| 491 | **当てる** | `あてる` | đánh, để áp dụng cho | *to hit; to apply to* |
+| 491 | **当てる** | `あてる` | đoán trúng; làm trúng, áp vào, chiếu vào (tha động từ) | *to hit; to apply to* |
 | 492 | **跡** | `あと` | dấu vết, còn lại, vết sẹo | *trace; remains; scar* |
 | 493 | **穴** | `あな` | lỗ | *hole* |
 | 494 | **油** | `あぶら` | dầu | *oil* |
@@ -519,7 +519,7 @@
 | 503 | **現す** | `あらわす` | lộ ra | *to show, to appear, to reveal* |
 | 504 | **著す** | `あらわす` | viết, xuất bản | *to write, to publish* |
 | 505 | **現れ** | `あらわれ` | biểu thức, chỉ dẫn, dấu hiệu | *expression, indication, sign* |
-| 506 | **現れる** | `あらわれる` | xuất hiện (v.i.), trở nên hữu hình, để bày tỏ | *to appear (v.i.), to become visible; to express* |
+| 506 | **現れる** | `あらわれる` | xuất hiện, hiện ra, bộc lộ ra (tự động từ) | *to appear (v.i.), to become visible; to express* |
 | 507 | **ありがとう** | `ありがとう` | Cảm ơn bạn | *Thank you* |
 | 508 | **在る; 有る** | `ある` | sống, tồn tại | *to live, to be, to exist* |
 | 509 | **或** | `ある` | một số... | *a certain..., some...* |
@@ -555,7 +555,7 @@
 | 539 | **以前** | `いぜん` | trong quá khứ, trước đây | *in the past; before* |
 | 540 | **板** | `いた` | tấm ván | *board, plank* |
 | 541 | **偉大** | `いだい` | sự vĩ đại | *greatness* |
-| 542 | **抱く** | `いだく` | ôm (v.t.) (cách diễn đạt bằng văn bản), ôm ấp, chứa chấp | *to hold (v.t.) (written expression), to embrace, to harbor* |
+| 542 | **抱く** | `いだく` | ôm (tha động từ) (cách diễn đạt bằng văn bản), ôm ấp, chứa chấp | *to hold (v.t.) (written expression), to embrace, to harbor* |
 | 543 | **いたずら** | `いたずら` | thủ thuật, trò đùa thực tế | *trick, practical joke* |
 | 544 | **いただきます** | `いただきます` | bày tỏ lòng biết ơn trước bữa ăn | *expression of gratitude before meals* |
 | 545 | **痛み** | `いたみ` | đau, nhức | *pain, ache, sore* |
@@ -719,7 +719,7 @@
 | 703 | **悪** | `あく` | ác, phó | *evil, vice* |
 | 704 | **当り** | `あたり` | trúng, thành công, đạt được mục tiêu | *hit, success, reaching the mark* |
 | 705 | **アップ** | `アップ` | lên | *up* |
-| 706 | **宛てる** | `あてる` | giải quyết, để đặt | *to address, to put* |
+| 706 | **宛てる** | `あてる` | đề địa chỉ gửi tới, gửi đích danh cho | *to address, to put* |
 | 707 | **アンケート** | `アンケート` | bảng câu hỏi (FRE: enquete), khảo sát | *questionnaire (FRE: enquete), survey* |
 | 708 | **異** | `い` | sự khác biệt (về quan điểm) | *difference (of opinion)* |
 | 709 | **意** | `い` | sẽ | *will* |
@@ -735,7 +735,7 @@
 | 719 | **衣料** | `いりょう` | quần áo | *clothing* |
 | 720 | **渦** | `うず` | xoáy | *swirl* |
 | 721 | **埋まる** | `うまる` | được chôn cất, được lấp đầy | *to be buried, to be filled* |
-| 722 | **産む** | `うむ` | sinh ra (v.t.), sinh ra | *to give birth (v.t.), to deliver, to produce* |
+| 722 | **産む** | `うむ` | sinh ra (tha động từ), sinh ra | *to give birth (v.t.), to deliver, to produce* |
 | 723 | **縁** | `えん` | cơ hội, ràng buộc, mối quan hệ | *chance, tie, relationship* |
 | 724 | **尾** | `お` | đuôi, sườn núi | *tail, ridge* |
 | 725 | **負う** | `おう` | chịu, mắc nợ | *to bear, to owe* |
@@ -858,7 +858,7 @@
 | 832 | **反る** | `かえる` | làm cong | *to warp, to be warped, to curve* |
 | 833 | **香り** | `かおり` | hương thơm | *aroma, fragrance* |
 | 834 | **画家** | `がか` | họa sĩ | *painter* |
-| 835 | **抱える** | `かかえる` | cầm hoặc mang dưới hoặc trong cánh tay | *to hold or carry under or in the arms* |
+| 835 | **抱える** | `かかえる` | ôm trong tay; gánh vác (vấn đề, công việc) | *to hold or carry under or in the arms* |
 | 836 | **価格** | `かかく` | giá cả, giá trị | *price, value* |
 | 837 | **化学** | `かがく` | hóa học | *chemistry* |
 | 838 | **輝く** | `かがやく` | tỏa sáng, lấp lánh | *to shine, to glitter, to sparkle* |
@@ -1192,7 +1192,7 @@
 | 1166 | **候補** | `こうほ` | ứng cử | *candidacy* |
 | 1167 | **考慮** | `こうりょ` | xem xét, tính đến | *consideration, taking into account* |
 | 1168 | **越える** | `こえる` | vượt qua | *to exceed, to cross over, to cross* |
-| 1169 | **超える** | `こえる` | vượt qua | *to exceed, to cross over, to cross* |
+| 1169 | **超える** | `こえる` | vượt quá, vượt qua (mức, giới hạn) | *to exceed, to cross over, to cross* |
 | 1170 | **コーチ** | `コーチ` | huấn luyện viên | *coach* |
 | 1171 | **コード** | `コード` | mã, dây, hợp âm | *code; cord; chord* |
 | 1172 | **氷** | `こおり` | băng, mưa đá | *ice, hail* |
@@ -1323,7 +1323,7 @@
 | 1292 | **ミス** | `ミス` | miss (lỗi, lỗi, thất bại), Miss | *miss (mistake, error, failure), Miss* |
 | 1293 | **満ちる** | `みちる` | trở nên đầy đủ, trưởng thành | *to be full, to mature* |
 | 1294 | **密** | `みつ` | dày, gần gũi | *thick, close* |
-| 1295 | **認める** | `みとめる` | nhận ra, để ý, phê duyệt | *to recognize, to notice; to approve* |
+| 1295 | **認める** | `みとめる` | công nhận, thừa nhận, chấp thuận | *to recognize, to notice; to approve* |
 | 1296 | **見舞い** | `みまい` | bày tỏ sự cảm thông, bày tỏ sự quan tâm | *expression of sympathy, expression of concern* |
 | 1297 | **土産** | `みやげ` | quà lưu niệm | *souvenir* |
 | 1298 | **都** | `みやこ` | thành phố, vốn | *city; capital* |
@@ -1400,7 +1400,7 @@
 | 1369 | **マイク** | `マイク` | micrô | *mic* |
 | 1370 | **迷子** | `まいご` | đứa trẻ bị lạc (đi lạc) | *lost (stray) child* |
 | 1371 | **マイナス** | `マイナス` | trừ | *minus* |
-| 1372 | **任せる** | `まかせる` | giao phó cho người khác, để lại cho | *to entrust to another, to leave to* |
+| 1372 | **任せる** | `まかせる` | giao phó cho người khác, lại cho | *to entrust to another, to leave to* |
 | 1373 | **巻く** | `まく` | cuốn, cuộn | *to wind, to coil, to roll* |
 | 1374 | **蒔く** | `まく` | gieo (hạt giống) | *to sow (seeds)* |
 | 1375 | **撒く** | `まく` | rải, rắc, gieo | *to scatter, to sprinkle, to sow* |
@@ -1437,7 +1437,7 @@
 | 1406 | **股** | `また` | đùi, háng | *thigh, crotch* |
 | 1407 | **末** | `まつ` | sự kết thúc của | *the end of* |
 | 1408 | **マッサージ** | `マッサージ` | xoa bóp | *massage* |
-| 1409 | **見掛ける** | `みかける` | đến (tình cờ nhìn thấy), để ý, bắt gặp | *to (happen to see), to notice, to catch sight of* |
+| 1409 | **見掛ける** | `みかける` | đến (tình cờ nhìn thấy), ý, bắt gặp | *to (happen to see), to notice, to catch sight of* |
 | 1410 | **捲る** | `めくる` | lật trang sách | *to turn over, to turn pages of a book* |
 | 1411 | **メッセージ** | `メッセージ` | tin nhắn | *message* |
 
@@ -1555,10 +1555,10 @@
 | 1509 | **抱く** | `だく` | ôm | *to embrace, to hug* |
 | 1510 | **だけど** | `だけど` | tuy nhiên | *however* |
 | 1511 | **たしか** | `たしか` | chắc chắn, chắc chắn rồi, nếu tôi nhớ không lầm | *certain, sure, if I remember correctly* |
-| 1512 | **確かめる** | `たしかめる` | xác định, để chắc chắn | *to ascertain, to make sure* |
+| 1512 | **確かめる** | `たしかめる` | xác nhận lại, kiểm tra cho chắc chắn | *to ascertain, to make sure* |
 | 1513 | **多少** | `たしょう` | một chút (giống như 少し (すこし)) | *a little (same as 少し (すこし))* |
-| 1514 | **助かる** | `たすかる` | được cứu độ, (cái gì đó) giúp đỡ (v.i.) | *to be saved; (something) helps (v.i.)* |
-| 1515 | **助ける** | `たすける` | giúp (v.t.), cứu, giải cứu | *to help (v.t.), to save, to rescue* |
+| 1514 | **助かる** | `たすかる` | được cứu độ, (cái gì đó) giúp đỡ (tự động từ) | *to be saved; (something) helps (v.i.)* |
+| 1515 | **助ける** | `たすける` | giúp (tha động từ), cứu, giải cứu | *to help (v.t.), to save, to rescue* |
 | 1516 | **ただ** | `ただ` | miễn phí, chỉ (~) | *free of charge; just (~); only (~)* |
 | 1517 | **只** | `ただ` | miễn phí, chỉ | *free of charge, mere, only* |
 | 1518 | **唯** | `ただ` | đơn thuần, duy nhất, đơn giản | *mere, sole, plain* |
@@ -1569,7 +1569,7 @@
 | 1523 | **畳む** | `たたむ` | gấp (quần áo) | *to fold (clothes)* |
 | 1524 | **立ち上がる** | `たちあがる` | đứng lên | *to stand up* |
 | 1525 | **立場** | `たちば` | quan điểm, lập trường, tình thế | *standpoint, position, situation* |
-| 1526 | **建つ** | `たつ` | đứng, được xây dựng (v.i.), dựng lên, được dựng lên | *to stand; to be built (v.i.), to erect, to be erected* |
+| 1526 | **建つ** | `たつ` | đứng, được xây dựng (tự động từ), dựng lên, được dựng lên | *to stand; to be built (v.i.), to erect, to be erected* |
 | 1527 | **経つ** | `たつ` | (thời gian) trôi qua | *(time) passes* |
 | 1528 | **達する** | `たっする` | đạt tới, đến được | *to reach, to get to* |
 | 1529 | **唯** | `たった` | chỉ | *only, just* |
@@ -1782,7 +1782,7 @@
 | 1736 | **飛ばす** | `とばす` | bỏ qua | *to skip over, to omit* |
 | 1737 | **飛び出す** | `とびだす` | nhảy ra, lao ra, bay ra | *to jump out, to rush out, to fly out* |
 | 1738 | **留める** | `とめる` | buộc chặt, tắt, giam giữ | *to fasten, to turn off, to detain* |
-| 1739 | **泊める** | `とめる` | có ai đó ở lại (qua đêm) (v.t.) | *to have someone stay (over night) (v.t.)* |
+| 1739 | **泊める** | `とめる` | có ai đó ở lại (qua đêm) (tha động từ) | *to have someone stay (over night) (v.t.)* |
 | 1740 | **友** | `とも` | người bạn | *friend, companion, pal* |
 | 1741 | **共に** | `ともに` | chia sẻ với, tham gia vào | *sharing with, participate in* |
 | 1742 | **虎** | `とら` | hổ | *tiger* |
@@ -1804,7 +1804,7 @@
 | 1758 | **退学** | `たいがく` | bỏ học | *dropping out of school* |
 | 1759 | **タイトル** | `タイトル` | tiêu đề | *title* |
 | 1760 | **ダウン** | `ダウン` | xuống | *down* |
-| 1761 | **高まる** | `たかまる` | tăng lên, phát triển, để gắn kết (v.i.) | *to rise; to grow; to mount (v.i.)* |
+| 1761 | **高まる** | `たかまる` | tăng lên, phát triển, gắn kết (tự động từ) | *to rise; to grow; to mount (v.i.)* |
 | 1762 | **断つ** | `たつ` | cắt đứt | *to sever, to cut off* |
 | 1763 | **盾** | `たて` | lá chắn | *shield* |
 | 1764 | **例え** | `たとえ` | ví dụ, mặc dù | *example; even though* |
@@ -1812,7 +1812,7 @@
 | 1766 | **挑戦** | `ちょうせん` | thách thức | *challenge, defiance* |
 | 1767 | **治療** | `ちりょう` | chữa bệnh | *medical treatment* |
 | 1768 | **対** | `つい` | cặp, bộ | *pair, couple, set* |
-| 1769 | **接ぐ** | `つぐ` | tham gia, ghép lại với nhau, để đặt (xương), ghép (cây) | *to join; to piece together; to set (bones); to graft (trees)* |
+| 1769 | **接ぐ** | `つぐ` | tham gia, ghép lại với nhau, đặt (xương), ghép (cây) | *to join; to piece together; to set (bones); to graft (trees)* |
 | 1770 | **継ぐ** | `つぐ` | thành công (người làm kinh doanh hoặc thừa kế | *to succeed (someone in a business or inheritance* |
 | 1771 | **摘む** | `つむ` | nhổ, hái, tỉa | *to pluck, to pick, to trim* |
 | 1772 | **露** | `つゆ` | sương | *dew* |
@@ -1913,14 +1913,14 @@
 | 1862 | **能力** | `のうりょく` | khả năng | *ability, faculty* |
 | 1863 | **ノー** | `ノー` | không | *no* |
 | 1864 | **軒** | `のき` | mái hiên | *eaves* |
-| 1865 | **残す** | `のこす` | lại (phía sau, trên), để dành | *to leave (behind, over), to save, to reserve* |
+| 1865 | **残す** | `のこす` | để lại, chừa lại, để dành (tha động từ) | *to leave (behind, over), to save, to reserve* |
 | 1866 | **残り** | `のこり` | còn sót lại | *remaining, left-over* |
 | 1867 | **乗せる** | `のせる` | đặt lên (cái gì đó), mang lên tàu | *to place on (something), to take on board* |
 | 1868 | **載せる** | `のせる` | đặt trên (cái gì đó), xuất bản | *to place on (something); to publish* |
 | 1869 | **覗く** | `のぞく` | nhìn vào | *to peek in, to look in* |
 | 1870 | **除く** | `のぞく` | loại bỏ, loại trừ, ngoại trừ | *to remove, to exclude, to except* |
 | 1871 | **望み** | `のぞみ` | mong muốn, (a) hy vọng | *wish, desire, (a) hope* |
-| 1872 | **望む** | `のぞむ` | mong muốn, để xem | *to desire, to wish for; to view* |
+| 1872 | **望む** | `のぞむ` | mong muốn, xem | *to desire, to wish for; to view* |
 | 1873 | **後** | `のち` | sau đó, kể từ đó | *afterwards, since then* |
 | 1874 | **ノック** | `ノック` | gõ cửa, nấm (bóng chày) | *knock; fungo (baseball)* |
 | 1875 | **伸ばす** | `のばす` | kéo dài, vươn ra | *to extend, to stretch, to reach out* |
@@ -2107,7 +2107,7 @@
 | 2051 | **部分** | `ぶぶん` | phần | *portion, section, part* |
 | 2052 | **不平** | `ふへい` | phàn nàn, bất mãn | *complaint, discontent, dissatisfaction* |
 | 2053 | **不満** | `ふまん` | sự không hài lòng, bất mãn, phàn nàn | *dissatisfaction, discontent, complaints* |
-| 2054 | **増やす** | `ふやす` | tăng (v.t.), thêm vào | *to increase (v.t.), to add to* |
+| 2054 | **増やす** | `ふやす` | tăng (tha động từ), thêm vào | *to increase (v.t.), to add to* |
 | 2055 | **殖やす** | `ふやす` | tăng lên, thêm vào | *to increase, to add to* |
 | 2056 | **プラス** | `プラス` | cộng | *plus* |
 | 2057 | **プラスチック** | `プラスチック` | nhựa | *plastic* |
@@ -2177,7 +2177,7 @@
 | 2121 | **映える** | `はえる` | tỏa sáng, trông hấp dẫn, trông xinh đẹp | *to shine, to look attractive, to look pretty* |
 | 2122 | **諮る** | `はかる` | tham khảo ý kiến, trao đổi | *to consult with, to confer* |
 | 2123 | **図る** | `はかる` | âm mưu, cố gắng, nghĩ ra, thiết kế, giới thiệu A đến B | *to plot, to attempt, to devise, to design, to refer A to B* |
-| 2124 | **生やす** | `はやす` | mọc lên, trồng trọt, để râu | *to grow, to cultivate, to wear beard* |
+| 2124 | **生やす** | `はやす` | mọc lên, trồng trọt, râu | *to grow, to cultivate, to wear beard* |
 | 2125 | **班** | `はん` | nhóm, đảng, phần (triệu) | *group, party, section (mil)* |
 | 2126 | **判** | `はん` | kích thước (của giấy hoặc sách) | *size (of paper or books)* |
 | 2127 | **版** | `はん` | ấn bản | *edition* |

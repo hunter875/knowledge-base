@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 29 (Ngày A): Làm chủ cấu trúc **Tự động từ + `ています`** (miêu tả trạng thái kết quả đang hiển hiện trước mắt) và mẫu câu **`Vて + しまいます`** (hoàn tất dứt điểm hoặc tiếc nuối / lỡ làm hỏng việc).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

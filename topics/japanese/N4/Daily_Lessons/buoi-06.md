@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Tổng kiểm tra toàn bộ kiến thức Tuần 13 (Ôn 4 thể nền tảng + Minna Bài 26 & Bài 27), luyện đọc mở rộng *Tadoku Level 1* và tổng hợp lỗi sai vào `Error Log`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

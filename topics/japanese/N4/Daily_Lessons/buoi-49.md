@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 49 (**Ngày A**) — Làm chủ **Tôn kính ngữ (`尊敬語`)**: nâng cao hành động của đối phương/cấp trên bằng công thức `お + V-ます + になります`, thể `られる` và **Bảng vàng Tôn kính ngữ đặc biệt** (`いらっしゃる・おっしゃる・召し上がる・ご覧になる...`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

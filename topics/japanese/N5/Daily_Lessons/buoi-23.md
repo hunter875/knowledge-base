@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 9 (**Ngày A**) — Cấu trúc `が 好（す）きです・上手（じょうず）です・わかります`, nêu lý do với `から` + Kanji (`高・安・好`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -70,19 +72,19 @@
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `わかります` | 分かります | **PHÂN** | hiểu, nắm rõ | 日本語（にほんご）がわかります（hiểu tiếng Nhật） |
-| 2 | `あります` | — | `a-ri-ma-sư` | có (sở hữu: tiền, thời gian) | 時間（じかん）があります（có thời gian） |
+| 2 | `あります` | — | — | có (sở hữu: tiền, thời gian) | 時間（じかん）があります（có thời gian） |
 | 3 | `すき（な）` | 好き | **HẢO** | thích | 音楽（おんがく）が好（す）きです（thích âm nhạc） |
 | 4 | `きらい（な）` | 嫌い | **HIỀM** | ghét | 野菜（やさい）が嫌（きら）いです（ghét rau） |
 | 5 | `じょうず（な）` | 上手 | **THƯỢNG** | giỏi, khéo | 料理（りょうり）が上手（じょうず）です（nấu ăn giỏi） |
 | 6 | `へた（な）` | 下手 | **HẠ** | kém, dở | 歌（うた）が下手（へた）です（hát dở） |
 | 7 | `おんがく` | 音楽 | **ÂM** | âm nhạc | 音楽（おんがく）を聞（き）きます（nghe nhạc） |
-| 8 | `スポーツ` | — | `sư-pô:-tsư` | thể thao | スポーツが好（す）きです（thích thể thao） |
-| 9 | `よく` | — | `yô-kư` | rõ, nhiều, thường xuyên | よくわかります（hiểu rất rõ） |
+| 8 | `スポーツ` | — | — | thể thao | スポーツが好（す）きです（thích thể thao） |
+| 9 | `よく` | — | — | rõ, nhiều, thường xuyên | よくわかります（hiểu rất rõ） |
 | 10 | `だいたい` | 大体 | **ĐẠI** | đại khái, khoảng | だいたいわかります（hiểu đại khái） |
 | 11 | `すこし` | 少し | **THIỂU** | một chút | 少（すこ）しわかります（hiểu một chút） |
 | 12 | `ぜんぜん` | 全然 | **TOÀN** | hoàn toàn không (+ phủ định) | 全然（ぜんぜん）わかりません（hoàn toàn không hiểu） |
-| 13 | `から` | — | `ka-ra` | vì, bởi vì | 時間（じかん）がありませんから（vì không có thời gian） |
-| 14 | `どうして` | — | `dô:-shi-tê` | tại sao | どうして休（やす）みましたか（Tại sao bạn đã nghỉ?） |
+| 13 | `から` | — | — | vì, bởi vì | 時間（じかん）がありませんから（vì không có thời gian） |
+| 14 | `どうして` | — | — | tại sao | どうして休（やす）みましたか（Tại sao bạn đã nghỉ?） |
 
 ### 2.2. Kanji mục tiêu hôm nay (`高・安・好`)
 

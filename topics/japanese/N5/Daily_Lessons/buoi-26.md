@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 10 (**Ngày B**) — Miêu tả căn phòng / khu phố với liệt kê `や〜など` + Thực hành hội thoại thực tế *Irodori Starter* Bài 9–10.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -70,7 +72,7 @@
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `へや` | 部屋 | **BỘ** | căn phòng | わたしの部屋（へや）（phòng của tôi） |
-| 2 | `ベッド` | — | `bêd-dô` | cái giường | ベッドの下（した）（dưới gầm giường） |
+| 2 | `ベッド` | — | — | cái giường | ベッドの下（した）（dưới gầm giường） |
 | 3 | `ほんだな` | 本棚 | **BẢN** | giá sách | 部屋（へや）に本棚（ほんだな）があります（Trong phòng có giá sách） |
 | 4 | `れいぞうこ` | 冷蔵庫 | **LẠNH** | tủ lạnh | 冷蔵庫（れいぞうこ）の中（なか）（trong tủ lạnh） |
 | 5 | `こうえん` | 公園 | **CÔNG** | công viên | 大（おお）きい公園（こうえん）（công viên lớn） |
@@ -80,7 +82,7 @@
 | 9 | `ちか` | 地下 | **ĐỊA** | tầng hầm | 地下（ちか）１階（いっかい）（tầng hầm B1） |
 | 10 | `ひろい` | 広い | **QUẢNG** | rộng | 広（ひろ）い部屋（へや）（căn phòng rộng） |
 | 11 | `せまい` | 狭い | **HIỆP** | hẹp, chật | 少（すこ）し狭（せま）いです（hơi chật một chút） |
-| 12 | `〜や〜など` | — | `ya-na-dô` | ~ và ~ v.v. (liệt kê mẫu) | パンや牛乳（ぎゅうにゅう）など（bánh mì, sữa v.v.） |
+| 12 | `〜や〜など` | — | — | ~ và ~ v.v. (liệt kê mẫu) | パンや牛乳（ぎゅうにゅう）など（bánh mì, sữa v.v.） |
 
 ### 2.2. Củng cố Kanji địa điểm & sinh hoạt (Ôn & Mở rộng Bài 10)
 

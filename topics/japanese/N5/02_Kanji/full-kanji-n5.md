@@ -1,6 +1,7 @@
 # Toàn bộ 79 Chữ Kanji JLPT N5 (Âm Hán Việt + Nghĩa Tiếng Việt)
 
-> **Mẹo học nhanh cho người Việt:** Đọc cột **Âm Hán Việt** trước để liên kết ngay với từ tiếng Việt quen thuộc (ví dụ `参加 = THAM GIA`, `実現 = THỰC HIỆN`), sau đó mới gắn âm On/Kun.
+> **Phân biệt Tài liệu Tra cứu vs Cần học trước:** Bảng này tổng hợp **đầy đủ 79 chữ Kanji N5 để tra cứu** (theo nguồn KANJIDIC). **KHÔNG cần học thuộc toàn bộ mọi âm On/Kun ít gặp** (ví dụ chữ `生` có hơn 15 biến thể — ở N5 chỉ cần ưu tiên nhớ trong từ thực tế như `学生 (がくせい)`, `先生 (せんせい)`, `生きる (いきる)`, `生まれる (うまれる)`). Để học theo **cách đọc ưu tiên gắn từ ứng dụng**, dùng [100 Kanji N5 Cốt Lõi](./100-kanji-n5-cot-loi.md) và các bài `Daily_Lessons/`.
+> **Mẹo học nhanh cho người Việt:** Đọc cột **Âm Hán Việt** trước để liên kết ngay với từ tiếng Việt quen thuộc (ví dụ `参加 = THAM GIA`, `実現 = THỰC HIỆN`), sau đó mới gắn cách đọc qua từ vựng thực tế.
 > **Quay lại:** [START-HERE](../../START-HERE.md) · [Lịch học N5](../../N5-LICH-HOC-HANG-NGAY.md)
 
 | STT | Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Nghĩa Tiếng Việt | Nghĩa gốc (EN) |

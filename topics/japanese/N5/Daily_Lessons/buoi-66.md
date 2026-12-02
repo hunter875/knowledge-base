@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Kiểm tra đầu ra giao tiếp (tự nói 90–120s không kịch bản) → **Đạt chuẩn -> Mở [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md)!**
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -148,9 +150,22 @@ Lưu ý: Giải thích bằng tiếng Việt, kèm Hiragana trong ngoặc cho ch
 - Giao tiếp thực tế ưu tiên **truyền đạt được ý → đúng trợ từ chính → rồi mới đến hay và tự nhiên**. Hãy giữ vững thói quen Shadowing và nói to thành tiếng mỗi ngày ở chặng N4!
 </details>
 
+### 🎙️ Cổng Đánh giá Năng lực Giao tiếp Độc lập N5 (Bắt buộc song song với Đề thi thử)
+
+> *Lưu ý:* Kỳ thi JLPT không kiểm tra trực tiếp kỹ năng Nói và Viết. Để xác nhận đạt mục tiêu giao tiếp cuối N5, hãy **tự thu âm** (không nhìn kịch bản) và tự chấm theo 5 tiêu chí dưới đây:
+
+| STT | Tiêu chí đánh giá | Bài kiểm tra thực tế (Không nhìn tài liệu) | Đạt |
+| :-: | :--- | :--- | :-: |
+| 1 | **Tự tạo câu độc lập** | Độc thoại **90–120 giây** về 1 chủ đề bốc ngẫu nhiên (sinh hoạt hằng ngày / cuối tuần vừa rồi / quê hương) dùng đúng ít nhất 4 trợ từ cốt lõi & 3 thể (`ます・て・た`). | [ ] |
+| 2 | **Hiểu & phản hồi câu hỏi bất ngờ** | Trả lời 5 câu hỏi nối tiếp không biết trước từ AI hoặc bộ thẻ câu hỏi (có câu hỏi `なぜ／どうして`). | [ ] |
+| 3 | **Xoay xở khi thiếu từ (Paraphrasing)** | Xử lý 2 tình huống bất ngờ (hết món / không đủ tiền / không hiểu đường) bằng cách diễn đạt đơn giản thay vì im lặng. | [ ] |
+| 4 | **Chính xác, dễ hiểu & trôi chảy** | Phát âm rõ trường âm/âm ngắt, giữ nhịp Mora, không đọc theo phiên âm Việt; người nghe hiểu được ≥ 80% ý chính. | [ ] |
+| 5 | **Duy trì & phát triển hội thoại** | Biết đặt ít nhất 2 câu hỏi ngược lại (`〜さんはどうですか`) để giữ mạch hội thoại ≥ 5 lượt. | [ ] |
+
 ### 🎉 Cổng chốt khóa học N5
+- [ ] Hoàn thành bài đánh giá độc lập **JLPT Official Practice Workbook N5** (ngưỡng nội bộ tham khảo ≥ 75–80%) **VÀ** đạt đủ 5/5 tiêu chí Giao tiếp Độc lập ở trên.
 - [ ] Hoàn thiện dòng tổng kết cuối cùng trong [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) (ghi lại 3 điều bạn tự hào nhất sau 72 ngày).
-- [ ] **CHÚC MỪNG BẠN ĐÃ HOÀN THÀNH TOÀN BỘ LỘ TRÌNH JLPT N5!** Hãy nghỉ ngơi 1 ngày ăn mừng, sau đó nhấn vào liên kết dưới đây để chính thức mở khóa chặng tiếp theo:
+- [ ] **CHÚC MỪNG BẠN ĐÃ HOÀN THÀNH TOÀN BỘ LỘ TRÌNH N5!** Hãy nghỉ ngơi 1 ngày phục hồi, sau đó nhấn vào liên kết dưới đây để mở khóa chặng tiếp theo:
   👉 **[Mở Lịch học hằng ngày JLPT N4 →](../../N4-LICH-HOC-HANG-NGAY.md)**
 
 ---

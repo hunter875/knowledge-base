@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 47 (**Ngày A**) — Truyền đạt thông tin nghe nói `～そうです` và suy đoán qua giác quan `～ようです`. **Đặc biệt:** Phân biệt rạch ròi `～そうだ` (trông có vẻ) vs `～そうだ` (nghe nói) vs `～ようだ` (hình như).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

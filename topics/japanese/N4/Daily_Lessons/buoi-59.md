@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Kỳ Kiểm tra Đầu ra Toàn diện JLPT N4 (2 ngày)** — Thi thực chiến 3 kỹ năng sản xuất: **Độc thoại 2–3 phút**, **Hội thoại ứng biến 5–10 phút**, và **Viết đoạn văn 5–10 câu** + đối chiếu **Checklist 10 tiêu chí tốt nghiệp N4** → **Đạt chuẩn -> Chính thức mở khóa [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md)!**
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15p mỗi ngày)
@@ -120,10 +122,21 @@ Hãy chấm điểm nghiêm khắc theo thang điểm 100 cho từng kỹ năng 
 
 ---
 
+### 🎙️ Cổng Đánh giá Năng lực Giao tiếp Độc lập N4 (Bắt buộc song song với Đề thi thử)
+
+> *Lưu ý:* Vượt qua bài thi trắc nghiệm N4 chưa đủ kết luận đạt năng lực giao tiếp N4. Hãy **thu âm không kịch bản** và chấm đủ 5 tiêu chí trước khi lên N3:
+> - [ ] **1. Tự tạo câu phức:** Độc thoại **2–3 phút** kể lại một trải nghiệm/sự cố quá khứ hoặc trình bày kế hoạch (dùng tự nhiên `〜ので・〜のに・〜たら・〜てしまう・〜ように`).
+> - [ ] **2. Hiểu & phản hồi câu hỏi bất ngờ:** Duy trì hội thoại **5–10 phút** chủ đề đời sống/công sở với câu hỏi nối tiếp không chuẩn bị trước.
+> - [ ] **3. Xoay xở khi thiếu từ:** Biết giải thích vòng bằng tiếng Nhật đơn giản (`〜のことです・〜みたいなものです`) khi quên từ vựng.
+> - [ ] **4. Độ chính xác, dễ hiểu & trôi chảy:** Không nhầm góc nhìn cho–nhận (`あげる/くれる/もらう`), tự/tha động từ cơ bản, tốc độ nói đều không ngắt quãng quá dài.
+> - [ ] **5. Duy trì & phát triển hội thoại:** Chủ động hồi đáp cảm xúc (`そうですか・それは大変でしたね`), bổ sung lý do và hỏi ngược đối phương.
+
+---
+
 ### 🎉 CHÚC MỪNG BẠN ĐÃ HOÀN THÀNH CHẶNG ĐƯỜNG JLPT N4 (NGÀY 73 → NGÀY 144)!
 
-Bạn đã chinh phục trọn vẹn **50 bài Minna no Nihongo I & II**, **1.500 từ vựng**, **350 Kanji**, **10 Đề thi thử N4** và làm chủ hoàn toàn nền tảng sơ cấp tiếng Nhật!
-Từ đây, cánh cửa **Trung cấp (JLPT N3)** — nơi bạn đọc báo, xem phim không phụ đề cơ bản và làm việc chuyên sâu bằng tiếng Nhật — chính thức rộng mở:
+Bạn đã hoàn thành **50 bài Minna no Nihongo I & II**, bộ từ vựng & Kanji sơ cấp N5–N4, **5 Đề thi thử nội bộ + JLPT Official Workbook N4** và cổng giao tiếp độc lập N4!
+Từ đây, cánh cửa **Trung cấp (JLPT N3)** — nơi bạn đọc báo, nghe nội dung tự nhiên và làm việc chuyên sâu bằng tiếng Nhật — chính thức rộng mở:
 
 > 🚀 **BƯỚC TIẾP THEO:** Bấm ngay để khởi động chặng đường mới → **[Mở Lịch Học Hằng Ngày JLPT N3](../../N3-LICH-HOC-HANG-NGAY.md)**!
 

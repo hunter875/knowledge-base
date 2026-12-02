@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 34 (**Ngày B**) — Giải thích hướng dẫn từng bước (nấu ăn / chỉ đường / cách sử dụng đồ vật) + Thực chiến *Irodori E1* Bài 6–7 (Chỉ đường, mô tả khu phố & đi ăn nhà hàng).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

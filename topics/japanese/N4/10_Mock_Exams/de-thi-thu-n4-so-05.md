@@ -10,12 +10,13 @@ focus: "Đề tổng duyệt sát đề thật: Bẫy Tự/Tha động từ, B�
 tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 ---
 
-# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 05 (98 CÂU · 115 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 05 (98 CÂU · 115 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 [← Đề số 04](./de-thi-thu-n4-so-04.md) | [Mục lục 5 Đề Full N4](./_index.md) | [START-HERE](../../START-HERE.md)
 
 > **Trọng tâm Đề số 05 (Tổng duyệt cuối khóa):** Mô phỏng sát 100% độ khó và bẫy kinh điển của đề thi JLPT N4 thật: **Tự động từ vs Tha động từ** (`開く/開ける`, `壊れる/壊す`, `落ちる/落とす`, `見つかる/見つける`, `決まる/決める`), **Bị động vs Sai khiến vs Sai khiến–Bị động**, **Cho–nhận 3 cấp độ** (`あげる/くれる/もらう`, `さしあげる/くださる/いただく`), **Kính ngữ** (Tôn kính ngữ & Khiêm nhường ngữ), và **Hội thoại đổi ý phút chót** trong phần Nghe hiểu.  
 > **Cấu trúc chuẩn JLPT N4:** 98 câu · 115 phút · Thang 180 điểm (**Đậu ≥ 90/180** và không liệt môn nào: Kiến thức ngôn ngữ + Đọc hiểu ≥ 38/120; Nghe hiểu ≥ 19/60).
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 
 | Phần thi | Nội dung | Số câu | Thời gian | Điểm tối đa | Điểm liệt |
 | :--- | :--- | :---: | :---: | :---: | :---: |

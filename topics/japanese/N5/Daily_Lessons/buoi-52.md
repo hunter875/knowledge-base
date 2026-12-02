@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 23 (**Ngày B**) — Luyện chỉ đường và hỏi cách dùng máy móc thực chiến.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -76,9 +78,9 @@
 | 5 | かど | 角 | **GÓC** | góc đường | あの かどを ひだりへ まがる (rẽ trái ở góc đường kia) |
 | 6 | はし | 橋 | **KIỀU** | cây cầu | おおきい はしを わたる (băng qua cây cầu lớn) |
 | 7 | ちゅうしゃじょう | 駐車場 | **TRÚ** | bãi đỗ xe | ちゅうしゃじょうに くるまを とめる (đỗ xe ở bãi đỗ xe) |
-| 8 | まっすぐ | — | `mas-sư-gư` | thẳng | まっすぐ あるく (đi bộ thẳng) |
+| 8 | まっすぐ | — | — | thẳng | まっすぐ あるく (đi bộ thẳng) |
 | 9 | きかい | 機械 | **CƠ** | máy móc | コピーきかい (máy photocopy) |
-| 10 | つまみ | — | `tsư-ma-mi` | núm vặn | つまみを まわす (vặn núm) |
+| 10 | つまみ | — | — | núm vặn | つまみを まわす (vặn núm) |
 | 11 | こしょう | 故障 | **CỐ** | sự hỏng hóc | きかいが こしょうしました (Máy bị hỏng rồi) |
 | 12 | おと | 音 | **ÂM** | âm thanh | おとが おおきい / ちいさい (âm thanh to / nhỏ) |
 

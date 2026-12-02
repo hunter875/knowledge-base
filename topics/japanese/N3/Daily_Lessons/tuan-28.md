@@ -4,9 +4,9 @@
 
 > **Mục tiêu trọng tâm Tuần 28 (Kiểm tra Tháng 6):** Tổng ôn toàn bộ *Try! N3* Chương 1–6 · Kiểm tra đọc/nhận mặt **400 Kanji** (N4 + nửa đầu N3) · Hoàn thành **Mini-Test tổng hợp & Đọc trung văn 10 câu** đạt chuẩn ≥ 80%.
 
-### Lịch phân bổ 6 ngày (4 tiếng/ngày)
+### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
-| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| Ngày | 20p Bước 0 | 20p Bước 1 | 40p Bước 2 | 35p Bước 3 | 65p Bước 4 | 20p Bước 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Thứ 2** | Xả Anki + 5 câu phản xạ tổng | Đọc trung văn N3 (lần 1) | Ôn 100 Kanji (nhóm 1) | Tổng ôn Ch.1–2 (`うちに / 最中に / ほど / ばかり`) | Đọc hiểu 1 bài Trung văn (bấm giờ 10p) | Phân tích 3 bẫy đọc hiểu |
 | **Thứ 3** | Xả Anki + ôn thẻ cờ đỏ | Phân tích cấu trúc đoạn Bước 1 | Ôn 100 Kanji (nhóm 2) | Tổng ôn Ch.3–4 (`おかげで / せいで / ため / 比べて / かわりに`) | Nghe hiểu 15 câu dạng JLPT N3 | Ghi lỗi nghe vào Sổ Lỗi Sai |

@@ -10,15 +10,15 @@
 | STT | Từ vựng | Cách đọc (Kana) | Nghĩa Tiếng Việt | Nghĩa gốc (EN) |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **ああ** | `ああ` | À!, Ồ! | *Ah!, Oh!* |
-| 2 | **会う** | `あう` | gặp, để xem | *to meet, to see* |
+| 2 | **会う** | `あう` | gặp, gặp gỡ | *to meet* |
 | 3 | **青** | `あお` | màu xanh | *blue* |
 | 4 | **青い** | `あおい` | màu xanh | *blue* |
 | 5 | **赤** | `あか` | màu đỏ | *red* |
 | 6 | **赤い** | `あかい` | màu đỏ | *red* |
 | 7 | **明るい** | `あかるい` | sáng (liên quan đến tính cách hoặc thời tiết), vui vẻ | *bright (in reference to personality or weather); cheerful* |
-| 8 | **秋** | `あき` | mùa thu (mùa) | *fall (season)* |
+| 8 | **秋** | `あき` | mùa thu | *autumn, fall* |
 | 9 | **開く** | `あく` | mở ra, trở nên mở ra | *to open, to become open* |
-| 10 | **開ける** | `あける` | mở (v.t.) | *to open (v.t.)* |
+| 10 | **開ける** | `あける` | mở (tha động từ) | *to open (v.t.)* |
 | 11 | **上げる** | `あげる` | nâng lên | *to raise, to lift* |
 | 12 | **朝** | `あさ` | buổi sáng | *morning* |
 | 13 | **朝御飯** | `あさごはん` | bữa sáng | *breakfast* |
@@ -30,20 +30,20 @@
 | 19 | **暖かい** | `あたたかい` | ấm áp | *warm* |
 | 20 | **頭** | `あたま` | đầu | *head* |
 | 21 | **新しい** | `あたらしい` | mới | *new* |
-| 22 | **あちら** | `あちら` | lối này (lịch sự) | *this way (polite)* |
-| 23 | **暑い** | `あつい` | nóng (liên quan đến thời tiết), ấm áp | *hot (in reference to weather), warm* |
+| 22 | **あちら** | `あちら` | phía kia, đằng kia (lịch sự) | *that way, over there (polite)* |
+| 23 | **暑い** | `あつい` | nóng (thời tiết, khí hậu) | *hot (weather)* |
 | 24 | **熱い** | `あつい` | nóng (vật thể) | *hot (objects)* |
-| 25 | **厚い** | `あつい` | tốt bụng, ấm áp(có tâm), dày, sâu | *kind, warm(hearted), thick, deep* |
+| 25 | **厚い** | `あつい` | dày (đồ vật); nồng hậu, chân tình | *thick; kind, warm-hearted* |
 | 26 | **あっち** | `あっち` | đằng kia | *over there* |
 | 27 | **後** | `あと` | sau đó (sau này), trong tương lai, phần còn lại, kể từ đó | *afterwards (later); in the future; the rest; since then* |
 | 28 | **あなた** | `あなた` | bạn | *you* |
-| 29 | **兄** | `あに` | (của tôi) anh trai (khiêm tốn) | *(my) older brother (humble)* |
-| 30 | **姉** | `あね` | (của tôi) chị gái (khiêm tốn) | *(my) older sister (humble)* |
-| 31 | **アパート** | `アパート` | căn hộ (viết tắt) | *apartment (abbr.)* |
+| 29 | **兄** | `あに` | anh trai (của mình) | *(my) older brother* |
+| 30 | **姉** | `あね` | chị gái (của mình) | *(my) older sister* |
+| 31 | **アパート** | `アパート` | căn hộ, nhà chung cư | *apartment* |
 | 32 | **あの** | `あの` | đằng kia, như thế, ừm... | *that over there; like that, that way; um...* |
 | 33 | **浴びる** | `あびる` | tắm | *to bathe, to shower* |
 | 34 | **危ない** | `あぶない` | nguy hiểm, nguy kịch | *dangerous, critical* |
-| 35 | **甘い** | `あまい` | hào phóng, ngọt ngào | *generous, sweet* |
+| 35 | **甘い** | `あまい` | ngọt (vị); dễ dãi, nhẹ tay (tùy ngữ cảnh) | *sweet; lenient, naive* |
 | 36 | **余り** | `あまり` | không nhiều lắm, dư thừa | *not very; surplus* |
 | 37 | **雨** | `あめ` | mưa | *rain* |
 | 38 | **飴** | `あめ` | (cứng) kẹo | *(hard) candy* |
@@ -76,10 +76,10 @@
 | 65 | **犬** | `いぬ` | con chó | *dog* |
 | 66 | **今** | `いま` | bây giờ | *now* |
 | 67 | **意味** | `いみ` | ý nghĩa | *meaning, significance* |
-| 68 | **妹** | `いもうと` | em gái (khiêm tốn) | *younger sister (humble)* |
+| 68 | **妹** | `いもうと` | em gái (của mình) | *(my) younger sister* |
 | 69 | **嫌** | `いや` | khó chịu, đáng ghét | *disagreeable, detestable, unpleasant* |
 | 70 | **入口** | `いりぐち` | lối vào | *entrance* |
-| 71 | **居る** | `いる` | (khiêm tốn) được (sống), tồn tại | *(humble) to be (animate), to exist* |
+| 71 | **居る** | `いる` | ở, có (người, động vật — tồn tại) | *to be (animate), to exist* |
 | 72 | **要る** | `いる` | cần | *to need* |
 | 73 | **入れる** | `いれる` | đưa vào | *to put in* |
 | 74 | **色** | `いろ` | màu sắc | *color* |
@@ -92,7 +92,7 @@
 | 81 | **うち** | `うち` | nhà, căn nhà, chỗ của tôi | *home; house; my place* |
 | 82 | **生まれる** | `うまれる` | sắp được sinh ra | *to be born* |
 | 83 | **海** | `うみ` | biển, bãi biển | *sea, beach* |
-| 84 | **売る** | `うる` | bán (v.t.) | *to sell (v.t.)* |
+| 84 | **売る** | `うる` | bán (tha động từ) | *to sell (v.t.)* |
 | 85 | **うるさい** | `うるさい` | ồn ào, khó chịu | *noisy; annoying* |
 | 86 | **上着** | `うわぎ` | áo khoác | *coat, jacket* |
 | 87 | **絵** | `え` | một bức tranh, một bản vẽ | *a painting; a picture; a drawing* |
@@ -166,7 +166,7 @@
 | 150 | **返す** | `かえす` | trả lại một cái gì đó | *to return something* |
 | 151 | **帰る** | `かえる` | trở về, về nhà | *to go back, to go home, to return* |
 | 152 | **顔** | `かお` | khuôn mặt (bộ phận cơ thể) | *face (body part)* |
-| 153 | **かかる** | `かかる` | cần (lượng thời gian, tiền bạc) (v.i.) | *it takes (amount of time, money) (v.i.)* |
+| 153 | **かかる** | `かかる` | cần (lượng thời gian, tiền bạc) (tự động từ) | *it takes (amount of time, money) (v.i.)* |
 | 154 | **鍵** | `かぎ` | một ổ khóa, một chiếc chìa khóa | *a lock; a key* |
 | 155 | **書く** | `かく` | viết | *to write* |
 | 156 | **学生** | `がくせい` | sinh viên | *student* |
@@ -196,7 +196,7 @@
 | 180 | **借りる** | `かりる` | mượn, nợ | *to borrow, to owe* |
 | 181 | **～がる** | `～がる` | cảm thấy | *feel* |
 | 182 | **軽い** | `かるい` | nhẹ, không nghiêm trọng, thứ yếu | *light, non-serious, minor* |
-| 183 | **カレー** | `カレー` | cà ri (viết tắt của cà ri và cơm) | *curry (abbr. for curry and rice)* |
+| 183 | **カレー** | `カレー` | cà ri, cơm cà ri | *curry (and rice)* |
 | 184 | **カレンダー** | `カレンダー` | lịch | *calendar* |
 | 185 | **川; 河** | `かわ` | sông | *river* |
 | 186 | **～側** | `～がわ` | ~ bên | *~ side* |
@@ -219,14 +219,14 @@
 | 203 | **牛乳** | `ぎゅうにゅう` | sữa | *milk* |
 | 204 | **今日** | `きょう` | hôm nay, ngày này | *today, this day* |
 | 205 | **教室** | `きょうしつ` | lớp học | *classroom* |
-| 206 | **兄弟** | `きょうだい` | anh chị em (khiêm tốn), anh chị em | *siblings (humble), brothers and sisters* |
+| 206 | **兄弟** | `きょうだい` | anh chị em | *siblings, brothers and sisters* |
 | 207 | **去年** | `きょねん` | năm ngoái | *last year* |
 | 208 | **嫌い** | `きらい` | không thích | *dislike* |
 | 209 | **切る** | `きる` | cắt, cúp máy (điện thoại) | *to cut; to hang up (a phone)* |
 | 210 | **着る** | `きる` | mặc vào (quần áo trên thắt lưng), mặc | *to put on (clothes above your waist); to wear* |
 | 211 | **綺麗** | `きれい` | xinh xắn, sạch sẽ, ngăn nắp | *pretty, clean, tidy* |
-| 212 | **キロ; キログラム** | `キロ; キログラム` | (viết tắt) kilo (kg) | *(abbr.) kilo (kilogram)* |
-| 213 | **キロ; キロメートル** | `キロ; キロメートル` | (viết tắt) kilo (km) | *(abbr.) kilo (kilometer)* |
+| 212 | **キロ; キログラム** | `キロ; キログラム` | ki-lô-gam (kg) | *kilogram (kg)* |
+| 213 | **キロ; キロメートル** | `キロ; キロメートル` | ki-lô-mét (km) | *kilometer (km)* |
 | 214 | **銀行** | `ぎんこう` | ngân hàng | *bank* |
 | 215 | **金曜日** | `きんようび` | Thứ sáu | *Friday* |
 | 216 | **九** | `く` | chín | *nine* |
@@ -429,7 +429,7 @@
 | 403 | **近く** | `ちかく` | gần đó, trong khu phố | *nearby; in the neighborhood* |
 | 404 | **地下鉄** | `ちかてつ` | tàu điện ngầm | *underground train, subway* |
 | 405 | **地図** | `ちず` | một bản đồ | *a map* |
-| 406 | **父** | `ちち` | (của tôi) cha | *(my) father* |
+| 406 | **父** | `ちち` | bố, cha (của mình) | *(my) father* |
 | 407 | **茶色** | `ちゃいろ` | màu nâu | *brown* |
 | 408 | **茶碗** | `ちゃわん` | bát cơm | *rice bowl* |
 | 409 | **～中** | `～ちゅう` | trong, trong khi ~ing | *during, while ~ing* |
@@ -443,7 +443,7 @@
 | 417 | **机** | `つくえ` | bàn | *desk* |
 | 418 | **作る** | `つくる` | làm, tạo ra | *to make, to create* |
 | 419 | **つける** | `つける` | bật (ví dụ: đèn), lấy | *to turn on (e.g., a light); to take* |
-| 420 | **勤める** | `つとめる` | làm việc (cho) | *to work (for)* |
+| 420 | **勤める** | `つとめる` | làm việc cho (công ty, cơ quan) | *to work (for)* |
 | 421 | **つまらない** | `つまらない` | nhàm chán, buồn tẻ, không đáng kể | *boring, dull; insignificant* |
 | 422 | **冷たい** | `つめたい` | lạnh (vật, người) | *cold (things, people)* |
 | 423 | **強い** | `つよい` | mạnh mẽ | *strong, powerful* |
@@ -457,7 +457,7 @@
 | 431 | **出口** | `でぐち` | một lối ra | *an exit* |
 | 432 | **テスト** | `テスト` | kiểm tra | *test* |
 | 433 | **では** | `では` | vậy thì | *then, well, so* |
-| 434 | **デパート** | `デパート` | (viết tắt) cửa hàng bách hóa | *(abbr.) department store* |
+| 434 | **デパート** | `デパート` | trung tâm thương mại, cửa hàng bách hóa | *department store* |
 | 435 | **でも** | `でも` | nhưng, tuy nhiên | *but, however* |
 | 436 | **出る** | `でる` | xuất hiện, rời đi | *to appear, to leave* |
 | 437 | **テレビ** | `テレビ` | truyền hình | *television, TV* |
@@ -495,7 +495,7 @@
 | 469 | **土曜日** | `どようび` | Thứ bảy | *Saturday* |
 | 470 | **鳥** | `とり` | gà (lit., chim) | *chicken (lit., bird)* |
 | 471 | **鶏肉** | `とりにく` | thịt gà | *chicken meat* |
-| 472 | **取る** | `とる` | đi học (một lớp học), để có được (một điểm) | *to take (a class); to get (a grade)* |
+| 472 | **取る** | `とる` | lấy, cầm, nhận; đăng ký (lớp học); đạt được (điểm số) | *to take (a class); to get (a grade)* |
 | 473 | **撮る** | `とる` | chụp (ảnh), làm (phim) | *to take (a photo), to make (a film)* |
 | 474 | **どれ** | `どれ` | cái nào | *which one* |
 | 475 | **どんな** | `どんな` | cái gì | *what, what kind of* |
@@ -511,7 +511,7 @@
 | 480 | **忘れる** | `わすれる` | quên | *to forget* |
 | 481 | **私** | `わたし` | Tôi, chính tôi | *I, myself* |
 | 482 | **私** | `わたくし` | Tôi (chính thức), bản thân tôi, việc riêng | *I (formal), myself, private affairs* |
-| 483 | **渡す** | `わたす` | giao (cái gì) qua (v.t.), để vượt qua | *to hand (something) over (v.t.); to get across* |
+| 483 | **渡す** | `わたす` | trao, đưa qua (tha động từ) | *to hand (something) over (v.t.); to get across* |
 | 484 | **渡る** | `わたる` | băng qua | *to cross over, to go across* |
 | 485 | **悪い** | `わるい` | xấu, tội lỗi, kém cỏi | *bad, sinful; inferior* |
 
@@ -534,7 +534,7 @@
 | 498 | **七日** | `なのか` | bảy ngày, ngày thứ bảy (trong tháng) | *seven days; seventh day (of the month)* |
 | 499 | **名前** | `なまえ` | tên | *name* |
 | 500 | **習う** | `ならう` | học | *to learn* |
-| 501 | **並ぶ** | `ならぶ` | xếp hàng, xếp hàng (v.i.) | *to line up, to stand in a line (v.i.)* |
+| 501 | **並ぶ** | `ならぶ` | xếp hàng, đứng thành hàng (tự động từ) | *to line up, to stand in a line (v.i.)* |
 | 502 | **並べる** | `ならべる` | đặt (đồ vật) cạnh nhau, xếp hàng | *to put (things) side by side; to line up* |
 | 503 | **なる** | `なる` | trở thành | *to become* |
 | 504 | **何～** | `なん～` | cái gì vậy ~ | *what sort of ~* |
@@ -589,14 +589,14 @@
 | 548 | **鼻** | `はな` | mũi | *nose* |
 | 549 | **話** | `はなし` | nói chuyện (trò chuyện), câu chuyện | *talk (chat), story* |
 | 550 | **話す** | `はなす` | nói | *to speak* |
-| 551 | **母** | `はは` | (của tôi) mẹ | *(my) mother* |
+| 551 | **母** | `はは` | mẹ (của mình) | *(my) mother* |
 | 552 | **早い** | `はやい` | sớm | *early* |
 | 553 | **速い** | `はやい` | nhanh | *fast, quick* |
 | 554 | **春** | `はる` | mùa xuân | *spring* |
-| 555 | **貼る** | `はる` | đăng bài, để dán, để đính kèm | *to post; to paste; to attach* |
+| 555 | **貼る** | `はる` | dán, gắn lên | *to post; to paste; to attach* |
 | 556 | **晴れ** | `はれ` | thời tiết trong xanh (nắng) | *clear (sunny) weather* |
 | 557 | **晴れる** | `はれる` | trời nắng | *to be sunny* |
-| 558 | **半** | `はん` | `han` | một nửa (ví dụ, にじはん \ | hai giờ rưỡi) | *half (e.g., にじはん \ | half-past two)* |
+| 558 | **半** | `はん` | một nửa (ví dụ, にじはん — hai giờ rưỡi) | *half (e.g., にじはん — half-past two)* |
 | 559 | **晩** | `ばん` | buổi tối | *evening* |
 | 560 | **～番** | `～ばん` | ~st, ~tốt nhất | *~st; ~th best* |
 | 561 | **パン** | `パン` | bánh mì | *bread* |

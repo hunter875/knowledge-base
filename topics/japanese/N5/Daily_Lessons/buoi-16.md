@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 5 (**Ngày B**) — Thành thạo cách đọc ngày/tháng (`1日〜31日`), hỏi đáp lịch đi lại (`いつ・何月何日`), cách hỏi chuyến tàu ở nhà ga + Đọc mở rộng **Tadoku Level 0** (1 truyện ngắn không tra từ điển).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -76,7 +78,7 @@
 | 6 | じゅうよっか / はつか | 14日 / 20日 | **NHẬT** | ngày 14 / ngày 20 | 20日（はつか）に 戻（もど）ります / 帰ります *(về ngày 20)* |
 | 7 | にじゅうよっか / なんにち | 24日 / 何日 | **NHẬT** | ngày 24 / ngày mấy | きょうは 何月（なんがつ） 何日（なんにち）ですか *(hôm nay mùng mấy tháng mấy?)* |
 | 8 | たんじょうび | 誕生日 | **ĐẢN** | sinh nhật | 誕生日は 10月（じゅうがつ） 2日です *(sinh nhật là 2/10)* |
-| 9 | いつ | — | `i-tsư` | khi nào | いつ 国（くに）へ 帰りますか *(khi nào về nước?)* |
+| 9 | いつ | — | — | khi nào | いつ 国（くに）へ 帰りますか *(khi nào về nước?)* |
 | 10 | つぎの | 次の | **THỨ** | tiếp theo | 次の 駅（えき） *(ga tiếp theo)* |
 | 11 | ふつう / きゅうこう / とっきゅう | 普通 / 急行 / 特急 | **PHỔ** | tàu thường / tốc hành / tốc hành đặc biệt | 急行で 行きます *(đi bằng tàu tốc hành)* |
 | 12 | ～ばんせん | ～番線 | **PHIÊN** | sân ga số ~ | 3番線（さんばんせん）から 出（で）ます / 3番線です *(ở sân ga số 3)* |

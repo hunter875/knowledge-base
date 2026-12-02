@@ -12,13 +12,14 @@ tags: [japanese, jlpt, n4, mock-exam, full-length]
 
 [← Đề số 03](./de-thi-thu-n4-so-03.md) | [Mục lục 5 Đề Full N4](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 05 →](./de-thi-thu-n4-so-05.md)
 
-# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 04 (98 CÂU · 115 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 04 (98 CÂU · 115 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 > **Cấu trúc chuẩn JLPT N4 thật:**
 > - **Phần 1 — Từ vựng & Chữ Hán (言語知識・文字語彙):** 35 câu · 25 phút
 > - **Phần 2 — Ngữ pháp & Đọc hiểu (言語知識・文法 / 読解):** 35 câu · 55 phút
 > - **Phần 3 — Nghe hiểu (聴解):** 28 câu · 35 phút
 > - **Tổng cộng:** **98 câu · 115 phút · Thang 180 điểm · Đậu ≥ 90/180** (không phần nào dưới điểm liệt: Kiến thức ngôn ngữ + Đọc hiểu ≥ 38/120, Nghe hiểu ≥ 19/60).
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > - **Chủ đề xuyên suốt Đề số 04:** **Học tập, công nghệ, sức khỏe, thói quen sinh hoạt & sự cố giao thông**.
 
 ---

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 49 (**Ngày B**) — Thực chiến **Roleplay giao tiếp với cấp trên & khách hàng** bằng Tôn kính ngữ (`尊敬語`) + *Irodori E2* Bài 7–8 (Nhờ vả/Mời lịch sự & Nói chuyện văn hóa/lễ nghi nơi công sở).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

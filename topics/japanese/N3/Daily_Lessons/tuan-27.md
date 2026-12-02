@@ -4,9 +4,9 @@
 
 > **Mục tiêu trọng tâm Tuần 27:** *Try! N3* Chương 5–6 (Nhượng bộ & Phê phán `～にもかかわらず / ～くせに / ～わりに / ～たとえ～ても`) · Nạp từ vựng *Tango N3* · Luyện nói so sánh A vs B có lập luận rõ ràng.
 
-### Lịch phân bổ 6 ngày (4 tiếng/ngày)
+### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
-| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| Ngày | 20p Bước 0 | 20p Bước 1 | 40p Bước 2 | 35p Bước 3 | 65p Bước 4 | 20p Bước 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Thứ 2** | Xả Anki + 5 câu phản xạ T26 | Đọc hội thoại N3 (lần 1) | Nạp 8 từ đầu + 4 Kanji | Học `～にもかかわらず` & `～くせに` | Đọc NHK Easy #1 + phân tích ý tác giả | Đặt 3 câu nhượng bộ |
 | **Thứ 3** | Xả Anki + nói lại bài T2 | Phân tích sắc thái câu nối | Nạp 8 từ sau + 4 Kanji | Drill 1–3 (`にもかかわらず / くせに`) | Luyện nói so sánh A vs B (Chủ đề 1) | Ghi lỗi vào Sổ Lỗi Sai N3 |

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 6 (**Ngày A**) — Ngoại động từ + trợ từ tân ngữ **`を`**, trợ từ nơi diễn ra hành động **`で`**, mẫu rủ rê lịch sự **`V-ませんか`** & đề nghị **`V-ましょう`** + 4 Kanji mục tiêu (`食・飲・見・聞`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -76,7 +78,7 @@
 | 7 | かきます | 書きます | **THƯ** | viết, vẽ | 手紙（てがみ） / レポートを 書きます *(viết thư / báo cáo)* |
 | 8 | かいます | 買います | **MÃI** | mua | スーパーで 野菜（やさい）を 買います *(mua rau ở siêu thị)* |
 | 9 | とります | 撮ります | **TOÁT** | chụp (ảnh) | 写真（しゃしん）を 撮ります *(chụp ảnh)* |
-| 10 | します | — | `shi-ma-sư` | làm, chơi | サッカー / 宿題（しゅくだい）を します *(chơi bóng đá / làm bài tập)* |
+| 10 | します | — | — | làm, chơi | サッカー / 宿題（しゅくだい）を します *(chơi bóng đá / làm bài tập)* |
 | 11 | あいます | 会います | **HỘI** | gặp *(dùng trợ từ `に`!)* | 友達（ともだち）**に** 会います *(gặp bạn)* |
 | 12 | ごはん / パン / にく / さかな | — / — / 肉 / 魚 | **NHỤC** | cơm / bánh mì / thịt / cá | 晩ごはん（ばんごはん）を 食べます *(ăn tối)* |
 | 13 | いっしょに / ちょっと | 一緒に / — | **NHẤT** | cùng nhau / một chút | いっしょに 休（やす）みませんか *(cùng nghỉ một chút không?)* |

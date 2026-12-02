@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Chu kỳ Vá lỗi & Bứt tốc (4 ngày)** — Vá triệt để điểm yếu theo [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) + Luyện nghe chuyên sâu *Minna II Choukai Tasuku 25* + Hội thoại 5–10 phút + Chiến đấu **[Đề thi thử N4 số 03](../10_Mock_Exams/de-thi-thu-n4-so-03.md) & [Đề thi thử N4 số 04](../10_Mock_Exams/de-thi-thu-n4-so-04.md)**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p mỗi ngày)

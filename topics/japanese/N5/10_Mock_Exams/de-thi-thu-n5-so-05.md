@@ -10,7 +10,9 @@ pass_score: 80
 tags: [japanese, jlpt, n5, mock-exam, full-length, final-review]
 ---
 
-# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 05 (86 CÂU · 90 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 05 (86 CÂU · 90 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
+
+> **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). Kỳ thi JLPT chính thức chấm theo mô hình **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm; hãy dùng *JLPT Official Practice Workbook* làm bài đánh giá độc lập.
 
 [← Đề số 04](./de-thi-thu-n5-so-04.md) | [Mục lục 5 Đề Full N5](./_index.md) | [START-HERE](../../START-HERE.md)
 

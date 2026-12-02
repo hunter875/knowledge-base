@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Chiến dịch Đề thi thử N4 số 01 & 02** — Thi thử bấm giờ chuẩn phòng thi JLPT (đủ 3 phần + Audio MP3) tại [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → Chấm điểm, phân tích tận gốc từng câu sai và lập bản đồ điểm yếu.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15p mỗi ngày)

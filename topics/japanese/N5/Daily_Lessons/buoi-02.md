@@ -4,6 +4,8 @@
 
 > **Mục tiêu ngày 2:** Hoàn thành toàn bộ **46 chữ Hiragana cơ bản**, nắm chắc quy tắc **Âm đục (Dakuten `゛`) & Bán đục (Handakuten `゜`)**, hiểu 3 trợ từ đọc ngoại lệ (`は・へ・を`), và đọc được 20 từ thực tế + 1 đoạn hội thoại ngắn **không dùng Romaji**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Thực chiến 4 Tiếng (Ngày 2)

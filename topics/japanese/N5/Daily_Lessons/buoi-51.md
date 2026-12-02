@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 23 (**Ngày A**) — Thời điểm `とき`, kết quả tự nhiên `と` + *Irodori Starter* Bài 17.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

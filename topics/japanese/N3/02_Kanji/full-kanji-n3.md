@@ -1,6 +1,7 @@
 # Toàn bộ 367 Chữ Kanji JLPT N3 (Âm Hán Việt + Nghĩa Tiếng Việt)
 
-> **Mẹo học nhanh cho người Việt:** Đọc cột **Âm Hán Việt** trước để liên kết ngay với từ tiếng Việt quen thuộc (ví dụ `参加 = THAM GIA`, `実現 = THỰC HIỆN`), sau đó mới gắn âm On/Kun.
+> **Phân biệt Tài liệu Tra cứu vs Cần học trước:** Bảng này là **tài liệu tra cứu đầy đủ 367 Kanji N3**. Không học vẹt toàn bộ mọi âm đọc ít gặp — ưu tiên học từ ghép tần suất cao tại [100 Kanji N3 Thông Dụng](./100-kanji-n3-thong-dung.md) và `Daily_Lessons/`.
+> **Mẹo học nhanh cho người Việt:** Đọc cột **Âm Hán Việt** trước để liên kết ngay với từ tiếng Việt quen thuộc (ví dụ `参加 = THAM GIA`, `実現 = THỰC HIỆN`), sau đó mới gắn cách đọc qua từ vựng thực tế.
 > **Quay lại:** [START-HERE](../../START-HERE.md) · [Lịch học N3](../../N3-LICH-HOC-HANG-NGAY.md)
 
 | STT | Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Nghĩa Tiếng Việt | Nghĩa gốc (EN) |

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 12 (**Ngày A**) — Quá khứ tính từ `い・な` & danh từ, so sánh hơn `より・のほうが`, so sánh nhất `いちばん` + Kanji thiên nhiên (`山・川・木・水`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -80,9 +82,9 @@
 | 9 | `ちかい・とおい` | 近い・遠い | **CẬN** | gần / xa | 駅（えき）から近（ちか）いです（Gần nhà ga） |
 | 10 | `はやい・おそい` | 早い・遅い | **TẢO** | sớm, nhanh / muộn, chậm | 飛行機（ひこうき）のほうが速（はや）いです（Máy bay nhanh hơn） |
 | 11 | `おおい・すくない` | 多い・少ない | **ĐA** | nhiều / ít (người, vật) | 人（ひと）が多（おお）かったです（Đã có rất đông người） |
-| 12 | `ずっと` | — | `zưt-tô` | hơn hẳn, nhiều hơn hẳn | 北海道（ほっかいどう）のほうがずっと寒（さむ）いです（Hokkaido lạnh hơn nhiều） |
+| 12 | `ずっと` | — | — | hơn hẳn, nhiều hơn hẳn | 北海道（ほっかいどう）のほうがずっと寒（さむ）いです（Hokkaido lạnh hơn nhiều） |
 | 13 | `いちばん` | 一番 | **NHẤT** | nhất, số một | いちばんおいしい料理（りょうり）（Món ăn ngon nhất） |
-| 14 | `どちら` | — | `dô-chi-ra` | cái nào (trong 2 lựa chọn) | コーヒーとお茶（おちゃ）とどちらが好（す）きですか（Bạn thích cà phê hay trà hơn?） |
+| 14 | `どちら` | — | — | cái nào (trong 2 lựa chọn) | コーヒーとお茶（おちゃ）とどちらが好（す）きですか（Bạn thích cà phê hay trà hơn?） |
 
 ### 2.2. Kanji mục tiêu hôm nay (`山・川・木・水`)
 

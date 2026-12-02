@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 36, Ngày A):** Nắm chắc bộ ba cấu trúc với `ように`: chỉ mục đích **`～ように`** (để có thể / để không...), diễn tả sự thay đổi năng lực/thói quen **`～ようになる`**, và sự nỗ lực/tập thói quen **`～ようにする`**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

@@ -4,9 +4,9 @@
 
 > **Mục tiêu trọng tâm Tuần 26:** *Try! N3* Chương 3–4 (Nguyên nhân `～おかげで / ～せいで / ～ため`, So sánh & Thay thế `～に比べて / ～かわりに`) · Nạp từ vựng *Tango N3* · Đọc *NHK Easy* + Luyện Shadowing tốc độ tự nhiên.
 
-### Lịch phân bổ 6 ngày (4 tiếng/ngày)
+### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
-| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| Ngày | 20p Bước 0 | 20p Bước 1 | 40p Bước 2 | 35p Bước 3 | 65p Bước 4 | 20p Bước 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Thứ 2** | Xả Anki + 5 câu phản xạ T25 | Đọc đoạn văn N3 (lần 1) | Nạp 8 từ đầu + 4 Kanji | Học `～おかげで / ～せいで / ～ため` | Đọc NHK Easy #1 + Shadowing 15p | Tự đặt 3 câu nguyên nhân |
 | **Thứ 3** | Xả Anki + nói lại bài T2 | Phân tích từ nối nguyên nhân | Nạp 8 từ sau + 4 Kanji | Drill 1–3 (Nguyên nhân) | Đọc NHK Easy #2 + Shadowing 15p | Ghi lỗi vào Sổ Lỗi Sai N3 |

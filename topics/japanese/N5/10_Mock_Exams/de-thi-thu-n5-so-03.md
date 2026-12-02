@@ -13,11 +13,12 @@ tags: [japanese, jlpt, n5, mock-exam, full-length, family, health, hospital, wea
 
 [← Đề số 02](./de-thi-thu-n5-so-02.md) | [Mục lục 5 Đề Full N5](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 04 →](./de-thi-thu-n5-so-04.md)
 
-# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 03 (86 CÂU · 90 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 03 (86 CÂU · 90 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 > **Chủ đề xuyên suốt:** Gia đình, sức khỏe, bệnh viện, thời tiết & bốn mùa  
 > **Cấu trúc chuẩn JLPT N5 thật:** 86 câu · 90 phút (Phần 1: 20 phút | Phần 2: 40 phút | Phần 3: 30 phút)  
 > **Thang điểm:** 180 điểm (Kiến thức ngôn ngữ & Đọc hiểu: 120 điểm | Nghe hiểu: 60 điểm)  
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > **Điều kiện đậu:** Tổng điểm **≥ 80/180** (và điểm liệt: Kiến thức ngôn ngữ & Đọc hiểu ≥ 38/120; Nghe hiểu ≥ 19/60)
 
 ---

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 26 (Ngày B): Thành thạo hội thoại xin lời khuyên `［Từ để hỏi］＋Vたらいいですか`, giải thích lý do tự nhiên trong đời sống kết hợp luyện nghe–nói theo *Irodori Elementary 1 (Sơ cấp 1) — Bài 1*.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

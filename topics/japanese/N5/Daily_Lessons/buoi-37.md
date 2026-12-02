@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 16 (**Ngày A**) — Nối chuỗi hành động theo thứ tự `V1て、V2て、V3ます`, nhấn mạnh "sau khi làm V1 thì làm V2" `V1てから、V2ます`, nối tính từ/danh từ (`くて・で`) + 4 chữ Kanji (`学・校・本・語`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -95,7 +97,7 @@
 | 11 | わかい | 若い | **NHƯỢC** | trẻ | わかい ひと (người trẻ) |
 | 12 | ながい / みじかい | 長い / 短い | **TRƯỞNG** | dài / ngắn | かみが ながいです (tóc dài) |
 | 13 | あかるい / くらい | 明るい / 暗い | **MINH** | sáng / tối | あかるい へや (căn phòng sáng sủa) |
-| 14 | どうやって | — | `dô:-yat-tê` | bằng cách nào | どうやって いきますか (đi bằng cách nào?) |
+| 14 | どうやって | — | — | bằng cách nào | どうやって いきますか (đi bằng cách nào?) |
 
 ### 2.2. Kanji mục tiêu hôm nay (`学・校・本・語`)
 

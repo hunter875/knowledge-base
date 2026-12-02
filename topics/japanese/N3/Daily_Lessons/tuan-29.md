@@ -4,9 +4,9 @@
 
 > **Mục tiêu trọng tâm Tuần 29:** *Try! N3* Chương 7–8 (Xu hướng & Cảm giác `～がち / ～気味 / ～っぽい`, Truyền đạt thông tin `～によると / ～とのことだ`) · Nạp từ vựng *Tango N3* · Nghe & ghi chú **3 tập *Japanese with Shun*** (văn nói tự nhiên).
 
-### Lịch phân bổ 6 ngày (4 tiếng/ngày)
+### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
-| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| Ngày | 20p Bước 0 | 20p Bước 1 | 40p Bước 2 | 35p Bước 3 | 65p Bước 4 | 20p Bước 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Thứ 2** | Xả Anki + 5 câu phản xạ T28 | Đọc hội thoại N3 (lần 1) | Nạp 8 từ đầu + 4 Kanji | Học `～がち / ～気味 / ～っぽい` | Nghe *Japanese with Shun* tập 1 + ghi cụm hay | Tự phân biệt 3 hậu tố xu hướng |
 | **Thứ 3** | Xả Anki + nói lại bài T2 | Phân tích từ nối truyền đạt | Nạp 8 từ sau + 4 Kanji | Drill 1–3 (`がち / 気味 / っぽい`) | Shadowing 3 phút đoạn hay của tập 1 | Ghi lỗi vào Sổ Lỗi Sai N3 |

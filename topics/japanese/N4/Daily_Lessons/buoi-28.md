@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 38, Ngày B — Cột mốc Ngày 100!):** Phân biệt rành mạch **`の` vs `こと`**, thực hành **Đọc mở rộng *Tadoku Level 1–2* (2 truyện)** và luyện kỹ năng **Retelling (Kể lại câu chuyện bằng lời của chính mình)**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

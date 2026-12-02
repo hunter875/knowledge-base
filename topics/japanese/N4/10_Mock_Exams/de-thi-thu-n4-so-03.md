@@ -12,10 +12,11 @@ tags: [japanese, jlpt, n4, mock-exam, full-length]
 
 [← Đề số 02](./de-thi-thu-n4-so-02.md) | [Mục lục 5 Đề Full N4](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 04 →](./de-thi-thu-n4-so-04.md)
 
-# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 03 (98 CÂU · 115 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 03 (98 CÂU · 115 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 > **Chủ đề xuyên suốt:** Du lịch, văn hóa lễ hội Nhật Bản, ẩm thực, thiên nhiên & trải nghiệm  
 > **Cấu trúc chuẩn JLPT N4 thật:** **98 câu · 115 phút · Thang 180 điểm · Đậu ≥ 90/180**  
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > - **Phần 1 — Từ vựng & Chữ Hán (言語知識・文字・語彙):** 35 câu · 25 phút  
 > - **Phần 2 — Ngữ pháp & Đọc hiểu (言語知識・文法・読解):** 35 câu · 55 phút  
 > - **Phần 3 — Nghe hiểu (聴解):** 28 câu · 35 phút  

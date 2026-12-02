@@ -4,9 +4,9 @@
 
 > **Mục tiêu trọng tâm Tuần 31:** Hoàn thành **chương cuối cùng *Try! N3* Chương 11** (`～わけだ / ～わけではない / ～しかない / ～ことはない`) · Nạp nốt *Tango N3* · Chinh phục **Đọc trung văn 400 chữ** bấm giờ chuẩn tốc độ thi JLPT N3.
 
-### Lịch phân bổ 6 ngày (4 tiếng/ngày)
+### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
-| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| Ngày | 20p Bước 0 | 20p Bước 1 | 40p Bước 2 | 35p Bước 3 | 65p Bước 4 | 20p Bước 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Thứ 2** | Xả Anki + 5 câu phản xạ T30 | Đọc trung văn 400 chữ (lần 1) | Nạp 8 từ đầu + 4 Kanji | Học `～わけだ` & `～わけではない` | Đọc trung văn #1 (400 chữ, bấm giờ 6p) | Rà soát câu phủ định một phần |
 | **Thứ 3** | Xả Anki + nói lại bài T2 | Phân tích mạch lập luận 400 chữ | Nạp 8 từ sau + 4 Kanji | Drill 1–3 (`わけだ / わけではない`) | Nghe hiểu 10 câu dạng JLPT N3 | Ghi lỗi vào Sổ Lỗi Sai N3 |

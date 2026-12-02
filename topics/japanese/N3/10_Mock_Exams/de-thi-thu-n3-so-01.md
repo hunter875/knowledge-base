@@ -11,11 +11,12 @@ theme: "Làm việc từ xa (Telework), công sở Nhật Bản, báo cáo-liên
 tags: [japanese, jlpt, n3, mock-exam, full-length, telework, office]
 ---
 
-# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 01 (102 CÂU · 140 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 01 (102 CÂU · 140 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 [← Mục lục 5 Đề Full N3](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 02 →](./de-thi-thu-n3-so-02.md)
 
 > **Cấu trúc chuẩn JLPT N3 thật:** **102 câu · 140 phút · Thang 180 điểm · Đậu ≥ 95 điểm** *(mỗi phần điểm thành phần ≥ 19/60)*  
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > - **Phần 1 — Từ vựng & Chữ Hán (文字・語彙):** 35 câu · **30 phút** (Câu 1–35)  
 > - **Phần 2 — Ngữ pháp & Đọc hiểu (文法・読解):** 39 câu · **70 phút** (Câu 36–74)  
 > - **Phần 3 — Nghe hiểu (聴解):** 28 câu · **40 phút** (Câu 75–102)  

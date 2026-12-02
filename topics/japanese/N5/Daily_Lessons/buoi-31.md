@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 13 (**Ngày A**) — Diễn tả mong muốn `N がほしいです` / `Vます + たいです`, mục đích di chuyển `N / Vます + に行きます` và 3 chữ Kanji (`火・土・金`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

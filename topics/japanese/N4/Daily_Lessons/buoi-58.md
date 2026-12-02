@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Chiến dịch Nước rút 4 ngày — Đề thi thử N4 số 07, 08, 09, 10** (bấm giờ thật + Audio MP3) tại [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md) → **Chinh phục cột mốc vàng: Đạt >= 80% trên ít nhất 3 đề liên tiếp!**
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15p mỗi ngày)

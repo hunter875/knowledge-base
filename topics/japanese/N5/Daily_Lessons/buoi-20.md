@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 7 (**Ngày B**) — Nắm chắc mẫu **`もう V-ました / まだです`**, cách hỏi nghĩa từ vựng (`"～"は 日本語で 何ですか`), xưng hô gia đình mình vs gia đình người khác + **Luyện đặt 20 câu mới** & thực hành **Irodori Starter Bài 7–8** (Chủ đề nhà cửa, mời khách & đời sống thường ngày).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -76,9 +78,9 @@
 | 7 | いもうと / いもうとさん | 妹 / 妹さん | **MUỘI** | em gái (mình) / (người khác) | 妹に プレゼントを あげます *(tặng quà cho em gái)* |
 | 8 | おっと（しゅじん） / ごしゅじん | 夫（主人） / ご主人 | **PHU** | chồng (mình) / chồng (người khác) | ご主人は どちらですか *(chồng chị ở đâu / làm gì?)* |
 | 9 | つま（かない） / おくさん | 妻（家内） / 奥さん | **THÊ** | vợ (mình) / vợ (người khác) | 妻に 花を あげました *(đã tặng hoa cho vợ)* |
-| 10 | もう | — | `mô:` | đã ~ rồi | もう 宿題（しゅくだい）を しました *(đã làm bài tập rồi)* |
-| 11 | まだ | — | `ma-da` | vẫn chưa | いいえ、まだです *(không, vẫn chưa)* |
-| 12 | これから | — | `kô-rê-ka-ra` | từ bây giờ, sắp sửa | これから 昼ごはんを 食べます *(giờ tôi sắp đi ăn trưa)* |
+| 10 | もう | — | — | đã ~ rồi | もう 宿題（しゅくだい）を しました *(đã làm bài tập rồi)* |
+| 11 | まだ | — | — | vẫn chưa | いいえ、まだです *(không, vẫn chưa)* |
+| 12 | これから | — | — | từ bây giờ, sắp sửa | これから 昼ごはんを 食べます *(giờ tôi sắp đi ăn trưa)* |
 
 ### 2.2. Bảng Cụm Hội thoại Mở rộng Thực chiến (Minna Bài 7 + Irodori Starter Bài 7–8)
 

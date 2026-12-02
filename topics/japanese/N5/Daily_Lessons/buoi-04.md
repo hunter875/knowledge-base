@@ -4,6 +4,8 @@
 
 > **Mục tiêu ngày 4:** Nắm chắc **25 chữ Katakana đầu tiên (`ア → ノ`)**, không bao giờ nhầm cặp "tử thần" **`シ` vs `ツ`**, hiểu cách viết **trường âm `ー`** trong Katakana, đọc trôi chảy **20 từ ngoại lai (Quốc gia, Đồ ăn, Công nghệ)**, và bắt đầu chu kỳ ôn tập Anki hằng ngày.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Thực chiến 4 Tiếng (Ngày 4)

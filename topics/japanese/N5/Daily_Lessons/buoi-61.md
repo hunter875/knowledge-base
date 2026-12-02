@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Làm **Đề thi thử N5 số 1 & 2** (bấm giờ thật + nghe Audio MP3) → Chấm & phân tích lỗi.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

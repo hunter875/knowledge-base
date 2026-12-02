@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 27 (Ngày A): Làm chủ hoàn toàn **Thể Khả năng (`可能形(かのうけい)`)**, phân biệt rạch ròi `見(み)えます・聞(き)こえます` với `見(み)られます・聞(き)けます` và dùng chuẩn trợ từ giới hạn `しか～ない`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

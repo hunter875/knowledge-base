@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 32 (**Ngày B**) — Thực chiến **Roleplay xin và đưa lời khuyên** về sức khỏe / phương pháp học tập + Nắm sắc thái khuyên bảo lịch sự trong đời sống thực tế.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 12 (**Ngày B**) + **Thi kiểm tra giữa kỳ N5 (Bài 1–12)** — Mục tiêu đạt **≥ 80% (≥ 8/10 câu)** để chính thức bước sang nửa sau N5 (Thể て từ Bài 13–14).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -71,17 +73,17 @@
 
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `〜は〜です` | — | `ha-dê-sư` | chủ đề câu | わたしは会社員（かいしゃいん）です（Tôi là nhân viên công ty） |
-| 2 | `〜に（thời gian）` | — | `ni` | vào lúc (mốc giờ/ngày) | ６時（ろくじ）に起（お）きます（Dậy lúc 6 giờ） |
-| 3 | `〜で（phương tiện）` | — | `dê` | bằng (xe, công cụ, ngôn ngữ) | バスで行（い）きます・はしで食（た）べます |
-| 4 | `〜で（nơi hành động）` | — | `dê` | tại (nơi diễn ra hành động) | 図書館（としょかん）で勉強（べんきょう）します（Học ở thư viện） |
-| 5 | `〜に（nơi tồn tại）` | — | `ni` | ở (với `あります・います`) | 部屋（へや）に猫（ねこ）がいます（Trong phòng có mèo） |
-| 6 | `〜と（cùng ai）` | — | `tô` | cùng với | 家族（かぞく）と旅行（りょこう）します（Du lịch cùng gia đình） |
-| 7 | `〜に（cho/nhận）` | — | `ni` | cho ai / từ ai | 母（はは）に花（はな）をあげました（Tặng hoa cho mẹ） |
-| 8 | `〜が（sở thích/năng lực）` | — | `ga` | đối tượng của `好き・上手・わかる` | 日本語（にほんご）がわかります（Hiểu tiếng Nhật） |
-| 9 | `〜から（lý do）` | — | `ka-ra` | vì ~ nên | 暑（あつ）いですから、水（みず）を飲（の）みます |
-| 10 | `〜や〜など` | — | `ya-na-dô` | ~ và ~ v.v. | 机（つくえ）の上（うえ）に本（ほん）やペンなどがあります |
-| 11 | `〜より／のほうが` | — | `yô-ri-nô-hô:-ga` | so sánh hơn (2 đối tượng) | 夏（なつ）より冬（ふゆ）のほうが好（す）きです |
+| 1 | `〜は〜です` | — | — | chủ đề câu | わたしは会社員（かいしゃいん）です（Tôi là nhân viên công ty） |
+| 2 | `〜に（thời gian）` | — | — | vào lúc (mốc giờ/ngày) | ６時（ろくじ）に起（お）きます（Dậy lúc 6 giờ） |
+| 3 | `〜で（phương tiện）` | — | — | bằng (xe, công cụ, ngôn ngữ) | バスで行（い）きます・はしで食（た）べます |
+| 4 | `〜で（nơi hành động）` | — | — | tại (nơi diễn ra hành động) | 図書館（としょかん）で勉強（べんきょう）します（Học ở thư viện） |
+| 5 | `〜に（nơi tồn tại）` | — | — | ở (với `あります・います`) | 部屋（へや）に猫（ねこ）がいます（Trong phòng có mèo） |
+| 6 | `〜と（cùng ai）` | — | — | cùng với | 家族（かぞく）と旅行（りょこう）します（Du lịch cùng gia đình） |
+| 7 | `〜に（cho/nhận）` | — | — | cho ai / từ ai | 母（はは）に花（はな）をあげました（Tặng hoa cho mẹ） |
+| 8 | `〜が（sở thích/năng lực）` | — | — | đối tượng của `好き・上手・わかる` | 日本語（にほんご）がわかります（Hiểu tiếng Nhật） |
+| 9 | `〜から（lý do）` | — | — | vì ~ nên | 暑（あつ）いですから、水（みず）を飲（の）みます |
+| 10 | `〜や〜など` | — | — | ~ và ~ v.v. | 机（つくえ）の上（うえ）に本（ほん）やペンなどがあります |
+| 11 | `〜より／のほうが` | — | — | so sánh hơn (2 đối tượng) | 夏（なつ）より冬（ふゆ）のほうが好（す）きです |
 | 12 | `〜で〜がいちばん` | 一番 | **NHẤT** | so sánh nhất (≥ 3 đối tượng) | 季節（きせつ）で秋（あき）がいちばん好（す）きです |
 
 ### 2.2. Bảng Tổng ôn Kanji trọng điểm Bài 1–12 (Tháng 1)

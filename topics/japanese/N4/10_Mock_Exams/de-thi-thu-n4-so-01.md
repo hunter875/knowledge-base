@@ -11,13 +11,14 @@ theme: "Công sở, dự án mới, giao tiếp đồng nghiệp & đi công tá
 tags: [japanese, jlpt, n4, mock-exam, full-length]
 ---
 
-# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 01 (98 CÂU · 115 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N4 FULL — ĐỀ SỐ 01 (98 CÂU · 115 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 [← Mục lục 5 Đề Full N4](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 02 →](./de-thi-thu-n4-so-02.md)
 
 > **Hướng dẫn làm bài chuẩn JLPT N4:**
 > - **Tổng thời gian:** 115 phút (Phần 1: 25 phút · Phần 2: 55 phút · Phần 3: 35 phút).
 > - **Thang điểm:** 180 điểm (Kiến thức ngôn ngữ + Đọc hiểu: 120 điểm · Nghe hiểu: 60 điểm).
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > - **Điều kiện đậu:** Tổng điểm **≥ 90/180** và không có phần nào dưới điểm liệt (Phần 1+2 ≥ 38/120 · Phần 3 ≥ 19/60).
 > - **Chủ đề xuyên suốt Đề 01:** Công sở, dự án mới, giao tiếp đồng nghiệp & đi công tác.
 

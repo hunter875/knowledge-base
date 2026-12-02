@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 25 (**Ngày B**) — Nói liền mạch 90 giây về dự định nếu có thời gian/tiền + hoàn thành *Irodori Starter* Bài 18 (**Hết sách!**).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -73,7 +75,7 @@
 
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | いろいろ おせわに なりました | — | `i-rô-i-rô ô-sê-wa-ni na-ri-ma-shi-ta` | Cảm ơn vì thời gian qua đã giúp đỡ nhiều | せんせい、いろいろ おせわに なりました (Thầy ơi, cảm ơn thầy đã giúp đỡ nhiều ạ) |
+| 1 | いろいろ おせわに なりました | — | — | Cảm ơn vì thời gian qua đã giúp đỡ nhiều | せんせい、いろいろ おせわに なりました (Thầy ơi, cảm ơn thầy đã giúp đỡ nhiều ạ) |
 | 2 | がんばります | 頑張ります | **NGOAN** | cố gắng | これからも がんばります (Từ nay tôi cũng sẽ cố gắng) |
 | 3 | どうぞ おげんきで | どうぞ お元気で | **NGUYÊN** | Chúc anh/chị luôn mạnh khỏe (lúc chia tay xa) | くにへ かえっても、どうぞ おげんきで (Về nước rồi chúc bạn luôn khỏe nhé) |
 | 4 | しょうらい | 将来 | **TƯƠNG** | tương lai | しょうらいの ゆめ (ước mơ tương lai) |
@@ -81,8 +83,8 @@
 | 6 | せかいじゅう | 世界中 | **THẾ** | khắp thế giới | せかいじゅうを りょこうする (du lịch khắp thế giới) |
 | 7 | ちょきんします | 貯金します | **TRỮ** | tiết kiệm tiền | まいつき ちょきんする (tiết kiệm tiền mỗi tháng) |
 | 8 | べんきょうを つづけます | 勉強を 続けます | **MIỄN** | tiếp tục việc học | にほんごの べんきょうを つづける (tiếp tục học tiếng Nhật) |
-| 9 | なかなか (〜ない) | — | `na-ka-na-ka na-i` | mãi mà không, khó mà | なかなか やすみが とれません (khó mà xin nghỉ được) |
-| 10 | これまで | — | `kô-rê-ma-dê` | cho đến tận bây giờ | これまで ありがとう ございました (Cảm ơn vì tất cả từ trước đến nay) |
+| 9 | なかなか (〜ない) | — | — | mãi mà không, khó mà | なかなか やすみが とれません (khó mà xin nghỉ được) |
+| 10 | これまで | — | — | cho đến tận bây giờ | これまで ありがとう ございました (Cảm ơn vì tất cả từ trước đến nay) |
 
 ### 2.2. Bảng 4 Kanji chốt sổ N5 (`元・気・世・界`)
 

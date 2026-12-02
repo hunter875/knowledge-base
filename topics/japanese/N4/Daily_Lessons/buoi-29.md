@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 39, Ngày A):** Nắm chắc hai mẫu chỉ nguyên nhân siêu phổ biến trong đời sống Nhật: **Nguyên nhân cảm xúc / trạng thái `～て / ～で`** và **Nguyên nhân lịch sự, khách quan `～ので`** (kèm mẫu `～途中で` — giữa chừng).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

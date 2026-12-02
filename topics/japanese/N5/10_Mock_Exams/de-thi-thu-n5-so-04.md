@@ -10,13 +10,14 @@ theme: "Công ty, lịch họp, sở thích, thể thao & thư viện"
 tags: [japanese, jlpt, n5, mock-exam, full-length]
 ---
 
-# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 04 (86 CÂU · 90 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N5 FULL — ĐỀ SỐ 04 (86 CÂU · 90 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 [← Đề số 03](./de-thi-thu-n5-so-03.md) | [Mục lục 5 Đề Full N5](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 05 →](./de-thi-thu-n5-so-05.md)
 
 > **Chủ đề trọng tâm Đề 04:** Công ty, lịch họp, sở thích, thể thao & thư viện  
 > **Cấu trúc chuẩn JLPT N5 thật:** 86 câu · 90 phút (Phần 1: 20 phút | Phần 2: 40 phút | Phần 3: 30 phút)  
 > **Thang điểm:** 180 điểm (Kiến thức ngôn ngữ + Đọc hiểu: 120 điểm | Nghe hiểu: 60 điểm)  
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > **Điều kiện đỗ:** Tổng điểm ≥ **80/180** và không phần nào dưới điểm liệt (Kiến thức ngôn ngữ & Đọc hiểu ≥ 38/120; Nghe hiểu ≥ 19/60)
 
 ---
@@ -272,7 +273,7 @@ tags: [japanese, jlpt, n5, mock-exam, full-length]
 3. すわない  
 4. すいません  
 
-**Câu 38.** わたしは にほんの えいがを （　） ことが あります。
+**Câu 38.** わたしは いちども にほんの えいがを （　） ことが ありません。
 1. みる  
 2. みて  
 3. みた  

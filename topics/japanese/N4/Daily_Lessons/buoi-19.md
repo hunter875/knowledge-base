@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 34 (**Ngày A**) — Làm theo đúng mẫu `～とおりに`, diễn đạt trình tự sau khi làm gì `～あとで` và làm việc B trong trạng thái không làm việc A `～ないで`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

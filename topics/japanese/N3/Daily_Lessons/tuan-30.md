@@ -4,9 +4,9 @@
 
 > **Mục tiêu trọng tâm Tuần 30:** *Try! N3* Chương 9–10 (Liên quan & Đối tượng `～について / ～に関して / ～に対して / ～にとって`) · Làm chủ **Văn nói Rút gọn N3** (`～ちゃう / ～とく / ～なきゃ / ～って`) · Nghe bắt ý tốc độ tự nhiên.
 
-### Lịch phân bổ 6 ngày (4 tiếng/ngày)
+### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
-| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| Ngày | 20p Bước 0 | 20p Bước 1 | 40p Bước 2 | 35p Bước 3 | 65p Bước 4 | 20p Bước 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Thứ 2** | Xả Anki + 5 câu phản xạ T29 | Đọc hội thoại N3 (lần 1) | Nạp 8 từ đầu + 4 Kanji | Học `～について / ～に関して / ～に対して` | Luyện chuyển 10 câu Văn viết ↔ Văn nói | Tự phân biệt `に関して` vs `に対して` |
 | **Thứ 3** | Xả Anki + nói lại bài T2 | Bóc tách toàn bộ dạng rút gọn | Nạp 8 từ sau + 4 Kanji | Drill 1–3 (`について / に関して / に対して`) | Nghe hội thoại tự nhiên + bắt dạng rút gọn | Ghi lỗi vào Sổ Lỗi Sai N3 |

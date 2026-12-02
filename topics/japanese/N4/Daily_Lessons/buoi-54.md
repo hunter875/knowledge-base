@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Tổng ôn 4 kỹ năng thực chiến (4 ngày)** — Hoàn tất toàn bộ *Irodori Elementary 2 (E2)*, đọc trôi chảy *Tadoku Level 2* (tăng tốc độ đọc không dịch thầm), và luyện **độc thoại 2–3 phút** theo khung triển khai ý chuẩn N4.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p mỗi ngày)

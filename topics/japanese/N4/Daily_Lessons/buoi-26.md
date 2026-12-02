@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 37, Ngày B):** Luyện kể chuyện trải nghiệm thực tế (bị làm phiền / được khen / rắc rối đời thường) bằng **Thể Bị động (`受身形`)**, phân biệt nguyên liệu `から` vs `で`, và thực hành giao tiếp thực tế *Irodori Sơ cấp 1 (E1)* Bài 8–9.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

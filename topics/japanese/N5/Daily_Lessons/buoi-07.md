@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** *Minna no Nihongo* **Bài 1 (Ngày A)** — Làm chủ cấu trúc nền tảng `N1 は N2 です / ではありません / ですか`, trợ từ `も` & `の`, 15 từ vựng cốt lõi Bài 1 và 3 Kanji số đếm đầu tiên (**`一・二・三`**). **100% không dùng Romaji.**
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Thực hành 4 Tiếng (Tick từng bước)

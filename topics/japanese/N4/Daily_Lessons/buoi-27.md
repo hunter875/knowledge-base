@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm (Minna no Nihongo II — Bài 38, Ngày A):** Làm chủ kỹ thuật **Danh từ hóa động từ bằng `の`** qua 4 mẫu cốt lõi: **`～のは [Tính từ] です`**, **`～のが [Thích/Giỏi/Nhanh/Chậm] です`**, **`～のを忘れました`**, và **`～のを知っていますか`**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

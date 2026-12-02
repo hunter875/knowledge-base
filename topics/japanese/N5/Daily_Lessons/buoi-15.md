@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 5 (**Ngày A**) — 3 động từ di chuyển cốt lõi (`行きます・来ます・帰ります`), bộ 3 trợ từ `へ` (hướng đến), `で` (phương tiện), `と` (cùng ai) + 3 Kanji mục tiêu (`行・来・年`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 16 (**Ngày B**) — Luyện nói 60 giây kể chuỗi việc làm trong một ngày + Giao tiếp thực tế **Irodori Starter Bài 13–14** (Hỏi đường đi lại & Mời bạn đến nhà / Đi thăm nơi nào đó).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -82,9 +84,9 @@
 
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | まず | — | `ma-zư` | trước tiên | まず、えきを でます (trước tiên, ra khỏi ga) |
+| 1 | まず | — | — | trước tiên | まず、えきを でます (trước tiên, ra khỏi ga) |
 | 2 | つぎに | 次に | **THỨ** | tiếp theo | つぎに、みぎへ まがります (tiếp theo, rẽ phải) |
-| 3 | まっすぐ | — | `mas-sư-gư` | thẳng | まっすぐ いって ください (hãy đi thẳng) |
+| 3 | まっすぐ | — | — | thẳng | まっすぐ いって ください (hãy đi thẳng) |
 | 4 | まがります (I) | 曲がります | **KHÚC** | rẽ, quẹo | ひだりへ まがって ください (hãy rẽ trái) |
 | 5 | あるきます (I) | 歩きます | **BỘ** | đi bộ | えきから ５ふん あるきます (đi bộ 5 phút từ ga) |
 | 6 | かど | 角 | **GÓC** | góc (đường) | つぎの かどを みぎへ (rẽ phải ở góc tiếp theo) |

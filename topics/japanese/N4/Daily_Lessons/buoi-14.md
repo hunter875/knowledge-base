@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 31 (**Ngày B**) — Trình bày kế hoạch tuần tới (bài nói 2 phút trôi chảy) + Thực chiến giao tiếp *Irodori E1* Bài 4–5 (Thời tiết, trang phục, rủ đi chơi & lên lịch hẹn).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 7 (**Ngày A**) — Trợ từ **`で`** chỉ công cụ / ngôn ngữ, cấu trúc **cho – nhận** (`あげます・もらいます` và nhóm động từ `かします・かります・おしえます・ならいます・かけます`) + 4 Kanji mục tiêu (`人・父・母・子`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -69,13 +71,13 @@
 | :-: | :--- | :---: | :--- | :--- | :--- |
 | 1 | きります | 切ります | **THIẾT** | cắt | はさみで 紙（かみ）を 切ります *(cắt giấy bằng kéo)* |
 | 2 | おくります | 送ります | **TỐNG** | gửi | メールで レポートを 送ります *(gửi báo cáo qua email)* |
-| 3 | あげます | — | `a-gê-ma-sư` | cho, tặng *(từ mình → người)* | 友達に プレゼントを あげます *(tặng quà cho bạn)* |
-| 4 | もらいます | — | `mô-ra-i-ma-sư` | nhận *(mình ← người)* | 先生に 辞書（じしょ）を もらいました *(nhận từ điển từ thầy)* |
+| 3 | あげます | — | — | cho, tặng *(từ mình → người)* | 友達に プレゼントを あげます *(tặng quà cho bạn)* |
+| 4 | もらいます | — | — | nhận *(mình ← người)* | 先生に 辞書（じしょ）を もらいました *(nhận từ điển từ thầy)* |
 | 5 | かします | 貸します | **THẢI** | cho mượn | 友達に お金（かね）を 貸します *(cho bạn mượn tiền)* |
 | 6 | かります | 借ります | **TÁ** | mượn | 図書館（としょかん）から 本を 借ります *(mượn sách từ thư viện)* |
 | 7 | おしえます | 教えます | **GIÁO** | dạy, chỉ bảo | 日本語を 教えます *(dạy tiếng Nhật)* |
 | 8 | ならいます | 習います | **TẬP** | học (từ ai đó) | 山田さんに 英語（えいご）を 習います *(học tiếng Anh từ anh Yamada)* |
-| 9 | かけます | — | `ka-kê-ma-sư` | gọi (điện thoại) | 会社に 電話（でんわ）を かけます *(gọi điện đến công ty)* |
+| 9 | かけます | — | — | gọi (điện thoại) | 会社に 電話（でんわ）を かけます *(gọi điện đến công ty)* |
 | 10 | て / はし / スプーン / ナイフ | 手 / — / — / — | **THỦ** | tay / đũa / thìa / dao | 手で 食べます / はしで 食べます *(ăn bằng tay / bằng đũa)* |
 | 11 | パソコン / けいたい | — / 携帯 | **HUỀ** | máy tính / điện thoại di động | 携帯で 写真を 撮ります *(chụp ảnh bằng điện thoại)* |
 | 12 | ちち / はは | 父 / 母 | **PHỤ** | bố (mình) / mẹ (mình) | 父に 時計を もらいました *(nhận đồng hồ từ bố)* |

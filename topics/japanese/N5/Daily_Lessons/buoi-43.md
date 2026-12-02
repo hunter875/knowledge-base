@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 19 (**Ngày A**) — **Thể `た` (`た形`)**, kinh nghiệm `Vたことがあります`, liệt kê `Vたり～Vたりします`, biến đổi trạng thái `なります`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

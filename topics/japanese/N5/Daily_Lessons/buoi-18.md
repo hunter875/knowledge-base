@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 6 (**Ngày B**) + Tổng hợp toàn diện **Tuần 3 (Bài 4–6)** gồm hệ thống trợ từ (`に・から・まで・へ・で・と・を`), trọn bộ **11 Kanji Tuần 3 (`日・月・時・分・行・来・年・食・飲・見・聞`)**, **Roleplay rủ bạn đi ăn** và **Kiểm tra cuối tuần Bài 4–6**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -69,16 +71,16 @@
 
 | STT | Từ vựng / Trợ từ (Kana) | Kanji | Hán Việt | Nghĩa / Chức năng | Cụm / Ví dụ chuẩn xác |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | に *(thời gian)* | — | `ni` | vào lúc (mốc giờ/ngày có số) | 7時（しちじ）**に** 起（お）きます *(dậy lúc 7h)* |
-| 2 | に *(đối tượng gặp)* | — | `ni` | gặp ai đó | 友達（ともだち）**に** 会（あ）います *(gặp bạn)* |
+| 1 | に *(thời gian)* | — | — | vào lúc (mốc giờ/ngày có số) | 7時（しちじ）**に** 起（お）きます *(dậy lúc 7h)* |
+| 2 | に *(đối tượng gặp)* | — | — | gặp ai đó | 友達（ともだち）**に** 会（あ）います *(gặp bạn)* |
 | 3 | から・まで | — | `ka-ra, ma-dê` | từ ~ đến ~ (thời gian/địa điểm) | 9時**から** 5時**まで** 働きます *(làm từ 9h đến 5h)* |
-| 4 | へ *(đọc là `え`)* | — | `hê   ê` | hướng di chuyển tới đâu | 京都（きょうと）**へ** 行（い）きます *(đi Kyoto)* |
-| 5 | で *(phương tiện)* | — | `dê` | đi bằng phương tiện gì | 電車（でんしゃ）**で** 帰（かえ）ります *(về bằng tàu)* |
-| 6 | で *(nơi hành động)* | — | `dê` | làm hành động tại địa điểm nào | 図書館（としょかん）**で** 勉強（べんきょう）します *(học ở thư viện)* |
-| 7 | と *(cùng ai / và)* | — | `tô` | cùng với ai / liệt kê danh từ | 家族（かぞく）**と** 食べます *(ăn cùng gia đình)* |
-| 8 | を *(đọc là `お`)* | — | `ô   ô` | tân ngữ của ngoại động từ | 音楽（おんがく）**を** 聞（き）きます *(nghe nhạc)* |
+| 4 | へ *(đọc là `え`)* | — | — | hướng di chuyển tới đâu | 京都（きょうと）**へ** 行（い）きます *(đi Kyoto)* |
+| 5 | で *(phương tiện)* | — | — | đi bằng phương tiện gì | 電車（でんしゃ）**で** 帰（かえ）ります *(về bằng tàu)* |
+| 6 | で *(nơi hành động)* | — | — | làm hành động tại địa điểm nào | 図書館（としょかん）**で** 勉強（べんきょう）します *(học ở thư viện)* |
+| 7 | と *(cùng ai / và)* | — | — | cùng với ai / liệt kê danh từ | 家族（かぞく）**と** 食べます *(ăn cùng gia đình)* |
+| 8 | を *(đọc là `お`)* | — | — | tân ngữ của ngoại động từ | 音楽（おんがく）**を** 聞（き）きます *(nghe nhạc)* |
 | 9 | なにも ～ません | 何も | **HÀ** | không (làm/ăn) gì cả | 何**も** 食べませんでした *(đã không ăn gì cả)* |
-| 10 | どこへも ～ません | — | `dô-kô-hê-mô ma-sên` | không đi đâu cả | どこへ**も** 行きませんでした *(đã không đi đâu cả)* |
+| 10 | どこへも ～ません | — | — | không đi đâu cả | どこへ**も** 行きませんでした *(đã không đi đâu cả)* |
 | 11 | じゃ、また あした | — | `ja, ma-ta a-shi-ta` | vậy hẹn gặp lại ngày mai | じゃ、また 来週（らいしゅう） *(hẹn gặp tuần sau)* |
 | 12 | ときどき / いつも | 時々 / — | **THỜI** | thỉnh thoảng / luôn luôn | ときどき 映画（えいが）を 見ます *(thỉnh thoảng xem phim)* |
 

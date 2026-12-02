@@ -11,13 +11,14 @@ theme: "Môi trường, tái chế, chống lãng phí thực phẩm (フード�
 tags: [japanese, jlpt, n3, mock-exam, full-length, environment, health, sleep]
 ---
 
-# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 03 (102 CÂU · 140 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 03 (102 CÂU · 140 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 [← Đề số 02](./de-thi-thu-n3-so-02.md) | [Mục lục 5 Đề Full N3](./_index.md) | [START-HERE](../../START-HERE.md) | [Đề số 04 →](./de-thi-thu-n3-so-04.md)
 
 > **Chủ đề xuyên suốt Đề số 03:** Môi trường, phân loại rác & tái chế, chống lãng phí thực phẩm (フードロス), sức khỏe & chất lượng giấc ngủ.  
 > **Cấu trúc chuẩn JLPT N3 thật:** **102 câu** · **140 phút** (Từ vựng & Chữ Hán: 30 phút | Ngữ pháp & Đọc hiểu: 70 phút | Nghe hiểu: 40 phút).  
 > **Thang điểm:** **180 điểm** (Từ vựng–Ngữ pháp: 60 | Đọc hiểu: 60 | Nghe hiểu: 60) · **Điều kiện đậu:** Tổng ≥ **95/180** và mỗi phần ≥ **19/60**.
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 
 ---
 

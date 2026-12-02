@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 50 (**Ngày B**) — **Hoàn tất trọn vẹn 50 bài Minna no Nihongo I & II!** Làm chủ **Bảng đối chiếu Tôn kính ngữ (`尊敬語`) vs Khiêm nhường ngữ (`謙譲語`)**, nguyên tắc Trong–Ngoài (`内・外`) và ứng dụng giao tiếp công sở thực chiến.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

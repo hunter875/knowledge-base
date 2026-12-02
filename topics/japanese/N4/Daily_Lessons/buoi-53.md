@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** **Tổng ôn hệ thống 2 ngày** — Rà quét toàn bộ **300–350 Kanji N4**, chốt sạch các cặp ngữ pháp dễ nhầm tại [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md), [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) và làm bài tập tổng hợp *Sou Matome N4*.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (20p mỗi ngày)

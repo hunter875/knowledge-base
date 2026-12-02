@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 30 (**Ngày B**) + Tổng ôn & Kiểm tra **Bài 28–30** (`～ながら・～し・～ています・～てしまいます・～てあります・～ておきます`) + Roleplay chuẩn bị cuộc họp (`仕事`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

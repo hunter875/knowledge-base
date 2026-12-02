@@ -144,7 +144,7 @@ Hãy bắt đầu Phần 1 ngay nhé!
 <details>
 <summary>Xem đáp án</summary>
 
-- **Đáp án đúng:** **A. 連絡** (`れんらく` — `rên-ra-kư` — liên lạc/thông báo trước cho tất cả mọi người).
+- **Đáp án đúng:** **A. 連絡** (`れんらく` — liên lạc/thông báo trước cho tất cả mọi người).
 </details>
 
 3. **Tử huyệt 3 (Kính ngữ):** お忙しいところ、お時間を（　　　）ありがとうございます。
@@ -152,7 +152,7 @@ Hãy bắt đầu Phần 1 ngay nhé!
 <details>
 <summary>Xem đáp án</summary>
 
-- **Đáp án đúng:** **A. いただき** (`ô-ji-kan ô i-ta-đa-ki a-ri-ga-tô: gô-za-i-ma-sư` — Cảm ơn ngài đã dành thời gian giữa lúc bận rộn ạ).
+- **Đáp án đúng:** **A. いただき** (`お時間をいただき、ありがとうございます` — Cảm ơn ngài đã dành thời gian giữa lúc bận rộn ạ).
 </details>
 
 4. **Tử huyệt 4 (Đọc hiểu kết nối):** この方法はコストが低い。（　　　）、時間がかかりすぎるという欠点がある。
@@ -160,7 +160,7 @@ Hãy bắt đầu Phần 1 ngay nhé!
 <details>
 <summary>Xem đáp án</summary>
 
-- **Đáp án đúng:** **A. 一方** (`いっぽう` — `ip-pô:` — mặt khác, tuy nhiên — nối giữa ưu điểm và nhược điểm).
+- **Đáp án đúng:** **A. 一方** (`いっぽう` — mặt khác, tuy nhiên — nối giữa ưu điểm và nhược điểm).
 </details>
 
 5. **Tử huyệt 5 (Phản xạ Nghe/Nói):** Khi sếp khen công việc mình làm tốt: `よく頑張ってくれたね。ありがとう。` — Câu đáp công sở chuẩn mực nhất là?
@@ -168,25 +168,25 @@ Hãy bắt đầu Phần 1 ngay nhé!
 <details>
 <summary>Xem đáp án</summary>
 
-- **Đáp án đúng:** **B. とんでもないです。ありがとうございます。** (`tôn-đê-mô-na-i đê-sư. A-ri-ga-tô: gô-za-i-ma-sư` — Không có gì đâu ạ [khiêm tốn], em cảm ơn sếp ạ).
+- **Đáp án đúng:** **B. とんでもないです。ありがとうございます。** *(Không có gì đâu ạ [khiêm tốn], em cảm ơn sếp ạ).*
 </details>
 
 ---
 
-### 5.2. Checklist 10 Tiêu chí Tốt nghiệp JLPT N3 Toàn diện
+### 5.2. Checklist 10 Tiêu chí Tốt nghiệp N3 Toàn diện (JLPT Độc lập + Giao tiếp Độc lập)
 
-Đánh dấu `[x]` từng tiêu chí. Khi đạt tối thiểu **8/10 tiêu chí** (bắt buộc có tiêu chí #1, #2, #3), chúc mừng bạn đã **chính thức tốt nghiệp N3**!
+Đánh dấu `[x]` từng tiêu chí. Bắt buộc đạt **đồng thời** nhóm đánh giá JLPT độc lập (#1–#3) **VÀ** nhóm năng lực giao tiếp độc lập (#7–#9):
 
-- [ ] **1. Điểm thi thử Đề số 10 đạt ≥ 115/180** (và không kỹ năng nào dưới 32/60) trong điều kiện bấm giờ chuẩn 140 phút.
-- [ ] **2. Trung bình 5 đề gần nhất (Đề 06 → Đề 10) đạt ≥ 110/180**, phong độ ổn định, không phụ thuộc may mắn.
+- [ ] **1. Đánh giá độc lập với *JLPT Official Practice Workbook N3 Vol. 1 & 2*:** Bấm giờ thật 140 phút, đạt ngưỡng tham khảo nội bộ **≥ 75–80% tổng số câu** và không phần nào dưới **50%** *(lưu ý: JLPT thật chấm theo mô hình IRT, không quy đổi tuyến tính sang thang 180 điểm)*.
+- [ ] **2. Ổn định trên ngân hàng 5 Đề thi thử nội bộ N3:** Đạt ổn định **≥ 75%** ở cả 3 phần, không phụ thuộc may mắn hay học thuộc đáp án.
 - [ ] **3. Quản trị thời gian chuẩn:** Hoàn thành trọn vẹn Phần 2 (Ngữ pháp + Đọc hiểu) trong 70 phút, không phải khoanh bừa nguyên bài đọc vì hết giờ.
-- [ ] **4. Anki sạch tồn đọng:** Duy trì `Review = 0`, thuộc chắc bộ từ vựng & ~650 Kanji cốt lõi từ N5 → N3, phân biệt rõ 35 cặp Kanji dễ nhầm.
+- [ ] **4. Anki sạch tồn đọng:** Duy trì `Review = 0`, nắm chắc bộ từ vựng & Kanji cốt lõi từ N5 → N3, phân biệt rõ 35 cặp Kanji dễ nhầm.
 - [ ] **5. Làm chủ 35 mẫu Ngữ pháp N3 cốt lõi:** Không còn nhầm các cặp kinh điển (`わけだ/わけではない`, `によって/にとって`, `うちに/間に`, `おかげで/せいで`).
-- [ ] **6. Nghe hiểu tốc độ thực tế 1.0x:** Nghe hiểu ≥ 75% nội dung hội thoại tự nhiên (bao gồm văn nói rút gọn `～ちゃう・～てる・～なきゃ` và bẫy từ chối gián tiếp).
-- [ ] **7. Đọc hiểu độc lập:** Đọc hiểu tin tức *NHK News Web Easy* và bài Trung văn N3 mà không cần dịch từng chữ sang tiếng Việt.
-- [ ] **8. Giao tiếp liên tục 15 phút:** Hoàn thành bài phỏng vấn đầu ra 15 phút với AI Giám khảo đạt điểm trung bình **≥ 7.5/10**.
-- [ ] **9. Ứng dụng Keigo – Horenso công sở:** Biết cách báo cáo tiến độ/sự cố, viết email xác nhận/xin lỗi và phân biệt đúng Tôn kính ngữ – Khiêm nhường ngữ.
-- [ ] **10. Sở hữu "Sổ Lỗi Sai N3" đã được vá sạch:** Đã làm lại đúng ≥ 90% các câu từng sai trong 10 đề thi thử.
+- [ ] **6. Nghe hiểu tốc độ thực tế 1.0x (Audio bản ngữ):** Nghe hiểu ≥ 75% nội dung hội thoại tự nhiên (bao gồm văn nói rút gọn `～ちゃう・～てる・～なきゃ` và bẫy từ chối gián tiếp).
+- [ ] **7. Đọc hiểu độc lập:** Đọc hiểu tin tức *NHK News Web Easy* và bài Trung văn N3, nắm ý chính & suy luận mà không cần dịch từng chữ.
+- [ ] **8. Cổng Giao tiếp Độc lập N3 (Thu âm 10–15 phút không kịch bản):** Đạt đủ 5 tiêu chí: *(a) Tự tạo câu phức nêu quan điểm + lý do + ví dụ (3–5p); (b) Hiểu & phản hồi câu hỏi phản biện bất ngờ; (c) Diễn đạt thay thế mạch lạc khi thiếu từ; (d) Độ chính xác, ngữ điệu & độ trôi chảy dễ hiểu; (e) Chủ động duy trì và phát triển hội thoại ≥ 10–15 phút*.
+- [ ] **9. Ứng dụng Keigo – Horenso công sở:** Biết cách báo cáo tiến độ/sự cố, viết email xác nhận/xin lỗi và phân biệt đúng Tôn kính ngữ – Khiêm nhường ngữ (`うち・そと`).
+- [ ] **10. Sở hữu "Sổ Lỗi Sai N3" đã được vá sạch:** Đã làm lại đúng ≥ 90% các câu từng sai trong bộ đề luyện tập & đề chính thức.
 
 ---
 

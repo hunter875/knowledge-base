@@ -11,11 +11,12 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, tong-duyet]
 
 [← Đề số 04](./de-thi-thu-n3-so-04.md) | [Mục lục 5 Đề Full N3](./_index.md) | [START-HERE](../../START-HERE.md)
 
-# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 05 (102 CÂU · 140 PHÚT · THANG 180 ĐIỂM)
+# ĐỀ THI THỬ JLPT N3 FULL — ĐỀ SỐ 05 (102 CÂU · 140 PHÚT · ĐỀ MÔ PHỎNG NỘI BỘ)
 
 > **Chủ đề xuyên suốt:** Đề tổng duyệt sát phòng thi JLPT N3 thật — hội tụ đầy đủ bẫy Kanji giống mặt chữ, cụm ngữ pháp gần nghĩa (`わけ` / `はず` / `に違いない`), văn nói rút gọn, kính ngữ công sở và cú quay xe phút chót trong Nghe hiểu.  
 > **Cấu trúc chuẩn JLPT N3:** 102 câu · 140 phút (Phần 1: 30 phút | Phần 2: 70 phút | Phần 3: 40 phút)  
 > **Thang điểm:** 180 điểm (Từ vựng & Ngữ pháp: 60 | Đọc hiểu: 60 | Nghe hiểu: 60)  
+> - **Lưu ý chấm điểm (IRT):** Đề mô phỏng nội bộ chấm theo **% câu đúng từng phần** (ngưỡng tham khảo nội bộ ≥ 75–80%, không phần nào < 50%). JLPT chính thức chấm theo **IRT**, không quy đổi tuyến tính số câu đúng sang thang 180 điểm.
 > **Điều kiện đậu:** Tổng điểm **≥ 95/180** và mỗi kỹ năng **≥ 19/60** (không bị điểm liệt).
 
 ---

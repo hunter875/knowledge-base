@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 25 (**Ngày A**) — Điều kiện `〜たら`, nhượng bộ `〜ても` + hoàn tất 100–120 Kanji N5.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -73,11 +75,11 @@
 | 4 | たります | 足ります | **TÚC** | đủ | おかねが たりない (không đủ tiền) |
 | 5 | いなか | 田舎 | **ĐIỀN** | miền quê | いなかに すむ (sống ở miền quê) |
 | 6 | たいしかん | 大使館 | **ĐẠI** | đại sứ quán | ベトナムたいしかん (Đại sứ quán Việt Nam) |
-| 7 | グループ | — | `gư-rư:-pư` | nhóm | グループで はなす (nói chuyện theo nhóm) |
-| 8 | チャンス | — | `chan-sư` | cơ hội | チャンスが あったら、ちょうせんします (Nếu có cơ hội sẽ thử sức) |
+| 7 | グループ | — | — | nhóm | グループで はなす (nói chuyện theo nhóm) |
+| 8 | チャンス | — | — | cơ hội | チャンスが あったら、ちょうせんします (Nếu có cơ hội sẽ thử sức) |
 | 9 | おく | 億 | **ỨC** | trăm triệu (100.000.000) | １おくえん (100 triệu yên) |
-| 10 | もし (〜たら) | — | `mô-shi ta-ra` | nếu như (đi cặp với `〜たら`) | もし じかんが あったら (Nếu có thời gian) |
-| 11 | いくら (〜ても) | — | `i-kư-ra tê-mô` | cho dù bao nhiêu (đi cặp với `〜ても`) | いくら かんがえても わからない (Dù nghĩ mấy cũng không hiểu) |
+| 10 | もし (〜たら) | — | — | nếu như (đi cặp với `〜たら`) | もし じかんが あったら (Nếu có thời gian) |
+| 11 | いくら (〜ても) | — | — | cho dù bao nhiêu (đi cặp với `〜ても`) | いくら かんがえても わからない (Dù nghĩ mấy cũng không hiểu) |
 | 12 | てんきん | 転勤 | **CHUYỂN** | chuyển công tác | おおさかへ てんきんする (chuyển công tác đi Osaka) |
 
 ### 2.2. Bảng 6 Kanji cuối chốt mốc 100–120 Kanji N5 (`考・着・足・多・少・古`)

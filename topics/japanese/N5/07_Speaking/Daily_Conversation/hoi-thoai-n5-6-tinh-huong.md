@@ -151,3 +151,17 @@
 - `〜から〜までです` — Từ ~ đến ~
 - `〜の後で、〜ます` — Sau khi ~, tôi làm ~
 - `だいたい〜ごろ寝ます` — Tầm khoảng ~ thì tôi đi ngủ
+
+---
+
+## 7. Bài tập Xử lý 5 Biến thể Bất ngờ (Kiểm tra Phản ứng Thực tế — Không học vẹt kịch bản)
+
+Sau khi đã quen 6 tình huống trên, hãy **che gợi ý** và tự ứng biến thành tiếng với 5 tình huống bất ngờ dưới đây:
+
+| Tình huống ban đầu | Biến thể bất ngờ cần xử lý | Gợi ý phản xạ tự nhiên (N5) |
+| :--- | :--- | :--- |
+| Mua 3 quả táo | Nhân viên báo cửa hàng **chỉ còn 2 quả** | `じゃあ、２つください。あと、みかんも３つお願（ねが）いします。` *(Vậy cho tôi 2 quả. Thêm 3 quả quýt nữa nhé.)* |
+| Gọi cà phê | Nhân viên báo **hết cà phê rồi** | `そうですか。じゃあ、こうちゃ（／おちゃ）を１杯（いっぱい）お願（ねが）いします。` *(Thế à. Vậy cho tôi 1 ly trà nhé.)* |
+| Thanh toán tiền mặt | Phát hiện **không mang đủ tiền** | `すみません、おかねが たりません（／ちょっと ありません）。カードで いいですか。` *(hoặc: `すみません、これは やめます。`)* |
+| Gửi bưu kiện đường bay | **Chi phí vượt ngân sách** dự kiến | `ちょっと たかいですね。ふなびんは いくらですか。じゃあ、ふなびんで お願（ねが）いします。` |
+| Hỏi đường ra nhà ga | **Không hiểu câu trả lời** (người nói nhanh) | `すみません、もう いちど ゆっくり お願（ねが）いします。ここに かいて くださいませんか。` |

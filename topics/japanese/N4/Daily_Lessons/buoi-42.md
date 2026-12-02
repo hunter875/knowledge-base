@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 45 (**Ngày B**) — Củng cố thực chiến + Kiểm tra tổng hợp **Bài 43–45** (`～そうです` trông có vẻ, `～て来ます`, `～すぎる`, `～やすい・にくい`, `～場合は`, `～のに`) + Cập nhật `Error Log`.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

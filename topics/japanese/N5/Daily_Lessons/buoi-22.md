@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 8 (**Ngày B**) — Miêu tả thành phố / món ăn bằng câu nối tính từ (`が` / `そして`) + Đọc mở rộng *Tadoku Level 0* (1 truyện).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -73,16 +75,16 @@
 | 2 | `たべもの` | 食べ物 | **THỰC** | đồ ăn, thức ăn | ベトナムの食べ物（たべもの）（đồ ăn Việt Nam） |
 | 3 | `ところ` | 所 | **SỞ** | nơi, chỗ | 静（しず）かな所（ところ）（nơi yên tĩnh） |
 | 4 | `せいかつ` | 生活 | **SINH** | cuộc sống, sinh hoạt | 日本（にほん）の生活（せいかつ）（cuộc sống ở Nhật） |
-| 5 | `にぎやか（な）` | — | `ni-gi-ya-ka-na` | náo nhiệt, đông vui | 東京（とうきょう）はにぎやかです（Tokyo rất náo nhiệt） |
+| 5 | `にぎやか（な）` | — | — | náo nhiệt, đông vui | 東京（とうきょう）はにぎやかです（Tokyo rất náo nhiệt） |
 | 6 | `ゆうめい（な）` | 有名 | **HỮU** | nổi tiếng | 有名（ゆうめい）な料理（りょうり）（món ăn nổi tiếng） |
 | 7 | `しんせつ（な）` | 親切 | **THÂN** | thân thiện, tốt bụng | 親切（しんせつ）な人（ひと）（người tốt bụng） |
 | 8 | `べんり（な）` | 便利 | **TIỆN** | tiện lợi | 便利（べんり）な町（まち）（thành phố tiện lợi） |
-| 9 | `おいしい` | — | `ô-i-shi-i` | ngon | とてもおいしいです（rất ngon） |
+| 9 | `おいしい` | — | — | ngon | とてもおいしいです（rất ngon） |
 | 10 | `からい` | 辛い | **TÂN** | cay | 少（すこ）し辛（から）いです（hơi cay một chút） |
 | 11 | `あまい` | 甘い | **CAM** | ngọt | 甘（あま）いケーキ（bánh ngọt） |
-| 12 | `どう` | — | `dô:` | như thế nào | 日本（にほん）の生活（せいかつ）はどうですか（Cuộc sống ở Nhật thế nào?） |
-| 13 | `どんな` | — | `dôn-na` | như thế nào (+ Danh từ) | どんな町（まち）ですか（Là thành phố như thế nào?） |
-| 14 | `そして` | — | `sô-shi-tê` | và, hơn nữa | 安（やす）いです。そして、おいしいです（Rẻ. Và ngon nữa） |
+| 12 | `どう` | — | — | như thế nào | 日本（にほん）の生活（せいかつ）はどうですか（Cuộc sống ở Nhật thế nào?） |
+| 13 | `どんな` | — | — | như thế nào (+ Danh từ) | どんな町（まち）ですか（Là thành phố như thế nào?） |
+| 14 | `そして` | — | — | và, hơn nữa | 安（やす）いです。そして、おいしいです（Rẻ. Và ngon nữa） |
 
 ### 2.2. Ôn & Củng cố Kanji mục tiêu (Bài 8 — Cặp tính chất & Địa điểm)
 

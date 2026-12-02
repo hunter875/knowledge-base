@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 13 (**Ngày B**) — Luyện nói 60 giây liền mạch về mong muốn cuối tuần + Thực hành giao tiếp đời sống **Irodori Starter Bài 11–12** (Sở thích & Sự kiện/Lịch hẹn).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -87,10 +89,10 @@
 | 3 | しゅみ | 趣味 | **THÚ** | sở thích | しゅみは りょこうです (sở thích là du lịch) |
 | 4 | やすみの ひ | 休みの日 | **HƯU** | ngày nghỉ | やすみの ひに やすみます (nghỉ ngơi vào ngày nghỉ) |
 | 5 | まつり | 祭り | **TẾ** | lễ hội | なつまつりに いきます (đi lễ hội mùa hè) |
-| 6 | コンサート | — | `kôn-sa:-tô` | buổi hòa nhạc | コンサートを ききに いきます (đi nghe hòa nhạc) |
+| 6 | コンサート | — | — | buổi hòa nhạc | コンサートを ききに いきます (đi nghe hòa nhạc) |
 | 7 | びじゅつかん | 美術館 | **MỈ** | bảo tàng mỹ thuật | びじゅつかんで えを みます (xem tranh ở bảo tàng) |
 | 8 | ぜひ | 是非 | **THỊ** | nhất định | ぜひ いきたいです (nhất định muốn đi) |
-| 9 | そうですね | — | `sô:-dê-sư-nê` | đúng vậy nhỉ / để xem nào | そうですね、うみへ いきたいです |
+| 9 | そうですね | — | — | đúng vậy nhỉ / để xem nào | そうですね、うみへ いきたいです |
 | 10 | ごちゅうもんは | ご注文は | **CHÚ** | quý khách gọi món gì? | ごちゅうもんは おきまりですか |
 | 11 | ていしょく | 定食 | **ĐỊNH** | cơm suất (set ăn) | ぎゅうどん ていしょく (suất cơm bò) |
 | 12 | べつべつに | 別々に | **BIỆT** | riêng ra (tính tiền riêng) | べつべつに おねがいします (cho tính tiền riêng ạ) |

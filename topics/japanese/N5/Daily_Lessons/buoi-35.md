@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 15 (**Ngày A**) — Xin phép `Vても いいですか`, cấm đoán `Vては いけません`, và nghĩa thứ 2 cực quan trọng của `Vて います` (Diễn tả **trạng thái đang tồn tại**, nghề nghiệp, nơi ở, kết hôn).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
@@ -87,11 +89,11 @@
 | 5 | すみます (I) | 住みます | **TRÚ** | sống, cư trú | とうきょうに すんで います (đang sống ở Tokyo) |
 | 6 | けんきゅうします (III) | 研究します | **NGHIÊN** | nghiên cứu | けいざいを けんきゅうして います (nghiên cứu kinh tế) |
 | 7 | しりょう | 資料 | **TƯ** | tài liệu | しりょうを コピーします (photo tài liệu) |
-| 8 | カタログ | — | `ka-ta-rô-gư` | ca-ta-lô | カタログを もらいます (nhận ca-ta-lô) |
+| 8 | カタログ | — | — | ca-ta-lô | カタログを もらいます (nhận ca-ta-lô) |
 | 9 | じこくひょう | 時刻表 | **THỜI** | bảng giờ tàu | じこくひょうを みます (xem bảng giờ tàu) |
 | 10 | ふく | 服 | **PHỤC** | quần áo | ふくを かいます (mua quần áo) |
 | 11 | せいひん | 製品 | **CHẾ** | sản phẩm | にほんの せいひん (sản phẩm Nhật Bản) |
-| 12 | ソフト | — | `sô-phư-tô` | phần mềm | パソコンの ソフト (phần mềm máy tính) |
+| 12 | ソフト | — | — | phần mềm | パソコンの ソフト (phần mềm máy tính) |
 | 13 | はいしゃ | 歯医者 | **XỈ** | nha sĩ | はいしゃへ いきます (đi nha sĩ) |
 | 14 | どくしん | 独身 | **ĐỘC** | độc thân | わたしは どくしんです (tôi còn độc thân) |
 

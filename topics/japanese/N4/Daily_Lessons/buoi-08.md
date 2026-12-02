@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna no Nihongo II — Bài 28 (Ngày B): Luyện nói liền mạch **90 giây** giải thích lý do chọn công việc / sở thích bằng `～し、～し` và thực hành nghe–nói tình huống giao tiếp theo *Irodori Elementary 1 — Bài 2 & Bài 3*.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 2 (**Ngày B**) — Luyện hỏi đồ vật (`なんの～ / だれの～`), phản hồi `そうです / そうじゃありません (ちがいます)`, 10 cụm giao tiếp thực tế & *Irodori Starter* Bài 4.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Tự học 4 Tiếng (Tick từng bước)

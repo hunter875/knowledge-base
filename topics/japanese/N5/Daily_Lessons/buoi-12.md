@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 3 (**Ngày B**) + Tổng hợp toàn diện **Bài 1–3**, trọn bộ **10 Kanji (`一 → 十`)** & đọc giá tiền trăm/nghìn + **Bài kiểm tra Cuối Tuần 2 (15 câu)** + **Bài thi Nói 45 giây**.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Tổng ôn 4 Tiếng (Chốt Tuần 2)

@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 14 (**Ngày A**) — **Quy tắc chia thể `て` Nhóm 1–2–3** (cột mốc quan trọng nhất N5) + 2 mẫu câu nền tảng `Vて ください` (Hãy làm...) và `Vて います` (Đang làm...).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

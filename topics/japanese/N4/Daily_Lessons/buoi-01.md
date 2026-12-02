@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Rà soát toàn bộ 4 thể cốt lõi của động từ (`て・ない・た・辞書形(じしょけい)`), củng cố nền tảng chia 3 nhóm động từ và tổng kiểm tra 100 Kanji N5 trước khi bước vào Minna no Nihongo II.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

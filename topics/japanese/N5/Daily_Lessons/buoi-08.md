@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** *Minna no Nihongo* **Bài 1 (Ngày B)** + *Irodori Starter* **Bài 3** — Mở rộng từ vựng tuổi tác, quốc tịch, quê quán (`～から来ました`), luyện Đọc hiểu, Roleplay ngày đầu đi làm, **Tự giới thiệu bản thân 30 giây** và Viết 5 câu hoàn chỉnh.
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## 1. Lộ trình Thực hành 4 Tiếng (Tick từng bước)

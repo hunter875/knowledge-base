@@ -4,9 +4,9 @@
 
 > **Mục tiêu trọng tâm Tuần 25:** Khởi động *Try! N3* Chương 1–2 (Thời điểm `～うちに / ～最中に`, Mức độ & Tần suất `～ほど / ～ばかり`) · Nạp từ vựng *Tango N3* Chương 1 · Đọc & kể lại (Retelling) 5 bài *NHK News Web Easy*.
 
-### Lịch phân bổ 6 ngày (4 tiếng/ngày)
+### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
-| Ngày | 20p Bước 0 | 25p Bước 1 | 45p Bước 2 | 40p Bước 3 | 80p Bước 4 | 20p Bước 5 |
+| Ngày | 20p Bước 0 | 20p Bước 1 | 40p Bước 2 | 35p Bước 3 | 65p Bước 4 | 20p Bước 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Thứ 2** | Xả Anki N4 + 5 câu phản xạ | Đọc đoạn văn N3 (lần 1) | Nạp 8 từ đầu + 4 Kanji | Học `～うちに` & `～最中に` | Đọc 1 bài NHK Easy + tóm tắt 3 câu | Tự kiểm tra 3 câu ngữ pháp |
 | **Thứ 3** | Xả Anki + nói lại bài T2 | Phân tích từ nối đoạn đọc | Nạp 8 từ sau + 4 Kanji | Drill 1–3 (`～うちに / ～最中に`) | Đọc NHK Easy #2 + Retelling 1 phút | Chép lỗi sai vào Error Log |

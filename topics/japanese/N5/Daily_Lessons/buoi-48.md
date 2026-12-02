@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 21 (**Ngày B**) + **Tổng ôn & Kiểm tra cuối tuần Bài 19–21** (Thể `た`, Thể thông thường `普通形`, `と思います`, `と言います`, `でしょう？`).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)

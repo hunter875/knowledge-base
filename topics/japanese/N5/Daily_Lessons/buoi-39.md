@@ -4,6 +4,8 @@
 
 > **Mục tiêu trọng tâm:** Minna Bài 17 (**Ngày A**) — **Quy tắc chia thể `ない` (Thể phủ định ngắn)** + 3 mẫu câu cốt lõi: `Vないで ください` (Xin đừng...), `Vなければ なりません` (Phải...), `Vなくても いいです` (Không cần phải...).
 
+
+> **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
