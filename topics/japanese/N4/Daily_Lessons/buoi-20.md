@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn.
 - [ ] Phản xạ nhanh 5 câu **Việt → Nhật** trong 5 giây/câu:
@@ -131,7 +131,7 @@ Hoàn thành các câu hướng dẫn và chỉ đường sau:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Luyện Nói hướng dẫn từng bước (30p):** Chọn 1 trong 2 chủ đề và nói liên tục 1.5–2 phút theo khung 4 bước (Mục 3.1):
   - *Chủ đề A:* Hướng dẫn cách nấu 1 món ăn đơn giản (mì gói, trứng rán, phở cuốn...).
@@ -153,9 +153,12 @@ Bài của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第12課「お弁当、おいしそうですね」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 244 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=244) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B12-03%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Xả sạch thẻ Bài 5 (Ngày A) và 3 Kanji `行・来・年`.
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Nói to 5 câu sau trong 5 giây/câu rồi mở đáp án kiểm tra.
@@ -138,7 +138,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Đọc mở rộng Tadoku Level 0 (25p):** Truy cập kho truyện tranh đọc miễn phí **Tadoku Free Books — Level 0** (tìm với từ khóa `tadoku free books level 0`). Chọn **1 truyện ngắn** có chủ đề đi lại/đời sống (khoảng 10–15 trang, mỗi trang 1–2 câu).
   - **Luật vàng Tadoku:** Tuyệt đối **KHÔNG tra từ điển**, đoán nghĩa qua tranh vẽ, đọc trôi chảy từ đầu đến cuối; nếu gặp chữ chưa hiểu cứ lướt qua. Mục tiêu là tập cho não đọc thẳng bằng tiếng Nhật không dịch ngầm.
@@ -159,9 +159,12 @@ Bài viết của tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第5課「うどんが好きです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 124](../../../../local_oversized/irodori-starter-full.pdf#page=124) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B05-01%5D_kiku1.mp3)

@@ -40,7 +40,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc toàn bộ đoạn văn dưới đây **2 lần không tra từ điển**. Gạch chân các cụm chỉ thời điểm và mức độ (`うちに`, `最中に`, `ほど`, `ばかり`), đoán nghĩa qua mạch văn trước khi mở phần giải thích.
 
@@ -65,7 +65,7 @@ Thứ Bảy tuần trước, đúng lúc đang giặt đồ thì trời đột n
 Gần đây việc nấu ăn của tôi cũng tiến bộ từng chút một. Càng nấu lại càng thấy thú vị, đến bây giờ tôi còn thích tự nấu hơn là ăn ngoài. Tuy vẫn có lúc thất bại, nhưng tôi muốn tranh thủ khi còn trẻ để trải nghiệm thật nhiều điều.
 
 ### Phân tích từ nối & cấu trúc then chốt
-- **しかし** *(shi-ka-shi — tuy nhiên)*: Đảo chiều từ quá khứ được nuông chiều sang hiện tại tự lập.
+- **しかし** *(tuy nhiên)*: Đảo chiều từ quá khứ được nuông chiều sang hiện tại tự lập.
 - **自分のことばかり考えていた**: Dùng `N + ばかり` (chỉ toàn...) mang sắc thái tự phê bình nhẹ.
 - **どれほど大変か**: `どれほど` (đến mức nào) nhấn mạnh mức độ vất vả.
 - **洗濯をしている最中に**: `Vている + 最中に` — đúng ngay giữa cao trào đang giặt thì sự cố (mưa bất ngờ) ập tới.
@@ -76,7 +76,7 @@ Gần đây việc nấu ăn của tôi cũng tiến bộ từng chút một. C�
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 25 (*Tango N3* + *Try! N3* Ch.1–2)
 
@@ -103,18 +103,18 @@ Gần đây việc nấu ăn của tôi cũng tiến bộ từng chút một. C�
 
 | Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **実** | ![実\|52](../../../../assets/images/japanese/kanjivg/05b9f.svg) | ジツ | み・みのる | **THỰC** | Thực tế, quả | 実家 (jik-ka), 実際 (jis-sa-i) |
-| **突** | ![突\|52](../../../../assets/images/japanese/kanjivg/07a81.svg) | トツ | つく | **ĐỘT** | Đột ngột, đâm | 突然 (tô-tsư-zên), 衝突 (shô:-tô-tsư) |
-| **然** | ![然\|52](../../../../assets/images/japanese/kanjivg/07136.svg) | ゼン・ネン | — | **NHIÊN** | Tự nhiên, như vậy | 突然 (tô-tsư-zên), 自然 (shi-zên) |
-| **幸** | ![幸\|52](../../../../assets/images/japanese/kanjivg/05e78.svg) | コウ | さいわい・しあわせ | **HẠNH** | May mắn, hạnh phúc | 幸い (sa-i-wa-i), 幸福 (kô:-fư-kư) |
-| **悔** | ![悔\|52](../../../../assets/images/japanese/kanjivg/06094.svg) | カイ | くいる・くやしい | **HỐI** | Hối hận, cay cú | 後悔 (kô:-ka-i), 悔しい (kư-ya-shi-i) |
-| **達** | ![達\|52](../../../../assets/images/japanese/kanjivg/09054.svg) | タツ | たち | **ĐẠT** | Đạt tới, thành thạo | 上達 (jô:-ta-tsư), 配達 (ha-i-ta-tsư) |
-| **経** | ![経\|52](../../../../assets/images/japanese/kanjivg/07d4c.svg) | ケイ | へる・たつ | **KINH** | Trải qua, kinh qua | 経験 (kê:-kên), 経済 (kê:-za-i) |
-| **慣** | ![慣\|52](../../../../assets/images/japanese/kanjivg/06163.svg) | カン | なれる | **QUEN** | Quen thuộc | 習慣 (shư:-kan), 慣れる (na-rê-rư) |
+| **実** | ![実\|52](../../../../assets/images/japanese/kanjivg/05b9f.svg) | ジツ | み・みのる | **THỰC** | Thực tế, quả | 実家, 実際 |
+| **突** | ![突\|52](../../../../assets/images/japanese/kanjivg/07a81.svg) | トツ | つく | **ĐỘT** | Đột ngột, đâm | 突然, 衝突 |
+| **然** | ![然\|52](../../../../assets/images/japanese/kanjivg/07136.svg) | ゼン・ネン | — | **NHIÊN** | Tự nhiên, như vậy | 突然, 自然 |
+| **幸** | ![幸\|52](../../../../assets/images/japanese/kanjivg/05e78.svg) | コウ | さいわい・しあわせ | **HẠNH** | May mắn, hạnh phúc | 幸い, 幸福 |
+| **悔** | ![悔\|52](../../../../assets/images/japanese/kanjivg/06094.svg) | カイ | くいる・くやしい | **HỐI** | Hối hận, cay cú | 後悔, 悔しい |
+| **達** | ![達\|52](../../../../assets/images/japanese/kanjivg/09054.svg) | タツ | たち | **ĐẠT** | Đạt tới, thành thạo | 上達, 配達 |
+| **経** | ![経\|52](../../../../assets/images/japanese/kanjivg/07d4c.svg) | ケイ | へる・たつ | **KINH** | Trải qua, kinh qua | 経験, 経済 |
+| **慣** | ![慣\|52](../../../../assets/images/japanese/kanjivg/06163.svg) | カン | なれる | **QUEN** | Quen thuộc | 習慣, 慣れる |
 
 ---
 
-## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (40p)
+## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (35p)
 
 ### 1. `～うちに` (Trong lúc còn… / Tranh thủ trước khi…)
 - **Cấu trúc:** `Vる / Vている / Vない / Aい / Aな + な / N + の` + `うちに`
@@ -158,18 +158,18 @@ Gần đây việc nấu ăn của tôi cũng tiến bộ từng chút một. C�
 1. **降らない** → `雨が降らないうちに` (Tranh thủ lúc trời chưa mưa thì về sớm thôi).
 2. **最中に** → Sự cố bất ngờ (mic đột ngột mất tiếng) xen vào đúng lúc đang phát biểu.
 3. **すれば** → `練習すれば練習するほど` (Càng luyện tập thì phát âm càng đẹp).
-4. **ばかり** → `甘いものばかり` (Chỉ toàn ăn đồ ngọt — mang ý phê bình).
+4. **ばかり** → `甘いものばかり` (mang ý phê bình).
 5. **ほど** → `歩けないほど疲れていた` (Mệt đến mức không đi nổi).
-6. **入った** → `入ったばかりなので` (Vì mới vừa vào công ty tuần trước — cảm giác còn mới).
+6. **入った** → `入ったばかりなので` (cảm giác còn mới).
 
 </details>
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 1. **Đọc hiểu & Retelling (35p):**
-   - Đọc 1 bài **NHK News Web Easy** mỗi ngày (tổng 5 bài/tuần). Sau khi đọc, gập màn hình và nói lại tóm tắt bằng 3–4 câu tiếng Nhật (Retelling).
+   - Đọc 1 bài **NHK News Web Easy** *(Thay thế Offline không cần NHK: dùng bài đọc trong [doc-hieu-n3-trung-van.md](../05_Reading/doc-hieu-n3-trung-van.md) & PDF Irodori Pre-Intermediate trong vault)* mỗi ngày (tổng 5 bài/tuần). Sau khi đọc, gập màn hình và nói lại tóm tắt bằng 3–4 câu tiếng Nhật (Retelling).
    - Tra cứu đối chiếu mẫu câu tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) và luyện thêm kỹ năng đọc đoạn văn dài tại [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md).
 2. **Nghe & Nói Shadowing (25p):**
    - Nghe audio *Try! N3* Chương 1–2 và đọc đuổi (Shadowing) đoạn văn ở Bước 1 ít nhất 5 lần, chú ý ngắt nhịp trước `うちに`, `最中に`.
@@ -194,9 +194,12 @@ Bài làm của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第1課「フットサルって、何でしたっけ？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 54](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=54) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B01-01%5D_kiku1.mp3)

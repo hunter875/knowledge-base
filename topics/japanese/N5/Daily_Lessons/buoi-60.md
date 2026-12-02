@@ -104,6 +104,9 @@ Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji.
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
 ## Bước 4: Mổ xẻ lỗi sai & Cổng chốt buổi (20p)
@@ -151,7 +154,7 @@ Hãy tự kiểm tra xem mình có hay dính 5 lỗi này không trước khi m�
 - [ ] Ghi lại các từ nghe nhầm / bẫy nghe vừa mắc trong *Choukai Tasuku 25* vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 - [ ] Chuẩn bị giấy nháp, bút và tai nghe — từ Ngày 61–62 ta chính thức bước vào chuỗi **10 Đề Thi Thử JLPT N5 bấm giờ thật**!
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第18課「休みの日は何をしましたか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 478](../../../../local_oversized/irodori-starter-full.pdf#page=478) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B18-01%5D_kiku1.mp3)

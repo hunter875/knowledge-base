@@ -124,7 +124,7 @@ Mở và rà soát toàn diện 3 tài liệu xương sống sau:
 
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第17課「日本語が前より話せるようになりました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 460](../../../../local_oversized/irodori-elementary-2-full.pdf#page=460) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B17-01%5D_kiku1.mp3)
@@ -149,6 +149,9 @@ Lưu ý:
 ```
 
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

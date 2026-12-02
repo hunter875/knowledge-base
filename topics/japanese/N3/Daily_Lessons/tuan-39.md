@@ -32,11 +32,11 @@
 <details>
 <summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-1. このプロジェクトが失敗する**はずがない**。(`kô-nô pư-rô-jê-kư-tô ga ship-pa-i sư-rư ha-zư ga na-i`)
-2. 小さい注意書きを確認し忘れた**せいで**、間違った日に申し込んでしまった。(`chi:-sa-i chư:-i-ga-ki ô ka-kư-nin shi-wa-sư-rê-ta sê:-dê, ma-chi-gat-ta hi ni mô:-shi-kôn-dê shi-mat-ta`)
-3. 月曜日**を除いて**、センターは毎日開いています。(`gê-tsư-yô:-bi ô nô-zô-i-tê, sên-ta: wa ma-i-ni-chi a-i-tê i-ma-sư`)
-4. 参加人数に限りがある**ため**、事前の申し込みが必要です。(`san-ka nin-zư: ni ka-gi-ri ga a-rư ta-mê, ji-zên nô mô:-shi-kô-mi ga hi-tsư-yô: dê-sư`)
-5. 年齢**によって**、参加費が異なります。(`nên-rê: ni yôt-tê, san-ka-hi ga kô-tô-na-ri-ma-sư`)
+1. このプロジェクトが失敗する**はずがない**。
+2. 小さい注意書きを確認し忘れた**せいで**、間違った日に申し込んでしまった。
+3. 月曜日**を除いて**、センターは毎日開いています。
+4. 参加人数に限りがある**ため**、事前の申し込みが必要です。
+5. 年齢**によって**、参加費が異なります。
 
 </details>
 
@@ -114,8 +114,8 @@
 2. **Bẫy "trùng ngày lễ" (`祝日の場合`):** Bảng ghi "Đóng cửa Thứ Hai", nhưng dòng `※` ghi "Nếu Thứ Hai là ngày lễ thì mở cửa và đóng bù Thứ Ba". Nhân vật đi đúng Thứ Hai ngày lễ → **vẫn mở cửa!**
 3. **Bẫy phí cộng thêm (`別途` / `教材費` / `入会金`):** Học phí được giảm 20% nhưng phí nhập học/tài liệu không nằm trong diện giảm → cộng thiếu là chọn ngay đáp án nhiễu.
 4. **Bẫy "vượt ngưỡng" (`以上` vs `超える`, `以下` vs `未満`):**
-   - `18歳以上` (`i-jô:`): từ 18 tuổi trở lên (**có** tính 18).
-   - `18歳未満` (`mi-man`): dưới 18 tuổi (**không** tính 18).
+   - `18歳以上`: từ 18 tuổi trở lên (**có** tính 18).
+   - `18歳未満`: dưới 18 tuổi (**không** tính 18).
 
 ---
 
@@ -132,14 +132,14 @@ Dựa vào tờ rơi ở **Bước 1** và bảng từ khóa ở **Bước 2**, 
    - B. Gọi điện thoại đến trung tâm ngày 15/3
    - C. Điền biểu mẫu trên trang chủ ngày 19/3
    - D. Nộp đơn trực tiếp tại quầy lúc 18:00 ngày 20/3
-4. Trong tờ rơi tuyển dụng ghi `経験不問` (`kê:-kên phư-môn`), điều này có nghĩa là gì?
+4. Trong tờ rơi tuyển dụng ghi `経験不問`, điều này có nghĩa là gì?
    - A. Bắt buộc phải có kinh nghiệm
    - B. Không yêu cầu kinh nghiệm
    - C. Không được hỏi về kinh nghiệm
    - D. Chỉ tuyển người mới tốt nghiệp
 5. Thư viện ghi: `休館日：毎週月曜日（※月曜日が祝日の場合は開館し、翌火曜日が休館）`. Nếu Thứ Hai tuần tới là ngày lễ quốc gia, thư viện sẽ đóng cửa vào ngày nào?
    - A. Chủ Nhật | B. Thứ Hai | C. Thứ Ba | D. Cả Thứ Hai và Thứ Ba
-6. Thông báo ghi `小学生未満は無料` (`shô:-ga-kư-sê: mi-man wa mư-riô:`). Bé Hoa đang học **lớp 1 tiểu học** thì có được miễn phí không?
+6. Thông báo ghi `小学生未満は無料`. Bé Hoa đang học **lớp 1 tiểu học** thì có được miễn phí không?
    - A. Có, vì là học sinh tiểu học
    - B. Không, vì `未満` nghĩa là **dưới** (chưa đến độ tuổi tiểu học)
    - C. Được giảm 50%
@@ -151,9 +151,9 @@ Dựa vào tờ rơi ở **Bước 1** và bảng từ khóa ở **Bước 2**, 
 1. **C (`7,500円`)** — Khóa C có `参加費 6,000円` + `教材費 1,500円`. Không sống/làm việc ở Sakura nên không được giảm `2,000円`.
 2. **B (`4,500円`)** — Hủy miễn phí đến hết `3月25日`. Từ sau 25/3 (`それ以降`) mất nửa giá (`半額`) = `9,000 ÷ 2 = 4,500円`.
 3. **C** — Loại A, B vì `※電話・メールでの申し込みは受け付けておりません`. Loại D vì quá hạn `17:00必着` ngày 20/3.
-4. **B** — `不問` (`phư-môn`) = không yêu cầu / không đặt điều kiện.
+4. **B** — `不問` = không yêu cầu / không đặt điều kiện.
 5. **C (Thứ Ba)** — Nếu Thứ Hai là lễ thì mở cửa (`開館`) và đóng bù vào Thứ Ba kế tiếp (`翌火曜日`).
-6. **B** — `未満` (`mi-man`) là "chưa tới / nhỏ hơn hẳn", không bao gồm mốc nêu ra → chỉ miễn phí cho trẻ **chưa vào tiểu học**.
+6. **B** — `未満` là "chưa tới / nhỏ hơn hẳn", không bao gồm mốc nêu ra → chỉ miễn phí cho trẻ **chưa vào tiểu học**.
 
 </details>
 
@@ -213,7 +213,7 @@ Dựa vào tờ rơi ở **Bước 1** và bảng từ khóa ở **Bước 2**, 
 
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第13課「ご結婚おめでとうございます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 408](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=408) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B13-01%5D_kiku1.mp3)

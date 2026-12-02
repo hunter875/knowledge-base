@@ -66,9 +66,9 @@ Thứ tự đúng: `あの（3）` → **`店（1）`** → `で（4）` → `�
 
 | Kỹ năng / Phần thi | Điểm tối đa | Điểm Đề 01 | Điểm Đề 02 | Mục tiêu giai đoạn đầu | Chiến thuật tránh bẫy bắt buộc áp dụng |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Phần 1: Chữ Hán & Từ vựng** (10 câu) | 30đ | `___` | `___` | ≥ 21đ (7/10) | Cẩn thận âm đục (`が・ざ・だ・ば`), âm ngắt (`っ`), trường âm (`う・い`). Đọc hết cả câu mới chọn từ điền vào chỗ trống. |
-| **Phần 2: Ngữ pháp & Đọc hiểu** (12 câu) | 40đ | `___` | `___` | ≥ 26đ (8/12) | Với câu dấu sao `★`: tìm cặp từ đi liền nhau trước (ví dụ `形容詞 + 名詞`, `場所 + で`). Với đọc hiểu: đọc câu hỏi trước rồi mới quét bài. |
-| **Phần 3: Nghe hiểu MP3** (8 câu) | 30đ | `___` | `___` | ≥ 20đ (5/8) | Ghi nhanh ký hiệu `男 / 女`, `① → ②`, gạch chéo `✗` khi nghe thấy `でも・やっぱり`. Không bao giờ chốt đáp án ở nửa đầu hội thoại. |
+| **Phần 1: Chữ Hán & Từ vựng** (10 câu) | — | `___` | `___` | ≥ 21đ (7/10) | Cẩn thận âm đục (`が・ざ・だ・ば`), âm ngắt (`っ`), trường âm (`う・い`). Đọc hết cả câu mới chọn từ điền vào chỗ trống. |
+| **Phần 2: Ngữ pháp & Đọc hiểu** (12 câu) | — | `___` | `___` | ≥ 26đ (8/12) | Với câu dấu sao `★`: tìm cặp từ đi liền nhau trước (ví dụ `形容詞 + 名詞`, `場所 + で`). Với đọc hiểu: đọc câu hỏi trước rồi mới quét bài. |
+| **Phần 3: Nghe hiểu MP3** (8 câu) | — | `___` | `___` | ≥ 20đ (5/8) | Ghi nhanh ký hiệu `男 / 女`, `① → ②`, gạch chéo `✗` khi nghe thấy `でも・やっぱり`. Không bao giờ chốt đáp án ở nửa đầu hội thoại. |
 | **TỔNG ĐIỂM** | **100đ** | **`___`** | **`___`** | **≥ 67đ** | *Nếu phần nào dưới 60%, ghi đánh dấu đỏ để xử lý triệt để ở Ngày 63–64!* |
 
 ### Phân bổ thời gian vàng 45 phút (Không bị thiếu giờ)
@@ -102,6 +102,9 @@ Hãy giúp mình 2 việc:
 Lưu ý: Giải thích bằng tiếng Việt, kèm Hiragana cho chữ Hán, KHÔNG dùng Romaji.
 ```
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

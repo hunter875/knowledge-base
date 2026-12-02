@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Ôn sạch thẻ đến hạn; kiểm tra phản xạ đọc nhanh 4 Kanji `上・下・中・外`.
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu ôn Ngày 25 trong 3–5 giây/câu.
@@ -140,7 +140,7 @@ Hoàn thành các câu sau:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - [ ] **Thực hành *Irodori Starter* Bài 9–10 (25p):** Mở giáo trình *Irodori Starter* (Bài 9–10: chủ đề hỏi đường, tìm chỗ mua đồ, giới thiệu khu phố). Nghe audio các đoạn hội thoại ngắn và đánh dấu vị trí trên bản đồ / sơ đồ cửa hàng.
 - [ ] **Shadowing (15p):** Đọc đuổi đoạn văn mẫu Bước 1 tối thiểu 5 lượt cho tới khi đọc mượt không vấp cụm `駅（えき）の前（まえ）に〜や〜などがありますから`.
@@ -163,9 +163,12 @@ Hãy chấm đoạn văn miêu tả căn phòng và khu phố dưới đây củ
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第8課「山田さんはどこにいますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 215](../../../../local_oversized/irodori-starter-full.pdf#page=215) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B08-03%5D_kiku1.mp3)

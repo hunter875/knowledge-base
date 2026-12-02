@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Xả toàn bộ thẻ Anki đến hạn** (mục tiêu hoàn thành 100%, ưu tiên các thẻ Bài 49 về Tôn kính ngữ).
 - [ ] **Phản xạ 5 câu tổng hợp** (đọc câu tiếng Việt → nói to câu tiếng Nhật trong 5 giây rồi mới mở đáp án):
@@ -45,7 +45,7 @@
 
 ---
 
-## Bước 1: Nạp Từ vựng & Kanji theo cụm — Bài 50A (45–50p)
+## Bước 1: Nạp Từ vựng & Kanji theo cụm — Bài 50A (20p)
 
 ### 1.1. Từ vựng cốt lõi Khiêm nhường ngữ & Công sở (16 từ)
 
@@ -86,7 +86,7 @@
 
 ---
 
-## Bước 2: Giảng giải Ngữ pháp chuyên sâu — Khiêm nhường ngữ (`謙譲語`) (45–50p)
+## Bước 2: Giảng giải Ngữ pháp chuyên sâu — Khiêm nhường ngữ (`謙譲語`) (45p)
 
 > **Bản chất cốt lõi:** Nếu **Tôn kính ngữ (`尊敬語`)** là *nâng hành động của người trên lên*, thì **Khiêm nhường ngữ (`謙譲語`)** là **hạ hành động của chính mình (hoặc người phe mình) xuống** để gián tiếp tôn vinh người nghe/người nhận hành động.
 > **Quy tắc vàng:** **Chủ ngữ của Khiêm nhường ngữ LUÔN LÀ MÌNH (`私`) hoặc người trong công ty/gia đình mình — TUYỆT ĐỐI KHÔNG dùng cho hành động của sếp hay khách hàng!**
@@ -142,7 +142,7 @@ Một số động từ thông dụng **KHÔNG** lắp vào khung `お～しま�
 
 ---
 
-## Bước 3: Luyện tập Nhận diện, Biến đổi & Sửa lỗi (35–40p)
+## Bước 3: Luyện tập Nhận diện, Biến đổi & Sửa lỗi (30p)
 
 ### Bài tập A: Chuyển sang Khiêm nhường ngữ (`お/ご～します` hoặc dạng đặc biệt)
 
@@ -190,7 +190,7 @@ Mỗi câu dưới đây có **1 lỗi sai nghiêm trọng** về kính ngữ. H
 
 ---
 
-## Bước 4: Nghe hiểu, Đọc hiểu & Shadowing thực chiến (40p)
+## Bước 4: Nghe hiểu, Đọc hiểu & Shadowing thực chiến (75p)
 
 ### Đoạn hội thoại mẫu: Đón khách hàng tại lễ tân công ty
 
@@ -224,7 +224,7 @@ Mỗi câu dưới đây có **1 lỗi sai nghiêm trọng** về kính ngữ. H
 
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第16課「地震が来ても、あわてて動かないでください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 426](../../../../local_oversized/irodori-elementary-2-full.pdf#page=426) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B16-02%5D_kiku1.mp3)
@@ -232,7 +232,7 @@ Mỗi câu dưới đây có **1 lỗi sai nghiêm trọng** về kính ngữ. H
 
 ---
 
-## Bước 5: Output Thực chiến (Nói & Viết) + Prompt AI (30p)
+## Bước 5: Output Thực chiến (Nói & Viết) + Prompt AI (15p)
 
 - [ ] **Viết 6 câu ứng dụng Khiêm nhường ngữ** vào tình huống công sở/học tập của chính bạn (bắt buộc dùng ít nhất 4 động từ trong nhóm: `申します`, `参ります`, `伺います`, `拝見します`, `お～します`, `ご～します`).
 - [ ] **Ghi lỗi sai** (nếu nhầm `尊敬語` và `謙譲語`) vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
@@ -252,6 +252,9 @@ Hãy kiểm tra 6 câu mình tự viết dưới đây:
 ```
 
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

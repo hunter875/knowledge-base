@@ -8,7 +8,7 @@
 
 ## Lịch phân bổ 6 ngày trong tuần (Thứ 2 – Thứ 7 · 4 tiếng/ngày · **0 từ mới**)
 
-| Ngày | Phiên 1 (2 tiếng — Bấm giờ Luyện đề) | Phiên 2 (2 tiếng — Mổ xẻ & Shadowing sửa sai) |
+| Ngày | Phiên 1 (Mổ xẻ & Shadowing sửa sai) |
 | :--- | :--- | :--- |
 | **Thứ 2** | Bước 0 + Bước 1 (Ôn lại toàn bộ lỗi sai trong [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md) từ Tuần 44) | Ôn nhanh nhóm Ngữ pháp Thời gian (`～うちに`, `最中に`, `たびに`, `以来`) trong [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) |
 | **Thứ 3** | Bước 0 + **BẤM GIỜ 65 PHÚT — [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** *(làm lại mục tiêu ≥ 85/100 hoặc làm mới nếu Tuần 44 dùng đề khác)* | Chấm điểm, đối chiếu tiến độ điểm số so với Tuần 44, gạch chân mọi lỗi lặp lại lần 2 |
@@ -32,11 +32,11 @@
 <details>
 <summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-1. 温か**いうちに**、食べてくださいね。(`a-ta-ta-ka-i ư-chi ni, ta-bê-tê kư-da-sa-i nê`)
-2. プレゼンをしている**最中に**、プロジェクターが急に消えてしまった。(`pư-rê-zên ô shi-tê i-rư sa-i-chư: ni, pư-rô-jê-kư-ta: ga kiư: ni ki-ê-tê shi-mat-ta`)
-3. この曲を聴く**たびに**、学生時代を思い出す。(`kô-nô kiô-kư ô ki-kư ta-bi ni, ga-kư-sê: ji-da-i ô ô-mô-i-da-sư`)
-4. 大学を卒業して**以来**、彼とは一度も会っていない。(`da-i-ga-kư ô sô-tsư-giô: shi-tê i-ra-i, ka-rê tô wa i-chi-dô mô at-tê i-na-i`)
-5. エラーを確認している**間に**、お客様から電話がかかってきた。(`ê-ra: ô ka-kư-nin shi-tê i-rư a-i-da ni, ô-kia-kư-sa-ma ka-ra dên-wa ga ka-kat-tê ki-ta`)
+1. 温か**いうちに**、食べてくださいね。
+2. プレゼンをしている**最中に**、プロジェクターが急に消えてしまった。
+3. この曲を聴く**たびに**、学生時代を思い出す。
+4. 大学を卒業して**以来**、彼とは一度も会っていない。
+5. エラーを確認している**間に**、お客様から電話がかかってきた。
 
 </details>
 

@@ -6,7 +6,7 @@
 
 ---
 
-## Lịch trình Tuần Chốt cổng 52 (Tối ưu phong độ — Không quá tải)
+## Lịch trình Tuần Chốt cổng 52 (Không quá tải)
 
 | Ngày | Phiên 1 (Sáng/Trưa) | Phiên 2 (Tối) |
 | :---: | :--- | :--- |
@@ -27,21 +27,21 @@
 <details>
 <summary>Xem đáp án</summary>
 
-- **Mức độ chắc chắn rất cao:** `～に違いない` (`ni chi-ga-i na-i` — chắc chắn không sai vào đâu được); `～といっても過言ではない` (`tô it-tê mô ka-gôn đê-wa na-i` — nói là ~ cũng không hề quá lời).
+- **Mức độ chắc chắn rất cao:** `～に違いない` (nói là ~ cũng không hề quá lời).
 </details>
 
 2. **Phản xạ 2 (Keigo công sở):** Khi muốn xin phép sếp về trước vì đã xong việc, nói câu chuẩn người Nhật như thế nào?
 <details>
 <summary>Xem đáp án</summary>
 
-- **Câu chuẩn:** `お先に失礼いたします。` (`ô-sa-ki ni shi-tsư-rê-i i-ta-shi-ma-sư` — Tôi xin phép về trước ạ).
+- **Câu chuẩn:** `お先に失礼いたします。`.
 </details>
 
 3. **Phản xạ 3 (Nghe hiểu):** Nghe thấy `せっかく誘ってくれたのに、ごめんね。`, kết quả lời mời là gì?
 <details>
 <summary>Xem đáp án</summary>
 
-- **Từ chối lời mời** (`sêk-ka-kư sa-sôt-tê kư-rê-ta nô-ni, gô-mên-nê` — Đã mất công rủ mình thế mà xin lỗi nhé [mình không đi được]).
+- **Từ chối lời mời** (Đã mất công rủ mình thế mà xin lỗi nhé [mình không đi được]).
 </details>
 
 4. **Phản xạ 4 (Phản xạ quan điểm):** Dịch nhanh: *"Dù học ngoại ngữ rất vất vả, nhưng nhờ kiên trì mỗi ngày mà tôi đã có thể tự tin hơn."*
@@ -49,15 +49,14 @@
 <summary>Xem đáp án</summary>
 
 - **Câu chuẩn:** `外国語の勉強は大変ですが、毎日続けたおかげで、自信がつきました。`
-- **Kana chuẩn (không dùng phiên âm Việt):** `ga-i-kô-kư-gô nô bên-kiô:-wa ta-i-hên đê-sư-ga, ma-i-ni-chi tsư-zư-kê-ta ô-ka-gê-đê, ji-shin ga tsư-ki-ma-shi-ta.`
 </details>
 
 5. **Phản xạ 5 (Chữ Hán dễ nhầm):** Đọc nhanh 2 từ: `確認` và `確率`?
 <details>
 <summary>Xem đáp án</summary>
 
-- `確認` (`かくにん` — `ka-kư-nin`): xác nhận.
-- `確率` (`かくりつ` — `ka-kư-ri-tsư`): xác suất.
+- `確認`: xác nhận.
+- `確率`: xác suất.
 </details>
 
 ---
@@ -107,7 +106,7 @@ Bài thi giấy JLPT không chấm Nói và Viết, nhưng chuẩn tốt nghiệ
 <summary>🤖 Bấm mở để copy Prompt AI Giám khảo — Thi Đầu ra Giao tiếp N3 (15 phút)</summary>
 
 ```text
-Bạn là Giám khảo chấm thi đầu ra Giao tiếp tiếng Nhật chuẩn JLPT N3 (tương đương B1). Hôm nay là Tuần 52 — buổi kiểm tra tốt nghiệp lộ trình 12 tháng (0 → N3) của mình.
+Bạn là Giám khảo chấm thi đầu ra Giao tiếp tiếng Nhật chuẩn JLPT N3 (buổi kiểm tra tốt nghiệp lộ trình 12 tháng (0 → N3) của mình.
 
 Hãy phỏng vấn mình 100% bằng tiếng Nhật qua 3 phần (mỗi phần 3-4 lượt hỏi đáp, chỉ hỏi từng câu một và chờ mình trả lời):
 - Phần 1: Giới thiệu bản thân, công việc và lý do học tiếng Nhật.
@@ -124,6 +123,9 @@ Kèm theo nhận xét tổng kết: Mình đã ĐẠT chuẩn tốt nghiệp N3 
 Hãy bắt đầu Phần 1 ngay nhé!
 ```
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 
@@ -144,7 +146,7 @@ Hãy bắt đầu Phần 1 ngay nhé!
 <details>
 <summary>Xem đáp án</summary>
 
-- **Đáp án đúng:** **A. ばかりだ** (`ba-ka-ri đa` — cứ lặp đi lặp lại mãi cùng một lỗi dù nhắc bao nhiêu lần).
+- **Đáp án đúng:** **A. ばかりだ** (cứ lặp đi lặp lại mãi cùng một lỗi dù nhắc bao nhiêu lần).
 </details>
 
 2. **Tử huyệt 2 (Từ vựng):** 会議の時間が変更になったことを、全員に（　　　）しておいてください。
@@ -200,7 +202,7 @@ Hãy bắt đầu Phần 1 ngay nhé!
 
 ### Lời khuyên Bước tiếp lên JLPT N2 (Chặng đường Tiếp theo)
 
-Chúc mừng bạn đã đi trọn hành trình **52 tuần (12 tháng) từ con số 0 đến JLPT N3** — đây là cột mốc chuyển mình khó nhất của người học tiếng Nhật (từ sơ cấp bước vào thế giới tiếng Nhật thực dụng)! Khi sẵn sàng bước lên **N2**, hãy ghi nhớ 4 nguyên tắc vàng:
+Chúc mừng bạn đã đi trọn hành trình **52 tuần (đây là cột mốc chuyển mình khó nhất của người học tiếng Nhật (từ sơ cấp bước vào thế giới tiếng Nhật thực dụng)! Khi sẵn sàng bước lên **N2**, hãy ghi nhớ 4 nguyên tắc vàng:
 
 1. **Nghỉ ngơi 1–2 tuần trước khi vào N2:** Duy trì xả Anki 15 phút/ngày và xem 1 video/podcast tiếng Nhật giải trí để não bộ tiêu hóa toàn bộ kiến thức N3.
 2. **Đổi nguyên liệu đầu vào sang tiếng Nhật "thật" (Native Input):** Bắt đầu chuyển từ *NHK News Web Easy* sang báo Nhật gốc (*Yahoo! Japan News*, *NHK News*), YouTube/Podcast người Nhật nói tốc độ tự nhiên (1.0x) về lĩnh vực bạn thích (IT, kinh tế, đời sống).

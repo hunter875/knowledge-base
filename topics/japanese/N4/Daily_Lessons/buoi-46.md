@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ **Anki** đến hạn (ưu tiên nhóm giác quan `音・声・味・におい` và cụm Bài 47).
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật (nói to trong 5 giây/câu).
@@ -145,7 +145,7 @@ Chuyển các mẩu tin sau thành câu kể dùng `～によると、～そう�
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Đọc & Nghe *NHK News Web Easy* (30p):** Chọn 1 bài tin siêu ngắn (khoảng 100–150 chữ) trên *NHK Easy*, nghe audio 2 lần (có kèm furigana), gạch chân 3 ý chính.
 - **Nói tóm tắt (20p):** Ghi âm 60 giây kể lại bản tin vừa đọc cho "đồng nghiệp" nghe bằng khung 3 câu ở Bước 3. Luyện thêm phản xạ hội thoại trong [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) và tra nhanh thể thông thường tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
@@ -166,9 +166,12 @@ Hãy giúp tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第12課「この掃除機は軽くて動かしやすいですよ」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 335](../../../../local_oversized/irodori-elementary-2-full.pdf#page=335) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B12-03%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Dọn sạch toàn bộ thẻ **Anki** đến hạn Tuần 20.
 - [ ] Phản xạ 5 câu Việt → Nhật trộn lẫn Bài 46–48 (nói to trong 5 giây/câu).
@@ -144,7 +144,7 @@ Tôi xin phép "Xin lỗi nhưng mọi người có thể cho tôi xin chờ 5 p
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Kiểm tra Tuần 20 (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Kiểm tra Tuần 20 (75p)
 
 - **Kiểm tra tổng hợp Bài 46–48 (25p):** Làm trọn bộ bài tập Mondai cuối Bài 46, 47, 48 trong sách Minna II (bấm giờ 25 phút, chấm điểm nghiêm túc).
 - **Nghe (20p):** Nghe lại 3 bài Mondai Nghe Bài 46–48; kiểm tra khả năng phân biệt âm `せる` (sai khiến) và `れる` (bị động/khả năng).
@@ -161,9 +161,12 @@ Hãy tạo cho tôi 1 bài test mini gồm 5 câu trắc nghiệm chọn đáp �
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第13課「いろいろな資料を展示してあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 354](../../../../local_oversized/irodori-elementary-2-full.pdf#page=354) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B13-03%5D_kiku.mp3)

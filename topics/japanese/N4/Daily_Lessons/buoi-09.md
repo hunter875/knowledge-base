@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ Anki đến hạn (Bài 28 + Kanji Ngày 80).
 - [ ] Nhắc lại khái niệm cốt lõi: **Tha động từ** đi với `を` (có tác động của con người: `ドアを開(あ)けます`), còn **Tự động từ** đi với `が` (diễn tả bản thân sự vật thay đổi/ở trạng thái nào đó: `ドアが開(あ)きます`).
@@ -152,7 +152,7 @@ Chọn Tự động từ đúng và chia sang `～ています` hoặc `～て�
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Khoanh vùng Tự/Tha động từ (20p):** Mở ngay [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) và đánh dấu 10 cặp quan trọng nhất của Bài 29 (`開(あ)く/開(あ)ける`, `閉(し)まる/閉(し)める`, `つく/つける`, `消(き)える/消(け)す`, `壊(こわ)れる/壊(こわ)す`, `割(わ)れる/割(わ)る`, `折(お)れる/折(お)る`, `破(やぶ)れる/破(やぶ)る`, `汚(よご)れる/汚(よご)す`, `止(と)まる/止(と)める`). Xem thêm [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - **Nghe (20p):** Nghe Audio Minna Bài 29 (文型・例文・会話) 3 lần. Chú ý ngữ điệu thất vọng/tiếc nuối khi người Nhật nói `～てしまいました`.
@@ -172,9 +172,12 @@ Bài làm của tôi: [Dán 6 câu vào đây]
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第5課「とてもにぎやかで便利です」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 115 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=115) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B05-03%5D_kiku1.mp3)

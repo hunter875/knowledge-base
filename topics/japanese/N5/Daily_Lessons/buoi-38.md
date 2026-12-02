@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Mở **Anki**, hoàn thành hết thẻ đến hạn của Ngày 37 (Bài 16 + Kanji `学・校・本・語`).
 - [ ] Phản xạ nhanh 5 câu từ Ngày 37 trong 5 giây/câu:
@@ -152,7 +152,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe Irodori Starter Bài 13–14 (25p):** Nghe các đoạn chỉ đường (`みちあんない`) và miêu tả đường từ ga đến nhà. Tập **Shadowing** theo giọng hướng dẫn viên.
 - **Thử thách Nói 60 giây (Monologue — 25p):** Bật đồng hồ bấm giờ 60 giây, kể liền mạch **"Một ngày tiêu biểu của tôi từ sáng đến tối"** bằng chuỗi `V1て、V2て、V3ます` và ít nhất 2 câu `V1てから`:
@@ -175,9 +175,12 @@ Dưới đây là bản chép bài nói 60 giây của mình:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第12課「いっしょに飲みに行きませんか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 311](../../../../local_oversized/irodori-starter-full.pdf#page=311) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B12-05%5D_kiku1.mp3)

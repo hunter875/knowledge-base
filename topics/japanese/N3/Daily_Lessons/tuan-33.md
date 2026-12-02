@@ -48,7 +48,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc kỹ đoạn nhật ký trải nghiệm thực tế (~320 chữ) dưới đây. Chú ý cách tác giả dùng các mẫu ngữ pháp Phần 1 để kể chuyện cực kỳ tự nhiên.
 
@@ -83,7 +83,7 @@ Trải nghiệm ngày hôm đó thực sự khiến tôi toát mồ hôi lạnh,
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi
 
@@ -109,17 +109,17 @@ Trải nghiệm ngày hôm đó thực sự khiến tôi toát mồ hôi lạnh,
 
 | Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **張** | ![張\|52](../../../../assets/images/japanese/kanjivg/05f35.svg) | チョウ / は(る) | **TRƯƠNG** | căng ra, mở rộng | 出張 (`shưt-chô:`), 緊張 (`kin-chô:`) |
-| **必** | ![必\|52](../../../../assets/images/japanese/kanjivg/05fc5.svg) | ヒツ / かなら(ず) | **TẤT** | tất yếu, chắc chắn | 必死 (`his-shi`), 必要 (`hi-tsư-yô:`) |
-| **保** | ![保\|52](../../../../assets/images/japanese/kanjivg/04fdd.svg) | ホ / たも(つ) | **BẢO** | giữ gìn, bảo vệ | 保存 (`hô-zôn`), 保証 (`hô-shô:`) |
-| **存** | ![存\|52](../../../../assets/images/japanese/kanjivg/05b58.svg) | ソン・ゾン | **TỒN** | tồn tại, lưu giữ | 保存 (`hô-zôn`), 存在 (`sôn-za-i`) |
-| **幸** | ![幸\|52](../../../../assets/images/japanese/kanjivg/05e78.svg) | コウ / さいわ(い)・しあわ(せ) | **HẠNH** | may mắn, hạnh phúc | 幸い (`sa-i-wa-i`), 幸福 (`kô:-fư-kư`) |
-| **刷** | ![刷\|52](../../../../assets/images/japanese/kanjivg/05237.svg) | サツ / す(る) | **LOÁT** | in ấn | 印刷 (`in-sa-tsư`) |
-| **応** | ![応\|52](../../../../assets/images/japanese/kanjivg/05fdc.svg) | オウ / こた(える) | **ỨNG** | đáp lại, ứng phó | 対応 (`ta-i-ô:`), 応援 (`ô:-ên`) |
+| **張** | ![張\|52](../../../../assets/images/japanese/kanjivg/05f35.svg) | チョウ / は(る) | **TRƯƠNG** | căng ra, mở rộng | 出張, 緊張 |
+| **必** | ![必\|52](../../../../assets/images/japanese/kanjivg/05fc5.svg) | ヒツ / かなら(ず) | **TẤT** | tất yếu, chắc chắn | 必死, 必要 |
+| **保** | ![保\|52](../../../../assets/images/japanese/kanjivg/04fdd.svg) | ホ / たも(つ) | **BẢO** | giữ gìn, bảo vệ | 保存, 保証 |
+| **存** | ![存\|52](../../../../assets/images/japanese/kanjivg/05b58.svg) | ソン・ゾン | **TỒN** | tồn tại, lưu giữ | 保存, 存在 |
+| **幸** | ![幸\|52](../../../../assets/images/japanese/kanjivg/05e78.svg) | コウ / さいわ(い)・しあわ(せ) | **HẠNH** | may mắn, hạnh phúc | 幸い, 幸福 |
+| **刷** | ![刷\|52](../../../../assets/images/japanese/kanjivg/05237.svg) | サツ / す(る) | **LOÁT** | in ấn | 印刷 |
+| **応** | ![応\|52](../../../../assets/images/japanese/kanjivg/05fdc.svg) | オウ / こた(える) | **ỨNG** | đáp lại, ứng phó | 対応, 応援 |
 
 ---
 
-## Bước 3: Ngữ pháp *Shinkanzen N3* Phần 1 & Drill (40p)
+## Bước 3: Ngữ pháp *Shinkanzen N3* Phần 1 & Drill (35p)
 
 ### 1. Nhóm Thời gian: `～たびに` vs `～とたんに` vs `～最中に`
 | Mẫu câu | Cấu trúc | Sắc thái cốt lõi & Bẫy hay gặp |
@@ -168,7 +168,7 @@ Trải nghiệm ngày hôm đó thực sự khiến tôi toát mồ hôi lạnh,
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 - **Ngữ pháp mở rộng:** Đối chiếu nhóm Thời gian/Nguyên nhân/Điều kiện với [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md).
 - **Đọc hiểu:** Đọc 1 đoạn trong [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md), tìm xem tác giả nối nguyên nhân và điều kiện bằng mẫu nào.
@@ -190,9 +190,12 @@ Với mỗi câu sai hoặc chưa tự nhiên, hãy giải thích ngắn gọn b
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第8課「隣、いいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 251](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=251) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B08-01%5D_kiku1.mp3)

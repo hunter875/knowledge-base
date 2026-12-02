@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn (đọc thành tiếng, không dịch thầm).
 - [ ] Ôn nhanh 5 câu phản xạ Việt → Nhật từ Bài 44 (`～すぎる`, `～やすい・にくい`, `～く・にします`). Bấm mở đáp án sau khi tự nói trong 5 giây.
@@ -160,7 +160,7 @@ Chuyển hoặc ghép câu sang tiếng Nhật dùng `場合は` hoặc `のに`
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Nhắc lại (25p):** Nghe audio Minna Bài 45 (Bunkei, Reibun, Kaiwa), shadowing 3 lượt không nhìn sách; chú ý ngữ điệu nhấn xuống ở `のに` để thể hiện sự tiếc nuối.
 - **Đọc (15p):** Đọc lại quy định xử lý sự cố trong sách Minna Bài 45 và tra nhanh bảng chia thể nếu cần tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
@@ -183,9 +183,12 @@ Bài làm của tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第8課「屋台はどこかわかりますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 228](../../../../local_oversized/irodori-elementary-2-full.pdf#page=228) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B08-03%5D_kiku1.mp3)

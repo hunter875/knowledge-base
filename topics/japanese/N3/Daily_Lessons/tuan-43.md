@@ -22,7 +22,7 @@
 ## Bước 0: Khởi động & Kéo lại trí nhớ (20p/ngày)
 
 1. **Xả 100% thẻ Anki đến hạn** (chốt nốt những thẻ cuối cùng của bộ N3 để sang tuần 44 hoàn toàn nhẹ đầu luyện đề).
-2. **Phản xạ nhanh 5 câu Việt → Nhật** (tốc độ dưới 3 giây/câu — mô phỏng Dạng 5):
+2. **Phản xạ nhanh 5 câu Việt → Nhật** (mô phỏng Dạng 5):
    1. Không có gì đâu, đừng khách sáo nhé!
    2. Hôm nay tôi hơi bận một chút nên... (từ chối gián tiếp)
    3. Thôi tôi đủ rồi ạ, cảm ơn anh/chị. (từ chối đồ ăn/uống mời thêm)
@@ -32,10 +32,10 @@
 <details>
 <summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-1. いえいえ、とんでもないです。(`i-ê i-ê, tôn-dê-mô na-i dê-sư`)
-2. 今日はちょっと都合が悪くて…。(`kiô: wa chôt-tô tsư-gô: ga wa-rư-kư-tê...`)
-3. もう結構です、ありがとうございます。(`mô: kêk-kô: dê-sư, a-ri-ga-tô: gô-za-i-ma-sư`)
-4. おかげさまで、時間通りに終わりました。(`ô-ka-gê-sa-ma dê, ji-kan-dô:-ri ni ô-wa-ri-ma-shi-ta`)
+1. いえいえ、とんでもないです。
+2. 今日はちょっと都合が悪くて…。
+3. もう結構です、ありがとうございます。
+4. おかげさまで、時間通りに終わりました。
 5. よろしければ、ちょっと見せていただけませんか。(`yô-rô-shi-kê-rê-ba, chôt-tô mi-sê-tê i-ta-da-kê-ma-sên ka`)
 
 </details>
@@ -65,7 +65,7 @@ Dạng 5 là phần **nhanh nhất nhưng dễ mất điểm oan nhất** của 
 
 4. **Bẫy từ đồng âm / lặp từ (Word-matching trap):**
    - **A:** すみません、コーヒー、おかわりいかがですか。*(Xin lỗi, quý khách có muốn dùng thêm ly cà phê nữa không ạ?)*
-   - **B:** あ、もう**結構です**。*(À, tôi đủ rồi ạ — mang nghĩa TỪ CHỐI, không phải "tuyệt vời"!)*
+   - **B:** あ、もう**結構です**。*(mang nghĩa TỪ CHỐI, không phải "tuyệt vời"!)*
 
 ---
 
@@ -88,7 +88,7 @@ Dạng 5 là phần **nhanh nhất nhưng dễ mất điểm oan nhất** của 
 | 11 | **それはいけませんね** | `それはいけませんね` | Thế thì tệ quá / không ổn rồi (chia buồn khi nghe tin xấu/ốm) |
 | 12 | **気にしないで** | `きにしないで` | Đừng để bụng / Không sao đâu (đáp lại lời xin lỗi) |
 | 13 | **こちらこそ** | `こちらこそ` | Chính tôi mới là người phải... (cảm ơn / xin lỗi lại) |
-| 14 | **どういたしまして** | `どういたしまして` | Không có chi (đáp lại lời cảm ơn — không dùng với sếp) |
+| 14 | **どういたしまして** | `どういたしまして` | Không có chi (không dùng với sếp) |
 | 15 | **かしこまりました** | `かしこまりました` | Tôi đã rõ ạ (nhân viên đáp yêu cầu khách hàng) |
 | 16 | **ちょっと考えさせて** | `ちょっとかんがえさせて` | Để tôi suy nghĩ chút đã (thường là cách từ chối khéo) |
 | 17 | **構いませんよ** | `かまいませんよ` | Không sao đâu / Cứ tự nhiên (đồng ý lời xin phép) |
@@ -162,11 +162,11 @@ Tự đọc câu hỏi và chọn ngay đáp án trong **3 giây/câu**:
    - 2. あいにく佐藤様はただいま出かけていらっしゃいまして。
    - 3. 佐藤はもう結構です。
 4. **(Chốt sổ Kanji N3 dễ nhầm)** Chọn cặp cách đọc đúng của **承認** và **確認**:
-   - A. `しょうにん` (`shô:-nin`) / `かくにん` (`ka-kư-nin`)
-   - B. `せいにん` (`sê:-nin`) / `かくにん` (`ka-kư-nin`)
-   - C. `しょうにん` (`shô:-nin`) / `かっきん` (`kak-kin`)
-   - D. `じょうにん` (`jô:-nin`) / `かくにん` (`ka-kư-nin`)
-5. **(Chốt sổ Từ vựng N3)** Chọn câu dùng đúng từ **見直す** (`mi-na-ô-sư` — xem xét lại, đánh giá lại):
+   - A. `しょうにん` / `かくにん`
+   - B. `せいにん` / `かくにん`
+   - C. `しょうにん` / `かっきん`
+   - D. `じょうにん` / `かくにん`
+5. **(xem xét lại, đánh giá lại):
    - A. 計画に問題があったので、スケジュールを**見直す**ことにした。
    - B. 遠くの山を**見直す**と、とてもきれいだった。
    - C. 友達と駅で**見直す**約束をした。
@@ -178,14 +178,14 @@ Tự đọc câu hỏi và chọn ngay đáp án trong **3 giây/câu**:
 1. **1 (`後で見とくよ`)** — Sếp đáp nhân viên thân thiện ("Ừ cảm ơn, lát anh xem"). Loại 2 vì sếp không tự dùng Tôn kính ngữ (`ご覧になる`) cho mình; loại 3 sai nghĩa.
 2. **2 (`助かるよ、ありがとう！`)** — Cảm ơn khi được bạn đề nghị xách đồ giúp.
 3. **1** — Trong quy tắc **Nội – Ngoại (`ウチ・ソト`)** của tiếng Nhật công sở, khi nói chuyện với khách ngoài công ty, tuyệt đối **không** gắn `様` và **không** dùng Tôn kính ngữ cho đồng nghiệp/sếp công ty mình (`佐藤は～おりまして`).
-4. **A** — **承認** (`しょうにん` — `shô:-nin`: phê duyệt) và **確認** (`かくにん` — `ka-kư-nin`: xác nhận).
+4. **A** — **承認** và **確認**.
 5. **A** — `見直す` nghĩa là xem xét/điều chỉnh lại kế hoạch, bài làm.
 
 </details>
 
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第17課「ホールの仕事について説明します」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 556](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=556) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B17-01%5D_kiku1.mp3)

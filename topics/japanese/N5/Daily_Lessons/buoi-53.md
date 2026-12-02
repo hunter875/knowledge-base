@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Mở **Anki**, xả toàn bộ thẻ đến hạn + ôn nhanh động từ `あげます` (cho/tặng) và `もらいます` (nhận) từ Bài 7.
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật (ôn Bài 23B) trong 5 giây/câu trước khi mở đáp án:
@@ -160,7 +160,7 @@ Chọn đáp án đúng hoặc chuyển đổi câu:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (25p):**
   - Nghe hội thoại Minna Bài 24 (chủ đề chuyển nhà / tặng quà).
@@ -190,9 +190,12 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第16課「これ、いくらですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 422](../../../../local_oversized/irodori-starter-full.pdf#page=422) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B16-07%5D_kiku1.mp3)

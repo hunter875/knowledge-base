@@ -26,21 +26,21 @@
 <summary>Bấm xem 5 câu phản xạ ôn bài cũ (Việt → Nhật)</summary>
 
 1. **Hễ trời mưa là tàu điện tuyến này rất hay bị trễ.**
-   → 雨が降ると、この路線の電車は遅れがちになる。*(A-mê ga fư-rư tô, kô-nô rô-sên nô đên-sha wa ô-kư-rê-ga-chi ni na-rư.)*
+   → 雨が降ると、この路線の電車は遅れがちになる。
 2. **Hôm nay tôi hơi có dấu hiệu bị cảm nên định về sớm.**
-   → 今日は少し風邪気味なので、早く帰るつもりだ。*(Kyô: wa sư-kô-shi ka-zê-gi-mi na nô đê, ha-ya-kư ka-ê-rư tsư-mô-ri đa.)*
+   → 今日は少し風邪気味なので、早く帰るつもりだ。
 3. **Dạo này tôi trở nên hay quên hơn trước.**
-   → 最近、前より忘れっぽくなった。*(Sa-i-kin, ma-ê yô-ri wa-sư-rêp-pô-kư nat-ta.)*
+   → 最近、前より忘れっぽくなった。
 4. **Theo dự báo thời tiết thì ngày mai có thể sẽ có tuyết rơi.**
-   → 天気予報によると、明日は雪が降るかもしれないそうだ。*(Tên-ki yô-hô: ni yô-rư tô, a-shi-ta wa yư-ki ga fư-rư ka mô shi-rê-na-i sô: đa.)*
+   → 天気予報によると、明日は雪が降るかもしれないそうだ。
 5. **Nghe nói trưởng phòng tuần sau sẽ đi công tác Osaka.**
-   → 部長は来週大阪へ出張するとのことだ。*(Bư-chô: wa ra-i-shư: ô:-sa-ka ê shưt-chô: sư-rư tô nô kô-tô đa.)*
+   → 部長は来週大阪へ出張するとのことだ。
 
 </details>
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Hội thoại Văn nói & Công việc chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Hội thoại Văn nói & Công việc chuẩn N3 (20p)
 
 Đọc đoạn hội thoại sau **2 lần**. Đoạn này kết hợp cả **ngữ pháp trang trọng** (`に関して`, `に対して`) khi nói về công việc lẫn **văn nói rút gọn** (`ちゃう`, `とく`, `なきゃ`, `って`) giữa 2 người bạn đồng nghiệp thân thiết.
 
@@ -80,7 +80,7 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 30 (*Tango N3* + *Try! N3* Ch.9–10)
 
@@ -107,24 +107,24 @@
 
 | Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **調** | ![調\|52](../../../../assets/images/japanese/kanjivg/08abf.svg) | チョウ | しらべる | **ĐIỀU** | Điều tra, điều chỉnh | 調査 (chô:-sa), 調べる (shi-ra-bê-rư) |
-| **査** | ![査\|52](../../../../assets/images/japanese/kanjivg/067fb.svg) | サ | — | **TRA** | Kiểm tra, rà soát | 調査 (chô:-sa), 検査 (kên-sa) |
-| **関** | ![関\|52](../../../../assets/images/japanese/kanjivg/095a2.svg) | カン | かかわる | **QUAN** | Liên quan, cửa ải | 関心 (kan-shin), 関係 (kan-kê:) |
-| **対** | ![対\|52](../../../../assets/images/japanese/kanjivg/05bfe.svg) | タイ・ツイ | — | **ĐỐI** | Đối diện, đối lập | 対象 (ta-i-shô:), 反対 (han-ta-i) |
-| **改** | ![改\|52](../../../../assets/images/japanese/kanjivg/06539.svg) | カイ | あらためる | **CẢI** | Cải đổi, sửa lại | 改善 (ka-i-zên), 改正 (ka-i-sê:) |
-| **善** | ![善\|52](../../../../assets/images/japanese/kanjivg/05584.svg) | ゼン | よい | **THIỆN** | Tốt lành, thiện | 改善 (ka-i-zên), 最善 (sa-i-zên) |
-| **任** | ![任\|52](../../../../assets/images/japanese/kanjivg/04efb.svg) | ニン | まかせる | **NHIỆM** | Giao phó, trách nhiệm | 責任 (sê-ki-nin), 任せる (ma-ka-sê-rư) |
-| **賛** | ![賛\|52](../../../../assets/images/japanese/kanjivg/08cdb.svg) | サン | — | **TÁN** | Tán thành, ủng hộ | 賛成 (san-sê:) |
+| **調** | ![調\|52](../../../../assets/images/japanese/kanjivg/08abf.svg) | チョウ | しらべる | **ĐIỀU** | Điều tra, điều chỉnh | 調査, 調べる |
+| **査** | ![査\|52](../../../../assets/images/japanese/kanjivg/067fb.svg) | サ | — | **TRA** | Kiểm tra, rà soát | 調査, 検査 |
+| **関** | ![関\|52](../../../../assets/images/japanese/kanjivg/095a2.svg) | カン | かかわる | **QUAN** | Liên quan, cửa ải | 関心, 関係 |
+| **対** | ![対\|52](../../../../assets/images/japanese/kanjivg/05bfe.svg) | タイ・ツイ | — | **ĐỐI** | Đối diện, đối lập | 対象, 反対 |
+| **改** | ![改\|52](../../../../assets/images/japanese/kanjivg/06539.svg) | カイ | あらためる | **CẢI** | Cải đổi, sửa lại | 改善, 改正 |
+| **善** | ![善\|52](../../../../assets/images/japanese/kanjivg/05584.svg) | ゼン | よい | **THIỆN** | Tốt lành, thiện | 改善, 最善 |
+| **任** | ![任\|52](../../../../assets/images/japanese/kanjivg/04efb.svg) | ニン | まかせる | **NHIỆM** | Giao phó, trách nhiệm | 責任, 任せる |
+| **賛** | ![賛\|52](../../../../assets/images/japanese/kanjivg/08cdb.svg) | サン | — | **TÁN** | Tán thành, ủng hộ | 賛成 |
 
 ---
 
-## Bước 3: Ngữ pháp N3 cốt lõi, Văn nói Rút gọn & Drill (40p)
+## Bước 3: Ngữ pháp N3 cốt lõi, Văn nói Rút gọn & Drill (35p)
 
 ### 1. Phân biệt `～について` vs `～に関して` vs `～に対して`
 
 | Mẫu câu | Cấu trúc | Sắc thái & Phạm vi | Ví dụ chuẩn |
 | :--- | :--- | :--- | :--- |
-| **`～について`** | `N + について（のN）` | **Về (chủ đề trực tiếp)** — thông dụng cả nói lẫn viết. | `日本の文化について調べる。` (Tìm hiểu về văn hóa Nhật). |
+| **`～について`** | `N + について（のN）` | **Về (thông dụng cả nói lẫn viết. | `日本の文化について調べる。` (Tìm hiểu về văn hóa Nhật). |
 | **`～に関して`** | `N + に関して（の / に関する N）` | **Liên quan đến (phạm vi rộng, trang trọng hơn)** — hay dùng trong tin tức, văn bản công việc. | `この事件に関する情報` (Thông tin liên quan đến vụ việc này). |
 | **`～に対して`** | `N + に対して（の / に対する N）` | **1) Đối với (hướng thái độ/hành động tới ai/cái gì)** · **2) Trái ngược với (so sánh tương phản A ≠ B)**. | 1) `客に対して丁寧に話す。`<br>2) `兄が活発なのに対して、弟は静かだ。` |
 
@@ -163,7 +163,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 1. **Làm chủ Văn nói Rút gọn (30p):**
    - Đọc kỹ toàn bộ bảng chuyển đổi và ví dụ tại [Văn nói Rút gọn N3](../03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md).
@@ -189,9 +189,12 @@ Bài làm của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第5課「どんなお店がいいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 168](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=168) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B05-01%5D_kaiwa.mp3)

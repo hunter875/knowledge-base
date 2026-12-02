@@ -86,7 +86,7 @@ Lấy 10 câu gốc dưới đây, tự biến đổi mỗi câu sang **đủ 4 
 | 07 | 遊びます（あそびます） | I | chơi |
 | 08 | 買います（かいます） | I | mua |
 | 09 | 取ります（とります） | I | lấy, cầm |
-| 10 | 行きます（いきます） | I (đặc biệt) | đi |
+| 10 | 行きます（いきます） | I (đặc biệt) | — |
 | 11 | 帰ります（かえります） | I (hay nhầm II) | về nhà |
 | 12 | 入ります（はいります） | I (hay nhầm II) | đi vào |
 | 13 | 切ります（きります） | I (hay nhầm II) | cắt |
@@ -153,6 +153,9 @@ Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji. Bắt đầu 
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
 ## Bước 4: Mổ xẻ lỗi sai & Cổng chốt buổi (20p)
@@ -200,7 +203,7 @@ Hãy tự tìm chỗ sai trong 5 câu sau trước khi mở đáp án:
 - [ ] Ghi lại toàn bộ những động từ mình chia chậm quá 3 giây hoặc chia sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 - [ ] Chỉ chuyển sang Ngày 59 khi đã chia đúng tối thiểu **18/20 động từ** ở Bước 2!
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第18課「休みの日は何をしましたか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 478](../../../../local_oversized/irodori-starter-full.pdf#page=478) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B18-01%5D_kiku1.mp3)

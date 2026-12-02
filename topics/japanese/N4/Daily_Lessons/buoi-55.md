@@ -45,7 +45,7 @@ Chú ý các từ chỉ trình tự và đổi ý ở cuối hội thoại: **`�
 
 ---
 
-## Bước 1: Thiết lập Phòng thi Giả lập Chuẩn JLPT N4 (15p)
+## Bước 1: Thiết lập Phòng thi Giả lập Chuẩn JLPT N4 (20p)
 
 Trước khi bấm giờ làm bài, hãy chuẩn bị đúng chuẩn như đi thi thật:
 - [ ] Tắt toàn bộ thông báo điện thoại, để chế độ máy bay (chỉ giữ đồng hồ bấm giờ và file Audio MP3).
@@ -64,7 +64,7 @@ Trước khi bấm giờ làm bài, hãy chuẩn bị đúng chuẩn như đi th
 
 ---
 
-## Bước 2: Thi thử Bấm giờ thật — Đề số 01 (Ngày 131) & Đề số 02 (Ngày 132) (115p/đề)
+## Bước 2: Thi thử Bấm giờ thật — Đề số 01 (Ngày 131) & Đề số 02 (Ngày 132) (45p/đề)
 
 - [ ] **Ngày 131:** Làm trọn vẹn **[Đề thi thử N4 số 01](../10_Mock_Exams/de-thi-thu-n4-so-01.md)** đủ 3 phần trong 115 phút liên tục (nghỉ giữa các phần tối đa 5 phút).
 - [ ] **Ngày 132:** Làm trọn vẹn **[Đề thi thử N4 số 02](../10_Mock_Exams/de-thi-thu-n4-so-02.md)** đủ 3 phần trong 115 phút liên tục.
@@ -73,7 +73,7 @@ Trước khi bấm giờ làm bài, hãy chuẩn bị đúng chuẩn như đi th
 
 ---
 
-## Bước 3: Chấm điểm & Phân loại Tận gốc 4 Loại Lỗi sai (60p/đề)
+## Bước 3: Chấm điểm & Phân loại Tận gốc 4 Loại Lỗi sai (30p/đề)
 
 Sau khi hết giờ, mở phần đáp án để chấm điểm thô và điền vào bảng theo dõi cá nhân:
 
@@ -90,7 +90,7 @@ Sau khi hết giờ, mở phần đáp án để chấm điểm thô và điền
 
 ---
 
-## Bước 4: Mổ xẻ Kỹ năng Nghe hiểu & Đọc hiểu từ Đề vừa làm (40p/đề)
+## Bước 4: Mổ xẻ Kỹ năng Nghe hiểu & Đọc hiểu từ Đề vừa làm (75p/đề)
 
 - [ ] **Xử lý câu Nghe sai (25p):** Với các câu Nghe hiểu bị sai trong Đề 01 & 02:
   1. Nghe lại 1 lần không nhìn kịch bản (xem có tự nhận ra bẫy không).
@@ -108,7 +108,7 @@ Sau khi hết giờ, mở phần đáp án để chấm điểm thô và điền
 
 ---
 
-## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Phân tích Chuyên sâu (25p)
+## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Phân tích Chuyên sâu (15p)
 
 - [ ] Ghi toàn bộ lỗi sai của Đề số 01 & 02 vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) theo đúng 4 nhãn ở Bước 3.
 - [ ] Chốt **TOP 3 điểm yếu lớn nhất** của bạn sau 2 đề đầu tiên để dành trọn Ngày 133–136 vá sạch chúng!
@@ -128,6 +128,9 @@ Hãy giúp mình:
 ```
 
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

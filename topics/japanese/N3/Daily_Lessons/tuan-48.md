@@ -8,7 +8,7 @@
 
 ## Lịch trình Thực chiến Tuần 48 (4 tiếng/ngày · Thứ 2 → Thứ 7 · Chủ Nhật nghỉ phục hồi)
 
-| Ngày | Phiên 1 (120 phút — Sáng/Trưa) | Phiên 2 (120 phút — Tối) |
+| Ngày | Phiên 1 (Tối) |
 | :---: | :--- | :--- |
 | **Thứ 2** | Xả Anki (25p) + Ôn Văn nói rút gọn & Bẫy Nghe hiểu (65p) + **Shadowing 30p** | Luyện Nghe Mondai 3–5 tốc độ 1.0x–1.1x (60p) + Đọc hiểu bấm giờ 2 bài Trung văn (60p) |
 | **Thứ 3** | **THI THỬ BẤM GIỜ ĐỀ SỐ 05** (140 phút chuẩn phòng thi) | Chấm điểm Đề 05 + Điền Ma trận điểm + **Shadowing 30p** đoạn Nghe sai của Đề 05 (100p) |
@@ -23,28 +23,28 @@
 
 > **Quy tắc 0 từ mới:** Xả sạch Anki đến hạn trong 20–25 phút. Trước khi bấm Audio, khởi động tai và miệng với 5 câu văn nói rút gọn cực hay xuất hiện trong Nghe hiểu N3 (trả lời trong 3 giây/câu):
 
-1. **Phản xạ 1:** Nghe thấy `もう帰っちゃったよ` (`mô: ka-êt-chat-ta yô`), dạng đầy đủ là gì và nghĩa là gì?
+1. **Phản xạ 1:** Nghe thấy `もう帰っちゃったよ`, dạng đầy đủ là gì và nghĩa là gì?
 <details>
 <summary>Xem đáp án</summary>
 
 - **Dạng đầy đủ:** `もう帰ってしまったよ` — **Về mất tiêu rồi!**
 </details>
 
-2. **Phản xạ 2:** Nghe thấy `早く行かなきゃ` (`ha-ya-kư i-ka-na-kia`), người nói đang muốn nói gì?
+2. **Phản xạ 2:** Nghe thấy `早く行かなきゃ`, người nói đang muốn nói gì?
 <details>
 <summary>Xem đáp án</summary>
 
 - **Dạng đầy đủ:** `早く行かなければならない` — **Phải đi nhanh lên thôi!**
 </details>
 
-3. **Phản xạ 3:** Nghe thấy `机の上に置いといて` (`tsư-kư-ê nô ư-ê ni ô-i-tô-i-tê`), họ nhờ làm gì?
+3. **Phản xạ 3:** Nghe thấy `机の上に置いといて`, họ nhờ làm gì?
 <details>
 <summary>Xem đáp án</summary>
 
-- **Dạng đầy đủ:** `机の上に置いておいて` (`ô-i-tê ô-i-tê`) — **Cứ đặt sẵn lên trên bàn giúp tôi nhé.** (`～ておく` → `～とく`).
+- **Dạng đầy đủ:** `机の上に置いておいて` — **Cứ đặt sẵn lên trên bàn giúp tôi nhé.** (`～ておく` → `～とく`).
 </details>
 
-4. **Phản xạ 4:** Nghe thấy `全然知らなかったんだもん` (`zên-zên shi-ra-na-kat-tan đa môn`), sắc thái của `～んだもん` là gì?
+4. **Phản xạ 4:** Nghe thấy `全然知らなかったんだもん`, sắc thái của `～んだもん` là gì?
 <details>
 <summary>Xem đáp án</summary>
 
@@ -55,7 +55,7 @@
 <details>
 <summary>Xem đáp án</summary>
 
-- **Đáp án tự nhiên:** `いいよ、何すればいい？` (`i:-yô, na-ni sư-rê-ba i:?` — Được thôi, cần tôi làm gì?) hoặc `うん、もちろん！` (`ưn, mô-chi-rôn!` — Ừ, tất nhiên rồi!).
+- **Đáp án tự nhiên:** `いいよ、何すればいい？` hoặc `うん、もちろん！` (Ừ, tất nhiên rồi!).
 </details>
 
 ---
@@ -105,7 +105,7 @@ Sử dụng trực tiếp **Audio MP3** của Đề 05–06 (hoặc Podcast *Jap
 
 ## Bước 3: Luyện Nói Độc thoại 5 Phút & Phản xạ Tình huống
 
-- **Bài tập Nói 5 phút:** Chọn 1 chủ đề xã hội trong [5 Bài Trình bày Quan điểm N3](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md). Ghi âm bằng điện thoại, nói liền mạch **5 phút** (nếu bí ý, dùng mẫu chuyển ý: `もう一つの視点から見ると…` — `mô: hi-tô-tsư nô shi-tên ka-ra mi-rư tô` — nhìn từ một góc độ khác thì...).
+- **Bài tập Nói 5 phút:** Chọn 1 chủ đề xã hội trong [5 Bài Trình bày Quan điểm N3](nhìn từ một góc độ khác thì...).
 - **Luyện Viết giữ tay:** Hoàn thành 1 đề ngắn trong [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md) trong 15 phút.
 - **Ôn bổ trợ nhanh (10p):** Đọc lại các cụm Horenso cơ bản tại [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) để chuẩn bị cho tuần hội thoại công sở (Tuần 49), và lướt nhanh 5 cặp chữ Hán tại [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 
@@ -129,6 +129,9 @@ Bắt đầu từ Tình huống số 1 ngay nhé!
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
 ### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
@@ -148,7 +151,7 @@ Bắt đầu từ Tình huống số 1 ngay nhé!
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **B. 大丈夫、ありがとう。** (`đa-i-jô:-bư, a-ri-ga-tô:` — Mình ổn mà, cảm ơn nhé).
+- **Đáp án đúng:** **B. 大丈夫、ありがとう。**.
 - **Bẫy:** Không bao giờ dùng `いいえ、持ちません` (cụt lủn, sai ngữ cảnh) hay `どういたしまして` (dùng khi người khác cảm ơn mình).
 </details>
 
@@ -165,7 +168,7 @@ Bắt đầu từ Tình huống số 1 ngay nhé!
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **C. Suất sau 7 giờ** (`その次のにしない？` — `sô-nô tsư-gi nô ni shi-na-i?` — Chọn suất kế tiếp nhé?).
+- **Đáp án đúng:** **C. Suất sau 7 giờ**.
 </details>
 
 4. **Tử huyệt 4 (Sắc thái từ vựng):** `部長、先ほどお送りしたメール、ご確認いただけましたでしょうか。` — Câu này thuộc loại kính ngữ nào và dùng với ai?
@@ -181,7 +184,7 @@ Bắt đầu từ Tình huống số 1 ngay nhé!
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. いただけ** (`a-kê-tê i-ta-đa-kê-ma-sên-ka` — Ngài có thể mở giúp tôi cửa sổ một chút được không ạ?).
+- **Đáp án đúng:** **A. いただけ** (Ngài có thể mở giúp tôi cửa sổ một chút được không ạ?).
 </details>
 
 ---

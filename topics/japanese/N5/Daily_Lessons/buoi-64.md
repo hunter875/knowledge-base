@@ -69,9 +69,9 @@
 
 | Kỹ năng / Phần thi | Điểm tối đa | Điểm Đề 05 | Điểm Đề 06 | Mục tiêu chặng 5–6 | Chiến thuật tránh bẫy chuyên sâu (So sánh & Thể `て`) |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Phần 1: Chữ Hán & Từ vựng** | 30đ | `___` | `___` | ≥ 24đ (8/10) | Phân biệt rõ xưng hô **gia đình mình** (`父・母・兄・姉・弟・妹`) và **gia đình người khác** (`お父さん・お母さん・お兄さん・お姉さん`). |
-| **Phần 2: Ngữ pháp & Đọc hiểu** | 40đ | `___` | `___` | ≥ 32đ (10/12) | Nắm chắc 5 chức năng của thể `て`: liệt kê (`〜て、〜て`), yêu cầu (`〜てください`), xin phép (`〜てもいいですか`), cấm đoán (`〜てはいけません`), tiếp diễn/trạng thái (`〜ています`). |
-| **Phần 3: Nghe hiểu MP3** | 30đ | `___` | `___` | ≥ 24đ (6–7/8) | Trong câu hỏi so sánh và xin phép, để ý câu trả lời gián tiếp: `すみません、ちょっと…` (= không được phép), `〜のほうが いいですね` (= chọn phương án đó). |
+| **Phần 1: Chữ Hán & Từ vựng** | — | `___` | `___` | ≥ 24đ (8/10) | Phân biệt rõ xưng hô **gia đình mình** (`父・母・兄・姉・弟・妹`) và **gia đình người khác** (`お父さん・お母さん・お兄さん・お姉さん`). |
+| **Phần 2: Ngữ pháp & Đọc hiểu** | — | `___` | `___` | ≥ 32đ (10/12) | Nắm chắc 5 chức năng của thể `て`: liệt kê (`〜て、〜て`), yêu cầu (`〜てください`), xin phép (`〜てもいいですか`), cấm đoán (`〜てはいけません`), tiếp diễn/trạng thái (`〜ています`). |
+| **Phần 3: Nghe hiểu MP3** | — | `___` | `___` | ≥ 24đ (6–7/8) | Trong câu hỏi so sánh và xin phép, để ý câu trả lời gián tiếp: `すみません、ちょっと…` (= không được phép), `〜のほうが いいですね` (= chọn phương án đó). |
 | **TỔNG ĐIỂM** | **100đ** | **`___`** | **`___`** | **≥ 80đ** | *Đạt ≥ 80đ ở Đề 05 hoặc 06 là tín hiệu cực tốt cho chuỗi 4 đề cuối!* |
 
 ### Bảng phân biệt nhanh 3 mẫu so sánh N5 hay dính bẫy
@@ -102,6 +102,9 @@ Hãy thực hiện cùng mình 2 vòng kiểm tra:
 Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji. Bắt đầu Vòng 1 ngay!
 ```
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

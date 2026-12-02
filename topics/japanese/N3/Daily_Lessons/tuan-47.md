@@ -8,7 +8,7 @@
 
 ## Lịch trình Thực chiến Tuần 47 (4 tiếng/ngày · Thứ 2 → Thứ 7 · Chủ Nhật nghỉ phục hồi)
 
-| Ngày | Phiên 1 (120 phút — Sáng/Trưa) | Phiên 2 (120 phút — Tối) |
+| Ngày | Phiên 1 (Tối) |
 | :---: | :--- | :--- |
 | **Thứ 2** | Xả Anki (25p) + Ôn nhóm ngữ pháp dễ nhầm trong `Error Log` (95p) | Luyện câu sao (`★`) và Ngữ pháp đoạn văn (60p) + Nghe lại bẫy Mondai 1–2 (60p) |
 | **Thứ 3** | **THI THỬ BẤM GIỜ ĐỀ SỐ 03** (Đủ 3 phần: 30p + 70p + 40p = 140p) | Chấm điểm Đề 03 + Điền Ma trận điểm + Mổ xẻ lỗi Từ vựng/Ngữ pháp (100p) |
@@ -23,7 +23,7 @@
 
 > **Quy tắc 0 từ mới:** Xả sạch 100% thẻ Anki đến hạn trong 20–25 phút, giữ đầu óc sắc bén trước khi bước vào 2 đề thi bấm giờ tuần này. Trả lời miệng 5 câu phản xạ dưới đây (tối đa 4 giây/câu):
 
-1. **Phản xạ 1:** Phân biệt nhanh `～うちに` (`ư-chi-ni`) và `～間に` (`a-i-đa-ni`)?
+1. **Phản xạ 1:** Phân biệt nhanh `～うちに` và `～間に`?
 <details>
 <summary>Xem đáp án</summary>
 
@@ -31,7 +31,7 @@
 - `～うちに`: **Tranh thủ** lúc A chưa thay đổi thì làm B (hoặc trong lúc A thì B tự biến đổi ngoài ý muốn).
 </details>
 
-2. **Phản xạ 2:** Khi nào dùng `～ことにする` (`kô-tô ni sư-rư`) và khi nào dùng `～ことになる` (`kô-tô ni na-rư`)?
+2. **Phản xạ 2:** Khi nào dùng `～ことにする` và khi nào dùng `～ことになる`?
 <details>
 <summary>Xem đáp án</summary>
 
@@ -39,7 +39,7 @@
 - `～ことになる`: **Quyết định từ bên ngoài** / quy định công ty / hoàn cảnh đưa đẩy (khách quan).
 </details>
 
-3. **Phản xạ 3:** `～ようだ` (`yô:-đa`) và `～そうだ` (`sô:-đa` nghe nói) khác nhau điểm mấu chốt nào?
+3. **Phản xạ 3:** `～ようだ` và `～そうだ` khác nhau điểm mấu chốt nào?
 <details>
 <summary>Xem đáp án</summary>
 
@@ -54,7 +54,7 @@
 - Nhìn ngay **từ đứng ngay trước chỗ trống 1** và **từ đứng ngay sau chỗ trống 4** để khóa đầu–đuôi, sau đó ghép cặp cố định (phó từ + đuôi câu, danh từ + trợ từ).
 </details>
 
-5. **Phản xạ 5:** Phân biệt `～おかげで` (`ô-ka-gê-đê`) và `～せいで` (`sê-i-đê`)?
+5. **Phản xạ 5:** Phân biệt `～おかげで` và `～せいで`?
 <details>
 <summary>Xem đáp án</summary>
 
@@ -96,7 +96,7 @@
 
 | Cặp ngữ pháp dễ nhầm | Cách đọc | Điểm khác biệt cốt lõi |
 | :--- | :--- | :--- |
-| **～てばかりいる** vs **～ばかりだ** | `てばかりいる` / `ばかりだ` | `てばかり`: cứ làm mãi 1 việc (chê trách) · `V-rư + ばかりだ`: ngày càng xấu đi |
+| **～てばかりいる** vs **～ばかりだ** | `てばかりいる` / `ばかりだ` | `てばかり`: cứ làm mãi 1 việc (chê trách) · `V-る + ばかりだ`: ngày càng xấu đi |
 | **～わけだ** vs **～わけではない** | `わけだ` / `わけではない` | `わけだ`: thảo nào, đương nhiên · `わけではない`: không hẳn là (phủ định một phần) |
 | **～はずだ** vs **～べきだ** | `はずだ` / `べきだ` | `はずだ`: chắc chắn là (suy luận logic) · `べきだ`: nên làm (nghĩa vụ, đạo đức) |
 | **～によって** vs **～にとって** | `によって` / `にとって` | `によって`: tùy theo / bởi vì / bằng cách · `にとって`: đối với (lập trường của ai) |
@@ -136,6 +136,9 @@ Hãy giúp mình:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
 ### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
@@ -155,7 +158,7 @@ Hãy giúp mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. わけではない** (`wa-kê đê-wa na-i` — không hẳn là ghét đồ ngọt, nhưng đang ăn kiêng nên quyết định không ăn).
+- **Đáp án đúng:** **A. わけではない** (không hẳn là ghét đồ ngọt, nhưng đang ăn kiêng nên quyết định không ăn).
 </details>
 
 2. **Tử huyệt 2:** 部屋を出るとき、エアコンを（　　　）にしてしまった。
@@ -163,7 +166,7 @@ Hãy giúp mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. つけっぱなし** (`tsư-kêp-pa-na-shi` — để bật điều hòa nguyên như vậy rồi đi ra ngoài — sắc thái lỡ/bất cẩn).
+- **Đáp án đúng:** **A. つけっぱなし** (sắc thái lỡ/bất cẩn).
 - **Bẫy:** `まま` đi với thể quá khứ `つけたまま`, không đi với `つけるまま`.
 </details>
 
@@ -180,7 +183,7 @@ Hãy giúp mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. ばかりだ** (`ba-ka-ri đa` — ngày càng tích tụ nhiều hơn theo chiều hướng xấu).
+- **Đáp án đúng:** **A. ばかりだ** (ngày càng tích tụ nhiều hơn theo chiều hướng xấu).
 </details>
 
 5. **Tử huyệt 5:** 銀行へ行く（　　　）、この手紙をポストに入れてきてくれませんか。
@@ -188,7 +191,7 @@ Hãy giúp mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. ついでに** (`tsư-i-đê-ni` — nhân tiện đi ngân hàng thì bỏ giúp lá thư này vào hòm thư).
+- **Đáp án đúng:** **A. ついでに**.
 </details>
 
 ---

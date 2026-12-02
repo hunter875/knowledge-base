@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn (ưu tiên thẻ lỗi sai Tuần 8).
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Ngày 47 (nói thành tiếng trước khi mở đáp án):
@@ -68,14 +68,14 @@
 | 1 | `いけん` | 意見 | **Ý** | ý kiến, quan điểm | いい意見（いけん）ですね (ý kiến hay đấy) |
 | 2 | `はなし` | 話 | **THOẠI** | câu chuyện, bài nói | 面白い話（はなし）を聞（き）きました |
 | 3 | `こうつう` | 交通 | **GIAO** | giao thông | 交通（こうつう）が便利（べんり）だ (giao thông tiện lợi) |
-| 4 | `ラッシュ` | ラッシュ | `ras-shư` | giờ cao điểm | 朝（あさ）のラッシュは大変（たいへん）だ |
+| 4 | `ラッシュ` | ラッシュ | — | giờ cao điểm | 朝（あさ）のラッシュは大変（たいへん）だ |
 | 5 | `さいきん` | 最近 | **TỐI** | dạo này, gần đây | 最近、とても忙（いそが）しいです |
-| 6 | `たぶん` | たぶん | `ta-bưn` | có lẽ (khoảng 60–70%) | たぶん雨（あめ）が降（ふ）ると思います |
+| 6 | `たぶん` | たぶん | — | có lẽ (khoảng 60–70%) | たぶん雨（あめ）が降（ふ）ると思います |
 | 7 | `きっと` | きっと | `kit-tô` | chắc chắn (khoảng 90%) | 彼（かれ）はきっと来（く）ると思います |
 | 8 | `そんなに` | そんなに | `sôn-na-ni` | không ~ đến mức đó (+ phủ định) | そんなに高（たか）くないですよ |
-| 9 | `～について` | ～について | `~ni-tsư-i-tê` | về (chủ đề ~) | 日本について調（しら）べます (tìm hiểu về Nhật) |
+| 9 | `～について` | ～について | — | về (chủ đề ~) | 日本について調（しら）べます (tìm hiểu về Nhật) |
 | 10 | `デザイン` | デザイン | `dê-za-in` | thiết kế | デザインがきれいだと思います |
-| 11 | `ユーモア` | ユーモア | `yư:-mô-a` | sự hài hước | ユーモアがある人（ひと）(người có khiếu hài hước) |
+| 11 | `ユーモア` | ユーモア | — | sự hài hước | ユーモアがある人（ひと）(người có khiếu hài hước) |
 | 12 | `しょうらい` | 将来 | **TƯƠNG** | tương lai | 将来、日本で働（はたら）きたいです |
 
 ### 2.2. Bảng chống mất điểm oan: Khi nào **GIỮ `だ`** và khi nào **BỎ `だ`**?
@@ -127,7 +127,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Luyện nghe tổng ôn Tuần 8 (20p):** Nghe lại toàn bộ phần `問題` cuối Bài 19, 20, 21 của Minna no Nihongo (tập trung bắt chính xác thể thông thường trong hội thoại và mệnh đề trước `と思います／と言いました`).
 - **Đọc hiểu (15p):** Đọc to đoạn văn Bước 1 tốc độ tự nhiên (phấn đấu trôi chảy trong dưới 45 giây).
@@ -152,9 +152,12 @@ Bài làm của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第15課「電池がほしいんですが…」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 395](../../../../local_oversized/irodori-starter-full.pdf#page=395) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B15-03%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay.
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Ngày 40 (nói thành tiếng trước khi mở đáp án):
@@ -65,7 +65,7 @@
 
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `できます` | できます | `dê-ki-ma-sư` | có thể | 運転（うんてん）ができます (biết lái xe) |
+| 1 | `できます` | できます | — | có thể | 運転（うんてん）ができます (biết lái xe) |
 | 2 | `あらいます` | 洗います | **TẨY** | rửa | 食事（しょくじ）の前（まえ）に手（て）を洗います (rửa tay trước bữa ăn) |
 | 3 | `ひきます` | 弾きます | **ĐÀN** | chơi (nhạc cụ dây/phím) | ピアノを弾くことができます (có thể chơi piano) |
 | 4 | `うたいます` | 歌います | **CA** | hát | 日本（にほん）の歌（うた）を歌います (hát bài hát Nhật) |
@@ -141,7 +141,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (20p):** Nghe audio từ vựng + hội thoại Minna Bài 18, đọc đuổi 5 lượt chú ý phát âm rõ đuôi hàng `う` của thể từ điển (`ひく`, `うたう`, `あらう`, `する`).
 - **Đọc thành tiếng (15p):** Tự đọc lại đoạn hội thoại Bước 1 ít nhất 5 lần, sau đó thay thế sở thích và kỹ năng thành thông tin thật của bản thân.
@@ -165,9 +165,12 @@ Bài viết của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第13課「このバスは空港に行きますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 336](../../../../local_oversized/irodori-starter-full.pdf#page=336) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B13-03%5D_kiku1.mp3)

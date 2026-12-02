@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Quét sạch thẻ **Anki** đến hạn của cả Tuần 15 (Bài 31–33).
 - [ ] Phản xạ nhanh 5 câu tổng hợp **Việt → Nhật** trong 5 giây/câu:
@@ -131,7 +131,7 @@ Chọn dạng đúng để hoàn thành câu:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Cập nhật bảng Collocations (25p):** Mở [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md), bổ sung đầy đủ 11 cụm từ cốt lõi của Tuần 15 (`席を外す・ルールを守る・休みを取る・試験に合格する・風邪を引く・無理をする...`) và đánh dấu những cụm hay dùng nhất.
 - **Kiểm tra tổng hợp Tuần 15 (25p):** Làm phần Ôn tập cuối Bài 33 (*Mondai*) và rà soát toàn bộ 3 thể mới học tuần này (**Ý chí · Mệnh lệnh · Cấm đoán**) trên [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
@@ -151,9 +151,12 @@ Bạn là giáo viên JLPT N4. Hãy ra cho tôi 1 bài kiểm tra ngắn gồm 6
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第11課「肉と野菜は私が買って行きます」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 223 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=223) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B11-03%5D_kiku1.mp3)

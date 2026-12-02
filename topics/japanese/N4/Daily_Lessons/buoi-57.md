@@ -45,7 +45,7 @@ Phủ định một phần: **"không hẳn là ~ / chưa chắc đã ~"** — t
 
 ---
 
-## Bước 1: Kiểm tra Chiến thuật Tốc độ trước khi Bấm giờ (10p)
+## Bước 1: Kiểm tra Chiến thuật Tốc độ trước khi Bấm giờ (20p)
 
 Ở giai đoạn Đề 05–06, bạn đã vượt qua giai đoạn "làm quen đề". Mục tiêu của 2 đề này là **ổn định tốc độ** và **triệt tiêu lỗi bất cẩn ở phần Đọc – Nghe**:
 - [ ] **Từ vựng (25p):** Hoàn thành trong **20–22 phút**, dư 3–5 phút soát lại các câu trường âm/âm đục.
@@ -54,7 +54,7 @@ Phủ định một phần: **"không hẳn là ~ / chưa chắc đã ~"** — t
 
 ---
 
-## Bước 2: Thi thử Bấm giờ thật — Đề số 05 (Ngày 137) & Đề số 06 (Ngày 138) (115p/đề)
+## Bước 2: Thi thử Bấm giờ thật — Đề số 05 (Ngày 137) & Đề số 06 (Ngày 138) (45p/đề)
 
 Mở đề trong [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exams/_index.md):
 - [ ] **Ngày 137:** Làm trọn vẹn **[Đề thi thử N4 số 05](../10_Mock_Exams/de-thi-thu-n4-so-05.md)** (115 phút chuẩn phòng thi + Audio MP3).
@@ -71,7 +71,7 @@ Mở đề trong [Kho 5 Đề Thi thử Full N4 (Có Audio MP3)](../10_Mock_Exam
 
 ---
 
-## Bước 3: Sửa kỹ chuyên sâu Phần Đọc hiểu (`読解`) (45p/đề)
+## Bước 3: Sửa kỹ chuyên sâu Phần Đọc hiểu (`読解`) (30p/đề)
 
 Không chỉ xem đáp án đúng là A/B/C/D rồi bỏ qua! Hãy mổ xẻ toàn bộ các bài Đọc hiểu của Đề 05 & 06 theo **3 bước phẫu thuật**:
 
@@ -85,7 +85,7 @@ Không chỉ xem đáp án đúng là A/B/C/D rồi bỏ qua! Hãy mổ xẻ to�
 
 ---
 
-## Bước 4: Sửa kỹ chuyên sâu Phần Nghe hiểu (`聴解`) + Shadowing (45p/đề)
+## Bước 4: Sửa kỹ chuyên sâu Phần Nghe hiểu (`聴解`) + Shadowing (75p/đề)
 
 Với toàn bộ câu Nghe hiểu bị sai hoặc nghe không rõ trong Đề 05 & 06:
 - [ ] **Lượt 1 (Không nhìn Script):** Tua lại đúng câu sai, nghe lại 1–2 lần xem lúc bình tĩnh mình có tự nghe ra đáp án không.
@@ -104,7 +104,7 @@ Với toàn bộ câu Nghe hiểu bị sai hoặc nghe không rõ trong Đề 05
 
 ---
 
-## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Giải phẫu Đọc/Nghe (25p)
+## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Giải phẫu Đọc/Nghe (15p)
 
 - [ ] Cập nhật toàn bộ lỗi sai Đề 05 & 06 vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) (ghi rõ lỗi Tự/Tha động từ nếu còn sót và đối chiếu [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md)).
 - [ ] Chọn 1 đoạn thông tin từ bài Đọc/Nghe hôm nay và **tóm tắt lại bằng 4–5 câu tiếng Nhật** (nói hoặc viết).
@@ -124,6 +124,9 @@ Hãy phân tích giúp mình (bằng tiếng Việt + tiếng Nhật Kanji/Kana,
 ```
 
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

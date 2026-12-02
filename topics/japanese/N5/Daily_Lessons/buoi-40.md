@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay (ưu tiên bộ thể `ない` của Ngày 39).
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật trong vòng 3–5 giây/câu (nói thành tiếng trước khi mở đáp án):
@@ -67,12 +67,12 @@
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `おぼえます` | 覚えます | **GIÁC** | nhớ, ghi nhớ | ルールを覚えます (nhớ quy định) |
 | 2 | `わすれます` | 忘れます | **VONG** | quên | 傘（かさ）を忘れます (quên ô) |
-| 3 | `なくします` | なくします | `na-kư-shi-ma-sư` | làm mất | 鍵（かぎ）をなくします (làm mất chìa khóa) |
+| 3 | `なくします` | なくします | — | làm mất | 鍵（かぎ）をなくします (làm mất chìa khóa) |
 | 4 | `はらいます` | 払います | **PHẤT** | trả tiền, thanh toán | カードで払います (trả bằng thẻ) |
 | 5 | `かえします` | 返します | **PHẢN** | trả lại (đồ mượn) | 図書館（としょかん）へ本を返します (trả sách cho thư viện) |
 | 6 | `でかけます` | 出かけます | **XUẤT** | ra ngoài | 朝（あさ）8時に出かけます (ra ngoài lúc 8h sáng) |
 | 7 | `ぬぎます` | 脱ぎます | **THOÁT** | cởi (giày, áo) | ここで靴（くつ）を脱ぎます (cởi giày ở đây) |
-| 8 | `もっていきます` | 持って行きます | **TRÌ** | mang đi | 弁当（べんとう）を持って行きます (mang cơm hộp đi) |
+| 8 | `もっていきます` | 持って行きます | **TRÌ** | — | 弁当（べんとう）を持って行きます (mang cơm hộp đi) |
 | 9 | `ざんぎょうします` | 残業します | **TÀN** | làm thêm giờ, tăng ca | 今日（きょう）は残業しなければなりません (hôm nay phải tăng ca) |
 | 10 | `しゅっちょうします` | 出張します | **XUẤT** | đi công tác | 来週（らいしゅう）大阪（おおさか）へ出張します (tuần sau đi công tác Osaka) |
 | 11 | `たいせつ（な）` | 大切（な） | **ĐẠI** | quan trọng, quý giá | 大切なパスポート (hộ chiếu quan trọng) |
@@ -134,7 +134,7 @@ Chuyển hoặc dịch các câu sau sang tiếng Nhật chuẩn quy định cô
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (20p):** Nghe lại audio Hội thoại Bài 17 Minna (tốc độ 1.0x), shadowing 5 lượt chú ý ngữ điệu mềm của `ないでください` và nhấn trọng âm ở `までに`.
 - **Đọc mở rộng *Tadoku Level 1* (20p):** Chọn 1 truyện ngắn *Tadoku Level 1* (trên trang miễn phí `tadoku.org`). **Quy tắc vàng:** Không tra từ điển từng chữ, nhìn tranh đoán nghĩa, đọc trôi hết 1 lượt rồi mới kiểm tra tối đa 3 từ khóa chính.
@@ -158,9 +158,12 @@ Bài làm của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第12課「いっしょに飲みに行きませんか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 311](../../../../local_oversized/irodori-starter-full.pdf#page=311) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B12-05%5D_kiku1.mp3)

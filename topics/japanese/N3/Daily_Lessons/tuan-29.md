@@ -26,21 +26,21 @@
 <summary>Bấm xem 5 câu phản xạ ôn bài cũ (Việt → Nhật)</summary>
 
 1. **Cho dù bận đến mấy thì tôi cũng cố gắng ngủ đủ 6 tiếng.**
-   → たとえどんなに忙しくても、6時間は寝るようにしている。*(Ta-tô-ê đôn-na ni i-sô-ga-shi-kư-tê mô, rô-kư-ji-kan wa nê-rư yô: ni shi-tê i-rư.)*
+   → たとえどんなに忙しくても、6時間は寝るようにしている。
 2. **Quán này nhìn bên ngoài nhỏ vậy mà bên trong rộng bất ngờ.**
-   → この店は外から見ると小さいわりに、中が意外と広い。*(Kô-nô mi-sê wa sô-tô ka-ra mi-rư tô chi:-sa-i wa-ri ni, na-ka ga i-ga-i tô hi-rô-i.)*
+   → この店は外から見ると小さいわりに、中が意外と広い。
 3. **Bất chấp trời rất lạnh, rất nhiều khách du lịch vẫn đến ngắm tuyết.**
-   → とても寒いにもかかわらず、大勢の観光客が雪を見に来た。*(Tô-tê-mô sa-mư-i ni mô ka-ka-wa-ra-zư, ô:-zê: nô kan-kô:-kya-kư ga yư-ki ô mi ni ki-ta.)*
+   → とても寒いにもかかわらず、大勢の観光客が雪を見に来た。
 4. **Anh ấy chẳng tập thể dục bao giờ mà lúc nào cũng bảo muốn giảm cân.**
-   → 彼は全然運動しないくせに、いつも痩せたいと言っている。*(Ka-rê wa zên-zên ưn-đô: shi-na-i kư-sê ni, i-tsư-mô ya-sê-ta-i tô it-tê i-rư.)*
+   → 彼は全然運動しないくせに、いつも痩せたいと言っている。
 5. **Cuối cùng thì việc kết hợp linh hoạt tùy mục đích là tốt nhất.**
-   → 結局、目的に合わせて使い分けるのが一番いい。*(Kêk-kyô-kư, mô-kư-tê-ki ni a-wa-sê-tê tsư-ka-i-wa-kê-rư nô ga i-chi-ban i:.)*
+   → 結局、目的に合わせて使い分けるのが一番いい。
 
 </details>
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc đoạn văn báo cáo tình hình sức khỏe & tin tức sau **2 lần**, chú ý các hậu tố cảm giác/xu hướng (`がち`, `気味`, `っぽい`) và cách dẫn nguồn tin (`によると`, `とのことだ`).
 
@@ -76,7 +76,7 @@ Nhân tiện, vừa nãy trưởng phòng có liên lạc. Nghe nói anh Suzuki 
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 29 (*Tango N3* + *Try! N3* Ch.7–8)
 
@@ -103,18 +103,18 @@ Nhân tiện, vừa nãy trưởng phòng có liên lạc. Nghe nói anh Suzuki 
 
 | Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **規** | ![規\|52](../../../../assets/images/japanese/kanjivg/0898f.svg) | キ | — | **QUY** | Quy tắc, khuôn phép | 規則 (ki-sô-kư), 不規則 (fư-ki-sô-kư) |
-| **則** | ![則\|52](../../../../assets/images/japanese/kanjivg/05247.svg) | ソク | — | **TẮC** | Luật lệ, nguyên tắc | 規則 (ki-sô-kư), 原則 (gên-sô-kư) |
-| **例** | ![例\|52](../../../../assets/images/japanese/kanjivg/04f8b.svg) | レイ | たとえる | **LỆ** | Ví dụ, thông lệ | 例年 (rê:-nên), 例えば (ta-tô-ê-ba) |
-| **流** | ![流\|52](../../../../assets/images/japanese/kanjivg/06d41.svg) | リュウ | ながれる | **LƯU** | Dòng chảy, lan truyền | 流行 (ryư:-kô:), 交流 (kô:-ryư:) |
-| **染** | ![染\|52](../../../../assets/images/japanese/kanjivg/067d3.svg) | セン | そめる・しみる | **NHUỘM** | Nhuộm, lây nhiễm | 感染 (kan-sên), 汚染 (ô-sên) |
-| **復** | ![復\|52](../../../../assets/images/japanese/kanjivg/05fa9.svg) | フク | — | **PHỤC** | Khôi phục, lặp lại | 回復 (ka-i-fư-kư), 復習 (fư-kư-shư:) |
-| **情** | ![情\|52](../../../../assets/images/japanese/kanjivg/060c5.svg) | ジョウ | なさけ | **TÌNH** | Tình cảm, thông tin | 情報 (jô:-hô:), 事情 (ji-jô:) |
-| **報** | ![報\|52](../../../../assets/images/japanese/kanjivg/05831.svg) | ホウ | むくいる | **BÁO** | Báo tin, đền đáp | 情報 (jô:-hô:), 報告 (hô:-kô-kư) |
+| **規** | ![規\|52](../../../../assets/images/japanese/kanjivg/0898f.svg) | キ | — | **QUY** | Quy tắc, khuôn phép | 規則, 不規則 |
+| **則** | ![則\|52](../../../../assets/images/japanese/kanjivg/05247.svg) | ソク | — | **TẮC** | Luật lệ, nguyên tắc | 規則, 原則 |
+| **例** | ![例\|52](../../../../assets/images/japanese/kanjivg/04f8b.svg) | レイ | たとえる | **LỆ** | Ví dụ, thông lệ | 例年, 例えば |
+| **流** | ![流\|52](../../../../assets/images/japanese/kanjivg/06d41.svg) | リュウ | ながれる | **LƯU** | Dòng chảy, lan truyền | 流行, 交流 |
+| **染** | ![染\|52](../../../../assets/images/japanese/kanjivg/067d3.svg) | セン | そめる・しみる | **NHUỘM** | Nhuộm, lây nhiễm | 感染, 汚染 |
+| **復** | ![復\|52](../../../../assets/images/japanese/kanjivg/05fa9.svg) | フク | — | **PHỤC** | Khôi phục, lặp lại | 回復, 復習 |
+| **情** | ![情\|52](../../../../assets/images/japanese/kanjivg/060c5.svg) | ジョウ | なさけ | **TÌNH** | Tình cảm, thông tin | 情報, 事情 |
+| **報** | ![報\|52](../../../../assets/images/japanese/kanjivg/05831.svg) | ホウ | むくいる | **BÁO** | Báo tin, đền đáp | 情報, 報告 |
 
 ---
 
-## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (40p)
+## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (35p)
 
 ### 1. Phân biệt bộ ba xu hướng: `～がち` vs `～気味` vs `～っぽい`
 
@@ -150,7 +150,7 @@ Nhân tiện, vừa nãy trưởng phòng có liên lạc. Nghe nói anh Suzuki 
 
 1. **がち** — Vào mùa đông tâm trạng *rất hay* trở nên u ám (xu hướng lặp đi lặp lại).
 2. **気味** — Tiến độ *hơi có dấu hiệu* chậm một chút (`遅れ気味`).
-3. **っぽい** — `水っぽい` (loãng như nước, hơi nhiều nước — cảm nhận vị giác, chia như tính từ đuôi い).
+3. **っぽい** — `水っぽい` (cảm nhận vị giác, chia như tính từ đuôi い).
 4. **によると** — Theo bài báo trên báo thì… (đi cùng đuôi `そうだ`).
 5. **とのこと** — Truyền đạt lại lời nhắn từ lễ tân rằng khách sắp đến nơi.
 6. **子供っぽい** — Quần áo trông kiểu trẻ con (`っぽい` bổ nghĩa trực tiếp cho danh từ `服`).
@@ -159,7 +159,7 @@ Nhân tiện, vừa nãy trưởng phòng có liên lạc. Nghe nói anh Suzuki 
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 1. **Nghe Podcast *Japanese with Shun* (35p):**
    - Nghe 3 tập trong tuần (mỗi tập 8–12 phút). Lần 1 nghe không phụ đề để nắm ý chính; lần 2 bật transcript (nếu có) và chép lại 5 cụm văn nói tự nhiên.
@@ -186,9 +186,12 @@ Bài làm của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第4課「エアコンが壊れたみたいなんですが…」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 131](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=131) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B04-03%5D_kiku1.mp3)

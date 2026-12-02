@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn.
 - [ ] Phản xạ 5 câu Việt → Nhật ôn Thể Bị động & Sai khiến (vì thể `られる` hôm nay còn có thêm vai trò làm Tôn kính ngữ!).
@@ -186,7 +186,7 @@ Chuyển động từ trong ngoặc sang Tôn kính ngữ phù hợp (ưu tiên 
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Học thuộc Bảng vàng phản xạ (20p):** Che cột Tôn kính ngữ ở Bước 2.1, nhìn động từ thường và đọc bật ra ngay dạng đặc biệt + thể `ます` (lặp lại 3 vòng đến khi không khựng). Rà thêm thể `られる` tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
 - **Nghe & Nhắc lại (20p):** Nghe audio Minna Bài 49 (Bunkei, Reibun, Kaiwa), shadowing từng câu để quen âm điệu trang trọng của `いらっしゃいます`, `おっしゃいました`, `ご覧になります`.
@@ -207,9 +207,12 @@ Bài làm của tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第14課「前髪は、もう少し短く切ってもらえますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 379](../../../../local_oversized/irodori-elementary-2-full.pdf#page=379) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B14-02%5D_kiku1.mp3)

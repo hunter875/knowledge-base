@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ Anki đến hạn (từ vựng & Kanji Bài 28).
 - [ ] Nhẩm lại phân biệt nhanh: `～し、～し、それに～` (thêm lý do) vs `～し、～し、それで～` (dẫn ra kết quả).
@@ -133,7 +133,7 @@ Hoàn thành các câu giải thích lý do chọn công việc / sở thích sa
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe *Irodori Elementary 1* — Bài 2 & Bài 3 (30p):** Nghe hội thoại về thời tiết/mùa yêu thích (Bài 2) và nói về thị trấn/nơi sống (Bài 3). Ghi chép 5 tính từ/cụm từ miêu tả thời tiết và môi trường sống bạn thấy hay nhất.
 - **Thử thách Nói 90 giây (25p):** Bấm đồng hồ 90 giây, nói không dừng về chủ đề **"Lý do tôi chọn công việc / ngành học / sở thích hiện tại"**. Cấu trúc dàn ý:
@@ -156,9 +156,12 @@ Bài nói của tôi: [Dán nội dung vào đây]
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第5課「とてもにぎやかで便利です」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 115 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=115) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B05-03%5D_kiku1.mp3)

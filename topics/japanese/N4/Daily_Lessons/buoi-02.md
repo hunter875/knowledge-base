@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành thẻ Anki đến hạn (từ vựng Ngày 73 + Kanji N5 yếu).
 - [ ] Nhẩm lại nhanh cách chia thể thông thường (`普通形(ふつうけい)`) của Danh từ, Tính từ đuôi `い`, Tính từ đuôi `な` và Động từ (vì `～んです` đi trực tiếp sau thể thông thường!).
@@ -137,7 +137,7 @@ Chuyển hoặc điền dạng đúng của từ trong ngoặc:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Đối chiếu ngữ pháp (15p):** Xem mục `～んです` và phân biệt với `～から` trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md). Kiểm tra lại cách chia thể `て` trong [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và lướt qua [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md).
 - **Nghe (25p):** Nghe Audio Minna Bài 26 (Phần 文型(ぶんけい)・例文(れいぶん)・会話(かいわ)) ít nhất 3 lần: lần 1 nghe không nhìn sách, lần 2 nghe nhìn chữ, lần 3 Shadowing theo tốc độ băng.
@@ -161,9 +161,12 @@ Bài làm của tôi: [Dán 4 câu vào đây]
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第1課「レストランで働いています」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 42 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=42) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-01%5D_kaiwa1.mp3)

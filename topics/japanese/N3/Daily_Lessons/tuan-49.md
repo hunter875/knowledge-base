@@ -8,7 +8,7 @@
 
 ## Lịch trình Thực chiến Tuần 49 (4 tiếng/ngày · Thứ 2 → Thứ 7 · Chủ Nhật nghỉ phục hồi)
 
-| Ngày | Phiên 1 (120 phút — Sáng/Trưa) | Phiên 2 (120 phút — Tối) |
+| Ngày | Phiên 1 (Tối) |
 | :---: | :--- | :--- |
 | **Thứ 2** | Xả Anki (25p) + Tổng ôn bảng Keigo & Horenso công sở (95p) | Luyện đóng vai báo cáo tiến độ/lỗi bug (Horenso) 15 phút + Shadowing (105p) |
 | **Thứ 3** | **THI THỬ BẤM GIỜ ĐỀ SỐ 07** (140 phút chuẩn phòng thi) | Chấm điểm Đề 07 + Điền Ma trận điểm + Mổ xẻ lỗi sai (100p) |
@@ -21,13 +21,13 @@
 
 ## Bước 0: Khởi động & Xả Anki + 5 Câu Phản xạ Keigo – Horenso Tốc độ cao
 
-> **Quy tắc 0 từ mới:** Xả sạch 100% thẻ Anki đến hạn trong 20–25 phút. Luyện phản xạ 5 câu công sở/Keigo dưới đây (mỗi câu tối đa 4 giây — đây vừa là "vũ khí" đi làm IT/BrSE vừa là câu ăn điểm chắc chắn ở Nghe hiểu & Ngữ pháp N3):
+> **Quy tắc 0 từ mới:** Xả sạch 100% thẻ Anki đến hạn trong 20–25 phút. Luyện phản xạ 5 câu công sở/Keigo dưới đây (đây vừa là "vũ khí" đi làm IT/BrSE vừa là câu ăn điểm chắc chắn ở Nghe hiểu & Ngữ pháp N3):
 
 1. **Phản xạ 1 (Tôn kính ngữ vs Khiêm nhường ngữ):** Khi nói với khách hàng *"Sếp tôi đang xem tài liệu rồi ạ"*, dùng `ご覧になる` hay `拝見する`?
 <details>
 <summary>Xem đáp án</summary>
 
-- **Bẫy kinh điển:** Với **khách hàng (bên ngoài)**, sếp mình thuộc nhóm "người nhà" (`内` — `ư-chi`), nên phải dùng **Khiêm nhường ngữ**: `部長が拝見しております` (`bư-chô: ga ha-i-kên shi-tê ô-ri-ma-sư`). Tuyệt đối không dùng tôn kính ngữ cho người công ty mình trước mặt khách hàng!
+- **Bẫy kinh điển:** Với **khách hàng (bên ngoài)**, sếp mình thuộc nhóm "người nhà", nên phải dùng **Khiêm nhường ngữ**: `部長が拝見しております`. Tuyệt đối không dùng tôn kính ngữ cho người công ty mình trước mặt khách hàng!
 </details>
 
 2. **Phản xạ 2 (Báo cáo Horenso — Báo tin xấu trước):** Nói tiếng Nhật: *"Tôi có chuyện muốn báo cáo. Hiện tại đang phát sinh một lỗi nhỏ."*
@@ -35,25 +35,24 @@
 <summary>Xem đáp án</summary>
 
 - **Câu chuẩn:** `ご報告があります。現在、少しエラーが発生しております。`
-- **Kana chuẩn (không dùng phiên âm Việt):** `gô-hô:-kô-kư ga a-ri-ma-sư. Gên-za-i, sư-kô-shi ê-ra: ga has-sê-i shi-tê ô-ri-ma-sư.`
 </details>
 
 3. **Phản xạ 3 (Khiêm nhường ngữ đặc biệt):** Động từ `言う` (nói), `行く・来る` (đi/đến), `知っている` (biết) chuyển sang Khiêm nhường ngữ là gì?
 <details>
 <summary>Xem đáp án</summary>
 
-- `言う` → `申す / 申し上げる` (`mô:-sư / mô:-shi-a-gê-rư`)
-- `行く・来る` → `参る / 伺う` (`ma-i-rư / ư-ka-ga-ư`)
-- `知っている` → `存じている / 存じております` (`zôn-ji-tê ô-ri-ma-sư`)
+- `言う` → `申す / 申し上げる`
+- `行く・来る` → `参る / 伺う`
+- `知っている` → `存じている / 存じております`
 </details>
 
 4. **Phản xạ 4 (Tôn kính ngữ đặc biệt):** Động từ `見る` (xem), `食べる・飲む` (ăn/uống), `いる` (ở) chuyển sang Tôn kính ngữ là gì?
 <details>
 <summary>Xem đáp án</summary>
 
-- `見る` → `ご覧になる` (`gô-ran ni na-rư`)
-- `食べる・飲む` → `召し上がる` (`mê-shi-a-ga-rư`)
-- `いる` → `いらっしゃる` (`i-ras-sha-rư`)
+- `見る` → `ご覧になる`
+- `食べる・飲む` → `召し上がる`
+- `いる` → `いらっしゃる`
 </details>
 
 5. **Phản xạ 5 (Xác nhận trước khi làm):** Nói lịch sự: *"Bây giờ tôi có thể trao đổi khoảng 5 phút được không ạ?"*
@@ -61,7 +60,6 @@
 <summary>Xem đáp án</summary>
 
 - **Câu chuẩn:** `今、5分ほどよろしいでしょうか。`
-- **Kana chuẩn (không dùng phiên âm Việt):** `i-ma, gô-phưn hô-đô yô-rô-shi: đê-shô:-ka.`
 </details>
 
 ---
@@ -115,8 +113,8 @@ Mục tiêu tuần này là **nâng thời lượng hội thoại liên tục l�
   - Rà nhanh 5 cặp chữ Hán hay dùng trong email công việc tại [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md) (ví dụ: `確認` vs `確立`, `連絡` vs `連続`).
 
 ### 2 Kịch bản thực chiến 15 phút (Thứ 4 & Thứ 6)
-1. **Kịch bản 1 — Họp tiến độ IT / Dự án (15 phút):** Bạn là kỹ sư/BrSE báo cáo với PM người Nhật về một tính năng bị trễ 2 ngày do thay đổi yêu cầu (`仕様変更` — `shi-yô: hên-kô:`), giải thích nguyên nhân, đề xuất phương án khắc phục và chốt lại lịch giao hàng mới.
-2. **Kịch bản 2 — Thảo luận xã hội (15 phút):** Trao đổi với đồng nghiệp người Nhật về chủ đề *"AI và tự động hóa ảnh hưởng thế nào đến công việc tương lai?"* — kết hợp cả lắng nghe, đồng tình (`おっしゃる通りです` — `ôs-sha-rư tô:-ri đê-sư`) và nêu góc nhìn khác.
+1. **Kịch bản 1 — Họp tiến độ IT / Dự án (15 phút):** Bạn là kỹ sư/BrSE báo cáo với PM người Nhật về một tính năng bị trễ 2 ngày do thay đổi yêu cầu, giải thích nguyên nhân, đề xuất phương án khắc phục và chốt lại lịch giao hàng mới.
+2. **Kịch bản 2 — Thảo luận xã hội (15 phút):** Trao đổi với đồng nghiệp người Nhật về chủ đề *"AI và tự động hóa ảnh hưởng thế nào đến công việc tương lai?"* — kết hợp cả lắng nghe, đồng tình và nêu góc nhìn khác.
 
 ---
 
@@ -139,6 +137,9 @@ Hãy tổ chức một buổi họp báo cáo tiến độ (Horenso) kéo dài k
 Hãy bắt đầu cuộc họp bằng câu chào của PM nhé!
 ```
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 
@@ -168,7 +169,7 @@ Hãy bắt đầu cuộc họp bằng câu chào của PM nhé!
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **B. 伺う** (`ư-ka-ga-ư` — tôi dự định đến thăm quý công ty vào 3 giờ ngày mai — khiêm nhường ngữ hành động của mình).
+- **Đáp án đúng:** **B. 伺う** (khiêm nhường ngữ hành động của mình).
 </details>
 
 3. **Tử huyệt 3:** すみません、佐藤部長はいま（　　　）でしょうか。
@@ -176,7 +177,7 @@ Hãy bắt đầu cuộc họp bằng câu chào của PM nhé!
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **B. いらっしゃいます** (`i-ras-sha-i-ma-sư` — Hỏi người khác xem Trưởng phòng Sato có đang ở đây không -> tôn kính ngữ).
+- **Đáp án đúng:** **B. いらっしゃいます** (Hỏi người khác xem Trưởng phòng Sato có đang ở đây không -> tôn kính ngữ).
 </details>
 
 4. **Tử huyệt 4:** 申し訳ございません。ただいま確認して、すぐにご連絡（　　　）。
@@ -184,7 +185,7 @@ Hãy bắt đầu cuộc họp bằng câu chào của PM nhé!
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **B. いたします** (`gô-rên-ra-kư i-ta-shi-ma-sư` — Tôi sẽ kiểm tra và liên lạc lại ngay ạ -> `ご + N + いたします` là khiêm nhường ngữ chuẩn mực).
+- **Đáp án đúng:** **B. いたします** (Tôi sẽ kiểm tra và liên lạc lại ngay ạ -> `ご + N + いたします` là khiêm nhường ngữ chuẩn mực).
 </details>
 
 5. **Tử huyệt 5:** お客様からいただいたメールを、先ほど（　　　）。

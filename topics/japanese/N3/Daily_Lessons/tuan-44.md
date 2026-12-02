@@ -32,11 +32,11 @@
 <details>
 <summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-1. この仕事が嫌いな**わけではない**んですが、最近ちょっと疲れているだけです。(`kô-nô shi-gô-tô ga ki-ra-i na wa-kê dê wa na-i n dê-sư ga, sa-i-kin chôt-tô tsư-ka-rê-tê i-rư da-kê dê-sư`)
-2. 電車が遅れた**せいで**、会議の開始時間に間に合いませんでした。(`dên-sha ga ô-kư-rê-ta sê:-dê, ka-i-gi nô ka-i-shi ji-kan ni ma-ni a-i-ma-sên dê-shi-ta`)
-3. どんなに忙しくても、必ず6時間は寝るようにしています。(`dôn-na ni i-sô-ga-shi-kư-tê mô, ka-na-ra-zư rô-kư ji-kan wa nê-rư yô: ni shi-tê i-ma-sư`)
-4. 昨日お送りした資料は、もう**ご覧になりましたか**。(`ki-nô: ô-ô-kư-ri shi-ta shi-riô: wa, mô: gô-ran ni na-ri-ma-shi-ta ka`)
-5. レポートを提出する前に、もう一度数字を確認し**ておいて**ください。(`rê-pô:-tô ô tê:-shư-tsư sư-rư ma-ê ni, mô: i-chi-dô sư:-ji ô ka-kư-nin shi-tê ô-i-tê kư-da-sa-i`)
+1. この仕事が嫌いな**わけではない**んですが、最近ちょっと疲れているだけです。
+2. 電車が遅れた**せいで**、会議の開始時間に間に合いませんでした。
+3. どんなに忙しくても、必ず6時間は寝るようにしています。
+4. 昨日お送りした資料は、もう**ご覧になりましたか**。
+5. レポートを提出する前に、もう一度数字を確認し**ておいて**ください。
 
 </details>
 
@@ -99,7 +99,7 @@ Mỗi câu sai trong **Đề số 01** (kể cả câu bạn chọn đúng nhưn
 
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第18課「働かせていただければ、うれしいです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 588](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=588) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B18-01%5D_kiku1.mp3)

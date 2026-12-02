@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Mở **Anki** xử lý hết 100% thẻ đến hạn (ưu tiên thẻ Bài 37–39 về Bị động, Danh từ hóa `の`, Nguyên nhân `て・ので`).
 - [ ] Đọc to 5 câu phản xạ dưới đây từ Việt → Nhật trong vòng 5 giây/câu rồi mới mở đáp án kiểm tra.
@@ -145,7 +145,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (25p):** Nghe audio Minna Bài 40 phần Kaiwa & Mondai. Đọc đuổi (Shadowing) đoạn hội thoại Bước 1 ít nhất 5 lần, chú ý ngữ điệu hạ giọng ở `～か / ～かどうか` (không lên giọng như câu hỏi trực tiếp).
 - **Nói (20p):** Tự đặt 5 câu hỏi xác nhận thông tin thực tế trong cửa hàng quần áo / nhà ga bằng `～かどうか` và `～てみてもいいですか`. Tham khảo thêm tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
@@ -167,9 +167,12 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第1課「先週、日本に来たばかりです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 44](../../../../local_oversized/irodori-elementary-2-full.pdf#page=44) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B01-01%5D_kiku1.mp3)

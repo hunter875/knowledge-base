@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn.
 - [ ] Phản xạ 5 câu Việt → Nhật ôn Bài 43 & 46 (làm nền để so sánh với Bài 47).
@@ -164,7 +164,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Nhắc lại (25p):** Nghe audio Minna Bài 47 (Bunkei, Reibun, Kaiwa), chú ý phân biệt âm lượng/trường âm giữa `おいしそう` và `おいしいそう`.
 - **Đọc & Tra cứu (15p):** Đọc kỹ 3 cột trong bảng so sánh ở Bước 3 và rà lại thể thông thường tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
@@ -185,9 +185,12 @@ Bài làm của tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第11課「ポイントカードを忘れてしまいました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 310](../../../../local_oversized/irodori-elementary-2-full.pdf#page=310) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B11-03%5D_kaiwa.mp3)

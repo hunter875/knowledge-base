@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ đến hạn trên **Anki** (từ vựng Bài 38 + 4 Kanji `育・運・院・忘`).
 - [ ] Chúc mừng bạn chạm mốc **Ngày 100** trên hành trình N5→N4! Hãy tự kiểm tra lại tốc độ phản xạ với 5 câu danh từ hóa `の`:
@@ -136,7 +136,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng — Đọc *Tadoku Level 1–2* (2 truyện) & Retelling (80p)
+## Bước 4: Vận dụng 4 kỹ năng — Đọc *Tadoku Level 1–2* (2 truyện) & Retelling (75p)
 
 - **Đọc mở rộng *Tadoku Level 1–2* (35p):**
   - Truy cập nguồn truyện miễn phí *Tadoku Free Books* (Level 1 hoặc Level 2) hoặc đọc 2 đoạn mới trong [5 Bài Đọc N4](../05_Reading/doc-hieu-n4-5-doan-van.md).
@@ -163,9 +163,12 @@ Hãy giúp tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第17課「兄がくれたお守りです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 356 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=356) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B17-01%5D_kaiwa.mp3)

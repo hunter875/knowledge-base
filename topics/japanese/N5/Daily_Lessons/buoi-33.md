@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Mở **Anki**, hoàn thành hết thẻ đến hạn của Bài 13.
 - [ ] Phản xạ nhanh 5 câu từ Bài 13 (nói miệng trước khi xem đáp án):
@@ -165,7 +165,7 @@ Trước hết, phân loại động từ nhìn vào **chữ đứng ngay trư�
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Thuộc lòng bài vè thể `て` bằng nhịp tay (15p):** Đọc to 10 lần liên tiếp: *"I-Chi-Ri → って / Mi-Bi-Ni → んで / Ki → いて, Gi → いで / Shi → して / いきます → いって"*.
 - **Nghe & Shadowing (20p):** Nghe Audio Bài 14 Minna (hoặc đọc to hội thoại Bước 1), chú ý phát âm rõ âm ngắt `って` (ngừng nửa phách) để không bị nuốt thành `て`.
@@ -186,9 +186,12 @@ Hãy kiểm tra 6 câu hội thoại dưới đây của mình:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第10課「ホチキス貸してください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 260](../../../../local_oversized/irodori-starter-full.pdf#page=260) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B10-01%5D_kiku1.mp3)

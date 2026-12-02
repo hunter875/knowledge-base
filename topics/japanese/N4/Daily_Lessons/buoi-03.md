@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ Anki đến hạn (từ vựng & Kanji Ngày 74).
 - [ ] Đọc to 3 lần công thức: `Danh từ / Tính từ な + なんです` (hiện tại) và `だったんです` (quá khứ).
@@ -137,7 +137,7 @@ Hoàn thành các câu xin lời khuyên và giải thích lý do sau:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe *Irodori Elementary 1* — Bài 1 (30p · Audio Bản ngữ Japan Foundation):** Nghe trước khi mở [PDF Irodori Elementary 1 — Trang 42 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=42). Ghi lại 3 câu cửa miệng người Nhật hay dùng khi giới thiệu công việc & chào hàng xóm (`これからよろしくお願(ねが)いします`, `助(たす)かりました`, v.v.):
 
@@ -157,6 +157,9 @@ Tin nhắn của tôi: [Dán tin nhắn vào đây]
 ```
 
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

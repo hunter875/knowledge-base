@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ Anki đến hạn (từ vựng Bài 27 + bảng chia `可能形(かのうけい)`).
 - [ ] Tự kiểm tra miệng 5 động từ bất kỳ: đọc nhanh Thể `ます` → Thể Khả năng (`泳(およ)ぎます → 泳(およ)げます`, `食(た)べます → 食(た)べられます`, `来(き)ます → 来(こ)られます`, `使(つか)います → 使(つか)えます`, `話(はな)します → 話(はな)せます`).
@@ -135,7 +135,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Shadowing 20 phút (BẮT BUỘC):** Chọn 1 đoạn hội thoại phỏng vấn làm thêm hoặc Audio Bài 27 Minna (tốc độ 1.0x). Nghe–nhại đuổi không nhìn chữ trong 15 phút, 5 phút cuối ghi âm giọng mình để so sánh ngữ điệu với bản gốc.
 - **Luyện nói về năng lực (25p):** Nói liền mạch 60–90 giây giới thiệu những điều bạn **có thể làm** và **chưa làm được** (ngôn ngữ, nấu ăn, lái xe, thể thao, công việc). Bắt buộc dùng:
@@ -157,9 +157,12 @@ Bài làm của tôi: [Dán bài làm vào đây]
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第3課「冬はとても寒くなります」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 81 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=81) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B03-03%5D_kiku.mp3)

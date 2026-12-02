@@ -8,7 +8,7 @@
 
 ## Lịch trình Thực chiến Tuần 46 (4 tiếng/ngày · Thứ 2 → Thứ 7 · Chủ Nhật nghỉ phục hồi)
 
-| Ngày | Phiên 1 (120 phút — Sáng/Trưa) | Phiên 2 (120 phút — Tối) |
+| Ngày | Phiên 1 (Tối) |
 | :---: | :--- | :--- |
 | **Thứ 2** | Xả Anki (25p) + Chẩn đoán điểm yếu Đề 01–02 + Lập bảng vá lỗi (95p) | Đọc hiểu Trung văn bấm giờ 2 bài + Mổ xẻ câu hỏi tìm ý chính (120p) |
 | **Thứ 3** | Xả Anki (25p) + Luyện Nghe hiểu chuyên sâu Mondai 1–2 + Bẫy đổi ý (95p) | Shadowing tốc độ 1.0x (30p) + Luyện nói quan điểm 4 phút chủ đề 1 (90p) |
@@ -27,7 +27,7 @@
 <details>
 <summary>Xem đáp án & giải thích</summary>
 
-- **Đáp án:** Nằm ở **vế sau** `ところが` (`tô-kô-rô-ga` — thế nhưng) hoặc `しかし` (`shi-ka-shi` — tuy nhiên).
+- **Đáp án:** Nằm ở **vế sau** `ところが` (tuy nhiên).
 - **Mẹo phòng thi:** Tác giả N3 rất hay nêu quan điểm số đông ở vế trước rồi lật ngược bằng `しかし・ところが・実は` để đưa ra chủ trương thật của mình.
 </details>
 
@@ -36,7 +36,7 @@
 <summary>Xem đáp án & giải thích</summary>
 
 - **Đáp án:** **Không đi** (từ chối khéo).
-- **Cách đọc:** `いきたいのは やまやまなんですが、ちょっと…` (`i-ki-ta-i nô-wa ya-ma-ya-ma nan-đê-sư-ga, chôt-tô…`) — Muốn đi lắm nhưng mà hơi (bận/khó)...
+- **Cách đọc:** `いきたいのは やまやまなんですが、ちょっと…` — Muốn đi lắm nhưng mà hơi (bận/khó)...
 </details>
 
 3. **Phản xạ 3 (Nêu quan điểm 4 phút):** Dịch nhanh sang tiếng Nhật tự nhiên: *"Theo ý kiến của tôi, làm việc từ xa có cả ưu điểm lẫn nhược điểm."*
@@ -44,7 +44,7 @@
 <summary>Xem đáp án & giải thích</summary>
 
 - **Câu chuẩn:** `私の意見としては、リモートワークにはメリットもデメリットもあると思います。`
-- **Cách đọc & Kana chuẩn (không dùng phiên âm Việt):** `わたしの いけんとしては、リモートワークには メリットも デメリットも あると おもいます。` (`wa-ta-shi nô i-kên tô-shi-tê-wa, ri-mô:-tô-wa:-kư ni-wa mê-rit-tô mô đê-mê-rit-tô mô a-rư tô ô-mô-i-ma-sư`).
+- **Cách đọc & Kana chuẩn (không dùng phiên âm Việt):** `わたしの いけんとしては、リモートワークには メリットも デメリットも あると おもいます。`.
 </details>
 
 4. **Phản xạ 4 (Bẫy Nghe hiểu Mondai 1):** Trong bài nghe đặt hàng/lịch hẹn, người nói bảo `最初はAにしようと思ったんだけど、やっぱりBにするね`. Cuối cùng họ chọn gì?
@@ -55,12 +55,12 @@
 - **Tín hiệu vàng:** `やっぱり` (`yap-pa-ri` — suy đi tính lại vẫn) luôn phủ định lựa chọn trước đó!
 </details>
 
-5. **Phản xạ 5 (Đọc hiểu suy luận):** Cụm `～わけにはいかない` (`wa-kê ni-wa i-ka-na-i`) mang sắc thái gì khi xuất hiện ở đoạn kết bài đọc?
+5. **Phản xạ 5 (Đọc hiểu suy luận):** Cụm `～わけにはいかない` mang sắc thái gì khi xuất hiện ở đoạn kết bài đọc?
 <details>
 <summary>Xem đáp án & giải thích</summary>
 
-- **Đáp án:** **Không thể làm được** (vì lý do đạo đức, trách nhiệm xã hội, hoàn cảnh bắt buộc — dù muốn cũng không được).
-- **Ví dụ:** `約束したからには、行かないわけにはいかない。` (`ya-kư-sô-kư shi-ta ka-ra ni-wa, i-ka-na-i wa-kê ni-wa i-ka-na-i` — Đã hứa rồi thì không thể không đi được).
+- **Đáp án:** **Không thể làm được** (dù muốn cũng không được).
+- **Ví dụ:** `約束したからには、行かないわけにはいかない。` (Đã hứa rồi thì không thể không đi được).
 </details>
 
 ---
@@ -142,6 +142,9 @@ Hãy làm 2 việc cho mình:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
 ### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
@@ -170,7 +173,7 @@ Hãy làm 2 việc cho mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. 忘れてしまった** (`wa-sư-rê-tê shi-mat-ta` — lỡ quên mất rồi).
+- **Đáp án đúng:** **A. 忘れてしまった**.
 - **Ghi nhớ:** `～てしまう` → `～ちゃう`, `～でしまう` → `～じゃう`. Rất hay xuất hiện trong Nghe hiểu Mondai 1–3!
 </details>
 
@@ -179,7 +182,7 @@ Hãy làm 2 việc cho mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **C. Tập quá sức sẽ phản tác dụng** (`やりすぎは逆効果だ` — `ya-ri-sư-gi-wa gia-kư-kô:-ka đa`).
+- **Đáp án đúng:** **C. Tập quá sức sẽ phản tác dụng**.
 - **Mẫu câu:** `～とはいえ` (`tô-wa-i-ê` — tuy nói là ~ nhưng thực tế thì...).
 </details>
 
@@ -188,7 +191,7 @@ Hãy làm 2 việc cho mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. 送って** (`ô-kưt-tê` — đưa/tiễn người bằng xe).
+- **Đáp án đúng:** **A. 送って**.
 - **Phân biệt nhanh:** `送る` (đưa/tiễn người, gửi đồ), `届ける` (giao tận tay), `運ぶ` (khuân vác vật nặng), `渡す` (trao tận tay).
 </details>
 
@@ -197,8 +200,8 @@ Hãy làm 2 việc cho mình:
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. まだ** (`ma-đa` — tranh thủ lúc trời **vẫn chưa** mưa thì thu quần áo vào).
-- **Cấu trúc cố định:** `まだ～ないうちに` (`ma-đa ~ na-i ư-chi-ni` — nhân lúc chưa...).
+- **Đáp án đúng:** **A. まだ**.
+- **Cấu trúc cố định:** `まだ～ないうちに`.
 </details>
 
 ---

@@ -103,20 +103,20 @@ Tự viết bằng **Hiragana** (không dùng Romaji) và nói thành tiếng:
 <details>
 <summary>Bấm mở Đáp án Phần 1 (Câu 1–15: Hiragana)</summary>
 
-1. **がっこう** *(ga-k-ko-u — 4 nhịp)*: Trường học *(có âm ngắt `っ` + trường âm `おう`)*.
-2. **きって** *(ki-t-te — 3 nhịp)*: Tem thư *(âm ngắt `っ`)*.
+1. **がっこう** *(4 nhịp)*: Trường học *(có âm ngắt `っ` + trường âm `おう`)*.
+2. **きって** *(3 nhịp)*: Tem thư *(âm ngắt `っ`)*.
 3. **びょういん** *(byo-u-i-n — 4 nhịp)*: Bệnh viện *(âm ghép đục `びょ` + trường âm `う`; tránh nhầm với `びよういん` = tiệm làm tóc!)*.
 4. **せんせい** *(se-n-se-i — 4 nhịp)*: Thầy/cô giáo *(trường âm `えい` đọc kéo dài âm `え`)*.
-5. **おかあさん** *(o-ka-a-sa-n — 5 nhịp)*: Mẹ *(trường âm `ああ`)*.
-6. **おにいさん** *(o-ni-i-sa-n — 5 nhịp)*: Anh trai *(trường âm `いい`)*.
+5. **おかあさん** *(5 nhịp)*: Mẹ *(trường âm `ああ`)*.
+6. **おにいさん** *(5 nhịp)*: Anh trai *(trường âm `いい`)*.
 7. **りょこう** *(ryo-ko-u — 3 nhịp)*: Du lịch *(âm ghép `りょ` + trường âm `おう`)*.
-8. **ざっし** *(za-s-shi — 3 nhịp)*: Tạp chí *(âm đục `ざ` + âm ngắt `っ`)*.
+8. **ざっし** *(3 nhịp)*: Tạp chí *(âm đục `ざ` + âm ngắt `っ`)*.
 9. **でんしゃ** *(de-n-sha — 3 nhịp)*: Tàu điện *(âm đục `で` + âm ghép `しゃ`)*.
 10. **ちゅうごく** *(chu-u-go-ku — 4 nhịp)*: Trung Quốc *(âm ghép `ちゅ` + trường âm `う` + âm đục `ご`)*.
 11. **いっしょ** *(i-s-sho — 3 nhịp)*: Cùng nhau *(âm ngắt `っ` + âm ghép `しょ`)*.
-12. **きっぷ** *(ki-p-pu — 3 nhịp)*: Vé (tàu/xe) *(âm ngắt `っ` + âm bán đục `ぷ`)*.
+12. **きっぷ** *(3 nhịp)*: Vé (tàu/xe) *(âm ngắt `っ` + âm bán đục `ぷ`)*.
 13. **おちゃ** *(o-cha — 2 nhịp)*: Trà *(âm ghép `ちゃ`)*.
-14. **としょかん** *(to-sho-ka-n — 4 nhịp)*: Thư viện *(âm ghép `しょ`)*.
+14. **としょかん** *(4 nhịp)*: Thư viện *(âm ghép `しょ`)*.
 15. **べんきょう** *(be-n-kyo-u — 4 nhịp)*: Học tập *(âm đục `べ` + âm ghép `きょ` + trường âm `う`)*.
 
 </details>
@@ -186,7 +186,7 @@ Tick vào các nhóm lỗi bạn mắc phải hôm nay và chép cụ thể từ
 
 > **Cam kết từ Ngày 7 trở đi:** Đóng hoàn toàn cột Romaji trong mọi tài liệu, Flashcard và ứng dụng học tiếng Nhật. Mọi từ mới chỉ đọc trực tiếp từ **Hiragana / Katakana / Kanji có furigana**.
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第2課「すみません、よくわかりません」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 62](../../../../local_oversized/irodori-starter-full.pdf#page=62) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B02-01%5D_kiku1.mp3)

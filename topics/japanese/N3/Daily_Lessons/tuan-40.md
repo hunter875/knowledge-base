@@ -21,7 +21,7 @@
 
 ## Bước 0: Khởi động & Kéo lại trí nhớ (20p/ngày)
 
-1. **Xả 100% thẻ Anki đến hạn** (ưu tiên thẻ hay quên trong tháng 9 — không nạp thêm từ mới ngoài chủ đề công việc tuần này).
+1. **Xả 100% thẻ Anki đến hạn** (không nạp thêm từ mới ngoài chủ đề công việc tuần này).
 2. **Phản xạ nhanh 5 câu Việt → Nhật** (tập trung tốc độ & sắc thái lịch sự công sở):
    1. Xin lỗi đã làm phiền anh/chị khi đang bận, bây giờ tôi có thể báo cáo 2 phút được không?
    2. Vì yêu cầu từ phía khách hàng thay đổi đột ngột nên tiến độ có thể chậm 1 ngày.
@@ -32,11 +32,11 @@
 <details>
 <summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-1. お忙しいところ恐れ入りますが、今2分ほどご報告してもよろしいでしょうか。(`ô-i-sô-ga-shi-i tô-kô-rô ô-sô-rê-i-ri-ma-sư ga, i-ma ni-phưn hô-dô gô-hô:-kô-kư shi-tê mô yô-rô-shi-i dê-shô:-ka`)
-2. お客様の仕様変更が急に入ったため、スケジュールが1日遅れる可能性があります。(`ô-kia-kư-sa-ma nô shi-yô: hên-kô: ga kiư: ni ha-it-ta ta-mê, sư-kê-jư:-rư ga i-chi-ni-chi ô-kư-rê-rư ka-nô:-sê: ga a-ri-ma-sư`)
-3. 明日の会議の資料はすでに確認いたしました。(`a-shi-ta nô ka-i-gi nô shi-riô: wa sư-dê ni ka-kư-nin i-ta-shi-ma-shi-ta`)
-4. リモートワークは効率が上がる一方で、チーム内のコミュニケーションが難しくなると思います。(`ri-mô:-tô-wa:-kư wa kô:-ri-tsư ga a-ga-rư ip-pô: dê, chi:-mư-na-i nô kô-miư-ni-kê:-shôn ga mư-zư-ka-shi-kư na-rư tô ô-mô-i-ma-sư`)
-5. この文章で筆者が言いたいのは、技術はあくまで人間を支える道具にすぎないということだ。(`kô-nô bưn-shô: dê his-sha ga i-i-ta-i nô wa, gi-jư-tsư wa a-kư-ma-dê nin-gên ô sa-sa-ê-rư dô:-gư ni sư-gi-na-i tô i-ư kô-tô da`)
+1. お忙しいところ恐れ入りますが、今2分ほどご報告してもよろしいでしょうか。
+2. お客様の仕様変更が急に入ったため、スケジュールが1日遅れる可能性があります。
+3. 明日の会議の資料はすでに確認いたしました。
+4. リモートワークは効率が上がる一方で、チーム内のコミュニケーションが難しくなると思います。
+5. この文章で筆者が言いたいのは、技術はあくまで人間を支える道具にすぎないということだ。
 
 </details>
 
@@ -132,7 +132,7 @@ Làm trong **6 phút** (3 câu Keigo công sở + 3 câu tốc độ Đọc hi�
    - B. AI rút ngắn thời gian viết code nhưng kỹ sư vẫn cần năng lực thiết kế và phán đoán cao hơn.
    - C. Không nên đưa công cụ AI vào công việc lập trình vì kém an toàn.
    - D. AI sẽ sớm thay thế hoàn toàn trách nhiệm cuối cùng của con người.
-5. Trong đoạn văn ở câu 4, liên từ `したがって` (`shi-ta-gat-tê`) đóng vai trò gì?
+5. Trong đoạn văn ở câu 4, liên từ `したがって` đóng vai trò gì?
    - A. Đưa ra ví dụ minh họa | B. Đảo ngược ý trước đó | C. Dẫn ra kết luận tất yếu từ ý phía trước | D. Liệt kê bổ sung
 6. Khi đang họp tiếng Nhật mà không nghe rõ yêu cầu của khách hàng, câu nói nào lịch sự và tự nhiên nhất?
    - A. もう一度言ってください。意味が分かりません。
@@ -167,7 +167,7 @@ Làm trong **6 phút** (3 câu Keigo công sở + 3 câu tốc độ Đọc hi�
    - B. Nhân viên giảm căng thẳng và tập trung làm việc hơn nhờ không tốn thời gian đi lại.
    - C. Nhân viên mới dễ dàng hỏi đồng nghiệp ngồi cạnh hơn.
    - D. Mọi cuộc họp đều được rút ngắn xuống còn 15 phút.
-2. Cụm từ ①`その一方で` (`sô-nô ip-pô: dê`) có chức năng gì trong bài?
+2. Cụm từ ①`その一方で` có chức năng gì trong bài?
    - A. Chuyển sang mặt trái / vấn đề phát sinh song song với ưu điểm vừa nêu.
    - B. Giải thích nguyên nhân tại sao nhân viên thích đi làm sớm.
    - C. Kết thúc bài viết bằng một lời khuyên.
@@ -194,13 +194,13 @@ Làm trong **6 phút** (3 câu Keigo công sở + 3 câu tốc độ Đọc hi�
 2. **A** — `その一方で` nối giữa ưu điểm (`メリット`) và thách thức/nhược điểm (`課題`).
 3. **C** — `毎朝15分のオンライン雑談タイムを設ける`.
 4. **B** — Câu cuối: `技術で効率を上げるだけでなく、人と人とのつながりをどう維持するかが、これからの働き方の鍵となるだろう`.
-5. *(Tự đánh giá bài nói 10 phút)* — Đạt chuẩn khi dùng được ít nhất **5 cụm từ Bước 2** (như `一方で`, `効率が上がる`, `進捗`, `念のため`, `承知いたしました`) và không ngắt quãng quá 5 giây mỗi lượt nói.
+5. *(Đạt chuẩn khi dùng được ít nhất **5 cụm từ Bước 2** (như `一方で`, `効率が上がる`, `進捗`, `念のため`, `承知いたしました`) và không ngắt quãng quá 5 giây mỗi lượt nói.
 
 </details>
 
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第14課「友人のことで悩んでいます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 447](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=447) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B14-01%5D_kiku1.mp3)

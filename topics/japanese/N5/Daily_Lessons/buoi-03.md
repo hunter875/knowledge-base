@@ -77,7 +77,7 @@ Kéo dài nguyên âm đứng trước thêm **đúng 1 nhịp Mora**. Quy tắc
 | **Cột `え`** | + **`い`** *(đọc kéo dài âm `e`)* | `せんせい` (giáo viên) · `えいが` (phim) · `とけい` (đồng hồ) | **`おねえさん`** (chị gái) · **`ええ`** (vâng) |
 | **Cột `お`** | + **`う`** *(đọc kéo dài âm `o`)* | `ありがとう` (cảm ơn) · `とうきょう` (Tokyo) · `がっこう` (trường học) | **`おおきい`** (to) · **`とおい`** (xa) · **`おおい`** (nhiều) · **`おおさか`** (Osaka) · **`こおり`** (nước đá) · **`とおり`** (con đường) |
 
-> **Lỗi người Việt hay mắc nhất:** Thấy `せんせい` liền đọc là *"sên-sây"* (tách thành `ê-i`), thấy `とうきょう` liền đọc *"tô-u-kyô-u"*. **SAI!** Trong tiếng Nhật chuẩn, `えい` là kéo dài chữ `e` (`sên-sêe`), `おう` là kéo dài chữ `o` (`tôo-kyôo`)!
+> **Lỗi người Việt hay mắc nhất:** Thấy `せんせい` liền đọc là *"sên-sây"* (tách thành `ê-i`), thấy `とうきょう` liền đọc *"tô-u-kyô-u"*. **SAI!** Trong tiếng Nhật chuẩn, `えい` là kéo dài chữ `e`, `おう` là kéo dài chữ `o` (`tôo-kyôo`)!
 
 ---
 
@@ -171,7 +171,7 @@ Thực hiện đúng **Quy trình 35 phút**:
 
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第1課「おはようございます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 44](../../../../local_oversized/irodori-starter-full.pdf#page=44) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B01-01%5D_kiku.mp3)

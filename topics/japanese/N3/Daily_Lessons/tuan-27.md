@@ -26,21 +26,21 @@
 <summary>Bấm xem 5 câu phản xạ ôn bài cũ (Việt → Nhật)</summary>
 
 1. **Nhờ có lời khuyên của anh mà tôi đã giải quyết được vấn đề.**
-   → あなたのアドバイスのおかげで、問題が解決できました。*(A-na-ta nô a-đô-ba-i-sư nô ô-ka-gê đê, môn-đa-i ga ka-i-kê-tsư đê-ki-ma-shi-ta.)*
+   → あなたのアドバイスのおかげで、問題が解決できました。
 2. **Tại hôm qua uống nhiều cà phê quá nên tôi không ngủ được.**
-   → 昨日コーヒーを飲みすぎたせいで、眠れなかった。*(Ki-nô: kô:-hi: ô nô-mi-sư-gi-ta sê: đê, nê-mư-rê-na-kat-ta.)*
+   → 昨日コーヒーを飲みすぎたせいで、眠れなかった。
 3. **So với mùa đông năm ngoái thì năm nay ấm hơn nhiều.**
-   → 去年の冬に比べて、今年はだいぶ暖かい。*(Kyô-nên nô fư-yư ni kư-ra-bê-tê, kô-tô-shi wa đa-i-bư a-ta-ta-ka-i.)*
+   → 去年の冬に比べて、今年はだいぶ暖かい。
 4. **Cửa hàng này hơi xa nhà ga nhưng bù lại đồ ăn rất ngon.**
-   → この店は駅から少し遠いかわりに、料理がとてもおいしい。*(Kô-nô mi-sê wa ê-ki ka-ra sư-kô-shi tô:-i ka-wa-ri ni, ryô:-ri ga tô-tê-mô ô-i-shi-i.)*
+   → この店は駅から少し遠いかわりに、料理がとてもおいしい。
 5. **Do có bão nên chuyến bay hôm nay đã bị hủy.**
-   → 台風のため、本日の便は欠航となりました。*(Ta-i-fư: nô ta-mê, hôn-ji-tsư nô bin wa kêk-kô: tô na-ri-ma-shi-ta.)*
+   → 台風のため、本日の便は欠航となりました。
 
 </details>
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc đoạn hội thoại giữa 2 đồng nghiệp (Tanaka và Sato) **2 lần**, chú ý cách người Nhật bày tỏ sự ngạc nhiên, bất mãn và lập luận so sánh.
 
@@ -79,7 +79,7 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 27 (*Tango N3* + *Try! N3* Ch.5–6)
 
@@ -106,18 +106,18 @@
 
 | Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **満** | ![満\|52](../../../../assets/images/japanese/kanjivg/06e80.svg) | マン | みちる・みたす | **MÃN** | Đầy đủ, mãn nguyện | 満席 (man-sê-ki), 満足 (man-zô-kư) |
-| **席** | ![席\|52](../../../../assets/images/japanese/kanjivg/05e2d.svg) | セキ | — | **TỊCH** | Chỗ ngồi | 満席 (man-sê-ki), 出席 (shưs-sê-ki) |
-| **協** | ![協\|52](../../../../assets/images/japanese/kanjivg/05354.svg) | キョウ | — | **HIẾP** | Hợp sức, hiệp lực | 協力 (kyô:-ryô-kư), 協会 (kyô:-ka-i) |
-| **成** | ![成\|52](../../../../assets/images/japanese/kanjivg/06210.svg) | セイ・ジョウ | なる | **THÀNH** | Thành đạt, trở thành | 成功 (sê:-kô:), 成長 (sê:-chô:) |
-| **功** | ![功\|52](../../../../assets/images/japanese/kanjivg/0529f.svg) | コウ | — | **CÔNG** | Công lao, thành công | 成功 (sê:-kô:), 功績 (kô:-sê-ki) |
-| **評** | ![評\|52](../../../../assets/images/japanese/kanjivg/08a55.svg) | ヒョウ | — | **BÌNH** | Đánh giá, phê bình | 評価 (hyô:-ka), 評判 (hyô:-ban) |
-| **努** | ![努\|52](../../../../assets/images/japanese/kanjivg/052aa.svg) | ド | つとめる | **NỖ** | Nỗ lực, ráng sức | 努力 (đô-ryô-kư) |
-| **期** | ![期\|52](../../../../assets/images/japanese/kanjivg/0671f.svg) | キ | — | **KỲ** | Kỳ hạn, mong đợi | 期待 (ki-ta-i), 期間 (ki-kan) |
+| **満** | ![満\|52](../../../../assets/images/japanese/kanjivg/06e80.svg) | マン | みちる・みたす | **MÃN** | Đầy đủ, mãn nguyện | 満席, 満足 |
+| **席** | ![席\|52](../../../../assets/images/japanese/kanjivg/05e2d.svg) | セキ | — | **TỊCH** | Chỗ ngồi | 満席, 出席 |
+| **協** | ![協\|52](../../../../assets/images/japanese/kanjivg/05354.svg) | キョウ | — | **HIẾP** | Hợp sức, hiệp lực | 協力, 協会 |
+| **成** | ![成\|52](../../../../assets/images/japanese/kanjivg/06210.svg) | セイ・ジョウ | なる | **THÀNH** | Thành đạt, trở thành | 成功, 成長 |
+| **功** | ![功\|52](../../../../assets/images/japanese/kanjivg/0529f.svg) | コウ | — | **CÔNG** | Công lao, thành công | 成功, 功績 |
+| **評** | ![評\|52](../../../../assets/images/japanese/kanjivg/08a55.svg) | ヒョウ | — | **BÌNH** | Đánh giá, phê bình | 評価, 評判 |
+| **努** | ![努\|52](../../../../assets/images/japanese/kanjivg/052aa.svg) | ド | つとめる | **NỖ** | Nỗ lực, ráng sức | 努力 |
+| **期** | ![期\|52](../../../../assets/images/japanese/kanjivg/0671f.svg) | キ | — | **KỲ** | Kỳ hạn, mong đợi | 期待, 期間 |
 
 ---
 
-## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (40p)
+## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (35p)
 
 ### 1. `～にもかかわらず` (Bất chấp… / Mặc dù…)
 - **Cấu trúc:** `Vる / Vた / Aい` + `にもかかわらず` | `Aな / N` *(bỏ だ)* + `にもかかわらず` *(cũng có thể dùng `Aな/N + であるにもかかわらず`)*
@@ -134,7 +134,7 @@
 ### 3. `～わりに（は）` (So với… thì lại…)
 - **Cấu trúc:** `Thể thông thường` (`Aな + な` / `N + の`) + `わりに（は）`
 - **Sắc thái:** So với một **tiêu chuẩn thông thường** nêu ở vế 1 (tuổi tác, giá cả, thời gian học…), kết quả ở vế 2 vượt quá hoặc thấp hơn mong đợi.
-- **Bẫy người Việt hay sai:** Nhầm `わりに` với `に比べて`. `に比べて` so sánh 2 đối tượng riêng biệt (A vs B), còn `わりに` chỉ nói về **1 đối tượng duy nhất** nhưng đối chiếu thuộc tính của nó với mức kỳ vọng chung (ví dụ: `年のわりに若く見える` — so với tuổi thì trông trẻ).
+- **Bẫy người Việt hay sai:** Nhầm `わりに` với `に比べて`. `に比べて` so sánh 2 đối tượng riêng biệt (so với tuổi thì trông trẻ).
 
 ### 4. `たとえ～ても` (Cho dù… đi chăng nữa)
 - **Cấu trúc:** `たとえ` + `Vても / Aくても / Aな・Nでも`
@@ -164,7 +164,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 1. **Luyện nói So sánh A vs B (30p):**
    - Chọn 2 chủ đề: *(1) Sống một mình vs Sống cùng gia đình* và *(2) Mua sắm online vs Mua tại cửa hàng*.
@@ -191,9 +191,12 @@ Bài làm của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第2課「ドラマを見るのがいちばん好きです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 78](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=78) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B02-02%5D_kaiwa.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ đến hạn trên **Anki** (từ vựng Bài 35 + 4 Kanji bốn mùa `春・夏・秋・冬`).
 - [ ] Chia miệng thật nhanh sang thể `～ば`: `書く`, `話す`, `待つ`, `食べる`, `来る`, `する`, `忙しい`, `いい`, `行かない`.
@@ -157,7 +157,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Hệ thống hóa (15p):** Đối chiếu Bảng Vàng ở Bước 2 với tài liệu [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) và đánh dấu các câu mình làm sai trong 20 câu trên vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 - **Nghe & Nói (25p):** Tự đóng vai hướng dẫn viên chỉ đường từ nhà bạn ra trạm xe buýt/siêu thị gần nhất (bắt buộc dùng `～と`, `～たら`, `～ばいいです`). Nói thành tiếng 3 lần không nhìn giấy.
@@ -180,9 +180,12 @@ Hãy giúp tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第13課「あと10分ぐらいで終わりそうです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 267 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=267) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B13-01%5D_kiku1.mp3)

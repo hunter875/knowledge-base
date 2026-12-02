@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay.
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Ngày 44 (nói thành tiếng trước khi mở đáp án):
@@ -143,7 +143,7 @@ Chuyển các câu sau sang **Thể thông thường (`普通形`)**:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (20p):** Nghe audio Hội thoại Bài 20 Minna, chú ý sự khác biệt rõ rệt về sắc thái và ngữ điệu lên giọng (`↗`) so với Bài 1–19. Shadowing 5 lượt.
 - **Tập phản xạ bảng chuyển đổi (20p):** Che cột `普通形` ở Bảng 2.2, tự nhìn cột `丁寧形` và đọc to phiên bản thông thường trong vòng 2 giây/từ. Lặp lại 3 vòng đến khi không khựng.
@@ -167,9 +167,12 @@ Tin nhắn của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第14課「大きな建物ですね」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 369](../../../../local_oversized/irodori-starter-full.pdf#page=369) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B14-01%5D_kiku1.mp3)

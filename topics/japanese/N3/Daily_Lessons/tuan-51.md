@@ -8,7 +8,7 @@
 
 ## Lịch trình Thực chiến Tuần 51 (4 tiếng/ngày · Thứ 2 → Thứ 7 · Chủ Nhật nghỉ hẳn thư giãn đầu óc)
 
-| Ngày | Phiên 1 (120 phút — Sáng/Trưa) | Phiên 2 (120 phút — Tối) |
+| Ngày | Phiên 1 (Tối) |
 | :---: | :--- | :--- |
 | **Thứ 2** | **Tổng duyệt Anki** (xả sạch + lọc thẻ `Leech`/hay quên) (45p) + Làm lại toàn bộ câu sai **Đề 01–03** (75p) | Đối chiếu lý do sai lặp lại + Cập nhật sổ tay "Cẩm nang 1 trang trước giờ G" (120p) |
 | **Thứ 3** | Xả Anki (25p) + Làm lại toàn bộ câu sai **Đề 04–06** (95p) | Nghe lại 1 lượt toàn bộ các câu Nghe hiểu từng sai của Đề 01–06 + Shadowing 30p (120p) |
@@ -44,18 +44,18 @@
 - **Bỏ qua câu 3 ngay lập tức** (tô đại 1 đáp án trong 1 giây) và dồn 100% tâm trí đọc lướt đáp án câu số 4. Tiếc nuối 1 câu sẽ kéo sập dây chuyền 3–4 câu tiếp theo!
 </details>
 
-4. **Phản xạ 4 (Tín hiệu đáp án sai trong Đọc hiểu N3):** Các đáp án chứa từ tuyệt đối như `必ず～` (`ka-na-ra-zư` — nhất định), `全く～ない` (`mat-ta-kư ~ na-i` — hoàn toàn không), `～だけ` (`đa-kê` — chỉ có) thường có xu hướng gì?
+4. **Phản xạ 4 (Tín hiệu đáp án sai trong Đọc hiểu N3):** Các đáp án chứa từ tuyệt đối như `必ず～`, `全く～ない`, `～だけ` thường có xu hướng gì?
 <details>
 <summary>Xem đáp án</summary>
 
 - Thường là **đáp án bẫy (sai)** vì văn phong Nhật Bản rất chuộng sự chừng mực (`～こともある`, `～とは限らない`), trừ khi trong bài văn khẳng định cực kỳ rõ ràng.
 </details>
 
-5. **Phản xạ 5 (Chốt ngữ pháp cuối câu):** Khi gặp `～とは限らない` (`tô-wa ka-gi-ra-na-i`), nghĩa chính xác là gì?
+5. **Phản xạ 5 (Chốt ngữ pháp cuối câu):** Khi gặp `～とは限らない`, nghĩa chính xác là gì?
 <details>
 <summary>Xem đáp án</summary>
 
-- **Không hẳn là / Chưa chắc đã là...** (phủ định một quy luật tưởng như hiển nhiên. Ví dụ: `高いものがいいとは限らない` — Đồ đắt tiền chưa chắc đã tốt).
+- **Không hẳn là / Chưa chắc đã là...** (Đồ đắt tiền chưa chắc đã tốt).
 </details>
 
 ---
@@ -122,6 +122,9 @@ Hãy tạo cho mình một bài Mini-Test 10 câu trắc nghiệm chuẩn format
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
 ### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
@@ -145,7 +148,7 @@ Hãy tạo cho mình một bài Mini-Test 10 câu trắc nghiệm chuẩn format
 - **Cặp đi cùng cố định:** `～からといって、必ずしも～とは限らない`.
 </details>
 
-2. **Tử huyệt 2 (Bị động sai khiến — hay nhầm chia thể):** 子供のころ、母によく野菜を食べ（　　　）。
+2. **Tử huyệt 2 (hay nhầm chia thể):** 子供のころ、母によく野菜を食べ（　　　）。
    - A. させられた　B. られた　C. させた　D. されてあげた
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
@@ -159,7 +162,7 @@ Hãy tạo cho mình một bài Mini-Test 10 câu trắc nghiệm chuẩn format
 <summary>Xem đáp án & phân tích bẫy</summary>
 
 - **Thứ tự đúng:** `2 (簡単で)` → `4 (誰にでも)` → **`3 (使いやすい)`** → `1 (ことから)`
-- **Đáp án dấu `★`:** **3. 使いやすい** (`tsư-ka-i-ya-sư-i`).
+- **Đáp án dấu `★`:** **3. 使いやすい**.
 - **Câu hoàn chỉnh:** `このアプリは、操作が簡単で誰にでも使いやすいことから人気がある。` (Ứng dụng này được yêu thích bởi vì thao tác đơn giản và ai cũng dễ dùng).
 </details>
 
@@ -168,7 +171,7 @@ Hãy tạo cho mình một bài Mini-Test 10 câu trắc nghiệm chuẩn format
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **A. について** (`ni tsư-i-tê` — về tin tức gần đây, hãy cho tôi nghe ý kiến của bạn).
+- **Đáp án đúng:** **A. について**.
 </details>
 
 5. **Tử huyệt 5 (Cảm ơn/Từ chối trong giao tiếp):** Khách hàng khen: `日本語がとてもお上手ですね。` — Cách đáp khiêm tốn, tự nhiên nhất theo văn hóa Nhật là?
@@ -176,7 +179,7 @@ Hãy tạo cho mình một bài Mini-Test 10 câu trắc nghiệm chuẩn format
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **B. いいえ、まだまだです。** (`i:-ê, ma-đa-ma-đa đê-sư` — Không đâu ạ, tôi vẫn còn kém lắm / cần học nhiều nữa ạ).
+- **Đáp án đúng:** **B. いいえ、まだまだです。** (Không đâu ạ, tôi vẫn còn kém lắm / cần học nhiều nữa ạ).
 </details>
 
 ---

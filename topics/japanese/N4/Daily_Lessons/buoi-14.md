@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ **Anki** đến hạn (đặc biệt các động từ Thể Ý chí ngày hôm qua).
 - [ ] Phản xạ nhanh 5 câu **Việt → Nhật** trong 5 giây/câu:
@@ -138,7 +138,7 @@ Dịch / Hoàn thành các câu sau sang tiếng Nhật tự nhiên:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Luyện Nói 2 phút (30p):** Bấm đồng hồ 2 phút, trình bày thành tiếng **Kế hoạch tuần tới** của chính bạn theo khung 4 từ nối ở Mục 3.3. Ghi âm lại, nghe lại 1 lần để tự phát hiện chỗ ậm ừ và nói lại lần 2 trôi chảy hơn.
 - **Nghe & Đọc *Irodori E1* Bài 4–5 (25p):** Đọc/nghe các đoạn hội thoại ngắn về thời tiết, chọn trang phục và hẹn đi chơi cuối tuần; gạch chân các cụm rủ rê tự nhiên (`都合がいい・また今度`).
@@ -158,9 +158,12 @@ Bài nói của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第8課「野球、したことありますか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 161 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=161) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B08-01%5D_kiku1.mp3)

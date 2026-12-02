@@ -48,7 +48,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc đoạn hội thoại tự nhiên (~330 chữ) giữa hai đồng nghiệp tại Tokyo về một quán ăn mới mở và lịch trình cuối tuần.
 
@@ -90,7 +90,7 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi
 
@@ -116,17 +116,17 @@
 
 | Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **憩** | ![憩\|52](../../../../assets/images/japanese/kanjivg/061a9.svg) | ケイ / いこ(う) | **KHẾ** | nghỉ ngơi | 休憩 (`kiư:-kê:`) |
-| **量** | ![量\|52](../../../../assets/images/japanese/kanjivg/091cf.svg) | リョウ / はか(る) | **LƯỢNG** | khối lượng, đo lường | 数量 (`sư:-riô:`), 音量 (`ôn-riô:`) |
-| **輩** | ![輩\|52](../../../../assets/images/japanese/kanjivg/08f29.svg) | ハイ | **BỐI** | thế hệ, lớp người | 後輩 (`kô:-ha-i`), 先輩 (`sên-pa-i`) |
-| **満** | ![満\|52](../../../../assets/images/japanese/kanjivg/06e80.svg) | マン / み(ちる) | **MÃN** | đầy đủ, mãn nguyện | 自信満々 (`ji-shin-man-man`), 満足 (`man-zô-kư`) |
-| **域** | ![域\|52](../../../../assets/images/japanese/kanjivg/057df.svg) | イキ | **VỰC** | khu vực, vùng | 地域 (`chi-i-ki`) |
-| **範** | ![範\|52](../../../../assets/images/japanese/kanjivg/07bc4.svg) | ハン | **PHẠM** | khuôn mẫu, phạm vi | 範囲 (`han-i`) |
-| **囲** | ![囲\|52](../../../../assets/images/japanese/kanjivg/056f2.svg) | イ / かこ(む) | **VI** | bao quanh | 範囲 (`han-i`), 周囲 (`shư:-i`) |
+| **憩** | ![憩\|52](../../../../assets/images/japanese/kanjivg/061a9.svg) | ケイ / いこ(う) | **KHẾ** | nghỉ ngơi | 休憩 |
+| **量** | ![量\|52](../../../../assets/images/japanese/kanjivg/091cf.svg) | リョウ / はか(る) | **LƯỢNG** | khối lượng, đo lường | 数量, 音量 |
+| **輩** | ![輩\|52](../../../../assets/images/japanese/kanjivg/08f29.svg) | ハイ | **BỐI** | thế hệ, lớp người | 後輩, 先輩 |
+| **満** | ![満\|52](../../../../assets/images/japanese/kanjivg/06e80.svg) | マン / み(ちる) | **MÃN** | đầy đủ, mãn nguyện | 自信満々, 満足 |
+| **域** | ![域\|52](../../../../assets/images/japanese/kanjivg/057df.svg) | イキ | **VỰC** | khu vực, vùng | 地域 |
+| **範** | ![範\|52](../../../../assets/images/japanese/kanjivg/07bc4.svg) | ハン | **PHẠM** | khuôn mẫu, phạm vi | 範囲 |
+| **囲** | ![囲\|52](../../../../assets/images/japanese/kanjivg/056f2.svg) | イ / かこ(む) | **VI** | bao quanh | 範囲, 周囲 |
 
 ---
 
-## Bước 3: Ngữ pháp *Shinkanzen N3* Phần 2 & Drill (40p)
+## Bước 3: Ngữ pháp *Shinkanzen N3* Phần 2 & Drill (35p)
 
 ### 1. Nhóm Nhượng bộ: `～わりには` vs `～くせに` vs `～としても`
 | Mẫu câu | Cấu trúc | Sắc thái cốt lõi & Lưu ý sống còn |
@@ -175,7 +175,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 - **Ngữ pháp hệ thống:** Rà soát lại cặp `ために / ように` và nhóm Nhượng bộ tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md).
 - **Đọc hiểu:** Làm 1 bài trong [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md), gạch chân các câu có `～ほど` hoặc `～としても` để thấy cách tác giả nhấn mạnh lập luận.
@@ -198,9 +198,12 @@ Hãy đọc đoạn văn (hoặc các câu) tôi viết bên dưới và:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第9課「日本語の勉強を始めたきっかけって、何だったの？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 277](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=277) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 9 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B09-01%5D_kiku1.mp3)

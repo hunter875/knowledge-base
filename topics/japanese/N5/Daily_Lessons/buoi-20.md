@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Xả sạch thẻ Bài 7 (Ngày A) và 4 Kanji `人・父・母・子`.
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Nói to 5 câu sau trong 5 giây/câu rồi mở đáp án kiểm tra.
@@ -136,7 +136,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng — Thử thách 20 câu mới & Irodori Bài 7–8 (80p)
+## Bước 4: Vận dụng 4 kỹ năng — Thử thách 20 câu mới & Irodori Bài 7–8 (75p)
 
 - **Nghe & Shadowing Irodori Starter Bài 7–8 (20p):** Mở *Irodori Starter* Bài 7 (Chủ đề nhà cửa/phòng ốc) & Bài 8 (Mời khách đến nhà chơi). Nghe và nhại lại các cụm đón tiếp khách (`ごめんください・いらっしゃい・どうぞ お上がりください・いかがですか・いただきます`).
 - **Thử thách Viết — Luyện đặt 20 câu mới (35p):** Tự đặt **20 câu tiếng Nhật hoàn toàn mới** (không chép lại sách), chia đều 4 nhóm (mỗi nhóm 5 câu) để ép não bật phản xạ tự do:
@@ -161,9 +161,12 @@ Bạn là giáo viên tiếng Nhật N5 kỹ tính. Tôi vừa tự đặt 20 c�
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第6課「チーズバーガーください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 159](../../../../local_oversized/irodori-starter-full.pdf#page=159) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B06-01%5D_kiku1.mp3)

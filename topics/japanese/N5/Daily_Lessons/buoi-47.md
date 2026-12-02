@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay.
 - [ ] Phản xạ nhanh 5 câu chuyển sang Thể thông thường từ Ngày 46 (vì Bài 21 dùng trực tiếp Thể thông thường!):
@@ -69,14 +69,14 @@
 | 2 | `いいます` | 言います | **NGÔN** | nói | ありがとうと言います (nói lời cảm ơn) |
 | 3 | `かちます` | 勝ちます | **THẮNG** | thắng | 試合（しあい）に勝ちます (thắng trận đấu) |
 | 4 | `まけます` | 負けます | **PHỤ** | thua | 試合に負けます (thua trận đấu) |
-| 5 | `あります` | あります | `a-ri-ma-sư` | được tổ chức (sự kiện) | お祭（まつ）りがあります (có lễ hội) |
+| 5 | `あります` | あります | — | được tổ chức (sự kiện) | お祭（まつ）りがあります (có lễ hội) |
 | 6 | `やくにたちます` | 役に立ちます | **DỊCH** | có ích, hữu dụng | この本は役に立ちます (quyển sách này rất hữu ích) |
 | 7 | `うごきます` | 動きます | **ĐỘNG** | chuyển động, hoạt động | 時計（とけい）が動きません (đồng hồ không chạy) |
-| 8 | `やめます` | やめます | `ya-mê-ma-sư` | nghỉ việc, bỏ (thói quen) | 会社（かいしゃ）をやめます (nghỉ việc ở công ty) |
+| 8 | `やめます` | やめます | — | nghỉ việc, bỏ (thói quen) | 会社（かいしゃ）をやめます (nghỉ việc ở công ty) |
 | 9 | `きをつけます` | 気をつけます | **KHÍ** | chú ý, cẩn thận | 車（くるま）に気をつけます (cẩn thận xe cộ) |
 | 10 | `むだ（な）` | 無駄（な） | **VÔ** | lãng phí, vô ích | 時間（じかん）が無駄（むだ）だ (lãng phí thời gian) |
 | 11 | `ふべん（な）` | 不便（な） | **BẤT** | bất tiện | ここは交通（こうつう）が不便です (ở đây giao thông bất tiện) |
-| 12 | `すごい` | すごい | `sư-gô-i` | tuyệt vời, ghê gớm | すごいですね！ (Tuyệt quá nhỉ!) |
+| 12 | `すごい` | すごい | — | tuyệt vời, ghê gớm | すごいですね！ (Tuyệt quá nhỉ!) |
 
 ### 2.2. Kanji mục tiêu buổi học
 
@@ -140,7 +140,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (20p):** Nghe audio từ vựng + hội thoại Minna Bài 21, shadowing 5 lượt chú ý lên giọng mềm ở `でしょう？↗` và ngắt nhịp trước `と思います`.
 - **Đọc thành tiếng (15p):** Đọc lại hội thoại Bước 1 năm lượt, chú ý cách dùng `と言っていました` (đã nói là — dùng khi thuật lại thông tin nghe được gần đây).
@@ -165,9 +165,12 @@ Bài viết của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第14課「大きな建物ですね」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 369](../../../../local_oversized/irodori-starter-full.pdf#page=369) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B14-01%5D_kiku1.mp3)

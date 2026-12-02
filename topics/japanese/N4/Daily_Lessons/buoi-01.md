@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ đến hạn trên Anki (bộ N5 Core & 100 Kanji N5).
 - [ ] Đọc to 3 lần quy tắc phân biệt Động từ Nhóm I, Nhóm II và Nhóm III (đặc biệt nhớ 7 động từ "ngoại lệ" đuôi `いる・える` nhưng thuộc Nhóm I: `帰(かえ)る・走(はし)る・入(はい)る・切(き)る・知(し)る・要(い)る・滑(すべ)る`).
@@ -134,7 +134,7 @@ Chia các động từ trong ngoặc sang đúng thể yêu cầu:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Hệ thống hóa (20p):** Mở [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) để đánh dấu 4 cột đã thuộc (`辞書形・ない・て・た`) và xem trước tổng quan 6 thể sẽ học ở N4. Tham khảo thêm [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) và [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - **Kiểm tra 100 Kanji N5 (25p):** Lấy giấy trắng viết lại đọc/nghĩa của 30 chữ Kanji N5 bạn hay quên nhất (nhóm thời gian, phương hướng, động từ cơ bản). Ghi ngay các chữ sai vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
@@ -154,9 +154,12 @@ Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm đoạn văn 6 câu d�
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第1課「レストランで働いています」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 42 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=42) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-01%5D_kaiwa1.mp3)

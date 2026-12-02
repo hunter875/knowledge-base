@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay (ưu tiên bộ thể `た`).
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Ngày 43 (nói thành tiếng trước khi mở đáp án):
@@ -73,7 +73,7 @@
 | 8 | `じつは` | 実は | **THỰC** | thật ra là... | 実は、昨日（きのう）誕生日（たんじょうび）でした |
 | 9 | `おかげさまで` | おかげさまで | `ô-ka-gê-sa-ma-dê` | nhờ trời / nhờ anh chị (lịch sự) | おかげさまで、元気（げんき）になりました |
 | 10 | `かんぱい` | 乾杯 | **KIỀN** | cạn ly! | みなさん、乾杯！ (Mọi người, cạn ly!) |
-| 11 | `もうすぐ` | もうすぐ | `mô:-sư-gư` | sắp sửa | もうすぐ夏休（なつやす）みになります (sắp đến kỳ nghỉ hè) |
+| 11 | `もうすぐ` | もうすぐ | — | sắp sửa | もうすぐ夏休（なつやす）みになります (sắp đến kỳ nghỉ hè) |
 | 12 | `しかし` | しかし | `shi-ka-shi` | tuy nhiên (trang trọng hơn `でも`) | 高いです。しかし、おいしいです |
 
 ### 2.2. Kanji mục tiêu buổi học
@@ -125,7 +125,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Đọc *Irodori Starter* Bài 15–16 (25p):** Truy cập giáo trình miễn phí *Irodori Starter* (Nhật Bản Foundation), nghe audio và đọc to phần hội thoại Bài 15 (mua sắm/ăn uống) và Bài 16 (kể về ngày nghỉ/du lịch). Bắt chước ngữ điệu cảm thán (`いいですね！`, `おいしそうですね！`).
 - **Shadowing (15p):** Shadowing đoạn văn Bước 1 năm lượt, chú ý ngắt nghỉ tự nhiên sau `たり、`.
@@ -149,9 +149,12 @@ Bài làm của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第13課「このバスは空港に行きますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 336](../../../../local_oversized/irodori-starter-full.pdf#page=336) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B13-03%5D_kiku1.mp3)

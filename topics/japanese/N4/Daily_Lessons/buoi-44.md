@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ **Anki** đến hạn.
 - [ ] Phản xạ 5 câu báo cáo tiến độ (Việt → Nhật, nói to trong 5 giây/câu).
@@ -151,7 +151,7 @@ Dịch sang tiếng Nhật tự nhiên theo đúng ngữ cảnh:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Đọc *Irodori E2* Bài 5–6 (30p):** Mở tài liệu *Irodori Sơ cấp 2* (E2) Bài 5 (Gọi món ăn, dị ứng, khẩu vị) và Bài 6 (Lên kế hoạch đi chơi, đổi tàu, báo tiến độ). Nghe và shadowing ít nhất 2 đoạn hội thoại.
 - **Nói Roleplay (25p):** Đóng vai nhân viên báo cáo tiến độ 4 đầu việc cho sếp (1 việc vừa xong, 1 việc đang làm, 1 việc sắp làm, 1 việc dự đoán giờ hoàn thành). Tham khảo thêm tình huống công sở tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md) và kiểm tra chia thể tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
@@ -171,9 +171,12 @@ Bài báo cáo của tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第10課「どんな服を着て行けばいいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 280](../../../../local_oversized/irodori-elementary-2-full.pdf#page=280) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B10-01%5D_kiku1.mp3)

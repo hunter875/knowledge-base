@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Mở **Anki**, xả sạch toàn bộ thẻ tồn đọng của Tuần 6 (Ngày 31–35).
 - [ ] Mở [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md), đọc to lại tất cả các lỗi của Tuần 6.
@@ -82,7 +82,7 @@
 | 1 | ほしい | 欲しい | **DỤC** | muốn có | Luôn đi với trợ từ **`が`** (`じかんが ほしい`) |
 | 2 | おなかが すきました | お腹が空きました | **PHỤC** | đói bụng rồi | Luôn dùng quá khứ `ました` |
 | 3 | のどが かわきました | 喉が渇きました | **HẦU** | khát nước rồi | Luôn dùng quá khứ `ました` |
-| 4 | いきます (I*) | 行きます | **HÀNH** | đi | Ngoại lệ thể `て` → **`いって`** |
+| 4 | いきます (I*) | 行きます | **HÀNH** | — | Ngoại lệ thể `て` → **`いって`** |
 | 5 | かえります (I) | 帰ります | **QUY** | về | Nhóm I → **`かえって`** (không phải `かえて`) |
 | 6 | はいります (I) | 入ります | **NHẬP** | vào | Nhóm I → **`はいって`** (`へやに はいります`) |
 | 7 | かります (II*) | 借ります | **TÁ** | mượn | Nhóm II đặc biệt → **`かりて`** |
@@ -141,7 +141,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Kiểm tra cuối Tuần 6 (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Kiểm tra cuối Tuần 6 (75p)
 
 - **Nghe hiểu Tổng hợp (25p):** Làm phần Nghe hiểu (Mondai 1–2) của Bài 13, 14, 15 trong Minna hoặc nghe lại 2 đoạn hội thoại Irodori Starter Bài 11–12.
 - **Nói tự do 90 giây (25p):** Kết hợp cả 3 bài vào 1 bài giới thiệu bản thân nâng cao:
@@ -164,9 +164,12 @@ Hãy chấm bài viết tổng hợp 90 giây dưới đây của mình:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第11課「どんなマンガが好きですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 285](../../../../local_oversized/irodori-starter-full.pdf#page=285) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B11-01%5D_kiku1.mp3)

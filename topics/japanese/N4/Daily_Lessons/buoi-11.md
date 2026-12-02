@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn (ưu tiên thẻ Bài 28–29).
 - [ ] Đọc to 5 câu phản xạ dưới đây từ **Việt → Nhật** trong tối đa 5 giây/câu trước khi mở đáp án.
@@ -140,7 +140,7 @@ Chuyển đổi hoặc hoàn thành câu dùng `～てあります` hoặc `～�
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Nói (35p):** Nghe lại phần Hội thoại & Mẫu câu Minna Bài 30 (Audio), thực hiện **Shadowing** 15 phút. Sau đó nhìn quanh phòng của bạn và nói thành tiếng 5 câu mô tả đồ vật đang được đặt/treo/dán sẵn bằng `～てあります`.
 - **Đọc & Tra cứu (15p):** Ôn nhanh cách chia thể `て` tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và ghi thêm các cụm động từ mới vào [Collocations N4](../01_Vocabulary/Collocations/collocations-n4.md).
@@ -161,9 +161,12 @@ Bài viết của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第7課「道に迷ってちょっと遅れます」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 148 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=148) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B07-01%5D_kiku1.mp3)

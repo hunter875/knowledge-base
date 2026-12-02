@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Xả sạch toàn bộ thẻ tồn đọng của Tuần 3 (Bài 4–6 và 11 Kanji mới).
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Trả lời nhanh 5 câu tổng hợp Bài 4–6 trong 5 giây/câu rồi mở đáp án kiểm tra.
@@ -135,7 +135,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Roleplay Nói thực chiến (25p):** Đóng vai cùng ghi âm lại toàn bộ đoạn **Roleplay rủ bạn đi ăn** ở Bước 1 (tự đổi địa điểm, món ăn, giờ hẹn). Nghe lại bản ghi âm để kiểm tra xem mình có phát âm nhầm `へ` thành `へ` (thay vì `え`) hay `を` thành `うぉ` (thay vì `お`) không.
 - **Ôn nghe tổng hợp Bài 4–6 (20p):** Nghe lại 3 bài Hội thoại chính của Minna Bài 4, 5, 6 ở tốc độ 1.0x mà **không nhìn sách**. Dừng sau từng câu để kiểm tra độ hiểu.
@@ -155,9 +155,12 @@ Bạn là giáo viên tiếng Nhật N5. Hôm nay là buổi Tổng ôn Tuần 3
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第6課「チーズバーガーください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 159](../../../../local_oversized/irodori-starter-full.pdf#page=159) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B06-01%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Xử lý hết 100% thẻ **Anki** đến hạn (đặc biệt các động từ Bài 44: `乾く・濡れる・滑る・調節する・濃い・薄い`).
 - [ ] Phản xạ 5 câu Việt → Nhật dưới đây trong 5 giây/câu trước khi mở đáp án.
@@ -136,7 +136,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nói Thuyết trình ngắn 1 phút (25p):** Chọn 1 cặp phương án quen thuộc (Ví dụ: **Điện thoại A vs Điện thoại B**, hoặc **Sống ở thành phố vs Sống ở nông thôn**, hoặc **Học online vs Học tại lớp**). Nói thành tiếng bài so sánh dùng đủ 4 mảnh ghép: `～やすい`, `～にくい`, `～すぎる`, và chốt hạ `～にします`. Tham khảo thêm tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
 - **Nghe & Shadowing (20p):** Shadowing đoạn hội thoại so sánh máy tính Bước 1 (5 lượt), chú ý ngữ điệu tương phản giữa `Aのほうは...` và `一方、Bのほうは...`.
@@ -158,9 +158,12 @@ Hãy chấm đoạn văn so sánh mình viết dưới đây:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第7課「雨が降ったら、ホールでやります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 202](../../../../local_oversized/irodori-elementary-2-full.pdf#page=202) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B07-01%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Ôn sạch thẻ đến hạn; ôn nhanh bộ lượng từ `〜つ・〜人・〜台・〜枚・〜本・〜冊`.
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu ôn Ngày 28 trong 3–5 giây/câu.
@@ -72,7 +72,7 @@
 | STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `てんき` | 天気 | **THIÊN** | thời tiết | 天気（てんき）がよかったです（Thời tiết đã rất đẹp） |
-| 2 | `あめ` | 雨 | **VŨ** | mưa | きのうは雨（あめ）でした（Hôm qua trời đã mưa） |
+| 2 | `あめ` | 雨 | **VŨ** | — | きのうは雨（あめ）でした（Hôm qua trời đã mưa） |
 | 3 | `ゆき` | 雪 | **TUYẾT** | tuyết | 冬（ふゆ）は雪（ゆき）が多（おお）いです（Mùa đông có nhiều tuyết） |
 | 4 | `きせつ` | 季節 | **QUÍ** | mùa | 季節（きせつ）の中（なか）で春（はる）がいちばん好（す）きです（Trong các mùa tôi thích mùa xuân nhất） |
 | 5 | `はる・なつ` | 春・夏 | **XUÂN** | mùa xuân / mùa hè | 夏（なつ）は暑（あつ）いです（Mùa hè nóng） |
@@ -149,7 +149,7 @@ Biến đổi theo yêu cầu:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - [ ] **Nghe & Shadowing (20p):** Nghe audio từ vựng + Mẫu câu Bài 12 (Minna) + Shadowing đoạn hội thoại Bước 1 tối thiểu 5 lượt. Đọc rõ âm ngắt `っ` trong `〜かったです`, `〜くなかったです`, `ずっと`.
 - [ ] **Luyện viết Kanji (15p):** Viết mỗi chữ tượng hình `山・川・木・水` 10 lần. Hình dung hình vẽ ngọn núi, dòng sông 3 nét, cái cây có tán và giọt nước bắn ra.
@@ -172,9 +172,12 @@ Hãy chấm đoạn văn kể chuyện quá khứ và so sánh dưới đây c�
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第9課「12時から1時まで昼休みです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 240](../../../../local_oversized/irodori-starter-full.pdf#page=240) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 9 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B09-03%5D_kiku1.mp3)

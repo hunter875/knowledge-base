@@ -32,11 +32,11 @@
 <details>
 <summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-1. 会議に行く前に、資料を10部コピーし**ておいて**ください。(`ka-i-gi ni i-kư ma-ê ni, shi-riô: ô jư:-bư kô-pi: shi-tê ô-i-tê kư-da-sa-i`)
-2. それなら、会議室の予約は私がやっ**ておく**よ。(`sô-rê na-ra, ka-i-gi-shi-tsư nô yô-ya-kư wa wa-ta-shi ga yat-tê ô-kư yô`)
-3. 青いシャツを買おうと思ったんですが、サイズがなかったので**やめました**。(`a-ô-i sha-tsư ô ka-ô: tô ô-môt-ta n dê-sư ga, sa-i-zư ga na-kat-ta nô dê ya-mê-ma-shi-ta`)
-4. メールの確認は後でいいから、**まずは**お客様に電話して。(`mê:-rư nô ka-kư-nin wa a-tô dê i: ka-ra, ma-zư wa ô-kia-kư-sa-ma ni dên-wa shi-tê`)
-5. このアパートを選んだ一番の理由は、駅から近い**ことです**。(`kô-nô a-pa:-tô ô ê-ran-da i-chi-ban nô ri-yư: wa, ê-ki ka-ra chi-ka-i kô-tô dê-sư`)
+1. 会議に行く前に、資料を10部コピーし**ておいて**ください。
+2. それなら、会議室の予約は私がやっ**ておく**よ。
+3. 青いシャツを買おうと思ったんですが、サイズがなかったので**やめました**。
+4. メールの確認は後でいいから、**まずは**お客様に電話して。
+5. このアパートを選んだ一番の理由は、駅から近い**ことです**。
 
 </details>
 
@@ -107,7 +107,7 @@ Hãy đọc kịch bản dưới đây **một mạch như đang nghe Audio** (t
   2. **Không chọn phương án nhắc đến ĐẦU TIÊN:** Trong JLPT, 90% phương án đầu tiên sẽ bị hủy bởi `でも`, `あ、その前に`, hoặc bị người kia nhận làm hộ (`僕がしとくよ`).
 - **Dạng 2 (`ポイント理解` — Hiểu điểm chính):**
   1. **Tận dụng tối đa khoảng lặng 15–20 giây** sau khi băng đọc câu hỏi để **đọc nhanh 4 đáp án in sẵn trên giấy** và gạch chân phần khác nhau giữa chúng.
-  2. **Soi từ khóa nâng cấp mức độ:** Cả 4 lý do thường đều được nhắc đến trong bài! Nhưng đáp án đúng sẽ đi kèm cụm nhấn mạnh như `一番` (`i-chi-ban`), `何より` (`na-ni yô-ri`), `決め手` (`ki-mê-tê`), `やっぱり～かな` (`yap-pa-ri... ka-na`).
+  2. **Soi từ khóa nâng cấp mức độ:** Cả 4 lý do thường đều được nhắc đến trong bài! Nhưng đáp án đúng sẽ đi kèm cụm nhấn mạnh như `一番`, `何より`, `決め手`, `やっぱり～かな` (`yap-pa-ri... ka-na`).
 
 ---
 
@@ -129,9 +129,9 @@ Hãy đọc kịch bản dưới đây **một mạch như đang nghe Audio** (t
 4. **女：** この部屋、家賃も安いし、南向きで日当たりもいいですね。ただ、コンビニまで歩いて15分かかるのがちょっと…。やっぱり、毎日使うスーパーがすぐ近くにあるB物件にします。
    *(Câu hỏi: 女の人がB物件を選んだ決め手は何ですか。)*
    - A. Tiền thuê nhà rẻ | B. Hướng nam nhiều ánh nắng | C. Có cửa hàng tiện lợi gần nhà | D. Có siêu thị ngay gần nhà
-5. Trong văn nói tiếng Nhật, câu `メール送っといて` (`mê:-rư ô-kưt-tô-i-tê`) là dạng rút gọn của câu nào?
+5. Trong văn nói tiếng Nhật, câu `メール送っといて` là dạng rút gọn của câu nào?
    - A. `メールを送ってはいけない` | B. `メールを送っておいて` | C. `メールを送ってしまった` | D. `メールを送らなければならない`
-6. Khi nghe thấy người nói thốt lên `せっかく誘ってくれたんだけど…` (`sêk-ka-kư sa-sôt-tê kư-rê-ta n da kê-dô...`), phản xạ ngay lập tức của bạn là gì?
+6. Khi nghe thấy người nói thốt lên `せっかく誘ってくれたんだけど…`, phản xạ ngay lập tức của bạn là gì?
    - A. Người nói đang đồng ý rất nhiệt tình
    - B. Người nói sắp **từ chối** lời mời đó
    - C. Người nói đang nhờ đối phương giúp đỡ
@@ -196,7 +196,7 @@ Hãy đọc kịch bản dưới đây **một mạch như đang nghe Audio** (t
 
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第15課「桜島を見てみたいんです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 485](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=485) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B15-01%5D_kiku1.mp3)

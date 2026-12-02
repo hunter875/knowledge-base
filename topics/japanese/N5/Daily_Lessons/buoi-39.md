@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Mở **Anki**, hoàn thành hết thẻ đến hạn của Bài 16 (bao gồm 4 chữ `北・南・東・西`).
 - [ ] Phản xạ nhanh 5 câu từ Bài 16 trong 5 giây/câu:
@@ -86,13 +86,13 @@
 |---:|---|---|---|---|---|
 | 1 | おぼえます (II) | 覚えます | **GIÁC** | nhớ, ghi nhớ | かんじを おぼえます (nhớ chữ Hán) |
 | 2 | わすれます (II) | 忘れます | **VONG** | quên | かさを わすれないで ください (đừng quên ô) |
-| 3 | なくします (I) | なくします | `na-kư-shi-ma-sư` | làm mất | パスポートを なくしました (làm mất hộ chiếu) |
+| 3 | なくします (I) | なくします | — | làm mất | パスポートを なくしました (làm mất hộ chiếu) |
 | 4 | だします (I) | 出します | **XUẤT** | nộp (báo cáo) | レポートを だします (nộp báo cáo) |
 | 5 | はらいます (I) | 払います | **PHẤT** | trả (tiền) | おかねを はらいます (trả tiền) |
 | 6 | かえします (I) | 返します | **PHẢN** | trả lại (đồ mượn) | ほんを かえします (trả lại sách) |
 | 7 | でかけます (II) | 出かけます | **XUẤT** | đi ra ngoài | あめですから でかけません (mưa nên không ra ngoài) |
 | 8 | ぬぎます (I) | 脱ぎます | **THOÁT** | cởi (giày, áo) | くつを ぬぎます (cởi giày) |
-| 9 | もって いきます (I) | 持って行きます | **TRÌ** | mang đi | かさを もって いきます (mang ô đi) |
+| 9 | もって いきます (I) | 持って行きます | **TRÌ** | — | かさを もって いきます (mang ô đi) |
 | 10 | もって きます (III) | 持って来ます | **TRÌ** | mang đến | あした しゃしんを もって きます (mai mang ảnh đến) |
 | 11 | しんぱいします (III) | 心配します | **TÂM** | lo lắng | しんぱいしないで ください (xin đừng lo lắng) |
 | 12 | ざんぎょうします (III) | 残業します | **TÀN** | làm thêm giờ | きょう ざんぎょうしなければ なりません |
@@ -170,7 +170,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Luyện chia nhanh 20 động từ sang thể `ない` (15p):** Bốc 20 động từ đầu tiên từ bảng 50 từ ở Ngày 34, đọc to thể `ない` trong vòng 45 giây (chú ý đặc biệt `かわない`, `あわない`, `つかわない`, `こない`, `みない`, `かりない`).
 - **Nghe & Shadowing (20p):** Nghe đoạn hội thoại đi khám bác sĩ ở Bước 1 hoặc Audio Minna Bài 17. Luyện nói trơn tru cụm dài **`なければ なりません`** (đọc nhanh liền mạch như một khối, không bị vấp lưỡi).
@@ -191,9 +191,12 @@ Hãy chấm 6 câu lời khuyên của bác sĩ dưới đây của mình:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第12課「いっしょに飲みに行きませんか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 311](../../../../local_oversized/irodori-starter-full.pdf#page=311) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B12-05%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Dọn sạch toàn bộ thẻ đến hạn Tuần 4 (từ vựng Bài 7–9 & Kanji `大・小・新・古・高・安・好`).
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu tổng hợp Bài 7–9 trong 3–5 giây/câu.
@@ -147,7 +147,7 @@ Chọn dạng đúng hoặc viết hoàn chỉnh các câu sau:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - [ ] **Bài tập Kiểm tra cuối tuần (25p):** Mở sách Bài tập (Hyoujun Mondaishuu) hoặc tự làm lại các câu hay sai ở Bài 7–9. Tổng hợp tất cả lỗi lặp lại quá 2 lần vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 - [ ] **Chuẩn bị kịch bản Nói 45 giây (15p):** Viết dàn ý gạch đầu dòng (không viết nguyên văn để đọc vẹt) về **Sở thích của bạn** gồm: 2 sở thích + lý do dùng `から` + 1 điểm mạnh/yếu dùng `上手／下手` + 1 câu kể chuyện gần đây.
@@ -170,9 +170,12 @@ Bài nói của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第7課「部屋が4つあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 182](../../../../local_oversized/irodori-starter-full.pdf#page=182) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B07-03%5D_kiku.mp3)

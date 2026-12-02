@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ **Anki** đến hạn (kiểm tra kỹ các từ Bài 41: `お祝い`, `お見舞い`, `取り替える`, `情報`, `興味`).
 - [ ] Phản xạ 5 câu Việt → Nhật trong 5 giây/câu, đặc biệt chú ý **ai là chủ ngữ** trước khi bật ra động từ.
@@ -127,7 +127,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Shadowing chuyên sâu (20p):** Mở đoạn văn mẫu Bước 1 (hoặc audio Minna Bài 41 / Irodori). Quy trình 4 lượt: Nghe không nhìn chữ (3p) → Đọc thầm dò chủ ngữ (3p) → **Shadowing 10p** (bắt chước tốc độ, ngắt nghỉ ở `～てくれて / ～ていただいて`) → Đọc trơn lại không cần audio (4p).
 - **Nói (20p):** Kể thành tiếng trong 1 phút về **một lần bạn gặp khó khăn và được người khác giúp đỡ** (bắt buộc dùng ít nhất 1 câu `～てくれました`, 1 câu `～ていただきました`, và `おかげさまで`). Xem thêm mẫu hội thoại tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
@@ -149,9 +149,12 @@ Hãy kiểm tra email cảm ơn mình viết bên dưới:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第3課「アレルギーがあるので、食べられないんです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 86](../../../../local_oversized/irodori-elementary-2-full.pdf#page=86) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B03-03%5D_kiku1.mp3)

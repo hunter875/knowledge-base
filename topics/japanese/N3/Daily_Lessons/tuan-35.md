@@ -48,7 +48,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc đoạn hội thoại công sở thực tế (~320 chữ) dưới đây. Chú ý sự khác nhau giữa lời truyền đạt trang trọng (`～とのことだ`) và suy đoán/nhấn mạnh tự nhiên giữa đồng nghiệp.
 
@@ -91,7 +91,7 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi
 
@@ -117,17 +117,17 @@
 
 | Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **営** | ![営\|52](../../../../assets/images/japanese/kanjivg/055b6.svg) | エイ / いとな(む) | **DOANH** | kinh doanh, vận hành | 営業 (`ê:-giô:`), 経営 (`kê:-ê:`) |
-| **都** | ![都\|52](../../../../assets/images/japanese/kanjivg/090fd.svg) | ト・ツ / みやこ | **ĐÔ** | đô thị, sự thuận tiện | 都合 (`tsư-gô:`), 首都 (`shư-tô`) |
-| **珍** | ![珍\|52](../../../../assets/images/japanese/kanjivg/073cd.svg) | チン / めずら(しい) | **TRÂN** | quý hiếm, lạ | 珍しい (`mê-zư-ra-shi:`) |
-| **慌** | ![慌\|52](../../../../assets/images/japanese/kanjivg/0614c.svg) | コウ / あわ(てる) | **HOẢNG** | hoảng hốt, vội vàng | 慌てる (`a-wa-tê-rư`) |
-| **協** | ![協\|52](../../../../assets/images/japanese/kanjivg/05354.svg) | キョウ | **HIẾP** | hiệp lực, hợp tác | 協力 (`kiô:-riô-kư`), 協会 (`kiô:-ka-i`) |
-| **確** | ![確\|52](../../../../assets/images/japanese/kanjivg/078ba.svg) | カク / たし(か) | **XÁC** | xác thực, chắc chắn | 確認 (`ka-kư-nin`), 確か (`ta-shi-ka`) |
-| **伝** | ![伝\|52](../../../../assets/images/japanese/kanjivg/04f1d.svg) | デン / つた(える) | **TRUYỀN** | truyền đạt | 伝言 (`dên-gôn`), 伝える (`tsư-ta-ê-rư`) |
+| **営** | ![営\|52](../../../../assets/images/japanese/kanjivg/055b6.svg) | エイ / いとな(む) | **DOANH** | kinh doanh, vận hành | 営業, 経営 |
+| **都** | ![都\|52](../../../../assets/images/japanese/kanjivg/090fd.svg) | ト・ツ / みやこ | **ĐÔ** | đô thị, sự thuận tiện | 都合, 首都 |
+| **珍** | ![珍\|52](../../../../assets/images/japanese/kanjivg/073cd.svg) | チン / めずら(しい) | **TRÂN** | quý hiếm, lạ | 珍しい |
+| **慌** | ![慌\|52](../../../../assets/images/japanese/kanjivg/0614c.svg) | コウ / あわ(てる) | **HOẢNG** | hoảng hốt, vội vàng | 慌てる |
+| **協** | ![協\|52](../../../../assets/images/japanese/kanjivg/05354.svg) | キョウ | **HIẾP** | hiệp lực, hợp tác | 協力, 協会 |
+| **確** | ![確\|52](../../../../assets/images/japanese/kanjivg/078ba.svg) | カク / たし(か) | **XÁC** | xác thực, chắc chắn | 確認, 確か |
+| **伝** | ![伝\|52](../../../../assets/images/japanese/kanjivg/04f1d.svg) | デン / つた(える) | **TRUYỀN** | truyền đạt | 伝言, 伝える |
 
 ---
 
-## Bước 3: Ngữ pháp *Shinkanzen N3* Phần 3 & Drill (40p)
+## Bước 3: Ngữ pháp *Shinkanzen N3* Phần 3 & Drill (35p)
 
 ### 1. Nhóm Phỏng đoán & Khẳng định: `～に違いない` vs `～に決まっている` vs `～はずがない`
 | Mẫu câu | Cấu trúc | Sắc thái cốt lõi & Điểm phân biệt |
@@ -137,7 +137,7 @@
 | **`～はずがない`** | `V(thường) / いA / なAな / Nの + はずがない` | **Không đời nào / Không thể nào có chuyện...** (phủ định mạnh dựa trên căn cứ thực tế). *VD: 鍵をかけたのだから、泥棒が入れるはずがない。* |
 
 ### 2. Nhóm Truyền đạt: `～とのことだ` vs `～そうだ`
-- **`～そうだ`** (`Thể thông thường + そうだ`): Nghe nói (từ báo đài, bạn bè, lời đồn — trung tính, rất thông dụng).
+- **`～そうだ`** (trung tính, rất thông dụng).
 - **`～とのことだ`** (`Thể thông thường + とのことだ`): Trang trọng hơn `そうだ`, chuyên dùng **truyền đạt lại lời nhắn từ điện thoại, email, thông báo, văn bản chính thức**.
   - *VD: 先生から、明日の授業は休講にする**とのことです**。*
 
@@ -176,7 +176,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 - **Ngữ pháp hệ thống:** Rà soát nhóm Phỏng đoán/Truyền đạt tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md).
 - **Đọc hiểu:** Đọc 1 bài tại [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) và đánh dấu mọi câu kết thúc bằng `～に違いない / ～はずだ / ～こそ` (đây chính là nơi tác giả giấu ý chính!).
@@ -200,9 +200,12 @@ Hãy kiểm tra giúp tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第10課「どうやって日本語を勉強してる？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 312](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=312) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B10-03%5D_kiku1.mp3)
@@ -236,7 +239,7 @@ A. とのことだ　B. はずがない　C. そうだ　D. に決まってい�
 2. **C. とのこと** — Truyền đạt thông báo chính thức từ trưởng phòng (`～とのことです`).
 3. **A. はずがない** — Phủ định mạnh dựa trên căn cứ ("hôm qua đã khóa cửa cẩn thận rồi nên không thể nào mở được").
 4. **B. こそ** — Nhấn mạnh chủ thể ("chính bố mẹ mới là người phải làm gương").
-5. **D. に決まっている** — Khẳng định chủ quan mang sắc thái cảm tính trong văn nói ("nhà hàng đắt thế thì sinh viên như tôi chắc chắn chịu rồi"). Chú ý: câu này có `無理な` ở dạng `無理に決まっている` hoặc `無理なのに決まっている` — trong thực tế `無理に決まっている` là chuẩn nhất, nhưng xét 4 phương án chỉ có **D** mang nghĩa khẳng định chủ quan phù hợp ngữ cảnh; ghi nhớ quy tắc nối chuẩn: `N/なA(bỏ だ) + に決まっている` → `無理に決まっている`!
+5. **D. に決まっている** — Khẳng định chủ quan mang sắc thái cảm tính trong văn nói (trong thực tế `無理に決まっている` là chuẩn nhất, nhưng xét 4 phương án chỉ có **D** mang nghĩa khẳng định chủ quan phù hợp ngữ cảnh; ghi nhớ quy tắc nối chuẩn: `N/なA(bỏ だ) + に決まっている` → `無理に決まっている`!
 
 </details>
 

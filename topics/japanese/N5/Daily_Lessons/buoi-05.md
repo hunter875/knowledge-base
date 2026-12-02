@@ -146,7 +146,7 @@ Hãy đọc to từng từ, chú ý kéo dài đúng **2 nhịp Mora** khi gặp
 
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第2課「すみません、よくわかりません」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 62](../../../../local_oversized/irodori-starter-full.pdf#page=62) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B02-01%5D_kiku1.mp3)

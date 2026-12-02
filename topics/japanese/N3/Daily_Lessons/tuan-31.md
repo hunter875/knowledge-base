@@ -26,21 +26,21 @@
 <summary>Bấm xem 5 câu phản xạ ôn bài cũ (Việt → Nhật)</summary>
 
 1. **Tôi muốn tìm hiểu sâu hơn về lịch sử Nhật Bản.**
-   → 日本の歴史についてもっと深く調べたい。*(Ni-hôn nô rê-ki-shi ni tsư-i-tê môt-tô fư-ka-kư shi-ra-bê-ta-i.)*
+   → 日本の歴史についてもっと深く調べたい。
 2. **Nếu có thắc mắc liên quan đến lịch trình, xin hãy liên hệ với tôi.**
-   → スケジュールに関して質問があれば、私に連絡してください。*(Sư-kê-jư:-rư ni kan-shi-tê shi-tsư-môn ga a-rê-ba, wa-ta-shi ni rên-ra-kư shi-tê kư-đa-sa-i.)*
+   → スケジュールに関して質問があれば、私に連絡してください。
 3. **Trong khi chị gái thích đi du lịch thì em gái chỉ thích ở nhà.**
-   → 姉は旅行が好きなのに対して、妹は家にいるのが好きだ。*(A-nê wa ryô-kô: ga sư-ki na nô ni ta-i-shi-tê, i-mô:-tô wa i-ê ni i-rư nô ga sư-ki đa.)*
+   → 姉は旅行が好きなのに対して、妹は家にいるのが好きだ。
 4. **(Văn nói) Ôi chết, tớ lỡ để quên ô trên tàu điện mất rồi!**
-   → あっ、電車に傘を忘れちゃった！*(At, đên-sha ni ka-sa ô wa-sư-rê-chat-ta!)*
+   → あっ、電車に傘を忘れちゃった！
 5. **(Văn nói) Tớ đã đặt sẵn nhà hàng cho ngày mai rồi đấy.**
-   → 明日のレストラン、予約しといたよ。*(A-shi-ta nô rê-sư-tô-ran, yô-ya-kư shi-tô-i-ta yô.)*
+   → 明日のレストラン、予約しといたよ。
 
 </details>
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc Trung văn 400 chữ chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc Trung văn 400 chữ chuẩn N3 (20p)
 
 Hãy bấm đồng hồ **5 phút** để đọc trọn vẹn bài trung văn ~400 chữ dưới đây. Chú ý cách tác giả dùng `わけではない`, `わけだ`, `ことはない`, `しかない` để bẻ lái lập luận cực kỳ mượt mà.
 
@@ -69,13 +69,13 @@ Gần đây, tôi cũng mắc một sai lầm lớn trong công việc và có l
 - **今の結果があるわけだ**: Suy luận logic ("chính vì… nên mới có kết quả hiện tại là lẽ đương nhiên").
 - **責めすぎることはない**: Khuyên nhủ nhẹ nhàng ("không cần thiết phải tự trách quá mức").
 - **進むしかない**: Không còn lựa chọn nào khác ("chỉ còn cách tiến lên phía trước").
-- **むしろ** *(mư-shi-rô — đúng hơn là)* & **だが** *(đa-ga — thế nhưng)*: Hai từ nối cực hay gặp trong bài đọc trung văn JLPT N3 để chuyển hướng sang ý chính của tác giả.
+- **むしろ** & **だが**: Hai từ nối cực hay gặp trong bài đọc trung văn JLPT N3 để chuyển hướng sang ý chính của tác giả.
 
 </details>
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 31 (*Tango N3* + *Try! N3* Ch.11)
 
@@ -102,18 +102,18 @@ Gần đây, tôi cũng mắc một sai lầm lớn trong công việc và có l
 
 | Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **挑** | ![挑\|52](../../../../assets/images/japanese/kanjivg/06311.svg) | チョウ | いどむ | **VẸO** | Thách thức | 挑戦 (chô:-sên) |
-| **戦** | ![戦\|52](../../../../assets/images/japanese/kanjivg/06226.svg) | セン | たたかう | **CHIẾN** | Chiến đấu, thi đấu | 挑戦 (chô:-sên), 戦争 (sên-sô:) |
-| **析** | ![析\|52](../../../../assets/images/japanese/kanjivg/06790.svg) | セキ | — | **TÍCH** | Phân tích, tách ra | 分析 (bưn-sê-ki) |
-| **責** | ![責\|52](../../../../assets/images/japanese/kanjivg/08cac.svg) | セキ | せめる | **TRÁCH** | Trách nhiệm, trách móc | 責任 (sê-ki-nin), 責める (sê-mê-rư) |
-| **況** | ![況\|52](../../../../assets/images/japanese/kanjivg/06cc1.svg) | キョウ | — | **HUỐNG** | Tình trạng, hoàn cảnh | 状況 (jô:-kyô:), 不況 (fư-kyô:) |
-| **失** | ![失\|52](../../../../assets/images/japanese/kanjivg/05931.svg) | シツ | うしなう | **THẤT** | Mất, thất bại | 失敗 (ship-pa-i), 失う (ư-shi-na-ư) |
-| **完** | ![完\|52](../../../../assets/images/japanese/kanjivg/05b8c.svg) | カン | — | **HOÀN** | Hoàn thành, trọn vẹn | 完璧 (kan-pê-ki), 完成 (kan-sê:) |
-| **勇** | ![勇\|52](../../../../assets/images/japanese/kanjivg/052c7.svg) | ユウ | いさむ | **DŨNG** | Dũng cảm | 勇気 (yư:-ki) |
+| **挑** | ![挑\|52](../../../../assets/images/japanese/kanjivg/06311.svg) | チョウ | いどむ | **VẸO** | Thách thức | 挑戦 |
+| **戦** | ![戦\|52](../../../../assets/images/japanese/kanjivg/06226.svg) | セン | たたかう | **CHIẾN** | Chiến đấu, thi đấu | 挑戦, 戦争 |
+| **析** | ![析\|52](../../../../assets/images/japanese/kanjivg/06790.svg) | セキ | — | **TÍCH** | Phân tích, tách ra | 分析 |
+| **責** | ![責\|52](../../../../assets/images/japanese/kanjivg/08cac.svg) | セキ | せめる | **TRÁCH** | Trách nhiệm, trách móc | 責任, 責める |
+| **況** | ![況\|52](../../../../assets/images/japanese/kanjivg/06cc1.svg) | キョウ | — | **HUỐNG** | Tình trạng, hoàn cảnh | 状況, 不況 |
+| **失** | ![失\|52](../../../../assets/images/japanese/kanjivg/05931.svg) | シツ | うしなう | **THẤT** | Mất, thất bại | 失敗, 失う |
+| **完** | ![完\|52](../../../../assets/images/japanese/kanjivg/05b8c.svg) | カン | — | **HOÀN** | Hoàn thành, trọn vẹn | 完璧, 完成 |
+| **勇** | ![勇\|52](../../../../assets/images/japanese/kanjivg/052c7.svg) | ユウ | いさむ | **DŨNG** | Dũng cảm | 勇気 |
 
 ---
 
-## Bước 3: Ngữ pháp N3 cốt lõi (Ch.11), Phân biệt sắc thái & Drill (40p)
+## Bước 3: Ngữ pháp N3 cốt lõi (Ch.11), Phân biệt sắc thái & Drill (35p)
 
 ### 1. `～わけだ` (Thảo nào… / Có nghĩa là… — Kết luận đương nhiên)
 - **Cấu trúc:** `Thể thông thường` (`Aな + な` / `N + な・の`) + `わけだ`
@@ -123,7 +123,7 @@ Gần đây, tôi cũng mắc một sai lầm lớn trong công việc và có l
 ### 2. `～わけではない` (Không hẳn là… — Phủ định một phần)
 - **Cấu trúc:** `Thể thông thường` (`Aな + な` / `N + の・な`) + `わけではない`
 - **Sắc thái:** Phủ định một cách mềm mỏng để tránh hiểu nhầm cực đoan ("không phải là hoàn toàn…"). Rất hay đi kèm cặp `～からといって～わけではない` (Không phải cứ… là…).
-- **Bẫy người Việt hay sai:** Nhầm `わけではない` (không hẳn là — vẫn có ngoại lệ) với `わけがない` (tuyệt đối không thể nào có chuyện đó — phủ định 100%).
+- **Bẫy người Việt hay sai:** Nhầm `わけではない` (phủ định 100%).
   - `高いからおいしいわけではない。` (Không phải cứ đắt là ngon).
   - `そんな高いものを買えるわけがない。` (Làm gì có chuyện mua nổi thứ đắt thế!).
 
@@ -160,7 +160,7 @@ Gần đây, tôi cũng mắc một sai lầm lớn trong công việc và có l
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 1. **Đọc hiểu Trung văn 400 chữ bấm giờ (35p):**
    - Hoàn thành trọn vẹn các bài đọc tại [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) với quy tắc 6 phút/bài (đọc câu hỏi trước → gạch từ nối `しかし / むしろ / つまり / わけではない` → chốt ý tác giả ở đoạn cuối).
@@ -187,9 +187,12 @@ Bài viết của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第6課「毎日、自炊してます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 204](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=204) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B06-01%5D_kiku1.mp3)

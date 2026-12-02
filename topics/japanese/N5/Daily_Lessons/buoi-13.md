@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Xả toàn bộ thẻ đến hạn của Tuần 2 (Bài 1–3, số đếm và 10 Kanji `一 → 十`).
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Đọc to câu tiếng Việt, tự nói tiếng Nhật trong vòng 5 giây (không nhìn sách) rồi mới mở đáp án kiểm tra.
@@ -146,7 +146,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (25p):** Mở file nghe Minna Bài 4 (Từ vựng + Mẫu câu + Ví dụ + Hội thoại). Nghe 1 lượt nhìn chữ, 2 lượt nhại theo đuổi sát tốc độ gốc (đặc biệt chú ý nhấn đúng `よじ・しちじ・くじ` và `ぷん・ふん`).
 - **Tập viết Kanji (15p):** Viết mỗi chữ `日・月・時・分` ra giấy 10 lần theo đúng thứ tự nét, miệng đọc to từ ghép (`日曜日・月曜日・何時・十分`).
@@ -167,9 +167,12 @@ Bài làm của tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第4課「東京に住んでいます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 101](../../../../local_oversized/irodori-starter-full.pdf#page=101) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B04-03%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Ôn sạch 100% thẻ đến hạn hôm nay (không bấm lướt, luôn đọc thành tiếng cả câu ví dụ).
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Nói to 5 câu ôn lại tính từ `い` và `な` (Ngày 21) trong vòng 3–5 giây mỗi câu, rồi mở đáp án kiểm tra.
@@ -145,7 +145,7 @@ Biến đổi / nối các gợi ý sau thành câu hoàn chỉnh:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - [ ] **Nghe & Shadowing (20p):** Nghe audio Hội thoại Bài 8 (Minna) + đọc đuổi theo đoạn hội thoại Bước 1 tối thiểu 5 lượt. Chú ý hạ giọng nhẹ ở chữ `が` và ngừng nửa nhịp trước vế sau.
 - [ ] **Đọc mở rộng *Tadoku Level 0* (25p):** Chọn **1 truyện Tadoku Level 0** (khoảng 10–15 trang tranh, ví dụ chủ đề đồ ăn hoặc đi dạo phố). Quy tắc Tadoku: **không tra từ điển giữa chừng**, nhìn tranh đoán nghĩa, đọc trôi chảy từ đầu đến cuối; đọc xong ghi lại 3 câu hay nhất.
@@ -168,9 +168,12 @@ Bài viết của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第7課「部屋が4つあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 182](../../../../local_oversized/irodori-starter-full.pdf#page=182) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B07-03%5D_kiku.mp3)

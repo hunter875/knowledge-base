@@ -48,7 +48,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Hãy đọc bài độc thoại chuẩn 3 phút (khoảng 360 chữ) dưới đây theo đúng cấu trúc **Vấn đề → Nguyên nhân → Giải pháp → Kết luận**. Đọc liền mạch 1 lượt không tra từ, sau đó gạch chân các từ nối dẫn dắt mạch nói.
 
@@ -86,7 +86,7 @@ Tất nhiên, ban đầu có thể sẽ thấy hơi bất tiện. Thế nhưng, 
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi cho bài Độc thoại Vấn đề – Giải pháp
 
@@ -112,18 +112,18 @@ Tất nhiên, ban đầu có thể sẽ thấy hơi bất tiện. Thế nhưng, 
 
 | Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **眠** | ![眠\|52](../../../../assets/images/japanese/kanjivg/07720.svg) | ミン / ねむ(る) | **MIÊN** | ngủ | 睡眠 (`sư-i-min`), 眠い (`nê-mư-i`) |
-| **調** | ![調\|52](../../../../assets/images/japanese/kanjivg/08abf.svg) | チョウ / しら(べる) | **ĐIỀU** | điều tra, điều chỉnh | 調査 (`chô:-sa`), 体調 (`ta-i-chô:`) |
-| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク / なお(す) | **TRỰC** | thẳng, trực tiếp, sửa | 直前 (`chô-kư-zên`), 正直 (`shô:-ji-ki`) |
-| **勘** | ![勘\|52](../../../../assets/images/japanese/kanjivg/052d8.svg) | カン | **KHÁM** | trực giác, phán đoán | 勘違い (`kan-chi-ga-i`), 勘定 (`kan-jô:`) |
-| **策** | ![策\|52](../../../../assets/images/japanese/kanjivg/07b56.svg) | サク | **SÁCH** | kế sách, biện pháp | 対策 (`ta-i-sa-kư`), 政策 (`sê:-sa-kư`) |
-| **防** | ![防\|52](../../../../assets/images/japanese/kanjivg/09632.svg) | ボウ / ふせ(ぐ) | **PHÒNG** | phòng thủ, ngăn ngừa | 予防 (`yô-bô:`), 防ぐ (`fư-sê-gư`) |
-| **効** | ![効\|52](../../../../assets/images/japanese/kanjivg/052b9.svg) | コウ / き(く) | **HIỆU** | hiệu quả, công hiệu | 効率 (`kô:-ri-tsư`), 効果 (`kô:-ka`) |
-| **率** | ![率\|52](../../../../assets/images/japanese/kanjivg/07387.svg) | リツ / ソツ | **SUẤT** | tỷ lệ, hiệu suất | 効率 (`kô:-ri-tsư`), 確率 (`ka-kư-ri-tsư`) |
+| **眠** | ![眠\|52](../../../../assets/images/japanese/kanjivg/07720.svg) | ミン / ねむ(る) | **MIÊN** | ngủ | 睡眠, 眠い |
+| **調** | ![調\|52](../../../../assets/images/japanese/kanjivg/08abf.svg) | チョウ / しら(べる) | **ĐIỀU** | điều tra, điều chỉnh | 調査, 体調 |
+| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク / なお(す) | **TRỰC** | thẳng, trực tiếp, sửa | 直前, 正直 |
+| **勘** | ![勘\|52](../../../../assets/images/japanese/kanjivg/052d8.svg) | カン | **KHÁM** | trực giác, phán đoán | 勘違い, 勘定 |
+| **策** | ![策\|52](../../../../assets/images/japanese/kanjivg/07b56.svg) | サク | **SÁCH** | kế sách, biện pháp | 対策, 政策 |
+| **防** | ![防\|52](../../../../assets/images/japanese/kanjivg/09632.svg) | ボウ / ふせ(ぐ) | **PHÒNG** | phòng thủ, ngăn ngừa | 予防, 防ぐ |
+| **効** | ![効\|52](../../../../assets/images/japanese/kanjivg/052b9.svg) | コウ / き(く) | **HIỆU** | hiệu quả, công hiệu | 効率, 効果 |
+| **率** | ![率\|52](../../../../assets/images/japanese/kanjivg/07387.svg) | リツ / ソツ | **SUẤT** | tỷ lệ, hiệu suất | 効率, 確率 |
 
 ---
 
-## Bước 3: Ngữ pháp / Chiến thuật Tổng ôn *Try! N3* & Drill (40p)
+## Bước 3: Ngữ pháp / Chiến thuật Tổng ôn *Try! N3* & Drill (35p)
 
 Tuần Kiểm tra Tháng 7 tập trung **hệ thống hóa 4 trục ngữ pháp xương sống** xuyên suốt *Try! N3* mà người học hay nhầm khi chuyển từ đọc sang nói/viết:
 
@@ -171,7 +171,7 @@ Tuần Kiểm tra Tháng 7 tập trung **hệ thống hóa 4 trục ngữ pháp 
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 - **Ngữ pháp hệ thống:** Rà soát lại toàn bộ các mẫu đã đánh dấu yếu trong [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md).
 - **Đọc hiểu:** Làm lại 1 bài trung văn ở [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) và tự tóm tắt lại bằng 3 câu (Vấn đề – Nguyên nhân – Kết luận).
@@ -197,9 +197,12 @@ Hãy chấm và phản hồi theo 4 mục:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第7課「たくさんの人と友だちになれればと思っています」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 229](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=229) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B07-01%5D_kiku1.mp3)
@@ -207,7 +210,7 @@ Hãy chấm và phản hồi theo 4 mục:
 
 ---
 
-## Bước 5: Cổng chốt tuần — Mini-Test 10 câu Kiểm tra Tháng 7 (30p)
+## Bước 5: Cổng chốt tuần — Mini-Test 10 câu Kiểm tra Tháng 7 (20p)
 
 Hoàn thành trọn vẹn 10 câu (không mở sách, mục tiêu **≥ 8/10 câu** để chốt *Try! N3* và mở khóa *Shinkanzen N3* tuần sau).
 

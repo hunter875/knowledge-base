@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ **Anki** đến hạn (ưu tiên nhóm từ vựng Bài 45).
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật (nói to trong 5 giây trước khi mở đáp án).
@@ -164,7 +164,7 @@ Chọn hoặc chia dạng đúng của động từ:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Nhắc lại (25p):** Nghe audio Minna Bài 46 (Bunkei, Reibun, Kaiwa), lặp lại mượt mà 3 lượt. Chú ý nối âm `たところ` và `たばかり`.
 - **Đọc & Tra cứu (15p):** Đọc kỹ phần Reibun Bài 46; nếu quên chia thể `て/た` của động từ nhóm 1–2–3, mở ngay [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
@@ -185,9 +185,12 @@ Bài làm của tôi:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第10課「どんな服を着て行けばいいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 280](../../../../local_oversized/irodori-elementary-2-full.pdf#page=280) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B10-01%5D_kiku1.mp3)

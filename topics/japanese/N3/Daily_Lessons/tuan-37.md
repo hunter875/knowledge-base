@@ -48,7 +48,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoản văn chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoản văn chuẩn N3 (20p)
 
 Đọc đoản văn chuẩn JLPT N3 (~260 chữ) dưới đây trong tối đa **2 phút 30 giây**, sau đó chọn đáp án cho câu hỏi đi kèm trước khi mở phần phân tích.
 
@@ -92,7 +92,7 @@ Nói tóm lại, ghi chép không đơn thuần là công cụ lưu trữ, mà c
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi chuyên trị Đoản văn *Shinkanzen Dokkai*
 
@@ -118,17 +118,17 @@ Nói tóm lại, ghi chép không đơn thuần là công cụ lưu trữ, mà c
 
 | Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **筆** | ![筆\|52](../../../../assets/images/japanese/kanjivg/07b46.svg) | ヒツ / ふで | **BÚT** | bút viết | 筆者 (`his-sha`), 鉛筆 (`ên-pi-tsư`) |
-| **録** | ![録\|52](../../../../assets/images/japanese/kanjivg/09332.svg) | ロク | **LỤC** | ghi chép | 記録 (`ki-rô-kư`), 登録 (`tô:-rô-kư`) |
-| **整** | ![整\|52](../../../../assets/images/japanese/kanjivg/06574.svg) | セイ / ととの(える) | **CHỈNH** | chỉnh đốn, sắp xếp | 整理 (`sê:-ri`), 調整 (`chô:-sê:`) |
-| **瞬** | ![瞬\|52](../../../../assets/images/japanese/kanjivg/077ac.svg) | シュン / またた(く) | **THUẤN** | chớp mắt, thoáng chốc | 瞬間 (`shưn-kan`) |
-| **単** | ![単\|52](../../../../assets/images/japanese/kanjivg/05358.svg) | タン | **ĐƠN** | đơn lẻ, đơn giản | 単なる (`tan-na-rư`), 簡単 (`kan-tan`) |
-| **逆** | ![逆\|52](../../../../assets/images/japanese/kanjivg/09006.svg) | ギャク / さか(らう) | **NGHỊCH** | ngược chiều, đảo ngược | 逆転 (`gia-kư-tên`), 逆 (`gia-kư`) |
-| **論** | ![論\|52](../../../../assets/images/japanese/kanjivg/08ad6.svg) | ロン | **LUẬN** | bàn luận, lý luận | 結論 (`kê-tsư-rôn`), 議論 (`gi-rôn`) |
+| **筆** | ![筆\|52](../../../../assets/images/japanese/kanjivg/07b46.svg) | ヒツ / ふで | **BÚT** | bút viết | 筆者 (`his-sha`), 鉛筆 |
+| **録** | ![録\|52](../../../../assets/images/japanese/kanjivg/09332.svg) | ロク | **LỤC** | ghi chép | 記録, 登録 |
+| **整** | ![整\|52](../../../../assets/images/japanese/kanjivg/06574.svg) | セイ / ととの(える) | **CHỈNH** | chỉnh đốn, sắp xếp | 整理, 調整 |
+| **瞬** | ![瞬\|52](../../../../assets/images/japanese/kanjivg/077ac.svg) | シュン / またた(く) | **THUẤN** | chớp mắt, thoáng chốc | 瞬間 |
+| **単** | ![単\|52](../../../../assets/images/japanese/kanjivg/05358.svg) | タン | **ĐƠN** | đơn lẻ, đơn giản | 単なる, 簡単 |
+| **逆** | ![逆\|52](../../../../assets/images/japanese/kanjivg/09006.svg) | ギャク / さか(らう) | **NGHỊCH** | ngược chiều, đảo ngược | 逆転, 逆 |
+| **論** | ![論\|52](../../../../assets/images/japanese/kanjivg/08ad6.svg) | ロン | **LUẬN** | bàn luận, lý luận | 結論, 議論 |
 
 ---
 
-## Bước 3: Chiến thuật Tìm Ý chính (`筆者の言いたいこと`) & Drill (40p)
+## Bước 3: Chiến thuật Tìm Ý chính (`筆者の言いたいこと`) & Drill (35p)
 
 ### 1. Bộ 3 Từ nối vàng chỉ thẳng vào đáp án
 - **`しかし / だが / ところが` (Đảo chiều):** 80% đoản văn JLPT N3 dùng mô-típ *"Nhiều người nghĩ A (`確かにAも〜`). **しかし**, thực ra là B"*. Đáp án luôn nằm **sau `しかし`**, không bao giờ nằm ở phần quan niệm thông thường phía trước!
@@ -178,7 +178,7 @@ Khi thấy các đuôi câu này, hãy **đóng khung ngay lập tức**:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 - **Ngữ pháp phục vụ Đọc hiểu:** Ôn lại các mẫu nối lập luận và phủ định một phần (`～わけではない`, `～だけでなく`) tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md).
 - **Đọc hiểu:** Mở [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md), lấy bút khoanh tròn toàn bộ từ nối `しかし / つまり / むしろ` rồi đoán ý chính trước khi đọc chi tiết.
@@ -198,9 +198,12 @@ Hãy giúp tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第11課「これは詐欺メールですよ」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 339](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=339) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B11-01%5D_kiku1.mp3)

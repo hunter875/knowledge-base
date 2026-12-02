@@ -48,7 +48,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Trung văn chuẩn N3 (~410 chữ) (25p)
+## Bước 1: Ngữ cảnh thật trước — Trung văn chuẩn N3 (~410 chữ) (20p)
 
 Đọc bài trung văn dưới đây trong tối đa **6 phút**. Trong lúc đọc, hãy **vẽ mũi tên** nối hai cụm in đậm (`それ`, `このような工夫`) về đúng nội dung gốc phía trước, sau đó trả lời 2 câu hỏi.
 
@@ -102,7 +102,7 @@ Không chỉ dựa vào sức mạnh ý chí, mà tận dụng khéo léo cơ ch
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi chuyên trị Trung văn N3
 
@@ -128,17 +128,17 @@ Không chỉ dựa vào sức mạnh ý chí, mà tận dụng khéo léo cơ ch
 
 | Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **局** | ![局\|52](../../../../assets/images/japanese/kanjivg/05c40.svg) | キョク | **CỤC** | cục diện, bưu cục | 結局 (`kêk-kiô-kư`), 郵便局 (`yư:-bin-kiô-kư`) |
-| **益** | ![益\|52](../../../../assets/images/japanese/kanjivg/076ca.svg) | エキ | **ÍCH** | lợi ích | 利益 (`ri-ê-ki`), 有益 (`yư:-ê-ki`) |
-| **性** | ![性\|52](../../../../assets/images/japanese/kanjivg/06027.svg) | セイ・ショウ | **TÍNH** | bản tính, giới tính | 性質 (`sê:-shi-tsư`), 可能性 (`ka-nô:-sê:`) |
-| **資** | ![資\|52](../../../../assets/images/japanese/kanjivg/08cc7.svg) | シ | **TƯ** | tư liệu, tư cách | 資格 (`shi-ka-kư`), 資料 (`shi-riô:`) |
-| **魅** | ![魅\|52](../../../../assets/images/japanese/kanjivg/09b45.svg) | ミ | **MỊ** | mê hoặc, cuốn hút | 魅力 (`mi-riô-kư`) |
-| **頼** | ![頼\|52](../../../../assets/images/japanese/kanjivg/0983c.svg) | ライ / たの(む)・たよ(る) | **LẠI** | nhờ cậy, dựa vào | 信頼 (`shin-ra-i`), 頼る (`ta-yô-rư`) |
-| **秘** | ![秘\|52](../../../../assets/images/japanese/kanjivg/079d8.svg) | ヒ / ひ(める) | **BÍ** | bí mật | 秘訣 (`hi-kê-tsư`), 秘密 (`hi-mi-tsư`) |
+| **局** | ![局\|52](../../../../assets/images/japanese/kanjivg/05c40.svg) | キョク | **CỤC** | cục diện, bưu cục | 結局, 郵便局 |
+| **益** | ![益\|52](../../../../assets/images/japanese/kanjivg/076ca.svg) | エキ | **ÍCH** | lợi ích | 利益, 有益 |
+| **性** | ![性\|52](../../../../assets/images/japanese/kanjivg/06027.svg) | セイ・ショウ | **TÍNH** | bản tính, giới tính | 性質, 可能性 |
+| **資** | ![資\|52](../../../../assets/images/japanese/kanjivg/08cc7.svg) | シ | **TƯ** | tư liệu, tư cách | 資格, 資料 |
+| **魅** | ![魅\|52](../../../../assets/images/japanese/kanjivg/09b45.svg) | ミ | **MỊ** | mê hoặc, cuốn hút | 魅力 |
+| **頼** | ![頼\|52](../../../../assets/images/japanese/kanjivg/0983c.svg) | ライ / たの(む)・たよ(る) | **LẠI** | nhờ cậy, dựa vào | 信頼, 頼る |
+| **秘** | ![秘\|52](../../../../assets/images/japanese/kanjivg/079d8.svg) | ヒ / ひ(める) | **BÍ** | bí mật | 秘訣, 秘密 |
 
 ---
 
-## Bước 3: Kỹ thuật Giải mã Từ chỉ thị & Lần dấu Chủ ngữ ẩn (40p)
+## Bước 3: Kỹ thuật Giải mã Từ chỉ thị & Lần dấu Chủ ngữ ẩn (35p)
 
 ### 1. Quy tắc vàng giải mã `これ・それ・あれ` trong Đọc hiểu
 - **Nguyên tắc tìm kiếm:** 95% nội dung của `これ / それ / この〜 / その〜` nằm ở **ngay câu trước đó** hoặc **ngay vế trước trong cùng một câu**. Không bao giờ đi tìm tít đoạn khác khi chưa kiểm tra câu liền kề!
@@ -176,7 +176,7 @@ Tiếng Nhật rất hay **lược bỏ chủ ngữ** khi chủ ngữ giữ nguy
 
 1. **b.** — Thay vào câu: "Việc không xem điện thoại trước khi ngủ là xu hướng tốt, nhưng thực tế lại khá khó" → khớp 100%.
 2. **b.** — `届けてくれた`: người thực hiện hành động là `親切な学生` (làm cho tôi).
-3. **a.** — `部長に〜注意された` (bị trưởng phòng nhắc) + `励ましてもらった` (được trưởng phòng động viên — chủ ngữ ẩn vẫn là tôi nhận sự động viên từ trưởng phòng).
+3. **a.** — `部長に〜注意された` (chủ ngữ ẩn vẫn là tôi nhận sự động viên từ trưởng phòng).
 4. **b.** — "Để vượt qua **cái nóng ẩm của mùa hè Nhật Bản**, từ xưa đã có nhiều cách sáng tạo".
 5. **b.** — `あれ` chỉ ký ức sâu đậm trong quá khứ (bánh mì bà tự nướng hồi nhỏ).
 6. **b.** — Cụm `このような〜` tóm gọn trực tiếp hành động vừa nêu ở câu liền trước.
@@ -185,7 +185,7 @@ Tiếng Nhật rất hay **lược bỏ chủ ngữ** khi chủ ngữ giữ nguy
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 - **Ngữ pháp hỗ trợ đọc câu dài:** Ôn lại các mẫu nối nguyên nhân/điều kiện/nhượng bộ trong [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) để tách vế câu 3–4 dòng cực nhanh.
 - **Đọc hiểu (Trọng tâm Tuần 38):** Làm trọn vẹn các bài trong [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) với quy tắc: **gạch dưới mọi từ chỉ thị + khoanh chủ ngữ chính**.
@@ -206,9 +206,12 @@ Hãy giúp tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第12課「救急車をお願いします」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 369](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=369) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B12-01%5D_kiku1.mp3)

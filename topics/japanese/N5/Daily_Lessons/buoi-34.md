@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Mở **Anki**, xử lý hết thẻ đến hạn của Ngày 33.
 - [ ] Đọc nhẩm lại bài vè thể `て` 3 lần, sau đó phản xạ 5 câu từ Ngày 33 trong 5 giây/câu:
@@ -89,7 +89,7 @@
 | 3 | すわります (I) | 座ります | **TOÀ** | ngồi | ここに すわって ください (mời ngồi ở đây) |
 | 4 | たちます (I) | 立ちます | **LẬP** | đứng | たって ください (hãy đứng lên) |
 | 5 | はいります (I) | 入ります | **NHẬP** | bước vào | きっさてんに はいります (vào quán cà phê) |
-| 6 | でます (II) | 出ます | **XUẤT** | đi ra | へやを でます (ra khỏi phòng) |
+| 6 | でます (II) | 出ます | **XUẤT** | — | へやを でます (ra khỏi phòng) |
 | 7 | コピーします (III) | — | — | photo, sao chép | しりょうを コピーします (photo tài liệu) |
 | 8 | じゅうしょ | 住所 | **TRÚ** | địa chỉ | じゅうしょを かきます (viết địa chỉ) |
 | 9 | ちず | 地図 | **ĐỊA** | bản đồ | ちずを みます (xem bản đồ) |
@@ -189,7 +189,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Thử thách Chia 50 động từ 3 vòng bấm giờ (25p):**
   - Vòng 1: Chia theo thứ tự 1 → 50, ghi lại thời gian.
@@ -210,9 +210,12 @@ Hãy làm bài test phản xạ tương tác với mình:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第10課「ホチキス貸してください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 260](../../../../local_oversized/irodori-starter-full.pdf#page=260) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B10-01%5D_kiku1.mp3)

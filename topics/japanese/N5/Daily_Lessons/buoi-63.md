@@ -64,9 +64,9 @@
 
 | Kỹ năng / Phần thi | Điểm tối đa | TB Đề 1–2 | Điểm Đề 03 | Điểm Đề 04 | Mục tiêu chặng giữa | Chiến thuật nâng điểm cho chặng sau |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Phần 1: Chữ Hán & Từ vựng** | 30đ | `___` | `___` | `___` | ≥ 24đ (8/10) | Gom nhóm từ trái nghĩa (`高い↔安い`, `広い↔狭い`, `乗る↔降りる`) và cặp tha–tự động từ hay ra trong phần điền từ. |
-| **Phần 2: Ngữ pháp & Đọc hiểu** | 40đ | `___` | `___` | `___` | ≥ 30đ (9/12) | Tập trung phân biệt trợ từ đi với phương tiện (`で`), điểm lên/xuống (`に乗る / を降りる`), điểm băng qua (`を歩く / を渡る`). |
-| **Phần 3: Nghe hiểu MP3** | 30đ | `___` | `___` | `___` | ≥ 22đ (6/8) | Chú ý các câu chỉ đường (bản đồ) và gọi món/mua sắm (giá tiền, số lượng, kích cỡ, màu sắc). Vẽ nhanh sơ đồ mũi tên ra giấy nháp! |
+| **Phần 1: Chữ Hán & Từ vựng** | — | `___` | `___` | `___` | ≥ 24đ (8/10) | Gom nhóm từ trái nghĩa (`高い↔安い`, `広い↔狭い`, `乗る↔降りる`) và cặp tha–tự động từ hay ra trong phần điền từ. |
+| **Phần 2: Ngữ pháp & Đọc hiểu** | — | `___` | `___` | `___` | ≥ 30đ (9/12) | Tập trung phân biệt trợ từ đi với phương tiện (`で`), điểm lên/xuống (`に乗る / を降りる`), điểm băng qua (`を歩く / を渡る`). |
+| **Phần 3: Nghe hiểu MP3** | — | `___` | `___` | `___` | ≥ 22đ (6/8) | Chú ý các câu chỉ đường (bản đồ) và gọi món/mua sắm (giá tiền, số lượng, kích cỡ, màu sắc). Vẽ nhanh sơ đồ mũi tên ra giấy nháp! |
 | **TỔNG ĐIỂM** | **100đ** | **`___`** | **`___`** | **`___`** | **≥ 76đ** | *Đang tiến rất gần mốc tốt nghiệp ≥ 80đ!* |
 
 ### Bảng trợ từ "tử huyệt" trong chủ đề Giao thông & Địa điểm (Đề 04)
@@ -99,6 +99,9 @@ Hãy kiểm tra khả năng giao tiếp của mình về 2 chủ đề của Đ�
 Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji. Bắt đầu câu hỏi số 1 ngay!
 ```
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

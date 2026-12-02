@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ đến hạn trên **Anki** (nhất là thẻ sai từ Tuần 16).
 - [ ] Nhắc lại nhanh cách chia **Thể ない** vì Nhóm I của Thể Bị động dùng chính gốc cột **あ** của Thể ない!
@@ -150,7 +150,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Hệ thống hóa (15p):** Đối chiếu bảng chia Thể Bị động ở Bước 2 với [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và đọc mục `に` vs `によって` trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md).
 - **Nghe & Nhại (25p):** Nghe audio Minna Bài 37 (Bunkei, Reibun, Kaiwa) 2 lượt, sau đó Shadowing 3 lượt (luyện phản xạ bật nhanh đuôi `～れました / ～られました / ～されました`).
@@ -174,9 +174,12 @@ Hãy kiểm tra kỹ:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第15課「熱があってのどが痛いんです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 312 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=312) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B15-03%5D_kiku1.mp3)

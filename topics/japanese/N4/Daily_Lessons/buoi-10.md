@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ Anki đến hạn (14 Tự động từ Bài 29 + 4 Kanji Ngày 81).
 - [ ] Nhẩm nhanh 4 động từ hỏng/vỡ/gãy/rách kèm danh từ mẫu: `いすが壊(こわ)れる`, `皿(さら)が割(わ)れる`, `傘(かさ)が折(お)れる`, `紙(かみ)が破(やぶ)れる`.
@@ -138,7 +138,7 @@ Chọn đáp án đúng nhất cho các tình huống sau:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Shadowing 20 phút (BẮT BUỘC):** Mở Audio phần Hội thoại (`会話`) Bài 29 Minna (tình huống quên đồ trên tàu). Chạy Shadowing đuổi theo tốc độ gốc 15 phút, 5 phút cuối tự ghi âm lại đoạn hội thoại báo mất đồ ở Bước 1.
 - **Luyện nói kể chuyện (25p):** Tự kể lại trong 60–90 giây về **một lần bạn lỡ làm hỏng đồ, đi nhầm đường hoặc để quên đồ quan trọng**. Yêu cầu bắt buộc:
@@ -160,9 +160,12 @@ Bài viết của tôi: [Dán bài viết vào đây]
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第6課「郵便局はどう行ったらいいですか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 131 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=131) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B06-05%5D_kiku1.mp3)

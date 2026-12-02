@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Xả toàn bộ thẻ Anki đến hạn** (chú ý các động từ Khiêm nhường ngữ mới nạp ở Ngày 123).
 - [ ] **Phản xạ 5 câu tổng hợp** (chuyển ngay sang Khiêm nhường ngữ trong 5 giây):
@@ -45,7 +45,7 @@
 
 ---
 
-## Bước 1: Nạp Từ vựng & Kanji chặng cuối Minna — Bài 50B (40p)
+## Bước 1: Nạp Từ vựng & Kanji chặng cuối Minna — Bài 50B (20p)
 
 ### 1.1. Từ vựng Bài 50B & Công sở hoàn thiện (15 từ)
 
@@ -77,7 +77,7 @@
 
 ---
 
-## Bước 2: Bảng Đối chiếu Toàn diện Tôn kính ngữ vs Khiêm nhường ngữ (50p)
+## Bước 2: Bảng Đối chiếu Toàn diện Tôn kính ngữ vs Khiêm nhường ngữ (45p)
 
 Đây là **bảng tổng kết quan trọng nhất của toàn bộ Minna II (Bài 49 & 50)**. Hãy nhìn ngang từng hàng để phân biệt rạch ròi: **ai là người làm hành động?**
 
@@ -110,7 +110,7 @@ Khi bạn gọi điện cho **khách hàng công ty khác (`外` — người ng
 
 ---
 
-## Bước 3: Bài tập Phân biệt Tôn kính vs Khiêm nhường (35p)
+## Bước 3: Bài tập Phân biệt Tôn kính vs Khiêm nhường (30p)
 
 Chọn đáp án đúng nhất cho 6 câu chuẩn đề thi JLPT N4:
 
@@ -141,7 +141,7 @@ Chọn đáp án đúng nhất cho 6 câu chuẩn đề thi JLPT N4:
 
 ---
 
-## Bước 4: Đọc hiểu & Nghe thực chiến — Tốt nghiệp 50 Bài Minna! (40p)
+## Bước 4: Đọc hiểu & Nghe thực chiến — Tốt nghiệp 50 Bài Minna! (75p)
 
 ### Bài đọc ngắn: Lời cảm ơn khi tốt nghiệp khóa học tiếng Nhật
 
@@ -169,7 +169,7 @@ Chọn đáp án đúng nhất cho 6 câu chuẩn đề thi JLPT N4:
 
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第16課「地震が来ても、あわてて動かないでください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 426](../../../../local_oversized/irodori-elementary-2-full.pdf#page=426) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B16-02%5D_kiku1.mp3)
@@ -177,7 +177,7 @@ Chọn đáp án đúng nhất cho 6 câu chuẩn đề thi JLPT N4:
 
 ---
 
-## Bước 5: Output Thực chiến + Cột mốc Hoàn tất 50 bài Minna! (30p)
+## Bước 5: Output Thực chiến + Cột mốc Hoàn tất 50 bài Minna! (15p)
 
 > 🎉 **CHÚC MỪNG CỘT MỐC LỚN!** Bạn đã chính thức hoàn thành toàn bộ **50 bài Minna no Nihongo I & II (N5 + N4)**! Từ ngày mai (Ngày 125), ta bước vào giai đoạn **Tổng ôn hệ thống & Chiến đấu 10 Đề thi thử N4**!
 
@@ -199,6 +199,9 @@ Hãy chấm bài phát biểu / hội thoại ngắn dưới đây của mình:
 ```
 
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

@@ -26,21 +26,21 @@
 <summary>Bấm xem 5 câu phản xạ tổng ôn Chương 1–6 (Việt → Nhật)</summary>
 
 1. **Tranh thủ lúc trời chưa tối, chúng ta về nhà thôi.**
-   → 暗くならないうちに、家に帰りましょう。*(Kư-ra-kư na-ra-na-i ư-chi ni, i-ê ni ka-ê-ri-ma-shô:.)*
+   → 暗くならないうちに、家に帰りましょう。
 2. **Đúng lúc đang gọi điện thoại thì pin hết sạch.**
-   → 電話をしている最中に、電池が切れてしまった。*(Đên-wa ô shi-tê i-rư sa-i-chư: ni, đên-chi ga ki-rê-tê shi-mat-ta.)*
+   → 電話をしている最中に、電池が切れてしまった。
 3. **Nhờ ngày nào cũng luyện nghe nên tôi đã nghe hiểu được tin tức.**
-   → 毎日リスニングを練習したおかげで、ニュースが聞き取れるようになった。*(Ma-i-ni-chi ri-sư-nin-gư ô rên-shư: shi-ta ô-ka-gê đê, nyư:-sư ga ki-ki-tô-rê-rư yô: ni nat-ta.)*
+   → 毎日リスニングを練習したおかげで、ニュースが聞き取れるようになった。
 4. **Cửa hàng này tuy giá hơi cao nhưng bù lại phục vụ rất chu đáo.**
-   → この店は値段が少し高いかわりに、サービスがとても丁寧だ。*(Kô-nô mi-sê wa nê-đan ga sư-kô-shi ta-ka-i ka-wa-ri ni, sa:-bi-sư ga tô-tê-mô tê:-nê: đa.)*
+   → この店は値段が少し高いかわりに、サービスがとても丁寧だ。
 5. **Bất chấp thời tiết xấu, rất nhiều người vẫn đến tham gia sự kiện.**
-   → 天気が悪いにもかかわらず、大勢の人がイベントに参加した。*(Tên-ki ga wa-rư-i ni mô ka-ka-wa-ra-zư, ô:-zê: nô hi-tô ga i-bên-tô ni san-ka shi-ta.)*
+   → 天気が悪いにもかかわらず、大勢の人がイベントに参加した。
 
 </details>
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc Trung văn chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc Trung văn chuẩn N3 (20p)
 
 Đây là bài đọc trung văn (~320 chữ) mô phỏng đúng độ dài và mật độ ngữ pháp của đề thi JLPT N3. Hãy bấm giờ **4 phút** để đọc hiểu ý chính trước khi mở đáp án phân tích.
 
@@ -73,7 +73,7 @@ Cuối cùng, không thể khẳng định một chiều cái nào ưu việt h�
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji dễ nhầm (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji dễ nhầm (40p)
 
 ### A. 16 từ & cụm từ cốt lõi trong Đọc hiểu Trung văn N3
 
@@ -100,18 +100,18 @@ Cuối cùng, không thể khẳng định một chiều cái nào ưu việt h�
 
 | Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Cặp dễ nhầm cần phân biệt |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **普** | ![普\|52](../../../../assets/images/japanese/kanjivg/0666e.svg) | フ | — | **PHỔ** | Phổ thông, rộng khắp | 普及 (fư-kyư:) ≠ 普通 (fư-tsư:) |
-| **及** | ![及\|52](../../../../assets/images/japanese/kanjivg/053ca.svg) | キュウ | およぶ | **CẬP** | Lan tới, đạt tới | 普及 (fư-kyư:) ≠ 吸収 (kyư:-shư:) |
-| **感** | ![感\|52](../../../../assets/images/japanese/kanjivg/0611f.svg) | カン | — | **CẢM** | Cảm nhận | 感覚 (kan-ka-kư) ≠ 感謝 (kan-sha) |
-| **覚** | ![覚\|52](../../../../assets/images/japanese/kanjivg/0899a.svg) | カク | おぼえる・さめる | **GIÁC** | Giác quan, ghi nhớ | 感覚 (kan-ka-kư) ≠ 覚悟 (ka-kư-gô) |
-| **優** | ![優\|52](../../../../assets/images/japanese/kanjivg/0512a.svg) | ユウ | やさしい・すぐれる | **ƯU** | Ưu việt, dịu dàng | 優れる (sư-gư-rê-rư) ≠ 優しい (ya-sa-shi-i) |
-| **局** | ![局\|52](../../../../assets/images/japanese/kanjivg/05c40.svg) | キョク | — | **CỤC** | Cục, kết cục | 結局 (kêk-kyô-kư) ≠ 郵便局 (yư:-bin-kyô-kư) |
-| **適** | ![適\|52](../../../../assets/images/japanese/kanjivg/09069.svg) | テキ | — | **THÍCH** | Thích hợp | 適切 (tê-ki-sê-tsư) ≠ 快適 (ka-i-tê-ki) |
-| **際** | ![際\|52](../../../../assets/images/japanese/kanjivg/0969b.svg) | サイ | きわ | **TẾ** | Dịp, thực tế | 実際 (jis-sa-i) ≠ 国際 (kô-kư-sa-i) |
+| **普** | ![普\|52](../../../../assets/images/japanese/kanjivg/0666e.svg) | フ | — | **PHỔ** | Phổ thông, rộng khắp | 普及 ≠ 普通 |
+| **及** | ![及\|52](../../../../assets/images/japanese/kanjivg/053ca.svg) | キュウ | およぶ | **CẬP** | Lan tới, đạt tới | 普及 ≠ 吸収 |
+| **感** | ![感\|52](../../../../assets/images/japanese/kanjivg/0611f.svg) | カン | — | **CẢM** | Cảm nhận | 感覚 ≠ 感謝 |
+| **覚** | ![覚\|52](../../../../assets/images/japanese/kanjivg/0899a.svg) | カク | おぼえる・さめる | **GIÁC** | Giác quan, ghi nhớ | 感覚 ≠ 覚悟 |
+| **優** | ![優\|52](../../../../assets/images/japanese/kanjivg/0512a.svg) | ユウ | やさしい・すぐれる | **ƯU** | Ưu việt, dịu dàng | 優れる ≠ 優しい |
+| **局** | ![局\|52](../../../../assets/images/japanese/kanjivg/05c40.svg) | キョク | — | **CỤC** | Cục, kết cục | 結局 ≠ 郵便局 |
+| **適** | ![適\|52](../../../../assets/images/japanese/kanjivg/09069.svg) | テキ | — | **THÍCH** | Thích hợp | 適切 ≠ 快適 |
+| **際** | ![際\|52](../../../../assets/images/japanese/kanjivg/0969b.svg) | サイ | きわ | **TẾ** | Dịp, thực tế | 実際 ≠ 国際 |
 
 ---
 
-## Bước 3: Hệ thống hóa Ngữ pháp Ch.1–6 & Drill bẫy tổng hợp (40p)
+## Bước 3: Hệ thống hóa Ngữ pháp Ch.1–6 & Drill bẫy tổng hợp (35p)
 
 ### Bảng so sánh nhanh 3 nhóm bẫy lớn nhất Tháng 6
 
@@ -144,7 +144,7 @@ Cuối cùng, không thể khẳng định một chiều cái nào ưu việt h�
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 1. **Kiểm tra 400 Kanji (30p):**
    - Dùng chế độ Custom Study trên Anki hoặc danh sách 400 Kanji N4–N3, kiểm tra ngẫu nhiên 50 chữ (đọc đúng âm + nghĩa trong 3 giây/chữ). Mục tiêu đạt **≥ 42/50**.
@@ -170,9 +170,12 @@ Bài viết của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第3課「引っ越しの準備はどうですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 109](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=109) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B03-01%5D_kiku1.mp3)
@@ -180,7 +183,7 @@ Bài viết của tôi:
 
 ---
 
-## Bước 5: Cổng chốt Tháng 6 — Mini-Test Tổng hợp & Đọc Trung văn 10 câu (25p)
+## Bước 5: Cổng chốt Tháng 6 — Mini-Test Tổng hợp & Đọc Trung văn 10 câu (20p)
 
 Làm nghiêm túc trong 25 phút không tra từ điển. Đạt **≥ 8/10 câu** là vượt ải Tháng 6 thành công!
 

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Xử lý hết 100% thẻ **Anki** đến hạn (kiểm tra kỹ các cặp tự động từ Bài 43: `増える・減る`, `上がる・下がる`, `切れる・取れる・落ちる`).
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật dưới đây trước khi mở đáp án.
@@ -139,7 +139,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe Irodori E2 Bài 3–4 (25p):** Nghe phần hội thoại về thời tiết các mùa và giới thiệu quán ăn ngon trong *Irodori Elementary 2*. Chú ý cách người Nhật khen đồ ăn/không gian quán bằng `～そう`.
 - **Nói (20p):** Tập miêu tả 1 mùa bạn thích nhất trong năm và 1 quán ăn bạn muốn rủ bạn đi (bắt buộc dùng `～そう`, `～くなさそう`, `～そうに`). Tham khảo mẫu tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
@@ -161,9 +161,12 @@ Hãy chấm đoạn văn miêu tả bức ảnh / quán ăn mình viết bên d�
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第6課「いろいろなところに行けて、よかったです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 170](../../../../local_oversized/irodori-elementary-2-full.pdf#page=170) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B06-01%5D_kaiwa.mp3)

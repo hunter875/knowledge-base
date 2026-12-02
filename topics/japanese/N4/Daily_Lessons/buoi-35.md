@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Xử lý hết thẻ **Anki** đến hạn (ưu tiên ôn lại `～ように` ở Bài 36 để chuẩn bị so sánh với `～ために` hôm nay).
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật dưới đây trước khi mở đáp án.
@@ -144,7 +144,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (25p):** Nghe audio Minna Bài 42. Tập đọc đuổi đoạn hội thoại Bước 1, nhấn rõ cụm `～ために` và `～のに`.
 - **Nói (20p):** Nhìn xung quanh bàn học của bạn, chọn 4 đồ vật (bút, điện thoại, từ điển, cốc...) và nói thành tiếng công dụng của chúng bằng `これは ～のに 使います / 便利です`. Tham khảo mẫu giao tiếp tại [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md).
@@ -166,9 +166,12 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第4課「しょうゆをつけないで食べてください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 113](../../../../local_oversized/irodori-elementary-2-full.pdf#page=113) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B04-01%5D_kiku1.mp3)

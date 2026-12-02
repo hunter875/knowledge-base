@@ -66,9 +66,9 @@
 
 | Kỹ năng / Phần thi | Tối đa | Đề 07 | Đề 08 | Đề 09 | Đề 10 | Ngưỡng đạt ổn định | Chiến thuật giữ vững phong độ ≥ 80% |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Phần 1: Chữ Hán & Từ vựng** | 30đ | `___` | `___` | `___` | `___` | ≥ 24đ (8/10) | Đọc thầm phát âm của cả 4 đáp án trước khi chọn để tránh bẫy 1 nét Kanji hoặc âm đục. |
-| **Phần 2: Ngữ pháp & Đọc hiểu** | 40đ | `___` | `___` | `___` | `___` | ≥ 32đ (10/12) | Kiểm tra kỹ **thể trước cấu trúc** (`〜前に` dùng `辞書形`, `〜あとで` dùng `た形`, `〜と思います` dùng thể thông thường, `〜たら` chia từ `た形`). |
-| **Phần 3: Nghe hiểu MP3** | 30đ | `___` | `___` | `___` | `___` | ≥ 24đ (6–7/8) | Giữ tập trung cao độ ở 2 câu cuối cùng (Phản xạ nhanh `即時応答`) — đây là 2 câu dễ gỡ điểm nhất nếu bắt đúng từ để hỏi. |
+| **Phần 1: Chữ Hán & Từ vựng** | — | `___` | `___` | `___` | `___` | ≥ 24đ (8/10) | Đọc thầm phát âm của cả 4 đáp án trước khi chọn để tránh bẫy 1 nét Kanji hoặc âm đục. |
+| **Phần 2: Ngữ pháp & Đọc hiểu** | — | `___` | `___` | `___` | `___` | ≥ 32đ (10/12) | Kiểm tra kỹ **thể trước cấu trúc** (`〜前に` dùng `辞書形`, `〜あとで` dùng `た形`, `〜と思います` dùng thể thông thường, `〜たら` chia từ `た形`). |
+| **Phần 3: Nghe hiểu MP3** | — | `___` | `___` | `___` | `___` | ≥ 24đ (6–7/8) | Giữ tập trung cao độ ở 2 câu cuối cùng (Phản xạ nhanh `即時応答`) — đây là 2 câu dễ gỡ điểm nhất nếu bắt đúng từ để hỏi. |
 | **TỔNG ĐIỂM** | **100đ** | **`___`** | **`___`** | **`___`** | **`___`** | **≥ 80đ x 3 đề** | *Nếu chưa đủ 3 đề ≥ 80đ: làm lại ngay 2 đề điểm thấp nhất sau 24 giờ!* |
 
 ### Bảng đối chiếu nhanh 6 cấu trúc "hay trộn lẫn nhất" ở Đề 07–10
@@ -104,6 +104,9 @@ Hãy giúp mình 2 phần:
 Lưu ý: Giải thích bằng tiếng Việt, KHÔNG dùng Romaji.
 ```
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

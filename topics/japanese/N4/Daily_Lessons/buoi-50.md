@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ **Anki** đến hạn (ưu tiên Bảng vàng Tôn kính ngữ Bài 49).
 - [ ] Phản xạ 5 câu Việt → Nhật dùng Tôn kính ngữ (nói to trong 5 giây/câu).
@@ -154,7 +154,7 @@ Chuyển các câu nói thông thường sau thành câu Tôn kính ngữ lịch
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Đọc *Irodori E2* Bài 7–8 (30p):** Học *Irodori Sơ cấp 2* Bài 7–8 (giao tiếp lịch sự nơi công sở, hỏi han, mời mọc, nhờ vả khách hàng/cấp trên). Shadowing ít nhất 2 đoạn hội thoại công sở.
 - **Nói Roleplay thực chiến (25p):** Mở [5 Roleplay N4](../07_Speaking/Roleplay/roleplay-n4-cong-so-va-doi-song.md), chọn 2 kịch bản (1: Đón khách hàng đến văn phòng; 2: Báo cáo và hỏi ý kiến Trưởng phòng) và nói thành tiếng hoàn chỉnh không nhìn kịch bản. Tra lại chia thể nếu cần tại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
@@ -173,9 +173,12 @@ Quy tắc:
 ```
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 2* — 第15課「会議室の電気がついたままでした」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 406](../../../../local_oversized/irodori-elementary-2-full.pdf#page=406) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E2 Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B15-03%5D_kiku1.mp3)

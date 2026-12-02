@@ -32,11 +32,11 @@
 <details>
 <summary><b>Xem đáp án 5 câu phản xạ (Bước 0)</b></summary>
 
-1. すみません、この空いている椅子、お借りしてもいいですか。(`sư-mi-ma-sên, kô-nô a-i-tê i-rư i-sư, ô-ka-ri shi-tê mô i: dê-sư ka`)
-2. 荷物が重いので、エレベーターのドアをちょっと押さえていてもらえますか。(`ni-mô-tsư ga ô-mô-i nô dê, ê-rê-bê:-ta: nô dô-a ô chôt-tô ô-sa-ê-tê i-tê mô-ra-ê-ma-sư ka`)
-3. すみません、エアコンが少し寒いんですが、温度を上げていただけませんか。(`sư-mi-ma-sên, ê-a-kôn ga sư-kô-shi sa-mư-i n dê-sư ga, ôn-dô ô a-gê-tê i-ta-da-kê-ma-sên ka`)
-4. **要するに**、外国語の勉強で一番大切なのは、毎日触れることだと思います。(`yô:-sư-rư ni, ga-i-kô-kư-gô nô bên-kiô: dê i-chi-ban ta-i-sê-tsư na nô wa, ma-i-ni-chi phư-rê-rư kô-tô da tô ô-mô-i-ma-sư`)
-5. よろしければ、ここで写真を撮ってもよろしいでしょうか。(`yô-rô-shi-kê-rê-ba, kô-kô dê sha-shin ô tôt-tê mô yô-rô-shi-i dê-shô:-ka`)
+1. すみません、この空いている椅子、お借りしてもいいですか。
+2. 荷物が重いので、エレベーターのドアをちょっと押さえていてもらえますか。
+3. すみません、エアコンが少し寒いんですが、温度を上げていただけませんか。
+4. **要するに**、外国語の勉強で一番大切なのは、毎日触れることだと思います。
+5. よろしければ、ここで写真を撮ってもよろしいでしょうか。
 
 </details>
 
@@ -61,7 +61,7 @@
 
 ### 1.2. Mẫu Dạng 4 (`発話表現` — Nhìn mũi tên & Chọn 1 câu mở lời)
 
-> **Mô tả tranh:** Bạn đang ở thư viện (người lạ ngồi đối diện). Bạn muốn mượn bút của nhân viên quầy lễ tân? Không — trong tranh có một người khách lạ đang đứng che mất bảng giờ tàu (`時刻表`), mũi tên chỉ vào **BẠN** muốn xem bảng giờ tàu đó.
+> **Mô tả tranh:** Bạn đang ở thư viện (trong tranh có một người khách lạ đang đứng che mất bảng giờ tàu (`時刻表`), mũi tên chỉ vào **BẠN** muốn xem bảng giờ tàu đó.
 >
 > **3 phương án băng đọc:**
 > 1. すみません、ちょっとそこをどいてください。(Nói thẳng "tránh ra đi" → **Quá thô lỗ, LOẠI**)
@@ -191,7 +191,7 @@ Chọn đáp án đúng nhất cho từng tình huống (bấm giờ **5 phút**
 
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第16課「いい写真がたくさん撮れました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 521](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=521) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B16-03%5D_kiku1.mp3)

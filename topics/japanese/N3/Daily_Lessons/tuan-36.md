@@ -48,7 +48,7 @@
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc bài viết tự phản chiếu về phương pháp học tập (~340 chữ) dưới đây — một bài tổng hợp mật độ cao các mẫu *Shinkanzen N3* Phần 1–3.
 
@@ -85,7 +85,7 @@ Giả sử có dùng sách tham khảo tốt đến đâu đi nữa, nếu khôn
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & 8 Cặp Kanji dễ nhầm mốc 520 chữ (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & 8 Cặp Kanji dễ nhầm mốc 520 chữ (40p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi cho ôn thi & phân tích lỗi
 
@@ -111,18 +111,18 @@ Giả sử có dùng sách tham khảo tốt đến đâu đi nữa, nếu khôn
 
 | Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Cặp dễ nhầm & Mẹo phân biệt |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **末** | ![末\|52](../../../../assets/images/japanese/kanjivg/0672b.svg) | マツ / すえ | **MẠT** | cuối, ngọn | Nét ngang trên **dài hơn** (週末 `shư:-ma-tsư`) ≠ **未** |
+| **末** | ![末\|52](../../../../assets/images/japanese/kanjivg/0672b.svg) | マツ / すえ | **MẠT** | cuối, ngọn | Nét ngang trên **dài hơn** ≠ **未** |
 | **未** | ![未\|52](../../../../assets/images/japanese/kanjivg/0672a.svg) | ミ | **VỊ** | chưa | Nét ngang trên **ngắn hơn** (未満 `mi-man`, 未来 `mi-ra-i`) |
-| **待** | ![待\|52](../../../../assets/images/japanese/kanjivg/05f85.svg) | タイ / ま(つ) | **ĐÃI** | chờ đợi | Bộ nhân kép `彳` (期待 `ki-ta-i`, 待つ `ma-tsư`) ≠ **持** |
+| **待** | ![待\|52](../../../../assets/images/japanese/kanjivg/05f85.svg) | タイ / ま(つ) | **ĐÃI** | chờ đợi | Bộ nhân kép `彳` ≠ **持** |
 | **持** | ![持\|52](../../../../assets/images/japanese/kanjivg/06301.svg) | ジ / も(つ) | **TRÌ** | cầm, mang | Bộ thủ `扌` — tay cầm (気持ち `ki-mô-chi`) |
 | **適** | ![適\|52](../../../../assets/images/japanese/kanjivg/09069.svg) | テキ | **THÍCH** | thích hợp | Bên trong là `商` biến thể (適切 `tê-ki-sê-tsư`) ≠ **摘** |
 | **摘** | ![摘\|52](../../../../assets/images/japanese/kanjivg/06458.svg) | テキ / つ(む) | **TRÍCH** | hái, chỉ ra | Bộ thủ `扌` — tay chỉ ra (指摘 `shi-tê-ki`) |
-| **復** | ![復\|52](../../../../assets/images/japanese/kanjivg/05fa9.svg) | フク | **PHỤC** | lặp lại, khôi phục | Bộ nhân kép `彳` (復習 `fư-kư-shư:`, 回復 `ka-i-fư-kư`) ≠ **腹** |
-| **腹** | ![腹\|52](../../../../assets/images/japanese/kanjivg/08179.svg) | フク / はら | **PHỤC** | bụng | Bộ nguyệt/nhục `月` — cơ thể (空腹 `kư:-fư-kư`, お腹 `ô-na-ka`) |
+| **復** | ![復\|52](../../../../assets/images/japanese/kanjivg/05fa9.svg) | フク | **PHỤC** | lặp lại, khôi phục | Bộ nhân kép `彳` ≠ **腹** |
+| **腹** | ![腹\|52](../../../../assets/images/japanese/kanjivg/08179.svg) | フク / はら | **PHỤC** | bụng | Bộ nguyệt/nhục `月` — cơ thể |
 
 ---
 
-## Bước 3: Bảng Phân biệt 4 Cặp Mẫu Gần Nghĩa *Shinkanzen* & Drill (40p)
+## Bước 3: Bảng Phân biệt 4 Cặp Mẫu Gần Nghĩa *Shinkanzen* & Drill (35p)
 
 Đây là **4 cặp bẫy xuất hiện với tần suất cao nhất** trong đề thi JLPT N3:
 
@@ -162,7 +162,7 @@ Giả sử có dùng sách tham khảo tốt đến đâu đi nữa, nếu khôn
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 - **Ngữ pháp hệ thống:** Đánh dấu hoàn thành các mẫu đã vững trong [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md).
 - **Đọc hiểu:** Làm nốt bài còn lại trong [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md) để làm nóng não trước khi vào *Shinkanzen Dokkai* Tuần 37.
@@ -185,9 +185,12 @@ Hãy giúp tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第10課「どうやって日本語を勉強してる？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 312](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=312) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B10-03%5D_kiku1.mp3)
@@ -195,7 +198,7 @@ Hãy giúp tôi:
 
 ---
 
-## Bước 5: Cổng chốt tuần — Mini-Test 10 câu Kiểm tra Tháng 8 (30p)
+## Bước 5: Cổng chốt tuần — Mini-Test 10 câu Kiểm tra Tháng 8 (20p)
 
 Hoàn thành trọn vẹn 10 câu không xem tài liệu (mục tiêu **≥ 8/10** để chốt *Shinkanzen Bunpou* và bước sang *Shinkanzen Dokkai* Tuần 37).
 

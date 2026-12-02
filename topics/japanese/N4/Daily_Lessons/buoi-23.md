@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Ôn hết thẻ đến hạn trên **Anki** (nhất là thẻ phân biệt `と・ば・たら・なら`).
 - [ ] Nhắc lại nhanh cách chia **Thể Khả năng (`可能形`)** vì Bài 36 dùng thể khả năng rất nhiều! (Xem lại [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) nếu quên).
@@ -142,7 +142,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Ngữ pháp (15p):** Xem lại mục phân biệt `ようにする` vs `ようになる` trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md) và kiểm tra cách chia thể khả năng trong [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md).
 - **Nghe & Nhại (25p):** Nghe audio Minna Bài 36 (Bunkei, Reibun, Kaiwa) 2 lượt, sau đó Shadowing 3 lượt (chú ý nối âm tự nhiên ở `～れるようになりました` và `～ないようにしています`).
@@ -169,9 +169,12 @@ Hãy kiểm tra kỹ:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第14課「休みを取ってもいいでしょうか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 290 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=290) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B14-01%5D_kiku1.mp3)

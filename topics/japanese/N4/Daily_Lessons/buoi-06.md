@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành 100% thẻ Anki đến hạn của cả Tuần 13 (không để tồn đọng sang Tuần 14).
 - [ ] Nhẩm lại 5 mẫu ngữ pháp đinh của Tuần 13: `～んです`, `～ていただけませんか`, `～たらいいですか`, `可能形(かのうけい)` (`見(み)えます・聞(き)こえます`), và `しか～ない`.
@@ -127,7 +127,7 @@ Chọn đáp án hoặc điền dạng đúng:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Đọc mở rộng *Tadoku Level 1* (30p):** Chọn 2 truyện ngắn trình độ *Tadoku Level 1* (miễn phí trên tadoku.org). Quy tắc đọc mở rộng: **KHÔNG tra từ điển từng chữ**, đọc lướt theo tranh và ngữ cảnh để cảm nhận mạch tiếng Nhật tự nhiên.
 - **Tự kiểm tra Bài 26–27 (25p):** Làm lại toàn bộ các câu sai trong sách Bài tập Minna Bài 26 & 27. Đối chiếu lại các điểm ngữ pháp dễ nhầm trong [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md), [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md) và [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md).
@@ -144,9 +144,12 @@ Hãy tạo cho tôi một bài kiểm tra ngắn 10 câu (5 câu trắc nghiệm
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Elementary 1* — 第4課「昨日はすごい雨でしたね」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 100 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=100) để xem transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori E1 Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B04-03%5D_kiku1.mp3)

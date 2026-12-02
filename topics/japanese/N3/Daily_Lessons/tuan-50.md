@@ -8,7 +8,7 @@
 
 ## Lịch trình Thực chiến Tuần 50 (4 tiếng/ngày · Thứ 2 → Thứ 7 · Chủ Nhật nghỉ phục hồi)
 
-| Ngày | Phiên 1 (120 phút — Sáng/Trưa) | Phiên 2 (120 phút — Tối) |
+| Ngày | Phiên 1 (Tối) |
 | :---: | :--- | :--- |
 | **Thứ 2** | Xả Anki (25p) + Rà soát Cặp Kanji #01 → #12 (phân biệt bộ thủ & cách đọc) (95p) | Đọc lướt 2 bài Trung văn N3 bắt chữ Hán nhanh (60p) + Shadowing 30p + Ôn nhanh (30p) |
 | **Thứ 3** | Xả Anki (25p) + Rà soát Cặp Kanji #13 → #24 + Tự kiểm tra viết tay/nhận mặt (95p) | Luyện Đọc – Nghe các câu từng mất điểm vì nhầm chữ Hán/âm gần giống (120p) |
@@ -27,15 +27,15 @@
 <details>
 <summary>Xem đáp án</summary>
 
-- `待つ` (`まつ` — `ma-tsư`): **chờ đợi** (bộ Xích `彳` — bước chân).
-- `持つ` (`もつ` — `mô-tsư`): **cầm, nắm, mang** (bộ Thủ `扌` — bàn tay).
+- `待つ`: **chờ đợi** (bộ Xích `彳` — bước chân).
+- `持つ` (bàn tay).
 </details>
 
 2. **Phản xạ 2:** Phân biệt `特` và `持` trong `特別` và `気持ち`?
 <details>
 <summary>Xem đáp án</summary>
 
-- `特別` (`とくべつ` — `tô-kư-bê-tsư`): **đặc biệt** (bộ Ngưu `牜`).
+- `特別`: **đặc biệt** (bộ Ngưu `牜`).
 - `気持ち` (`きもち` — `ki-mô-chi`): **tâm trạng, cảm giác** (bộ Thủ `扌`).
 </details>
 
@@ -43,24 +43,24 @@
 <details>
 <summary>Xem đáp án</summary>
 
-- `未来` (`みらい` — `mi-ra-i`): **tương lai** (`未` nét ngang **trên ngắn hơn** — "chưa tới").
-- `週末` (`しゅうまつ` — `shư:-ma-tsư`): **cuối tuần** (`末` nét ngang **trên dài hơn** — "cuối cùng").
+- `未来` ("chưa tới").
+- `週末`: **cuối tuần** (`末` nét ngang **trên dài hơn** — "cuối cùng").
 </details>
 
 4. **Phản xạ 4:** Phân biệt `晴れる` và `素晴らしい`?
 <details>
 <summary>Xem đáp án</summary>
 
-- `晴れる` (`はれる` — `ha-rê-rư`): **trời quang, nắng đẹp** (có bộ Nhật `日` — mặt trời).
-- `素晴らしい` (`すばらしい` — `sư-ba-ra-shi:`): **tuyệt vời** (chữ `素`).
+- `晴れる` (mặt trời).
+- `素晴らしい`: **tuyệt vời** (chữ `素`).
 </details>
 
 5. **Phản xạ 5:** Phân biệt `貸す` và `借りる` (cặp hay lộn ngược nhất khi đi thi)?
 <details>
 <summary>Xem đáp án</summary>
 
-- `貸す` (`かす` — `ka-sư`): **cho mượn** (bên trên là chữ `代`, bên dưới là `貝` tiền).
-- `借りる` (`かりる` — `ka-ri-rư`): **đi mượn** (có bộ Nhân đứng `亻` — người đi vay mượn).
+- `貸す`: **cho mượn** (bên trên là chữ `代`, bên dưới là `貝` tiền).
+- `借りる`: **đi mượn** (người đi vay mượn).
 </details>
 
 ---
@@ -93,13 +93,13 @@
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
 | **末 / 未** | ![末\|52](../../../../assets/images/japanese/kanjivg/0672b.svg) | **MẠT** | cuối tuần | **未来** (`みらい` · `mi-ra-i`) | tương lai | Nét trên dài = Cuối (`末`); nét trên ngắn = Chưa (`未`) |
 | **待 / 持** | ![待\|52](../../../../assets/images/japanese/kanjivg/05f85.svg) | **ĐÃI** | kỳ vọng | **維持** (`いじ` · `i-ji`) | duy trì | `彳` đi chờ (`待`) · `扌` tay giữ (`持`) |
-| **買 / 売** | ![買\|52](../../../../assets/images/japanese/kanjivg/08cb7.svg) | **MÃI** | mua sắm | **発売** (`はつばい` · `ha-tsư-ba-i`) | mở bán | `買` có lưới/tiền (`罒+貝`) · `売` có `士` trên đầu |
+| **買 / 売** | ![買\|52](../../../../assets/images/japanese/kanjivg/08cb7.svg) | **MÃI** | mua sắm | **発売** | mở bán | `買` có lưới/tiền (`罒+貝`) · `売` có `士` trên đầu |
 | **決 / 快** | ![決\|52](../../../../assets/images/japanese/kanjivg/06c7a.svg) | **QUYẾT** | quyết định | **快適** (`かいてき` · `ka-i-tê-ki`) | thoải mái | `氵` nước chảy dứt khoát (`決`) · `忄` tâm vui vẻ (`快`) |
 | **晴 / 精** | ![晴\|52](../../../../assets/images/japanese/kanjivg/06674.svg) | **TẠNH** | trời nắng | **精神** (`せいしん` · `sê-i-shin`) | tinh thần | `日` mặt trời (`晴`) · `米` hạt gạo nuôi tinh thần (`精`) |
 | **活 / 話** | ![活\|52](../../../../assets/images/japanese/kanjivg/06d3b.svg) | **HOẠT** | sinh hoạt | **会話** (`かいわ` · `ka-i-wa`) | hội thoại | `氵` nước duy trì sự sống (`活`) · `言` lời nói (`話`) |
 | **洗 / 先** | ![洗\|52](../../../../assets/images/japanese/kanjivg/06d17.svg) | **TẨY** | giặt giũ | **先生** (`せんせい` · `sên-sê-i`) | giáo viên | `洗` có bộ Thủy `氵` (giặt cần nước) |
 | **軽 / 経** | ![軽\|52](../../../../assets/images/japanese/kanjivg/08efd.svg) | **KHINH** | thoải mái, nhẹ nhàng | **経験** (`けいけん` · `kê-i-kên`) | kinh nghiệm | `車` xe nhẹ (`軽`) · `糸` sợi chỉ xuyên suốt (`経`) |
-| **特 / 時** | ![特\|52](../../../../assets/images/japanese/kanjivg/07279.svg) | **ĐẶC** | đặc trưng | **時代** (`じだい` · `ji-đa-i`) | thời đại | `牜` con trâu khác biệt (`特`) · `日` mặt trời đếm giờ (`時`) |
+| **特 / 時** | ![特\|52](../../../../assets/images/japanese/kanjivg/07279.svg) | **ĐẶC** | đặc trưng | **時代** | thời đại | `牜` con trâu khác biệt (`特`) · `日` mặt trời đếm giờ (`時`) |
 | **冷 / 令** | ![冷\|52](../../../../assets/images/japanese/kanjivg/051b7.svg) | **LẠNH** | làm lạnh | **命令** (`めいれい` · `mê-i-rê-i`) | mệnh lệnh | `冫` băng đá (`冷`) — thêm 2 chấm băng là lạnh! |
 
 ---
@@ -127,6 +127,9 @@ Hãy ra cho mình một bài kiểm tra nhanh gồm 10 câu (5 câu chọn cách
 - Sau khi mình trả lời xong, chấm điểm, chỉ ra mẹo bộ thủ cho những câu mình sai và cho mình câu ví dụ gắn với từ đó.
 ```
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 
@@ -156,7 +159,7 @@ Hãy ra cho mình một bài kiểm tra nhanh gồm 10 câu (5 câu chọn cách
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **B. りょこう / りょうり** (`riô-kô:` không có trường âm ở `りょ` · `riô:-ri` có trường âm ở `りょう`).
+- **Đáp án đúng:** **B. りょこう / りょうり**.
 </details>
 
 3. **Tử huyệt 3 (Bẫy âm ngắt & âm đục):** Cách đọc đúng của `出発` (xuất phát) là?
@@ -164,7 +167,7 @@ Hãy ra cho mình một bài kiểm tra nhanh gồm 10 câu (5 câu chọn cách
 <details>
 <summary>Xem đáp án & phân tích bẫy</summary>
 
-- **Đáp án đúng:** **B. しゅっぱつ** (`shưp-pa-tsư` — xuất phát).
+- **Đáp án đúng:** **B. しゅっぱつ**.
 </details>
 
 4. **Tử huyệt 4 (Cặp chữ Hán gần nghĩa):** 友達に本を（　　　）ので、来週返さなければならない。

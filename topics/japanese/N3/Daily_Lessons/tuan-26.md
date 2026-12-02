@@ -26,21 +26,21 @@
 <summary>Bấm xem 5 câu phản xạ ôn bài cũ (Việt → Nhật)</summary>
 
 1. **Hãy ăn lúc súp còn nóng nhé.**
-   → スープが温かいうちに食べてくださいね。*(Sư:-pư ga a-ta-ta-ka-i ư-chi ni ta-bê-tê kư-đa-sa-i nê.)*
+   → スープが温かいうちに食べてくださいね。
 2. **Đúng lúc đang làm bài kiểm tra thì bụng tôi đau lên.**
-   → テストを受けている最中に、おなかが痛くなってしまった。*(Tê-sư-tô ô ư-kê-tê i-rư sa-i-chư: ni, ô-na-ka ga i-ta-kư nat-tê shi-mat-ta.)*
+   → テストを受けている最中に、おなかが痛くなってしまった。
 3. **Tiếng Nhật càng học càng thấy thú vị.**
-   → 日本語は勉強すればするほど、面白くなります。*(Ni-hôn-gô wa bên-kyô: sư-rê-ba sư-rư hô-đô, ô-mô-shi-rô-kư na-ri-ma-sư.)*
+   → 日本語は勉強すればするほど、面白くなります。
 4. **Hôm qua tôi mệt đến mức về đến nhà là ngủ ngay.**
-   → 昨日は家に帰ってすぐ寝てしまうほど疲れていた。*(Ki-nô: wa i-ê ni ka-êt-tê sư-gư nê-tê shi-ma-ư hô-đô tsư-ka-rê-tê i-ta.)*
+   → 昨日は家に帰ってすぐ寝てしまうほど疲れていた。
 5. **Anh ấy mới vừa mua xe hơi tháng trước thôi.**
-   → 彼は先月車を買ったばかりです。*(Ka-rê wa sên-gê-tsư kư-rư-ma ô kat-ta ba-ka-ri đê-sư.)*
+   → 彼は先月車を買ったばかりです。
 
 </details>
 
 ---
 
-## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (25p)
+## Bước 1: Ngữ cảnh thật trước — Đoạn đọc / Hội thoại chuẩn N3 (20p)
 
 Đọc toàn bộ đoạn văn sau **2 lần** trước khi xem bản dịch. Chú ý cách tác giả ghép các cặp nguyên nhân tốt/xấu và cấu trúc đánh đổi (`かわりに`).
 
@@ -75,7 +75,7 @@ Dù vậy, làm việc tại nhà vẫn có sức hút lớn. Đổi lại cho v
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (40p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 26 (*Tango N3* + *Try! N3* Ch.3–4)
 
@@ -102,18 +102,18 @@ Dù vậy, làm việc tại nhà vẫn có sức hút lớn. Đổi lại cho v
 
 | Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :---: | :--- | :--- | :--- | :--- | :--- |
-| **認** | ![認\|52](../../../../assets/images/japanese/kanjivg/08a8d.svg) | ニン | みとめる | **NHẬN** | Thừa nhận, xác nhận | 確認 (ka-kư-nin), 認める (mi-tô-mê-rư) |
-| **勤** | ![勤\|52](../../../../assets/images/japanese/kanjivg/052e4.svg) | キン | つとめる | **CẦN** | Làm việc, công sở | 通勤 (tsư:-kin), 出勤 (shưk-kin) |
-| **余** | ![余\|52](../../../../assets/images/japanese/kanjivg/04f59.svg) | ヨ | あまる・あます | **DƯ** | Thừa, dư ra | 余裕 (yô-yư:), 余る (a-ma-rư) |
-| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク・ジキ | なおす・ただちに | **TRỰC** | Trực tiếp, sửa thẳng | 直接 (chô-kư-sê-tsư), 正直 (shô:-ji-ki) |
-| **誤** | ![誤\|52](../../../../assets/images/japanese/kanjivg/08aa4.svg) | ゴ | あやまる | **NGỘ** | Sai sót, nhầm lẫn | 誤解 (gô-ka-i), 誤り (a-ya-ma-ri) |
-| **影** | ![影\|52](../../../../assets/images/japanese/kanjivg/05f71.svg) | エイ | かげ | **ẢNH** | Bóng, ảnh hưởng | 影響 (ê:-kyô:), 撮影 (sa-tsư-ê:) |
-| **響** | ![響\|52](../../../../assets/images/japanese/kanjivg/097ff.svg) | キョウ | ひびく | **HƯỞNG** | Vang vọng, ảnh hưởng | 影響 (ê:-kyô:), 響く (hi-bi-kư) |
-| **比** | ![比\|52](../../../../assets/images/japanese/kanjivg/06bd4.svg) | ヒ | くらべる | **TỶ** | So sánh, tỷ lệ | 比較 (hi-ka-kư), 比べる (kư-ra-bê-rư) |
+| **認** | ![認\|52](../../../../assets/images/japanese/kanjivg/08a8d.svg) | ニン | みとめる | **NHẬN** | Thừa nhận, xác nhận | 確認, 認める |
+| **勤** | ![勤\|52](../../../../assets/images/japanese/kanjivg/052e4.svg) | キン | つとめる | **CẦN** | Làm việc, công sở | 通勤, 出勤 |
+| **余** | ![余\|52](../../../../assets/images/japanese/kanjivg/04f59.svg) | ヨ | あまる・あます | **DƯ** | Thừa, dư ra | 余裕, 余る |
+| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク・ジキ | なおす・ただちに | **TRỰC** | Trực tiếp, sửa thẳng | 直接, 正直 |
+| **誤** | ![誤\|52](../../../../assets/images/japanese/kanjivg/08aa4.svg) | ゴ | あやまる | **NGỘ** | Sai sót, nhầm lẫn | 誤解, 誤り |
+| **影** | ![影\|52](../../../../assets/images/japanese/kanjivg/05f71.svg) | エイ | かげ | **ẢNH** | Bóng, ảnh hưởng | 影響, 撮影 |
+| **響** | ![響\|52](../../../../assets/images/japanese/kanjivg/097ff.svg) | キョウ | ひびく | **HƯỞNG** | Vang vọng, ảnh hưởng | 影響, 響く |
+| **比** | ![比\|52](../../../../assets/images/japanese/kanjivg/06bd4.svg) | ヒ | くらべる | **TỶ** | So sánh, tỷ lệ | 比較, 比べる |
 
 ---
 
-## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (40p)
+## Bước 3: Ngữ pháp N3 cốt lõi, Phân biệt sắc thái & Drill (35p)
 
 ### 1. `～おかげで` vs `～せいで` (Nhờ vào… vs Tại vì…)
 - **Cấu trúc:** `Thể thông thường` (`Aな + な` / `N + の`) + `おかげで（おかげだ）` / `せいで（せいだ）`
@@ -163,10 +163,10 @@ Dù vậy, làm việc tại nhà vẫn có sức hút lớn. Đổi lại cho v
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (65p)
 
 1. **Đọc hiểu & Ngữ pháp (35p):**
-   - Đọc 1 bài **NHK News Web Easy** mỗi ngày, khoanh tròn tất cả các cụm chỉ nguyên nhân (`ため`, `によって`, `せいで`, `おかげで`).
+   - Đọc 1 bài **NHK News Web Easy** *(Thay thế Offline không cần NHK: dùng bài đọc trong [doc-hieu-n3-trung-van.md](../05_Reading/doc-hieu-n3-trung-van.md) & PDF Irodori Pre-Intermediate trong vault)* mỗi ngày, khoanh tròn tất cả các cụm chỉ nguyên nhân (`ため`, `によって`, `せいで`, `おかげで`).
    - Ôn hệ thống mẫu câu tại [35 Mẫu Ngữ pháp N3](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md) và làm 1 bài đọc ngắn tại [3 Bài Đọc Trung văn](../05_Reading/doc-hieu-n3-trung-van.md).
 2. **Shadowing & Nghe bẫy JLPT (25p):**
    - Shadowing audio *Try! N3* Chương 3–4 và bài NHK Easy ở tốc độ 1.0x (thu âm 2 lần/tuần để so sánh phát âm trường âm `つうきん`, `よゆう`, `どうりょう`).
@@ -190,9 +190,12 @@ Bài viết của tôi:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ A2/B1 Song song — Irodori Pre-Intermediate (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第1課「フットサルって、何でしたっけ？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 54](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=54) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Pre-Int Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B01-01%5D_kiku1.mp3)

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] **Anki (10p):** Ôn sạch thẻ đến hạn; bật lại tốc độ đọc 10 số đếm `ひとつ → とお` và 4 Kanji `左・右・前・後`.
 - [ ] **Phản xạ Việt → Nhật (5–10p):** Bật nhanh 5 câu ôn Ngày 27 trong 3–5 giây/câu.
@@ -74,7 +74,7 @@
 | 1 | `〜ほん（ぽん・ぼん）` | 〜本 | **BẢN** | ~ cái, chai, cây (vật dài) | ペンを３本（さんぼん）（3 cây bút）、ビールを１本（いっぽん）（1 chai bia） |
 | 2 | `〜さつ` | 〜冊 | **SÁCH** | ~ cuốn, quyển (sách, vở) | 本（ほん）を２冊（にさつ）買（か）います（mua 2 cuốn sách） |
 | 3 | `〜はい（ぱい・ばい）` | 〜杯 | **BÔI** | ~ cốc, ly, bát (đồ uống, cơm) | コーヒーを２杯（にはい）ください（cho 2 cốc cà phê） |
-| 4 | `きって` | 切手 | **THIẾT** | tem thư | 切手（きって）を５枚（ごまい）買（か）います（mua 5 con tem） |
+| 4 | `きって` | 切手 | **THIẾT** | — | 切手（きって）を５枚（ごまい）買（か）います（mua 5 con tem） |
 | 5 | `はがき` | — | — | bưu thiếp | はがきを１枚（いちまい）（1 tấm bưu thiếp） |
 | 6 | `ふうとう` | 封筒 | **PHONG** | phong bì | 封筒（ふうとう）を買（か）います（mua phong bì） |
 | 7 | `にもつ` | 荷物 | **HÀ** | hành lý, bưu kiện | 荷物（にもつ）を送（おく）ります（gửi bưu kiện） |
@@ -139,7 +139,7 @@ Chuyển các yêu cầu sau sang tiếng Nhật tự nhiên:
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - [ ] **Roleplay 2 tình huống + Biến thể bất ngờ (25p):**
   - *Tình huống 1 (Quán cà phê / Cửa hàng tiện lợi):* Tự nói to 1 đoạn hội thoại mua 3 món có lượng từ khác nhau (`〜つ`, `〜本`, `〜杯`), hỏi tổng tiền và thanh toán.
@@ -172,6 +172,9 @@ Hãy bắt đầu bằng câu chào khách của nhân viên!
 ```
 
 </details>
+
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
 
 ---
 

@@ -8,7 +8,7 @@
 > **Nhịp nghỉ chuẩn 4 giờ:** Chia thành 2 phiên (mỗi phiên 2 khối 50p thực học + 10p nghỉ ngắn = **200p học + 40p nghỉ**).
 ---
 
-## Bước 0: Khởi động & Kéo lại trí nhớ (15–20p)
+## Bước 0: Khởi động & Kéo lại trí nhớ (15p)
 
 - [ ] Hoàn thành toàn bộ thẻ **Anki** đến hạn hôm nay.
 - [ ] Phản xạ nhanh 5 câu Việt → Nhật từ Tuần 7 (nói thành tiếng trước khi mở đáp án):
@@ -69,7 +69,7 @@
 | 2 | `とまります` | 泊まります | **BẠC** | trọ lại, ở qua đêm | ホテルに泊まります (ở khách sạn) |
 | 3 | `そうじします` | 掃除します | **TẢO** | dọn dẹp | 部屋（へや）を掃除します (dọn phòng) |
 | 4 | `せんたくします` | 洗濯します | **TẨY** | giặt giũ | 服（ふく）を洗濯します (giặt quần áo) |
-| 5 | `なります` | なります | `na-ri-ma-sư` | trở nên, trở thành | 医者（いしゃ）になります (trở thành bác sĩ) |
+| 5 | `なります` | なります | — | trở nên, trở thành | 医者（いしゃ）になります (trở thành bác sĩ) |
 | 6 | `ねむい` | 眠い | **MIÊN** | buồn ngủ | とても眠いです (rất buồn ngủ) |
 | 7 | `つよい` | 強い | **CƯỜNG** | mạnh, khỏe | 風（かぜ）が強いです (gió mạnh) |
 | 8 | `よわい` | 弱い | **NHƯỢC** | yếu | 体（からだ）が弱いです (sức khỏe yếu) |
@@ -147,7 +147,7 @@
 
 ---
 
-## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
+## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (75p)
 
 - **Nghe & Shadowing (20p):** Nghe audio từ vựng & hội thoại Minna Bài 19, đọc đuổi 5 lượt chú ý phát âm rõ âm ngắt `っ` (`のぼった`, `とまった`, `いった`) và âm mũi `んだ` (`のんだ`, `よんだ`).
 - **Đọc thành tiếng (15p):** Đọc lại hội thoại Bước 1 năm lần, sau đó tự đổi `富士山` thành một địa danh Việt Nam (như `サパ`, `ダナン`, `フーコック`).
@@ -170,9 +170,12 @@ Bài làm của mình:
 
 </details>
 
+> **Phương án Tự chấm Offline (Khi không có AI / Internet):** Tự thu âm bài nói/đọc và nghe lại đối chiếu với **Audio Bản ngữ *Irodori*** nhúng trong bài; với bài viết/đặt câu, tự kiểm tra theo 4 tiêu chí: *(1) đúng trợ từ cốt lõi, (2) đúng chia thể động từ/tính từ, (3) đúng sắc thái lịch sự–thân mật, (4) đối chiếu mẫu câu & đáp án có sẵn trong bài/PDF Tae Kim*, rồi ghi lỗi vào `Error Log`.
+
+
 ---
 
-### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+### 🎧 Luyện Nghe Bản ngữ Song song — Irodori (Câu hỏi, Transcript & Đáp án trong PDF Offline)
 > **Nguồn:** *Irodori Starter* — 第13課「このバスは空港に行きますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 336](../../../../local_oversized/irodori-starter-full.pdf#page=336) để đối chiếu transcript & bài tập.
 
 ![Audio Bản ngữ — Irodori Starter Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B13-03%5D_kiku1.mp3)
