@@ -575,6 +575,8 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 
 > 🎧 **Audio Nghe hiểu MP3 Full 28 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n4-so-05.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-05.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
+![Audio Nghe hiểu de-thi-thu-n4-so-05 — AI TTS edge-tts](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-05.mp3)
+
 ## 問題 1：Hiểu nhiệm vụ — Nghe hội thoại và chọn việc cần làm tiếp theo (Câu 71–78)
 
 **Câu 71.** 男の 人は これから まず 何を しますか。

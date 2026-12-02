@@ -613,6 +613,8 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, tong-duyet]
 
 > 🎧 **Audio Nghe hiểu MP3 Full 28 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n3-so-05.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-05.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
+![Audio Nghe hiểu de-thi-thu-n3-so-05 — AI TTS edge-tts](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-05.mp3)
+
 ## 問題 1：Hiểu nhiệm vụ (課題理解). Nghe hội thoại và chọn hành động cần làm tiếp theo. (Câu 75–80)
 
 **Câu 75.** 会社で、女の社員と男の社員が会議の準備について話しています。男の社員は、このあとまず何をしなければなりませんか。

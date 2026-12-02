@@ -493,6 +493,8 @@ B:「とても （　）。」
 
 > 🎧 **Audio Nghe hiểu MP3 Full 24 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n5-so-05.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-05.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
+![Audio Nghe hiểu de-thi-thu-n5-so-05 — AI TTS edge-tts](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-05.mp3)
+
 ---
 
 ## 問題 1：Nghe đoạn hội thoại và chọn hành động/đáp án đúng nhất. (Câu 63–69)

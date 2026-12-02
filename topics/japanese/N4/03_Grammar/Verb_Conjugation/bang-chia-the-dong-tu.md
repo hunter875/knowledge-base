@@ -1,5 +1,7 @@
 # Bảng Tra nhanh Chia thể Động từ (N5 → N4)
 
+![Sơ đồ Phân loại & Chia 10 Thể Động từ Tiếng Nhật N5-N4](../../../../../assets/images/japanese/verb-conjugation-map.svg)
+
 | Thể | Nhóm 1 (VD: `書く` / `話す` / `飲む`) | Nhóm 2 (VD: `食べる` / `見る`) | Nhóm 3 (`する` / `来る`) |
 | :--- | :--- | :--- | :--- |
 | **Từ điển (`辞書形`)** | `書く` · `話す` · `飲む` | `食べる` · `見る` | `する` · `来る (くる)` |

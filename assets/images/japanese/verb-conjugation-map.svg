@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="sans-serif">
+  <rect width="800" height="420" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="54" rx="14" fill="#0f172a"/>
+  <text x="400" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Sơ đồ Phân loại &amp; Chia 10 Thể Động từ Tiếng Nhật (N5 → N4)</text>
+
+  <!-- 3 Groups -->
+  <rect x="24" y="72" width="240" height="122" rx="8" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="144" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#1e40af">Nhóm 1 (五段 — Godan)</text>
+  <text x="38" y="118" font-size="12.5" fill="#1e293b">• Cột い + ます (書きます, 飲みます)</text>
+  <text x="38" y="138" font-size="12.5" fill="#1e293b">• Biến âm thể て/た:</text>
+  <text x="46" y="156" font-size="12" fill="#334155">い・ち・り → って / った</text>
+  <text x="46" y="172" font-size="12" fill="#334155">み・び・に → んで · き→いて · ぎ→いで</text>
+  <text x="46" y="188" font-size="12" fill="#dc2626">Ngoại lệ: 行きます → 行って</text>
+
+  <rect x="280" y="72" width="240" height="122" rx="8" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="400" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#166534">Nhóm 2 (一段 — Ichidan)</text>
+  <text x="294" y="118" font-size="12.5" fill="#1e293b">• Cột え + ます (食べます, 寝ます)</text>
+  <text x="294" y="138" font-size="12.5" fill="#1e293b">• + Một số đặc biệt cột い (見ます, 起きます)</text>
+  <text x="294" y="160" font-size="12.5" font-weight="700" fill="#15803d">Quy tắc siêu dễ: Bỏ ます / る</text>
+  <text x="294" y="180" font-size="12" fill="#334155">+ て / ない / た / られる / よう / れば / させる</text>
+
+  <rect x="536" y="72" width="240" height="122" rx="8" fill="#fefce8" stroke="#eab308"/>
+  <text x="656" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#854d0e">Nhóm 3 (Bất quy tắc)</text>
+  <text x="550" y="122" font-size="13" fill="#1e293b">• する (します): して・しない・できる</text>
+  <text x="550" y="144" font-size="13" fill="#1e293b">• 来る (きます): 来て(きて)・来ない(こない)</text>
+  <text x="550" y="166" font-size="12.5" fill="#713f12">Chú ý đổi cách đọc của 来:</text>
+  <text x="550" y="184" font-size="12" fill="#334155">くる / きます / こない / こられる / こさせる</text>
+
+  <!-- 5-vowel stem shift for Godan -->
+  <rect x="24" y="212" width="752" height="188" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="42" y="238" font-size="15" font-weight="700" fill="#0f172a">Bí quyết Nhóm 1 (Đổi cột nguyên âm a-i-u-e-o — Ví dụ: 書く / かく)</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="42" y="254" width="134" height="128" rx="6" fill="#fee2e2" stroke="#f87171"/>
+    <text x="109" y="276" font-weight="700" fill="#991b1b">Cột A (か)</text>
+    <text x="109" y="298" fill="#1e293b">Phủ định: 書かない</text>
+    <text x="109" y="320" fill="#1e293b">Bị động: 書かれる</text>
+    <text x="109" y="342" fill="#1e293b">Sai khiến: 書かせる</text>
+    <text x="109" y="366" font-size="11.5" fill="#991b1b">(う → わ: 買わない)</text>
+
+    <rect x="188" y="254" width="134" height="128" rx="6" fill="#dbeafe" stroke="#60a5fa"/>
+    <text x="255" y="276" font-weight="700" fill="#1e40af">Cột I (き)</text>
+    <text x="255" y="298" fill="#1e293b">Lịch sự: 書きます</text>
+    <text x="255" y="320" fill="#1e293b">Mong muốn: 書きたい</text>
+    <text x="255" y="342" fill="#1e293b">Đồng thời: 書きながら</text>
+    <text x="255" y="366" font-size="11.5" fill="#1e40af">Quá mức: 書きすぎる</text>
+
+    <rect x="334" y="254" width="134" height="128" rx="6" fill="#e0e7ff" stroke="#818cf8"/>
+    <text x="401" y="276" font-weight="700" fill="#3730a3">Cột U (く)</text>
+    <text x="401" y="298" fill="#1e293b">Từ điển: 書く</text>
+    <text x="401" y="320" fill="#1e293b">Thể thường hiện tại</text>
+    <text x="401" y="342" fill="#1e293b">Trước khi: 書く前に</text>
+    <text x="401" y="366" font-size="11.5" fill="#3730a3">Dự định: 書くつもり</text>
+
+    <rect x="480" y="254" width="134" height="128" rx="6" fill="#dcfce7" stroke="#4ade80"/>
+    <text x="547" y="276" font-weight="700" fill="#166534">Cột E (け)</text>
+    <text x="547" y="298" fill="#1e293b">Khả năng: 書ける</text>
+    <text x="547" y="320" fill="#1e293b">Điều kiện: 書けば</text>
+    <text x="547" y="342" fill="#1e293b">Mệnh lệnh: 書け</text>
+    <text x="547" y="366" font-size="11.5" fill="#166534">(N4 trọng tâm)</text>
+
+    <rect x="626" y="254" width="134" height="128" rx="6" fill="#fef3c7" stroke="#fbbf24"/>
+    <text x="693" y="276" font-weight="700" fill="#92400e">Cột O (こ)</text>
+    <text x="693" y="298" fill="#1e293b">Ý chí: 書こう</text>
+    <text x="693" y="320" fill="#1e293b">Định làm:</text>
+    <text x="693" y="342" fill="#1e293b">書こうと思う</text>
+    <text x="693" y="366" font-size="11.5" fill="#92400e">(N4 Bài 31)</text>
+  </g>
+</svg>

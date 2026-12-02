@@ -50,6 +50,8 @@
 
 ### 2.2. 3 Kanji Chính Xác Của Ngày (`一・二・三`)
 
+![7 Quy tắc Vàng Viết Thứ tự Nét Kanji](../../../../assets/images/japanese/kanji-stroke-order-rules.svg)
+
 | Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép thực tế bắt buộc thuộc |
 | :---: | :---: | :---: | :--- | :--- | :--- |
 | **一** | **NHẤT** | 1 | `イチ・イツ` | `ひと・ひと(つ)` | **一人**（ひとり: 1 người）· **一日**（ついたち: mùng 1 / いちにち: 1 ngày）· **一月**（いちがつ: tháng 1） |

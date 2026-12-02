@@ -505,6 +505,8 @@ tags: [japanese, jlpt, n5, mock-exam, full-length]
 
 > 🎧 **Audio Nghe hiểu MP3 Full 24 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n5-so-02.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-02.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
+![Audio Nghe hiểu de-thi-thu-n5-so-02 — AI TTS edge-tts](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-02.mp3)
+
 ---
 
 ### 問題 1：Hiểu nhiệm vụ — Nghe hội thoại và chọn hành động/đồ vật đúng. (Câu 63–69)

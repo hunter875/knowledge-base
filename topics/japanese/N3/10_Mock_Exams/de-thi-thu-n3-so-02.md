@@ -597,6 +597,8 @@ SNSは、同じ趣味や目標を持つ人同士が簡単につながれる便�
 
 > 🎧 **Audio Nghe hiểu MP3 Full 28 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n3-so-02.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-02.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
+![Audio Nghe hiểu de-thi-thu-n3-so-02 — AI TTS edge-tts](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-02.mp3)
+
 ---
 
 ### 問題 1：まず質問を聞いてください。それから話を聞いて、問題用紙の 1 から 4 の中から、最もよいものを一つえらんでください。

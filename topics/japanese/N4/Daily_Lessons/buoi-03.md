@@ -139,7 +139,10 @@ Hoàn thành các câu xin lời khuyên và giải thích lý do sau:
 
 ## Bước 4: Vận dụng 4 kỹ năng & Prompt AI chấm bài (80p)
 
-- **Nghe *Irodori Elementary 1* — Bài 1 (30p):** Nghe toàn bộ phần hội thoại giới thiệu bản thân khi mới đến khu dân cư mới và hỏi thông tin sinh hoạt. Ghi lại 3 câu cửa miệng người Nhật hay dùng khi chào hàng xóm (`これからよろしくお願(ねが)いします`, `助(たす)かりました`, v.v.).
+- **Nghe *Irodori Elementary 1* — Bài 1 (30p · Audio Bản ngữ Japan Foundation):** Nghe trước khi mở [PDF Irodori Elementary 1 — Trang 42 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=42). Ghi lại 3 câu cửa miệng người Nhật hay dùng khi giới thiệu công việc & chào hàng xóm (`これからよろしくお願(ねが)いします`, `助(たす)かりました`, v.v.):
+
+  ![Audio Bản ngữ — Irodori E1 Bài 1 (Hội thoại 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-01%5D_kaiwa1.mp3)
+  ![Audio Bản ngữ — Irodori E1 Bài 1 (Nghe hiểu 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-06%5D_kiku1.mp3)
 - **Nói (25p):** Tự luyện nói 90 giây kể về một lần bạn gặp sự cố nhỏ (quên đồ, hỏng máy tính, trễ hẹn) và hỏi ý kiến người khác xem nên làm gì. Bắt buộc dùng ít nhất 2 câu `～んです` và 1 câu `～たらいいですか`.
 - **Viết & Đối chiếu (25p):** Viết một tin nhắn ngắn (6–8 câu) gửi cho bạn người Nhật để hỏi lời khuyên về việc chọn mua điện thoại hoặc tìm nhà trọ. Tham khảo lại [Phân biệt Ngữ pháp N4](../03_Grammar/Grammar_Comparison/so-sanh-ngu-phap-n4.md), [Bảng Chia 10 Thể](../03_Grammar/Verb_Conjugation/bang-chia-the-dong-tu.md), [40 Cặp Tự/Tha động từ](../03_Grammar/Verb_Conjugation/tu-dong-tu-vs-tha-dong-tu.md) và cập nhật [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).
 

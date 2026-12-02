@@ -147,7 +147,11 @@ Chuyển các yêu cầu sau sang tiếng Nhật tự nhiên:
   - *Tình huống 2 (Bưu điện):* Tự đóng vai gửi 1 thùng quà về Việt Nam, hỏi thời gian & giá giữa `船便` và `航空便`, rồi chốt chọn 1 cách.
     - **Biến thể bất ngờ:** Phí đường hàng không cao hơn ngân sách dự kiến → hỏi lại giá đường biển và quyết định đổi phương án.
 - [ ] **Đọc mở rộng *Tadoku Level 0–1* (20p):** Đọc 1 truyện *Tadoku Level 0* hoặc bắt đầu thử sức 1 truyện *Level 1* ngắn (chủ đề mua sắm / đi chợ / gia đình). Đọc liền mạch không tra từ điển; ghi lại 3 cụm từ mới gặp vào vở.
-- [ ] **Nghe hiểu chuẩn 5 bước (20p — theo [Lộ trình Nghe N5–N4](../06_Listening/lo-trinh-luyen-nghe-n5-n4.md)):** Dùng Audio bản ngữ Hội thoại Bài 11 Minna (`これ、お願（ねが）いします`) hoặc *Irodori Starter*:
+- [ ] **Nghe hiểu chuẩn 5 bước (20p — theo [Lộ trình Nghe N5–N4](../06_Listening/lo-trinh-luyen-nghe-n5-n4.md)):** Dùng **Audio Bản ngữ** *Irodori Starter* Bài 16 (Mua sắm & Hỏi giá — `local_oversized/`, nghe TRƯỚC khi mở [Trang PDF 422](../../../../local_oversized/irodori-starter-full.pdf#page=422)) hoặc Hội thoại Bài 11 Minna:
+
+  ![Audio Bản ngữ — Irodori Starter Bài 16 (Từ vựng mua sắm)](../../../../local_oversized/irodori-audio/starter/X_%5B16-01%5D_kotoba1.mp3)
+  ![Audio Bản ngữ — Irodori Starter Bài 16 (Hỏi giá tiền)](../../../../local_oversized/irodori-audio/starter/X_%5B16-03%5D_kotoba2_price1.mp3)
+
   1. **Lần 1 (3p):** Nghe không nhìn chữ, trả lời ý chính (*Người nói ở đâu? Muốn làm gì?*).
   2. **Lần 2 (4p):** Nghe chi tiết (giá tiền, thời gian gửi từng phương thức).
   3. **Chép chính tả (5p):** Tạm dừng và viết tay bằng Kana 2 câu khó nghe nhất.

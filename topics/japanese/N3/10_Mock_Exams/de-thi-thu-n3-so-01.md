@@ -597,6 +597,8 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, telework, office]
 
 > 🎧 **Audio Nghe hiểu MP3 Full 28 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n3-so-01.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-01.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
+![Audio Nghe hiểu de-thi-thu-n3-so-01 — AI TTS edge-tts](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-01.mp3)
+
 ---
 
 ### 問題 1　課題理解（Câu 75〜80）

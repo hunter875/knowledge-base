@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="sans-serif">
+  <rect width="800" height="460" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="0" y="0" width="800" height="54" rx="14" fill="#1e293b"/>
+  <text x="400" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">7 Quy tắc Vàng Viết Thứ tự Nét Kanji (筆順 — Hitsujun)</text>
+
+  <g font-size="13" fill="#1e293b">
+    <rect x="24" y="70" width="240" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="40" y="94" font-weight="700" fill="#0f172a">1. Trên xuống Dưới</text>
+    <text x="40" y="114" fill="#475569">三 (3 nét ngang từ trên xuống)</text>
+    <text x="144" y="164" text-anchor="middle" font-size="42" font-weight="700" fill="#2563eb">三</text>
+
+    <rect x="280" y="70" width="240" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="296" y="94" font-weight="700" fill="#0f172a">2. Trái sang Phải</text>
+    <text x="296" y="114" fill="#475569">川 (3 nét từ trái qua phải)</text>
+    <text x="400" y="164" text-anchor="middle" font-size="42" font-weight="700" fill="#2563eb">川</text>
+
+    <rect x="536" y="70" width="240" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="552" y="94" font-weight="700" fill="#0f172a">3. Ngang trước, Sổ sau</text>
+    <text x="552" y="114" fill="#475569">十 (nét ngang 1 → nét sổ 2)</text>
+    <text x="656" y="164" text-anchor="middle" font-size="42" font-weight="700" fill="#2563eb">十</text>
+
+    <rect x="24" y="198" width="240" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="40" y="222" font-weight="700" fill="#0f172a">4. Phẩy (丿) trước, Mác (㇏) sau</text>
+    <text x="40" y="242" fill="#475569">人 · 大 (phẩy trái → mác phải)</text>
+    <text x="144" y="292" text-anchor="middle" font-size="42" font-weight="700" fill="#16a34a">人 大</text>
+
+    <rect x="280" y="198" width="240" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="296" y="222" font-weight="700" fill="#0f172a">5. Giữa trước, Hai bên sau</text>
+    <text x="296" y="242" fill="#475569">小 · 水 (trục giữa → trái → phải)</text>
+    <text x="400" y="292" text-anchor="middle" font-size="42" font-weight="700" fill="#16a34a">小 水</text>
+
+    <rect x="536" y="198" width="240" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="552" y="222" font-weight="700" fill="#0f172a">6. Ngoài → Trong → Đóng đáy</text>
+    <text x="552" y="242" fill="#475569">日 · 国 (khung → ruột → đáy)</text>
+    <text x="656" y="292" text-anchor="middle" font-size="42" font-weight="700" fill="#16a34a">日 国</text>
+
+    <rect x="24" y="328" width="752" height="112" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+    <text x="42" y="354" font-size="14" font-weight="700" fill="#1e3a8a">7. Nét sổ xuyên tâm viết SAU CÙNG &amp; Cách học Kanji hiệu quả</text>
+    <text x="42" y="378" font-size="13" fill="#1e293b">• Ví dụ: 中 (khung 口 trước → nét sổ dọc xuyên giữa sau cùng) · 車 (xuyên giữa sau cùng).</text>
+    <text x="42" y="400" font-size="13" fill="#1e293b">• Không chép vẹt 50 lần/chữ: Viết đúng thứ tự nét 3–5 lần để nhớ cấu trúc bộ thủ, sau đó học qua TỪ GHÉP &amp; CÂU (Active Recall).</text>
+    <text x="42" y="422" font-size="13" fill="#1e293b">• Ghi chú: Ôn ưu tiên các chữ &amp; cách đọc cốt lõi trong 100 Kanji N5 / 120 Kanji N4 / 100 Kanji N3 trước khi tra bảng đầy đủ.</text>
+  </g>
+</svg>

@@ -20,15 +20,15 @@ summary: "Tổng hợp đầy đủ bộ sách giáo trình, sách bổ trợ, l
 | **Tae Kim's Guide to Learning Japanese** (Full Ngữ pháp) | N5 → N3 | 1.91 MB | [Mở PDF](../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf) |
 | **Irodori Elementary 1 (Sơ cấp 1)** — Japan Foundation | N4 | 71.17 MB | [Mở PDF](../../assets/pdfs/japanese/irodori-elementary-1-full.pdf) |
 
-### Đã tải sẵn trên máy tính (`D:\knowledge-base\local_oversized\` — > 100 MB nên không đẩy Git)
-| Tài liệu | Cấp độ | Dung lượng | Vị trí trên máy |
+### Đã tải sẵn trong Vault nội bộ (`local_oversized/` — Git-ignored vì > 100 MB; dùng đường dẫn tương đối để mở trực tiếp trong Obsidian PC & Android khi đã chép vào vault)
+| Tài liệu | Cấp độ | Dung lượng | Đường dẫn tương đối trong Vault |
 | :--- | :---: | :---: | :--- |
-| **Irodori Starter (Nhập môn)** — Japan Foundation | N5 | 151.37 MB | `D:\knowledge-base\local_oversized\irodori-starter-full.pdf` |
-| **Irodori Elementary 2 (Sơ cấp 2)** — Japan Foundation | N4 | 106.31 MB | `D:\knowledge-base\local_oversized\irodori-elementary-2-full.pdf` |
-| **Anki Deck Kaishi 1.5k (v2.4.3)** — 1.500 từ + Audio bản xứ | N5 → N4 | 103.66 MB | `D:\knowledge-base\local_oversized\Kaishi.1.5k.v2.4.3.apkg` |
-| **Audio MP3 toàn khóa Irodori Starter** (Japan Foundation) | N5 | 189.25 MB | `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` |
-| **Audio MP3 toàn khóa Irodori Elementary 1** (Japan Foundation) | N4 | 121.46 MB | `D:\knowledge-base\local_oversized\irodori-audio\irodori-elementary-1-audio-all.zip` |
-| **Audio MP3 toàn khóa Irodori Elementary 2** (Japan Foundation) | N4 | 192.23 MB | `D:\knowledge-base\local_oversized\irodori-audio\irodori-elementary-2-audio-all.zip` |
+| **Irodori Starter (Nhập môn)** — Japan Foundation | N5 | 151.37 MB | [Mở PDF](../../local_oversized/irodori-starter-full.pdf) |
+| **Irodori Elementary 2 (Sơ cấp 2)** — Japan Foundation | N4 | 106.31 MB | [Mở PDF](../../local_oversized/irodori-elementary-2-full.pdf) |
+| **Anki Deck Kaishi 1.5k (v2.4.3)** — 1.500 từ + Audio bản xứ | N5 → N4 | 103.66 MB | `../../local_oversized/Kaishi.1.5k.v2.4.3.apkg` |
+| **Audio Bản ngữ Irodori Starter** (465 MP3 đã giải nén) | N5 | 189.25 MB | `../../local_oversized/irodori-audio/starter/` *(gốc `.zip`: `irodori-starter-audio-all.zip`)* |
+| **Audio Bản ngữ Irodori Elementary 1** (326 MP3 đã giải nén) | N4 | 121.46 MB | `../../local_oversized/irodori-audio/elementary-1/` *(gốc `.zip`: `irodori-elementary-1-audio-all.zip`)* |
+| **Audio Bản ngữ Irodori Elementary 2** (338 MP3 đã giải nén) | N4 | 192.23 MB | `../../local_oversized/irodori-audio/elementary-2/` *(gốc `.zip`: `irodori-elementary-2-audio-all.zip`)* |
 
 *(Các sách thương mại có bản quyền như Minna no Nihongo, Tango, Shinkanzen Master: khi có file PDF/EPUB chỉ cần thả vào `inbox/` là hệ thống tự phân loại gắn vào đây).*
 

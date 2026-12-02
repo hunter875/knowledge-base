@@ -7,6 +7,8 @@ tags: [japanese, listening, chokai, dictation, shadowing, irodori, n5, n4]
 
 # Lộ trình Luyện Nghe Hiểu & Phát âm Chuẩn (N5 → N4)
 
+![Sơ đồ Nhịp Mora & 4 Kiểu Trọng âm Cao độ Tiếng Nhật](../../../../assets/images/japanese/pitch-accent-mora-diagram.svg)
+
 > **Nguyên tắc vàng:**
 > 1. **Ưu tiên audio người bản ngữ & nguồn chính thống:** *Irodori Starter / Elementary 1 & 2* (bộ MP3 chính chủ Japan Foundation đã tải sẵn trong `local_oversized/irodori-audio/`), *Minna no Nihongo / Choukai Tasuku 25*, *JLPT Official Practice Workbook Vol. 1 & 2*. Các file MP3 trong `10_Mock_Exams/` là **AI TTS (`edge-tts`)** chỉ dùng bổ trợ luyện sức bền offline, không thay thế audio bản ngữ.
 > 2. **Bắt buộc hiểu nội dung TRƯỚC khi Shadowing:** Không đuổi theo âm thanh một cách máy móc khi chưa hiểu nghĩa và chưa tách được ranh giới từ.
@@ -40,7 +42,33 @@ tags: [japanese, listening, chokai, dictation, shadowing, irodori, n5, n4]
 | **N5 Sơ khai (Tháng 1)** | 20–45 giây (2–4 lượt thoại) | Chậm, rõ từng cụm, 1–2 giọng chuẩn Tokyo | `local_oversized/irodori-audio/irodori-starter-audio-all.zip` (Bài 1–9) · Audio *Minna I* |
 | **N5 Hoàn thiện (Tháng 2)** | 45–90 giây (4–8 lượt thoại) | Tốc độ vừa, câu có thể `て・ない・た` | *Irodori Starter* (Bài 10–18) · *JLPT Official Workbook N5* (Audio chính thức) |
 | **N4 Trung chuyển (Tháng 3–4)** | 1–2 phút (hội thoại công sở/đời sống) | Tốc độ tự nhiên vừa, xuất hiện văn nói thân mật | `irodori-elementary-1-audio-all.zip` · *Minna II Choukai Tasuku 25* |
-| **N4 Hoàn thiện (Tháng 5)** | 1.5–3 phút (có bẫy đổi ý, thứ tự) | Đa dạng giọng Nam/Nữ, nhiều ngữ cảnh xã hội | `irodori-elementary-2-audio-all.zip` · *JLPT Official Workbook N4* · *Comprehensible Japanese* |
+| **N4 Hoàn thiện (Tháng 5)** | 1.5–3 phút (có bẫy đổi ý, thứ tự) | Đa dạng giọng Nam/Nữ, nhiều ngữ cảnh xã hội | `local_oversized/irodori-audio/elementary-2/` · *JLPT Official Workbook N4* · *Comprehensible Japanese* |
+
+---
+
+## 4. Trình Phát Audio Bản Ngữ Nhúng Trực Tiếp (Obsidian Offline — Japan Foundation Irodori)
+
+> **Phân biệt nguồn Audio & Lưu ý Đồng bộ Android:**
+> - Toàn bộ audio dưới đây là **thu âm người bản ngữ (Japan Foundation — Irodori, miễn phí chính chủ)**, đã giải nén vào thư mục `local_oversized/irodori-audio/` trong vault.
+> - Vì `local_oversized/` (> 100 MB) nằm trong `.gitignore` (không đẩy lên GitHub), trên máy tính sẽ phát được ngay trong **Obsidian**; khi học offline trên **Android**, hãy chép thư mục `local_oversized/` vào cùng thư mục gốc của vault trên điện thoại.
+
+### A. Mẫu Nghe Bản Ngữ N5 (*Irodori Starter* — Thư mục `local_oversized/irodori-audio/starter/`)
+- **Bài 1 — Chào hỏi (`おはようございます`)** · [Mở PDF Trang 44](../../../../local_oversized/irodori-starter-full.pdf#page=44)
+  ![Audio Bản ngữ — Irodori Starter Bài 1 (Nghe tổng quát)](../../../../local_oversized/irodori-audio/starter/X_%5B01-01%5D_kiku.mp3)
+- **Bài 3 — Tự giới thiệu (`よろしくお願いします`)** · [Mở PDF Trang 81](../../../../local_oversized/irodori-starter-full.pdf#page=81)
+  ![Audio Bản ngữ — Irodori Starter Bài 3 (Nghe 1)](../../../../local_oversized/irodori-audio/starter/X_%5B03-01%5D_kiku1.mp3)
+- **Bài 6 — Gọi món (`チーズバーガーください`)** · [Mở PDF Trang 159](../../../../local_oversized/irodori-starter-full.pdf#page=159)
+  ![Audio Bản ngữ — Irodori Starter Bài 6 (Nghe 1)](../../../../local_oversized/irodori-audio/starter/X_%5B06-01%5D_kiku1.mp3)
+- **Bài 16 — Hỏi giá & Mua sắm (`これ、いくらですか？`)** · [Mở PDF Trang 422](../../../../local_oversized/irodori-starter-full.pdf#page=422)
+  ![Audio Bản ngữ — Irodori Starter Bài 16 (Giá tiền)](../../../../local_oversized/irodori-audio/starter/X_%5B16-03%5D_kotoba2_price1.mp3)
+
+### B. Mẫu Nghe Bản Ngữ N4 (*Irodori Elementary 1* — Thư mục `local_oversized/irodori-audio/elementary-1/`)
+- **Bài 1 — Công việc hiện tại (`レストランで働いています`)** · [Mở PDF Trang 42 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=42)
+  ![Audio Bản ngữ — Irodori E1 Bài 1 (Hội thoại 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-01%5D_kaiwa1.mp3)
+- **Bài 6 — Hỏi đường (`郵便局はどう行ったらいいですか？`)** · [Mở PDF Trang 131 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=131)
+  ![Audio Bản ngữ — Irodori E1 Bài 6 (Nghe 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B06-05%5D_kiku1.mp3)
+- **Bài 13 — Liên lạc công việc (`あと10分ぐらいで終わりそうです`)** · [Mở PDF Trang 267 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=267)
+  ![Audio Bản ngữ — Irodori E1 Bài 13 (Nghe 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B13-01%5D_kiku1.mp3)
 
 ---
 

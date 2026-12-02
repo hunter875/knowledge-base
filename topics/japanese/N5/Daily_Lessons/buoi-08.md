@@ -183,7 +183,7 @@ Hãy điền thông tin **thật của chính bạn** vào 5 ô dưới đây, b
 
 ## 7. Hướng dẫn Nghe hiểu, Shadowing & Tài liệu Bổ trợ
 
-- **Luyện Nghe & Shadowing (30p):** Mở bộ Audio **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (**Bài 3** — tự giới thiệu & nói quê quán) và Audio *Minna no Nihongo I* (**Bài 1 — Kaiwa**). Thực hiện đủ 5 bước: Nghe chay (5p) → Xem chữ (5p) → Repetition (10p) → Shadowing (5p) → Tự nói lại 30s không nhìn giấy (5p).
+- **Luyện Nghe & Shadowing (30p):** Mở bộ Audio **Irodori Starter** tại `../../../../local_oversized/irodori-audio/starter/` (**Bài 3** — tự giới thiệu & nói quê quán) và Audio *Minna no Nihongo I* (**Bài 1 — Kaiwa**). Thực hiện đủ 5 bước: Nghe chay (5p) → Xem chữ (5p) → Repetition (10p) → Shadowing (5p) → Tự nói lại 30s không nhìn giấy (5p).
 - **Tài liệu Nói & Viết:** [6 Hội thoại N5](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md) · [8 Đề Viết N5](../08_Writing/bai-tap-viet-n5.md)
 - **Nhật ký lỗi sai:** [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md)
 

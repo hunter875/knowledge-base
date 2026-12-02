@@ -31,6 +31,10 @@
 
 ## 2. 25 chữ Hiragana đầu tiên (`あ → の`)
 
+![Bảng 46 Chữ Hiragana & Katakana Chuẩn N5](../../../../assets/images/japanese/hiragana-katakana-chart.svg)
+
+> **Trang PDF tham chiếu trực tiếp (Offline):** [Tae Kim — Hiragana (Trang 16)](../../../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf#page=16)
+
 Tiếng Nhật có 5 nguyên âm cốt lõi (`あ・い・う・え・お`), mọi hàng phụ âm sau đều ghép phụ âm đó với 5 nguyên âm này.
 
 > **Lưu ý phát âm cho người Việt:**
@@ -81,6 +85,10 @@ Tiếng Nhật có 5 nguyên âm cốt lõi (`あ・い・う・え・お`), m�
 ---
 
 ## 3. 10 Câu Chào hỏi Sống còn (Survival Japanese)
+
+> 🎧 **Audio Bản ngữ (Japan Foundation — *Irodori Starter* Bài 1 | Offline từ `local_oversized/`):** Hãy bấm nghe phát âm chuẩn trước khi đọc bảng bên dưới · [Mở trang PDF Irodori Bài 1 (Trang 44)](../../../../local_oversized/irodori-starter-full.pdf#page=44)
+
+![Audio Bản ngữ — Irodori Starter Bài 1 (Chào hỏi)](../../../../local_oversized/irodori-audio/starter/X_%5B01-01%5D_kiku.mp3)
 
 Đây là 10 câu chào hỏi lịch sự xuất hiện thường xuyên nhất trong lớp học, công sở và giao tiếp đời sống hằng ngày tại Nhật Bản.
 

@@ -2,6 +2,12 @@
 
 > **Mục tiêu:** Đọc thành thạo 46 Hiragana, 46 Katakana, âm đục, âm ghép, âm ngắt, trường âm và làm quen nhịp Mora + trọng âm (Pitch Accent) để bỏ hẳn Romaji ngay từ tuần đầu.
 
+### Bảng Kana Trực quan (Hiển thị Offline trong Obsidian)
+
+![Bảng 46 Chữ Hiragana & Katakana Chuẩn N5](../../../../assets/images/japanese/hiragana-katakana-chart.svg)
+
+> **Tham chiếu trang PDF trực tiếp (Offline):** [Tae Kim — Hiragana (Trang 16)](../../../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf#page=16) · [Tae Kim — Katakana (Trang 21)](../../../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf#page=21)
+
 ---
 
 ## 1. Bảng 46 chữ Hiragana (ひらがな)
@@ -143,6 +149,8 @@ Tiếng Nhật có nhịp **đều nhau theo từng Mora**, không nhấn mạnh
 ---
 
 ## 8. Nhập môn Trọng âm cao độ (Pitch Accent / アクセント)
+
+![Sơ đồ Nhịp Mora & 4 Kiểu Trọng âm Cao độ Tiếng Nhật](../../../../assets/images/japanese/pitch-accent-mora-diagram.svg)
 
 Tiếng Nhật không dùng thanh điệu như tiếng Việt, mà dùng **độ cao giọng (Cao H / Thấp L)**. Quy tắc vàng ở giọng chuẩn Tokyo: **Mora 1 và Mora 2 luôn khác độ cao nhau**.
 

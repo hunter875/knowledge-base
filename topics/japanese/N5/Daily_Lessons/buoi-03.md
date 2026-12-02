@@ -160,7 +160,7 @@ Hãy đọc to từng cặp và **vỗ tay đếm đúng số nhịp Mora** đ�
 ## 5. Hướng dẫn Luyện Nghe — Repetition & Shadowing (Irodori Starter L00 / L01)
 
 Mở kho âm thanh bản xứ **Irodori Starter** tại:
-`D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip`
+`../../../../local_oversized/irodori-audio/starter/`
 *(Giải nén riêng thư mục **Bài 00 — Nhập môn âm thanh** và **Bài 01 — Chào hỏi** để nghe ngay hôm nay).*
 
 Thực hiện đúng **Quy trình 35 phút**:

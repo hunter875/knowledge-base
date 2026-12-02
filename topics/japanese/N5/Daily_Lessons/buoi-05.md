@@ -171,7 +171,7 @@ Tự làm ra giấy trong 3 phút rồi mới bấm mở đáp án.
 
 ## 5. Hướng dẫn Nghe hiểu, Shadowing & Tài liệu Bổ trợ
 
-- **Luyện Nghe & Shadowing (30p):** Mở bộ Audio **Irodori Starter** tại `D:\knowledge-base\local_oversized\irodori-audio\irodori-starter-audio-all.zip` (chọn **Bài 1 & Bài 2**). Quy trình: Nghe không nhìn chữ (5p) → Nghe kèm transcript (5p) → **Repetition** lặp lại từng câu (10p) → **Shadowing** nói đuổi sát giọng bản xứ (5p) → **Roleplay** tự đóng cả 2 vai Minh & Tanaka (5p).
+- **Luyện Nghe & Shadowing (30p):** Mở bộ Audio **Irodori Starter** tại `../../../../local_oversized/irodori-audio/starter/` (chọn **Bài 1 & Bài 2**). Quy trình: Nghe không nhìn chữ (5p) → Nghe kèm transcript (5p) → **Repetition** lặp lại từng câu (10p) → **Shadowing** nói đuổi sát giọng bản xứ (5p) → **Roleplay** tự đóng cả 2 vai Minh & Tanaka (5p).
 - **Tài liệu đối chiếu:** [Bảng chữ cái & Phát âm chuẩn](../00_Kana_Pronunciation/bang-chu-cai-va-phat-am.md) · [6 Hội thoại N5 thực chiến](../07_Speaking/Daily_Conversation/hoi-thoai-n5-6-tinh-huong.md)
 - **Nhật ký lỗi sai:** Ghi ngay mọi chữ Katakana hay nhầm vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) trước khi sang bài Kiểm tra Tuần 1.
 

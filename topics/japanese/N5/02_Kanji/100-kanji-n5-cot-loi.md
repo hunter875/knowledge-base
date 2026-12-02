@@ -2,6 +2,12 @@
 
 > **Mẹo học Kanji N5:** Không học thuộc lòng âm On/Kun rời rạc. Hãy nhớ **Nghĩa Hán Việt** để liên tưởng nhanh, sau đó học thẳng qua **Từ vựng thực tế (Kana)**.
 
+### Quy tắc Thứ tự Nét Kanji Trực quan (Offline)
+
+![7 Quy tắc Vàng Viết Thứ tự Nét Kanji](../../../../assets/images/japanese/kanji-stroke-order-rules.svg)
+
+> **Tham chiếu PDF (Offline):** [Tae Kim — Giới thiệu Kanji (Trang 26)](../../../../assets/pdfs/japanese/tae-kim-japanese-grammar-guide.pdf#page=26)
+
 ---
 
 ## 1. Số đếm & Tiền tệ (14 chữ)
