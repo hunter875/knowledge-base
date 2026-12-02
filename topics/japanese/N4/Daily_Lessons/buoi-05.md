@@ -81,12 +81,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **開** | **KHAI** | カイ | ひら(く)・あ(ける)・あ(く) | 開(ひら)く (mở lớp/hội), 開(あ)ける (mở cửa), 開始(かいし) (bắt đầu) |
-| **閉** | **BẾ** | ヘイ | し(める)・し(まる)・と(じる) | 閉(し)める (đóng cửa), 閉店(へいてん) (đóng cửa tiệm) |
-| **払** | **PHẤT** | フツ | はら(う) | 払(はら)う (trả tiền), 支払(しはら)い (sự thanh toán) |
-| **予** | **DỰ** | ヨ | — | 予約(よやく) (đặt trước), 予習(よしゅう) (chuẩn bị bài), 予定(よてい) (dự định) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **開** | ![開\|52](../../../../assets/images/japanese/kanjivg/0958b.svg) | **KHAI** | カイ | ひら(く)・あ(ける)・あ(く) | 開(ひら)く (mở lớp/hội), 開(あ)ける (mở cửa), 開始(かいし) (bắt đầu) |
+| **閉** | ![閉\|52](../../../../assets/images/japanese/kanjivg/09589.svg) | **BẾ** | ヘイ | し(める)・し(まる)・と(じる) | 閉(し)める (đóng cửa), 閉店(へいてん) (đóng cửa tiệm) |
+| **払** | ![払\|52](../../../../assets/images/japanese/kanjivg/06255.svg) | **PHẤT** | フツ | はら(う) | 払(はら)う (trả tiền), 支払(しはら)い (sự thanh toán) |
+| **予** | ![予\|52](../../../../assets/images/japanese/kanjivg/04e88.svg) | **DỰ** | ヨ | — | 予約(よやく) (đặt trước), 予習(よしゅう) (chuẩn bị bài), 予定(よてい) (dự định) |
 
 ---
 
@@ -159,6 +159,14 @@ Bài làm của tôi: [Dán bài làm vào đây]
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第3課「冬はとても寒くなります」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 81 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=81) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B03-03%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 3 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B03-05%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. コーヒー（　　）飲(の)めますが、お酒(さけ)（　　）飲(の)めません。
@@ -189,3 +197,4 @@ Bài làm của tôi: [Dán bài làm vào đây]
 ---
 
 [← Ngày 76](./buoi-04.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 78 (Tổng ôn Tuần 13) →](./buoi-06.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

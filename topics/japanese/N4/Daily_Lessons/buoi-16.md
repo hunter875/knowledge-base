@@ -79,12 +79,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **相** | **TƯƠNG** | `そう・しょう` | `あい` | 相談（そうだん）*(bàn bạc)* · 相手（あいて）*(đối phương)* |
-| **談** | **ĐÀM** | `だん` | `-` | 相談（そうだん）*(bàn bạc, tư vấn)* · 冗談（じょうだん）*(nói đùa)* |
-| **痛** | **THỐNG** | `つう` | `いたい・いたむ` | 痛い（いたい）*(đau)* · 頭痛（ずつう）*(đau đầu)* |
-| **眠** | **MIÊN** | `みん` | `ねむる・ねむい` | 眠る（ねむる）*(ngủ)* · 眠い（ねむい）*(buồn ngủ)* · 睡眠（すいみん）*(giấc ngủ)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **相** | ![相\|52](../../../../assets/images/japanese/kanjivg/076f8.svg) | **TƯƠNG** | `そう・しょう` | `あい` | 相談（そうだん）*(bàn bạc)* · 相手（あいて）*(đối phương)* |
+| **談** | ![談\|52](../../../../assets/images/japanese/kanjivg/08ac7.svg) | **ĐÀM** | `だん` | `-` | 相談（そうだん）*(bàn bạc, tư vấn)* · 冗談（じょうだん）*(nói đùa)* |
+| **痛** | ![痛\|52](../../../../assets/images/japanese/kanjivg/075db.svg) | **THỐNG** | `つう` | `いたい・いたむ` | 痛い（いたい）*(đau)* · 頭痛（ずつう）*(đau đầu)* |
+| **眠** | ![眠\|52](../../../../assets/images/japanese/kanjivg/07720.svg) | **MIÊN** | `みん` | `ねむる・ねむい` | 眠る（ねむる）*(ngủ)* · 眠い（ねむい）*(buồn ngủ)* · 睡眠（すいみん）*(giấc ngủ)* |
 
 ---
 
@@ -157,6 +157,14 @@ Hãy bắt đầu trước bằng 1-2 câu tiếng Nhật!
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第10課「日本語教室に参加したいんですが…」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 203 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=203) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. （　　）明日（あした）は雪（ゆき）が降（ふ）るかもしれません。
@@ -184,3 +192,4 @@ Hãy bắt đầu trước bằng 1-2 câu tiếng Nhật!
 ---
 
 [← Ngày 87](./buoi-15.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 89 →](./buoi-17.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

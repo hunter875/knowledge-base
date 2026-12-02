@@ -97,12 +97,12 @@
 
 ### 2.3. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **祝** | **CHÚC** | `しゅく` | `いわ.う` | Chúc mừng — お祝い（おいわい: quà mừng）, 祝日（しゅくじつ: ngày lễ） |
-| **礼** | **LỄ** | `れい, らい` | - | Lễ nghi, cảm ơn — お礼（おれい: lời/quà cảm ơn）, 失礼（しつれい: thất lễ） |
-| **情** | **TÌNH** | `じょう` | `なさ.け` | Tình cảm, tình hình — 情報（じょうほう: thông tin）, 事情（じじょう: hoàn cảnh） |
-| **報** | **BÁO** | `ほう` | `むく.いる` | Báo tin — 情報（じょうほう: thông tin）, 報告（ほうこく: báo cáo） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **祝** | ![祝\|52](../../../../assets/images/japanese/kanjivg/0795d.svg) | **CHÚC** | `しゅく` | `いわ.う` | Chúc mừng — お祝い（おいわい: quà mừng）, 祝日（しゅくじつ: ngày lễ） |
+| **礼** | ![礼\|52](../../../../assets/images/japanese/kanjivg/0793c.svg) | **LỄ** | `れい, らい` | - | Lễ nghi, cảm ơn — お礼（おれい: lời/quà cảm ơn）, 失礼（しつれい: thất lễ） |
+| **情** | ![情\|52](../../../../assets/images/japanese/kanjivg/060c5.svg) | **TÌNH** | `じょう` | `なさ.け` | Tình cảm, tình hình — 情報（じょうほう: thông tin）, 事情（じじょう: hoàn cảnh） |
+| **報** | ![報\|52](../../../../assets/images/japanese/kanjivg/05831.svg) | **BÁO** | `ほう` | `むく.いる` | Báo tin — 情報（じょうほう: thông tin）, 報告（ほうこく: báo cáo） |
 
 ---
 
@@ -186,6 +186,14 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第2課「まじめそうな人ですね」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 64](../../../../local_oversized/irodori-elementary-2-full.pdf#page=64) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B02-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 2 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B02-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 昨日、先生（　　） 私の 作文を 直して くださいました。
@@ -213,3 +221,4 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 ---
 
 [← Ngày 104](./buoi-32.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 106 →](./buoi-34.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -47,18 +47,18 @@ Trả lời thành tiếng trong 20 giây trước khi mở đáp án:
 
 ### 2.2. 10 Từ Vựng & Cụm Từ Mở Rộng (Minna Bài 1 + Irodori Bài 3)
 
-| STT | Từ vựng / Cụm từ | Kanji | Nghĩa tiếng Việt | Câu ví dụ thực tế |
-| :---: | :--- | :---: | :--- | :--- |
-| 1 | **～じん** | ～人 | người nước ~ *(quốc tịch)* | わたしは **ベトナムじん**です。*(Tôi là người Việt Nam.)* |
-| 2 | **～さい** | ～歳 | ~ tuổi *(xem lưu ý biến âm bên dưới)* | わたしは **25さい**（にじゅうごさい）です。*(Tôi 25 tuổi.)* |
-| 3 | **～から きました** | ～から来ました | đến từ ~ *(Irodori Bài 3)* | **ベトナムから きました**。*(Tôi đến từ Việt Nam.)* |
-| 4 | **しゅっしん** | 出身 | quê quán, xuất thân | **しゅっしん**は ハノイです。*(Quê tôi ở Hà Nội.)* |
-| 5 | **しごと** | 仕事 | công việc | お**しごと**は なんですか。*(Công việc của anh/chị là gì ạ?)* |
-| 6 | **きょうし** | 教師 | giáo viên *(dùng khi tự xưng nghề của mình)* | わたしは にほんごの **きょうし**です。*(Tôi là giáo viên tiếng Nhật.)* |
-| 7 | **けんきゅうしゃ** | 研究者 | nhà nghiên cứu | やまださんは だいがくの **けんきゅうしゃ**です。*(Anh Yamada là nhà nghiên cứu đại học.)* |
-| 8 | **ぎんこういん** | 銀行員 | nhân viên ngân hàng | あのひとは **ぎんこういん**です。*(Người kia là nhân viên ngân hàng.)* |
-| 9 | **しつれいですが** | 失礼ですが | xin lỗi cho tôi hỏi... *(mào đầu lịch sự)* | **しつれいですが**、おなまえは？ *(Xin lỗi cho tôi hỏi tên anh/chị ạ?)* |
-| 10 | **おなまえは？** | お名前は？ | tên của anh/chị là gì ạ? | しつれいですが、**おなまえは**？ *(Xin lỗi, quý danh của anh/chị là gì ạ?)* |
+| STT | Từ vựng / Cụm từ | Kanji | Thứ tự nét | Nghĩa tiếng Việt | Câu ví dụ thực tế |
+| :---: | :--- | :---: | :---: | :--- | :--- |
+| 1 | **～じん** | ～人 | ![人\|52](../../../../assets/images/japanese/kanjivg/04eba.svg) | người nước ~ *(quốc tịch)* | わたしは **ベトナムじん**です。*(Tôi là người Việt Nam.)* |
+| 2 | **～さい** | ～歳 | ![歳\|52](../../../../assets/images/japanese/kanjivg/06b73.svg) | ~ tuổi *(xem lưu ý biến âm bên dưới)* | わたしは **25さい**（にじゅうごさい）です。*(Tôi 25 tuổi.)* |
+| 3 | **～から きました** | ～から来ました | ![来\|52](../../../../assets/images/japanese/kanjivg/06765.svg) | đến từ ~ *(Irodori Bài 3)* | **ベトナムから きました**。*(Tôi đến từ Việt Nam.)* |
+| 4 | **しゅっしん** | 出身 | ![出\|52](../../../../assets/images/japanese/kanjivg/051fa.svg) | quê quán, xuất thân | **しゅっしん**は ハノイです。*(Quê tôi ở Hà Nội.)* |
+| 5 | **しごと** | 仕事 | ![仕\|52](../../../../assets/images/japanese/kanjivg/04ed5.svg) | công việc | お**しごと**は なんですか。*(Công việc của anh/chị là gì ạ?)* |
+| 6 | **きょうし** | 教師 | ![教\|52](../../../../assets/images/japanese/kanjivg/06559.svg) | giáo viên *(dùng khi tự xưng nghề của mình)* | わたしは にほんごの **きょうし**です。*(Tôi là giáo viên tiếng Nhật.)* |
+| 7 | **けんきゅうしゃ** | 研究者 | ![研\|52](../../../../assets/images/japanese/kanjivg/07814.svg) | nhà nghiên cứu | やまださんは だいがくの **けんきゅうしゃ**です。*(Anh Yamada là nhà nghiên cứu đại học.)* |
+| 8 | **ぎんこういん** | 銀行員 | ![銀\|52](../../../../assets/images/japanese/kanjivg/09280.svg) | nhân viên ngân hàng | あのひとは **ぎんこういん**です。*(Người kia là nhân viên ngân hàng.)* |
+| 9 | **しつれいですが** | 失礼ですが | ![失\|52](../../../../assets/images/japanese/kanjivg/05931.svg) | xin lỗi cho tôi hỏi... *(mào đầu lịch sự)* | **しつれいですが**、おなまえは？ *(Xin lỗi cho tôi hỏi tên anh/chị ạ?)* |
+| 10 | **おなまえは？** | お名前は？ | ![名\|52](../../../../assets/images/japanese/kanjivg/0540d.svg) | tên của anh/chị là gì ạ? | しつれいですが、**おなまえは**？ *(Xin lỗi, quý danh của anh/chị là gì ạ?)* |
 
 > **Bảng biến âm tuổi tác (`～歳`) bắt buộc nhớ:**
 > - **1 tuổi:** `いっさい` *(không đọc ichisai)* · **8 tuổi:** `はっさい` · **10 tuổi:** `じゅっさい`
@@ -154,6 +154,14 @@ Hãy điền thông tin **thật của chính bạn** vào 5 ô dưới đây, b
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第3課「よろしくお願いします」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 81](../../../../local_oversized/irodori-starter-full.pdf#page=81) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B03-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 3 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B03-02%5D_kiku2.mp3)
+
+---
+
 ## 6. Mini-Test Cuối Buổi (5 Câu)
 
 1. Cách đọc đúng của **20 tuổi** trong tiếng Nhật là gì?
@@ -190,3 +198,4 @@ Hãy điền thông tin **thật của chính bạn** vào 5 ô dưới đây, b
 ---
 
 [← Ngày 7](./buoi-07.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 9 →](./buoi-09.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

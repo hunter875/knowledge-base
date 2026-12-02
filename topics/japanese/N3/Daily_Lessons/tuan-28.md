@@ -98,16 +98,16 @@ Cuối cùng, không thể khẳng định một chiều cái nào ưu việt h�
 
 ### B. 8 Kanji hay nhầm trong mốc kiểm tra 400 Kanji
 
-| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Cặp dễ nhầm cần phân biệt |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **普** | フ | — | **PHỔ** | Phổ thông, rộng khắp | 普及 (fư-kyư:) ≠ 普通 (fư-tsư:) |
-| **及** | キュウ | およぶ | **CẬP** | Lan tới, đạt tới | 普及 (fư-kyư:) ≠ 吸収 (kyư:-shư:) |
-| **感** | カン | — | **CẢM** | Cảm nhận | 感覚 (kan-ka-kư) ≠ 感謝 (kan-sha) |
-| **覚** | カク | おぼえる・さめる | **GIÁC** | Giác quan, ghi nhớ | 感覚 (kan-ka-kư) ≠ 覚悟 (ka-kư-gô) |
-| **優** | ユウ | やさしい・すぐれる | **ƯU** | Ưu việt, dịu dàng | 優れる (sư-gư-rê-rư) ≠ 優しい (ya-sa-shi-i) |
-| **局** | キョク | — | **CỤC** | Cục, kết cục | 結局 (kêk-kyô-kư) ≠ 郵便局 (yư:-bin-kyô-kư) |
-| **適** | テキ | — | **THÍCH** | Thích hợp | 適切 (tê-ki-sê-tsư) ≠ 快適 (ka-i-tê-ki) |
-| **際** | サイ | きわ | **TẾ** | Dịp, thực tế | 実際 (jis-sa-i) ≠ 国際 (kô-kư-sa-i) |
+| Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Cặp dễ nhầm cần phân biệt |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **普** | ![普\|52](../../../../assets/images/japanese/kanjivg/0666e.svg) | フ | — | **PHỔ** | Phổ thông, rộng khắp | 普及 (fư-kyư:) ≠ 普通 (fư-tsư:) |
+| **及** | ![及\|52](../../../../assets/images/japanese/kanjivg/053ca.svg) | キュウ | およぶ | **CẬP** | Lan tới, đạt tới | 普及 (fư-kyư:) ≠ 吸収 (kyư:-shư:) |
+| **感** | ![感\|52](../../../../assets/images/japanese/kanjivg/0611f.svg) | カン | — | **CẢM** | Cảm nhận | 感覚 (kan-ka-kư) ≠ 感謝 (kan-sha) |
+| **覚** | ![覚\|52](../../../../assets/images/japanese/kanjivg/0899a.svg) | カク | おぼえる・さめる | **GIÁC** | Giác quan, ghi nhớ | 感覚 (kan-ka-kư) ≠ 覚悟 (ka-kư-gô) |
+| **優** | ![優\|52](../../../../assets/images/japanese/kanjivg/0512a.svg) | ユウ | やさしい・すぐれる | **ƯU** | Ưu việt, dịu dàng | 優れる (sư-gư-rê-rư) ≠ 優しい (ya-sa-shi-i) |
+| **局** | ![局\|52](../../../../assets/images/japanese/kanjivg/05c40.svg) | キョク | — | **CỤC** | Cục, kết cục | 結局 (kêk-kyô-kư) ≠ 郵便局 (yư:-bin-kyô-kư) |
+| **適** | ![適\|52](../../../../assets/images/japanese/kanjivg/09069.svg) | テキ | — | **THÍCH** | Thích hợp | 適切 (tê-ki-sê-tsư) ≠ 快適 (ka-i-tê-ki) |
+| **際** | ![際\|52](../../../../assets/images/japanese/kanjivg/0969b.svg) | サイ | きわ | **TẾ** | Dịp, thực tế | 実際 (jis-sa-i) ≠ 国際 (kô-kư-sa-i) |
 
 ---
 
@@ -169,6 +169,14 @@ Bài viết của tôi:
 ```
 
 </details>
+
+---
+
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第3課「引っ越しの準備はどうですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 109](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=109) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B03-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 3 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B03-02%5D_kiku2.mp3)
 
 ---
 
@@ -249,3 +257,4 @@ Làm nghiêm túc trong 25 phút không tra từ điển. Đạt **≥ 8/10 câu
 ---
 
 [← Tuần 27](./tuan-27.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 29 →](./tuan-29.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

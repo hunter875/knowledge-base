@@ -79,12 +79,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **売** | **MẠI** | バイ | う(る)・う(れる) | 売(う)る (bán), 売(う)れる (bán chạy), 売店(ばいてん) (quầy bán hàng) |
-| **選** | **TUYỂN** | セン | えら(ぶ) | 選(えら)ぶ (chọn), 選手(せんしゅ) (tuyển thủ) |
-| **通** | **THÔNG** | ツウ | とお(る)・かよ(う) | 通(かよ)う (đi lại thường xuyên), 通勤(つうきん) (đi làm), 通(とお)る (đi qua) |
-| **景** | **CẢNH** | ケイ | — | 景色(けしき) (phong cảnh), 風景(ふうけい) (phong cảnh) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **売** | ![売\|52](../../../../assets/images/japanese/kanjivg/058f2.svg) | **MẠI** | バイ | う(る)・う(れる) | 売(う)る (bán), 売(う)れる (bán chạy), 売店(ばいてん) (quầy bán hàng) |
+| **選** | ![選\|52](../../../../assets/images/japanese/kanjivg/09078.svg) | **TUYỂN** | セン | えら(ぶ) | 選(えら)ぶ (chọn), 選手(せんしゅ) (tuyển thủ) |
+| **通** | ![通\|52](../../../../assets/images/japanese/kanjivg/0901a.svg) | **THÔNG** | ツウ | とお(る)・かよ(う) | 通(かよ)う (đi lại thường xuyên), 通勤(つうきん) (đi làm), 通(とお)る (đi qua) |
+| **景** | ![景\|52](../../../../assets/images/japanese/kanjivg/0666f.svg) | **CẢNH** | ケイ | — | 景色(けしき) (phong cảnh), 風景(ふうけい) (phong cảnh) |
 
 ---
 
@@ -160,6 +160,14 @@ Bài viết của tôi: [Dán bài viết vào đây]
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第4課「昨日はすごい雨でしたね」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 100 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=100) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B04-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B04-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 音楽(おんがく)を（　　）ながら、ジョギングをするのが好(す)きです。
@@ -190,3 +198,4 @@ Bài viết của tôi: [Dán bài viết vào đây]
 ---
 
 [← Ngày 78 (Tổng ôn Tuần 13)](./buoi-06.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 80 →](./buoi-08.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -82,12 +82,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **増** | **TĂNG** | `ぞう` | `ふ.える, ふ.やす` | Tăng — 増える（ふえる: tăng lên）, 増加（ぞうか: sự gia tăng） |
-| **減** | **GIẢM** | `げん` | `へ.る, へ.らす` | Giảm — 減る（へる: giảm xuống）, 減らす（へらす: làm giảm） |
-| **落** | **LẠC** | `らく` | `お.ちる, お.とす` | Rơi — 落ちる（おちる: rơi xuống）, 落とす（おとす: đánh rơi） |
-| **幸** | **HẠNH** | `こう` | `さいわ.い, しあわ.せ` | Hạnh phúc — 幸せ（しあわせ: hạnh phúc）, 幸福（こうふく: hạnh phúc） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **増** | ![増\|52](../../../../assets/images/japanese/kanjivg/05897.svg) | **TĂNG** | `ぞう` | `ふ.える, ふ.やす` | Tăng — 増える（ふえる: tăng lên）, 増加（ぞうか: sự gia tăng） |
+| **減** | ![減\|52](../../../../assets/images/japanese/kanjivg/06e1b.svg) | **GIẢM** | `げん` | `へ.る, へ.らす` | Giảm — 減る（へる: giảm xuống）, 減らす（へらす: làm giảm） |
+| **落** | ![落\|52](../../../../assets/images/japanese/kanjivg/0843d.svg) | **LẠC** | `らく` | `お.ちる, お.とす` | Rơi — 落ちる（おちる: rơi xuống）, 落とす（おとす: đánh rơi） |
+| **幸** | ![幸\|52](../../../../assets/images/japanese/kanjivg/05e78.svg) | **HẠNH** | `こう` | `さいわ.い, しあわ.せ` | Hạnh phúc — 幸せ（しあわせ: hạnh phúc）, 幸福（こうふく: hạnh phúc） |
 
 ---
 
@@ -169,6 +169,14 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第5課「早く予約したほうがいいですよ」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 140](../../../../local_oversized/irodori-elementary-2-full.pdf#page=140) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B05-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 5 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B05-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 雲（くも）が たくさん 出て きましたね。今にも 雨が （　　）。
@@ -196,3 +204,4 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 ---
 
 [← Ngày 108 (Tổng ôn Tuần 18)](./buoi-36.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 110 →](./buoi-38.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

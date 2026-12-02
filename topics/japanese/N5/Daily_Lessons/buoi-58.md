@@ -200,6 +200,14 @@ Hãy tự tìm chỗ sai trong 5 câu sau trước khi mở đáp án:
 - [ ] Ghi lại toàn bộ những động từ mình chia chậm quá 3 giây hoặc chia sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 - [ ] Chỉ chuyển sang Ngày 59 khi đã chia đúng tối thiểu **18/20 động từ** ở Bước 2!
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第18課「休みの日は何をしましたか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 478](../../../../local_oversized/irodori-starter-full.pdf#page=478) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B18-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 18 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B18-02%5D_kiku2.mp3)
+
+---
+
 ---
 
 [← Ngày 57](./buoi-57.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 59 →](./buoi-59.md)

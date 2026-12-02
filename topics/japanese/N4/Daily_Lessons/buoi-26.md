@@ -79,12 +79,12 @@
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **笑** | ショウ / わら（う）・え（む） | **TIẾU** | Cười | 笑う（わらう）、笑顔（えがお） |
-| **泣** | キュウ / な（く） | **KHẮP** | Khóc | 泣く（なく）、泣き声（なきごえ） |
-| **怒** | ド / おこ（る） | **NỘ** | Tức giận | 怒る（おこる）、怒り（いかり） |
-| **謝** | シャ / あやま（る） | **TẠ** | Xin lỗi, cảm tạ | 謝る（あやまる）、感謝（かんしゃ） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **笑** | ![笑\|52](../../../../assets/images/japanese/kanjivg/07b11.svg) | ショウ / わら（う）・え（む） | **TIẾU** | Cười | 笑う（わらう）、笑顔（えがお） |
+| **泣** | ![泣\|52](../../../../assets/images/japanese/kanjivg/06ce3.svg) | キュウ / な（く） | **KHẮP** | Khóc | 泣く（なく）、泣き声（なきごえ） |
+| **怒** | ![怒\|52](../../../../assets/images/japanese/kanjivg/06012.svg) | ド / おこ（る） | **NỘ** | Tức giận | 怒る（おこる）、怒り（いかり） |
+| **謝** | ![謝\|52](../../../../assets/images/japanese/kanjivg/08b1d.svg) | シャ / あやま（る） | **TẠ** | Xin lỗi, cảm tạ | 謝る（あやまる）、感謝（かんしゃ） |
 
 ---
 
@@ -157,6 +157,14 @@ Hãy chấm bài giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第16課「食べすぎないようにしています」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 337 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=337) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B16-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B16-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. チーズは牛乳（　　　）作られます。
@@ -184,3 +192,4 @@ Hãy chấm bài giúp tôi:
 ---
 
 [← Ngày 97](./buoi-25.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 99 →](./buoi-27.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

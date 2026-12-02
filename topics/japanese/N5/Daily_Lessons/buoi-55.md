@@ -84,14 +84,14 @@
 
 ### 2.2. Bảng 6 Kanji cuối chốt mốc 100–120 Kanji N5 (`考・着・足・多・少・古`)
 
-| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
-|---|---|---|---|---|
-| **考** | **KHẢO** | かんが(える) | コウ | 考える (かんがえる: suy nghĩ) |
-| **着** | **TRƯỚC** | つ(く), き(る) | チャク | 着く (つく: đến nơi), 着る (きる: mặc) |
-| **足** | **TÚC** | あし, た(りる) | ソク | 足 (あし: chân), 足りる (たりる: đủ) |
-| **多** | **ĐA** | おお(い) | タ | 多い (おおい: nhiều), 多分 (たぶん: có lẽ) |
-| **少** | **THIỂU** | すく(ない), すこ(し) | ショウ | 少ない (すくない: ít), 少し (すこし: một chút) |
-| **古** | **CỔ** | ふる(い) | コ | 古い (ふるい: cũ) |
+| Kanji | Thứ tự nét | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **考** | ![考\|52](../../../../assets/images/japanese/kanjivg/08003.svg) | **KHẢO** | かんが(える) | コウ | 考える (かんがえる: suy nghĩ) |
+| **着** | ![着\|52](../../../../assets/images/japanese/kanjivg/07740.svg) | **TRƯỚC** | つ(く), き(る) | チャク | 着く (つく: đến nơi), 着る (きる: mặc) |
+| **足** | ![足\|52](../../../../assets/images/japanese/kanjivg/08db3.svg) | **TÚC** | あし, た(りる) | ソク | 足 (あし: chân), 足りる (たりる: đủ) |
+| **多** | ![多\|52](../../../../assets/images/japanese/kanjivg/0591a.svg) | **ĐA** | おお(い) | タ | 多い (おおい: nhiều), 多分 (たぶん: có lẽ) |
+| **少** | ![少\|52](../../../../assets/images/japanese/kanjivg/05c11.svg) | **THIỂU** | すく(ない), すこ(し) | ショウ | 少ない (すくない: ít), 少し (すこし: một chút) |
+| **古** | ![古\|52](../../../../assets/images/japanese/kanjivg/053e4.svg) | **CỔ** | ふる(い) | コ | 古い (ふるい: cũ) |
 
 ---
 
@@ -189,6 +189,14 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第17課「映画を見に行きました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 452](../../../../local_oversized/irodori-starter-full.pdf#page=452) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B17-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 17 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B17-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 56.
@@ -217,3 +225,4 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 ---
 
 [← Ngày 54 (Tổng ôn Tuần 9)](./buoi-54.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 56 →](./buoi-56.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

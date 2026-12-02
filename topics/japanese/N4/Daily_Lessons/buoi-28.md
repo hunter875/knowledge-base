@@ -86,12 +86,12 @@
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **感** | カン | **CẢM** | Cảm giác, cảm động | 感動（かんどう）、感想（かんそう） |
-| **動** | ドウ / うご（く・かす） | **ĐỘNG** | Chuyển động | 動く（うごく）、動物（どうぶつ） |
-| **物** | ブツ・モツ / もの | **VẬT** | Đồ vật, câu chuyện | 物語（ものがたり）、動物（どうぶつ） |
-| **語** | ゴ / かた（る） | **NGỮ** | Ngôn ngữ, kể chuyện | 物語（ものがたり）、日本語（にほんご） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **感** | ![感\|52](../../../../assets/images/japanese/kanjivg/0611f.svg) | カン | **CẢM** | Cảm giác, cảm động | 感動（かんどう）、感想（かんそう） |
+| **動** | ![動\|52](../../../../assets/images/japanese/kanjivg/052d5.svg) | ドウ / うご（く・かす） | **ĐỘNG** | Chuyển động | 動く（うごく）、動物（どうぶつ） |
+| **物** | ![物\|52](../../../../assets/images/japanese/kanjivg/07269.svg) | ブツ・モツ / もの | **VẬT** | Đồ vật, câu chuyện | 物語（ものがたり）、動物（どうぶつ） |
+| **語** | ![語\|52](../../../../assets/images/japanese/kanjivg/08a9e.svg) | ゴ / かた（る） | **NGỮ** | Ngôn ngữ, kể chuyện | 物語（ものがたり）、日本語（にほんご） |
 
 ---
 
@@ -165,6 +165,14 @@ Hãy giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第17課「兄がくれたお守りです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 356 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=356) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B17-01%5D_kaiwa.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 17 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B17-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 隣の部屋で誰かが歌っている（　　　）が聞こえます。
@@ -192,3 +200,4 @@ Hãy giúp tôi:
 ---
 
 [← Ngày 99](./buoi-27.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 101 →](./buoi-29.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

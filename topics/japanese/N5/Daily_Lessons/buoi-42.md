@@ -156,6 +156,14 @@ Bài làm của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第13課「このバスは空港に行きますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 336](../../../../local_oversized/irodori-starter-full.pdf#page=336) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B13-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B13-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Kiểm tra Bài 16–18 (5 câu chuẩn JLPT N5) (15p)
 
 1. 朝（あさ）起（お）きて、シャワーを（　　）、朝（あさ）ごはんを食（た）べます。

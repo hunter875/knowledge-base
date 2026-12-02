@@ -86,12 +86,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`買・売・読・書`)
 
-| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
-|---|---|---|---|---|
-| **買** | **MÃI** | か(う) | バイ | 買う (かう: mua), 買い物 (かいもの: mua sắm) |
-| **売** | **MẠI** | う(る) | バイ | 売る (うる: bán), 売り場 (うりば: quầy bán hàng) |
-| **読** | **ĐỘC** | よ(む) | ドク | 読む (よむ: đọc), 読書 (どくしょ: việc đọc sách) |
-| **書** | **THƯ** | か(く) | ショ | 書く (かく: viết), 辞書 (じしょ: từ điển), 図書館 (としょかん: thư viện) |
+| Kanji | Thứ tự nét | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **買** | ![買\|52](../../../../assets/images/japanese/kanjivg/08cb7.svg) | **MÃI** | か(う) | バイ | 買う (かう: mua), 買い物 (かいもの: mua sắm) |
+| **売** | ![売\|52](../../../../assets/images/japanese/kanjivg/058f2.svg) | **MẠI** | う(る) | バイ | 売る (うる: bán), 売り場 (うりば: quầy bán hàng) |
+| **読** | ![読\|52](../../../../assets/images/japanese/kanjivg/08aad.svg) | **ĐỘC** | よ(む) | ドク | 読む (よむ: đọc), 読書 (どくしょ: việc đọc sách) |
+| **書** | ![書\|52](../../../../assets/images/japanese/kanjivg/066f8.svg) | **THƯ** | か(く) | ショ | 書く (かく: viết), 辞書 (じしょ: từ điển), 図書館 (としょかん: thư viện) |
 
 ---
 
@@ -181,6 +181,14 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第15課「電池がほしいんですが…」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 395](../../../../local_oversized/irodori-starter-full.pdf#page=395) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B15-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 15 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B15-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 50. Sai câu nào ghi ngay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
@@ -208,3 +216,4 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 ---
 
 [← Ngày 48 (Tổng ôn Tuần 8)](./buoi-48.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 50 →](./buoi-50.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -101,12 +101,12 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`学・校・本・語`)
 
-| Kanji | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
-|---|---|---|---|---|
-| **学** | **HỌC** | ガク | まな（ぶ） | học — **大学**（だいがく: đại học）, **学生**（がくせい: học sinh/sinh viên） |
-| **校** | **HIỆU** | コウ | — | trường học — **学校**（がっこう: trường học）, **高校**（こうこう: trường cấp 3） |
-| **本** | **BẢN** | ホン | もと | sách, gốc — **本**（ほん: sách）, **日本**（にほん: Nhật Bản） |
-| **語** | **NGỮ** | ゴ | かた（る） | ngôn ngữ — **日本語**（にほんご: tiếng Nhật）, **英語**（えいご: tiếng Anh） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| --- | :---: | --- | --- | --- | --- |
+| **学** | ![学\|52](../../../../assets/images/japanese/kanjivg/05b66.svg) | **HỌC** | ガク | まな（ぶ） | học — **大学**（だいがく: đại học）, **学生**（がくせい: học sinh/sinh viên） |
+| **校** | ![校\|52](../../../../assets/images/japanese/kanjivg/06821.svg) | **HIỆU** | コウ | — | trường học — **学校**（がっこう: trường học）, **高校**（こうこう: trường cấp 3） |
+| **本** | ![本\|52](../../../../assets/images/japanese/kanjivg/0672c.svg) | **BẢN** | ホン | もと | sách, gốc — **本**（ほん: sách）, **日本**（にほん: Nhật Bản） |
+| **語** | ![語\|52](../../../../assets/images/japanese/kanjivg/08a9e.svg) | **NGỮ** | ゴ | かた（る） | ngôn ngữ — **日本語**（にほんご: tiếng Nhật）, **英語**（えいご: tiếng Anh） |
 
 ---
 
@@ -181,6 +181,14 @@ Hãy chấm đoạn văn 6-8 câu dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第11課「どんなマンガが好きですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 285](../../../../local_oversized/irodori-starter-full.pdf#page=285) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B11-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 11 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B11-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Chọn cặp trợ từ đúng: `でんしゃ（　） のって、きょうとえきで でんしゃ（　） おります。`
@@ -204,3 +212,4 @@ Hãy chấm đoạn văn 6-8 câu dưới đây của mình:
 ---
 
 [← Ngày 36 (Tổng ôn Tuần 6)](./buoi-36.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 38 →](./buoi-38.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

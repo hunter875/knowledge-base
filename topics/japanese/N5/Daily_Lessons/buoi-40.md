@@ -80,12 +80,12 @@
 
 ### 2.2. Kanji mục tiêu buổi học
 
-| Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| **忘** | **VONG** | 7 | `ぼう` | `わす.れる` | 忘れる (`わすれる`: quên), 忘れ物 (`わすれもの`: đồ bỏ quên) |
-| **返** | **PHẢN** | 7 | `へん` | `かえ.す` | 返す (`かえす`: trả lại), 返事 (`へんじ`: hồi âm) |
-| **払** | **PHẤT** | 5 | `ふつ` | `はら.う` | 払う (`はらう`: trả tiền), 支払う (`しはらう`: chi trả) |
-| **禁** | **CẤM** | 13 | `きん` | - | 禁煙 (`きんえん`: cấm hút thuốc), 禁止 (`きんし`: nghiêm cấm) |
+| Kanji | Thứ tự nét | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :---: | :---: | :--- | :--- | :--- |
+| **忘** | ![忘\|52](../../../../assets/images/japanese/kanjivg/05fd8.svg) | **VONG** | 7 | `ぼう` | `わす.れる` | 忘れる (`わすれる`: quên), 忘れ物 (`わすれもの`: đồ bỏ quên) |
+| **返** | ![返\|52](../../../../assets/images/japanese/kanjivg/08fd4.svg) | **PHẢN** | 7 | `へん` | `かえ.す` | 返す (`かえす`: trả lại), 返事 (`へんじ`: hồi âm) |
+| **払** | ![払\|52](../../../../assets/images/japanese/kanjivg/06255.svg) | **PHẤT** | 5 | `ふつ` | `はら.う` | 払う (`はらう`: trả tiền), 支払う (`しはらう`: chi trả) |
+| **禁** | ![禁\|52](../../../../assets/images/japanese/kanjivg/07981.svg) | **CẤM** | 13 | `きん` | - | 禁煙 (`きんえん`: cấm hút thuốc), 禁止 (`きんし`: nghiêm cấm) |
 
 ---
 
@@ -160,6 +160,14 @@ Bài làm của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第12課「いっしょに飲みに行きませんか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 311](../../../../local_oversized/irodori-starter-full.pdf#page=311) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B12-05%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 12 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B12-06%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Chọn đáp án đúng nhất hoặc điền dạng đúng của động từ:
@@ -187,3 +195,4 @@ Chọn đáp án đúng nhất hoặc điền dạng đúng của động từ:
 ---
 
 [← Ngày 39](./buoi-39.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 41 →](./buoi-41.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

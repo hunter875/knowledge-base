@@ -86,12 +86,12 @@
 
 ### 2.2. Củng cố Kanji địa điểm & sinh hoạt (Ôn & Mở rộng Bài 10)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **駅** | **DỊCH** | `えき` | — | nhà ga | 駅（えき）（nhà ga）、駅前（えきまえ）（trước nhà ga） |
-| **店** | **ĐIẾM** | `てん` | `みせ` | cửa hàng | 店（みせ）（cửa hàng）、喫茶店（きっさてん）（quán cà phê） |
-| **屋** | **ỐC** | `おく` | `や` | tiệm, nhà | 本屋（ほんや）（hiệu sách）、花屋（はなや）（tiệm hoa）、部屋（へや）（phòng） |
-| **間** | **GIAN** | `かん・けん` | `あいだ・ま` | khoảng, giữa | 間（あいだ）（ở giữa）、時間（じかん）（thời gian） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **駅** | ![駅\|52](../../../../assets/images/japanese/kanjivg/099c5.svg) | **DỊCH** | `えき` | — | nhà ga | 駅（えき）（nhà ga）、駅前（えきまえ）（trước nhà ga） |
+| **店** | ![店\|52](../../../../assets/images/japanese/kanjivg/05e97.svg) | **ĐIẾM** | `てん` | `みせ` | cửa hàng | 店（みせ）（cửa hàng）、喫茶店（きっさてん）（quán cà phê） |
+| **屋** | ![屋\|52](../../../../assets/images/japanese/kanjivg/05c4b.svg) | **ỐC** | `おく` | `や` | tiệm, nhà | 本屋（ほんや）（hiệu sách）、花屋（はなや）（tiệm hoa）、部屋（へや）（phòng） |
+| **間** | ![間\|52](../../../../assets/images/japanese/kanjivg/09593.svg) | **GIAN** | `かん・けん` | `あいだ・ま` | khoảng, giữa | 間（あいだ）（ở giữa）、時間（じかん）（thời gian） |
 
 ---
 
@@ -165,6 +165,14 @@ Hãy chấm đoạn văn miêu tả căn phòng và khu phố dưới đây củ
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第8課「山田さんはどこにいますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 215](../../../../local_oversized/irodori-starter-full.pdf#page=215) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B08-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 8 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B08-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
@@ -191,3 +199,4 @@ Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
 ---
 
 [← Ngày 25](./buoi-25.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 27 →](./buoi-27.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

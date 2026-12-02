@@ -86,12 +86,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`送・教・作・貸`)
 
-| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
-|---|---|---|---|---|
-| **送** | **TỐNG** | おく(る) | ソウ | 送る (おくる: gửi/tiễn), 放送 (ほうそう: phát sóng) |
-| **教** | **GIÁO** | おし(える) | キョウ | 教える (おしえる: dạy/chỉ), 教室 (きょうしつ: phòng học) |
-| **作** | **TÁC** | つく(る) | サク | 作る (つくる: làm/nấu), 作文 (さくぶん: bài tập làm văn) |
-| **貸** | **THẢI** | か(す) | タイ | 貸す (かす: cho mượn) |
+| Kanji | Thứ tự nét | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **送** | ![送\|52](../../../../assets/images/japanese/kanjivg/09001.svg) | **TỐNG** | おく(る) | ソウ | 送る (おくる: gửi/tiễn), 放送 (ほうそう: phát sóng) |
+| **教** | ![教\|52](../../../../assets/images/japanese/kanjivg/06559.svg) | **GIÁO** | おし(える) | キョウ | 教える (おしえる: dạy/chỉ), 教室 (きょうしつ: phòng học) |
+| **作** | ![作\|52](../../../../assets/images/japanese/kanjivg/04f5c.svg) | **TÁC** | つく(る) | サク | 作る (つくる: làm/nấu), 作文 (さくぶん: bài tập làm văn) |
+| **貸** | ![貸\|52](../../../../assets/images/japanese/kanjivg/08cb8.svg) | **THẢI** | か(す) | タイ | 貸す (かす: cho mượn) |
 
 ---
 
@@ -192,6 +192,14 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第16課「これ、いくらですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 422](../../../../local_oversized/irodori-starter-full.pdf#page=422) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B16-07%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B16-08%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 54.
@@ -222,3 +230,4 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 ---
 
 [← Ngày 52](./buoi-52.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 54 (Tổng ôn Tuần 9) →](./buoi-54.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

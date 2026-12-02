@@ -69,11 +69,11 @@
 
 ### 1.2. Kanji chặng cuối (3 chữ)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **感** | **CẢM** | 13 | `かん` | `-` | **感謝** (`かんしゃ` — cảm tạ), **感動** (`かんどう` — cảm động) |
-| **謝** | **TẠ** | 17 | `しゃ` | `あやま.る` | **感謝** (`かんしゃ`), **謝る** (`あやまる` — xin lỗi) |
-| **夢** | **MỘNG** | 13 | `む` | `ゆめ` | **夢** (`ゆめ` — giấc mơ, ước mơ) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **感** | ![感\|52](../../../../assets/images/japanese/kanjivg/0611f.svg) | **CẢM** | 13 | `かん` | `-` | **感謝** (`かんしゃ` — cảm tạ), **感動** (`かんどう` — cảm động) |
+| **謝** | ![謝\|52](../../../../assets/images/japanese/kanjivg/08b1d.svg) | **TẠ** | 17 | `しゃ` | `あやま.る` | **感謝** (`かんしゃ`), **謝る** (`あやまる` — xin lỗi) |
+| **夢** | ![夢\|52](../../../../assets/images/japanese/kanjivg/05922.svg) | **MỘNG** | 13 | `む` | `ゆめ` | **夢** (`ゆめ` — giấc mơ, ước mơ) |
 
 ---
 
@@ -169,6 +169,14 @@ Chọn đáp án đúng nhất cho 6 câu chuẩn đề thi JLPT N4:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第16課「地震が来ても、あわてて動かないでください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 426](../../../../local_oversized/irodori-elementary-2-full.pdf#page=426) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B16-02%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B16-03%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Output Thực chiến + Cột mốc Hoàn tất 50 bài Minna! (30p)
 
 > 🎉 **CHÚC MỪNG CỘT MỐC LỚN!** Bạn đã chính thức hoàn thành toàn bộ **50 bài Minna no Nihongo I & II (N5 + N4)**! Từ ngày mai (Ngày 125), ta bước vào giai đoạn **Tổng ôn hệ thống & Chiến đấu 10 Đề thi thử N4**!
@@ -195,3 +203,4 @@ Hãy chấm bài phát biểu / hội thoại ngắn dưới đây của mình:
 ---
 
 [← Ngày 123](./buoi-51.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 125–126 →](./buoi-53.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

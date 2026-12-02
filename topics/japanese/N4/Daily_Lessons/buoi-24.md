@@ -83,12 +83,12 @@
 
 ### B. Ôn 4 Kanji trọng tâm Tuần 16 (dễ nhầm lẫn)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Phân biệt nhanh |
-| :---: | --- | --- | --- | --- |
-| **治** | ジ・チ / なお（る） | **TRỊ** | Khỏi (bệnh/vết thương) | Có bộ Thủy `氵` → trị bệnh (`病気が治る`) |
-| **直** | チョク / なお（る） | **TRỰC** | Sửa (đồ vật/lỗi sai) | Thẳng thắn, sửa ngay ngắn (`機械が直る`) |
-| **習** | シュウ / なら（う） | **TẬP** | Học, luyện tập | `習慣` (thói quen), `練習` (luyện tập) |
-| **慣** | カン / な（れる） | **QUEN** | Quen thuộc | Có bộ Tâm đứng `忄` → quen trong lòng (`慣れる`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Phân biệt nhanh |
+| :---: | :---: | --- | --- | --- | --- |
+| **治** | ![治\|52](../../../../assets/images/japanese/kanjivg/06cbb.svg) | ジ・チ / なお（る） | **TRỊ** | Khỏi (bệnh/vết thương) | Có bộ Thủy `氵` → trị bệnh (`病気が治る`) |
+| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク / なお（る） | **TRỰC** | Sửa (đồ vật/lỗi sai) | Thẳng thắn, sửa ngay ngắn (`機械が直る`) |
+| **習** | ![習\|52](../../../../assets/images/japanese/kanjivg/07fd2.svg) | シュウ / なら（う） | **TẬP** | Học, luyện tập | `習慣` (thói quen), `練習` (luyện tập) |
+| **慣** | ![慣\|52](../../../../assets/images/japanese/kanjivg/06163.svg) | カン / な（れる） | **QUEN** | Quen thuộc | Có bộ Tâm đứng `忄` → quen trong lòng (`慣れる`) |
 
 ---
 
@@ -163,6 +163,14 @@ Hãy đánh giá giúp tôi theo 4 tiêu chí:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第14課「休みを取ってもいいでしょうか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 290 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=290) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B14-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 14 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B14-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt Tuần 16 — Mini-Test 5 câu (15p)
 
 1. 忘れない（　　　）、スマホにアラームをセットしました。
@@ -190,3 +198,4 @@ Hãy đánh giá giúp tôi theo 4 tiêu chí:
 ---
 
 [← Ngày 95](./buoi-23.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 97 →](./buoi-25.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

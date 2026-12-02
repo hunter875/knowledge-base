@@ -124,12 +124,12 @@ Những động từ dưới đây **KHÔNG** dùng công thức `お～にな�
 
 ### 2.3. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **利** | **LỢI** | 7 | `り` | `き.く` | 利用 (`りよう`), 便利 (`べんり`) |
-| **勤** | **CẦN** | 12 | `きん` | `つと.める` | 勤める (`つとめる`), 出勤 (`しゅっきん`), 通勤 (`つうきん`) |
-| **存** | **TỒN** | 6 | `そん・ぞん` | - | ご存じ (`ごぞんじ`), 保存 (`ほぞん`) |
-| **様** | **DẠNG** | 14 | `よう` | `さま` | 奥様 (`おくさま`), お客様 (`おきゃくさま`), 様子 (`ようす`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **利** | ![利\|52](../../../../assets/images/japanese/kanjivg/05229.svg) | **LỢI** | 7 | `り` | `き.く` | 利用 (`りよう`), 便利 (`べんり`) |
+| **勤** | ![勤\|52](../../../../assets/images/japanese/kanjivg/052e4.svg) | **CẦN** | 12 | `きん` | `つと.める` | 勤める (`つとめる`), 出勤 (`しゅっきん`), 通勤 (`つうきん`) |
+| **存** | ![存\|52](../../../../assets/images/japanese/kanjivg/05b58.svg) | **TỒN** | 6 | `そん・ぞん` | - | ご存じ (`ごぞんじ`), 保存 (`ほぞん`) |
+| **様** | ![様\|52](../../../../assets/images/japanese/kanjivg/069d8.svg) | **DẠNG** | 14 | `よう` | `さま` | 奥様 (`おくさま`), お客様 (`おきゃくさま`), 様子 (`ようす`) |
 
 ---
 
@@ -209,6 +209,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第14課「前髪は、もう少し短く切ってもらえますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 379](../../../../local_oversized/irodori-elementary-2-full.pdf#page=379) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B14-02%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 14 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B14-03%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 田中先生は今、研究室に（　　）か。
@@ -238,3 +246,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 120 (Tổng ôn Tuần 20)](./buoi-48.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 122 →](./buoi-50.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

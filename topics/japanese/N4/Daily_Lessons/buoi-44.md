@@ -99,12 +99,12 @@
 
 ### 2.2. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **席** | **TỊCH** | 10 | `せき` | - | 出席 (`しゅっせき`), 欠席 (`けっせき`), 座席 (`ざせき`) |
-| **予** | **DỰ** | 4 | `よ` | - | 予定 (`よてい`), 予約 (`ようやく`), 天気予報 (`てんきよほう`) |
-| **進** | **TIẾN** | 11 | `しん` | `すす.む, すす.める` | 進む (`すすむ`), 進める (`すすめる`) |
-| **注** | **CHÚ** | 8 | `ちゅう` | `そそ.ぐ` | 注文 (`ちゅうもん`), 注意 (`ちゅうい`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **席** | ![席\|52](../../../../assets/images/japanese/kanjivg/05e2d.svg) | **TỊCH** | 10 | `せき` | - | 出席 (`しゅっせき`), 欠席 (`けっせき`), 座席 (`ざせき`) |
+| **予** | ![予\|52](../../../../assets/images/japanese/kanjivg/04e88.svg) | **DỰ** | 4 | `よ` | - | 予定 (`よてい`), 予約 (`ようやく`), 天気予報 (`てんきよほう`) |
+| **進** | ![進\|52](../../../../assets/images/japanese/kanjivg/09032.svg) | **TIẾN** | 11 | `しん` | `すす.む, すす.める` | 進む (`すすむ`), 進める (`すすめる`) |
+| **注** | ![注\|52](../../../../assets/images/japanese/kanjivg/06ce8.svg) | **CHÚ** | 8 | `ちゅう` | `そそ.ぐ` | 注文 (`ちゅうもん`), 注意 (`ちゅうい`) |
 
 ---
 
@@ -173,6 +173,14 @@ Bài báo cáo của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第10課「どんな服を着て行けばいいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 280](../../../../local_oversized/irodori-elementary-2-full.pdf#page=280) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. A:「もう昼ごはんを食べましたか。」B:「いいえ、これから（　　）ところです。」
@@ -199,3 +207,4 @@ Bài báo cáo của tôi:
 ---
 
 [← Ngày 115](./buoi-43.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 117 →](./buoi-45.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

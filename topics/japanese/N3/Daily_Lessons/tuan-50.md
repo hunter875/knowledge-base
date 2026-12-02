@@ -89,18 +89,18 @@
 
 *(Mở học đầy đủ cả 35 cặp tại [35 Cặp Kanji Dễ nhầm N5–N3](../02_Kanji/cap-kanji-de-nham-n5-n3.md).)*
 
-| Cặp Kanji dễ nhầm | Hán Việt | Nghĩa A | Từ mẫu B (Cách đọc · Phiên âm Việt) | Nghĩa B | Mẹo phân biệt nhanh |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **末 / 未** | **MẠT** | cuối tuần | **未来** (`みらい` · `mi-ra-i`) | tương lai | Nét trên dài = Cuối (`末`); nét trên ngắn = Chưa (`未`) |
-| **待 / 持** | **ĐÃI** | kỳ vọng | **維持** (`いじ` · `i-ji`) | duy trì | `彳` đi chờ (`待`) · `扌` tay giữ (`持`) |
-| **買 / 売** | **MÃI** | mua sắm | **発売** (`はつばい` · `ha-tsư-ba-i`) | mở bán | `買` có lưới/tiền (`罒+貝`) · `売` có `士` trên đầu |
-| **決 / 快** | **QUYẾT** | quyết định | **快適** (`かいてき` · `ka-i-tê-ki`) | thoải mái | `氵` nước chảy dứt khoát (`決`) · `忄` tâm vui vẻ (`快`) |
-| **晴 / 精** | **TẠNH** | trời nắng | **精神** (`せいしん` · `sê-i-shin`) | tinh thần | `日` mặt trời (`晴`) · `米` hạt gạo nuôi tinh thần (`精`) |
-| **活 / 話** | **HOẠT** | sinh hoạt | **会話** (`かいわ` · `ka-i-wa`) | hội thoại | `氵` nước duy trì sự sống (`活`) · `言` lời nói (`話`) |
-| **洗 / 先** | **TẨY** | giặt giũ | **先生** (`せんせい` · `sên-sê-i`) | giáo viên | `洗` có bộ Thủy `氵` (giặt cần nước) |
-| **軽 / 経** | **KHINH** | thoải mái, nhẹ nhàng | **経験** (`けいけん` · `kê-i-kên`) | kinh nghiệm | `車` xe nhẹ (`軽`) · `糸` sợi chỉ xuyên suốt (`経`) |
-| **特 / 時** | **ĐẶC** | đặc trưng | **時代** (`じだい` · `ji-đa-i`) | thời đại | `牜` con trâu khác biệt (`特`) · `日` mặt trời đếm giờ (`時`) |
-| **冷 / 令** | **LẠNH** | làm lạnh | **命令** (`めいれい` · `mê-i-rê-i`) | mệnh lệnh | `冫` băng đá (`冷`) — thêm 2 chấm băng là lạnh! |
+| Cặp Kanji dễ nhầm | Thứ tự nét | Hán Việt | Nghĩa A | Từ mẫu B (Cách đọc · Phiên âm Việt) | Nghĩa B | Mẹo phân biệt nhanh |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **末 / 未** | ![末\|52](../../../../assets/images/japanese/kanjivg/0672b.svg) | **MẠT** | cuối tuần | **未来** (`みらい` · `mi-ra-i`) | tương lai | Nét trên dài = Cuối (`末`); nét trên ngắn = Chưa (`未`) |
+| **待 / 持** | ![待\|52](../../../../assets/images/japanese/kanjivg/05f85.svg) | **ĐÃI** | kỳ vọng | **維持** (`いじ` · `i-ji`) | duy trì | `彳` đi chờ (`待`) · `扌` tay giữ (`持`) |
+| **買 / 売** | ![買\|52](../../../../assets/images/japanese/kanjivg/08cb7.svg) | **MÃI** | mua sắm | **発売** (`はつばい` · `ha-tsư-ba-i`) | mở bán | `買` có lưới/tiền (`罒+貝`) · `売` có `士` trên đầu |
+| **決 / 快** | ![決\|52](../../../../assets/images/japanese/kanjivg/06c7a.svg) | **QUYẾT** | quyết định | **快適** (`かいてき` · `ka-i-tê-ki`) | thoải mái | `氵` nước chảy dứt khoát (`決`) · `忄` tâm vui vẻ (`快`) |
+| **晴 / 精** | ![晴\|52](../../../../assets/images/japanese/kanjivg/06674.svg) | **TẠNH** | trời nắng | **精神** (`せいしん` · `sê-i-shin`) | tinh thần | `日` mặt trời (`晴`) · `米` hạt gạo nuôi tinh thần (`精`) |
+| **活 / 話** | ![活\|52](../../../../assets/images/japanese/kanjivg/06d3b.svg) | **HOẠT** | sinh hoạt | **会話** (`かいわ` · `ka-i-wa`) | hội thoại | `氵` nước duy trì sự sống (`活`) · `言` lời nói (`話`) |
+| **洗 / 先** | ![洗\|52](../../../../assets/images/japanese/kanjivg/06d17.svg) | **TẨY** | giặt giũ | **先生** (`せんせい` · `sên-sê-i`) | giáo viên | `洗` có bộ Thủy `氵` (giặt cần nước) |
+| **軽 / 経** | ![軽\|52](../../../../assets/images/japanese/kanjivg/08efd.svg) | **KHINH** | thoải mái, nhẹ nhàng | **経験** (`けいけん` · `kê-i-kên`) | kinh nghiệm | `車` xe nhẹ (`軽`) · `糸` sợi chỉ xuyên suốt (`経`) |
+| **特 / 時** | ![特\|52](../../../../assets/images/japanese/kanjivg/07279.svg) | **ĐẶC** | đặc trưng | **時代** (`じだい` · `ji-đa-i`) | thời đại | `牜` con trâu khác biệt (`特`) · `日` mặt trời đếm giờ (`時`) |
+| **冷 / 令** | ![冷\|52](../../../../assets/images/japanese/kanjivg/051b7.svg) | **LẠNH** | làm lạnh | **命令** (`めいれい` · `mê-i-rê-i`) | mệnh lệnh | `冫` băng đá (`冷`) — thêm 2 chấm băng là lạnh! |
 
 ---
 
@@ -127,6 +127,14 @@ Hãy ra cho mình một bài kiểm tra nhanh gồm 10 câu (5 câu chọn cách
 - Sau khi mình trả lời xong, chấm điểm, chỉ ra mẹo bộ thủ cho những câu mình sai và cho mình câu ví dụ gắn với từ đó.
 ```
 </details>
+
+---
+
+### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp **Audio Bản ngữ** *Irodori Pre-Intermediate* 第18課「働かせていただければ、うれしいです」 ([PDF Trang 588](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=588)).
+
+![Audio Đề thi thử N3 số 05 — AI TTS edge-tts](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-05.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 18 (Công sở Nhật)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B18-01%5D_kiku1.mp3)
 
 ---
 
@@ -180,3 +188,4 @@ Hãy ra cho mình một bài kiểm tra nhanh gồm 10 câu (5 câu chọn cách
 ---
 
 [← Tuần 49](./tuan-49.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 51 →](./tuan-51.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -84,12 +84,12 @@
 
 ### 2.2. Bảng 4 Kanji ôn tập & mở rộng (`着・見・聞・話`)
 
-| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
-|---|---|---|---|---|
-| **着** | **TRƯỚC** | き(る), つ(く) | チャク | 着る (きる: mặc), 着く (つく: đến nơi) |
-| **見** | **KIẾN** | み(る) | ケン | 見る (みる: xem), 見学 (けんがく: tham quan học tập) |
-| **聞** | **VĂN** | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
-| **話** | **THOẠI** | はな(す), はなし | ワ | 話す (はなす: nói), 電話 (でんわ: điện thoại) |
+| Kanji | Thứ tự nét | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **着** | ![着\|52](../../../../assets/images/japanese/kanjivg/07740.svg) | **TRƯỚC** | き(る), つ(く) | チャク | 着る (きる: mặc), 着く (つく: đến nơi) |
+| **見** | ![見\|52](../../../../assets/images/japanese/kanjivg/0898b.svg) | **KIẾN** | み(る) | ケン | 見る (みる: xem), 見学 (けんがく: tham quan học tập) |
+| **聞** | ![聞\|52](../../../../assets/images/japanese/kanjivg/0805e.svg) | **VĂN** | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
+| **話** | ![話\|52](../../../../assets/images/japanese/kanjivg/08a71.svg) | **THOẠI** | はな(す), はなし | ワ | 話す (はなす: nói), 電話 (でんわ: điện thoại) |
 
 ---
 
@@ -172,6 +172,14 @@ Hãy kiểm tra đoạn văn mô tả người và ngôi nhà mơ ước dưới
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第15課「電池がほしいんですが…」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 395](../../../../local_oversized/irodori-starter-full.pdf#page=395) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B15-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 15 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B15-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 51.
@@ -200,3 +208,4 @@ Hãy kiểm tra đoạn văn mô tả người và ngôi nhà mơ ước dưới
 ---
 
 [← Ngày 49](./buoi-49.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 51 →](./buoi-51.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

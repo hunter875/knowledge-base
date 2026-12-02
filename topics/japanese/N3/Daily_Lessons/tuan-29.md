@@ -101,16 +101,16 @@ Nhân tiện, vừa nãy trưởng phòng có liên lạc. Nghe nói anh Suzuki 
 
 ### B. 8 Kanji mục tiêu Tuần 29
 
-| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **規** | キ | — | **QUY** | Quy tắc, khuôn phép | 規則 (ki-sô-kư), 不規則 (fư-ki-sô-kư) |
-| **則** | ソク | — | **TẮC** | Luật lệ, nguyên tắc | 規則 (ki-sô-kư), 原則 (gên-sô-kư) |
-| **例** | レイ | たとえる | **LỆ** | Ví dụ, thông lệ | 例年 (rê:-nên), 例えば (ta-tô-ê-ba) |
-| **流** | リュウ | ながれる | **LƯU** | Dòng chảy, lan truyền | 流行 (ryư:-kô:), 交流 (kô:-ryư:) |
-| **染** | セン | そめる・しみる | **NHUỘM** | Nhuộm, lây nhiễm | 感染 (kan-sên), 汚染 (ô-sên) |
-| **復** | フク | — | **PHỤC** | Khôi phục, lặp lại | 回復 (ka-i-fư-kư), 復習 (fư-kư-shư:) |
-| **情** | ジョウ | なさけ | **TÌNH** | Tình cảm, thông tin | 情報 (jô:-hô:), 事情 (ji-jô:) |
-| **報** | ホウ | むくいる | **BÁO** | Báo tin, đền đáp | 情報 (jô:-hô:), 報告 (hô:-kô-kư) |
+| Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **規** | ![規\|52](../../../../assets/images/japanese/kanjivg/0898f.svg) | キ | — | **QUY** | Quy tắc, khuôn phép | 規則 (ki-sô-kư), 不規則 (fư-ki-sô-kư) |
+| **則** | ![則\|52](../../../../assets/images/japanese/kanjivg/05247.svg) | ソク | — | **TẮC** | Luật lệ, nguyên tắc | 規則 (ki-sô-kư), 原則 (gên-sô-kư) |
+| **例** | ![例\|52](../../../../assets/images/japanese/kanjivg/04f8b.svg) | レイ | たとえる | **LỆ** | Ví dụ, thông lệ | 例年 (rê:-nên), 例えば (ta-tô-ê-ba) |
+| **流** | ![流\|52](../../../../assets/images/japanese/kanjivg/06d41.svg) | リュウ | ながれる | **LƯU** | Dòng chảy, lan truyền | 流行 (ryư:-kô:), 交流 (kô:-ryư:) |
+| **染** | ![染\|52](../../../../assets/images/japanese/kanjivg/067d3.svg) | セン | そめる・しみる | **NHUỘM** | Nhuộm, lây nhiễm | 感染 (kan-sên), 汚染 (ô-sên) |
+| **復** | ![復\|52](../../../../assets/images/japanese/kanjivg/05fa9.svg) | フク | — | **PHỤC** | Khôi phục, lặp lại | 回復 (ka-i-fư-kư), 復習 (fư-kư-shư:) |
+| **情** | ![情\|52](../../../../assets/images/japanese/kanjivg/060c5.svg) | ジョウ | なさけ | **TÌNH** | Tình cảm, thông tin | 情報 (jô:-hô:), 事情 (ji-jô:) |
+| **報** | ![報\|52](../../../../assets/images/japanese/kanjivg/05831.svg) | ホウ | むくいる | **BÁO** | Báo tin, đền đáp | 情報 (jô:-hô:), 報告 (hô:-kô-kư) |
 
 ---
 
@@ -188,6 +188,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第4課「エアコンが壊れたみたいなんですが…」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 131](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=131) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B04-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B04-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Làm trong 10 phút không mở sách. Đạt **≥ 4/5 câu** mới chuyển sang Tuần 30.
@@ -226,3 +234,4 @@ Làm trong 10 phút không mở sách. Đạt **≥ 4/5 câu** mới chuyển sa
 ---
 
 [← Tuần 28 (Kiểm tra Tháng 6)](./tuan-28.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 30 →](./tuan-30.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

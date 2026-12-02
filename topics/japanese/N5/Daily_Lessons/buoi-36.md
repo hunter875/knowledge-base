@@ -166,6 +166,14 @@ Hãy chấm bài viết tổng hợp 90 giây dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第11課「どんなマンガが好きですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 285](../../../../local_oversized/irodori-starter-full.pdf#page=285) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B11-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 11 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B11-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt Tuần 6 — Mini-Test 5 câu (15p)
 
 Đạt **>= 4/5 câu** mới bước sang Tuần 7 (Bài 16–17).

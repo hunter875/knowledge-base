@@ -81,12 +81,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **病** | **BỆNH** | ビョウ | や(む)・やまい | 病院(びょういん) (bệnh viện), 病気(びょうき) (bệnh tật) |
-| **院** | **VIỆN** | イン | — | 病院(びょういん) (bệnh viện), 大学院(だいがくいん) (cao học) |
-| **場** | **TRƯỜNG** | ジョウ | ば | 場所(ばしょ) (địa điểm), 置(お)き場(ば) (nơi để), 工場(こうじょう) (nhà máy) |
-| **所** | **SỞ** | ショ | ところ | 場所(ばしょ) (địa điểm), 近所(きんじょ) (hàng xóm), 住所(じゅうしょ) (địa chỉ) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **病** | ![病\|52](../../../../assets/images/japanese/kanjivg/075c5.svg) | **BỆNH** | ビョウ | や(む)・やまい | 病院(びょういん) (bệnh viện), 病気(びょうき) (bệnh tật) |
+| **院** | ![院\|52](../../../../assets/images/japanese/kanjivg/09662.svg) | **VIỆN** | イン | — | 病院(びょういん) (bệnh viện), 大学院(だいがくいん) (cao học) |
+| **場** | ![場\|52](../../../../assets/images/japanese/kanjivg/05834.svg) | **TRƯỜNG** | ジョウ | ば | 場所(ばしょ) (địa điểm), 置(お)き場(ば) (nơi để), 工場(こうじょう) (nhà máy) |
+| **所** | ![所\|52](../../../../assets/images/japanese/kanjivg/06240.svg) | **SỞ** | ショ | ところ | 場所(ばしょ) (địa điểm), 近所(きんじょ) (hàng xóm), 住所(じゅうしょ) (địa chỉ) |
 
 ---
 
@@ -163,6 +163,14 @@ Bài làm của tôi: [Dán 4 câu vào đây]
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第1課「レストランで働いています」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 42 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=42) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-01%5D_kaiwa1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-02%5D_kaiwa2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. A：「あ、雨(あめ)ですね。」 B：「ええ、さっきから降(ふ)っている（　　）。」
@@ -190,3 +198,4 @@ Bài làm của tôi: [Dán 4 câu vào đây]
 ---
 
 [← Ngày 73](./buoi-01.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 75 →](./buoi-03.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

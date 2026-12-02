@@ -69,20 +69,20 @@
 
 ### 2.1. Bảng Đối chiếu 7 Trợ từ cốt lõi Tuần 3 (Bài 4–6)
 
-| STT | Từ vựng / Trợ từ (Kana) | Kanji | Hán Việt | Nghĩa / Chức năng | Cụm / Ví dụ chuẩn xác |
-| :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | に *(thời gian)* | — | — | vào lúc (mốc giờ/ngày có số) | 7時（しちじ）**に** 起（お）きます *(dậy lúc 7h)* |
-| 2 | に *(đối tượng gặp)* | — | — | gặp ai đó | 友達（ともだち）**に** 会（あ）います *(gặp bạn)* |
-| 3 | から・まで | — | `ka-ra, ma-dê` | từ ~ đến ~ (thời gian/địa điểm) | 9時**から** 5時**まで** 働きます *(làm từ 9h đến 5h)* |
-| 4 | へ *(đọc là `え`)* | — | — | hướng di chuyển tới đâu | 京都（きょうと）**へ** 行（い）きます *(đi Kyoto)* |
-| 5 | で *(phương tiện)* | — | — | đi bằng phương tiện gì | 電車（でんしゃ）**で** 帰（かえ）ります *(về bằng tàu)* |
-| 6 | で *(nơi hành động)* | — | — | làm hành động tại địa điểm nào | 図書館（としょかん）**で** 勉強（べんきょう）します *(học ở thư viện)* |
-| 7 | と *(cùng ai / và)* | — | — | cùng với ai / liệt kê danh từ | 家族（かぞく）**と** 食べます *(ăn cùng gia đình)* |
-| 8 | を *(đọc là `お`)* | — | — | tân ngữ của ngoại động từ | 音楽（おんがく）**を** 聞（き）きます *(nghe nhạc)* |
-| 9 | なにも ～ません | 何も | **HÀ** | không (làm/ăn) gì cả | 何**も** 食べませんでした *(đã không ăn gì cả)* |
-| 10 | どこへも ～ません | — | — | không đi đâu cả | どこへ**も** 行きませんでした *(đã không đi đâu cả)* |
-| 11 | じゃ、また あした | — | `ja, ma-ta a-shi-ta` | vậy hẹn gặp lại ngày mai | じゃ、また 来週（らいしゅう） *(hẹn gặp tuần sau)* |
-| 12 | ときどき / いつも | 時々 / — | **THỜI** | thỉnh thoảng / luôn luôn | ときどき 映画（えいが）を 見ます *(thỉnh thoảng xem phim)* |
+| STT | Từ vựng / Trợ từ (Kana) | Kanji | Thứ tự nét | Hán Việt | Nghĩa / Chức năng | Cụm / Ví dụ chuẩn xác |
+| :-: | :--- | :---: | :---: | :--- | :--- | :--- |
+| 1 | に *(thời gian)* | — | — | — | vào lúc (mốc giờ/ngày có số) | 7時（しちじ）**に** 起（お）きます *(dậy lúc 7h)* |
+| 2 | に *(đối tượng gặp)* | — | — | — | gặp ai đó | 友達（ともだち）**に** 会（あ）います *(gặp bạn)* |
+| 3 | から・まで | — | — | `ka-ra, ma-dê` | từ ~ đến ~ (thời gian/địa điểm) | 9時**から** 5時**まで** 働きます *(làm từ 9h đến 5h)* |
+| 4 | へ *(đọc là `え`)* | — | — | — | hướng di chuyển tới đâu | 京都（きょうと）**へ** 行（い）きます *(đi Kyoto)* |
+| 5 | で *(phương tiện)* | — | — | — | đi bằng phương tiện gì | 電車（でんしゃ）**で** 帰（かえ）ります *(về bằng tàu)* |
+| 6 | で *(nơi hành động)* | — | — | — | làm hành động tại địa điểm nào | 図書館（としょかん）**で** 勉強（べんきょう）します *(học ở thư viện)* |
+| 7 | と *(cùng ai / và)* | — | — | — | cùng với ai / liệt kê danh từ | 家族（かぞく）**と** 食べます *(ăn cùng gia đình)* |
+| 8 | を *(đọc là `お`)* | — | — | — | tân ngữ của ngoại động từ | 音楽（おんがく）**を** 聞（き）きます *(nghe nhạc)* |
+| 9 | なにも ～ません | 何も | ![何\|52](../../../../assets/images/japanese/kanjivg/04f55.svg) | **HÀ** | không (làm/ăn) gì cả | 何**も** 食べませんでした *(đã không ăn gì cả)* |
+| 10 | どこへも ～ません | — | — | — | không đi đâu cả | どこへ**も** 行きませんでした *(đã không đi đâu cả)* |
+| 11 | じゃ、また あした | — | — | `ja, ma-ta a-shi-ta` | vậy hẹn gặp lại ngày mai | じゃ、また 来週（らいしゅう） *(hẹn gặp tuần sau)* |
+| 12 | ときどき / いつも | 時々 / — | ![時\|52](../../../../assets/images/japanese/kanjivg/06642.svg) | **THỜI** | thỉnh thoảng / luôn luôn | ときどき 映画（えいが）を 見ます *(thỉnh thoảng xem phim)* |
 
 ### 2.2. Bảng Tổng duyệt 11 Kanji Tuần 3 (`日・月・時・分・行・来・年・食・飲・見・聞`)
 
@@ -157,6 +157,14 @@ Bạn là giáo viên tiếng Nhật N5. Hôm nay là buổi Tổng ôn Tuần 3
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第6課「チーズバーガーください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 159](../../../../local_oversized/irodori-starter-full.pdf#page=159) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B06-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 6 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B06-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt Tuần 3 — Kiểm tra cuối tuần Bài 4–6 (15p)
 
 > **Quy tắc chốt Tuần 3:** Bấm giờ 10 phút, làm không mở sách. Đạt **≥ 4/5 câu** (và tự kiểm tra thêm 3 câu hỏi nhỏ trong đáp án) để mở khóa Tuần 4 (Minna Bài 7).
@@ -196,3 +204,4 @@ Bạn là giáo viên tiếng Nhật N5. Hôm nay là buổi Tổng ôn Tuần 3
 ---
 
 [← Ngày 17](./buoi-17.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 19 →](./buoi-19.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

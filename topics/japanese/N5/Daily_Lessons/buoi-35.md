@@ -99,11 +99,11 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`知・住・売`)
 
-| Kanji | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
-|---|---|---|---|---|
-| **知** | **TRI** | チ | し（る） | biết — **知ります**（しります）, **知っています**（しっています: biết） |
-| **住** | **TRÚ** | ジュウ | す（む） | sống, cư trú — **住みます**（すみます）, **住所**（じゅうしょ: địa chỉ） |
-| **売** | **MẠI** | バイ | う（る） | bán — **売ります**（うります）, **売り場**（うりば: quầy bán hàng） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| --- | :---: | --- | --- | --- | --- |
+| **知** | ![知\|52](../../../../assets/images/japanese/kanjivg/077e5.svg) | **TRI** | チ | し（る） | biết — **知ります**（しります）, **知っています**（しっています: biết） |
+| **住** | ![住\|52](../../../../assets/images/japanese/kanjivg/04f4f.svg) | **TRÚ** | ジュウ | す（む） | sống, cư trú — **住みます**（すみます）, **住所**（じゅうしょ: địa chỉ） |
+| **売** | ![売\|52](../../../../assets/images/japanese/kanjivg/058f2.svg) | **MẠI** | バイ | う（る） | bán — **売ります**（うります）, **売り場**（うりば: quầy bán hàng） |
 
 ---
 
@@ -182,6 +182,14 @@ Hãy chấm đoạn văn giới thiệu dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第11課「どんなマンガが好きですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 285](../../../../local_oversized/irodori-starter-full.pdf#page=285) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B11-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 11 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B11-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Chọn câu trả lời **ĐÚNG**: `A: ミラーさんの じゅうしょを しって いますか。 B: いいえ、（　）。`
@@ -212,3 +220,4 @@ Hãy chấm đoạn văn giới thiệu dưới đây của mình:
 ---
 
 [← Ngày 34](./buoi-34.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 36 (Tổng ôn Tuần 6) →](./buoi-36.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

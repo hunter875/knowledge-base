@@ -86,12 +86,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **引** | **DẪN** | `いん` | `ひ.く, ひ.ける` | Kéo, dời — 引っ越す（ひっこす: chuyển nhà）, 辞書を引く（じしょをひく: tra từ điển） |
-| **越** | **VIỆT** | `えつ` | `こ.す, こ.える` | Vượt qua — 引っ越す（ひっこす: chuyển nhà）, 越える（こえる: vượt qua） |
-| **相** | **TƯƠNG** | `そう, しょう` | `あい` | Lẫn nhau — 相談（そうだん: thảo luận）, 相手（あいて: đối phương） |
-| **談** | **ĐÀM** | `だん` | - | Trò chuyện — 相談（そうだん: bàn bạc）, 冗談（じょうだん: nói đùa） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **引** | ![引\|52](../../../../assets/images/japanese/kanjivg/05f15.svg) | **DẪN** | `いん` | `ひ.く, ひ.ける` | Kéo, dời — 引っ越す（ひっこす: chuyển nhà）, 辞書を引く（じしょをひく: tra từ điển） |
+| **越** | ![越\|52](../../../../assets/images/japanese/kanjivg/08d8a.svg) | **VIỆT** | `えつ` | `こ.す, こ.える` | Vượt qua — 引っ越す（ひっこす: chuyển nhà）, 越える（こえる: vượt qua） |
+| **相** | ![相\|52](../../../../assets/images/japanese/kanjivg/076f8.svg) | **TƯƠNG** | `そう, しょう` | `あい` | Lẫn nhau — 相談（そうだん: thảo luận）, 相手（あいて: đối phương） |
+| **談** | ![談\|52](../../../../assets/images/japanese/kanjivg/08ac7.svg) | **ĐÀM** | `だん` | - | Trò chuyện — 相談（そうだん: bàn bạc）, 冗談（じょうだん: nói đùa） |
 
 ---
 
@@ -163,6 +163,14 @@ Hãy làm 2 việc giúp mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第1課「先週、日本に来たばかりです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 44](../../../../local_oversized/irodori-elementary-2-full.pdf#page=44) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B01-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B01-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. この 川（かわ）の （　　）は どのぐらいですか。
@@ -190,3 +198,4 @@ Hãy làm 2 việc giúp mình:
 ---
 
 [← Ngày 103](./buoi-31.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 105 →](./buoi-33.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

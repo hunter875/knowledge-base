@@ -93,12 +93,12 @@
 
 ### C. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **建** | ケン / た（てる・つ） | **KIẾN** | Xây dựng | 建物（たてもの）、建築（けんちく） |
-| **発** | ハツ・ホツ | **PHÁT** | Phát ra, khởi hành | 発見（はっけん）、出発（しゅっぱつ） |
-| **開** | カイ / ひら（く）・あ（く） | **KHAI** | Mở ra, tổ chức | 開く（ひらく）、開始（かいし） |
-| **盗** | トウ / ぬす（む） | **ĐẠO** | Ăn trộm | 盗む（ぬすむ）、強盗（ごうとう） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **建** | ![建\|52](../../../../assets/images/japanese/kanjivg/05efa.svg) | ケン / た（てる・つ） | **KIẾN** | Xây dựng | 建物（たてもの）、建築（けんちく） |
+| **発** | ![発\|52](../../../../assets/images/japanese/kanjivg/0767a.svg) | ハツ・ホツ | **PHÁT** | Phát ra, khởi hành | 発見（はっけん）、出発（しゅっぱつ） |
+| **開** | ![開\|52](../../../../assets/images/japanese/kanjivg/0958b.svg) | カイ / ひら（く）・あ（く） | **KHAI** | Mở ra, tổ chức | 開く（ひらく）、開始（かいし） |
+| **盗** | ![盗\|52](../../../../assets/images/japanese/kanjivg/076d7.svg) | トウ / ぬす（む） | **ĐẠO** | Ăn trộm | 盗む（ぬすむ）、強盗（ごうとう） |
 
 ---
 
@@ -176,6 +176,14 @@ Hãy kiểm tra kỹ:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第15課「熱があってのどが痛いんです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 312 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=312) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B15-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 15 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B15-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 私は友達（　　　）パーティーに招待されました。
@@ -203,3 +211,4 @@ Hãy kiểm tra kỹ:
 ---
 
 [← Ngày 96 (Tổng ôn Tuần 16)](./buoi-24.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 98 →](./buoi-26.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

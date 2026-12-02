@@ -191,6 +191,14 @@ Chọn đáp án đúng nhất cho từng tình huống (bấm giờ **5 phút**
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第16課「いい写真がたくさん撮れました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 521](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=521) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B16-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B16-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Kiểm tra, Ghi sổ lỗi sai & Prompt AI luyện Dạng 3 & 4
 
 - [ ] Đạt **≥ 4/5 câu** ở Mini-test Bước 4, không bị nhầm chủ thể giữa `～てもいいですか` (mình làm), `～ましょうか` (mình giúp) và `～ていただけませんか` (nhờ họ làm).

@@ -110,6 +110,14 @@ Mục tiêu 2 ngày đầu là **dứt điểm các bài cuối của *Irodori E
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第18課「将来、自分の会社を作ろうと思います」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 475](../../../../local_oversized/irodori-elementary-2-full.pdf#page=475) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B18-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 18 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B18-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Output Viết + Chuẩn bị Tâm thế bước vào Chuỗi 5 Đề Thi thử Full (30p)
 
 - [ ] **Viết 1 bài hoàn chỉnh (8–10 câu):** Chọn 1 đề trong [8 Đề Viết N4](../08_Writing/bai-tap-viet-n4.md) và viết theo đúng khung 4 bước ở Bước 3.

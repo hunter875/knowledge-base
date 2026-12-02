@@ -86,11 +86,11 @@
 
 ### 2.2. Bảng 3 Kanji mục tiêu hôm nay (`行・来・年`)
 
-| Kanji | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **行** | **HÀNH** | コウ・ギョウ | い（く）・ゆ（く） | đi, ngân hàng | 行きます（いきます）、銀行（ぎんこう）、旅行（りょこう） |
-| **来** | **LAI** | ライ | く（る）・き（ます） | đến, sắp tới | 来ます（きます）、来週（らいしゅう）、来年（らいねん） |
-| **年** | **NIÊN** | ネン | とし | năm | 今年（ことし）、去年（きょねん）、来年（らいねん）、何年（なんねん） |
+| Kanji | Thứ tự nét | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **行** | ![行\|52](../../../../assets/images/japanese/kanjivg/0884c.svg) | **HÀNH** | コウ・ギョウ | い（く）・ゆ（く） | đi, ngân hàng | 行きます（いきます）、銀行（ぎんこう）、旅行（りょこう） |
+| **来** | ![来\|52](../../../../assets/images/japanese/kanjivg/06765.svg) | **LAI** | ライ | く（る）・き（ます） | đến, sắp tới | 来ます（きます）、来週（らいしゅう）、来年（らいねん） |
+| **年** | ![年\|52](../../../../assets/images/japanese/kanjivg/05e74.svg) | **NIÊN** | ネン | とし | năm | 今年（ことし）、去年（きょねん）、来年（らいねん）、何年（なんねん） |
 
 ---
 
@@ -164,6 +164,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第5課「うどんが好きです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 124](../../../../local_oversized/irodori-starter-full.pdf#page=124) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B05-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 5 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B05-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc qua cổng:** Không mở sách. Đạt **≥ 4/5 câu** để sang Ngày 16.
@@ -203,3 +211,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 14](./buoi-14.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 16 →](./buoi-16.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

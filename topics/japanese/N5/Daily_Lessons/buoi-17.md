@@ -85,12 +85,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`食・飲・見・聞`)
 
-| Kanji | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **食** | **THỰC** | ショク | た（べる） | ăn, thực phẩm | 食べます（たべます）、食堂（しょくどう）、食事（しょくじ） |
-| **飲** | **ẨM** | イン | の（む） | uống | 飲みます（のみます）、飲み物（のみもの） |
-| **見** | **KIẾN** | ケン | み（る） | nhìn, xem | 見ます（みます）、見学（けんがく） |
-| **聞** | **VĂN** | ブン・モン | き（く） | nghe, hỏi | 聞きます（ききます）、新聞（しんぶん） |
+| Kanji | Thứ tự nét | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **食** | ![食\|52](../../../../assets/images/japanese/kanjivg/098df.svg) | **THỰC** | ショク | た（べる） | ăn, thực phẩm | 食べます（たべます）、食堂（しょくどう）、食事（しょくじ） |
+| **飲** | ![飲\|52](../../../../assets/images/japanese/kanjivg/098f2.svg) | **ẨM** | イン | の（む） | uống | 飲みます（のみます）、飲み物（のみもの） |
+| **見** | ![見\|52](../../../../assets/images/japanese/kanjivg/0898b.svg) | **KIẾN** | ケン | み（る） | nhìn, xem | 見ます（みます）、見学（けんがく） |
+| **聞** | ![聞\|52](../../../../assets/images/japanese/kanjivg/0805e.svg) | **VĂN** | ブン・モン | き（く） | nghe, hỏi | 聞きます（ききます）、新聞（しんぶん） |
 
 ---
 
@@ -164,6 +164,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第5課「うどんが好きです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 124](../../../../local_oversized/irodori-starter-full.pdf#page=124) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B05-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 5 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B05-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc qua cổng:** Không nhìn tài liệu. Đạt **≥ 4/5 câu** để bước vào Ngày 18 (Tổng ôn Tuần 3).
@@ -203,3 +211,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 16](./buoi-16.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 18 (Tổng ôn Tuần 3) →](./buoi-18.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

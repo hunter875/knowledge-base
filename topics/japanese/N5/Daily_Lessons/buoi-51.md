@@ -84,12 +84,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`聞・出・歩・動`)
 
-| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
-|---|---|---|---|---|
-| **聞** | **VĂN** | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
-| **出** | **XUẤT** | で(る), だ(す) | シュツ | 出る (でる: đi ra/chảy ra), 出口 (でぐち: lối ra) |
-| **歩** | **BỘ** | ある(く) | ホ | 歩く (あるく: đi bộ), 散歩 (さんぽ: đi dạo) |
-| **動** | **ĐỘNG** | うご(く) | ドウ | 動く (うごく: chuyển động), 動物 (どうぶつ: động vật), 運動 (うんどう: vận động) |
+| Kanji | Thứ tự nét | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **聞** | ![聞\|52](../../../../assets/images/japanese/kanjivg/0805e.svg) | **VĂN** | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
+| **出** | ![出\|52](../../../../assets/images/japanese/kanjivg/051fa.svg) | **XUẤT** | で(る), だ(す) | シュツ | 出る (でる: đi ra/chảy ra), 出口 (でぐち: lối ra) |
+| **歩** | ![歩\|52](../../../../assets/images/japanese/kanjivg/06b69.svg) | **BỘ** | ある(く) | ホ | 歩く (あるく: đi bộ), 散歩 (さんぽ: đi dạo) |
+| **動** | ![動\|52](../../../../assets/images/japanese/kanjivg/052d5.svg) | **ĐỘNG** | うご(く) | ドウ | 動く (うごく: chuyển động), 動物 (どうぶつ: động vật), 運動 (うんどう: vận động) |
 
 ---
 
@@ -181,6 +181,14 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第16課「これ、いくらですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 422](../../../../local_oversized/irodori-starter-full.pdf#page=422) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B16-07%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B16-08%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 52.
@@ -215,3 +223,4 @@ Hãy chấm 6 câu tiếng Nhật dưới đây của mình:
 ---
 
 [← Ngày 50](./buoi-50.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 52 →](./buoi-52.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

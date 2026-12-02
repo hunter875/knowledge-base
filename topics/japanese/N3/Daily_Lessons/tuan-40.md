@@ -200,6 +200,14 @@ Làm trong **6 phút** (3 câu Keigo công sở + 3 câu tốc độ Đọc hi�
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第14課「友人のことで悩んでいます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 447](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=447) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B14-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 14 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B14-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Kiểm tra, Ghi sổ lỗi sai & Prompt AI đóng vai Hội thoại 10 phút
 
 - [ ] Hoàn thành bài kiểm tra tốc độ Dokkai Tháng 9 trong **40 phút** (Mục tiêu đạt: **≥ 70%** số câu đúng).

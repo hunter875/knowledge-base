@@ -79,12 +79,12 @@ Cuối cùng, Chủ Nhật tôi dự kiến sẽ đi ngủ sớm để chuẩn b
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **計** | **KẾ** | `けい` | `はかる` | 計画（けいかく）*(kế hoạch)* · 時計（とけい）*(đồng hồ)* · 合計（ごうけい）*(tổng cộng)* |
-| **画** | **HỌA** | `かく・が` | `-` | 計画（けいかく）*(kế hoạch)* · 映画（えいが）*(phim ảnh)* · 漫画（まんが）*(truyện tranh)* |
-| **晴** | **TẠNH** | `せい` | `はれる・はらす` | 晴れ（はれ）*(trời nắng)* · 晴れる（はれる）*(trời quang đãng)* |
-| **涼** | **LƯƠNG** | `りょう` | `すずしい` | 涼しい（すずしい）*(mát mẻ)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **計** | ![計\|52](../../../../assets/images/japanese/kanjivg/08a08.svg) | **KẾ** | `けい` | `はかる` | 計画（けいかく）*(kế hoạch)* · 時計（とけい）*(đồng hồ)* · 合計（ごうけい）*(tổng cộng)* |
+| **画** | ![画\|52](../../../../assets/images/japanese/kanjivg/0753b.svg) | **HỌA** | `かく・が` | `-` | 計画（けいかく）*(kế hoạch)* · 映画（えいが）*(phim ảnh)* · 漫画（まんが）*(truyện tranh)* |
+| **晴** | ![晴\|52](../../../../assets/images/japanese/kanjivg/06674.svg) | **TẠNH** | `せい` | `はれる・はらす` | 晴れ（はれ）*(trời nắng)* · 晴れる（はれる）*(trời quang đãng)* |
+| **涼** | ![涼\|52](../../../../assets/images/japanese/kanjivg/06dbc.svg) | **LƯƠNG** | `りょう` | `すずしい` | 涼しい（すずしい）*(mát mẻ)* |
 
 ---
 
@@ -160,6 +160,14 @@ Bài nói của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第8課「野球、したことありますか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 161 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=161) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B08-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 8 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B08-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. A:「もう夏休（なつやす）みの切符（きっぷ）を買（か）いましたか。」
@@ -188,3 +196,4 @@ Bài nói của tôi:
 ---
 
 [← Ngày 85](./buoi-13.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 87 →](./buoi-15.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

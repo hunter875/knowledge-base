@@ -68,23 +68,23 @@
 
 ### 3.1. 15 Từ vựng Địa điểm & Mua sắm Chuẩn Minna Bài 3
 
-| STT | Từ vựng | Kanji (nếu có) | Nghĩa tiếng Việt | Câu ví dụ thực chiến |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **きょうしつ** | 教室 | lớp học, phòng học | ここは **きょうしつ**です。*(Đây là phòng học.)* |
-| 2 | **しょくどう** | 食堂 | nhà ăn, căn-tin | **しょくどう**は あそこです。*(Nhà ăn ở đằng kia.)* |
-| 3 | **じむしょ** | 事務所 | văn phòng | **じむしょ**は 2階（にかい）です。*(Văn phòng ở tầng 2.)* |
-| 4 | **かいぎしつ** | 会議室 | phòng họp | **かいぎしつ**は こちらです。*(Phòng họp ở phía này ạ.)* |
-| 5 | **うけつけ** | 受付 | quầy lễ tân | そこは **うけつけ**です。*(Chỗ đó là quầy lễ tân.)* |
-| 6 | **ロビー** | — | đại sảnh, hành lang | **ロビー**は 1階（いっかい）です。*(Đại sảnh ở tầng 1.)* |
-| 7 | **へや** | 部屋 | căn phòng | ここは わたしの **へや**です。*(Đây là phòng của tôi.)* |
-| 8 | **トイレ** | — | nhà vệ sinh (lịch sự: `おてあらい`) | すみません、**トイレ**は どこですか。*(Xin lỗi, nhà vệ sinh ở đâu ạ?)* |
-| 9 | **かいだん** | 階段 | cầu thang bộ | **かいだん**は そちらです。*(Cầu thang ở phía đó ạ.)* |
-| 10 | **エレベーター** | — | thang máy | **エレベーター**は あちらです。*(Thang máy ở phía kia ạ.)* |
-| 11 | **くに** | 国 | đất nước (lịch sự: `おくに`) | お**くに**は どちらですか。*(Anh/chị đến từ nước nào ạ?)* |
-| 12 | **かいしゃ** | 会社 | công ty | **かいしゃ**は どちらですか。*(Công ty của anh/chị là công ty nào ạ?)* |
-| 13 | **うち** | 家 | nhà (của mình) | **うち**は ハノイです。*(Nhà tôi ở Hà Nội.)* |
-| 14 | **うりば** | 売り場 | quầy bán hàng | カメラ**うりば**は 3階です。*(Quầy bán máy ảnh ở tầng 3.)* |
-| 15 | **いくら** | — | bao nhiêu tiền | この かばんは **いくら**ですか。*(Chiếc cặp này bao nhiêu tiền?)* |
+| STT | Từ vựng | Kanji (nếu có) | Thứ tự nét | Nghĩa tiếng Việt | Câu ví dụ thực chiến |
+| :---: | :--- | :--- | :---: | :--- | :--- |
+| 1 | **きょうしつ** | 教室 | ![教\|52](../../../../assets/images/japanese/kanjivg/06559.svg) | lớp học, phòng học | ここは **きょうしつ**です。*(Đây là phòng học.)* |
+| 2 | **しょくどう** | 食堂 | ![食\|52](../../../../assets/images/japanese/kanjivg/098df.svg) | nhà ăn, căn-tin | **しょくどう**は あそこです。*(Nhà ăn ở đằng kia.)* |
+| 3 | **じむしょ** | 事務所 | ![事\|52](../../../../assets/images/japanese/kanjivg/04e8b.svg) | văn phòng | **じむしょ**は 2階（にかい）です。*(Văn phòng ở tầng 2.)* |
+| 4 | **かいぎしつ** | 会議室 | ![会\|52](../../../../assets/images/japanese/kanjivg/04f1a.svg) | phòng họp | **かいぎしつ**は こちらです。*(Phòng họp ở phía này ạ.)* |
+| 5 | **うけつけ** | 受付 | ![受\|52](../../../../assets/images/japanese/kanjivg/053d7.svg) | quầy lễ tân | そこは **うけつけ**です。*(Chỗ đó là quầy lễ tân.)* |
+| 6 | **ロビー** | — | — | đại sảnh, hành lang | **ロビー**は 1階（いっかい）です。*(Đại sảnh ở tầng 1.)* |
+| 7 | **へや** | 部屋 | ![部\|52](../../../../assets/images/japanese/kanjivg/090e8.svg) | căn phòng | ここは わたしの **へや**です。*(Đây là phòng của tôi.)* |
+| 8 | **トイレ** | — | — | nhà vệ sinh (lịch sự: `おてあらい`) | すみません、**トイレ**は どこですか。*(Xin lỗi, nhà vệ sinh ở đâu ạ?)* |
+| 9 | **かいだん** | 階段 | — | cầu thang bộ | **かいだん**は そちらです。*(Cầu thang ở phía đó ạ.)* |
+| 10 | **エレベーター** | — | — | thang máy | **エレベーター**は あちらです。*(Thang máy ở phía kia ạ.)* |
+| 11 | **くに** | 国 | ![国\|52](../../../../assets/images/japanese/kanjivg/056fd.svg) | đất nước (lịch sự: `おくに`) | お**くに**は どちらですか。*(Anh/chị đến từ nước nào ạ?)* |
+| 12 | **かいしゃ** | 会社 | ![会\|52](../../../../assets/images/japanese/kanjivg/04f1a.svg) | công ty | **かいしゃ**は どちらですか。*(Công ty của anh/chị là công ty nào ạ?)* |
+| 13 | **うち** | 家 | ![家\|52](../../../../assets/images/japanese/kanjivg/05bb6.svg) | nhà (của mình) | **うち**は ハノイです。*(Nhà tôi ở Hà Nội.)* |
+| 14 | **うりば** | 売り場 | ![売\|52](../../../../assets/images/japanese/kanjivg/058f2.svg) | quầy bán hàng | カメラ**うりば**は 3階です。*(Quầy bán máy ảnh ở tầng 3.)* |
+| 15 | **いくら** | — | — | bao nhiêu tiền | この かばんは **いくら**ですか。*(Chiếc cặp này bao nhiêu tiền?)* |
 
 > **Mẹo bổ sung đi kèm Bài 3:** Đếm tầng lầu với `～階（かい）`:
 > `1階 (いっかい)` · `2階 (にかい)` · `3階 (さんがい ⚠️ biến âm!)` · `4階 (よんかい)` · `5階 (ごかい)` · `何階 (なんがい: tầng mấy?)` · `地下1階 (ちかいっかい: tầng hầm B1)`.
@@ -93,12 +93,12 @@
 
 ### 3.2. 4 Kanji Của Ngày: `七・八・九・十` (Hoàn thành bộ 10 số `一 → 十`)
 
-| Kanji | Hán Việt | Âm On (音読み) | Âm Kun (訓読み) | Nghĩa | Từ ghép bắt buộc thuộc |
-| :---: | :---: | :--- | :--- | :--- | :--- |
-| **七** | **THẤT** | **シチ** | **なな、なな(つ)、なの** | số 7 | **七月** (`しちがつ`: tháng 7), **七時** (`しちじ`: 7 giờ), **七日** (`なのか`: mùng 7), **七つ** (`ななつ`: 7 cái) |
-| **八** | **BÁT** | **ハチ** | **や、やっ(つ)、よう** | số 8 | **八月** (`はちがつ`: tháng 8), **八時** (`はちじ`: 8 giờ), **八日** (`ようか`: mùng 8), **八百** (`はっぴゃく`: 800) |
-| **九** | **CỬU** | **キュウ、ク** | **ここの、ここの(つ)** | số 9 | **九月** (`くがつ`: tháng 9), **九時** (`くじ`: 9 giờ), **九日** (`ここのか`: mùng 9), **九つ** (`ここのつ`: 9 cái) |
-| **十** | **THẬP** | **ジュウ、ジッ** | **とお、と** | số 10 | **十月** (`じゅうがつ`: tháng 10), **十日** (`とおか`: mùng 10), **十分** (`じゅっぷん`: 10 phút), **二十歳** (`はたち`: 20 tuổi) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音読み) | Âm Kun (訓読み) | Nghĩa | Từ ghép bắt buộc thuộc |
+| :---: | :---: | :---: | :--- | :--- | :--- | :--- |
+| **七** | ![七\|52](../../../../assets/images/japanese/kanjivg/04e03.svg) | **THẤT** | **シチ** | **なな、なな(つ)、なの** | số 7 | **七月** (`しちがつ`: tháng 7), **七時** (`しちじ`: 7 giờ), **七日** (`なのか`: mùng 7), **七つ** (`ななつ`: 7 cái) |
+| **八** | ![八\|52](../../../../assets/images/japanese/kanjivg/0516b.svg) | **BÁT** | **ハチ** | **や、やっ(つ)、よう** | số 8 | **八月** (`はちがつ`: tháng 8), **八時** (`はちじ`: 8 giờ), **八日** (`ようか`: mùng 8), **八百** (`はっぴゃく`: 800) |
+| **九** | ![九\|52](../../../../assets/images/japanese/kanjivg/04e5d.svg) | **CỬU** | **キュウ、ク** | **ここの、ここの(つ)** | số 9 | **九月** (`くがつ`: tháng 9), **九時** (`くじ`: 9 giờ), **九日** (`ここのか`: mùng 9), **九つ** (`ここのつ`: 9 cái) |
+| **十** | ![十\|52](../../../../assets/images/japanese/kanjivg/05341.svg) | **THẬP** | **ジュウ、ジッ** | **とお、と** | số 10 | **十月** (`じゅうがつ`: tháng 10), **十日** (`とおか`: mùng 10), **十分** (`じゅっぷん`: 10 phút), **二十歳** (`はたち`: 20 tuổi) |
 
 ---
 
@@ -251,6 +251,14 @@
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第4課「東京に住んでいます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 101](../../../../local_oversized/irodori-starter-full.pdf#page=101) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B04-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B04-04%5D_kiku2.mp3)
+
+---
+
 ## 6. Mini-Test 5 Câu (Kiểm tra nhanh cuối buổi)
 
 **Câu 1:** Cách đọc đúng của `8,300円` là:
@@ -296,3 +304,4 @@
 ---
 
 [← Ngày 10](./buoi-10.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 12 (Tổng ôn Tuần 2) →](./buoi-12.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

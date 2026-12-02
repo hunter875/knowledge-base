@@ -25,10 +25,14 @@ summary: "Tổng hợp đầy đủ bộ sách giáo trình, sách bổ trợ, l
 | :--- | :---: | :---: | :--- |
 | **Irodori Starter (Nhập môn)** — Japan Foundation | N5 | 151.37 MB | [Mở PDF](../../local_oversized/irodori-starter-full.pdf) |
 | **Irodori Elementary 2 (Sơ cấp 2)** — Japan Foundation | N4 | 106.31 MB | [Mở PDF](../../local_oversized/irodori-elementary-2-full.pdf) |
+| **Irodori Pre-Intermediate (Sơ trung cấp A2/B1)** — Japan Foundation | N3 | 127.96 MB | [Mở PDF](../../local_oversized/irodori-pre-intermediate-full.pdf) |
 | **Anki Deck Kaishi 1.5k (v2.4.3)** — 1.500 từ + Audio bản xứ | N5 → N4 | 103.66 MB | `../../local_oversized/Kaishi.1.5k.v2.4.3.apkg` |
-| **Audio Bản ngữ Irodori Starter** (465 MP3 đã giải nén) | N5 | 189.25 MB | `../../local_oversized/irodori-audio/starter/` *(gốc `.zip`: `irodori-starter-audio-all.zip`)* |
-| **Audio Bản ngữ Irodori Elementary 1** (326 MP3 đã giải nén) | N4 | 121.46 MB | `../../local_oversized/irodori-audio/elementary-1/` *(gốc `.zip`: `irodori-elementary-1-audio-all.zip`)* |
-| **Audio Bản ngữ Irodori Elementary 2** (338 MP3 đã giải nén) | N4 | 192.23 MB | `../../local_oversized/irodori-audio/elementary-2/` *(gốc `.zip`: `irodori-elementary-2-audio-all.zip`)* |
+| **Audio Bản ngữ Irodori Starter** (465 MP3 đã giải nén) | N5 | ~198 MB | `../../local_oversized/irodori-audio/starter/` |
+| **Audio Bản ngữ Irodori Elementary 1** (326 MP3 đã giải nén) | N4 | ~127 MB | `../../local_oversized/irodori-audio/elementary-1/` |
+| **Audio Bản ngữ Irodori Elementary 2** (338 MP3 đã giải nén) | N4 | ~201 MB | `../../local_oversized/irodori-audio/elementary-2/` |
+| **Audio Bản ngữ Irodori Pre-Intermediate** (256 MP3 đã giải nén) | N3 | ~330 MB | `../../local_oversized/irodori-audio/pre-intermediate/` |
+
+> **Hình thứ tự nét Kanji (Tracked trong Git — `assets/images/japanese/kanjivg/`):** Đã tích hợp **848 SVG thứ tự nét từ [KanjiVG](../../assets/images/japanese/kanjivg/ATTRIBUTION.md)** (© Ulrich Apel, CC BY-SA 3.0) bao phủ 100% 612 Kanji N5–N3 và tự động đồng bộ qua Git.
 
 *(Các sách thương mại có bản quyền như Minna no Nihongo, Tango, Shinkanzen Master: khi có file PDF/EPUB chỉ cần thả vào `inbox/` là hệ thống tự phân loại gắn vào đây).*
 

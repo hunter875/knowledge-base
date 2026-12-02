@@ -86,12 +86,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`大・小・新・古`)
 
-| Kanji | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **大** | **ĐẠI** | ダイ・タイ | おお（きい） | to, lớn | 大きい（おおきい）、大学（だいがく）、大変（たいへん） |
-| **小** | **TIỂU** | ショウ | ちい（さい）・こ | nhỏ, bé | 小さい（ちいさい）、小学校（しょうがっこう） |
-| **新** | **TÂN** | シン | あたら（しい） | mới | 新しい（あたらしい）、新聞（しんぶん）、新幹線（しんかんせん） |
-| **古** | **CỔ** | コ | ふる（い） | cũ, xưa | 古い（ふるい）、中古（ちゅうこ） |
+| Kanji | Thứ tự nét | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **大** | ![大\|52](../../../../assets/images/japanese/kanjivg/05927.svg) | **ĐẠI** | ダイ・タイ | おお（きい） | to, lớn | 大きい（おおきい）、大学（だいがく）、大変（たいへん） |
+| **小** | ![小\|52](../../../../assets/images/japanese/kanjivg/05c0f.svg) | **TIỂU** | ショウ | ちい（さい）・こ | nhỏ, bé | 小さい（ちいさい）、小学校（しょうがっこう） |
+| **新** | ![新\|52](../../../../assets/images/japanese/kanjivg/065b0.svg) | **TÂN** | シン | あたら（しい） | mới | 新しい（あたらしい）、新聞（しんぶん）、新幹線（しんかんせん） |
+| **古** | ![古\|52](../../../../assets/images/japanese/kanjivg/053e4.svg) | **CỔ** | コ | ふる（い） | cũ, xưa | 古い（ふるい）、中古（ちゅうこ） |
 
 ---
 
@@ -166,6 +166,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第7課「部屋が4つあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 182](../../../../local_oversized/irodori-starter-full.pdf#page=182) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B07-03%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B07-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc qua cổng:** Không mở tài liệu. Đạt **≥ 4/5 câu** để sang Ngày 22 (Minna Bài 8 Ngày B).
@@ -205,3 +213,4 @@ Bài viết của tôi:
 ---
 
 [← Ngày 20](./buoi-20.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 22 →](./buoi-22.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

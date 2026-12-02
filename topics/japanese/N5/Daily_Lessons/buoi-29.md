@@ -88,12 +88,12 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`山・川・木・水`)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **山** | **SƠN** | `さん` | `やま` | núi | 山（やま）（núi）、富士山（ふじさん）（núi Phú Sĩ） |
-| **川** | **XUYÊN** | `せん` | `かわ` | sông | 川（かわ）（sông）、山川（やまかわ）（núi sông） |
-| **木** | **MỘC** | `もく・ぼく` | `き` | cây, gỗ | 木（き）（cây）、木曜日（もくようび）（thứ Năm） |
-| **水** | **THỦY** | `すい` | `みず` | nước | 水（みず）（nước）、水曜日（すいようび）（thứ Tư） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **山** | ![山\|52](../../../../assets/images/japanese/kanjivg/05c71.svg) | **SƠN** | `さん` | `やま` | núi | 山（やま）（núi）、富士山（ふじさん）（núi Phú Sĩ） |
+| **川** | ![川\|52](../../../../assets/images/japanese/kanjivg/05ddd.svg) | **XUYÊN** | `せん` | `かわ` | sông | 川（かわ）（sông）、山川（やまかわ）（núi sông） |
+| **木** | ![木\|52](../../../../assets/images/japanese/kanjivg/06728.svg) | **MỘC** | `もく・ぼく` | `き` | cây, gỗ | 木（き）（cây）、木曜日（もくようび）（thứ Năm） |
+| **水** | ![水\|52](../../../../assets/images/japanese/kanjivg/06c34.svg) | **THỦY** | `すい` | `みず` | nước | 水（みず）（nước）、水曜日（すいようび）（thứ Tư） |
 
 ---
 
@@ -174,6 +174,14 @@ Hãy chấm đoạn văn kể chuyện quá khứ và so sánh dưới đây c�
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第9課「12時から1時まで昼休みです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 240](../../../../local_oversized/irodori-starter-full.pdf#page=240) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 9 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B09-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 9 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B09-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
@@ -198,3 +206,4 @@ Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
 ---
 
 [← Ngày 28](./buoi-28.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 30 (Tổng ôn Tháng 1) →](./buoi-30.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

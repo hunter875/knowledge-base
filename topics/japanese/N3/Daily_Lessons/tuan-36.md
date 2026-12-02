@@ -109,16 +109,16 @@ Giả sử có dùng sách tham khảo tốt đến đâu đi nữa, nếu khôn
 
 ### 2.2. 8 Chữ Kanji trọng điểm (4 cặp siêu dễ nhầm trong mốc 520 Kanji N3)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Cặp dễ nhầm & Mẹo phân biệt |
-| :---: | :--- | :--- | :--- | :--- |
-| **末** | マツ / すえ | **MẠT** | cuối, ngọn | Nét ngang trên **dài hơn** (週末 `shư:-ma-tsư`) ≠ **未** |
-| **未** | ミ | **VỊ** | chưa | Nét ngang trên **ngắn hơn** (未満 `mi-man`, 未来 `mi-ra-i`) |
-| **待** | タイ / ま(つ) | **ĐÃI** | chờ đợi | Bộ nhân kép `彳` (期待 `ki-ta-i`, 待つ `ma-tsư`) ≠ **持** |
-| **持** | ジ / も(つ) | **TRÌ** | cầm, mang | Bộ thủ `扌` — tay cầm (気持ち `ki-mô-chi`) |
-| **適** | テキ | **THÍCH** | thích hợp | Bên trong là `商` biến thể (適切 `tê-ki-sê-tsư`) ≠ **摘** |
-| **摘** | テキ / つ(む) | **TRÍCH** | hái, chỉ ra | Bộ thủ `扌` — tay chỉ ra (指摘 `shi-tê-ki`) |
-| **復** | フク | **PHỤC** | lặp lại, khôi phục | Bộ nhân kép `彳` (復習 `fư-kư-shư:`, 回復 `ka-i-fư-kư`) ≠ **腹** |
-| **腹** | フク / はら | **PHỤC** | bụng | Bộ nguyệt/nhục `月` — cơ thể (空腹 `kư:-fư-kư`, お腹 `ô-na-ka`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Cặp dễ nhầm & Mẹo phân biệt |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **末** | ![末\|52](../../../../assets/images/japanese/kanjivg/0672b.svg) | マツ / すえ | **MẠT** | cuối, ngọn | Nét ngang trên **dài hơn** (週末 `shư:-ma-tsư`) ≠ **未** |
+| **未** | ![未\|52](../../../../assets/images/japanese/kanjivg/0672a.svg) | ミ | **VỊ** | chưa | Nét ngang trên **ngắn hơn** (未満 `mi-man`, 未来 `mi-ra-i`) |
+| **待** | ![待\|52](../../../../assets/images/japanese/kanjivg/05f85.svg) | タイ / ま(つ) | **ĐÃI** | chờ đợi | Bộ nhân kép `彳` (期待 `ki-ta-i`, 待つ `ma-tsư`) ≠ **持** |
+| **持** | ![持\|52](../../../../assets/images/japanese/kanjivg/06301.svg) | ジ / も(つ) | **TRÌ** | cầm, mang | Bộ thủ `扌` — tay cầm (気持ち `ki-mô-chi`) |
+| **適** | ![適\|52](../../../../assets/images/japanese/kanjivg/09069.svg) | テキ | **THÍCH** | thích hợp | Bên trong là `商` biến thể (適切 `tê-ki-sê-tsư`) ≠ **摘** |
+| **摘** | ![摘\|52](../../../../assets/images/japanese/kanjivg/06458.svg) | テキ / つ(む) | **TRÍCH** | hái, chỉ ra | Bộ thủ `扌` — tay chỉ ra (指摘 `shi-tê-ki`) |
+| **復** | ![復\|52](../../../../assets/images/japanese/kanjivg/05fa9.svg) | フク | **PHỤC** | lặp lại, khôi phục | Bộ nhân kép `彳` (復習 `fư-kư-shư:`, 回復 `ka-i-fư-kư`) ≠ **腹** |
+| **腹** | ![腹\|52](../../../../assets/images/japanese/kanjivg/08179.svg) | フク / はら | **PHỤC** | bụng | Bộ nguyệt/nhục `月` — cơ thể (空腹 `kư:-fư-kư`, お腹 `ô-na-ka`) |
 
 ---
 
@@ -187,6 +187,14 @@ Hãy giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第10課「どうやって日本語を勉強してる？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 312](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=312) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B10-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B10-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 10 câu Kiểm tra Tháng 8 (30p)
 
 Hoàn thành trọn vẹn 10 câu không xem tài liệu (mục tiêu **≥ 8/10** để chốt *Shinkanzen Bunpou* và bước sang *Shinkanzen Dokkai* Tuần 37).
@@ -245,3 +253,4 @@ A. こそ　B. くせに　C. ものだから　D. としても
 ---
 
 [← Tuần 35](./tuan-35.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 37 →](./tuan-37.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

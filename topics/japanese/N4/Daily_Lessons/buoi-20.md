@@ -79,12 +79,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **焼** | **THIÊU** | `しょう` | `やく・やける` | 焼く（やく）*(nướng)* · 焼肉（やきにく）*(thịt nướng)* |
-| **角** | **GÓC** | `かく` | `かど・つの` | 角（かど）*(góc đường)* · 三角（さんかく）*(hình tam giác)* |
-| **交** | **GIAO** | `こう` | `まじわる・まぜる` | 交差点（こうさてん）*(ngã tư)* · 交通（こうつう）*(giao thông)* |
-| **信** | **TÍN** | `しん` | `-` | 信号（しんごう）*(đèn giao thông)* · 信じる（しんじる）*(tin tưởng)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **焼** | ![焼\|52](../../../../assets/images/japanese/kanjivg/0713c.svg) | **THIÊU** | `しょう` | `やく・やける` | 焼く（やく）*(nướng)* · 焼肉（やきにく）*(thịt nướng)* |
+| **角** | ![角\|52](../../../../assets/images/japanese/kanjivg/089d2.svg) | **GÓC** | `かく` | `かど・つの` | 角（かど）*(góc đường)* · 三角（さんかく）*(hình tam giác)* |
+| **交** | ![交\|52](../../../../assets/images/japanese/kanjivg/04ea4.svg) | **GIAO** | `こう` | `まじわる・まぜる` | 交差点（こうさてん）*(ngã tư)* · 交通（こうつう）*(giao thông)* |
+| **信** | ![信\|52](../../../../assets/images/japanese/kanjivg/04fe1.svg) | **TÍN** | `しん` | `-` | 信号（しんごう）*(đèn giao thông)* · 信じる（しんじる）*(tin tưởng)* |
 
 ---
 
@@ -155,6 +155,14 @@ Bài của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第12課「お弁当、おいしそうですね」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 244 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=244) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B12-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 12 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B12-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 二（ふた）つ目（め）の角（かど）（　　）右（みぎ）へ曲（ま）がってください。
@@ -182,3 +190,4 @@ Bài của tôi:
 ---
 
 [← Ngày 91](./buoi-19.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 93 →](./buoi-21.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

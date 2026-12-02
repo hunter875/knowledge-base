@@ -116,15 +116,15 @@ Nói tóm lại, ghi chép không đơn thuần là công cụ lưu trữ, mà c
 
 ### 2.2. 7 Kanji mục tiêu hay xuất hiện trong câu hỏi Đọc hiểu
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
-| :---: | :--- | :--- | :--- | :--- |
-| **筆** | ヒツ / ふで | **BÚT** | bút viết | 筆者 (`his-sha`), 鉛筆 (`ên-pi-tsư`) |
-| **録** | ロク | **LỤC** | ghi chép | 記録 (`ki-rô-kư`), 登録 (`tô:-rô-kư`) |
-| **整** | セイ / ととの(える) | **CHỈNH** | chỉnh đốn, sắp xếp | 整理 (`sê:-ri`), 調整 (`chô:-sê:`) |
-| **瞬** | シュン / またた(く) | **THUẤN** | chớp mắt, thoáng chốc | 瞬間 (`shưn-kan`) |
-| **単** | タン | **ĐƠN** | đơn lẻ, đơn giản | 単なる (`tan-na-rư`), 簡単 (`kan-tan`) |
-| **逆** | ギャク / さか(らう) | **NGHỊCH** | ngược chiều, đảo ngược | 逆転 (`gia-kư-tên`), 逆 (`gia-kư`) |
-| **論** | ロン | **LUẬN** | bàn luận, lý luận | 結論 (`kê-tsư-rôn`), 議論 (`gi-rôn`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **筆** | ![筆\|52](../../../../assets/images/japanese/kanjivg/07b46.svg) | ヒツ / ふで | **BÚT** | bút viết | 筆者 (`his-sha`), 鉛筆 (`ên-pi-tsư`) |
+| **録** | ![録\|52](../../../../assets/images/japanese/kanjivg/09332.svg) | ロク | **LỤC** | ghi chép | 記録 (`ki-rô-kư`), 登録 (`tô:-rô-kư`) |
+| **整** | ![整\|52](../../../../assets/images/japanese/kanjivg/06574.svg) | セイ / ととの(える) | **CHỈNH** | chỉnh đốn, sắp xếp | 整理 (`sê:-ri`), 調整 (`chô:-sê:`) |
+| **瞬** | ![瞬\|52](../../../../assets/images/japanese/kanjivg/077ac.svg) | シュン / またた(く) | **THUẤN** | chớp mắt, thoáng chốc | 瞬間 (`shưn-kan`) |
+| **単** | ![単\|52](../../../../assets/images/japanese/kanjivg/05358.svg) | タン | **ĐƠN** | đơn lẻ, đơn giản | 単なる (`tan-na-rư`), 簡単 (`kan-tan`) |
+| **逆** | ![逆\|52](../../../../assets/images/japanese/kanjivg/09006.svg) | ギャク / さか(らう) | **NGHỊCH** | ngược chiều, đảo ngược | 逆転 (`gia-kư-tên`), 逆 (`gia-kư`) |
+| **論** | ![論\|52](../../../../assets/images/japanese/kanjivg/08ad6.svg) | ロン | **LUẬN** | bàn luận, lý luận | 結論 (`kê-tsư-rôn`), 議論 (`gi-rôn`) |
 
 ---
 
@@ -200,6 +200,14 @@ Hãy giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第11課「これは詐欺メールですよ」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 339](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=339) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B11-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 11 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B11-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Hoàn thành 5 câu (3 câu từ nối + 2 câu đoản văn) trong 10 phút không mở sách (mục tiêu **≥ 4/5**).
@@ -242,3 +250,4 @@ D. 通勤電車の中で本を読むと、仕事に集中できなくなる。
 ---
 
 [← Tuần 36 (Kiểm tra Tháng 8)](./tuan-36.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 38 →](./tuan-38.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

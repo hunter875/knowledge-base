@@ -95,12 +95,12 @@ Tôi xin phép "Xin lỗi nhưng mọi người có thể cho tôi xin chờ 5 p
 
 ### 2.2. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **経** | **KINH** | 11 | `けい・きょう` | `へ.る` | 経験 (`けいけん`), 経済 (`けいざい`) |
-| **験** | **NGHIỆM** | 18 | `けん` | - | 経験 (`けいけん`), 試験 (`しけん`), 実験 (`じっけん`) |
-| **通** | **THÔNG** | 10 | `つう` | `とお.る, かよ.う` | 通う (`かよう`), 通勤 (`つうきん`), 交通 (`こうつう`) |
-| **参** | **THAM** | 8 | `さん` | `まい.る` | 参加 (`さんか`), 参考 (`さんこう`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **経** | ![経\|52](../../../../assets/images/japanese/kanjivg/07d4c.svg) | **KINH** | 11 | `けい・きょう` | `へ.る` | 経験 (`けいけん`), 経済 (`けいざい`) |
+| **験** | ![験\|52](../../../../assets/images/japanese/kanjivg/09a13.svg) | **NGHIỆM** | 18 | `けん` | - | 経験 (`けいけん`), 試験 (`しけん`), 実験 (`じっけん`) |
+| **通** | ![通\|52](../../../../assets/images/japanese/kanjivg/0901a.svg) | **THÔNG** | 10 | `つう` | `とお.る, かよ.う` | 通う (`かよう`), 通勤 (`つうきん`), 交通 (`こうつう`) |
+| **参** | ![参\|52](../../../../assets/images/japanese/kanjivg/053c2.svg) | **THAM** | 8 | `さん` | `まい.る` | 参加 (`さんか`), 参考 (`さんこう`) |
 
 ---
 
@@ -163,6 +163,14 @@ Hãy tạo cho tôi 1 bài test mini gồm 5 câu trắc nghiệm chọn đáp �
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第13課「いろいろな資料を展示してあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 354](../../../../local_oversized/irodori-elementary-2-full.pdf#page=354) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B13-03%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B13-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 頭が痛いので、今日は早退（　　）いただけませんか。
@@ -189,3 +197,4 @@ Hãy tạo cho tôi 1 bài test mini gồm 5 câu trắc nghiệm chọn đáp �
 ---
 
 [← Ngày 119](./buoi-47.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 121 →](./buoi-49.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

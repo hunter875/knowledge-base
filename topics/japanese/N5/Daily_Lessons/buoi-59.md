@@ -155,6 +155,14 @@ Hãy tự xác định lỗi tư duy trong 5 tình huống đọc hiểu sau tr�
 - [ ] Ghi toàn bộ từ vựng *Tango N5* còn quên và các câu đọc hiểu làm sai hôm nay vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 - [ ] Đảm bảo đạt tối thiểu **4/5 bài đọc đúng** trước khi sang Ngày 60!
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第18課「休みの日は何をしましたか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 478](../../../../local_oversized/irodori-starter-full.pdf#page=478) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B18-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 18 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B18-02%5D_kiku2.mp3)
+
+---
+
 ---
 
 [← Ngày 58](./buoi-58.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 60 →](./buoi-60.md)

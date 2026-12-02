@@ -82,12 +82,12 @@
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **習** | シュウ / なら（う） | **TẬP** | Học tập, thói quen | 習慣（しゅうかん）、復習（ふくしゅう） |
-| **慣** | カン / な（れる） | **QUEN** | Quen thuộc | 慣れる（なれる）、習慣（しゅうかん） |
-| **太** | タイ・タ / ふと（い・る） | **THÁI** | To béo, dày | 太る（ふとる）、太陽（たいよう） |
-| **届** | — / とど（く・ける） | **GIỚI** | Tới nơi, giao tới | 届く（とどく）、届ける（とどける） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **習** | ![習\|52](../../../../assets/images/japanese/kanjivg/07fd2.svg) | シュウ / なら（う） | **TẬP** | Học tập, thói quen | 習慣（しゅうかん）、復習（ふくしゅう） |
+| **慣** | ![慣\|52](../../../../assets/images/japanese/kanjivg/06163.svg) | カン / な（れる） | **QUEN** | Quen thuộc | 慣れる（なれる）、習慣（しゅうかん） |
+| **太** | ![太\|52](../../../../assets/images/japanese/kanjivg/0592a.svg) | タイ・タ / ふと（い・る） | **THÁI** | To béo, dày | 太る（ふとる）、太陽（たいよう） |
+| **届** | ![届\|52](../../../../assets/images/japanese/kanjivg/05c4a.svg) | — / とど（く・ける） | **GIỚI** | Tới nơi, giao tới | 届く（とどく）、届ける（とどける） |
 
 ---
 
@@ -171,6 +171,14 @@ Hãy kiểm tra kỹ:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第14課「休みを取ってもいいでしょうか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 290 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=290) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B14-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 14 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B14-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 飛行機に（　　　）ように、2時間前に空港へ着きました。
@@ -198,3 +206,4 @@ Hãy kiểm tra kỹ:
 ---
 
 [← Ngày 94](./buoi-22.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 96 (Tổng ôn Tuần 16) →](./buoi-24.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

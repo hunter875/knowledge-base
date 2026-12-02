@@ -98,12 +98,12 @@ Chuyên gia nói rằng "Điều quan trọng là uống nước đều đặn t
 
 ### 2.2. Kanji mục tiêu (4 chữ N4 — Hay gặp trên *NHK Easy*)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **発** | **PHÁT** | 9 | `はつ・ほつ` | - | 発表 (`はっぴょう`), 出発 (`しゅっぱつ`), 発見 (`はっけん`) |
-| **表** | **BIỂU** | 8 | `ひょう` | `おもて, あらわ.す` | 発表 (`はっぴょう`), 表 (`おもて`) |
-| **記** | **KÝ** | 10 | `き` | `しる.す` | 記事 (`きじ`), 日記 (`にっき`), 記入 (`きにゅう`) |
-| **専** | **CHUYÊN** | 9 | `せん` | `もっぱ.ら` | 専門家 (`せんもんか`), 専門 (`せんもん`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **発** | ![発\|52](../../../../assets/images/japanese/kanjivg/0767a.svg) | **PHÁT** | 9 | `はつ・ほつ` | - | 発表 (`はっぴょう`), 出発 (`しゅっぱつ`), 発見 (`はっけん`) |
+| **表** | ![表\|52](../../../../assets/images/japanese/kanjivg/08868.svg) | **BIỂU** | 8 | `ひょう` | `おもて, あらわ.す` | 発表 (`はっぴょう`), 表 (`おもて`) |
+| **記** | ![記\|52](../../../../assets/images/japanese/kanjivg/08a18.svg) | **KÝ** | 10 | `き` | `しる.す` | 記事 (`きじ`), 日記 (`にっき`), 記入 (`きにゅう`) |
+| **専** | ![専\|52](../../../../assets/images/japanese/kanjivg/05c02.svg) | **CHUYÊN** | 9 | `せん` | `もっぱ.ら` | 専門家 (`せんもんか`), 専門 (`せんもん`) |
 
 ---
 
@@ -168,6 +168,14 @@ Hãy giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第12課「この掃除機は軽くて動かしやすいですよ」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 335](../../../../local_oversized/irodori-elementary-2-full.pdf#page=335) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B12-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 12 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B12-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. ネットの記事（　　）、来年新しい駅ができるそうです。
@@ -197,3 +205,4 @@ Hãy giúp tôi:
 ---
 
 [← Ngày 117](./buoi-45.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 119 →](./buoi-47.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

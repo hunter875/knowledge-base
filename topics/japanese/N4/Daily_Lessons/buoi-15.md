@@ -80,12 +80,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **病** | **BỆNH** | `びょう` | `やむ・やまい` | 病院（びょういん）*(bệnh viện)* · 病気（びょうき）*(bệnh tật)* |
-| **院** | **VIỆN** | `いん` | `-` | 病院（びょういん）*(bệnh viện)* · 入院（にゅういん）*(nhập viện)* · 大学院（だいがくいん）*(cao học)* |
-| **熱** | **NHIỆT** | `ねつ` | `あつい` | 熱（ねつ）がある *(bị sốt)* · 熱心（ねっしん）*(nhiệt tình)* |
-| **薬** | **DƯỢC** | `やく` | `くすり` | 薬（くすり）*(thuốc)* · 薬局（やっきょく）*(hiệu thuốc)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **病** | ![病\|52](../../../../assets/images/japanese/kanjivg/075c5.svg) | **BỆNH** | `びょう` | `やむ・やまい` | 病院（びょういん）*(bệnh viện)* · 病気（びょうき）*(bệnh tật)* |
+| **院** | ![院\|52](../../../../assets/images/japanese/kanjivg/09662.svg) | **VIỆN** | `いん` | `-` | 病院（びょういん）*(bệnh viện)* · 入院（にゅういん）*(nhập viện)* · 大学院（だいがくいん）*(cao học)* |
+| **熱** | ![熱\|52](../../../../assets/images/japanese/kanjivg/071b1.svg) | **NHIỆT** | `ねつ` | `あつい` | 熱（ねつ）がある *(bị sốt)* · 熱心（ねっしん）*(nhiệt tình)* |
+| **薬** | ![薬\|52](../../../../assets/images/japanese/kanjivg/085ac.svg) | **DƯỢC** | `やく` | `くすり` | 薬（くすり）*(thuốc)* · 薬局（やっきょく）*(hiệu thuốc)* |
 
 ---
 
@@ -162,6 +162,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第9課「読み方を教えてもらえませんか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 182 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=182) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 9 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B09-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 9 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B09-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 頭（あたま）が痛（いた）いなら、早（はや）く（　　）ほうがいいですよ。
@@ -189,3 +197,4 @@ Bài viết của tôi:
 ---
 
 [← Ngày 86](./buoi-14.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 88 →](./buoi-16.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

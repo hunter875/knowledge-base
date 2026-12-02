@@ -99,6 +99,14 @@ Mỗi câu sai trong **Đề số 01** (kể cả câu bạn chọn đúng nhưn
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第18課「働かせていただければ、うれしいです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 588](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=588) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B18-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 18 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B18-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Chốt mốc Tháng 10 & Prompt AI phân tích 3 kỹ năng
 
 - [ ] Hoàn thành 100% [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md) đúng 65 phút bấm giờ và ghi điểm vào bảng tổng tại [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md).

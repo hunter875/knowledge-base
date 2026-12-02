@@ -103,11 +103,11 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`火・土・金`)
 
-| Kanji | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
-|---|---|---|---|---|
-| **火** | **HỎA** | カ | ひ | lửa — **火曜日**（かようび: Thứ Ba）, **火事**（かじ: hỏa hoạn）, **花火**（はなび: pháo hoa） |
-| **土** | **THỔ** | ド・ト | つち | đất — **土曜日**（どようび: Thứ Bảy）, **お土産**（おみやげ: quà lưu niệm） |
-| **金** | **KIM** | キン・コン | かね | vàng, tiền — **金曜日**（きんようび: Thứ Sáu）, **お金**（おかね: tiền）, **お金持ち**（おかねもち: người giàu） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| --- | :---: | --- | --- | --- | --- |
+| **火** | ![火\|52](../../../../assets/images/japanese/kanjivg/0706b.svg) | **HỎA** | カ | ひ | lửa — **火曜日**（かようび: Thứ Ba）, **火事**（かじ: hỏa hoạn）, **花火**（はなび: pháo hoa） |
+| **土** | ![土\|52](../../../../assets/images/japanese/kanjivg/0571f.svg) | **THỔ** | ド・ト | つち | đất — **土曜日**（どようび: Thứ Bảy）, **お土産**（おみやげ: quà lưu niệm） |
+| **金** | ![金\|52](../../../../assets/images/japanese/kanjivg/091d1.svg) | **KIM** | キン・コン | かね | vàng, tiền — **金曜日**（きんようび: Thứ Sáu）, **お金**（おかね: tiền）, **お金持ち**（おかねもち: người giàu） |
 
 ---
 
@@ -183,6 +183,14 @@ Hãy chấm đoạn văn 6-8 câu dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第10課「ホチキス貸してください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 260](../../../../local_oversized/irodori-starter-full.pdf#page=260) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Làm trên giấy trong 5 phút, không tra tài liệu. Đạt **>= 4/5 câu** mới qua ngày.
@@ -215,3 +223,4 @@ Làm trên giấy trong 5 phút, không tra tài liệu. Đạt **>= 4/5 câu** 
 ---
 
 [← Ngày 30 (Tổng ôn Tháng 1)](./buoi-30.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 32 →](./buoi-32.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

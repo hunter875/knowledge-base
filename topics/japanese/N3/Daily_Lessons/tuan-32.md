@@ -110,16 +110,16 @@ Tất nhiên, ban đầu có thể sẽ thấy hơi bất tiện. Thế nhưng, 
 
 ### 2.2. 8 Kanji mục tiêu cần nắm chắc nét & âm đọc
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
-| :---: | :--- | :--- | :--- | :--- |
-| **眠** | ミン / ねむ(る) | **MIÊN** | ngủ | 睡眠 (`sư-i-min`), 眠い (`nê-mư-i`) |
-| **調** | チョウ / しら(べる) | **ĐIỀU** | điều tra, điều chỉnh | 調査 (`chô:-sa`), 体調 (`ta-i-chô:`) |
-| **直** | チョク / なお(す) | **TRỰC** | thẳng, trực tiếp, sửa | 直前 (`chô-kư-zên`), 正直 (`shô:-ji-ki`) |
-| **勘** | カン | **KHÁM** | trực giác, phán đoán | 勘違い (`kan-chi-ga-i`), 勘定 (`kan-jô:`) |
-| **策** | サク | **SÁCH** | kế sách, biện pháp | 対策 (`ta-i-sa-kư`), 政策 (`sê:-sa-kư`) |
-| **防** | ボウ / ふせ(ぐ) | **PHÒNG** | phòng thủ, ngăn ngừa | 予防 (`yô-bô:`), 防ぐ (`fư-sê-gư`) |
-| **効** | コウ / き(く) | **HIỆU** | hiệu quả, công hiệu | 効率 (`kô:-ri-tsư`), 効果 (`kô:-ka`) |
-| **率** | リツ / ソツ | **SUẤT** | tỷ lệ, hiệu suất | 効率 (`kô:-ri-tsư`), 確率 (`ka-kư-ri-tsư`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **眠** | ![眠\|52](../../../../assets/images/japanese/kanjivg/07720.svg) | ミン / ねむ(る) | **MIÊN** | ngủ | 睡眠 (`sư-i-min`), 眠い (`nê-mư-i`) |
+| **調** | ![調\|52](../../../../assets/images/japanese/kanjivg/08abf.svg) | チョウ / しら(べる) | **ĐIỀU** | điều tra, điều chỉnh | 調査 (`chô:-sa`), 体調 (`ta-i-chô:`) |
+| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク / なお(す) | **TRỰC** | thẳng, trực tiếp, sửa | 直前 (`chô-kư-zên`), 正直 (`shô:-ji-ki`) |
+| **勘** | ![勘\|52](../../../../assets/images/japanese/kanjivg/052d8.svg) | カン | **KHÁM** | trực giác, phán đoán | 勘違い (`kan-chi-ga-i`), 勘定 (`kan-jô:`) |
+| **策** | ![策\|52](../../../../assets/images/japanese/kanjivg/07b56.svg) | サク | **SÁCH** | kế sách, biện pháp | 対策 (`ta-i-sa-kư`), 政策 (`sê:-sa-kư`) |
+| **防** | ![防\|52](../../../../assets/images/japanese/kanjivg/09632.svg) | ボウ / ふせ(ぐ) | **PHÒNG** | phòng thủ, ngăn ngừa | 予防 (`yô-bô:`), 防ぐ (`fư-sê-gư`) |
+| **効** | ![効\|52](../../../../assets/images/japanese/kanjivg/052b9.svg) | コウ / き(く) | **HIỆU** | hiệu quả, công hiệu | 効率 (`kô:-ri-tsư`), 効果 (`kô:-ka`) |
+| **率** | ![率\|52](../../../../assets/images/japanese/kanjivg/07387.svg) | リツ / ソツ | **SUẤT** | tỷ lệ, hiệu suất | 効率 (`kô:-ri-tsư`), 確率 (`ka-kư-ri-tsư`) |
 
 ---
 
@@ -199,6 +199,14 @@ Hãy chấm và phản hồi theo 4 mục:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第7課「たくさんの人と友だちになれればと思っています」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 229](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=229) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B07-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B07-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 10 câu Kiểm tra Tháng 7 (30p)
 
 Hoàn thành trọn vẹn 10 câu (không mở sách, mục tiêu **≥ 8/10 câu** để chốt *Try! N3* và mở khóa *Shinkanzen N3* tuần sau).
@@ -254,3 +262,4 @@ A. ても　B. たら　C. ので　D. のに
 ---
 
 [← Tuần 31](./tuan-31.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 33 →](./tuan-33.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

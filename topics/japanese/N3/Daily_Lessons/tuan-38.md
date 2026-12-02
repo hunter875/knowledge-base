@@ -126,15 +126,15 @@ Không chỉ dựa vào sức mạnh ý chí, mà tận dụng khéo léo cơ ch
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
-| :---: | :--- | :--- | :--- | :--- |
-| **局** | キョク | **CỤC** | cục diện, bưu cục | 結局 (`kêk-kiô-kư`), 郵便局 (`yư:-bin-kiô-kư`) |
-| **益** | エキ | **ÍCH** | lợi ích | 利益 (`ri-ê-ki`), 有益 (`yư:-ê-ki`) |
-| **性** | セイ・ショウ | **TÍNH** | bản tính, giới tính | 性質 (`sê:-shi-tsư`), 可能性 (`ka-nô:-sê:`) |
-| **資** | シ | **TƯ** | tư liệu, tư cách | 資格 (`shi-ka-kư`), 資料 (`shi-riô:`) |
-| **魅** | ミ | **MỊ** | mê hoặc, cuốn hút | 魅力 (`mi-riô-kư`) |
-| **頼** | ライ / たの(む)・たよ(る) | **LẠI** | nhờ cậy, dựa vào | 信頼 (`shin-ra-i`), 頼る (`ta-yô-rư`) |
-| **秘** | ヒ / ひ(める) | **BÍ** | bí mật | 秘訣 (`hi-kê-tsư`), 秘密 (`hi-mi-tsư`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **局** | ![局\|52](../../../../assets/images/japanese/kanjivg/05c40.svg) | キョク | **CỤC** | cục diện, bưu cục | 結局 (`kêk-kiô-kư`), 郵便局 (`yư:-bin-kiô-kư`) |
+| **益** | ![益\|52](../../../../assets/images/japanese/kanjivg/076ca.svg) | エキ | **ÍCH** | lợi ích | 利益 (`ri-ê-ki`), 有益 (`yư:-ê-ki`) |
+| **性** | ![性\|52](../../../../assets/images/japanese/kanjivg/06027.svg) | セイ・ショウ | **TÍNH** | bản tính, giới tính | 性質 (`sê:-shi-tsư`), 可能性 (`ka-nô:-sê:`) |
+| **資** | ![資\|52](../../../../assets/images/japanese/kanjivg/08cc7.svg) | シ | **TƯ** | tư liệu, tư cách | 資格 (`shi-ka-kư`), 資料 (`shi-riô:`) |
+| **魅** | ![魅\|52](../../../../assets/images/japanese/kanjivg/09b45.svg) | ミ | **MỊ** | mê hoặc, cuốn hút | 魅力 (`mi-riô-kư`) |
+| **頼** | ![頼\|52](../../../../assets/images/japanese/kanjivg/0983c.svg) | ライ / たの(む)・たよ(る) | **LẠI** | nhờ cậy, dựa vào | 信頼 (`shin-ra-i`), 頼る (`ta-yô-rư`) |
+| **秘** | ![秘\|52](../../../../assets/images/japanese/kanjivg/079d8.svg) | ヒ / ひ(める) | **BÍ** | bí mật | 秘訣 (`hi-kê-tsư`), 秘密 (`hi-mi-tsư`) |
 
 ---
 
@@ -208,6 +208,14 @@ Hãy giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第12課「救急車をお願いします」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 369](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=369) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B12-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 12 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B12-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Đọc bài trung văn dưới đây và trả lời 5 câu hỏi trong 12 phút không tra từ (mục tiêu **≥ 4/5**).
@@ -264,3 +272,4 @@ D. 食品ロスをなくすには、アプリの利用を法律で義務づけ�
 ---
 
 [← Tuần 37](./tuan-37.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 39 →](./tuan-39.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

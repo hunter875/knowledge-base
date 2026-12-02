@@ -101,12 +101,12 @@
 
 ### 2.2. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **場** | **TRƯỜNG** | 12 | `じょう` | `ば` | 場合 (`ばあい`), 場所 (`ばしょ`), 工場 (`こうじょう`) |
-| **合** | **HỢP** | 6 | `ごう・がっ` | `あ.う` | 場合 (`ばあい`), 間に合う (`まにあう`), 試合 (`しあい`) |
-| **信** | **TÍN** | 9 | `しん` | - | 信じる (`しんじる`), 信号 (`しんごう`), 自信 (`じしん`) |
-| **急** | **CẤP** | 9 | `きゅう` | `いそ.ぐ` | 急に (`きゅうに`), 急ぐ (`いそぐ`), 急行 (`きゅうこう`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **場** | ![場\|52](../../../../assets/images/japanese/kanjivg/05834.svg) | **TRƯỜNG** | 12 | `じょう` | `ば` | 場合 (`ばあい`), 場所 (`ばしょ`), 工場 (`こうじょう`) |
+| **合** | ![合\|52](../../../../assets/images/japanese/kanjivg/05408.svg) | **HỢP** | 6 | `ごう・がっ` | `あ.う` | 場合 (`ばあい`), 間に合う (`まにあう`), 試合 (`しあい`) |
+| **信** | ![信\|52](../../../../assets/images/japanese/kanjivg/04fe1.svg) | **TÍN** | 9 | `しん` | - | 信じる (`しんじる`), 信号 (`しんごう`), 自信 (`じしん`) |
+| **急** | ![急\|52](../../../../assets/images/japanese/kanjivg/06025.svg) | **CẤP** | 9 | `きゅう` | `いそ.ぐ` | 急に (`きゅうに`), 急ぐ (`いそぐ`), 急行 (`きゅうこう`) |
 
 ---
 
@@ -185,6 +185,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第8課「屋台はどこかわかりますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 228](../../../../local_oversized/irodori-elementary-2-full.pdf#page=228) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B08-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 8 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B08-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Chọn đáp án đúng nhất cho mỗi câu sau:
@@ -216,3 +224,4 @@ Chọn đáp án đúng nhất cho mỗi câu sau:
 ---
 
 [← Ngày 112](./buoi-40.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 114 (Tổng ôn Tuần 19) →](./buoi-42.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -99,6 +99,14 @@ Mở [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) và thực hiện **chi�
 
 ---
 
+### 🎧 Audio Luyện Đề & Tổng ôn Nghe (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp thêm **Audio Bản ngữ** *Irodori Elementary 2* Bài 18 (`local_oversized/`).
+
+![Audio Đề thi thử N4 số 02 — AI TTS edge-tts](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-02.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 18 (Tổng ôn)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B18-03%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Đóng vai Hội thoại + Sửa đề (30p)
 
 - [ ] Ghi các lỗi mới (và đánh dấu `[LẶP LẠI]` cho các lỗi cũ vẫn còn mắc) vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md).

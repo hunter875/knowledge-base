@@ -80,12 +80,12 @@
 
 ### 2.2. Kanji mục tiêu buổi học
 
-| Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| **思** | **TƯ** | 9 | `し` | `おも.う` | 思う (`おもう`: nghĩ), 思い出 (`おもいで`: kỷ niệm) |
-| **言** | **NGÔN** | 7 | `げん`, `ごん` | `い.う`, `こと` | 言う (`いう`: nói), 言葉 (`ことば`: từ ngữ) |
-| **勝** | **THẮNG** | 12 | `しょう` | `か.つ` | 勝つ (`かつ`: thắng), 優勝 (`ゆうしょう`: vô địch) |
-| **負** | **PHỤ** | 9 | `ふ` | `ま.ける` | 負ける (`まける`: thua), 勝負 (`しょうぶ`: thắng thua) |
+| Kanji | Thứ tự nét | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :---: | :---: | :--- | :--- | :--- |
+| **思** | ![思\|52](../../../../assets/images/japanese/kanjivg/0601d.svg) | **TƯ** | 9 | `し` | `おも.う` | 思う (`おもう`: nghĩ), 思い出 (`おもいで`: kỷ niệm) |
+| **言** | ![言\|52](../../../../assets/images/japanese/kanjivg/08a00.svg) | **NGÔN** | 7 | `げん`, `ごん` | `い.う`, `こと` | 言う (`いう`: nói), 言葉 (`ことば`: từ ngữ) |
+| **勝** | ![勝\|52](../../../../assets/images/japanese/kanjivg/052dd.svg) | **THẮNG** | 12 | `しょう` | `か.つ` | 勝つ (`かつ`: thắng), 優勝 (`ゆうしょう`: vô địch) |
+| **負** | ![負\|52](../../../../assets/images/japanese/kanjivg/08ca0.svg) | **PHỤ** | 9 | `ふ` | `ま.ける` | 負ける (`まける`: thua), 勝負 (`しょうぶ`: thắng thua) |
 
 ---
 
@@ -167,6 +167,14 @@ Bài viết của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第14課「大きな建物ですね」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 369](../../../../local_oversized/irodori-starter-full.pdf#page=369) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 14 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B14-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 14 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B14-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. わたしは、日本（にほん）の電車（でんしゃ）はとても（　　）と思（おも）います。
@@ -196,3 +204,4 @@ Bài viết của mình:
 ---
 
 [← Ngày 46](./buoi-46.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 48 (Tổng ôn Tuần 8) →](./buoi-48.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

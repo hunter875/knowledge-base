@@ -104,16 +104,16 @@
 
 ### B. 8 Kanji mục tiêu Tuần 27
 
-| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **満** | マン | みちる・みたす | **MÃN** | Đầy đủ, mãn nguyện | 満席 (man-sê-ki), 満足 (man-zô-kư) |
-| **席** | セキ | — | **TỊCH** | Chỗ ngồi | 満席 (man-sê-ki), 出席 (shưs-sê-ki) |
-| **協** | キョウ | — | **HIẾP** | Hợp sức, hiệp lực | 協力 (kyô:-ryô-kư), 協会 (kyô:-ka-i) |
-| **成** | セイ・ジョウ | なる | **THÀNH** | Thành đạt, trở thành | 成功 (sê:-kô:), 成長 (sê:-chô:) |
-| **功** | コウ | — | **CÔNG** | Công lao, thành công | 成功 (sê:-kô:), 功績 (kô:-sê-ki) |
-| **評** | ヒョウ | — | **BÌNH** | Đánh giá, phê bình | 評価 (hyô:-ka), 評判 (hyô:-ban) |
-| **努** | ド | つとめる | **NỖ** | Nỗ lực, ráng sức | 努力 (đô-ryô-kư) |
-| **期** | キ | — | **KỲ** | Kỳ hạn, mong đợi | 期待 (ki-ta-i), 期間 (ki-kan) |
+| Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **満** | ![満\|52](../../../../assets/images/japanese/kanjivg/06e80.svg) | マン | みちる・みたす | **MÃN** | Đầy đủ, mãn nguyện | 満席 (man-sê-ki), 満足 (man-zô-kư) |
+| **席** | ![席\|52](../../../../assets/images/japanese/kanjivg/05e2d.svg) | セキ | — | **TỊCH** | Chỗ ngồi | 満席 (man-sê-ki), 出席 (shưs-sê-ki) |
+| **協** | ![協\|52](../../../../assets/images/japanese/kanjivg/05354.svg) | キョウ | — | **HIẾP** | Hợp sức, hiệp lực | 協力 (kyô:-ryô-kư), 協会 (kyô:-ka-i) |
+| **成** | ![成\|52](../../../../assets/images/japanese/kanjivg/06210.svg) | セイ・ジョウ | なる | **THÀNH** | Thành đạt, trở thành | 成功 (sê:-kô:), 成長 (sê:-chô:) |
+| **功** | ![功\|52](../../../../assets/images/japanese/kanjivg/0529f.svg) | コウ | — | **CÔNG** | Công lao, thành công | 成功 (sê:-kô:), 功績 (kô:-sê-ki) |
+| **評** | ![評\|52](../../../../assets/images/japanese/kanjivg/08a55.svg) | ヒョウ | — | **BÌNH** | Đánh giá, phê bình | 評価 (hyô:-ka), 評判 (hyô:-ban) |
+| **努** | ![努\|52](../../../../assets/images/japanese/kanjivg/052aa.svg) | ド | つとめる | **NỖ** | Nỗ lực, ráng sức | 努力 (đô-ryô-kư) |
+| **期** | ![期\|52](../../../../assets/images/japanese/kanjivg/0671f.svg) | キ | — | **KỲ** | Kỳ hạn, mong đợi | 期待 (ki-ta-i), 期間 (ki-kan) |
 
 ---
 
@@ -193,6 +193,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第2課「ドラマを見るのがいちばん好きです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 78](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=78) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B02-02%5D_kaiwa.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 2 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B02-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Làm trong 10 phút không mở sách. Đạt **≥ 4/5 câu** để sẵn sàng bước vào Tuần 28 (Kiểm tra Tháng 6).
@@ -231,3 +239,4 @@ Làm trong 10 phút không mở sách. Đạt **≥ 4/5 câu** để sẵn sàng
 ---
 
 [← Tuần 26](./tuan-26.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 28 (Kiểm tra Tháng 6) →](./tuan-28.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

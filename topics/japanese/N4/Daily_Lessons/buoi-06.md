@@ -81,12 +81,12 @@
 
 ### B. Tổng kiểm tra 4 nhóm Kanji Tuần 13
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Cặp từ dễ nhầm cần phân biệt |
-| :---: | :---: | :--- | :--- | :--- |
-| **病・院** | **BỆNH** | ビョウ・イン | や(む) | 病院(びょういん) (bệnh viện) ≠ 美容院(びよういん) (tiệm làm tóc) |
-| **場・所** | **TRƯỜNG** | ジョウ・ショ | ば・ところ | 場所(ばしょ) (địa điểm), 住所(じゅうしょ) (địa chỉ) |
-| **運・動** | **VẬN** | ウン・ドウ | はこ(ぶ)・うご(く) | 運動(うんどう) (vận động), 運転(うんてん) (lái xe) |
-| **開・閉** | **KHAI** | カイ・ヘイ | ひら(く)・し(める) | 開(あ)ける / 開(ひら)く (mở), 閉(し)める (đóng) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Cặp từ dễ nhầm cần phân biệt |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **病・院** | ![病\|52](../../../../assets/images/japanese/kanjivg/075c5.svg) | **BỆNH** | ビョウ・イン | や(む) | 病院(びょういん) (bệnh viện) ≠ 美容院(びよういん) (tiệm làm tóc) |
+| **場・所** | ![場\|52](../../../../assets/images/japanese/kanjivg/05834.svg) | **TRƯỜNG** | ジョウ・ショ | ば・ところ | 場所(ばしょ) (địa điểm), 住所(じゅうしょ) (địa chỉ) |
+| **運・動** | ![運\|52](../../../../assets/images/japanese/kanjivg/0904b.svg) | **VẬN** | ウン・ドウ | はこ(ぶ)・うご(く) | 運動(うんどう) (vận động), 運転(うんてん) (lái xe) |
+| **開・閉** | ![開\|52](../../../../assets/images/japanese/kanjivg/0958b.svg) | **KHAI** | カイ・ヘイ | ひら(く)・し(める) | 開(あ)ける / 開(ひら)く (mở), 閉(し)める (đóng) |
 
 ---
 
@@ -146,6 +146,14 @@ Hãy tạo cho tôi một bài kiểm tra ngắn 10 câu (5 câu trắc nghiệm
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第4課「昨日はすごい雨でしたね」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 100 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=100) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B04-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B04-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. A：「あれ、かばんが大(おお)きいですね。旅行(りょこう)に（　　）。」
@@ -173,3 +181,4 @@ Hãy tạo cho tôi một bài kiểm tra ngắn 10 câu (5 câu trắc nghiệm
 ---
 
 [← Ngày 77](./buoi-05.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 79 →](./buoi-07.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

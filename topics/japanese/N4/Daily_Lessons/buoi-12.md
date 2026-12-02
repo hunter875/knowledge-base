@@ -79,12 +79,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ — Chủ đề Công việc & Sắp xếp)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **準** | **CHUẨN** | `じゅん` | `-` | 準備（じゅんび）*(chuẩn bị)* · 基準（きじゅん）*(tiêu chuẩn)* |
-| **備** | **BỊ** | `び` | `そなえる` | 準備（じゅんび）*(chuẩn bị)* · 設備（せつび）*(thiết bị)* |
-| **用** | **DỤNG** | `よう` | `もちいる` | 用意（ようい）*(chuẩn bị)* · 用事（ようじ）*(việc bận)* · 利用（りよう）*(sử dụng)* |
-| **表** | **BIỂU** | `ひょう` | `おもて・あらわす` | 予定表（よていひょう）*(bảng lịch)* · 発表（はっぴょう）*(phát biểu)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **準** | ![準\|52](../../../../assets/images/japanese/kanjivg/06e96.svg) | **CHUẨN** | `じゅん` | `-` | 準備（じゅんび）*(chuẩn bị)* · 基準（きじゅん）*(tiêu chuẩn)* |
+| **備** | ![備\|52](../../../../assets/images/japanese/kanjivg/05099.svg) | **BỊ** | `び` | `そなえる` | 準備（じゅんび）*(chuẩn bị)* · 設備（せつび）*(thiết bị)* |
+| **用** | ![用\|52](../../../../assets/images/japanese/kanjivg/07528.svg) | **DỤNG** | `よう` | `もちいる` | 用意（ようい）*(chuẩn bị)* · 用事（ようじ）*(việc bận)* · 利用（りよう）*(sử dụng)* |
+| **表** | ![表\|52](../../../../assets/images/japanese/kanjivg/08868.svg) | **BIỂU** | `ひょう` | `おもて・あらわす` | 予定表（よていひょう）*(bảng lịch)* · 発表（はっぴょう）*(phát biểu)* |
 
 ---
 
@@ -150,6 +150,14 @@ Hãy bắt đầu trước bằng 1 câu tiếng Nhật ngắn!
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第7課「道に迷ってちょっと遅れます」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 148 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=148) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B07-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B07-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 **Kiểm tra tổng hợp Tuần 14 (Bài 28–30):**
@@ -179,3 +187,4 @@ Hãy bắt đầu trước bằng 1 câu tiếng Nhật ngắn!
 ---
 
 [← Ngày 83](./buoi-11.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 85 →](./buoi-13.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

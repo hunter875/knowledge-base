@@ -80,12 +80,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **説** | **THUYẾT** | `せつ` | `とく` | 説明（せつめい）*(giải thích)* · 説明書（せつめいしょ）*(sách hướng dẫn)* · 小説（しょうせつ）*(tiểu thuyết)* |
-| **組** | **TỔ** | `そ` | `くむ・くみ` | 組み立てる（くみたてる）*(lắp ráp)* · 番組（ばんぐみ）*(chương trình TV)* |
-| **図** | **ĐỒ** | `ず・と` | `はかる` | 図（ず）*(sơ đồ)* · 地図（ちず）*(bản đồ)* · 図書館（としょかん）*(thư viện)* |
-| **質** | **CHẤT** | `しつ` | `-` | 質問（しつもん）*(câu hỏi)* · 品質（ひんしつ）*(chất lượng)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **説** | ![説\|52](../../../../assets/images/japanese/kanjivg/08aac.svg) | **THUYẾT** | `せつ` | `とく` | 説明（せつめい）*(giải thích)* · 説明書（せつめいしょ）*(sách hướng dẫn)* · 小説（しょうせつ）*(tiểu thuyết)* |
+| **組** | ![組\|52](../../../../assets/images/japanese/kanjivg/07d44.svg) | **TỔ** | `そ` | `くむ・くみ` | 組み立てる（くみたてる）*(lắp ráp)* · 番組（ばんぐみ）*(chương trình TV)* |
+| **図** | ![図\|52](../../../../assets/images/japanese/kanjivg/056f3.svg) | **ĐỒ** | `ず・と` | `はかる` | 図（ず）*(sơ đồ)* · 地図（ちず）*(bản đồ)* · 図書館（としょかん）*(thư viện)* |
+| **質** | ![質\|52](../../../../assets/images/japanese/kanjivg/08cea.svg) | **CHẤT** | `しつ` | `-` | 質問（しつもん）*(câu hỏi)* · 品質（ひんしつ）*(chất lượng)* |
 
 ---
 
@@ -163,6 +163,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第11課「肉と野菜は私が買って行きます」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 223 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=223) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B11-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 11 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B11-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 朝（あさ）ごはんを（　　）あとで、会社（かいしゃ）へ行（い）きます。
@@ -190,3 +198,4 @@ Bài viết của tôi:
 ---
 
 [← Ngày 90 (Tổng ôn Tuần 15)](./buoi-18.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 92 →](./buoi-20.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

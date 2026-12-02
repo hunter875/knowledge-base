@@ -72,12 +72,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **感** | **CẢM** | `かん` | - | Cảm thấy — 感謝（かんしゃ: cảm tạ）, 感想（かんそう: cảm tưởng） |
-| **謝** | **TẠ** | `しゃ` | `あやま.る` | Cảm ơn / Xin lỗi — 感謝（かんしゃ: biết ơn）, 謝る（あやまる: xin lỗi） |
-| **紹** | **THIỆU** | `しょう` | - | Giới thiệu — 紹介（しょうかい: giới thiệu）, 自己紹介（じこしょうかい: tự giới thiệu） |
-| **介** | **GIỚI** | `かい` | - | Trung gian — 紹介（しょうかい: giới thiệu）, 介護（かいご: chăm sóc điều dưỡng） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **感** | ![感\|52](../../../../assets/images/japanese/kanjivg/0611f.svg) | **CẢM** | `かん` | - | Cảm thấy — 感謝（かんしゃ: cảm tạ）, 感想（かんそう: cảm tưởng） |
+| **謝** | ![謝\|52](../../../../assets/images/japanese/kanjivg/08b1d.svg) | **TẠ** | `しゃ` | `あやま.る` | Cảm ơn / Xin lỗi — 感謝（かんしゃ: biết ơn）, 謝る（あやまる: xin lỗi） |
+| **紹** | ![紹\|52](../../../../assets/images/japanese/kanjivg/07d39.svg) | **THIỆU** | `しょう` | - | Giới thiệu — 紹介（しょうかい: giới thiệu）, 自己紹介（じこしょうかい: tự giới thiệu） |
+| **介** | ![介\|52](../../../../assets/images/japanese/kanjivg/04ecb.svg) | **GIỚI** | `かい` | - | Trung gian — 紹介（しょうかい: giới thiệu）, 介護（かいご: chăm sóc điều dưỡng） |
 
 ---
 
@@ -151,6 +151,14 @@ Hãy kiểm tra email cảm ơn mình viết bên dưới:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第3課「アレルギーがあるので、食べられないんです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 86](../../../../local_oversized/irodori-elementary-2-full.pdf#page=86) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B03-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 3 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B03-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 田中さんは 私の 子どもに 絵本（えほん）を （　　）。
@@ -178,3 +186,4 @@ Hãy kiểm tra email cảm ơn mình viết bên dưới:
 ---
 
 [← Ngày 105](./buoi-33.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 107 →](./buoi-35.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

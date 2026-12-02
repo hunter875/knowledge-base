@@ -88,12 +88,12 @@
 
 ### 2.2. Bảng 4 Kanji chốt sổ N5 (`元・気・世・界`)
 
-| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
-|---|---|---|---|---|
-| **元** | **NGUYÊN** | もと | ゲン・ガン | 元気 (げんき: khỏe mạnh) |
-| **気** | **KHÍ** | — | キ | 天気 (てんき: thời tiết), 病気 (びょうき: ốm), 気をつける (きをつける: cẩn thận) |
-| **世** | **THẾ** | よ | セ・セイ | 世界 (せかい: thế giới), 世話 (せわ: chăm sóc/giúp đỡ) |
-| **界** | **GIỚI** | — | カイ | 世界 (せかい: thế giới), 世界中 (せかいじゅう: khắp thế giới) |
+| Kanji | Thứ tự nét | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **元** | ![元\|52](../../../../assets/images/japanese/kanjivg/05143.svg) | **NGUYÊN** | もと | ゲン・ガン | 元気 (げんき: khỏe mạnh) |
+| **気** | ![気\|52](../../../../assets/images/japanese/kanjivg/06c17.svg) | **KHÍ** | — | キ | 天気 (てんき: thời tiết), 病気 (びょうき: ốm), 気をつける (きをつける: cẩn thận) |
+| **世** | ![世\|52](../../../../assets/images/japanese/kanjivg/04e16.svg) | **THẾ** | よ | セ・セイ | 世界 (せかい: thế giới), 世話 (せわ: chăm sóc/giúp đỡ) |
+| **界** | ![界\|52](../../../../assets/images/japanese/kanjivg/0754c.svg) | **GIỚI** | — | カイ | 世界 (せかい: thế giới), 世界中 (せかいじゅう: khắp thế giới) |
 
 ---
 
@@ -174,6 +174,14 @@ Hãy chấm bài nói dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第17課「映画を見に行きました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 452](../../../../local_oversized/irodori-starter-full.pdf#page=452) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B17-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 17 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B17-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 57 (Tổng ôn 10 trợ từ N5).
@@ -204,3 +212,4 @@ Hãy chấm bài nói dưới đây của mình:
 ---
 
 [← Ngày 55](./buoi-55.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 57 →](./buoi-57.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

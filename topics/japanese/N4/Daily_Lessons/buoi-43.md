@@ -99,12 +99,12 @@
 
 ### 2.2. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **渡** | **ĐÒ** | 12 | `と` | `わた.る, わた.す` | 渡す (`わたす`), 渡る (`わたる`) |
-| **届** | **GIỚI** | 8 | - | `とど.く, とど.ける` | 届く (`とどく`), 届ける (`とどける`) |
-| **卒** | **TỐT** | 8 | `そつ` | - | 卒業 (`そつぎょう`), 大卒 (`だいそつ`) |
-| **原** | **NGUYÊN** | 10 | `げん` | `はら` | 原因 (`げんいん`), 草原 (`そうげん`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **渡** | ![渡\|52](../../../../assets/images/japanese/kanjivg/06e21.svg) | **ĐÒ** | 12 | `と` | `わた.る, わた.す` | 渡す (`わたす`), 渡る (`わたる`) |
+| **届** | ![届\|52](../../../../assets/images/japanese/kanjivg/05c4a.svg) | **GIỚI** | 8 | - | `とど.く, とど.ける` | 届く (`とどく`), 届ける (`とどける`) |
+| **卒** | ![卒\|52](../../../../assets/images/japanese/kanjivg/05352.svg) | **TỐT** | 8 | `そつ` | - | 卒業 (`そつぎょう`), 大卒 (`だいそつ`) |
+| **原** | ![原\|52](../../../../assets/images/japanese/kanjivg/0539f.svg) | **NGUYÊN** | 10 | `げん` | `はら` | 原因 (`げんいん`), 草原 (`そうげん`) |
 
 ---
 
@@ -187,6 +187,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第10課「どんな服を着て行けばいいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 280](../../../../local_oversized/irodori-elementary-2-full.pdf#page=280) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 去年結婚した（　　）なので、まだ新婚旅行の写真をよく見ています。
@@ -213,3 +221,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 114 (Tổng ôn Tuần 19)](./buoi-42.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 116 →](./buoi-44.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

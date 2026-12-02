@@ -168,6 +168,14 @@ Lưu ý: Giải thích bằng tiếng Việt, kèm Hiragana trong ngoặc cho ch
 - [ ] **CHÚC MỪNG BẠN ĐÃ HOÀN THÀNH TOÀN BỘ LỘ TRÌNH N5!** Hãy nghỉ ngơi 1 ngày phục hồi, sau đó nhấn vào liên kết dưới đây để mở khóa chặng tiếp theo:
   👉 **[Mở Lịch học hằng ngày JLPT N4 →](../../N4-LICH-HOC-HANG-NGAY.md)**
 
+### 🎧 Audio Luyện Đề & Tổng ôn Nghe (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử dưới đây là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp thêm **Audio Bản ngữ** *Irodori Starter* Bài 18 (`local_oversized/`) để giữ chuẩn ngữ điệu người Nhật.
+
+![Audio Đề thi thử N5 số 05 — AI TTS edge-tts](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-05.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 18 (Tổng ôn)](../../../../local_oversized/irodori-audio/starter/X_%5B18-01%5D_kiku1.mp3)
+
+---
+
 ---
 
 [← Ngày 69–70](./buoi-65.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành N5! → [Mở Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md))*

@@ -101,11 +101,11 @@
 
 ### 2.2. Kanji mục tiêu bổ trợ (Động từ hay dùng ở Bài 14)
 
-| Kanji | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 |
-|---|---|---|---|---|
-| **見** | **KIẾN** | ケン | み（る） | nhìn, xem — **見ます**（みます）, **見せます**（みせます: cho xem） |
-| **聞** | **VĂN** | ブン・モン | き（く） | nghe, hỏi — **聞きます**（ききます）, **新聞**（しんぶん: báo） |
-| **話** | **THOẠI** | ワ | はな（す）・はなし | nói chuyện — **話します**（はなします）, **電話**（でんわ: điện thoại） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **見** | ![見\|52](../../../../assets/images/japanese/kanjivg/0898b.svg) | **KIẾN** | ケン | み（る） | nhìn, xem — **見ます**（みます）, **見せます**（みせます: cho xem） |
+| **聞** | ![聞\|52](../../../../assets/images/japanese/kanjivg/0805e.svg) | **VĂN** | ブン・モン | き（く） | nghe, hỏi — **聞きます**（ききます）, **新聞**（しんぶん: báo） |
+| **話** | ![話\|52](../../../../assets/images/japanese/kanjivg/08a71.svg) | **THOẠI** | ワ | はな（す）・はなし | nói chuyện — **話します**（はなします）, **電話**（でんわ: điện thoại） |
 
 ---
 
@@ -188,6 +188,14 @@ Hãy kiểm tra 6 câu hội thoại dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第10課「ホチキス貸してください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 260](../../../../local_oversized/irodori-starter-full.pdf#page=260) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Chia sang thể `て`: `いきます` → `＿＿＿＿`
@@ -209,3 +217,4 @@ Hãy kiểm tra 6 câu hội thoại dưới đây của mình:
 ---
 
 [← Ngày 32](./buoi-32.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 34 →](./buoi-34.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

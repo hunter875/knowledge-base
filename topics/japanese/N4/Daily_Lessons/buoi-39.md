@@ -83,12 +83,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **過** | **QUÁ** | `か` | `す.ぎる, す.ごす` | Quá mức, trải qua — 食べ過ぎる（たべすぎる: ăn quá nhiều）, 過去（かこ: quá khứ） |
-| **易** | **DỊCH** | `い, えき` | `やさ.しい` | Dễ dàng — 使いやすい（つかいやすい: dễ dùng）, 貿易（ぼうえき: thương mại） |
-| **笑** | **TIẾU** | `しょう` | `わら.う, え.む` | Cười — 笑う（わらう: cười）, 笑顔（えがお: khuôn mặt cười） |
-| **泣** | **KHẮP** | `きゅう` | `な.く` | Khóc — 泣く（なく: khóc） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **過** | ![過\|52](../../../../assets/images/japanese/kanjivg/0904e.svg) | **QUÁ** | `か` | `す.ぎる, す.ごす` | Quá mức, trải qua — 食べ過ぎる（たべすぎる: ăn quá nhiều）, 過去（かこ: quá khứ） |
+| **易** | ![易\|52](../../../../assets/images/japanese/kanjivg/06613.svg) | **DỊCH** | `い, えき` | `やさ.しい` | Dễ dàng — 使いやすい（つかいやすい: dễ dùng）, 貿易（ぼうえき: thương mại） |
+| **笑** | ![笑\|52](../../../../assets/images/japanese/kanjivg/07b11.svg) | **TIẾU** | `しょう` | `わら.う, え.む` | Cười — 笑う（わらう: cười）, 笑顔（えがお: khuôn mặt cười） |
+| **泣** | ![泣\|52](../../../../assets/images/japanese/kanjivg/06ce3.svg) | **KHẮP** | `きゅう` | `な.く` | Khóc — 泣く（なく: khóc） |
 
 ---
 
@@ -168,6 +168,14 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第7課「雨が降ったら、ホールでやります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 202](../../../../local_oversized/irodori-elementary-2-full.pdf#page=202) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B07-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B07-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 昨日、晩ご飯を （　　）て、おなかが 痛く なりました。
@@ -195,3 +203,4 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 ---
 
 [← Ngày 110](./buoi-38.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 112 →](./buoi-40.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

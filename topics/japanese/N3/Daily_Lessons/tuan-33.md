@@ -107,15 +107,15 @@ Trải nghiệm ngày hôm đó thực sự khiến tôi toát mồ hôi lạnh,
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
-| :---: | :--- | :--- | :--- | :--- |
-| **張** | チョウ / は(る) | **TRƯƠNG** | căng ra, mở rộng | 出張 (`shưt-chô:`), 緊張 (`kin-chô:`) |
-| **必** | ヒツ / かなら(ず) | **TẤT** | tất yếu, chắc chắn | 必死 (`his-shi`), 必要 (`hi-tsư-yô:`) |
-| **保** | ホ / たも(つ) | **BẢO** | giữ gìn, bảo vệ | 保存 (`hô-zôn`), 保証 (`hô-shô:`) |
-| **存** | ソン・ゾン | **TỒN** | tồn tại, lưu giữ | 保存 (`hô-zôn`), 存在 (`sôn-za-i`) |
-| **幸** | コウ / さいわ(い)・しあわ(せ) | **HẠNH** | may mắn, hạnh phúc | 幸い (`sa-i-wa-i`), 幸福 (`kô:-fư-kư`) |
-| **刷** | サツ / す(る) | **LOÁT** | in ấn | 印刷 (`in-sa-tsư`) |
-| **応** | オウ / こた(える) | **ỨNG** | đáp lại, ứng phó | 対応 (`ta-i-ô:`), 応援 (`ô:-ên`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **張** | ![張\|52](../../../../assets/images/japanese/kanjivg/05f35.svg) | チョウ / は(る) | **TRƯƠNG** | căng ra, mở rộng | 出張 (`shưt-chô:`), 緊張 (`kin-chô:`) |
+| **必** | ![必\|52](../../../../assets/images/japanese/kanjivg/05fc5.svg) | ヒツ / かなら(ず) | **TẤT** | tất yếu, chắc chắn | 必死 (`his-shi`), 必要 (`hi-tsư-yô:`) |
+| **保** | ![保\|52](../../../../assets/images/japanese/kanjivg/04fdd.svg) | ホ / たも(つ) | **BẢO** | giữ gìn, bảo vệ | 保存 (`hô-zôn`), 保証 (`hô-shô:`) |
+| **存** | ![存\|52](../../../../assets/images/japanese/kanjivg/05b58.svg) | ソン・ゾン | **TỒN** | tồn tại, lưu giữ | 保存 (`hô-zôn`), 存在 (`sôn-za-i`) |
+| **幸** | ![幸\|52](../../../../assets/images/japanese/kanjivg/05e78.svg) | コウ / さいわ(い)・しあわ(せ) | **HẠNH** | may mắn, hạnh phúc | 幸い (`sa-i-wa-i`), 幸福 (`kô:-fư-kư`) |
+| **刷** | ![刷\|52](../../../../assets/images/japanese/kanjivg/05237.svg) | サツ / す(る) | **LOÁT** | in ấn | 印刷 (`in-sa-tsư`) |
+| **応** | ![応\|52](../../../../assets/images/japanese/kanjivg/05fdc.svg) | オウ / こた(える) | **ỨNG** | đáp lại, ứng phó | 対応 (`ta-i-ô:`), 応援 (`ô:-ên`) |
 
 ---
 
@@ -192,6 +192,14 @@ Với mỗi câu sai hoặc chưa tự nhiên, hãy giải thích ngắn gọn b
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第8課「隣、いいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 251](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=251) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B08-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 8 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B08-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Không xem tài liệu, hoàn thành 5 câu trong 10 phút (mục tiêu **≥ 4/5**).
@@ -225,3 +233,4 @@ A. ながら　B. さえ　C. たびに　D. ものだから
 ---
 
 [← Tuần 32 (Kiểm tra Tháng 7)](./tuan-32.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 34 →](./tuan-34.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

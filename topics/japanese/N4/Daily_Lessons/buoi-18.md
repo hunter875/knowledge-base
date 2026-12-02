@@ -79,12 +79,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ — Ôn chắc & Mở rộng Tuần 15)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **伝** | **TRUYỀN** | `でん` | `つたえる・つたわる` | 伝える（つたえる）*(nhắn lại)* · 伝言（でんごん）*(lời nhắn)* |
-| **席** | **TỊCH** | `せき` | `-` | 席（せき）*(chỗ ngồi)* · 出席（しゅっせき）*(tham dự)* · 欠席（けっせき）*(vắng mặt)* |
-| **守** | **THÚ** | `しゅ` | `まもる` | 守る（まもる）*(tuân thủ, bảo vệ)* · 留守（るす）*(vắng nhà)* |
-| **戻** | **LỆ** | `れい` | `もどる・もどす` | 戻る（もどる）*(quay lại)* · 戻す（もどす）*(đưa về chỗ cũ)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **伝** | ![伝\|52](../../../../assets/images/japanese/kanjivg/04f1d.svg) | **TRUYỀN** | `でん` | `つたえる・つたわる` | 伝える（つたえる）*(nhắn lại)* · 伝言（でんごん）*(lời nhắn)* |
+| **席** | ![席\|52](../../../../assets/images/japanese/kanjivg/05e2d.svg) | **TỊCH** | `せき` | `-` | 席（せき）*(chỗ ngồi)* · 出席（しゅっせき）*(tham dự)* · 欠席（けっせき）*(vắng mặt)* |
+| **守** | ![守\|52](../../../../assets/images/japanese/kanjivg/05b88.svg) | **THÚ** | `しゅ` | `まもる` | 守る（まもる）*(tuân thủ, bảo vệ)* · 留守（るす）*(vắng nhà)* |
+| **戻** | ![戻\|52](../../../../assets/images/japanese/kanjivg/0623b.svg) | **LỆ** | `れい` | `もどる・もどす` | 戻る（もどる）*(quay lại)* · 戻す（もどす）*(đưa về chỗ cũ)* |
 
 ---
 
@@ -153,6 +153,14 @@ Bạn là giáo viên JLPT N4. Hãy ra cho tôi 1 bài kiểm tra ngắn gồm 6
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第11課「肉と野菜は私が買って行きます」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 223 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=223) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B11-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 11 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B11-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 **Kiểm tra tổng hợp Tuần 15 (Bài 31–33):**
@@ -182,3 +190,4 @@ Bạn là giáo viên JLPT N4. Hãy ra cho tôi 1 bài kiểm tra ngắn gồm 6
 ---
 
 [← Ngày 89](./buoi-17.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 91 →](./buoi-19.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

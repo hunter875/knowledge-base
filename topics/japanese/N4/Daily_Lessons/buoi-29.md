@@ -82,12 +82,12 @@
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **安** | アン / やす（い） | **AN** | Yên tâm, rẻ | 安心（あんしん）、安全（あんぜん） |
-| **心** | シン / こころ | **TÂM** | Trái tim, tấm lòng | 安心（あんしん）、心配（しんぱい） |
-| **事** | ジ / こと | **SỰ** | Việc, sự việc | 事故（じこ）、火事（かじ）、仕事（しごと） |
-| **遅** | チ / おく（れる）・おそ（い） | **TRÌ** | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **安** | ![安\|52](../../../../assets/images/japanese/kanjivg/05b89.svg) | アン / やす（い） | **AN** | Yên tâm, rẻ | 安心（あんしん）、安全（あんぜん） |
+| **心** | ![心\|52](../../../../assets/images/japanese/kanjivg/05fc3.svg) | シン / こころ | **TÂM** | Trái tim, tấm lòng | 安心（あんしん）、心配（しんぱい） |
+| **事** | ![事\|52](../../../../assets/images/japanese/kanjivg/04e8b.svg) | ジ / こと | **SỰ** | Việc, sự việc | 事故（じこ）、火事（かじ）、仕事（しごと） |
+| **遅** | ![遅\|52](../../../../assets/images/japanese/kanjivg/09045.svg) | チ / おく（れる）・おそ（い） | **TRÌ** | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
 
 ---
 
@@ -168,6 +168,14 @@ Yêu cầu chấm:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第17課「兄がくれたお守りです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 356 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=356) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B17-01%5D_kaiwa.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 17 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B17-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 合格の知らせを（　　　）、本当に安心しました。
@@ -195,3 +203,4 @@ Yêu cầu chấm:
 ---
 
 [← Ngày 100](./buoi-28.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 102 (Tổng ôn Tuần 17) →](./buoi-30.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

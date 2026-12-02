@@ -213,6 +213,14 @@ Dựa vào tờ rơi ở **Bước 1** và bảng từ khóa ở **Bước 2**, 
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第13課「ご結婚おめでとうございます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 408](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=408) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B13-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B13-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Kiểm tra, Ghi sổ lỗi sai & Prompt AI chấm bài
 
 - [ ] Hoàn thành tốc độ đọc **≤ 3 phút/bài** cho cả Bước 1 và Bước 4 (đạt ≥ 4/5 câu Mini-test).

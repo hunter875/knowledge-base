@@ -87,12 +87,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`日・月・時・分`)
 
-| Kanji | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **日** | **NHẬT** | ニチ・ジツ | ひ・か | mặt trời, ngày | 日曜日（にちようび）、毎日（まいにち）、日本（にほん） |
-| **月** | **NGUYỆT** | ゲツ・ガツ | つき | mặt trăng, tháng | 月曜日（げつようび）、一月（いちがつ）、今月（こんげつ） |
-| **時** | **THỜI** | ジ | とき | giờ, thời gian | 何時（なんじ）、3時（さんじ）、時間（じかん） |
-| **分** | **PHÂN** | フン・プン・ブン | わ（ける） | phút, chia ra | 5分（ごふん）、10分（じゅっぷん）、自分（じぶん） |
+| Kanji | Thứ tự nét | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **日** | ![日\|52](../../../../assets/images/japanese/kanjivg/065e5.svg) | **NHẬT** | ニチ・ジツ | ひ・か | mặt trời, ngày | 日曜日（にちようび）、毎日（まいにち）、日本（にほん） |
+| **月** | ![月\|52](../../../../assets/images/japanese/kanjivg/06708.svg) | **NGUYỆT** | ゲツ・ガツ | つき | mặt trăng, tháng | 月曜日（げつようび）、一月（いちがつ）、今月（こんげつ） |
+| **時** | ![時\|52](../../../../assets/images/japanese/kanjivg/06642.svg) | **THỜI** | ジ | とき | giờ, thời gian | 何時（なんじ）、3時（さんじ）、時間（じかん） |
+| **分** | ![分\|52](../../../../assets/images/japanese/kanjivg/05206.svg) | **PHÂN** | フン・プン・ブン | わ（ける） | phút, chia ra | 5分（ごふん）、10分（じゅっぷん）、自分（じぶん） |
 
 ---
 
@@ -169,6 +169,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第4課「東京に住んでいます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 101](../../../../local_oversized/irodori-starter-full.pdf#page=101) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B04-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B04-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc qua cổng:** Làm không nhìn tài liệu. Đạt **≥ 4/5 câu** mới sang Ngày 14.
@@ -208,3 +216,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 12 (Tổng ôn Tuần 2)](./buoi-12.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 14 →](./buoi-14.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

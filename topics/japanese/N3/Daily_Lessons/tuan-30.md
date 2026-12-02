@@ -105,16 +105,16 @@
 
 ### B. 8 Kanji mục tiêu Tuần 30
 
-| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **調** | チョウ | しらべる | **ĐIỀU** | Điều tra, điều chỉnh | 調査 (chô:-sa), 調べる (shi-ra-bê-rư) |
-| **査** | サ | — | **TRA** | Kiểm tra, rà soát | 調査 (chô:-sa), 検査 (kên-sa) |
-| **関** | カン | かかわる | **QUAN** | Liên quan, cửa ải | 関心 (kan-shin), 関係 (kan-kê:) |
-| **対** | タイ・ツイ | — | **ĐỐI** | Đối diện, đối lập | 対象 (ta-i-shô:), 反対 (han-ta-i) |
-| **改** | カイ | あらためる | **CẢI** | Cải đổi, sửa lại | 改善 (ka-i-zên), 改正 (ka-i-sê:) |
-| **善** | ゼン | よい | **THIỆN** | Tốt lành, thiện | 改善 (ka-i-zên), 最善 (sa-i-zên) |
-| **任** | ニン | まかせる | **NHIỆM** | Giao phó, trách nhiệm | 責任 (sê-ki-nin), 任せる (ma-ka-sê-rư) |
-| **賛** | サン | — | **TÁN** | Tán thành, ủng hộ | 賛成 (san-sê:) |
+| Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **調** | ![調\|52](../../../../assets/images/japanese/kanjivg/08abf.svg) | チョウ | しらべる | **ĐIỀU** | Điều tra, điều chỉnh | 調査 (chô:-sa), 調べる (shi-ra-bê-rư) |
+| **査** | ![査\|52](../../../../assets/images/japanese/kanjivg/067fb.svg) | サ | — | **TRA** | Kiểm tra, rà soát | 調査 (chô:-sa), 検査 (kên-sa) |
+| **関** | ![関\|52](../../../../assets/images/japanese/kanjivg/095a2.svg) | カン | かかわる | **QUAN** | Liên quan, cửa ải | 関心 (kan-shin), 関係 (kan-kê:) |
+| **対** | ![対\|52](../../../../assets/images/japanese/kanjivg/05bfe.svg) | タイ・ツイ | — | **ĐỐI** | Đối diện, đối lập | 対象 (ta-i-shô:), 反対 (han-ta-i) |
+| **改** | ![改\|52](../../../../assets/images/japanese/kanjivg/06539.svg) | カイ | あらためる | **CẢI** | Cải đổi, sửa lại | 改善 (ka-i-zên), 改正 (ka-i-sê:) |
+| **善** | ![善\|52](../../../../assets/images/japanese/kanjivg/05584.svg) | ゼン | よい | **THIỆN** | Tốt lành, thiện | 改善 (ka-i-zên), 最善 (sa-i-zên) |
+| **任** | ![任\|52](../../../../assets/images/japanese/kanjivg/04efb.svg) | ニン | まかせる | **NHIỆM** | Giao phó, trách nhiệm | 責任 (sê-ki-nin), 任せる (ma-ka-sê-rư) |
+| **賛** | ![賛\|52](../../../../assets/images/japanese/kanjivg/08cdb.svg) | サン | — | **TÁN** | Tán thành, ủng hộ | 賛成 (san-sê:) |
 
 ---
 
@@ -191,6 +191,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第5課「どんなお店がいいですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 168](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=168) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B05-01%5D_kaiwa.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 5 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B05-06%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Làm trong 10 phút không tra cứu. Đạt **≥ 4/5 câu** mới chuyển sang Tuần 31.
@@ -233,3 +241,4 @@ Làm trong 10 phút không tra cứu. Đạt **≥ 4/5 câu** mới chuyển san
 ---
 
 [← Tuần 29](./tuan-29.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 31 →](./tuan-31.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

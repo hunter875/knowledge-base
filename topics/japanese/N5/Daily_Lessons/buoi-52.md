@@ -86,12 +86,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`右・左・道・電`)
 
-| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
-|---|---|---|---|---|
-| **右** | **HỮU** | みぎ | ウ・ユウ | 右 (みぎ: bên phải), 右側 (みぎがわ: phía bên phải) |
-| **左** | **TẢ** | ひだり | サ | 左 (ひだり: bên trái), 左手 (ひだりて: tay trái) |
-| **道** | **ĐẠO** | みち | ドウ | 道 (みち: con đường), 水道 (すいどう: nước máy) |
-| **電** | **ĐIỆN** | — | デン | 電気 (でんき: điện/đèn), 電車 (でんしゃ: tàu điện), 電話 (でんわ: điện thoại) |
+| Kanji | Thứ tự nét | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| --- | :---: | --- | --- | --- | --- |
+| **右** | ![右\|52](../../../../assets/images/japanese/kanjivg/053f3.svg) | **HỮU** | みぎ | ウ・ユウ | 右 (みぎ: bên phải), 右側 (みぎがわ: phía bên phải) |
+| **左** | ![左\|52](../../../../assets/images/japanese/kanjivg/05de6.svg) | **TẢ** | ひだり | サ | 左 (ひだり: bên trái), 左手 (ひだりて: tay trái) |
+| **道** | ![道\|52](../../../../assets/images/japanese/kanjivg/09053.svg) | **ĐẠO** | みち | ドウ | 道 (みち: con đường), 水道 (すいどう: nước máy) |
+| **電** | ![電\|52](../../../../assets/images/japanese/kanjivg/096fb.svg) | **ĐIỆN** | — | デン | 電気 (でんき: điện/đèn), 電車 (でんしゃ: tàu điện), 電話 (でんわ: điện thoại) |
 
 ---
 
@@ -180,6 +180,14 @@ Hãy kiểm tra đoạn văn chỉ đường & hướng dẫn máy móc dưới 
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第16課「これ、いくらですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 422](../../../../local_oversized/irodori-starter-full.pdf#page=422) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B16-07%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B16-08%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **4/5 câu** trở lên mới sang Ngày 53.
@@ -210,3 +218,4 @@ Hãy kiểm tra đoạn văn chỉ đường & hướng dẫn máy móc dưới 
 ---
 
 [← Ngày 51](./buoi-51.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 53 →](./buoi-53.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

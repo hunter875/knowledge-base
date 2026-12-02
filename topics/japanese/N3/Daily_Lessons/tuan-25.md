@@ -101,16 +101,16 @@ Gần đây việc nấu ăn của tôi cũng tiến bộ từng chút một. C�
 
 ### B. 8 Kanji mục tiêu Tuần 25
 
-| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **実** | ジツ | み・みのる | **THỰC** | Thực tế, quả | 実家 (jik-ka), 実際 (jis-sa-i) |
-| **突** | トツ | つく | **ĐỘT** | Đột ngột, đâm | 突然 (tô-tsư-zên), 衝突 (shô:-tô-tsư) |
-| **然** | ゼン・ネン | — | **NHIÊN** | Tự nhiên, như vậy | 突然 (tô-tsư-zên), 自然 (shi-zên) |
-| **幸** | コウ | さいわい・しあわせ | **HẠNH** | May mắn, hạnh phúc | 幸い (sa-i-wa-i), 幸福 (kô:-fư-kư) |
-| **悔** | カイ | くいる・くやしい | **HỐI** | Hối hận, cay cú | 後悔 (kô:-ka-i), 悔しい (kư-ya-shi-i) |
-| **達** | タツ | たち | **ĐẠT** | Đạt tới, thành thạo | 上達 (jô:-ta-tsư), 配達 (ha-i-ta-tsư) |
-| **経** | ケイ | へる・たつ | **KINH** | Trải qua, kinh qua | 経験 (kê:-kên), 経済 (kê:-za-i) |
-| **慣** | カン | なれる | **QUEN** | Quen thuộc | 習慣 (shư:-kan), 慣れる (na-rê-rư) |
+| Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **実** | ![実\|52](../../../../assets/images/japanese/kanjivg/05b9f.svg) | ジツ | み・みのる | **THỰC** | Thực tế, quả | 実家 (jik-ka), 実際 (jis-sa-i) |
+| **突** | ![突\|52](../../../../assets/images/japanese/kanjivg/07a81.svg) | トツ | つく | **ĐỘT** | Đột ngột, đâm | 突然 (tô-tsư-zên), 衝突 (shô:-tô-tsư) |
+| **然** | ![然\|52](../../../../assets/images/japanese/kanjivg/07136.svg) | ゼン・ネン | — | **NHIÊN** | Tự nhiên, như vậy | 突然 (tô-tsư-zên), 自然 (shi-zên) |
+| **幸** | ![幸\|52](../../../../assets/images/japanese/kanjivg/05e78.svg) | コウ | さいわい・しあわせ | **HẠNH** | May mắn, hạnh phúc | 幸い (sa-i-wa-i), 幸福 (kô:-fư-kư) |
+| **悔** | ![悔\|52](../../../../assets/images/japanese/kanjivg/06094.svg) | カイ | くいる・くやしい | **HỐI** | Hối hận, cay cú | 後悔 (kô:-ka-i), 悔しい (kư-ya-shi-i) |
+| **達** | ![達\|52](../../../../assets/images/japanese/kanjivg/09054.svg) | タツ | たち | **ĐẠT** | Đạt tới, thành thạo | 上達 (jô:-ta-tsư), 配達 (ha-i-ta-tsư) |
+| **経** | ![経\|52](../../../../assets/images/japanese/kanjivg/07d4c.svg) | ケイ | へる・たつ | **KINH** | Trải qua, kinh qua | 経験 (kê:-kên), 経済 (kê:-za-i) |
+| **慣** | ![慣\|52](../../../../assets/images/japanese/kanjivg/06163.svg) | カン | なれる | **QUEN** | Quen thuộc | 習慣 (shư:-kan), 慣れる (na-rê-rư) |
 
 ---
 
@@ -196,6 +196,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第1課「フットサルって、何でしたっけ？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 54](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=54) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B01-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B01-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Làm trong 10 phút không mở tài liệu. Đạt **≥ 4/5 câu** mới chuyển sang Tuần 26.
@@ -234,3 +242,4 @@ Làm trong 10 phút không mở tài liệu. Đạt **≥ 4/5 câu** mới chuy�
 ---
 
 *(Đầu lộ trình N3)* | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 26 →](./tuan-26.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

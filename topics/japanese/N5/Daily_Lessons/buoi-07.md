@@ -52,11 +52,11 @@
 
 ![7 Quy tắc Vàng Viết Thứ tự Nét Kanji](../../../../assets/images/japanese/kanji-stroke-order-rules.svg)
 
-| Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép thực tế bắt buộc thuộc |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| **一** | **NHẤT** | 1 | `イチ・イツ` | `ひと・ひと(つ)` | **一人**（ひとり: 1 người）· **一日**（ついたち: mùng 1 / いちにち: 1 ngày）· **一月**（いちがつ: tháng 1） |
-| **二** | **NHỊ** | 2 | `ニ` | `ふた・ふた(つ)` | **二人**（ふたり: 2 người）· **二日**（ふつか: mùng 2 / 2 ngày）· **二月**（にがつ: tháng 2） |
-| **三** | **TAM** | 3 | `サン` | `み・みっ(つ)` | **三人**（さんにん: 3 người）· **三日**（みっか: mùng 3 / 3 ngày）· **三月**（さんがつ: tháng 3） |
+| Kanji | Thứ tự nét | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép thực tế bắt buộc thuộc |
+| :---: | :---: | :---: | :---: | :--- | :--- | :--- |
+| **一** | ![一\|52](../../../../assets/images/japanese/kanjivg/04e00.svg) | **NHẤT** | 1 | `イチ・イツ` | `ひと・ひと(つ)` | **一人**（ひとり: 1 người）· **一日**（ついたち: mùng 1 / いちにち: 1 ngày）· **一月**（いちがつ: tháng 1） |
+| **二** | ![二\|52](../../../../assets/images/japanese/kanjivg/04e8c.svg) | **NHỊ** | 2 | `ニ` | `ふた・ふた(つ)` | **二人**（ふたり: 2 người）· **二日**（ふつか: mùng 2 / 2 ngày）· **二月**（にがつ: tháng 2） |
+| **三** | ![三\|52](../../../../assets/images/japanese/kanjivg/04e09.svg) | **TAM** | 3 | `サン` | `み・みっ(つ)` | **三人**（さんにん: 3 người）· **三日**（みっか: mùng 3 / 3 ngày）· **三月**（さんがつ: tháng 3） |
 
 > **Bẫy phát âm Kanji số đếm:** Đếm người thì **1 người = 一人（ひとり）**, **2 người = 二人（ふたり）** là bất quy tắc! Từ **3 người** trở đi mới đọc đều theo âm On: **三人（さんにん）**.
 
@@ -171,6 +171,14 @@ Nhìn câu tiếng Việt, **nói to thành tiếng bằng tiếng Nhật** rồ
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第2課「すみません、よくわかりません」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 62](../../../../local_oversized/irodori-starter-full.pdf#page=62) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B02-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 2 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B02-02%5D_kiku2.mp3)
+
+---
+
 ## 5. Mini-Test Cuối Buổi (5 Câu)
 
 1. Điền trợ từ thích hợp (`は` / `も` / `の` / `か`):
@@ -206,3 +214,4 @@ Nhìn câu tiếng Việt, **nói to thành tiếng bằng tiếng Nhật** rồ
 ---
 
 [← Ngày 6 (Kiểm tra Tuần 1)](./buoi-06.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 8 →](./buoi-08.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

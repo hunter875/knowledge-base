@@ -102,12 +102,12 @@
 
 ### 2.2. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **集** | **TẬP** | 12 | `しゅう` | `あつ.まる, あつ.める` | 集まる (`あつまる`), 集める (`あつめる`) |
-| **別** | **BIỆT** | 7 | `べつ` | `わか.れる` | 別れる (`わかれる`), 特別 (`とくべつ`), 別に (`べつに`) |
-| **声** | **THANH** | 7 | `せい` | `こえ` | 声 (`こえ`), 大声 (`おおごえ`), 音声 (`おんせい`) |
-| **味** | **VỊ** | 8 | `み` | `あじ` | 味 (`あじ`), 意味 (`いみ`), 趣味 (`しゅみ`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **集** | ![集\|52](../../../../assets/images/japanese/kanjivg/096c6.svg) | **TẬP** | 12 | `しゅう` | `あつ.まる, あつ.める` | 集まる (`あつまる`), 集める (`あつめる`) |
+| **別** | ![別\|52](../../../../assets/images/japanese/kanjivg/05225.svg) | **BIỆT** | 7 | `べつ` | `わか.れる` | 別れる (`わかれる`), 特別 (`とくべつ`), 別に (`べつに`) |
+| **声** | ![声\|52](../../../../assets/images/japanese/kanjivg/058f0.svg) | **THANH** | 7 | `せい` | `こえ` | 声 (`こえ`), 大声 (`おおごえ`), 音声 (`おんせい`) |
+| **味** | ![味\|52](../../../../assets/images/japanese/kanjivg/05473.svg) | **VỊ** | 8 | `み` | `あじ` | 味 (`あじ`), 意味 (`いみ`), 趣味 (`しゅみ`) |
 
 ---
 
@@ -187,6 +187,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第11課「ポイントカードを忘れてしまいました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 310](../../../../local_oversized/irodori-elementary-2-full.pdf#page=310) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 11 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B11-03%5D_kaiwa.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 11 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B11-10%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 友達の話によると、その映画はあまり（　　）そうです。
@@ -213,3 +221,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 116](./buoi-44.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 118 →](./buoi-46.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

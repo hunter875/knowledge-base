@@ -81,12 +81,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **建** | **KIẾN** | ケン | た(てる)・た(つ) | 建物(たてもの) (tòa nhà), 建(た)てる (xây dựng) |
-| **走** | **TẨU** | ソウ | はし(る) | 走(はし)る (chạy), 競争(きょうそう) (cạnh tranh) |
-| **声** | **THANH** | セイ | こえ | 声(こえ) (giọng nói), 大声(おおごえ) (giọng to) |
-| **音** | **ÂM** | オン | おと・ね | 音楽(おんがく) (âm nhạc), 音(おと) (âm thanh), 発音(はつおん) (phát âm) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **建** | ![建\|52](../../../../assets/images/japanese/kanjivg/05efa.svg) | **KIẾN** | ケン | た(てる)・た(つ) | 建物(たてもの) (tòa nhà), 建(た)てる (xây dựng) |
+| **走** | ![走\|52](../../../../assets/images/japanese/kanjivg/08d70.svg) | **TẨU** | ソウ | はし(る) | 走(はし)る (chạy), 競争(きょうそう) (cạnh tranh) |
+| **声** | ![声\|52](../../../../assets/images/japanese/kanjivg/058f0.svg) | **THANH** | セイ | こえ | 声(こえ) (giọng nói), 大声(おおごえ) (giọng to) |
+| **音** | ![音\|52](../../../../assets/images/japanese/kanjivg/097f3.svg) | **ÂM** | オン | おと・ね | 音楽(おんがく) (âm nhạc), 音(おと) (âm thanh), 発音(はつおん) (phát âm) |
 
 ---
 
@@ -172,6 +172,14 @@ Bài làm của tôi: [Dán 6 câu vào đây]
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第2課「ゲームをするのが好きです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 62 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=62) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B02-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 2 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B02-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 田中(たなか)さんはピアノ（　　）弾(ひ)けます。
@@ -199,3 +207,4 @@ Bài làm của tôi: [Dán 6 câu vào đây]
 ---
 
 [← Ngày 75](./buoi-03.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 77 →](./buoi-05.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

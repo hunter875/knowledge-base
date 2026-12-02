@@ -212,6 +212,14 @@ Hãy làm bài test phản xạ tương tác với mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第10課「ホチキス貸してください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 260](../../../../local_oversized/irodori-starter-full.pdf#page=260) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Chọn đáp án chia thể `て` **ĐÚNG** cho cả 3 động từ: `かえります` / `かります` / `いきます`

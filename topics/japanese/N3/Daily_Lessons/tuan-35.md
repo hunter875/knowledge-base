@@ -115,15 +115,15 @@
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
-| :---: | :--- | :--- | :--- | :--- |
-| **営** | エイ / いとな(む) | **DOANH** | kinh doanh, vận hành | 営業 (`ê:-giô:`), 経営 (`kê:-ê:`) |
-| **都** | ト・ツ / みやこ | **ĐÔ** | đô thị, sự thuận tiện | 都合 (`tsư-gô:`), 首都 (`shư-tô`) |
-| **珍** | チン / めずら(しい) | **TRÂN** | quý hiếm, lạ | 珍しい (`mê-zư-ra-shi:`) |
-| **慌** | コウ / あわ(てる) | **HOẢNG** | hoảng hốt, vội vàng | 慌てる (`a-wa-tê-rư`) |
-| **協** | キョウ | **HIẾP** | hiệp lực, hợp tác | 協力 (`kiô:-riô-kư`), 協会 (`kiô:-ka-i`) |
-| **確** | カク / たし(か) | **XÁC** | xác thực, chắc chắn | 確認 (`ka-kư-nin`), 確か (`ta-shi-ka`) |
-| **伝** | デン / つた(える) | **TRUYỀN** | truyền đạt | 伝言 (`dên-gôn`), 伝える (`tsư-ta-ê-rư`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **営** | ![営\|52](../../../../assets/images/japanese/kanjivg/055b6.svg) | エイ / いとな(む) | **DOANH** | kinh doanh, vận hành | 営業 (`ê:-giô:`), 経営 (`kê:-ê:`) |
+| **都** | ![都\|52](../../../../assets/images/japanese/kanjivg/090fd.svg) | ト・ツ / みやこ | **ĐÔ** | đô thị, sự thuận tiện | 都合 (`tsư-gô:`), 首都 (`shư-tô`) |
+| **珍** | ![珍\|52](../../../../assets/images/japanese/kanjivg/073cd.svg) | チン / めずら(しい) | **TRÂN** | quý hiếm, lạ | 珍しい (`mê-zư-ra-shi:`) |
+| **慌** | ![慌\|52](../../../../assets/images/japanese/kanjivg/0614c.svg) | コウ / あわ(てる) | **HOẢNG** | hoảng hốt, vội vàng | 慌てる (`a-wa-tê-rư`) |
+| **協** | ![協\|52](../../../../assets/images/japanese/kanjivg/05354.svg) | キョウ | **HIẾP** | hiệp lực, hợp tác | 協力 (`kiô:-riô-kư`), 協会 (`kiô:-ka-i`) |
+| **確** | ![確\|52](../../../../assets/images/japanese/kanjivg/078ba.svg) | カク / たし(か) | **XÁC** | xác thực, chắc chắn | 確認 (`ka-kư-nin`), 確か (`ta-shi-ka`) |
+| **伝** | ![伝\|52](../../../../assets/images/japanese/kanjivg/04f1d.svg) | デン / つた(える) | **TRUYỀN** | truyền đạt | 伝言 (`dên-gôn`), 伝える (`tsư-ta-ê-rư`) |
 
 ---
 
@@ -202,6 +202,14 @@ Hãy kiểm tra giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第10課「どうやって日本語を勉強してる？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 312](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=312) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B10-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B10-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Hoàn thành 5 câu trong 10 phút không mở sách (mục tiêu **≥ 4/5**).
@@ -235,3 +243,4 @@ A. とのことだ　B. はずがない　C. そうだ　D. に決まってい�
 ---
 
 [← Tuần 34](./tuan-34.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 36 (Kiểm tra Tháng 8) →](./tuan-36.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

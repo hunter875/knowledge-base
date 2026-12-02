@@ -92,18 +92,18 @@ Tiếng Nhật có 5 nguyên âm cốt lõi (`あ・い・う・え・お`), m�
 
 Đây là 10 câu chào hỏi lịch sự xuất hiện thường xuyên nhất trong lớp học, công sở và giao tiếp đời sống hằng ngày tại Nhật Bản.
 
-| STT | Tiếng Nhật (Kana / Kanji) | Romaji (Chỉ Ngày 1) | Nghĩa tiếng Việt | Ngữ cảnh sử dụng & Bẫy cần tránh |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **おはようございます** | `ohayō gozaimasu` | Chào buổi sáng (lịch sự) | Dùng từ sáng sớm đến khoảng 10–11h trưa. Với bạn thân/gia đình rút gọn thành `おはよう`. |
-| 2 | **こんにちは** | `konnichiwa` | Xin chào (ban ngày) | Dùng khoảng 11h trưa đến lúc trời sập tối. **Chú ý:** Chữ cuối viết là **`は`** nhưng đọc là **`wa`**! |
-| 3 | **こんばんは** | `konbanwa` | Chào buổi tối | Dùng khi trời đã tối. Tương tự trên, chữ cuối viết là **`は`** nhưng đọc là **`wa`**. |
-| 4 | **ありがとうございます** | `arigatō gozaimasu` | Cảm ơn rất nhiều | Dùng cho người lạ, cấp trên, thầy cô. Với bạn thân rút gọn là `ありがとう`. |
-| 5 | **すみません** | `sumimasen` | Xin lỗi / Làm phiền một chút | Câu "vạn năng" nhất tiếng Nhật: dùng để xin lỗi nhẹ, gọi nhân viên quán ăn, hoặc cảm ơn khi ai đó nhường đường/giúp mình. |
-| 6 | **はじめまして** | `hajimemashite` | Rất hân hạnh được gặp (lần đầu) | Dùng khi gặp ai đó **lần đầu tiên** (không dùng lại với người đã quen biết nhau trước đó). |
-| 7 | **よろしくおねがいします** | `yoroshiku onegaishimasu` | Rất mong được giúp đỡ / chiếu cố | Luôn nói chốt ở cuối phần tự giới thiệu, hoặc khi nhờ vả/bắt đầu làm việc cùng ai đó. |
-| 8 | **おやすみなさい** | `oyasuminasai` | Chúc ngủ ngon | Dùng trước khi đi ngủ (hoặc chia tay nhau vào đêm muộn). Thân mật: `おやすみ`. |
-| 9 | **さようなら** | `sayōnara` | Tạm biệt | Mang sắc thái chia xa lâu dài (học sinh chào thầy cô cuối ngày hoặc tạm biệt lâu ngày). **Không dùng** với đồng nghiệp/bạn bè ngày mai gặp lại (khi đó dùng `またあした` — hẹn mai gặp!). |
-| 10 | **しつれいします** (失礼します) | `shitsurei shimasu` | Xin phép (thất lễ) | Dùng khi bước vào/ra khỏi phòng sếp hoặc giáo viên, khi cúp điện thoại công việc, hoặc khi xin phép về trước. |
+| STT | Tiếng Nhật (Kana / Kanji) | Thứ tự nét | Romaji (Chỉ Ngày 1) | Nghĩa tiếng Việt | Ngữ cảnh sử dụng & Bẫy cần tránh |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| 1 | **おはようございます** | — | `ohayō gozaimasu` | Chào buổi sáng (lịch sự) | Dùng từ sáng sớm đến khoảng 10–11h trưa. Với bạn thân/gia đình rút gọn thành `おはよう`. |
+| 2 | **こんにちは** | — | `konnichiwa` | Xin chào (ban ngày) | Dùng khoảng 11h trưa đến lúc trời sập tối. **Chú ý:** Chữ cuối viết là **`は`** nhưng đọc là **`wa`**! |
+| 3 | **こんばんは** | — | `konbanwa` | Chào buổi tối | Dùng khi trời đã tối. Tương tự trên, chữ cuối viết là **`は`** nhưng đọc là **`wa`**. |
+| 4 | **ありがとうございます** | — | `arigatō gozaimasu` | Cảm ơn rất nhiều | Dùng cho người lạ, cấp trên, thầy cô. Với bạn thân rút gọn là `ありがとう`. |
+| 5 | **すみません** | — | `sumimasen` | Xin lỗi / Làm phiền một chút | Câu "vạn năng" nhất tiếng Nhật: dùng để xin lỗi nhẹ, gọi nhân viên quán ăn, hoặc cảm ơn khi ai đó nhường đường/giúp mình. |
+| 6 | **はじめまして** | — | `hajimemashite` | Rất hân hạnh được gặp (lần đầu) | Dùng khi gặp ai đó **lần đầu tiên** (không dùng lại với người đã quen biết nhau trước đó). |
+| 7 | **よろしくおねがいします** | — | `yoroshiku onegaishimasu` | Rất mong được giúp đỡ / chiếu cố | Luôn nói chốt ở cuối phần tự giới thiệu, hoặc khi nhờ vả/bắt đầu làm việc cùng ai đó. |
+| 8 | **おやすみなさい** | — | `oyasuminasai` | Chúc ngủ ngon | Dùng trước khi đi ngủ (hoặc chia tay nhau vào đêm muộn). Thân mật: `おやすみ`. |
+| 9 | **さようなら** | — | `sayōnara` | Tạm biệt | Mang sắc thái chia xa lâu dài (học sinh chào thầy cô cuối ngày hoặc tạm biệt lâu ngày). **Không dùng** với đồng nghiệp/bạn bè ngày mai gặp lại (khi đó dùng `またあした` — hẹn mai gặp!). |
+| 10 | **しつれいします** (失礼します) | ![失\|52](../../../../assets/images/japanese/kanjivg/05931.svg) | `shitsurei shimasu` | Xin phép (thất lễ) | Dùng khi bước vào/ra khỏi phòng sếp hoặc giáo viên, khi cúp điện thoại công việc, hoặc khi xin phép về trước. |
 
 ---
 
@@ -194,3 +194,4 @@ Không nhìn lại bảng phía trên, tự trả lời cả 5 câu rồi mới 
 ---
 
 *(Đầu lộ trình)* | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 2 →](./buoi-02.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -138,6 +138,14 @@ Hãy giúp mình:
 
 ---
 
+### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp **Audio Bản ngữ** *Irodori Pre-Intermediate* 第17課「ホールの仕事について説明します」 ([PDF Trang 556](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=556)).
+
+![Audio Đề thi thử N3 số 03 — AI TTS edge-tts](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-03.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 17 (Công sở Nhật)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B17-01%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng Chốt Tuần 47 — 5 Câu "Tử huyệt" Ngữ pháp N3
 
 > **Quy định qua cổng:** Đạt **4/5 câu** trong dưới 3 phút.

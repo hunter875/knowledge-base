@@ -86,12 +86,12 @@
 
 ### 2.2. Ôn & Củng cố Kanji số đếm và mua sắm (Bài 11)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **本** | **BẢN** | `ほん` | `もと` | sách, vật dài, gốc | 本（ほん）（sách）、１本（いっぽん）（1 cây/chai）、日本（にほん）（Nhật Bản） |
-| **円** | **VIÊN** | `えん` | `まる（い）` | yên Nhật, hình tròn | １００円（ひゃくえん）（100 yên）、全部（ぜんぶ）で千円（せんえん） |
-| **買** | **MÃI** | `ばい` | `か（う）` | mua | 買（か）います（mua）、買（か）い物（もの）（việc mua sắm） |
-| **全** | **TOÀN** | `ぜん` | `まった（く）・すべ（て）` | toàn bộ | 全部（ぜんぶ）（toàn bộ）、全然（ぜんぜん）（hoàn toàn không） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **本** | ![本\|52](../../../../assets/images/japanese/kanjivg/0672c.svg) | **BẢN** | `ほん` | `もと` | sách, vật dài, gốc | 本（ほん）（sách）、１本（いっぽん）（1 cây/chai）、日本（にほん）（Nhật Bản） |
+| **円** | ![円\|52](../../../../assets/images/japanese/kanjivg/05186.svg) | **VIÊN** | `えん` | `まる（い）` | yên Nhật, hình tròn | １００円（ひゃくえん）（100 yên）、全部（ぜんぶ）で千円（せんえん） |
+| **買** | ![買\|52](../../../../assets/images/japanese/kanjivg/08cb7.svg) | **MÃI** | `ばい` | `か（う）` | mua | 買（か）います（mua）、買（か）い物（もの）（việc mua sắm） |
+| **全** | ![全\|52](../../../../assets/images/japanese/kanjivg/05168.svg) | **TOÀN** | `ぜん` | `まった（く）・すべ（て）` | toàn bộ | 全部（ぜんぶ）（toàn bộ）、全然（ぜんぜん）（hoàn toàn không） |
 
 ---
 
@@ -203,3 +203,4 @@ Làm không nhìn tài liệu (mục tiêu ≥ 6/7 câu đúng):
 ---
 
 [← Ngày 27](./buoi-27.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 29 →](./buoi-29.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

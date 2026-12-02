@@ -80,12 +80,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **予** | **DỰ** | `よ` | `-` | 予定（よてい）*(dự định)* · 予習（よしゅう）*(soạn bài)* · 予約（よやく）*(đặt trước)* |
-| **習** | **TẬP** | `しゅう` | `ならう` | 練習（れんしゅう）*(luyện tập)* · 復習（ふくしゅう）*(ôn tập)* · 習う（ならう）*(học)* |
-| **決** | **QUYẾT** | `けつ` | `きめる・きまる` | 決める（きめる）*(quyết định)* · 決まる（きまる）*(được quyết định)* |
-| **置** | **TRÍ** | `ち` | `おく` | 置く（おく）*(đặt, để)* · 位置（いち）*(vị trí)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **予** | ![予\|52](../../../../assets/images/japanese/kanjivg/04e88.svg) | **DỰ** | `よ` | `-` | 予定（よてい）*(dự định)* · 予習（よしゅう）*(soạn bài)* · 予約（よやく）*(đặt trước)* |
+| **習** | ![習\|52](../../../../assets/images/japanese/kanjivg/07fd2.svg) | **TẬP** | `しゅう` | `ならう` | 練習（れんしゅう）*(luyện tập)* · 復習（ふくしゅう）*(ôn tập)* · 習う（ならう）*(học)* |
+| **決** | ![決\|52](../../../../assets/images/japanese/kanjivg/06c7a.svg) | **QUYẾT** | `けつ` | `きめる・きまる` | 決める（きめる）*(quyết định)* · 決まる（きまる）*(được quyết định)* |
+| **置** | ![置\|52](../../../../assets/images/japanese/kanjivg/07f6e.svg) | **TRÍ** | `ち` | `おく` | 置く（おく）*(đặt, để)* · 位置（いち）*(vị trí)* |
 
 ---
 
@@ -163,6 +163,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第7課「道に迷ってちょっと遅れます」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 148 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=148) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B07-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B07-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Chọn đáp án đúng nhất cho từng câu dưới đây:
@@ -192,3 +200,4 @@ Chọn đáp án đúng nhất cho từng câu dưới đây:
 ---
 
 [← Ngày 82](./buoi-10.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 84 (Tổng ôn Tuần 14) →](./buoi-12.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

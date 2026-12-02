@@ -100,16 +100,16 @@ Dù vậy, làm việc tại nhà vẫn có sức hút lớn. Đổi lại cho v
 
 ### B. 8 Kanji mục tiêu Tuần 26
 
-| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **認** | ニン | みとめる | **NHẬN** | Thừa nhận, xác nhận | 確認 (ka-kư-nin), 認める (mi-tô-mê-rư) |
-| **勤** | キン | つとめる | **CẦN** | Làm việc, công sở | 通勤 (tsư:-kin), 出勤 (shưk-kin) |
-| **余** | ヨ | あまる・あます | **DƯ** | Thừa, dư ra | 余裕 (yô-yư:), 余る (a-ma-rư) |
-| **直** | チョク・ジキ | なおす・ただちに | **TRỰC** | Trực tiếp, sửa thẳng | 直接 (chô-kư-sê-tsư), 正直 (shô:-ji-ki) |
-| **誤** | ゴ | あやまる | **NGỘ** | Sai sót, nhầm lẫn | 誤解 (gô-ka-i), 誤り (a-ya-ma-ri) |
-| **影** | エイ | かげ | **ẢNH** | Bóng, ảnh hưởng | 影響 (ê:-kyô:), 撮影 (sa-tsư-ê:) |
-| **響** | キョウ | ひびく | **HƯỞNG** | Vang vọng, ảnh hưởng | 影響 (ê:-kyô:), 響く (hi-bi-kư) |
-| **比** | ヒ | くらべる | **TỶ** | So sánh, tỷ lệ | 比較 (hi-ka-kư), 比べる (kư-ra-bê-rư) |
+| Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **認** | ![認\|52](../../../../assets/images/japanese/kanjivg/08a8d.svg) | ニン | みとめる | **NHẬN** | Thừa nhận, xác nhận | 確認 (ka-kư-nin), 認める (mi-tô-mê-rư) |
+| **勤** | ![勤\|52](../../../../assets/images/japanese/kanjivg/052e4.svg) | キン | つとめる | **CẦN** | Làm việc, công sở | 通勤 (tsư:-kin), 出勤 (shưk-kin) |
+| **余** | ![余\|52](../../../../assets/images/japanese/kanjivg/04f59.svg) | ヨ | あまる・あます | **DƯ** | Thừa, dư ra | 余裕 (yô-yư:), 余る (a-ma-rư) |
+| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク・ジキ | なおす・ただちに | **TRỰC** | Trực tiếp, sửa thẳng | 直接 (chô-kư-sê-tsư), 正直 (shô:-ji-ki) |
+| **誤** | ![誤\|52](../../../../assets/images/japanese/kanjivg/08aa4.svg) | ゴ | あやまる | **NGỘ** | Sai sót, nhầm lẫn | 誤解 (gô-ka-i), 誤り (a-ya-ma-ri) |
+| **影** | ![影\|52](../../../../assets/images/japanese/kanjivg/05f71.svg) | エイ | かげ | **ẢNH** | Bóng, ảnh hưởng | 影響 (ê:-kyô:), 撮影 (sa-tsư-ê:) |
+| **響** | ![響\|52](../../../../assets/images/japanese/kanjivg/097ff.svg) | キョウ | ひびく | **HƯỞNG** | Vang vọng, ảnh hưởng | 影響 (ê:-kyô:), 響く (hi-bi-kư) |
+| **比** | ![比\|52](../../../../assets/images/japanese/kanjivg/06bd4.svg) | ヒ | くらべる | **TỶ** | So sánh, tỷ lệ | 比較 (hi-ka-kư), 比べる (kư-ra-bê-rư) |
 
 ---
 
@@ -192,6 +192,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第1課「フットサルって、何でしたっけ？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 54](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=54) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B01-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B01-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Làm trong 10 phút không tra cứu. Đạt **≥ 4/5 câu** mới chuyển sang Tuần 27.
@@ -230,3 +238,4 @@ Làm trong 10 phút không tra cứu. Đạt **≥ 4/5 câu** mới chuyển san
 ---
 
 [← Tuần 25](./tuan-25.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 27 →](./tuan-27.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

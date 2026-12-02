@@ -82,12 +82,12 @@
 
 ### 2.3. Kanji mục tiêu N4 (4 chữ — Tổng ôn nhóm Học tập & Đời sống)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **目** | **MỤC** | `もく, ぼく` | `め` | Mắt, mục tiêu — 目的（もくてき: mục đích）, 目標（もくひょう: mục tiêu） |
-| **的** | **ĐÍCH** | `てき` | `まと` | Đích, tính chất — 目的（もくてき: mục đích）, 具体的（ぐたいてき: cụ thể） |
-| **役** | **DỊCH** | `やく, えき` | - | Vai trò, có ích — 役に立つ（やくにたつ: có ích）, 市役所（しやくしょ: tòa thị chính） |
-| **平** | **BÌNH** | `へい, びょう` | `たい.ら, ひら` | Bằng phẳng, hòa bình — 平和（へいわ: hòa bình）, 平日（へいじつ: ngày thường） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **目** | ![目\|52](../../../../assets/images/japanese/kanjivg/076ee.svg) | **MỤC** | `もく, ぼく` | `め` | Mắt, mục tiêu — 目的（もくてき: mục đích）, 目標（もくひょう: mục tiêu） |
+| **的** | ![的\|52](../../../../assets/images/japanese/kanjivg/07684.svg) | **ĐÍCH** | `てき` | `まと` | Đích, tính chất — 目的（もくてき: mục đích）, 具体的（ぐたいてき: cụ thể） |
+| **役** | ![役\|52](../../../../assets/images/japanese/kanjivg/05f79.svg) | **DỊCH** | `やく, えき` | - | Vai trò, có ích — 役に立つ（やくにたつ: có ích）, 市役所（しやくしょ: tòa thị chính） |
+| **平** | ![平\|52](../../../../assets/images/japanese/kanjivg/05e73.svg) | **BÌNH** | `へい, びょう` | `たい.ら, ひら` | Bằng phẳng, hòa bình — 平和（へいわ: hòa bình）, 平日（へいじつ: ngày thường） |
 
 ---
 
@@ -152,6 +152,14 @@ Hãy làm 2 việc:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第4課「しょうゆをつけないで食べてください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 113](../../../../local_oversized/irodori-elementary-2-full.pdf#page=113) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B04-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B04-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test Tổng ôn Bài 40–42 (15p)
 
 1. 漢字が 読める （　　）、毎日 練習して います。
@@ -179,3 +187,4 @@ Hãy làm 2 việc:
 ---
 
 [← Ngày 107](./buoi-35.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 109 →](./buoi-37.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

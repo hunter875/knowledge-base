@@ -148,6 +148,14 @@ Tự kiểm tra 5 lỗi sau và mở đáp án để tránh lặp lại ở Đ�
 - [ ] Chép toàn bộ câu sai của Đề 01 & 02 (chia theo 3 nhóm: Từ vựng/Kanji, Ngữ pháp/Đọc, Nghe) vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md).
 - [ ] Nếu tổng điểm < 60/100 ở một trong hai đề, đừng lo lắng — Ngày 63–64 chính là 2 ngày chuyên dụng để vá triệt để điểm yếu!
 
+### 🎧 Audio Luyện Đề & Tổng ôn Nghe (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử dưới đây là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp thêm **Audio Bản ngữ** *Irodori Starter* Bài 18 (`local_oversized/`) để giữ chuẩn ngữ điệu người Nhật.
+
+![Audio Đề thi thử N5 số 01 — AI TTS edge-tts](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-01.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 18 (Tổng ôn)](../../../../local_oversized/irodori-audio/starter/X_%5B18-01%5D_kiku1.mp3)
+
+---
+
 ---
 
 [← Ngày 60](./buoi-60.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 63–64 →](./buoi-62.md)

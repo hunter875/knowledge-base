@@ -165,6 +165,14 @@ Dưới đây là 10 câu tiếng Nhật mình viết lại từ sổ lỗi sai 
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第17課「映画を見に行きました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 452](../../../../local_oversized/irodori-starter-full.pdf#page=452) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B17-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 17 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B17-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 10 câu điền Trợ từ N5 (15p)
 
 > **Quy tắc chốt ngày:** Đạt từ **8/10 câu** trở lên mới sang giai đoạn Luyện đề JLPT N5 (Ngày 58). Sai câu nào tô đậm trong [10 Trợ từ N5](../03_Grammar/Grammar_List/tro-tu-n5.md) ngay lập tức!

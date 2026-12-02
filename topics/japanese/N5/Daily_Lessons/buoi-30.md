@@ -163,6 +163,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第9課「12時から1時まで昼休みです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 240](../../../../local_oversized/irodori-starter-full.pdf#page=240) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 9 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B09-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 9 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B09-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt Tháng 1 — Đề kiểm tra giữa kỳ mini N5 (10 câu · 15–20p)
 
 > **Quy tắc làm bài:** Không mở sách, không tra từ, bấm giờ 15 phút. **Đạt ≥ 8/10 câu (80%)** → chính thức vượt ải Tháng 1 sang Ngày 31! Nếu < 8/10, ghi ngay các câu sai vào [Sổ Lỗi Sai N5](../11_Error_Log/error-log.md) và ôn lại bài tương ứng.

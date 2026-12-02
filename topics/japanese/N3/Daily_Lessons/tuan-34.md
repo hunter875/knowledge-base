@@ -114,15 +114,15 @@
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
-| :---: | :--- | :--- | :--- | :--- |
-| **憩** | ケイ / いこ(う) | **KHẾ** | nghỉ ngơi | 休憩 (`kiư:-kê:`) |
-| **量** | リョウ / はか(る) | **LƯỢNG** | khối lượng, đo lường | 数量 (`sư:-riô:`), 音量 (`ôn-riô:`) |
-| **輩** | ハイ | **BỐI** | thế hệ, lớp người | 後輩 (`kô:-ha-i`), 先輩 (`sên-pa-i`) |
-| **満** | マン / み(ちる) | **MÃN** | đầy đủ, mãn nguyện | 自信満々 (`ji-shin-man-man`), 満足 (`man-zô-kư`) |
-| **域** | イキ | **VỰC** | khu vực, vùng | 地域 (`chi-i-ki`) |
-| **範** | ハン | **PHẠM** | khuôn mẫu, phạm vi | 範囲 (`han-i`) |
-| **囲** | イ / かこ(む) | **VI** | bao quanh | 範囲 (`han-i`), 周囲 (`shư:-i`) |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **憩** | ![憩\|52](../../../../assets/images/japanese/kanjivg/061a9.svg) | ケイ / いこ(う) | **KHẾ** | nghỉ ngơi | 休憩 (`kiư:-kê:`) |
+| **量** | ![量\|52](../../../../assets/images/japanese/kanjivg/091cf.svg) | リョウ / はか(る) | **LƯỢNG** | khối lượng, đo lường | 数量 (`sư:-riô:`), 音量 (`ôn-riô:`) |
+| **輩** | ![輩\|52](../../../../assets/images/japanese/kanjivg/08f29.svg) | ハイ | **BỐI** | thế hệ, lớp người | 後輩 (`kô:-ha-i`), 先輩 (`sên-pa-i`) |
+| **満** | ![満\|52](../../../../assets/images/japanese/kanjivg/06e80.svg) | マン / み(ちる) | **MÃN** | đầy đủ, mãn nguyện | 自信満々 (`ji-shin-man-man`), 満足 (`man-zô-kư`) |
+| **域** | ![域\|52](../../../../assets/images/japanese/kanjivg/057df.svg) | イキ | **VỰC** | khu vực, vùng | 地域 (`chi-i-ki`) |
+| **範** | ![範\|52](../../../../assets/images/japanese/kanjivg/07bc4.svg) | ハン | **PHẠM** | khuôn mẫu, phạm vi | 範囲 (`han-i`) |
+| **囲** | ![囲\|52](../../../../assets/images/japanese/kanjivg/056f2.svg) | イ / かこ(む) | **VI** | bao quanh | 範囲 (`han-i`), 周囲 (`shư:-i`) |
 
 ---
 
@@ -200,6 +200,14 @@ Hãy đọc đoạn văn (hoặc các câu) tôi viết bên dưới và:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第9課「日本語の勉強を始めたきっかけって、何だったの？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 277](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=277) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 9 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B09-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 9 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B09-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Hoàn thành 5 câu trong 10 phút không mở sách (mục tiêu **≥ 4/5**).
@@ -233,3 +241,4 @@ A. ために　B. ほど　C. くせに　D. にかけて
 ---
 
 [← Tuần 33](./tuan-33.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 35 →](./tuan-35.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

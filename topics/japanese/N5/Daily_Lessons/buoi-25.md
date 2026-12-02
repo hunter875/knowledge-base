@@ -88,12 +88,12 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`上・下・中・外`)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **上** | **THƯỢNG** | `じょう` | `うえ・あ（がる）` | trên, lên | 上（うえ）（trên）、上手（じょうず）（giỏi） |
-| **下** | **HẠ** | `か・げ` | `した・さ（がる）` | dưới, xuống | 下（した）（dưới）、下手（へた）（kém）、地下鉄（ちかてつ）（tàu điện ngầm） |
-| **中** | **TRUNG** | `ちゅう` | `なか` | trong, giữa | 中（なか）（bên trong）、中国（ちゅうごく）（Trung Quốc） |
-| **外** | **NGOẠI** | `がい・げ` | `そと・ほか` | ngoài | 外（そと）（bên ngoài）、外国（がいこく）（nước ngoài） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **上** | ![上\|52](../../../../assets/images/japanese/kanjivg/04e0a.svg) | **THƯỢNG** | `じょう` | `うえ・あ（がる）` | trên, lên | 上（うえ）（trên）、上手（じょうず）（giỏi） |
+| **下** | ![下\|52](../../../../assets/images/japanese/kanjivg/04e0b.svg) | **HẠ** | `か・げ` | `した・さ（がる）` | dưới, xuống | 下（した）（dưới）、下手（へた）（kém）、地下鉄（ちかてつ）（tàu điện ngầm） |
+| **中** | ![中\|52](../../../../assets/images/japanese/kanjivg/04e2d.svg) | **TRUNG** | `ちゅう` | `なか` | trong, giữa | 中（なか）（bên trong）、中国（ちゅうごく）（Trung Quốc） |
+| **外** | ![外\|52](../../../../assets/images/japanese/kanjivg/05916.svg) | **NGOẠI** | `がい・げ` | `そと・ほか` | ngoài | 外（そと）（bên ngoài）、外国（がいこく）（nước ngoài） |
 
 ---
 
@@ -168,6 +168,14 @@ Hãy kiểm tra 6 câu miêu tả vị trí đồ vật và người của tôi 
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第8課「山田さんはどこにいますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 215](../../../../local_oversized/irodori-starter-full.pdf#page=215) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B08-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 8 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B08-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
@@ -192,3 +200,4 @@ Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
 ---
 
 [← Ngày 24 (Tổng ôn Tuần 4)](./buoi-24.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 26 →](./buoi-26.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

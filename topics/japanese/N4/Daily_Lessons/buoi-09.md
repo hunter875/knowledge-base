@@ -83,12 +83,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **消** | **TIÊU** | ショウ | き(える)・け(す) | 消(き)える (tắt), 消(け)す (tắt đi), 消(け)しゴム (cục tẩy) |
-| **壊** | **HOẠI** | カイ | こわ(れる)・こわ(す) | 壊(こわ)れる (bị hỏng), 壊(こわ)す (làm hỏng) |
-| **割** | **CÁT** | カツ | わ(れる)・わ(る) | 割(わ)れる (bị vỡ), 割(わ)る (làm vỡ), 割引(わりびき) (giảm giá) |
-| **折** | **CHIẾT** | セツ | お(れる)・お(る) | 折(お)れる (bị gãy), 折(お)る (bẻ gãy), 折(お)り紙(がみ) (nghệ thuật gấp giấy) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **消** | ![消\|52](../../../../assets/images/japanese/kanjivg/06d88.svg) | **TIÊU** | ショウ | き(える)・け(す) | 消(き)える (tắt), 消(け)す (tắt đi), 消(け)しゴム (cục tẩy) |
+| **壊** | ![壊\|52](../../../../assets/images/japanese/kanjivg/058ca.svg) | **HOẠI** | カイ | こわ(れる)・こわ(す) | 壊(こわ)れる (bị hỏng), 壊(こわ)す (làm hỏng) |
+| **割** | ![割\|52](../../../../assets/images/japanese/kanjivg/05272.svg) | **CÁT** | カツ | わ(れる)・わ(る) | 割(わ)れる (bị vỡ), 割(わ)る (làm vỡ), 割引(わりびき) (giảm giá) |
+| **折** | ![折\|52](../../../../assets/images/japanese/kanjivg/06298.svg) | **CHIẾT** | セツ | お(れる)・お(る) | 折(お)れる (bị gãy), 折(お)る (bẻ gãy), 折(お)り紙(がみ) (nghệ thuật gấp giấy) |
 
 ---
 
@@ -174,6 +174,14 @@ Bài làm của tôi: [Dán 6 câu vào đây]
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第5課「とてもにぎやかで便利です」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 115 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=115) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B05-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 5 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B05-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. あ、かばんが開(あ)いて（　　）よ。財布(さいふ)が落(お)ちますよ。
@@ -204,3 +212,4 @@ Bài làm của tôi: [Dán 6 câu vào đây]
 ---
 
 [← Ngày 80](./buoi-08.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 82 →](./buoi-10.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

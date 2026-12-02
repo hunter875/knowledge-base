@@ -78,12 +78,12 @@
 
 ### 2.2. Kanji mục tiêu buổi học
 
-| Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| **旅** | **LỮ** | 10 | `りょ` | `たび` | 旅行 (`りょこう`: du lịch), 旅館 (`りょかん`: lữ quán) |
-| **館** | **QUÁN** | 16 | `かん` | `やかた` | 図書館 (`としょかん`: thư viện), 旅館 (`りょかん`: lữ quán) |
-| **体** | **THỂ** | 7 | `たい` | `からだ` | 体 (`からだ`: cơ thể), 体操 (`たいそう`: thể dục) |
-| **実** | **THỰC** | 8 | `じつ` | `み` | 実は (`じつは`: thật ra), 事実 (`じじつ`: sự thật) |
+| Kanji | Thứ tự nét | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :---: | :---: | :--- | :--- | :--- |
+| **旅** | ![旅\|52](../../../../assets/images/japanese/kanjivg/065c5.svg) | **LỮ** | 10 | `りょ` | `たび` | 旅行 (`りょこう`: du lịch), 旅館 (`りょかん`: lữ quán) |
+| **館** | ![館\|52](../../../../assets/images/japanese/kanjivg/09928.svg) | **QUÁN** | 16 | `かん` | `やかた` | 図書館 (`としょかん`: thư viện), 旅館 (`りょかん`: lữ quán) |
+| **体** | ![体\|52](../../../../assets/images/japanese/kanjivg/04f53.svg) | **THỂ** | 7 | `たい` | `からだ` | 体 (`からだ`: cơ thể), 体操 (`たいそう`: thể dục) |
+| **実** | ![実\|52](../../../../assets/images/japanese/kanjivg/05b9f.svg) | **THỰC** | 8 | `じつ` | `み` | 実は (`じつは`: thật ra), 事実 (`じじつ`: sự thật) |
 
 ---
 
@@ -151,6 +151,14 @@ Bài làm của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第13課「このバスは空港に行きますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 336](../../../../local_oversized/irodori-starter-full.pdf#page=336) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B13-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B13-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 京都（きょうと）で寺（てら）を（　　）、抹茶（まっちゃ）を飲（の）んだりしました。
@@ -178,3 +186,4 @@ Bài làm của mình:
 ---
 
 [← Ngày 43](./buoi-43.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 45 →](./buoi-45.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

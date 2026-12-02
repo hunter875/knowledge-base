@@ -196,6 +196,14 @@ Hãy đọc kịch bản dưới đây **một mạch như đang nghe Audio** (t
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第15課「桜島を見てみたいんです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 485](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=485) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B15-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 15 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B15-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Kiểm tra, Ghi sổ lỗi sai & Prompt AI luyện Nghe Dạng 1 & 2
 
 - [ ] Đạt **≥ 4/5 câu** ở Mini-test Bước 4 và nhận diện đúng 100% các cụm rút gọn (`～とく`, `～といて`, `～なきゃ`, `～ちゃった`).

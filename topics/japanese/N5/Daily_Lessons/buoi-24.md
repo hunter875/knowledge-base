@@ -90,15 +90,15 @@
 
 ### 2.2. Bảng tổng ôn Kanji Tuần 4 (Bài 7–9)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép cần nhớ chắc |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **大** | **ĐẠI** | `だい・たい` | `おお（きい）` | lớn | 大（おお）きい、大好（だいす）き、大学（だいがく） |
-| **小** | **TIỂU** | `しょう` | `ちい（さい）` | nhỏ | 小（ちい）さい、小学校（しょうがっこう） |
-| **新** | **TÂN** | `しん` | `あたら（しい）` | mới | 新（あたら）しい、新聞（しんぶん） |
-| **古** | **CỔ** | `こ` | `ふる（い）` | cũ | 古（ふる）い、古本（ふるほん） |
-| **高** | **CAO** | `こう` | `たか（い）` | cao, đắt | 高（たか）い、高校（こうこう） |
-| **安** | **AN** | `あん` | `やす（い）` | rẻ, an | 安（やす）い、安心（あんしん） |
-| **好** | **HẢO** | `こう` | `す（き）` | thích | 好（す）き、大好（だいす）き |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép cần nhớ chắc |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **大** | ![大\|52](../../../../assets/images/japanese/kanjivg/05927.svg) | **ĐẠI** | `だい・たい` | `おお（きい）` | lớn | 大（おお）きい、大好（だいす）き、大学（だいがく） |
+| **小** | ![小\|52](../../../../assets/images/japanese/kanjivg/05c0f.svg) | **TIỂU** | `しょう` | `ちい（さい）` | nhỏ | 小（ちい）さい、小学校（しょうがっこう） |
+| **新** | ![新\|52](../../../../assets/images/japanese/kanjivg/065b0.svg) | **TÂN** | `しん` | `あたら（しい）` | mới | 新（あたら）しい、新聞（しんぶん） |
+| **古** | ![古\|52](../../../../assets/images/japanese/kanjivg/053e4.svg) | **CỔ** | `こ` | `ふる（い）` | cũ | 古（ふる）い、古本（ふるほん） |
+| **高** | ![高\|52](../../../../assets/images/japanese/kanjivg/09ad8.svg) | **CAO** | `こう` | `たか（い）` | cao, đắt | 高（たか）い、高校（こうこう） |
+| **安** | ![安\|52](../../../../assets/images/japanese/kanjivg/05b89.svg) | **AN** | `あん` | `やす（い）` | rẻ, an | 安（やす）い、安心（あんしん） |
+| **好** | ![好\|52](../../../../assets/images/japanese/kanjivg/0597d.svg) | **HẢO** | `こう` | `す（き）` | thích | 好（す）き、大好（だいす）き |
 
 ---
 
@@ -172,6 +172,14 @@ Bài nói của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第7課「部屋が4つあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 182](../../../../local_oversized/irodori-starter-full.pdf#page=182) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B07-03%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B07-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test Tổng ôn Bài 7–9 (15p)
 
 Làm nghiêm túc không mở tài liệu (mục tiêu ≥ 4/5 câu đúng để qua Tuần 4):
@@ -199,3 +207,4 @@ Làm nghiêm túc không mở tài liệu (mục tiêu ≥ 4/5 câu đúng để
 ---
 
 [← Ngày 23](./buoi-23.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 25 →](./buoi-25.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

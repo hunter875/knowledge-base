@@ -70,11 +70,11 @@
 
 ### 1.2. Kanji trọng tâm (3 chữ)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **参** | **THAM** | 8 | `さん` | `まい.る` | **参る** (`まいる` — đi/đến khiêm nhường), **参加** (`さんか` — tham gia) |
-| **申** | **THÂN** | 5 | `しん` | `もう.す` | **申す** (`もうす` — nói khiêm nhường), **申し込む** (`もうしこむ` — đăng ký) |
-| **伺** | **TỨ** | 7 | `し` | `うかが.う` | **伺う** (`うかがう` — hỏi/đến thăm khiêm nhường) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **参** | ![参\|52](../../../../assets/images/japanese/kanjivg/053c2.svg) | **THAM** | 8 | `さん` | `まい.る` | **参る** (`まいる` — đi/đến khiêm nhường), **参加** (`さんか` — tham gia) |
+| **申** | ![申\|52](../../../../assets/images/japanese/kanjivg/07533.svg) | **THÂN** | 5 | `しん` | `もう.す` | **申す** (`もうす` — nói khiêm nhường), **申し込む** (`もうしこむ` — đăng ký) |
+| **伺** | ![伺\|52](../../../../assets/images/japanese/kanjivg/04f3a.svg) | **TỨ** | 7 | `し` | `うかが.う` | **伺う** (`うかがう` — hỏi/đến thăm khiêm nhường) |
 
 ### 1.3. Cụm từ thực chiến (Collocations) cần thuộc lòng
 
@@ -224,6 +224,14 @@ Mỗi câu dưới đây có **1 lỗi sai nghiêm trọng** về kính ngữ. H
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第16課「地震が来ても、あわてて動かないでください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 426](../../../../local_oversized/irodori-elementary-2-full.pdf#page=426) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B16-02%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B16-03%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Output Thực chiến (Nói & Viết) + Prompt AI (30p)
 
 - [ ] **Viết 6 câu ứng dụng Khiêm nhường ngữ** vào tình huống công sở/học tập của chính bạn (bắt buộc dùng ít nhất 4 động từ trong nhóm: `申します`, `参ります`, `伺います`, `拝見します`, `お～します`, `ご～します`).
@@ -248,3 +256,4 @@ Hãy kiểm tra 6 câu mình tự viết dưới đây:
 ---
 
 [← Ngày 122](./buoi-50.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 124 →](./buoi-52.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

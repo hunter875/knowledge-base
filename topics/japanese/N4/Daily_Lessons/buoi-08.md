@@ -81,12 +81,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **季** | **QUÍ** | キ | — | 季節(きせつ) (mùa), 四季(しき) (bốn mùa) |
-| **節** | **TIẾT** | セツ | ふし | 季節(きせつ) (mùa), 調節(ちょうせつ) (điều chỉnh) |
-| **経** | **KINH** | ケイ | へ(る)・た(つ) | 経験(けいけん) (kinh nghiệm), 経済(けいざい) (kinh tế) |
-| **験** | **NGHIỆM** | ケン | — | 経験(けいけん) (kinh nghiệm), 試験(しけん) (kỳ thi) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **季** | ![季\|52](../../../../assets/images/japanese/kanjivg/05b63.svg) | **QUÍ** | キ | — | 季節(きせつ) (mùa), 四季(しき) (bốn mùa) |
+| **節** | ![節\|52](../../../../assets/images/japanese/kanjivg/07bc0.svg) | **TIẾT** | セツ | ふし | 季節(きせつ) (mùa), 調節(ちょうせつ) (điều chỉnh) |
+| **経** | ![経\|52](../../../../assets/images/japanese/kanjivg/07d4c.svg) | **KINH** | ケイ | へ(る)・た(つ) | 経験(けいけん) (kinh nghiệm), 経済(けいざい) (kinh tế) |
+| **験** | ![験\|52](../../../../assets/images/japanese/kanjivg/09a13.svg) | **NGHIỆM** | ケン | — | 経験(けいけん) (kinh nghiệm), 試験(しけん) (kỳ thi) |
 
 ---
 
@@ -158,6 +158,14 @@ Bài nói của tôi: [Dán nội dung vào đây]
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第5課「とてもにぎやかで便利です」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 115 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=115) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 5 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B05-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 5 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B05-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. どうしてこのアパートに決(き)めたんですか。→ 駅(えき)から近(ちか)いし、部屋(へや)も（　　）からです。
@@ -188,3 +196,4 @@ Bài nói của tôi: [Dán nội dung vào đây]
 ---
 
 [← Ngày 79](./buoi-07.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 81 →](./buoi-09.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

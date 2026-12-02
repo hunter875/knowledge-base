@@ -92,12 +92,12 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`左・右・前・後`)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **左** | **TẢ** | `さ` | `ひだり` | bên trái | 左（ひだり）（trái）、左手（ひだりて）（tay trái） |
-| **右** | **HỮU** | `う・ゆう` | `みぎ` | bên phải | 右（みぎ）（phải）、右手（みぎて）（tay phải） |
-| **前** | **TIỀN** | `ぜん` | `まえ` | trước | 前（まえ）（trước）、午前（ごぜん）（buổi sáng）、名前（なまえ）（tên） |
-| **後** | **HẬU** | `ご・こう` | `うし（ろ）・あと` | sau | 後（うし）ろ（phía sau）、午後（ごご）（buổi chiều） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **左** | ![左\|52](../../../../assets/images/japanese/kanjivg/05de6.svg) | **TẢ** | `さ` | `ひだり` | bên trái | 左（ひだり）（trái）、左手（ひだりて）（tay trái） |
+| **右** | ![右\|52](../../../../assets/images/japanese/kanjivg/053f3.svg) | **HỮU** | `う・ゆう` | `みぎ` | bên phải | 右（みぎ）（phải）、右手（みぎて）（tay phải） |
+| **前** | ![前\|52](../../../../assets/images/japanese/kanjivg/0524d.svg) | **TIỀN** | `ぜん` | `まえ` | trước | 前（まえ）（trước）、午前（ごぜん）（buổi sáng）、名前（なまえ）（tên） |
+| **後** | ![後\|52](../../../../assets/images/japanese/kanjivg/05f8c.svg) | **HẬU** | `ご・こう` | `うし（ろ）・あと` | sau | 後（うし）ろ（phía sau）、午後（ごご）（buổi chiều） |
 
 ---
 
@@ -174,6 +174,14 @@ Hãy chấm 6 câu sử dụng lượng từ, tần suất và かかります d
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第8課「山田さんはどこにいますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 215](../../../../local_oversized/irodori-starter-full.pdf#page=215) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B08-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 8 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B08-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
@@ -200,3 +208,4 @@ Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
 ---
 
 [← Ngày 26](./buoi-26.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 28 →](./buoi-28.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -101,11 +101,11 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`病・院・薬`)
 
-| Kanji | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
-|---|---|---|---|---|
-| **病** | **BỆNH** | ビョウ | や（む）・やまい | bệnh — **病気**（びょうき: bệnh tật）, **病院**（びょういん: bệnh viện） |
-| **院** | **VIỆN** | イン | — | viện — **病院**（びょういん: bệnh viện） |
-| **薬** | **DƯỢC** | ヤク | くすり | thuốc — **薬**（くすり: thuốc）, **薬局**（やっきょく: hiệu thuốc） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| --- | :---: | --- | --- | --- | --- |
+| **病** | ![病\|52](../../../../assets/images/japanese/kanjivg/075c5.svg) | **BỆNH** | ビョウ | や（む）・やまい | bệnh — **病気**（びょうき: bệnh tật）, **病院**（びょういん: bệnh viện） |
+| **院** | ![院\|52](../../../../assets/images/japanese/kanjivg/09662.svg) | **VIỆN** | イン | — | viện — **病院**（びょういん: bệnh viện） |
+| **薬** | ![薬\|52](../../../../assets/images/japanese/kanjivg/085ac.svg) | **DƯỢC** | ヤク | くすり | thuốc — **薬**（くすり: thuốc）, **薬局**（やっきょく: hiệu thuốc） |
 
 ---
 
@@ -193,6 +193,14 @@ Hãy chấm 6 câu lời khuyên của bác sĩ dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第12課「いっしょに飲みに行きませんか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 311](../../../../local_oversized/irodori-starter-full.pdf#page=311) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B12-05%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 12 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B12-06%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Chọn đáp án chia thể `ない` **ĐÚNG** cho cả 3 từ: `かいます` / `きます` / `みます`
@@ -222,3 +230,4 @@ Hãy chấm 6 câu lời khuyên của bác sĩ dưới đây của mình:
 ---
 
 [← Ngày 38](./buoi-38.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 40 →](./buoi-40.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

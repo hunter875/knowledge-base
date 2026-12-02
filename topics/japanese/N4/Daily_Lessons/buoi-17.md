@@ -80,12 +80,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **禁** | **CẤM** | `きん` | `-` | 禁止（きんし）*(cấm chỉ)* · 禁煙（きんえん）*(cấm hút thuốc)* |
-| **止** | **CHỈ** | `し` | `とまる・とめる` | 止まれ（とまれ）*(dừng lại)* · 中止（ちゅうし）*(hủy bỏ)* · 禁止（きんし）*(cấm)* |
-| **注** | **CHÚ** | `ちゅう` | `そそぐ` | 注意（ちゅうい）*(chú ý)* · 注文（ちゅうもん）*(gọi món, đặt hàng)* |
-| **意** | **Ý** | `い` | `-` | 意味（いみ）*(ý nghĩa)* · 注意（ちゅうい）*(chú ý)* · 意見（いけん）*(ý kiến)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **禁** | ![禁\|52](../../../../assets/images/japanese/kanjivg/07981.svg) | **CẤM** | `きん` | `-` | 禁止（きんし）*(cấm chỉ)* · 禁煙（きんえん）*(cấm hút thuốc)* |
+| **止** | ![止\|52](../../../../assets/images/japanese/kanjivg/06b62.svg) | **CHỈ** | `し` | `とまる・とめる` | 止まれ（とまれ）*(dừng lại)* · 中止（ちゅうし）*(hủy bỏ)* · 禁止（きんし）*(cấm)* |
+| **注** | ![注\|52](../../../../assets/images/japanese/kanjivg/06ce8.svg) | **CHÚ** | `ちゅう` | `そそぐ` | 注意（ちゅうい）*(chú ý)* · 注文（ちゅうもん）*(gọi món, đặt hàng)* |
+| **意** | ![意\|52](../../../../assets/images/japanese/kanjivg/0610f.svg) | **Ý** | `い` | `-` | 意味（いみ）*(ý nghĩa)* · 注意（ちゅうい）*(chú ý)* · 意見（いけん）*(ý kiến)* |
 
 ---
 
@@ -161,6 +161,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第10課「日本語教室に参加したいんですが…」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 203 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=203) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 危（あぶ）ない！早（はや）く外（そと）へ（　　）！
@@ -188,3 +196,4 @@ Bài viết của tôi:
 ---
 
 [← Ngày 88](./buoi-16.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 90 (Tổng ôn Tuần 15) →](./buoi-18.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

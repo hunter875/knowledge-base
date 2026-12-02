@@ -101,6 +101,14 @@ Với **từng câu sai** (và câu chọn đúng nhờ may mắn) của cả 2 
 
 ---
 
+### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp **Audio Bản ngữ** *Irodori Pre-Intermediate* 第17課「ホールの仕事について説明します」 ([PDF Trang 556](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=556)).
+
+![Audio Đề thi thử N3 số 01 — AI TTS edge-tts](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-01.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 17 (Công sở Nhật)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B17-01%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Chốt sổ Tuần 45 & Prompt AI chấm bài / phân tích lỗi sai
 
 - [ ] Hoàn thành bấm giờ 65 phút cả **[Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** và **[Đề thi thử N3 số 02](../10_Mock_Exams/de-thi-thu-n3-so-02.md)** (0 từ mới đại trà).

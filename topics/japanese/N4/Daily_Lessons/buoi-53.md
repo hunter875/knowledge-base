@@ -124,6 +124,14 @@ Mở và rà soát toàn diện 3 tài liệu xương sống sau:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第17課「日本語が前より話せるようになりました」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 460](../../../../local_oversized/irodori-elementary-2-full.pdf#page=460) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B17-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 17 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B17-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Chốt Sổ Lỗi Sai & Prompt AI Kiểm tra Chéo (30p)
 
 - [ ] Mở [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md), phân loại toàn bộ lỗi còn sót lại của bạn thành 3 cột: **① Kanji/Từ vựng** — **② Tự/Tha động từ & Chia thể** — **③ Ngữ pháp dễ nhầm**.

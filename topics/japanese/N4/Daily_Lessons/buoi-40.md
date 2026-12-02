@@ -84,12 +84,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **比** | **TỶ** | `ひ` | `くら.べる` | So sánh — 比較（ひかく: so sánh）, 比べる（くらべる: so sánh） |
-| **運** | **VẬN** | `うん` | `はこ.ぶ` | Vận chuyển, vận may — 運ぶ（はこぶ: khuân vác）, 運動（うんどう: vận động） |
-| **壊** | **HOẠI** | `かい` | `こわ.す, こわ.れる` | Hỏng, phá hỏng — 壊れる（こわれる: bị hỏng）, 壊れにくい（こわれにくい: khó hỏng） |
-| **汚** | **Ô** | `お` | `よご.れる, きたな.い` | Bẩn — 汚れる（よごれる: bị bẩn）, 汚い（きたない: bẩn thỉu） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **比** | ![比\|52](../../../../assets/images/japanese/kanjivg/06bd4.svg) | **TỶ** | `ひ` | `くら.べる` | So sánh — 比較（ひかく: so sánh）, 比べる（くらべる: so sánh） |
+| **運** | ![運\|52](../../../../assets/images/japanese/kanjivg/0904b.svg) | **VẬN** | `うん` | `はこ.ぶ` | Vận chuyển, vận may — 運ぶ（はこぶ: khuân vác）, 運動（うんどう: vận động） |
+| **壊** | ![壊\|52](../../../../assets/images/japanese/kanjivg/058ca.svg) | **HOẠI** | `かい` | `こわ.す, こわ.れる` | Hỏng, phá hỏng — 壊れる（こわれる: bị hỏng）, 壊れにくい（こわれにくい: khó hỏng） |
+| **汚** | ![汚\|52](../../../../assets/images/japanese/kanjivg/06c5a.svg) | **Ô** | `お` | `よご.れる, きたな.い` | Bẩn — 汚れる（よごれる: bị bẩn）, 汚い（きたない: bẩn thỉu） |
 
 ---
 
@@ -160,6 +160,14 @@ Hãy chấm đoạn văn so sánh mình viết dưới đây:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第7課「雨が降ったら、ホールでやります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 202](../../../../local_oversized/irodori-elementary-2-full.pdf#page=202) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B07-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B07-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. この 漢字は 画数（かくすう：số nét）が 多くて、とても （　　）です。
@@ -187,3 +195,4 @@ Hãy chấm đoạn văn so sánh mình viết dưới đây:
 ---
 
 [← Ngày 111](./buoi-39.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 113 →](./buoi-41.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

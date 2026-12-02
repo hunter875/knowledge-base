@@ -89,12 +89,12 @@
 
 ### C. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **正** | セイ・ショウ / ただ（しい） | **CHÍNH** | Đúng, ngay thẳng | 正しい（ただしい）、正月（しょうがつ） |
-| **変** | ヘン / か（わる）・か（える） | **BIẾN** | Thay đổi, kỳ lạ | 変わる（かわる）、大変（たいへん） |
-| **治** | ジ・チ / なお（る）・なお（す） | **TRỊ** | Chữa trị, khỏi bệnh | 治る（なおる）、政治（せいじ） |
-| **直** | チョク / なお（る）・すぐ | **TRỰC** | Sửa chữa, ngay lập tức | 直る（なおる）、直接（ちょくせつ） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **正** | ![正\|52](../../../../assets/images/japanese/kanjivg/06b63.svg) | セイ・ショウ / ただ（しい） | **CHÍNH** | Đúng, ngay thẳng | 正しい（ただしい）、正月（しょうがつ） |
+| **変** | ![変\|52](../../../../assets/images/japanese/kanjivg/05909.svg) | ヘン / か（わる）・か（える） | **BIẾN** | Thay đổi, kỳ lạ | 変わる（かわる）、大変（たいへん） |
+| **治** | ![治\|52](../../../../assets/images/japanese/kanjivg/06cbb.svg) | ジ・チ / なお（る）・なお（す） | **TRỊ** | Chữa trị, khỏi bệnh | 治る（なおる）、政治（せいじ） |
+| **直** | ![直\|52](../../../../assets/images/japanese/kanjivg/076f4.svg) | チョク / なお（る）・すぐ | **TRỰC** | Sửa chữa, ngay lập tức | 直る（なおる）、直接（ちょくせつ） |
 
 ---
 
@@ -182,6 +182,14 @@ Hãy giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第13課「あと10分ぐらいで終わりそうです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 267 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=267) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B13-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B13-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. この角を左へ（　　　）、すぐ駅が見えます。
@@ -209,3 +217,4 @@ Hãy giúp tôi:
 ---
 
 [← Ngày 93](./buoi-21.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 95 →](./buoi-23.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

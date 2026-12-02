@@ -283,6 +283,14 @@
 - [ ] Phân biệt rạch ròi 3 câu hỏi với `の`: `なんの N` (nội dung) — `だれの N` (chủ sở hữu) — `どこの N` (xuất xứ/hãng).
 - [ ] Đạt tối thiểu **12/15** ở Bài kiểm tra Cuối Tuần 2 và hoàn thành bản ghi âm **Nói 45 giây**.
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第4課「東京に住んでいます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 101](../../../../local_oversized/irodori-starter-full.pdf#page=101) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B04-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B04-04%5D_kiku2.mp3)
+
+---
+
 ---
 
 [← Ngày 11](./buoi-11.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 13 →](./buoi-13.md)

@@ -111,12 +111,12 @@
 
 ### 2.3. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **厳** | **NGHIÊM** | 17 | `げん` | `きび.しい` | 厳しい (`きびしい`), 厳禁 (`げんきん`) |
-| **由** | **DO** | 5 | `ゆ・ゆう` | `よし` | 自由 (`じゆう`), 理由 (`りゆう`) |
-| **世** | **THẾ** | 5 | `せ・せい` | `よ` | 世話 (`せわ`), 世界 (`せかい`) |
-| **録** | **LỤC** | 16 | `ろく` | - | 録音 (`ろくおん`), 録画 (`ろくが`), 記録 (`きろく`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **厳** | ![厳\|52](../../../../assets/images/japanese/kanjivg/053b3.svg) | **NGHIÊM** | 17 | `げん` | `きび.しい` | 厳しい (`きびしい`), 厳禁 (`げんきん`) |
+| **由** | ![由\|52](../../../../assets/images/japanese/kanjivg/07531.svg) | **DO** | 5 | `ゆ・ゆう` | `よし` | 自由 (`じゆう`), 理由 (`りゆう`) |
+| **世** | ![世\|52](../../../../assets/images/japanese/kanjivg/04e16.svg) | **THẾ** | 5 | `せ・せい` | `よ` | 世話 (`せわ`), 世界 (`せかい`) |
+| **録** | ![録\|52](../../../../assets/images/japanese/kanjivg/09332.svg) | **LỤC** | 16 | `ろく` | - | 録音 (`ろくおん`), 録画 (`ろくが`), 記録 (`きろく`) |
 
 ---
 
@@ -195,6 +195,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第13課「いろいろな資料を展示してあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 354](../../../../local_oversized/irodori-elementary-2-full.pdf#page=354) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B13-03%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B13-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 先生は学生（　　）自分の意見を言わせました。
@@ -224,3 +232,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 118](./buoi-46.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 120 (Tổng ôn Tuần 20) →](./buoi-48.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -185,6 +185,14 @@ Tự đọc câu hỏi và chọn ngay đáp án trong **3 giây/câu**:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第17課「ホールの仕事について説明します」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 556](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=556) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 17 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B17-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 17 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B17-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Kiểm tra, Chốt sổ 100% N3 & Prompt AI luyện phản xạ 3 giây
 
 - [ ] **Cột mốc quan trọng:** Đã đi qua **100% Từ vựng, Kanji, Ngữ pháp, Đọc hiểu và 5 dạng Nghe hiểu JLPT N3**.

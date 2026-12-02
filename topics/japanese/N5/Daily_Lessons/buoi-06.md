@@ -186,6 +186,14 @@ Tick vào các nhóm lỗi bạn mắc phải hôm nay và chép cụ thể từ
 
 > **Cam kết từ Ngày 7 trở đi:** Đóng hoàn toàn cột Romaji trong mọi tài liệu, Flashcard và ứng dụng học tiếng Nhật. Mọi từ mới chỉ đọc trực tiếp từ **Hiragana / Katakana / Kanji có furigana**.
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第2課「すみません、よくわかりません」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 62](../../../../local_oversized/irodori-starter-full.pdf#page=62) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 2 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B02-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 2 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B02-02%5D_kiku2.mp3)
+
+---
+
 ---
 
 [← Ngày 5](./buoi-05.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 7 →](./buoi-07.md)

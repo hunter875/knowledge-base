@@ -85,12 +85,12 @@
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`人・父・母・子`)
 
-| Kanji | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **人** | **NHÂN** | ジン・ニン | ひと | người | 日本人（にほんじん）、一人（ひとり）、二人（ふたり）、人（ひと） |
-| **父** | **PHỤ** | フ | ちち | bố, cha | 父（ちち）、お父さん（おとうさん） |
-| **母** | **MẪU** | ボ | はは | mẹ | 母（はは）、お母さん（おかあさん） |
-| **子** | **TỬ** | シ・ス | こ | con, trẻ em | 子ども（こども）、男の子（おとこのこ）、女の子（おんなのこ） |
+| Kanji | Thứ tự nét | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **人** | ![人\|52](../../../../assets/images/japanese/kanjivg/04eba.svg) | **NHÂN** | ジン・ニン | ひと | người | 日本人（にほんじん）、一人（ひとり）、二人（ふたり）、人（ひと） |
+| **父** | ![父\|52](../../../../assets/images/japanese/kanjivg/07236.svg) | **PHỤ** | フ | ちち | bố, cha | 父（ちち）、お父さん（おとうさん） |
+| **母** | ![母\|52](../../../../assets/images/japanese/kanjivg/06bcd.svg) | **MẪU** | ボ | はは | mẹ | 母（はは）、お母さん（おかあさん） |
+| **子** | ![子\|52](../../../../assets/images/japanese/kanjivg/05b50.svg) | **TỬ** | シ・ス | こ | con, trẻ em | 子ども（こども）、男の子（おとこのこ）、女の子（おんなのこ） |
 
 ---
 
@@ -162,6 +162,14 @@ Bài làm của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第6課「チーズバーガーください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 159](../../../../local_oversized/irodori-starter-full.pdf#page=159) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B06-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 6 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B06-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc qua cổng:** Làm không mở tài liệu. Đạt **≥ 4/5 câu** để sang Ngày 20.
@@ -201,3 +209,4 @@ Bài làm của tôi:
 ---
 
 [← Ngày 18 (Tổng ôn Tuần 3)](./buoi-18.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 20 →](./buoi-20.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

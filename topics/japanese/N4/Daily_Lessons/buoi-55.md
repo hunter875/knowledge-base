@@ -100,6 +100,14 @@ Sau khi hết giờ, mở phần đáp án để chấm điểm thô và điền
 
 ---
 
+### 🎧 Audio Luyện Đề & Tổng ôn Nghe (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp thêm **Audio Bản ngữ** *Irodori Elementary 2* Bài 18 (`local_oversized/`).
+
+![Audio Đề thi thử N4 số 01 — AI TTS edge-tts](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-01.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 18 (Tổng ôn)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B18-03%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cập nhật Sổ Lỗi Sai & Prompt AI Phân tích Chuyên sâu (25p)
 
 - [ ] Ghi toàn bộ lỗi sai của Đề số 01 & 02 vào [Sổ Lỗi Sai N4](../11_Error_Log/error-log.md) theo đúng 4 nhãn ở Bước 3.

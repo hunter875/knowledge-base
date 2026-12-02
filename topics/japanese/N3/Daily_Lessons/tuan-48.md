@@ -131,6 +131,14 @@ Bắt đầu từ Tình huống số 1 ngay nhé!
 
 ---
 
+### 🎧 Audio Luyện Đề N3 & Nghe Công sở Bản ngữ (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp **Audio Bản ngữ** *Irodori Pre-Intermediate* 第18課「働かせていただければ、うれしいです」 ([PDF Trang 588](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=588)).
+
+![Audio Đề thi thử N3 số 04 — AI TTS edge-tts](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-04.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 18 (Công sở Nhật)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B18-01%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng Chốt Tuần 48 — 5 Câu "Tử huyệt" Nghe hiểu & Văn nói N3
 
 > **Quy định qua cổng:** Trả lời đúng **4/5 câu** trong dưới 3 phút.

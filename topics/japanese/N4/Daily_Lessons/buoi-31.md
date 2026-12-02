@@ -84,12 +84,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **試** | **THÍ** | `し` | `こころ.みる, ため.す` | Thử — 試験（しけん: kỳ thi）, 試す（ためす: thử nghiệm） |
-| **験** | **NGHIỆM** | `けん` | - | Kiểm nghiệm — 経験（けいけん: kinh nghiệm）, 実験（じっけん: thí nghiệm） |
-| **確** | **XÁC** | `かく` | `たし.か, たし.かめる` | Chắc chắn — 確認（かくにん: xác nhận）, 確かめる（たしかめる: kiểm chứng） |
-| **発** | **PHÁT** | `はつ, ほつ` | - | Phát ra — 出発（しゅっぱつ: xuất phát）, 発音（はつおん: phát âm） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **試** | ![試\|52](../../../../assets/images/japanese/kanjivg/08a66.svg) | **THÍ** | `し` | `こころ.みる, ため.す` | Thử — 試験（しけん: kỳ thi）, 試す（ためす: thử nghiệm） |
+| **験** | ![験\|52](../../../../assets/images/japanese/kanjivg/09a13.svg) | **NGHIỆM** | `けん` | - | Kiểm nghiệm — 経験（けいけん: kinh nghiệm）, 実験（じっけん: thí nghiệm） |
+| **確** | ![確\|52](../../../../assets/images/japanese/kanjivg/078ba.svg) | **XÁC** | `かく` | `たし.か, たし.かめる` | Chắc chắn — 確認（かくにん: xác nhận）, 確かめる（たしかめる: kiểm chứng） |
+| **発** | ![発\|52](../../../../assets/images/japanese/kanjivg/0767a.svg) | **PHÁT** | `はつ, ほつ` | - | Phát ra — 出発（しゅっぱつ: xuất phát）, 発音（はつおん: phát âm） |
 
 ---
 
@@ -169,6 +169,14 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第1課「先週、日本に来たばかりです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 44](../../../../local_oversized/irodori-elementary-2-full.pdf#page=44) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B01-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B01-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Chọn đáp án đúng nhất cho mỗi câu sau:
@@ -198,3 +206,4 @@ Chọn đáp án đúng nhất cho mỗi câu sau:
 ---
 
 [← Ngày 102 (Tổng ôn Tuần 17)](./buoi-30.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 104 →](./buoi-32.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

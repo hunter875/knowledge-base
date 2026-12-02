@@ -84,12 +84,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **計** | **KẾ** | `けい` | `はか.る` | Tính toán, kế hoạch — 計算（けいさん: tính toán）, 計画（けいかく: kế hoạch）, 時計（とけい: đồng hồ） |
-| **算** | **TOÁN** | `さん` | - | Tính toán — 計算（けいさん: tính toán）, 予算（よさん: dự toán/ngân sách） |
-| **貯** | **TRỮ** | `ちょ` | `た.める` | Tích trữ — 貯金（ちょきん: tiết kiệm tiền） |
-| **費** | **PHÍ** | `ひ` | `つい.やす` | Chi phí — 費用（ひよう: chi phí）, 食費（しょくひ: tiền ăn） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **計** | ![計\|52](../../../../assets/images/japanese/kanjivg/08a08.svg) | **KẾ** | `けい` | `はか.る` | Tính toán, kế hoạch — 計算（けいさん: tính toán）, 計画（けいかく: kế hoạch）, 時計（とけい: đồng hồ） |
+| **算** | ![算\|52](../../../../assets/images/japanese/kanjivg/07b97.svg) | **TOÁN** | `さん` | - | Tính toán — 計算（けいさん: tính toán）, 予算（よさん: dự toán/ngân sách） |
+| **貯** | ![貯\|52](../../../../assets/images/japanese/kanjivg/08caf.svg) | **TRỮ** | `ちょ` | `た.める` | Tích trữ — 貯金（ちょきん: tiết kiệm tiền） |
+| **費** | ![費\|52](../../../../assets/images/japanese/kanjivg/08cbb.svg) | **PHÍ** | `ひ` | `つい.やす` | Chi phí — 費用（ひよう: chi phí）, 食費（しょくひ: tiền ăn） |
 
 ---
 
@@ -168,6 +168,14 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第4課「しょうゆをつけないで食べてください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 113](../../../../local_oversized/irodori-elementary-2-full.pdf#page=113) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 4 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B04-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 4 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B04-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. この 辞書は 漢字を （　　） のに とても 役に 立ちます。
@@ -195,3 +203,4 @@ Hãy chấm 6 câu tiếng Nhật mình viết dưới đây:
 ---
 
 [← Ngày 106](./buoi-34.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 108 (Tổng ôn Tuần 18) →](./buoi-36.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

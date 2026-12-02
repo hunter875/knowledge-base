@@ -93,12 +93,12 @@
 
 ### 2.3. Kanji mục tiêu buổi học
 
-| Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| **登** | **ĐĂNG** | 12 | `とう` | `のぼ.る` | 登る (`のぼる`: leo), 登山 (`とざん`: việc leo núi) |
-| **泊** | **BẠC** | 8 | `はく` | `と.まる` | 泊まる (`とまる`: trọ lại), 宿泊 (`しゅくはく`: lưu trú) |
-| **強** | **CƯỜNG** | 11 | `きょう` | `つよ.い` | 強い (`つよい`: mạnh), 勉強 (`べんきょう`: học tập) |
-| **弱** | **NHƯỢC** | 10 | `じゃく` | `よわ.い` | 弱い (`よわい`: yếu), 弱点 (`じゃくてん`: điểm yếu) |
+| Kanji | Thứ tự nét | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :---: | :---: | :--- | :--- | :--- |
+| **登** | ![登\|52](../../../../assets/images/japanese/kanjivg/0767b.svg) | **ĐĂNG** | 12 | `とう` | `のぼ.る` | 登る (`のぼる`: leo), 登山 (`とざん`: việc leo núi) |
+| **泊** | ![泊\|52](../../../../assets/images/japanese/kanjivg/06cca.svg) | **BẠC** | 8 | `はく` | `と.まる` | 泊まる (`とまる`: trọ lại), 宿泊 (`しゅくはく`: lưu trú) |
+| **強** | ![強\|52](../../../../assets/images/japanese/kanjivg/05f37.svg) | **CƯỜNG** | 11 | `きょう` | `つよ.い` | 強い (`つよい`: mạnh), 勉強 (`べんきょう`: học tập) |
+| **弱** | ![弱\|52](../../../../assets/images/japanese/kanjivg/05f31.svg) | **NHƯỢC** | 10 | `じゃく` | `よわ.い` | 弱い (`よわい`: yếu), 弱点 (`じゃくてん`: điểm yếu) |
 
 ---
 
@@ -172,6 +172,14 @@ Bài làm của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第13課「このバスは空港に行きますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 336](../../../../local_oversized/irodori-starter-full.pdf#page=336) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B13-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B13-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. わたしは一度（いちど）も雪（ゆき）を（　　）ことがありません。
@@ -200,3 +208,4 @@ Bài làm của mình:
 ---
 
 [← Ngày 42 (Tổng ôn Tuần 7)](./buoi-42.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 44 →](./buoi-44.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

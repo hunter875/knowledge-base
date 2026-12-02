@@ -85,16 +85,16 @@
 
 ### 2.2. Bảng tổng ôn 8 Kanji trọng tâm Tuần 9 (`買・売・読・書・聞・出・歩・動`)
 
-| Kanji | Hán Việt | Đọc Kun / On chính | Từ ghép dễ gặp trong đề JLPT N5 |
-|---|---|---|---|
-| **買** | **MÃI** | か(う) / バイ | 買う (かう), 買い物 (かいもの) |
-| **売** | **MẠI** | う(る) / バイ | 売る (うる), 売り場 (うりば) |
-| **読** | **ĐỘC** | よ(む) / ドク | 読む (よむ), 読書 (どくしょ) |
-| **書** | **THƯ** | か(く) / ショ | 書く (かく), 辞書 (じしょ), 図書館 (としょかん) |
-| **聞** | **VĂN** | き(く) / ブン | 聞く (きく), 新聞 (しんぶん) |
-| **出** | **XUẤT** | で(る) / シュツ | 出る (でる), 出口 (でぐち) |
-| **歩** | **BỘ** | ある(く) / ホ | 歩く (あるく), 散歩 (さんぽ) |
-| **動** | **ĐỘNG** | うご(く) / ドウ | 動く (うごく), 動物 (どうぶつ), 運動 (うんどう) |
+| Kanji | Thứ tự nét | Hán Việt | Đọc Kun / On chính | Từ ghép dễ gặp trong đề JLPT N5 |
+| --- | :---: | --- | --- | --- |
+| **買** | ![買\|52](../../../../assets/images/japanese/kanjivg/08cb7.svg) | **MÃI** | か(う) / バイ | 買う (かう), 買い物 (かいもの) |
+| **売** | ![売\|52](../../../../assets/images/japanese/kanjivg/058f2.svg) | **MẠI** | う(る) / バイ | 売る (うる), 売り場 (うりば) |
+| **読** | ![読\|52](../../../../assets/images/japanese/kanjivg/08aad.svg) | **ĐỘC** | よ(む) / ドク | 読む (よむ), 読書 (どくしょ) |
+| **書** | ![書\|52](../../../../assets/images/japanese/kanjivg/066f8.svg) | **THƯ** | か(く) / ショ | 書く (かく), 辞書 (じしょ), 図書館 (としょかん) |
+| **聞** | ![聞\|52](../../../../assets/images/japanese/kanjivg/0805e.svg) | **VĂN** | き(く) / ブン | 聞く (きく), 新聞 (しんぶん) |
+| **出** | ![出\|52](../../../../assets/images/japanese/kanjivg/051fa.svg) | **XUẤT** | で(る) / シュツ | 出る (でる), 出口 (でぐち) |
+| **歩** | ![歩\|52](../../../../assets/images/japanese/kanjivg/06b69.svg) | **BỘ** | ある(く) / ホ | 歩く (あるく), 散歩 (さんぽ) |
+| **動** | ![動\|52](../../../../assets/images/japanese/kanjivg/052d5.svg) | **ĐỘNG** | うご(く) / ドウ | 動く (うごく), 動物 (どうぶつ), 運動 (うんどう) |
 
 ---
 
@@ -166,6 +166,14 @@ Hãy chấm đoạn văn ngắn dưới đây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第16課「これ、いくらですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 422](../../../../local_oversized/irodori-starter-full.pdf#page=422) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B16-07%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B16-08%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Kiểm tra cuối tuần Bài 22–24 (15p)
 
 > **Quy tắc chốt tuần:** Đạt từ **4/5 câu** trở lên mới sang Bài 25 (Ngày 55). Sai câu nào ôn lại đúng bài đó 10 phút!
@@ -195,3 +203,4 @@ Hãy chấm đoạn văn ngắn dưới đây của mình:
 ---
 
 [← Ngày 53](./buoi-53.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 55 →](./buoi-55.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

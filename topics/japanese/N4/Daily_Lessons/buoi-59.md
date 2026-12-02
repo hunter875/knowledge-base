@@ -97,6 +97,14 @@ Hãy trung thực tự đánh giá bản thân theo **10 tiêu chí vàng** dư�
 
 ---
 
+### 🎧 Audio Luyện Đề & Tổng ôn Nghe (Obsidian Offline)
+> **Phân biệt nguồn:** Audio đề thi thử là **AI TTS (`edge-tts`)** (có sẵn trong Git); kết hợp thêm **Audio Bản ngữ** *Irodori Elementary 2* Bài 18 (`local_oversized/`).
+
+![Audio Đề thi thử N4 số 05 — AI TTS edge-tts](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-05.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 18 (Tổng ôn)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B18-03%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Chấm thi cùng Hội đồng Giám khảo AI & Lễ Mở khóa Lộ trình N3! (30p)
 
 Sử dụng Prompt dưới đây để **Hội đồng Giám khảo AI** chấm điểm chính thức 3 phần thi đầu ra (Độc thoại + Hội thoại + Viết) của bạn:

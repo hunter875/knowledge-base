@@ -99,12 +99,12 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`北・南・東・西` — 4 Phương hướng đi đường)
 
-| Kanji | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
-|---|---|---|---|---|
-| **北** | **BẮC** | ホク | きた | phía Bắc — **北口**（きたぐち: cửa Bắc）, **北海道**（ほっかいどう: Hokkaido） |
-| **南** | **NAM** | ナン | みなみ | phía Nam — **南口**（みなみぐち: cửa Nam） |
-| **東** | **ĐÔNG** | トウ | ひがし | phía Đông — **東口**（ひがしぐち: cửa Đông）, **東京**（とうきょう: Tokyo） |
-| **西** | **TÂY** | セイ・サイ | にし | phía Tây — **西口**（にしぐち: cửa Tây） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音) | Âm Kun (訓) | Nghĩa & Từ ghép N5 bắt buộc thuộc |
+| --- | :---: | --- | --- | --- | --- |
+| **北** | ![北\|52](../../../../assets/images/japanese/kanjivg/05317.svg) | **BẮC** | ホク | きた | phía Bắc — **北口**（きたぐち: cửa Bắc）, **北海道**（ほっかいどう: Hokkaido） |
+| **南** | ![南\|52](../../../../assets/images/japanese/kanjivg/05357.svg) | **NAM** | ナン | みなみ | phía Nam — **南口**（みなみぐち: cửa Nam） |
+| **東** | ![東\|52](../../../../assets/images/japanese/kanjivg/06771.svg) | **ĐÔNG** | トウ | ひがし | phía Đông — **東口**（ひがしぐち: cửa Đông）, **東京**（とうきょう: Tokyo） |
+| **西** | ![西\|52](../../../../assets/images/japanese/kanjivg/0897f.svg) | **TÂY** | セイ・サイ | にし | phía Tây — **西口**（にしぐち: cửa Tây） |
 
 ---
 
@@ -177,6 +177,14 @@ Dưới đây là bản chép bài nói 60 giây của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第12課「いっしょに飲みに行きませんか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 311](../../../../local_oversized/irodori-starter-full.pdf#page=311) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 12 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B12-05%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 12 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B12-06%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Chọn cặp trợ từ đúng: `あの ひとは せ（　） たかくて、め（　） おおきいです。`
@@ -204,3 +212,4 @@ Dưới đây là bản chép bài nói 60 giây của mình:
 ---
 
 [← Ngày 37](./buoi-37.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 39 →](./buoi-39.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

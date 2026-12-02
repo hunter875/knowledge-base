@@ -72,23 +72,23 @@
 
 ### 3.1. 15 Từ vựng Đồ vật Chuẩn Minna Bài 2
 
-| STT | Từ vựng | Kanji (nếu có) | Nghĩa tiếng Việt | Câu ví dụ thực chiến |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **ほん** | 本 | sách | これは 日本語の **本**です。*(Đây là sách tiếng Nhật.)* |
-| 2 | **じしょ** | 辞書 | từ điển | それは 英語の **じしょ**ですか。*(Đó có phải là từ điển tiếng Anh không?)* |
-| 3 | **ざっし** | 雑誌 | tạp chí | あれは カメラの **ざっし**です。*(Kia là tạp chí về máy ảnh.)* |
-| 4 | **しんぶん** | 新聞 | báo (giấy) | これは 日本の **しんぶん**です。*(Đây là báo Nhật Bản.)* |
-| 5 | **ノート** | — | vở ghi chép | その **ノート**は わたしのです。*(Quyển vở đó là của tôi.)* |
-| 6 | **てちょう** | 手帳 | sổ tay | これは 先生の **てちょう**です。*(Đây là sổ tay của giáo viên.)* |
-| 7 | **めいし** | 名刺 | danh thiếp | それは 社長の **めいし**ですか。*(Đó là danh thiếp của giám đốc phải không?)* |
-| 8 | **カード** | — | thẻ (card) | これは テレホン**カード**です。*(Đây là thẻ điện thoại.)* |
-| 9 | **えんぴつ** | 鉛筆 | bút chì | それは **えんぴつ**ですか、ペンですか。*(Đó là bút chì hay bút mực?)* |
-| 10 | **ボールペン** | — | bút bi | この **ボールペン**は わたしのです。*(Cây bút bi này là của tôi.)* |
-| 11 | **かぎ** | 鍵 | chìa khóa | あの **かぎ**は だれのですか。*(Chiếc chìa khóa kia là của ai vậy?)* |
-| 12 | **とけい** | 時計 | đồng hồ | これは わたしの **とけい**です。*(Đây là đồng hồ của tôi.)* |
-| 13 | **かさ** | 傘 | ô, dù | その **かさ**は ランさんのですか。*(Chiếc ô đó là của chị Lan phải không?)* |
-| 14 | **かばん** | 鞄 | cặp sách, túi xách | あの **かばん**は ミラーさんのです。*(Chiếc cặp kia là của anh Miller.)* |
-| 15 | **パソコン** | — | máy tính cá nhân (PC) | これは 会社の **パソコン**です。*(Đây là máy tính của công ty.)* |
+| STT | Từ vựng | Kanji (nếu có) | Thứ tự nét | Nghĩa tiếng Việt | Câu ví dụ thực chiến |
+| :---: | :--- | :--- | :---: | :--- | :--- |
+| 1 | **ほん** | 本 | ![本\|52](../../../../assets/images/japanese/kanjivg/0672c.svg) | sách | これは 日本語の **本**です。*(Đây là sách tiếng Nhật.)* |
+| 2 | **じしょ** | 辞書 | ![辞\|52](../../../../assets/images/japanese/kanjivg/08f9e.svg) | từ điển | それは 英語の **じしょ**ですか。*(Đó có phải là từ điển tiếng Anh không?)* |
+| 3 | **ざっし** | 雑誌 | ![雑\|52](../../../../assets/images/japanese/kanjivg/096d1.svg) | tạp chí | あれは カメラの **ざっし**です。*(Kia là tạp chí về máy ảnh.)* |
+| 4 | **しんぶん** | 新聞 | ![新\|52](../../../../assets/images/japanese/kanjivg/065b0.svg) | báo (giấy) | これは 日本の **しんぶん**です。*(Đây là báo Nhật Bản.)* |
+| 5 | **ノート** | — | — | vở ghi chép | その **ノート**は わたしのです。*(Quyển vở đó là của tôi.)* |
+| 6 | **てちょう** | 手帳 | ![手\|52](../../../../assets/images/japanese/kanjivg/0624b.svg) | sổ tay | これは 先生の **てちょう**です。*(Đây là sổ tay của giáo viên.)* |
+| 7 | **めいし** | 名刺 | ![名\|52](../../../../assets/images/japanese/kanjivg/0540d.svg) | danh thiếp | それは 社長の **めいし**ですか。*(Đó là danh thiếp của giám đốc phải không?)* |
+| 8 | **カード** | — | — | thẻ (card) | これは テレホン**カード**です。*(Đây là thẻ điện thoại.)* |
+| 9 | **えんぴつ** | 鉛筆 | — | bút chì | それは **えんぴつ**ですか、ペンですか。*(Đó là bút chì hay bút mực?)* |
+| 10 | **ボールペン** | — | — | bút bi | この **ボールペン**は わたしのです。*(Cây bút bi này là của tôi.)* |
+| 11 | **かぎ** | 鍵 | — | chìa khóa | あの **かぎ**は だれのですか。*(Chiếc chìa khóa kia là của ai vậy?)* |
+| 12 | **とけい** | 時計 | ![時\|52](../../../../assets/images/japanese/kanjivg/06642.svg) | đồng hồ | これは わたしの **とけい**です。*(Đây là đồng hồ của tôi.)* |
+| 13 | **かさ** | 傘 | — | ô, dù | その **かさ**は ランさんのですか。*(Chiếc ô đó là của chị Lan phải không?)* |
+| 14 | **かばん** | 鞄 | — | cặp sách, túi xách | あの **かばん**は ミラーさんのです。*(Chiếc cặp kia là của anh Miller.)* |
+| 15 | **パソコン** | — | — | máy tính cá nhân (PC) | これは 会社の **パソコン**です。*(Đây là máy tính của công ty.)* |
 
 > **Mẹo nhớ nhanh:** Nhóm các từ theo **cụm tình huống trên bàn làm việc**:
 > - *Đọc & Viết:* `ほん・じしょ・ざっし・しんぶん` — `ノート・てちょう・えんぴつ・ボールペン`
@@ -98,11 +98,11 @@
 
 ### 3.2. 3 Kanji Của Ngày: `四・五・六`
 
-| Kanji | Hán Việt | Âm On (音読み) | Âm Kun (訓読み) | Nghĩa | Từ ghép bắt buộc thuộc |
-| :---: | :---: | :--- | :--- | :--- | :--- |
-| **四** | **TỨ** | **シ** | **よ、よっ(つ)、よん** | số 4 | **四月** (`しがつ`: tháng 4), **四時** (`よじ`: 4 giờ), **四日** (`よっか`: mùng 4), **四つ** (`よっつ`: 4 cái) |
-| **五** | **NGŨ** | **ゴ** | **いつ、いつ(つ)** | số 5 | **五月** (`ごがつ`: tháng 5), **五日** (`いつか`: mùng 5), **五時** (`ごじ`: 5 giờ), **五つ** (`いつつ`: 5 cái) |
-| **六** | **LỤC** | **ロク** | **む、むっ(つ)、むい** | số 6 | **六月** (`ろくがつ`: tháng 6), **六時** (`ろくじ`: 6 giờ), **六日** (`むいか`: mùng 6), **六つ** (`むっつ`: 6 cái) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音読み) | Âm Kun (訓読み) | Nghĩa | Từ ghép bắt buộc thuộc |
+| :---: | :---: | :---: | :--- | :--- | :--- | :--- |
+| **四** | ![四\|52](../../../../assets/images/japanese/kanjivg/056db.svg) | **TỨ** | **シ** | **よ、よっ(つ)、よん** | số 4 | **四月** (`しがつ`: tháng 4), **四時** (`よじ`: 4 giờ), **四日** (`よっか`: mùng 4), **四つ** (`よっつ`: 4 cái) |
+| **五** | ![五\|52](../../../../assets/images/japanese/kanjivg/04e94.svg) | **NGŨ** | **ゴ** | **いつ、いつ(つ)** | số 5 | **五月** (`ごがつ`: tháng 5), **五日** (`いつか`: mùng 5), **五時** (`ごじ`: 5 giờ), **五つ** (`いつつ`: 5 cái) |
+| **六** | ![六\|52](../../../../assets/images/japanese/kanjivg/0516d.svg) | **LỤC** | **ロク** | **む、むっ(つ)、むい** | số 6 | **六月** (`ろくがつ`: tháng 6), **六時** (`ろくじ`: 6 giờ), **六日** (`むいか`: mùng 6), **六つ** (`むっつ`: 6 cái) |
 
 > [!WARNING]
 > **Bẫy phát âm cực hay ra thi N5:**
@@ -234,6 +234,14 @@ Dùng khi đưa ra 2 (hoặc nhiều) phương án để người nghe chọn m�
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第3課「よろしくお願いします」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 81](../../../../local_oversized/irodori-starter-full.pdf#page=81) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 3 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B03-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 3 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B03-02%5D_kiku2.mp3)
+
+---
+
 ## 6. Mini-Test 5 Câu (Kiểm tra nhanh cuối buổi)
 
 > Tự làm cả 5 câu trong 5 phút rồi mới kiểm tra đáp án.
@@ -281,3 +289,4 @@ Dùng khi đưa ra 2 (hoặc nhiều) phương án để người nghe chọn m�
 ---
 
 [← Ngày 8](./buoi-08.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 10 →](./buoi-10.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

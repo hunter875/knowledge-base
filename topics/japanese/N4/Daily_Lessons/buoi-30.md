@@ -96,12 +96,12 @@
 
 ### C. Ôn 4 Kanji trọng tâm Tuần 17
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **建** | ケン / た（てる） | **KIẾN** | Xây dựng | 建てる（たてる）、建物（たてもの） |
-| **忘** | ボウ / わす（れる） | **VONG** | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
-| **感** | カン | **CẢM** | Cảm giác | 感動（かんどう）、感想（かんそう） |
-| **遅** | チ / おく（れる）・おそ（い） | **TRÌ** | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **建** | ![建\|52](../../../../assets/images/japanese/kanjivg/05efa.svg) | ケン / た（てる） | **KIẾN** | Xây dựng | 建てる（たてる）、建物（たてもの） |
+| **忘** | ![忘\|52](../../../../assets/images/japanese/kanjivg/05fd8.svg) | ボウ / わす（れる） | **VONG** | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
+| **感** | ![感\|52](../../../../assets/images/japanese/kanjivg/0611f.svg) | カン | **CẢM** | Cảm giác | 感動（かんどう）、感想（かんそう） |
+| **遅** | ![遅\|52](../../../../assets/images/japanese/kanjivg/09045.svg) | チ / おく（れる）・おそ（い） | **TRÌ** | Muộn, chậm | 遅刻（ちこく）、遅れる（おくれる） |
 
 ---
 
@@ -178,6 +178,14 @@ Hãy chấm bài và phản hồi giúp tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第18課「何かプレゼントをあげませんか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 377 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=377) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 18 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B18-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 18 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B18-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt Tuần 17 — Mini-Test 5 câu (15p)
 
 1. 昨日、犬に手を（　　　）、病院へ行きました。
@@ -205,3 +213,4 @@ Hãy chấm bài và phản hồi giúp tôi:
 ---
 
 [← Ngày 101](./buoi-29.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 103 →](./buoi-31.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -163,6 +163,14 @@ Bạn là giáo viên tiếng Nhật N5 kỹ tính. Tôi vừa tự đặt 20 c�
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第6課「チーズバーガーください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 159](../../../../local_oversized/irodori-starter-full.pdf#page=159) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B06-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 6 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B06-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 > **Quy tắc qua cổng:** Đạt **≥ 4/5 câu** (không mở sách) để sang Bài 8 (Tính từ) ở Ngày 21.

@@ -84,12 +84,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
-| :---: | :---: | :--- | :--- | :--- |
-| **季** | **QUÍ** | `き` | - | Mùa — 季節（きせつ: mùa）, 四季（しき: bốn mùa） |
-| **節** | **TIẾT** | `せつ, せち` | `ふし` | Tiết khí, dịp — 季節（きせつ: mùa）, 調節（ちょうせつ: điều chỉnh） |
-| **優** | **ƯU** | `ゆう` | `やさ.しい, すぐ.れる` | Dịu dàng, ưu tú — 優しい（やさしい: hiền lành）, 優秀（ゆうしゅう: ưu tú） |
-| **厳** | **NGHIÊM** | `げん, ごん` | `きび.しい, おごそ.か` | Nghiêm khắc — 厳しい（きびしい: nghiêm khắc） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **季** | ![季\|52](../../../../assets/images/japanese/kanjivg/05b63.svg) | **QUÍ** | `き` | - | Mùa — 季節（きせつ: mùa）, 四季（しき: bốn mùa） |
+| **節** | ![節\|52](../../../../assets/images/japanese/kanjivg/07bc0.svg) | **TIẾT** | `せつ, せち` | `ふし` | Tiết khí, dịp — 季節（きせつ: mùa）, 調節（ちょうせつ: điều chỉnh） |
+| **優** | ![優\|52](../../../../assets/images/japanese/kanjivg/0512a.svg) | **ƯU** | `ゆう` | `やさ.しい, すぐ.れる` | Dịu dàng, ưu tú — 優しい（やさしい: hiền lành）, 優秀（ゆうしゅう: ưu tú） |
+| **厳** | ![厳\|52](../../../../assets/images/japanese/kanjivg/053b3.svg) | **NGHIÊM** | `げん, ごん` | `きび.しい, おごそ.か` | Nghiêm khắc — 厳しい（きびしい: nghiêm khắc） |
 
 ---
 
@@ -163,6 +163,14 @@ Hãy chấm đoạn văn miêu tả bức ảnh / quán ăn mình viết bên d�
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第6課「いろいろなところに行けて、よかったです」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 170](../../../../local_oversized/irodori-elementary-2-full.pdf#page=170) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B06-01%5D_kaiwa.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 6 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B06-05%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. この テストは あまり （　　）ですね。
@@ -190,3 +198,4 @@ Hãy chấm đoạn văn miêu tả bức ảnh / quán ăn mình viết bên d�
 ---
 
 [← Ngày 109](./buoi-37.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 111 →](./buoi-39.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -88,12 +88,12 @@
 
 ### 2.3. Kanji mục tiêu buổi học
 
-| Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :---: | :---: | :--- | :--- | :--- |
-| **洗** | **TẨY** | 9 | `せん` | `あら.う` | 洗う (`あらう`: rửa), 洗濯 (`せんたく`: giặt giũ) |
-| **歌** | **CA** | 14 | `か` | `うた`, `うた.う` | 歌 (`うた`: bài hát), 歌う (`うたう`: hát) |
-| **運** | **VẬN** | 12 | `うん` | `はこ.ぶ` | 運転 (`うんてん`: lái xe), 運動 (`うんどう`: vận động) |
-| **転** | **CHUYỂN** | 11 | `てん` | `ころ.ぶ` | 運転 (`うんてん`: lái xe), 自転車 (`じてんしゃ`: xe đạp) |
+| Kanji | Thứ tự nét | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :---: | :---: | :--- | :--- | :--- |
+| **洗** | ![洗\|52](../../../../assets/images/japanese/kanjivg/06d17.svg) | **TẨY** | 9 | `せん` | `あら.う` | 洗う (`あらう`: rửa), 洗濯 (`せんたく`: giặt giũ) |
+| **歌** | ![歌\|52](../../../../assets/images/japanese/kanjivg/06b4c.svg) | **CA** | 14 | `か` | `うた`, `うた.う` | 歌 (`うた`: bài hát), 歌う (`うたう`: hát) |
+| **運** | ![運\|52](../../../../assets/images/japanese/kanjivg/0904b.svg) | **VẬN** | 12 | `うん` | `はこ.ぶ` | 運転 (`うんてん`: lái xe), 運動 (`うんどう`: vận động) |
+| **転** | ![転\|52](../../../../assets/images/japanese/kanjivg/08ee2.svg) | **CHUYỂN** | 11 | `てん` | `ころ.ぶ` | 運転 (`うんてん`: lái xe), 自転車 (`じてんしゃ`: xe đạp) |
 
 ---
 
@@ -167,6 +167,14 @@ Bài viết của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第13課「このバスは空港に行きますか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 336](../../../../local_oversized/irodori-starter-full.pdf#page=336) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B13-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B13-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Thể từ điển của `来（き）ます` là gì?
@@ -193,3 +201,4 @@ Bài viết của mình:
 ---
 
 [← Ngày 40](./buoi-40.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 42 (Tổng ôn Tuần 7) →](./buoi-42.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

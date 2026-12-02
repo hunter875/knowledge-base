@@ -80,12 +80,12 @@
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| **続** | **TỤC** | `ぞく` | `つづく・つづける` | 続ける（つづける）*(tiếp tục)* · 続く（つづく）*(tiếp diễn)* |
-| **受** | **THỤ** | `じゅ` | `うける` | 受ける（うける）*(thi, nhận)* · 受付（うけつけ）*(quầy lễ tân)* |
-| **試** | **THÍ** | `し` | `ためす・こころみる` | 試験（しけん）*(kỳ thi)* · 試合（しあい）*(trận đấu)* |
-| **験** | **NGHIỆM** | `けん` | `-` | 試験（しけん）*(kỳ thi)* · 経験（けいけん）*(kinh nghiệm)* |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **続** | ![続\|52](../../../../assets/images/japanese/kanjivg/07d9a.svg) | **TỤC** | `ぞく` | `つづく・つづける` | 続ける（つづける）*(tiếp tục)* · 続く（つづく）*(tiếp diễn)* |
+| **受** | ![受\|52](../../../../assets/images/japanese/kanjivg/053d7.svg) | **THỤ** | `じゅ` | `うける` | 受ける（うける）*(thi, nhận)* · 受付（うけつけ）*(quầy lễ tân)* |
+| **試** | ![試\|52](../../../../assets/images/japanese/kanjivg/08a66.svg) | **THÍ** | `し` | `ためす・こころみる` | 試験（しけん）*(kỳ thi)* · 試合（しあい）*(trận đấu)* |
+| **験** | ![験\|52](../../../../assets/images/japanese/kanjivg/09a13.svg) | **NGHIỆM** | `けん` | `-` | 試験（しけん）*(kỳ thi)* · 経験（けいけん）*(kinh nghiệm)* |
 
 ---
 
@@ -163,6 +163,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第8課「野球、したことありますか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 161 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=161) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 8 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B08-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 8 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B08-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. いつか日本（にほん）で働（はたら）いて（　　）と思（おも）っています。
@@ -190,3 +198,4 @@ Bài viết của tôi:
 ---
 
 [← Ngày 84 (Tổng ôn Tuần 14)](./buoi-12.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 86 →](./buoi-14.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

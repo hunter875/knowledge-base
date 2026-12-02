@@ -85,12 +85,12 @@
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **春** | シュン / はる | **XUÂN** | Mùa xuân | 春休み（はるやすみ）、青春（せいしゅん） |
-| **夏** | カ / なつ | **HẠ** | Mùa hạ | 夏休み（なつやすみ）、真夏（まなつ） |
-| **秋** | シュウ / あき | **THU** | Mùa thu | 秋風（あきかぜ）、今秋（こんしゅう） |
-| **冬** | トウ / ふゆ | **ĐÔNG** | Mùa đông | 冬休み（ふゆやすみ）、真冬（まふゆ） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **春** | ![春\|52](../../../../assets/images/japanese/kanjivg/06625.svg) | シュン / はる | **XUÂN** | Mùa xuân | 春休み（はるやすみ）、青春（せいしゅん） |
+| **夏** | ![夏\|52](../../../../assets/images/japanese/kanjivg/0590f.svg) | カ / なつ | **HẠ** | Mùa hạ | 夏休み（なつやすみ）、真夏（まなつ） |
+| **秋** | ![秋\|52](../../../../assets/images/japanese/kanjivg/079cb.svg) | シュウ / あき | **THU** | Mùa thu | 秋風（あきかぜ）、今秋（こんしゅう） |
+| **冬** | ![冬\|52](../../../../assets/images/japanese/kanjivg/051ac.svg) | トウ / ふゆ | **ĐÔNG** | Mùa đông | 冬休み（ふゆやすみ）、真冬（まふゆ） |
 
 ---
 
@@ -176,6 +176,14 @@ Yêu cầu chấm:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第13課「あと10分ぐらいで終わりそうです」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 267 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=267) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 13 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B13-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 13 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B13-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Chọn đáp án đúng nhất cho mỗi câu sau:
@@ -205,3 +213,4 @@ Chọn đáp án đúng nhất cho mỗi câu sau:
 ---
 
 [← Ngày 92](./buoi-20.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 94 →](./buoi-22.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

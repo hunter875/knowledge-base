@@ -81,12 +81,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **住** | **TRÚ** | ジュウ | す(む) | 住所(じゅうしょ) (địa chỉ), 住(す)む (sống) |
-| **転** | **CHUYỂN** | テン | ころ(がる) | 自転車(じてんしゃ) (xe đạp), 運転(うんてん) (lái xe) |
-| **運** | **VẬN** | ウン | はこ(ぶ) | 運動(うんどう) (vận động), 運転(うんてん) (lái xe), 運(はこ)ぶ (vận chuyển) |
-| **動** | **ĐỘNG** | ドウ | うご(く) | 運動会(うんどうかい) (hội thao), 動物(どうぶつ) (động vật), 動(うご)く (chuyển động) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **住** | ![住\|52](../../../../assets/images/japanese/kanjivg/04f4f.svg) | **TRÚ** | ジュウ | す(む) | 住所(じゅうしょ) (địa chỉ), 住(す)む (sống) |
+| **転** | ![転\|52](../../../../assets/images/japanese/kanjivg/08ee2.svg) | **CHUYỂN** | テン | ころ(がる) | 自転車(じてんしゃ) (xe đạp), 運転(うんてん) (lái xe) |
+| **運** | ![運\|52](../../../../assets/images/japanese/kanjivg/0904b.svg) | **VẬN** | ウン | はこ(ぶ) | 運動(うんどう) (vận động), 運転(うんてん) (lái xe), 運(はこ)ぶ (vận chuyển) |
+| **動** | ![動\|52](../../../../assets/images/japanese/kanjivg/052d5.svg) | **ĐỘNG** | ドウ | うご(く) | 運動会(うんどうかい) (hội thao), 動物(どうぶつ) (động vật), 動(うご)く (chuyển động) |
 
 ---
 
@@ -190,3 +190,4 @@ Tin nhắn của tôi: [Dán tin nhắn vào đây]
 ---
 
 [← Ngày 74](./buoi-02.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 76 →](./buoi-04.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

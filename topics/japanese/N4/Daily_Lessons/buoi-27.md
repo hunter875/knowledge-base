@@ -80,12 +80,12 @@
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
-| :---: | --- | --- | --- | --- |
-| **育** | イク / そだ（てる・つ） | **DỤC** | Nuôi dưỡng, giáo dục | 育てる（そだてる）、教育（きょういく） |
-| **運** | ウン / はこ（ぶ） | **VẬN** | Vận chuyển, vận mệnh | 運ぶ（はこぶ）、運動（うんどう） |
-| **院** | イン | **VIỆN** | Viện (bệnh viện, học viện) | 入院（にゅういん）、退院（たいいん） |
-| **忘** | ボウ / わす（れる） | **VONG** | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
+| Kanji | Thứ tự nét | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
+| :---: | :---: | --- | --- | --- | --- |
+| **育** | ![育\|52](../../../../assets/images/japanese/kanjivg/080b2.svg) | イク / そだ（てる・つ） | **DỤC** | Nuôi dưỡng, giáo dục | 育てる（そだてる）、教育（きょういく） |
+| **運** | ![運\|52](../../../../assets/images/japanese/kanjivg/0904b.svg) | ウン / はこ（ぶ） | **VẬN** | Vận chuyển, vận mệnh | 運ぶ（はこぶ）、運動（うんどう） |
+| **院** | ![院\|52](../../../../assets/images/japanese/kanjivg/09662.svg) | イン | **VIỆN** | Viện (bệnh viện, học viện) | 入院（にゅういん）、退院（たいいん） |
+| **忘** | ![忘\|52](../../../../assets/images/japanese/kanjivg/05fd8.svg) | ボウ / わす（れる） | **VONG** | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
 
 ---
 
@@ -167,6 +167,14 @@ Yêu cầu chấm:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第16課「食べすぎないようにしています」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 337 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=337) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 16 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B16-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 16 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B16-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. 外国語で手紙を書く（　　　）大変です。
@@ -194,3 +202,4 @@ Yêu cầu chấm:
 ---
 
 [← Ngày 98](./buoi-26.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 100 →](./buoi-28.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -81,12 +81,12 @@
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
-| :---: | :---: | :--- | :--- | :--- |
-| **落** | **LẠC** | ラク | お(ちる)・お(とす) | 落(お)ちる (rơi), 落(お)とす (đánh rơi), 落(お)とし物(もの) (đồ đánh rơi) |
-| **忘** | **VONG** | ボウ | わす(れる) | 忘(わす)れる (quên), 忘(わす)れ物(もの) (đồ để quên) |
-| **地** | **ĐỊA** | チ・ジ | — | 地震(じしん) (động đất), 地図(ちず) (bản đồ), 地下鉄(ちかてつ) (tàu điện ngầm) |
-| **震** | **CHẤN** | シン | ふる(える) | 地震(じしん) (động đất) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **落** | ![落\|52](../../../../assets/images/japanese/kanjivg/0843d.svg) | **LẠC** | ラク | お(ちる)・お(とす) | 落(お)ちる (rơi), 落(お)とす (đánh rơi), 落(お)とし物(もの) (đồ đánh rơi) |
+| **忘** | ![忘\|52](../../../../assets/images/japanese/kanjivg/05fd8.svg) | **VONG** | ボウ | わす(れる) | 忘(わす)れる (quên), 忘(わす)れ物(もの) (đồ để quên) |
+| **地** | ![地\|52](../../../../assets/images/japanese/kanjivg/05730.svg) | **ĐỊA** | チ・ジ | — | 地震(じしん) (động đất), 地図(ちず) (bản đồ), 地下鉄(ちかてつ) (tàu điện ngầm) |
+| **震** | ![震\|52](../../../../assets/images/japanese/kanjivg/09707.svg) | **CHẤN** | シン | ふる(える) | 地震(じしん) (động đất) |
 
 ---
 
@@ -162,6 +162,14 @@ Bài viết của tôi: [Dán bài viết vào đây]
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第6課「郵便局はどう行ったらいいですか？」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 131 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=131) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B06-05%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 6 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B06-06%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. あ、道(みち)に1000円(えん)が（　　）いますよ！
@@ -192,3 +200,4 @@ Bài viết của tôi: [Dán bài viết vào đây]
 ---
 
 [← Ngày 81](./buoi-09.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 83 →](./buoi-11.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -160,6 +160,14 @@ Katakana có **cách phát âm y hệt 100% Hiragana**, nhưng nét thẳng và 
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第1課「おはようございます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 44](../../../../local_oversized/irodori-starter-full.pdf#page=44) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B01-01%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B01-02%5D_kiku1.mp3)
+
+---
+
 ## 5. Mini-Test Ngày 4 (5 câu — Tự chấm điểm)
 
 1. **Cặp tử thần:** Chữ nào là **`shi`** (tương ứng `し`), chữ nào là **`tsu`** (tương ứng `つ`): **`ツ`** hay **`シ`**? Nêu cách phân biệt theo hướng nét.

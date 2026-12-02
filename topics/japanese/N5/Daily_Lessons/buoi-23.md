@@ -88,11 +88,11 @@
 
 ### 2.2. Kanji mục tiêu hôm nay (`高・安・好`)
 
-| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **高** | **CAO** | `こう` | `たか（い）` | cao, đắt | 高（たか）い（cao/đắt）、高校（こうこう）（trường cấp 3） |
-| **安** | **AN** | `あん` | `やす（い）` | rẻ, bình an | 安（やす）い（rẻ）、安心（あんしん）（an tâm） |
-| **好** | **HẢO** | `こう` | `す（き）・この（む）` | thích, tốt | 好（す）き（thích）、大好（だいす）き（rất thích） |
+| Kanji | Thứ tự nét | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **高** | ![高\|52](../../../../assets/images/japanese/kanjivg/09ad8.svg) | **CAO** | `こう` | `たか（い）` | cao, đắt | 高（たか）い（cao/đắt）、高校（こうこう）（trường cấp 3） |
+| **安** | ![安\|52](../../../../assets/images/japanese/kanjivg/05b89.svg) | **AN** | `あん` | `やす（い）` | rẻ, bình an | 安（やす）い（rẻ）、安心（あんしん）（an tâm） |
+| **好** | ![好\|52](../../../../assets/images/japanese/kanjivg/0597d.svg) | **HẢO** | `こう` | `す（き）・この（む）` | thích, tốt | 好（す）き（thích）、大好（だいす）き（rất thích） |
 
 ---
 
@@ -169,6 +169,14 @@ Hãy kiểm tra 6 câu tiếng Nhật của tôi về chủ đề sở thích, n
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第7課「部屋が4つあります」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 182](../../../../local_oversized/irodori-starter-full.pdf#page=182) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 7 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B07-03%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 7 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B07-07%5D_kiku1.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
@@ -193,3 +201,4 @@ Làm không nhìn tài liệu (mục tiêu ≥ 4/5 câu đúng):
 ---
 
 [← Ngày 22](./buoi-22.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 24 (Tổng ôn Tuần 4) →](./buoi-24.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

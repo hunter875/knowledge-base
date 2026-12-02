@@ -100,16 +100,16 @@ Gần đây, tôi cũng mắc một sai lầm lớn trong công việc và có l
 
 ### B. 8 Kanji mục tiêu Tuần 31
 
-| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **挑** | チョウ | いどむ | **VẸO** | Thách thức | 挑戦 (chô:-sên) |
-| **戦** | セン | たたかう | **CHIẾN** | Chiến đấu, thi đấu | 挑戦 (chô:-sên), 戦争 (sên-sô:) |
-| **析** | セキ | — | **TÍCH** | Phân tích, tách ra | 分析 (bưn-sê-ki) |
-| **責** | セキ | せめる | **TRÁCH** | Trách nhiệm, trách móc | 責任 (sê-ki-nin), 責める (sê-mê-rư) |
-| **況** | キョウ | — | **HUỐNG** | Tình trạng, hoàn cảnh | 状況 (jô:-kyô:), 不況 (fư-kyô:) |
-| **失** | シツ | うしなう | **THẤT** | Mất, thất bại | 失敗 (ship-pa-i), 失う (ư-shi-na-ư) |
-| **完** | カン | — | **HOÀN** | Hoàn thành, trọn vẹn | 完璧 (kan-pê-ki), 完成 (kan-sê:) |
-| **勇** | ユウ | いさむ | **DŨNG** | Dũng cảm | 勇気 (yư:-ki) |
+| Kanji | Thứ tự nét | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| :---: | :---: | :--- | :--- | :--- | :--- | :--- |
+| **挑** | ![挑\|52](../../../../assets/images/japanese/kanjivg/06311.svg) | チョウ | いどむ | **VẸO** | Thách thức | 挑戦 (chô:-sên) |
+| **戦** | ![戦\|52](../../../../assets/images/japanese/kanjivg/06226.svg) | セン | たたかう | **CHIẾN** | Chiến đấu, thi đấu | 挑戦 (chô:-sên), 戦争 (sên-sô:) |
+| **析** | ![析\|52](../../../../assets/images/japanese/kanjivg/06790.svg) | セキ | — | **TÍCH** | Phân tích, tách ra | 分析 (bưn-sê-ki) |
+| **責** | ![責\|52](../../../../assets/images/japanese/kanjivg/08cac.svg) | セキ | せめる | **TRÁCH** | Trách nhiệm, trách móc | 責任 (sê-ki-nin), 責める (sê-mê-rư) |
+| **況** | ![況\|52](../../../../assets/images/japanese/kanjivg/06cc1.svg) | キョウ | — | **HUỐNG** | Tình trạng, hoàn cảnh | 状況 (jô:-kyô:), 不況 (fư-kyô:) |
+| **失** | ![失\|52](../../../../assets/images/japanese/kanjivg/05931.svg) | シツ | うしなう | **THẤT** | Mất, thất bại | 失敗 (ship-pa-i), 失う (ư-shi-na-ư) |
+| **完** | ![完\|52](../../../../assets/images/japanese/kanjivg/05b8c.svg) | カン | — | **HOÀN** | Hoàn thành, trọn vẹn | 完璧 (kan-pê-ki), 完成 (kan-sê:) |
+| **勇** | ![勇\|52](../../../../assets/images/japanese/kanjivg/052c7.svg) | ユウ | いさむ | **DŨNG** | Dũng cảm | 勇気 (yư:-ki) |
 
 ---
 
@@ -189,6 +189,14 @@ Bài viết của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ A2/B1 & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Pre-Intermediate (A2/B1)* — 第6課「毎日、自炊してます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe 2 lượt không nhìn chữ trước khi mở [PDF Trang 204](../../../../local_oversized/irodori-pre-intermediate-full.pdf#page=204) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Pre-Int Bài 6 (Track 1)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B06-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Pre-Int Bài 6 (Track 2)](../../../../local_oversized/irodori-audio/pre-intermediate/ZZ_%5B06-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt tuần — Mini-Test 5 câu chuẩn JLPT N3 (20p)
 
 Làm trong 10 phút không mở tài liệu. Đạt **≥ 4/5 câu** là bạn đã chính thức **hoàn thành toàn bộ *Try! N3*** và sẵn sàng cho Tuần 32 (Kiểm tra Tháng 7)!
@@ -227,3 +235,4 @@ Làm trong 10 phút không mở tài liệu. Đạt **≥ 4/5 câu** là bạn �
 ---
 
 [← Tuần 30](./tuan-30.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 32 (Kiểm tra Tháng 7) →](./tuan-32.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

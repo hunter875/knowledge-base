@@ -95,12 +95,12 @@ Giữa đường tôi nói "Tôi đi nghỉ một chút rồi quay lại" rồi 
 
 ### 2.2. Kanji mục tiêu (4 chữ N4 — Chủ đề Tình huống & Hành động)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **地** | **ĐỊA** | 6 | `ち・じ` | - | 地震 (`じしん`), 地図 (`ちず`), 地下鉄 (`ちかてつ`) |
-| **止** | **CHỈ** | 4 | `し` | `と.まる, と.める` | 中止 (`ちゅうし`), 止まる (`とまる`), 禁止 (`きんし`) |
-| **無** | **VÔ** | 12 | `む・ぶ` | `な.い` | 無理 (`むり`), 無料 (`むりょう`), 無駄 (`むだ`) |
-| **理** | **LÝ** | 11 | `り` | - | 無理 (`むり`), 料理 (`りょうり`), 理由 (`りゆう`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **地** | ![地\|52](../../../../assets/images/japanese/kanjivg/05730.svg) | **ĐỊA** | 6 | `ち・じ` | - | 地震 (`じしん`), 地図 (`ちず`), 地下鉄 (`ちかてつ`) |
+| **止** | ![止\|52](../../../../assets/images/japanese/kanjivg/06b62.svg) | **CHỈ** | 4 | `し` | `と.まる, と.める` | 中止 (`ちゅうし`), 止まる (`とまる`), 禁止 (`きんし`) |
+| **無** | ![無\|52](../../../../assets/images/japanese/kanjivg/07121.svg) | **VÔ** | 12 | `む・ぶ` | `な.い` | 無理 (`むり`), 無料 (`むりょう`), 無駄 (`むだ`) |
+| **理** | ![理\|52](../../../../assets/images/japanese/kanjivg/07406.svg) | **LÝ** | 11 | `り` | - | 無理 (`むり`), 料理 (`りょうり`), 理由 (`りゆう`) |
 
 ---
 
@@ -170,6 +170,14 @@ Sau mỗi câu trả lời của tôi:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第9課「成人の日は、何をするんですか？」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 250](../../../../local_oversized/irodori-elementary-2-full.pdf#page=250) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 9 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B09-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 9 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B09-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. このケーキは甘（　　）ので、半分しか食べられませんでした。
@@ -196,3 +204,4 @@ Sau mỗi câu trả lời của tôi:
 ---
 
 [← Ngày 113](./buoi-41.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 115 →](./buoi-43.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

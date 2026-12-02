@@ -103,12 +103,12 @@
 
 ### 2.2. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| **案** | **AN** | 10 | `あん` | - | 案内 (`あんない`), 提案 (`ていあん`) |
-| **内** | **NỘI** | 4 | `ない` | `うち` | 案内 (`あんない`), 国内 (`こくない`), 内容 (`ないよう`) |
-| **連** | **LIÊN** | 10 | `れん` | `つ.れる` | 連絡 (`れんらく`), 連休 (`れんきゅう`) |
-| **絡** | **LẠC** | 12 | `らく` | `から.む` | 連絡 (`れんらく`) |
+| Kanji | Thứ tự nét | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| :---: | :---: | :--- | :---: | :--- | :--- | :--- |
+| **案** | ![案\|52](../../../../assets/images/japanese/kanjivg/06848.svg) | **AN** | 10 | `あん` | - | 案内 (`あんない`), 提案 (`ていあん`) |
+| **内** | ![内\|52](../../../../assets/images/japanese/kanjivg/05185.svg) | **NỘI** | 4 | `ない` | `うち` | 案内 (`あんない`), 国内 (`こくない`), 内容 (`ないよう`) |
+| **連** | ![連\|52](../../../../assets/images/japanese/kanjivg/09023.svg) | **LIÊN** | 10 | `れん` | `つ.れる` | 連絡 (`れんらく`), 連休 (`れんきゅう`) |
+| **絡** | ![絡\|52](../../../../assets/images/japanese/kanjivg/07d61.svg) | **LẠC** | 12 | `らく` | `から.む` | 連絡 (`れんらく`) |
 
 ---
 
@@ -175,6 +175,14 @@ Quy tắc:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 2* — 第15課「会議室の電気がついたままでした」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe trước khi mở [PDF Trang 406](../../../../local_oversized/irodori-elementary-2-full.pdf#page=406) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E2 Bài 15 (Track 1)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B15-03%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori E2 Bài 15 (Track 2)](../../../../local_oversized/irodori-audio/elementary-2/Z_%5B15-04%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. こちらの書類の内容を（　　）ください。
@@ -204,3 +212,4 @@ Quy tắc:
 ---
 
 [← Ngày 121](./buoi-49.md) | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 123 →](./buoi-51.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -79,12 +79,12 @@
 
 ### B. Rà soát 4 chữ Kanji hay nhầm từ N5 → N4
 
-| Kanji | Hán Việt | Âm On (音読(おんよ)み) | Âm Kun (訓読(くんよ)み) | Từ ghép trọng tâm |
-| :---: | :---: | :--- | :--- | :--- |
-| **習** | **TẬP** | シュウ | なら(う) | 復習(ふくしゅう) (ôn tập), 予習(よしゅう) (chuẩn bị bài), 習(なら)う (học) |
-| **漢** | **HÁN** | カン | — | 漢字(かんじ) (chữ Hán) |
-| **字** | **TỰ** | ジ | あざ | 文字(もじ) (chữ viết), 名前(なまえ)の字(じ) (chữ trong tên) |
-| **終** | **CHUNG** | シュウ | お(わる)・お(える) | 終(お)わる (kết thúc), 終電(しゅうでん) (chuyến tàu cuối) |
+| Kanji | Thứ tự nét | Hán Việt | Âm On (音読(おんよ)み) | Âm Kun (訓読(くんよ)み) | Từ ghép trọng tâm |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| **習** | ![習\|52](../../../../assets/images/japanese/kanjivg/07fd2.svg) | **TẬP** | シュウ | なら(う) | 復習(ふくしゅう) (ôn tập), 予習(よしゅう) (chuẩn bị bài), 習(なら)う (học) |
+| **漢** | ![漢\|52](../../../../assets/images/japanese/kanjivg/06f22.svg) | **HÁN** | カン | — | 漢字(かんじ) (chữ Hán) |
+| **字** | ![字\|52](../../../../assets/images/japanese/kanjivg/05b57.svg) | **TỰ** | ジ | あざ | 文字(もじ) (chữ viết), 名前(なまえ)の字(じ) (chữ trong tên) |
+| **終** | ![終\|52](../../../../assets/images/japanese/kanjivg/07d42.svg) | **CHUNG** | シュウ | お(わる)・お(える) | 終(お)わる (kết thúc), 終電(しゅうでん) (chuyến tàu cuối) |
 
 ---
 
@@ -156,6 +156,14 @@ Bạn là giáo viên tiếng Nhật JLPT N4. Hãy chấm đoạn văn 6 câu d�
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Elementary 1* — 第1課「レストランで働いています」 (Japan Foundation, **thu âm người bản ngữ**). Nghe trước khi mở [PDF Trang 42 (Có sẵn trong Git)](../../../../assets/pdfs/japanese/irodori-elementary-1-full.pdf#page=42) để xem transcript & bài tập.
+
+![Audio Bản ngữ — Irodori E1 Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-01%5D_kaiwa1.mp3)
+![Audio Bản ngữ — Irodori E1 Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/elementary-1/Y_%5B01-02%5D_kaiwa2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 Chọn đáp án đúng nhất cho 5 câu sau:
@@ -185,3 +193,4 @@ Chọn đáp án đúng nhất cho 5 câu sau:
 ---
 
 *(Đầu lộ trình N4)* | [Lịch N4](../../N4-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 74 →](./buoi-02.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

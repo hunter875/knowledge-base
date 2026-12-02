@@ -99,15 +99,15 @@
 
 ### 2.2. Ôn củng cố bộ Kanji Thứ trong tuần (Đã học từ Tháng 1 + Ngày 31)
 
-| Kanji | Hán Việt | Thứ tương ứng | Cách đọc đầy đủ | Ghi chú nhanh |
-|---|---|---|---|---|
-| **月** | **NGUYỆT** | Thứ Hai | げつようび | Mặt trăng |
-| **火** | **HỎA** | Thứ Ba | かようび | Lửa (mới học Ngày 31) |
-| **水** | **THỦY** | Thứ Tư | すいようび | Nước |
-| **木** | **MỘC** | Thứ Năm | もくようび | Cây |
-| **金** | **KIM** | Thứ Sáu | きんようび | Vàng/Tiền (mới học Ngày 31) |
-| **土** | **THỔ** | Thứ Bảy | どようび | Đất (mới học Ngày 31) |
-| **日** | **NHẬT** | Chủ Nhật | にちようび | Mặt trời |
+| Kanji | Thứ tự nét | Hán Việt | Thứ tương ứng | Cách đọc đầy đủ | Ghi chú nhanh |
+| --- | :---: | --- | --- | --- | --- |
+| **月** | ![月\|52](../../../../assets/images/japanese/kanjivg/06708.svg) | **NGUYỆT** | Thứ Hai | げつようび | Mặt trăng |
+| **火** | ![火\|52](../../../../assets/images/japanese/kanjivg/0706b.svg) | **HỎA** | Thứ Ba | かようび | Lửa (mới học Ngày 31) |
+| **水** | ![水\|52](../../../../assets/images/japanese/kanjivg/06c34.svg) | **THỦY** | Thứ Tư | すいようび | Nước |
+| **木** | ![木\|52](../../../../assets/images/japanese/kanjivg/06728.svg) | **MỘC** | Thứ Năm | もくようび | Cây |
+| **金** | ![金\|52](../../../../assets/images/japanese/kanjivg/091d1.svg) | **KIM** | Thứ Sáu | きんようび | Vàng/Tiền (mới học Ngày 31) |
+| **土** | ![土\|52](../../../../assets/images/japanese/kanjivg/0571f.svg) | **THỔ** | Thứ Bảy | どようび | Đất (mới học Ngày 31) |
+| **日** | ![日\|52](../../../../assets/images/japanese/kanjivg/065e5.svg) | **NHẬT** | Chủ Nhật | にちようび | Mặt trời |
 
 ---
 
@@ -181,6 +181,14 @@ Dưới đây là bản chép lại bài nói của mình:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第10課「ホチキス貸してください」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 260](../../../../local_oversized/irodori-starter-full.pdf#page=260) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B10-01%5D_kiku1.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 10 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B10-02%5D_kiku2.mp3)
+
+---
+
 ## Bước 5: Cổng chốt ngày — Mini-Test 5 câu (15p)
 
 1. Chọn trợ từ đúng: `らいしゅう こうえん（　） はなびたいかい（Lễ hội pháo hoa）が あります。`
@@ -207,3 +215,4 @@ Dưới đây là bản chép lại bài nói của mình:
 ---
 
 [← Ngày 31](./buoi-31.md) | [Lịch N5](../../N5-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Ngày 33 →](./buoi-33.md)
+> *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

@@ -171,6 +171,14 @@ Thực hiện đúng **Quy trình 35 phút**:
 
 ---
 
+### 🎧 Audio Bản ngữ & Trang PDF Tham chiếu (Obsidian Offline)
+> **Nguồn:** *Irodori Starter* — 第1課「おはようございます」 (Japan Foundation, **thu âm người bản ngữ** trong `local_oversized/`). Nghe tối thiểu 2 lượt trước khi mở [PDF Trang 44](../../../../local_oversized/irodori-starter-full.pdf#page=44) để đối chiếu transcript & bài tập.
+
+![Audio Bản ngữ — Irodori Starter Bài 1 (Track 1)](../../../../local_oversized/irodori-audio/starter/X_%5B01-01%5D_kiku.mp3)
+![Audio Bản ngữ — Irodori Starter Bài 1 (Track 2)](../../../../local_oversized/irodori-audio/starter/X_%5B01-02%5D_kiku1.mp3)
+
+---
+
 ## 6. Mini-Test Ngày 3 (5 câu — Tự chấm điểm)
 
 1. **Đếm nhịp Mora:** Các từ sau lần lượt có **bao nhiêu nhịp Mora**?
