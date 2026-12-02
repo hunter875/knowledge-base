@@ -65,29 +65,29 @@
 
 ### 2.1. Bảng 12 từ vựng & cụm từ trọng tâm (Minna Bài 22 — Phần B)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | やちん | 家賃 | `ya-chin` | tiền thuê nhà | やちんが やすい へや (căn phòng tiền thuê rẻ) |
+| 1 | やちん | 家賃 | **GIA** | tiền thuê nhà | やちんが やすい へや (căn phòng tiền thuê rẻ) |
 | 2 | うーん | — | `ư:n` | ừm... (lúc suy nghĩ) | うーん、ちょっと たかいですね (Ừm, hơi đắt nhỉ) |
 | 3 | ダイニングキッチン | — | `da-i-nin-gư-kit-chin` | phòng ăn kết hợp bếp | ひろい ダイニングキッチン (phòng ăn liền bếp rộng) |
-| 4 | わしつ | 和室 | `wa-shi-tsư` | phòng kiểu Nhật (trải chiếu tatami) | わしつに ふとんを しきます (trải nệm futon ở phòng kiểu Nhật) |
-| 5 | おしいれ | 押し入れ | `ô-shi-i-rê` | tủ âm tường kiểu Nhật | おしいれに ふとんを いれます (cất nệm vào tủ âm tường) |
-| 6 | ふとん | 布団 | `phư-tôn` | chăn nệm kiểu Nhật | あたたかい ふとん (chăn nệm ấm áp) |
+| 4 | わしつ | 和室 | **HÒA** | phòng kiểu Nhật (trải chiếu tatami) | わしつに ふとんを しきます (trải nệm futon ở phòng kiểu Nhật) |
+| 5 | おしいれ | 押し入れ | **ÁP** | tủ âm tường kiểu Nhật | おしいれに ふとんを いれます (cất nệm vào tủ âm tường) |
+| 6 | ふとん | 布団 | **BỐ** | chăn nệm kiểu Nhật | あたたかい ふとん (chăn nệm ấm áp) |
 | 7 | アパート | — | `a-pa:-tô` | nhà trọ / chung cư thấp tầng | えきから ちかい アパート (nhà trọ gần ga) |
 | 8 | こちら | — | `kô-chi-ra` | phía này, đây (lịch sự của ここ / この) | こちらが あたらしい へやです (Đây là căn phòng mới) |
-| 9 | ばんりのちょうじょう | 万里の長城 | `ban-ri-nô-chô:-jô:` | Vạn Lý Trường Thành | ばんりのちょうじょうへ いきたいです (Tôi muốn đi Vạn Lý Trường Thành) |
+| 9 | ばんりのちょうじょう | 万里の長城 | **VẠN** | Vạn Lý Trường Thành | ばんりのちょうじょうへ いきたいです (Tôi muốn đi Vạn Lý Trường Thành) |
 | 10 | どんな〜 | — | `dôn-na` | ...như thế nào | どんな ひとが すきですか (Bạn thích người như thế nào?) |
-| 11 | ところ | 所 | `tô-kô-rô` | nơi, chỗ | しずかな ところに すみたいです (Tôi muốn sống ở nơi yên tĩnh) |
-| 12 | もの | 物 | `mô-nô` | đồ vật, thứ | きのう かった もの (đồ đã mua hôm qua) |
+| 11 | ところ | 所 | **SỞ** | nơi, chỗ | しずかな ところに すみたいです (Tôi muốn sống ở nơi yên tĩnh) |
+| 12 | もの | 物 | **VẬT** | đồ vật, thứ | きのう かった もの (đồ đã mua hôm qua) |
 
 ### 2.2. Bảng 4 Kanji ôn tập & mở rộng (`着・見・聞・話`)
 
-| Kanji | Phiên âm Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
 |---|---|---|---|---|
-| **着** | `cha-kư / ki-rư` | き(る), つ(く) | チャク | 着る (きる: mặc), 着く (つく: đến nơi) |
-| **見** | `kên / mi-rư` | み(る) | ケン | 見る (みる: xem), 見学 (けんがく: tham quan học tập) |
-| **聞** | `bưn / ki-kư` | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
-| **話** | `wa / ha-na-sư` | はな(す), はなし | ワ | 話す (はなす: nói), 電話 (でんわ: điện thoại) |
+| **着** | **TRƯỚC** | き(る), つ(く) | チャク | 着る (きる: mặc), 着く (つく: đến nơi) |
+| **見** | **KIẾN** | み(る) | ケン | 見る (みる: xem), 見学 (けんがく: tham quan học tập) |
+| **聞** | **VĂN** | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
+| **話** | **THOẠI** | はな(す), はなし | ワ | 話す (はなす: nói), 電話 (でんわ: điện thoại) |
 
 ---
 

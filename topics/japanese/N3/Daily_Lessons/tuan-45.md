@@ -57,12 +57,12 @@
 
 *(**0 từ mới** — chỉ hệ thống lại điểm dễ nhầm nhất đã học để không rơi điểm oan trong Đề 02!)*
 
-| Mẫu câu | Cách đọc | Phiên âm Việt | Điểm phân biệt chốt hạ trong đề thi |
-| :--- | :--- | :--- | :--- |
-| **～うちに** | `～うちに` | `ư-chi ni` | Tranh thủ lúc trạng thái còn duy trì (trước khi thay đổi) / Trong lúc đang ~ thì tự nhiên xảy ra |
-| **～最中に** | `～さいちゅうに` | `sa-i-chư: ni` | **Đúng ngay cao điểm** đang làm gì thì có sự cố/việc bất ngờ xen ngang (thường mang sắc thái phiền/bất ngờ) |
-| **～たびに** | `～たびに` | `ta-bi ni` | **Cứ mỗi lần** A xảy ra thì B **lại** xảy ra (tính lặp lại cao) |
-| **～以来** | `～いらい` | `i-ra-i` | **Kể từ sau mốc** A trong quá khứ đến tận **bây giờ** trạng thái vẫn kéo dài |
+| Mẫu câu | Cách đọc | Điểm phân biệt chốt hạ trong đề thi |
+| :--- | :--- | :--- |
+| **～うちに** | `～うちに` | Tranh thủ lúc trạng thái còn duy trì (trước khi thay đổi) / Trong lúc đang ~ thì tự nhiên xảy ra |
+| **～最中に** | `～さいちゅうに` | **Đúng ngay cao điểm** đang làm gì thì có sự cố/việc bất ngờ xen ngang (thường mang sắc thái phiền/bất ngờ) |
+| **～たびに** | `～たびに` | **Cứ mỗi lần** A xảy ra thì B **lại** xảy ra (tính lặp lại cao) |
+| **～以来** | `～いらい` | **Kể từ sau mốc** A trong quá khứ đến tận **bây giờ** trạng thái vẫn kéo dài |
 
 **Nhắc nhớ 2 điểm cứu điểm trước khi bật Audio MP3:**
 - Đọc lướt lại 5 phút mục từ chối gián tiếp & bẫy đổi ý tại [Bẫy Nghe hiểu JLPT](../06_Listening/Transcript/bay-nghe-hieu-jlpt-va-tu-choi-gian-tiep.md).

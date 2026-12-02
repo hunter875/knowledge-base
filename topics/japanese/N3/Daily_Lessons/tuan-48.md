@@ -90,16 +90,16 @@ Sử dụng trực tiếp **Audio MP3** của Đề 05–06 (hoặc Podcast *Jap
 
 ### 2.2. Bảng chuyển hóa Văn nói rút gọn (Nghe là bật nghĩa trong 0.5 giây)
 
-| Dạng nghe thấy trong Audio | Dạng gốc đầy đủ | Phiên âm Việt (dạng nói) | Nghĩa & Ngữ cảnh |
-| :--- | :--- | :--- | :--- |
-| **～てる / ～でる** | `～ている / ～でいる` | `tê-rư / đê-rư` | Đang làm / trạng thái (bỏ âm `い`) |
-| **～ちゃう / ～じゃう** | `～てしまう / ～でしまう` | `cha-ư / ja-ư` | Lỡ làm / làm xong xuôi |
-| **～とく / ～どく** | `～ておく / ～でおく` | `tô-kư / đô-kư` | Làm sẵn trước (chuẩn bị) |
-| **～なきゃ / ～なくちゃ** | `～なければならない` | `na-kia / na-kư-cha` | Phải làm (bắt buộc) |
-| **～じゃない？** | `～ではないですか` | `ja-na-i` (lên giọng) | Chẳng phải là ~ sao? (gợi ý/xác nhận) |
-| **～っていう** | `～という` | `t-tê i-ư` | Gọi là / nghe nói là |
-| **～ってば** | `～と言えば` | `t-tê-ba` | Đã bảo là... rồi mà! (nhấn mạnh/sốt ruột) |
-| **～わけない** | `～わけがない` | `wa-kê na-i` | Làm gì có chuyện... (phủ định mạnh) |
+| Dạng nghe thấy trong Audio | Dạng gốc đầy đủ | Nghĩa & Ngữ cảnh |
+| :--- | :--- | :--- |
+| **～てる / ～でる** | `～ている / ～でいる` | Đang làm / trạng thái (bỏ âm `い`) |
+| **～ちゃう / ～じゃう** | `～てしまう / ～でしまう` | Lỡ làm / làm xong xuôi |
+| **～とく / ～どく** | `～ておく / ～でおく` | Làm sẵn trước (chuẩn bị) |
+| **～なきゃ / ～なくちゃ** | `～なければならない` | Phải làm (bắt buộc) |
+| **～じゃない？** | `～ではないですか` | Chẳng phải là ~ sao? (gợi ý/xác nhận) |
+| **～っていう** | `～という` | Gọi là / nghe nói là |
+| **～ってば** | `～と言えば` | Đã bảo là... rồi mà! (nhấn mạnh/sốt ruột) |
+| **～わけない** | `～わけがない` | Làm gì có chuyện... (phủ định mạnh) |
 
 ---
 

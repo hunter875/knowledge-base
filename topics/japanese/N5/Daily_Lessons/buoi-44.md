@@ -59,29 +59,29 @@
 
 ### 2.1. Từ vựng chủ đề Du lịch, Ẩm thực & Giao tiếp (Minna 19 + *Irodori Starter* Bài 15–16)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `りょかん` | 旅館 | `riô-kan` | nhà trọ truyền thống Nhật | 旅館に泊（と）まります (ở lữ quán) |
-| 2 | `おんせん` | 温泉 | `ôn-sên` | suối nước nóng | 温泉に入（はい）ります (tắm suối nước nóng) |
-| 3 | `かぶき` | 歌舞伎 | `ka-bư-ki` | kịch Kabuki | 歌舞伎を見（み）たことがあります (đã từng xem Kabuki) |
-| 4 | `すもう` | 相撲 | `sư-mô:` | đấu vật Sumo | 相撲を見に行きます (đi xem Sumo) |
+| 1 | `りょかん` | 旅館 | **LỮ** | nhà trọ truyền thống Nhật | 旅館に泊（と）まります (ở lữ quán) |
+| 2 | `おんせん` | 温泉 | **ÔN** | suối nước nóng | 温泉に入（はい）ります (tắm suối nước nóng) |
+| 3 | `かぶき` | 歌舞伎 | **CA** | kịch Kabuki | 歌舞伎を見（み）たことがあります (đã từng xem Kabuki) |
+| 4 | `すもう` | 相撲 | **TƯƠNG** | đấu vật Sumo | 相撲を見に行きます (đi xem Sumo) |
 | 5 | `ダイエット` | ダイエット | `da-i-êt-tô` | ăn kiêng, giảm cân | ダイエットをしています (đang ăn kiêng) |
-| 6 | `むり（な）` | 無理（な） | `mư-ri-na` | quá sức, vô lý | 無理なダイエットは体（からだ）に悪（わる）いです |
-| 7 | `からだにいい` | 体にいい | `ka-ra-da-ni-i-i` | tốt cho sức khỏe | 野菜（やさい）は体にいいです (rau tốt cho sức khỏe) |
-| 8 | `じつは` | 実は | `ji-tsư-ha` | thật ra là... | 実は、昨日（きのう）誕生日（たんじょうび）でした |
+| 6 | `むり（な）` | 無理（な） | **VÔ** | quá sức, vô lý | 無理なダイエットは体（からだ）に悪（わる）いです |
+| 7 | `からだにいい` | 体にいい | **THỂ** | tốt cho sức khỏe | 野菜（やさい）は体にいいです (rau tốt cho sức khỏe) |
+| 8 | `じつは` | 実は | **THỰC** | thật ra là... | 実は、昨日（きのう）誕生日（たんじょうび）でした |
 | 9 | `おかげさまで` | おかげさまで | `ô-ka-gê-sa-ma-dê` | nhờ trời / nhờ anh chị (lịch sự) | おかげさまで、元気（げんき）になりました |
-| 10 | `かんぱい` | 乾杯 | `kan-pa-i` | cạn ly! | みなさん、乾杯！ (Mọi người, cạn ly!) |
+| 10 | `かんぱい` | 乾杯 | **KIỀN** | cạn ly! | みなさん、乾杯！ (Mọi người, cạn ly!) |
 | 11 | `もうすぐ` | もうすぐ | `mô:-sư-gư` | sắp sửa | もうすぐ夏休（なつやす）みになります (sắp đến kỳ nghỉ hè) |
 | 12 | `しかし` | しかし | `shi-ka-shi` | tuy nhiên (trang trọng hơn `でも`) | 高いです。しかし、おいしいです |
 
 ### 2.2. Kanji mục tiêu buổi học
 
-| Kanji | Phiên âm Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| Kanji | Hán Việt | Số nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :---: | :---: | :--- | :--- | :--- |
-| **旅** | `riô / ta-bi` | 10 | `りょ` | `たび` | 旅行 (`りょこう`: du lịch), 旅館 (`りょかん`: lữ quán) |
-| **館** | `kan / ya-ka-ta` | 16 | `かん` | `やかた` | 図書館 (`としょかん`: thư viện), 旅館 (`りょかん`: lữ quán) |
-| **体** | `ta-i / ka-ra-da` | 7 | `たい` | `からだ` | 体 (`からだ`: cơ thể), 体操 (`たいそう`: thể dục) |
-| **実** | `ji-tsư / mi` | 8 | `じつ` | `み` | 実は (`じつは`: thật ra), 事実 (`じじつ`: sự thật) |
+| **旅** | **LỮ** | 10 | `りょ` | `たび` | 旅行 (`りょこう`: du lịch), 旅館 (`りょかん`: lữ quán) |
+| **館** | **QUÁN** | 16 | `かん` | `やかた` | 図書館 (`としょかん`: thư viện), 旅館 (`りょかん`: lữ quán) |
+| **体** | **THỂ** | 7 | `たい` | `からだ` | 体 (`からだ`: cơ thể), 体操 (`たいそう`: thể dục) |
+| **実** | **THỰC** | 8 | `じつ` | `み` | 実は (`じつは`: thật ra), 事実 (`じじつ`: sự thật) |
 
 ---
 

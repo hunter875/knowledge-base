@@ -79,26 +79,26 @@ Hãy đọc kịch bản dưới đây **một mạch như đang nghe Audio** (t
 
 ### 2.1. 18 cụm từ "báo động đỏ" quyết định đáp án Dạng 1 & Dạng 2
 
-| STT | Từ / Cụm tín hiệu | Cách đọc | Phiên âm Việt | Ý nghĩa & Vai trò chốt đáp án |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **まず / 先に** | `まず / さきに` | `ma-zư / sa-ki ni` | Trước tiên / làm trước (chốt hành động #1) |
-| 2 | **その前に** | `そのまえに` | `sô-nô ma-ê ni` | Trước việc đó thì... (**ĐẢO THỨ TỰ** việc vừa nói!) |
-| 3 | **～は後でいい** | `～はあとでいい` | `wa a-tô dê i:` | Việc ~ để sau cũng được (**loại** khỏi việc làm ngay) |
-| 4 | **～てからにして** | `～てからにして` | `tê ka-ra ni shi-tê` | Hãy đợi xong ~ rồi mới làm (**loại** việc làm ngay) |
-| 5 | **～しとく（しておく）** | `～しとく` | `shi-tô-kư` | Văn nói rút gọn: làm sẵn trước (nghe kỹ **AI** nói!) |
-| 6 | **～といて（ておいて）** | `～といて` | `tô-i-tê` | Văn nói rút gọn: nhờ đối phương làm sẵn trước |
-| 7 | **～なくちゃ / ～なきゃ** | `～なくちゃ / ～なきゃ` | `na-kư-cha / na-kia` | Phải làm ~ (rút gọn của `～なければならない`) |
-| 8 | **～ちゃった（てしまった）** | `～ちゃった` | `chat-ta` | Lỡ / đã hoàn thành mất rồi |
-| 9 | **それは僕がやるよ** | `それはぼくがやるよ` | `sô-rê wa bô-kư ga ya-rư yô` | Việc đó để anh làm (**loại** khỏi việc của người nữ) |
-| 10 | **やっぱり / やはり** | `やっぱり / やはり` | `yap-pa-ri / ya-ha-ri` | Suy đi tính lại thì... (**Tín hiệu ĐỔI Ý chốt đáp án!**) |
-| 11 | **それより** | `それより` | `sô-rê yô-ri` | Hơn thế nữa / Thay vì cái đó thì... (bác bỏ ý trước) |
-| 12 | **せっかくだけど** | `せっかくだけど` | `sêk-ka-kư da kê-dô` | Đã cất công nhưng... (**Từ chối lịch sự**, bác bỏ) |
-| 13 | **～はともかく** | `～はともかく` | `wa tô-mô-ka-kư` | Tạm gác chuyện ~ sang một bên (ý chính ở vế sau) |
-| 14 | **一番の決め手（きめて）** | `いちばんのきめて` | `i-chi-ban nô ki-mê-tê` | Yếu tố quyết định nhất (Dạng 2 `ポイント理解`) |
-| 15 | **何より** | `なにより` | `na-ni yô-ri` | Hơn tất cả mọi thứ (nhấn mạnh điểm chính nhất) |
-| 16 | **～さえあれば** | `～さえあれば` | `sa-ê a-rê-ba` | Chỉ cần có ~ là đủ (điều kiện cốt lõi) |
-| 17 | **キャンセルする / やめる** | `キャンセルする / やめる` | `kian-sê-rư sư-rư / ya-mê-rư` | Hủy bỏ / từ bỏ phương án vừa nêu |
-| 18 | **間に合わない** | `まにあわない` | `ma-ni a-wa-na-i` | Không kịp giờ (lý do loại phương án) |
+| STT | Từ / Cụm tín hiệu | Cách đọc | Ý nghĩa & Vai trò chốt đáp án |
+| :---: | :--- | :--- | :--- |
+| 1 | **まず / 先に** | `まず / さきに` | Trước tiên / làm trước (chốt hành động #1) |
+| 2 | **その前に** | `そのまえに` | Trước việc đó thì... (**ĐẢO THỨ TỰ** việc vừa nói!) |
+| 3 | **～は後でいい** | `～はあとでいい` | Việc ~ để sau cũng được (**loại** khỏi việc làm ngay) |
+| 4 | **～てからにして** | `～てからにして` | Hãy đợi xong ~ rồi mới làm (**loại** việc làm ngay) |
+| 5 | **～しとく（しておく）** | `～しとく` | Văn nói rút gọn: làm sẵn trước (nghe kỹ **AI** nói!) |
+| 6 | **～といて（ておいて）** | `～といて` | Văn nói rút gọn: nhờ đối phương làm sẵn trước |
+| 7 | **～なくちゃ / ～なきゃ** | `～なくちゃ / ～なきゃ` | Phải làm ~ (rút gọn của `～なければならない`) |
+| 8 | **～ちゃった（てしまった）** | `～ちゃった` | Lỡ / đã hoàn thành mất rồi |
+| 9 | **それは僕がやるよ** | `それはぼくがやるよ` | Việc đó để anh làm (**loại** khỏi việc của người nữ) |
+| 10 | **やっぱり / やはり** | `やっぱり / やはり` | Suy đi tính lại thì... (**Tín hiệu ĐỔI Ý chốt đáp án!**) |
+| 11 | **それより** | `それより` | Hơn thế nữa / Thay vì cái đó thì... (bác bỏ ý trước) |
+| 12 | **せっかくだけど** | `せっかくだけど` | Đã cất công nhưng... (**Từ chối lịch sự**, bác bỏ) |
+| 13 | **～はともかく** | `～はともかく` | Tạm gác chuyện ~ sang một bên (ý chính ở vế sau) |
+| 14 | **一番の決め手（きめて）** | `いちばんのきめて` | Yếu tố quyết định nhất (Dạng 2 `ポイント理解`) |
+| 15 | **何より** | `なにより` | Hơn tất cả mọi thứ (nhấn mạnh điểm chính nhất) |
+| 16 | **～さえあれば** | `～さえあれば` | Chỉ cần có ~ là đủ (điều kiện cốt lõi) |
+| 17 | **キャンセルする / やめる** | `キャンセルする / やめる` | Hủy bỏ / từ bỏ phương án vừa nêu |
+| 18 | **間に合わない** | `まにあわない` | Không kịp giờ (lý do loại phương án) |
 
 ### 2.2. Chiến thuật vàng cho Dạng 1 & Dạng 2
 

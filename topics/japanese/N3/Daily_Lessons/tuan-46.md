@@ -44,7 +44,7 @@
 <summary>Xem đáp án & giải thích</summary>
 
 - **Câu chuẩn:** `私の意見としては、リモートワークにはメリットもデメリットもあると思います。`
-- **Cách đọc & Phiên âm Việt:** `わたしの いけんとしては、リモートワークには メリットも デメリットも あると おもいます。` (`wa-ta-shi nô i-kên tô-shi-tê-wa, ri-mô:-tô-wa:-kư ni-wa mê-rit-tô mô đê-mê-rit-tô mô a-rư tô ô-mô-i-ma-sư`).
+- **Cách đọc & Kana chuẩn (không dùng phiên âm Việt):** `わたしの いけんとしては、リモートワークには メリットも デメリットも あると おもいます。` (`wa-ta-shi nô i-kên tô-shi-tê-wa, ri-mô:-tô-wa:-kư ni-wa mê-rit-tô mô đê-mê-rit-tô mô a-rư tô ô-mô-i-ma-sư`).
 </details>
 
 4. **Phản xạ 4 (Bẫy Nghe hiểu Mondai 1):** Trong bài nghe đặt hàng/lịch hẹn, người nói bảo `最初はAにしようと思ったんだけど、やっぱりBにするね`. Cuối cùng họ chọn gì?
@@ -87,16 +87,16 @@ Tuần này chưa thi full đề mới mà **mổ xẻ & vá triệt để** k�
 
 ## Bước 2: Bảng Chẩn đoán Điểm yếu & Từ khóa Tín hiệu Vàng (Đọc & Nghe)
 
-| Tín hiệu (Tiếng Nhật) | Cách đọc | Phiên âm Việt | Chức năng trong Đọc & Nghe | Hành động khi gặp |
-| :--- | :--- | :--- | :--- | :--- |
-| **ところが / しかし** | `ところが / しかし` | `tô-kô-rô-ga / shi-ka-shi` | Đảo ngược lập luận | Tập trung 100% vào câu **ngay sau** nó |
-| **つまり / 要するに** | `つまり / ようするに` | `tsư-ma-ri / yô:-sư-rư-ni` | Tóm tắt, kết luận | Đây chính là **đáp án ý chính** tác giả muốn nói |
-| **それに対して** | `それにたいして` | `sô-rê ni ta-i-shi-tê` | Đối lập hai vế | Kẻ bảng so sánh A và B trong đầu |
-| **やっぱり / やはり** | `やっぱり / やはり` | `yap-pa-ri / ya-ha-ri` | Đổi ý phút chót (Nghe) | Gạch bỏ phương án cũ, chọn phương án mới |
-| **せっかくですが** | `せっかくですが` | `sêk-ka-kư đê-sư-ga` | Từ chối lời mời lịch sự | Đánh dấu `×` ngay lập tức (không nhận) |
-| **～てしまう / ～ちゃう** | `てしまう / ちゃう` | `tê-shi-ma-ư / cha-ư` | Hoàn tất / lỡ làm hỏng | Nghe kỹ sắc thái tiếc nuối hoặc đã xong hẳn |
-| **～なければならない / ～なきゃ** | `なきゃ` | `na-kia` | Phải làm (rút gọn) | Xác định đây là việc người nói **sẽ làm tiếp theo** |
-| **おかげで / せいで** | `おかげで / せいで` | `ô-ka-gê-đê / sê-i-đê` | Nhờ có (+) / Tại vì (-) | Bắt ngay thái độ tích cực hay tiêu cực của tác giả |
+| Tín hiệu (Tiếng Nhật) | Cách đọc | Chức năng trong Đọc & Nghe | Hành động khi gặp |
+| :--- | :--- | :--- | :--- |
+| **ところが / しかし** | `ところが / しかし` | Đảo ngược lập luận | Tập trung 100% vào câu **ngay sau** nó |
+| **つまり / 要するに** | `つまり / ようするに` | Tóm tắt, kết luận | Đây chính là **đáp án ý chính** tác giả muốn nói |
+| **それに対して** | `それにたいして` | Đối lập hai vế | Kẻ bảng so sánh A và B trong đầu |
+| **やっぱり / やはり** | `やっぱり / やはり` | Đổi ý phút chót (Nghe) | Gạch bỏ phương án cũ, chọn phương án mới |
+| **せっかくですが** | `せっかくですが` | Từ chối lời mời lịch sự | Đánh dấu `×` ngay lập tức (không nhận) |
+| **～てしまう / ～ちゃう** | `てしまう / ちゃう` | Hoàn tất / lỡ làm hỏng | Nghe kỹ sắc thái tiếc nuối hoặc đã xong hẳn |
+| **～なければならない / ～なきゃ** | `なきゃ` | Phải làm (rút gọn) | Xác định đây là việc người nói **sẽ làm tiếp theo** |
+| **おかげで / せいで** | `おかげで / せいで` | Nhờ có (+) / Tại vì (-) | Bắt ngay thái độ tích cực hay tiêu cực của tác giả |
 
 > **Ma trận tự chấm Tuần 46:** Sau khi luyện xong Thứ 6, ghi rõ vào vở:
 > - **Lỗi do thiếu từ vựng:** `___ câu` (tra lại ngay từ đã học trong Anki, không học từ mới ngoài luồng).
@@ -114,13 +114,13 @@ Mục tiêu tuần này là nói liên tục **4 phút** theo khung **PREP** (K�
 
 ### Khung câu nối giúp kéo dài bài nói mượt mà 4 phút
 
-| Phần | Mẫu câu nối | Cách đọc | Phiên âm Việt | Nghĩa |
-| :---: | :--- | :--- | :--- | :--- |
-| **Mở bài** | `～について、私の意見を述べたいと思います。` | `～について、わたしの いけんを のべたいと おもいます。` | `ni tsư-i-tê, wa-ta-shi nô i-kên ô nô-bê-ta-i tô ô-mô-i-ma-sư` | Về vấn đề ~, tôi xin trình bày ý kiến của mình. |
-| **Lý do 1** | `一つ目の理由は、～からです。` | `ひとつめの りゆうは、～からです。` | `hi-tô-tsư-mê nô ri-yư:-wa, ~ ka-ra đê-sư` | Lý do thứ nhất là vì ~. |
-| **Ví dụ** | `例えば、私の経験では～` | `たとえば、わたしの けいけんでは～` | `ta-tô-ê-ba, wa-ta-shi nô kê-i-kên đê-wa` | Ví dụ, theo kinh nghiệm của tôi thì ~. |
-| **Phản biện** | `確かに～という意見もありますが、` | `たしかに～という いけんもありますが、` | `ta-shi-ka-ni ~ tô i-ư i-kên mô a-ri-ma-sư-ga` | Quả thật cũng có ý kiến cho rằng ~, nhưng... |
-| **Kết luận** | `以上のことから、私は～と考えます。` | `いじょうのことから、わたしは～と かんがえます。` | `i-jô: nô kô-tô ka-ra, wa-ta-shi-wa ~ tô kan-ga-ê-ma-sư` | Từ những điều trên, tôi cho rằng ~. |
+| Phần | Mẫu câu nối | Cách đọc | Nghĩa |
+| :---: | :--- | :--- | :--- |
+| **Mở bài** | `～について、私の意見を述べたいと思います。` | `～について、わたしの いけんを のべたいと おもいます。` | Về vấn đề ~, tôi xin trình bày ý kiến của mình. |
+| **Lý do 1** | `一つ目の理由は、～からです。` | `ひとつめの りゆうは、～からです。` | Lý do thứ nhất là vì ~. |
+| **Ví dụ** | `例えば、私の経験では～` | `たとえば、わたしの けいけんでは～` | Ví dụ, theo kinh nghiệm của tôi thì ~. |
+| **Phản biện** | `確かに～という意見もありますが、` | `たしかに～という いけんもありますが、` | Quả thật cũng có ý kiến cho rằng ~, nhưng... |
+| **Kết luận** | `以上のことから、私は～と考えます。` | `いじょうのことから、わたしは～と かんがえます。` | Từ những điều trên, tôi cho rằng ~. |
 
 ---
 

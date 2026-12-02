@@ -73,28 +73,28 @@ Dạng 5 là phần **nhanh nhất nhưng dễ mất điểm oan nhất** của 
 
 ### 2.1. 20 cụm đối đáp tức thì "thuộc lòng là ăn điểm" ở Dạng 5
 
-| STT | Cụm câu kích hoạt / Đáp lại | Cách đọc | Phiên âm Việt | Nghĩa thật & Tình huống dùng |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **とんでもないです** | `とんでもないです` | `tôn-dê-mô na-i dê-sư` | Không có gì đâu / Đâu có (đáp lại lời khen hoặc cảm ơn) |
-| 2 | **おかげさまで** | `おかげさまで` | `ô-ka-gê-sa-ma dê` | Nhờ ơn anh/chị (đáp lại câu hỏi thăm sức khỏe/tiến độ) |
-| 3 | **もう結構です** | `もうけっこうです` | `mô: kêk-kô: dê-sư` | Tôi đủ rồi ạ (**Từ chối** khi được mời thêm đồ) |
-| 4 | **お構いなく** | `おかまいなく` | `ô-ka-ma-i na-kư` | Đừng bận tâm / Đừng bày vẽ (khi chủ nhà định pha trà/dọn đồ) |
-| 5 | **お先にどうぞ** | `おさきにどうぞ` | `ô-sa-ki ni dô:-zô` | Mời anh/chị đi trước (nhường đường, thang máy) |
-| 6 | **助かりました** | `たすかりました` | `ta-sư-ka-ri-ma-shi-ta` | May quá, cảm ơn bạn đã giúp đỡ rất nhiều! |
-| 7 | **お気をつけて** | `おきをつけて` | `ô-ki ô tsư-kê-tê` | Anh/chị đi đường cẩn thận nhé (tiễn người đi) |
-| 8 | **お大事に** | `おだいじに` | `ô-da-i-ji ni` | Chúc bạn mau khỏe (khi nghe người kia bị ốm) |
-| 9 | **残念ですが** | `ざんねんですが` | `zan-nên dê-sư ga` | Rất tiếc nhưng... (mở đầu lời từ chối) |
-| 10 | **せっかくですが** | `せっかくですが` | `sêk-ka-kư dê-sư ga` | Đã cất công nhưng... (từ chối lời mời/đề nghị) |
-| 11 | **それはいけませんね** | `それはいけませんね` | `sô-rê wa i-kê-ma-sên nê` | Thế thì tệ quá / không ổn rồi (chia buồn khi nghe tin xấu/ốm) |
-| 12 | **気にしないで** | `きにしないで` | `ki ni shi-na-i dê` | Đừng để bụng / Không sao đâu (đáp lại lời xin lỗi) |
-| 13 | **こちらこそ** | `こちらこそ` | `kô-chi-ra kô-sô` | Chính tôi mới là người phải... (cảm ơn / xin lỗi lại) |
-| 14 | **どういたしまして** | `どういたしまして` | `dô: i-ta-shi-ma-shi-ta` | Không có chi (đáp lại lời cảm ơn — không dùng với sếp) |
-| 15 | **かしこまりました** | `かしこまりました` | `ka-shi-kô-ma-ri-ma-shi-ta` | Tôi đã rõ ạ (nhân viên đáp yêu cầu khách hàng) |
-| 16 | **ちょっと考えさせて** | `ちょっとかんがえさせて` | `chôt-tô kan-ga-ê-sa-sê-tê` | Để tôi suy nghĩ chút đã (thường là cách từ chối khéo) |
-| 17 | **構いませんよ** | `かまいませんよ` | `ka-ma-i-ma-sên yô` | Không sao đâu / Cứ tự nhiên (đồng ý lời xin phép) |
-| 18 | **あいにく出かけておりまして** | `あいにくでかけておりまして` | `a-i-ni-kư dê-ka-kê-tê ô-ri-ma-shi-tê` | Tiếc quá, anh ấy hiện đang đi ra ngoài rồi ạ (trực điện thoại) |
-| 19 | **どちら様でしょうか** | `どちらさまでしょうか` | `dô-chi-ra-sa-ma dê-shô:-ka` | Xin hỏi ai ở đầu dây đấy ạ? (lịch sự cao) |
-| 20 | **お待たせいたしました** | `おまたせいたしました` | `ô-ma-ta-sê i-ta-shi-ma-shi-ta` | Xin lỗi đã để quý khách/anh chị chờ lâu ạ |
+| STT | Cụm câu kích hoạt / Đáp lại | Cách đọc | Nghĩa thật & Tình huống dùng |
+| :---: | :--- | :--- | :--- |
+| 1 | **とんでもないです** | `とんでもないです` | Không có gì đâu / Đâu có (đáp lại lời khen hoặc cảm ơn) |
+| 2 | **おかげさまで** | `おかげさまで` | Nhờ ơn anh/chị (đáp lại câu hỏi thăm sức khỏe/tiến độ) |
+| 3 | **もう結構です** | `もうけっこうです` | Tôi đủ rồi ạ (**Từ chối** khi được mời thêm đồ) |
+| 4 | **お構いなく** | `おかまいなく` | Đừng bận tâm / Đừng bày vẽ (khi chủ nhà định pha trà/dọn đồ) |
+| 5 | **お先にどうぞ** | `おさきにどうぞ` | Mời anh/chị đi trước (nhường đường, thang máy) |
+| 6 | **助かりました** | `たすかりました` | May quá, cảm ơn bạn đã giúp đỡ rất nhiều! |
+| 7 | **お気をつけて** | `おきをつけて` | Anh/chị đi đường cẩn thận nhé (tiễn người đi) |
+| 8 | **お大事に** | `おだいじに` | Chúc bạn mau khỏe (khi nghe người kia bị ốm) |
+| 9 | **残念ですが** | `ざんねんですが` | Rất tiếc nhưng... (mở đầu lời từ chối) |
+| 10 | **せっかくですが** | `せっかくですが` | Đã cất công nhưng... (từ chối lời mời/đề nghị) |
+| 11 | **それはいけませんね** | `それはいけませんね` | Thế thì tệ quá / không ổn rồi (chia buồn khi nghe tin xấu/ốm) |
+| 12 | **気にしないで** | `きにしないで` | Đừng để bụng / Không sao đâu (đáp lại lời xin lỗi) |
+| 13 | **こちらこそ** | `こちらこそ` | Chính tôi mới là người phải... (cảm ơn / xin lỗi lại) |
+| 14 | **どういたしまして** | `どういたしまして` | Không có chi (đáp lại lời cảm ơn — không dùng với sếp) |
+| 15 | **かしこまりました** | `かしこまりました` | Tôi đã rõ ạ (nhân viên đáp yêu cầu khách hàng) |
+| 16 | **ちょっと考えさせて** | `ちょっとかんがえさせて` | Để tôi suy nghĩ chút đã (thường là cách từ chối khéo) |
+| 17 | **構いませんよ** | `かまいませんよ` | Không sao đâu / Cứ tự nhiên (đồng ý lời xin phép) |
+| 18 | **あいにく出かけておりまして** | `あいにくでかけておりまして` | Tiếc quá, anh ấy hiện đang đi ra ngoài rồi ạ (trực điện thoại) |
+| 19 | **どちら様でしょうか** | `どちらさまでしょうか` | Xin hỏi ai ở đầu dây đấy ạ? (lịch sự cao) |
+| 20 | **お待たせいたしました** | `おまたせいたしました` | Xin lỗi đã để quý khách/anh chị chờ lâu ạ |
 
 ### 2.2. Quy tắc "3 Không" khi làm Dạng 5 (`即時応答`)
 

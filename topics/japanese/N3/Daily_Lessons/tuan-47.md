@@ -94,14 +94,14 @@
 
 ### 2.2. Bảng đối chiếu 6 cặp Ngữ pháp N3 hay sai nhất trong `Error Log`
 
-| Cặp ngữ pháp dễ nhầm | Cách đọc | Phiên âm Việt | Điểm khác biệt cốt lõi |
-| :--- | :--- | :--- | :--- |
-| **～てばかりいる** vs **～ばかりだ** | `てばかりいる` / `ばかりだ` | `tê-ba-ka-ri i-rư` / `ba-ka-ri đa` | `てばかり`: cứ làm mãi 1 việc (chê trách) · `V-rư + ばかりだ`: ngày càng xấu đi |
-| **～わけだ** vs **～わけではない** | `わけだ` / `わけではない` | `wa-kê đa` / `wa-kê đê-wa na-i` | `わけだ`: thảo nào, đương nhiên · `わけではない`: không hẳn là (phủ định một phần) |
-| **～はずだ** vs **～べきだ** | `はずだ` / `べきだ` | `ha-zư đa` / `bê-ki đa` | `はずだ`: chắc chắn là (suy luận logic) · `べきだ`: nên làm (nghĩa vụ, đạo đức) |
-| **～によって** vs **～にとって** | `によって` / `にとって` | `ni yôt-tê` / `ni tôt-tê` | `によって`: tùy theo / bởi vì / bằng cách · `にとって`: đối với (lập trường của ai) |
-| **～たびに** vs **～ついでに** | `たびに` / `ついでに` | `ta-bi-ni` / `tsư-i-đê-ni` | `たびに`: mỗi lần A thì lại B · `ついでに`: nhân tiện làm A thì làm luôn B |
-| **～まま** vs **～っぱなし** | `まま` / `っぱなし` | `ma-ma` / `p-pa-na-shi` | `まま`: giữ nguyên trạng thái (trung tính) · `っぱなし`: để nguyên như vậy (trách móc, cẩu thả) |
+| Cặp ngữ pháp dễ nhầm | Cách đọc | Điểm khác biệt cốt lõi |
+| :--- | :--- | :--- |
+| **～てばかりいる** vs **～ばかりだ** | `てばかりいる` / `ばかりだ` | `てばかり`: cứ làm mãi 1 việc (chê trách) · `V-rư + ばかりだ`: ngày càng xấu đi |
+| **～わけだ** vs **～わけではない** | `わけだ` / `わけではない` | `わけだ`: thảo nào, đương nhiên · `わけではない`: không hẳn là (phủ định một phần) |
+| **～はずだ** vs **～べきだ** | `はずだ` / `べきだ` | `はずだ`: chắc chắn là (suy luận logic) · `べきだ`: nên làm (nghĩa vụ, đạo đức) |
+| **～によって** vs **～にとって** | `によって` / `にとって` | `によって`: tùy theo / bởi vì / bằng cách · `にとって`: đối với (lập trường của ai) |
+| **～たびに** vs **～ついでに** | `たびに` / `ついでに` | `たびに`: mỗi lần A thì lại B · `ついでに`: nhân tiện làm A thì làm luôn B |
+| **～まま** vs **～っぱなし** | `まま` / `っぱなし` | `まま`: giữ nguyên trạng thái (trung tính) · `っぱなし`: để nguyên như vậy (trách móc, cẩu thả) |
 
 *(Mở rộng rà soát thêm tại [35 Mẫu Ngữ pháp N3 Cốt lõi](../03_Grammar/Sentence_Patterns/mau-cau-n3-cot-loi.md).)*
 

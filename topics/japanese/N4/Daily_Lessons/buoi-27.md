@@ -60,30 +60,30 @@
 
 ### A. Từ vựng chủ đề Bài 38 (Minna II)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | --- | --- | --- | --- | --- |
-| 1 | 育てます | そだてます | `sô-da-tê-ma-sư` | Trồng, nuôi dưỡng | 花を育てます（trồng hoa）／ 子どもを育てます（nuôi con） |
-| 2 | 運びます | はこびます | `ha-kô-bi-ma-sư` | Vận chuyển, khuân vác | 荷物を運びます（khuân hành lý） |
-| 3 | 亡くなります | なくなります | `na-kư-na-ri-ma-sư` | Qua đời (lịch sự) | 祖父が亡くなりました（ông tôi đã qua đời） |
-| 4 | 入院します | にゅういんします | `niư:-in-shi-ma-sư` | Nhập viện | 病院に入院します（nhập viện） |
-| 5 | 退院します | たいいんします | `ta-i-in-shi-ma-sư` | Xuất viện | 来週退院します（tuần sau xuất viện） |
-| 6 | 入れます | いれます | `i-rê-ma-sư` | Bật (nguồn điện) | 電源を入れます（でんげんを いれます — bật nguồn） |
-| 7 | 切ります | きります | `ki-ri-ma-sư` | Tắt (nguồn điện) | 電源を切ります（でんげんを きります — tắt nguồn） |
-| 8 | 掛けます | かけます | `ka-kê-ma-sư` | Khóa (cửa) | 鍵を掛けます（かぎを かけます — khóa cửa） |
-| 9 | 気持ちがいい | きもちがいい | `ki-mô-chi-ga-i-i` | Thoải mái, dễ chịu | 風が気持ちがいい（gió mát dễ chịu） |
-| 10 | 気持ちが悪い | きもちがわるい | `ki-mô-chi-ga-wa-rư-i` | Khó chịu, buồn nôn | 少し気持ちが悪いです（hơi khó chịu trong người） |
-| 11 | 整理します | せいりします | `sê:-ri-shi-ma-sư` | Sắp xếp gọn gàng | 部屋を整理します（dọn sắp xếp phòng） |
-| 12 | うっかり | うっかり | `ưk-ka-ri` | Lỡ, sơ ý, đãng trí | うっかり忘れました（lỡ quên mất tiêu） |
-| 13 | 間違えます | まちがえます | `ma-chi-ga-ê-ma-sư` | Làm nhầm, sai | 番号を間違えました（bấm nhầm số） |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | --- | --- | --- | --- |
+| 1 | 育てます | そだてます | Trồng, nuôi dưỡng | 花を育てます（trồng hoa）／ 子どもを育てます（nuôi con） |
+| 2 | 運びます | はこびます | Vận chuyển, khuân vác | 荷物を運びます（khuân hành lý） |
+| 3 | 亡くなります | なくなります | Qua đời (lịch sự) | 祖父が亡くなりました（ông tôi đã qua đời） |
+| 4 | 入院します | にゅういんします | Nhập viện | 病院に入院します（nhập viện） |
+| 5 | 退院します | たいいんします | Xuất viện | 来週退院します（tuần sau xuất viện） |
+| 6 | 入れます | いれます | Bật (nguồn điện) | 電源を入れます（でんげんを いれます — bật nguồn） |
+| 7 | 切ります | きります | Tắt (nguồn điện) | 電源を切ります（でんげんを きります — tắt nguồn） |
+| 8 | 掛けます | かけます | Khóa (cửa) | 鍵を掛けます（かぎを かけます — khóa cửa） |
+| 9 | 気持ちがいい | きもちがいい | Thoải mái, dễ chịu | 風が気持ちがいい（gió mát dễ chịu） |
+| 10 | 気持ちが悪い | きもちがわるい | Khó chịu, buồn nôn | 少し気持ちが悪いです（hơi khó chịu trong người） |
+| 11 | 整理します | せいりします | Sắp xếp gọn gàng | 部屋を整理します（dọn sắp xếp phòng） |
+| 12 | うっかり | うっかり | Lỡ, sơ ý, đãng trí | うっかり忘れました（lỡ quên mất tiêu） |
+| 13 | 間違えます | まちがえます | Làm nhầm, sai | 番号を間違えました（bấm nhầm số） |
 
 ### B. Kanji mục tiêu hôm nay (4 chữ)
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Từ ghép thông dụng |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Từ ghép thông dụng |
 | :---: | --- | --- | --- | --- |
-| **育** | イク / そだ（てる・つ） | `i-kư, sô-da-tê-rư` | Nuôi dưỡng, giáo dục | 育てる（そだてる）、教育（きょういく） |
-| **運** | ウン / はこ（ぶ） | `ưn, ha-kô-bư` | Vận chuyển, vận mệnh | 運ぶ（はこぶ）、運動（うんどう） |
-| **院** | イン | `in` | Viện (bệnh viện, học viện) | 入院（にゅういん）、退院（たいいん） |
-| **忘** | ボウ / わす（れる） | `bô:, wa-sư-rê-rư` | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
+| **育** | イク / そだ（てる・つ） | **DỤC** | Nuôi dưỡng, giáo dục | 育てる（そだてる）、教育（きょういく） |
+| **運** | ウン / はこ（ぶ） | **VẬN** | Vận chuyển, vận mệnh | 運ぶ（はこぶ）、運動（うんどう） |
+| **院** | イン | **VIỆN** | Viện (bệnh viện, học viện) | 入院（にゅういん）、退院（たいいん） |
+| **忘** | ボウ / わす（れる） | **VONG** | Quên | 忘れる（わすれる）、忘れ物（わすれもの） |
 
 ---
 

@@ -8,8 +8,8 @@ summary: "Kế hoạch chi tiết từng tháng (Tháng 1 đến Tháng 12) vớ
 
 # Lộ trình 12 Tháng Tự học Tiếng Nhật từ Số 0 → N3 (4 Tiếng/Ngày)
 
-- **Cường độ:** **4 tiếng/ngày** (chia 2 phiên × 2 tiếng), học mới **5 ngày/tuần**, tổng ôn & hội thoại **Thứ 7**, kiểm tra & sửa lỗi **Chủ nhật**.
-- **Tổng thời lượng dự kiến:** **1.200 – 1.440 giờ** (10–12 tháng) — đủ để **thi đỗ JLPT N3 chắc chắn VÀ giao tiếp tự nhiên**, không học lệch kiểu "đỗ giấy nhưng câm".
+- **Cường độ:** **4 tiếng/ngày** (chia 2 phiên × 2 tiếng, gồm **200 phút thực học + 40 phút nghỉ ngắn** giữa các khối), học mới **5 ngày/tuần**, tổng ôn & hội thoại **Thứ 7**, **Chủ nhật nghỉ phục hồi** (chỉ ôn Anki nhẹ ≤ 15–20p nếu cần).
+- **Tổng thời lượng dự kiến:** **~1.200 giờ thực học** (12 tháng) — mức đầu tư phù hợp theo khung tham chiếu phổ biến để hướng tới **năng lực tương đương JLPT N3 kết hợp giao tiếp thực tế** *(lưu ý: tốc độ thực tế phụ thuộc vào mức độ kỷ luật và khả năng hấp thụ của từng người học; chưa có thử nghiệm định lượng trên nhóm người học cho giáo trình này)*.
 
 ---
 
@@ -30,13 +30,14 @@ summary: "Kế hoạch chi tiết từng tháng (Tháng 1 đến Tháng 12) vớ
 
 | Nhóm kỹ năng | N5 (Tháng 1–2) | N4 (Tháng 3–5) | N3 (Tháng 6–12) |
 | :--- | :---: | :---: | :---: |
-| **Từ vựng & Kanji** | 60 phút | 50 phút | 40 phút |
-| **Ngữ pháp** | 60 phút | 40 phút | 30 phút |
-| **Đọc hiểu** | 20 phút | 30 phút | 40 phút |
-| **Nghe hiểu & Shadowing** | 30 phút | 40 phút | 50 phút |
-| **Tạo câu & Giao tiếp** | 50 phút | 60 phút | 60 phút |
+| **Từ vựng & Kanji** | 45 phút | 40 phút | 35 phút |
+| **Ngữ pháp** | 45 phút | 35 phút | 30 phút |
+| **Đọc hiểu** | 20 phút | 25 phút | 35 phút |
+| **Nghe hiểu & Shadowing** | 25 phút | 35 phút | 40 phút |
+| **Tạo câu & Giao tiếp** | 45 phút | 45 phút | 40 phút |
 | **Ôn Anki & Sửa lỗi (`Error_Log`)** | 20 phút | 20 phút | 20 phút |
-| **Tổng cộng** | **240 phút** | **240 phút** | **240 phút** |
+| **Nghỉ ngắn giữa các khối (4 × 10p)** | **40 phút** | **40 phút** | **40 phút** |
+| **Tổng cộng (Khung 4 giờ)** | **240 phút** | **240 phút** | **240 phút** |
 
 ---
 
@@ -130,7 +131,7 @@ summary: "Kế hoạch chi tiết từng tháng (Tháng 1 đến Tháng 12) vớ
 
 ## 3. Tiêu chuẩn Thi Đỗ JLPT Chính thức (N5 – N4 – N3)
 
-> Bắt buộc đạt **đồng thời cả Tổng điểm VÀ Điểm liệt tối thiểu của từng phần**.
+> Bắt buộc đạt **đồng thời cả Tổng điểm VÀ Điểm liệt tối thiểu của từng phần**. *(Lưu ý: Kỳ thi JLPT chính thức chấm theo mô hình **IRT — Item Response Theory**, không quy đổi tuyến tính từ tỷ lệ câu đúng. Các mốc `≥ 75–80%` trong lộ trình này là **ngưỡng tham khảo nội bộ** để kiểm tra độ sẵn sàng, không phải chuẩn quy đổi điểm JLPT chính thức; luôn dùng **JLPT Official Practice Workbook Vol. 1 & 2** làm thước đo độc lập).*
 
 | Cấp độ | Thời gian thi | Tổng điểm đỗ | Điểm liệt từng phần |
 | :---: | :--- | :---: | :--- |

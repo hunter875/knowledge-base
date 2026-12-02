@@ -65,17 +65,17 @@
 
 ### 2.1. Bảng Xưng hô Gia đình & Từ vựng giao tiếp Bài 7 (Ngày B)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ thực tế |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ thực tế |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | かぞく / ごかぞく | 家族 / ご家族 | `ka-zô-kư, gô-ka-zô-kư` | gia đình (mình) / (người khác) | ご家族は 何人（なんにん）ですか *(gia đình bạn có mấy người?)* |
-| 2 | ちち / おとうさん | 父 / お父さん | `chi-chi, ô-tô:-san` | bố (mình) / bố (người khác) | 父は 会社員（かいしゃいん）です *(bố tôi là nhân viên công ty)* |
-| 3 | はは / おかあさん | 母 / お母さん | `ha-ha, ô-ka:-san` | mẹ (mình) / mẹ (người khác) | お母さんは お元気（げんき）ですか *(mẹ bạn có khỏe không?)* |
-| 4 | あに / おにいさん | 兄 / お兄さん | `a-ni, ô-ni-i-san` | anh trai (mình) / (người khác) | 兄に パソコンを もらいました *(nhận máy tính từ anh trai)* |
-| 5 | あね / おねえさん | 姉 / お姉さん | `a-nê, ô-nê-ê-san` | chị gái (mình) / (người khác) | 姉に 電話をかけます *(gọi điện cho chị gái)* |
-| 6 | おとうと / おとうとさん | 弟 / 弟さん | `ô-tô:-tô, ô-tô:-tô-san` | em trai (mình) / (người khác) | 弟に 英語を 教えます *(dạy tiếng Anh cho em trai)* |
-| 7 | いもうと / いもうとさん | 妹 / 妹さん | `i-mô:-tô, i-mô:-tô-san` | em gái (mình) / (người khác) | 妹に プレゼントを あげます *(tặng quà cho em gái)* |
-| 8 | おっと（しゅじん） / ごしゅじん | 夫（主人） / ご主人 | `ôt-tô-shư-jin, gô-shư-jin` | chồng (mình) / chồng (người khác) | ご主人は どちらですか *(chồng chị ở đâu / làm gì?)* |
-| 9 | つま（かない） / おくさん | 妻（家内） / 奥さん | `tsư-ma-ka-na-i, ô-kư-san` | vợ (mình) / vợ (người khác) | 妻に 花を あげました *(đã tặng hoa cho vợ)* |
+| 1 | かぞく / ごかぞく | 家族 / ご家族 | **GIA** | gia đình (mình) / (người khác) | ご家族は 何人（なんにん）ですか *(gia đình bạn có mấy người?)* |
+| 2 | ちち / おとうさん | 父 / お父さん | **PHỤ** | bố (mình) / bố (người khác) | 父は 会社員（かいしゃいん）です *(bố tôi là nhân viên công ty)* |
+| 3 | はは / おかあさん | 母 / お母さん | **MẪU** | mẹ (mình) / mẹ (người khác) | お母さんは お元気（げんき）ですか *(mẹ bạn có khỏe không?)* |
+| 4 | あに / おにいさん | 兄 / お兄さん | **HUYNH** | anh trai (mình) / (người khác) | 兄に パソコンを もらいました *(nhận máy tính từ anh trai)* |
+| 5 | あね / おねえさん | 姉 / お姉さん | **TỶ** | chị gái (mình) / (người khác) | 姉に 電話をかけます *(gọi điện cho chị gái)* |
+| 6 | おとうと / おとうとさん | 弟 / 弟さん | **ĐỆ** | em trai (mình) / (người khác) | 弟に 英語を 教えます *(dạy tiếng Anh cho em trai)* |
+| 7 | いもうと / いもうとさん | 妹 / 妹さん | **MUỘI** | em gái (mình) / (người khác) | 妹に プレゼントを あげます *(tặng quà cho em gái)* |
+| 8 | おっと（しゅじん） / ごしゅじん | 夫（主人） / ご主人 | **PHU** | chồng (mình) / chồng (người khác) | ご主人は どちらですか *(chồng chị ở đâu / làm gì?)* |
+| 9 | つま（かない） / おくさん | 妻（家内） / 奥さん | **THÊ** | vợ (mình) / vợ (người khác) | 妻に 花を あげました *(đã tặng hoa cho vợ)* |
 | 10 | もう | — | `mô:` | đã ~ rồi | もう 宿題（しゅくだい）を しました *(đã làm bài tập rồi)* |
 | 11 | まだ | — | `ma-da` | vẫn chưa | いいえ、まだです *(không, vẫn chưa)* |
 | 12 | これから | — | `kô-rê-ka-ra` | từ bây giờ, sắp sửa | これから 昼ごはんを 食べます *(giờ tôi sắp đi ăn trưa)* |

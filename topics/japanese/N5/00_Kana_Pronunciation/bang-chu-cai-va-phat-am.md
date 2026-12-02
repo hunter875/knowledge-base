@@ -48,9 +48,9 @@ Dùng cho từ mượn nước ngoài, tên riêng nước ngoài, từ tượng
 | **w** | ワ | — | — | — | ヲ (o) |
 | **n** | ン | | | | |
 
-> **Cặp chữ dễ nhầm cần nhìn kỹ nét phẩy:**
-> - **シ (shi)** nét đi **ngang từ dưới lên** ↔ **ツ (tsu)** nét đi **dọc từ trên xuống**.
-> - **ソ (so)** nét đi **từ trên xuống** ↔ **ン (n)** nét đi **từ dưới lên**.
+> **Cặp chữ dễ nhầm cần nhìn kỹ hướng nét dài & vị trí 2 nét ngắn:**
+> - **シ (shi):** 2 nét ngắn xếp **dọc** bên trái, nét dài kéo **từ dưới lên phải**. ↔ **ツ (tsu):** 2 nét ngắn xếp **ngang** ở trên, nét dài kéo **từ trên xuống trái**.
+> - **ソ (so):** nét dài kéo **từ trên xuống trái** ↔ **ン (n):** nét dài kéo **từ dưới lên phải**.
 
 ---
 
@@ -153,19 +153,19 @@ Tiếng Nhật không dùng thanh điệu như tiếng Việt, mà dùng **độ
 | **Nakadaka (中高 - Cao giữa)** | L-H-L-(L) | たまご (L-H-L) | trứng |
 | **Odaka (尾高 - Cao cuối)** | L-H-H-(L) | はな (L-H) + が (L) | hoa |
 
-> **10 Cặp tối thiểu kinh điển dễ nói nhầm nghĩa nhất (N5 → N3):**
-> | Cách đọc | Cao đầu (H-L) | Lên cuối (L-H) |
+> **10 Cặp tối thiểu kinh điển dễ nói nhầm nghĩa nhất (giọng chuẩn Tokyo, N5 → N3):**
+> | Cách đọc | Kiểu A (có điểm rơi cao độ) | Kiểu B (không rơi hoặc rơi khác vị trí) |
 > | :--- | :--- | :--- |
-> | **あめ** | 雨 (mưa) | 飴 (kẹo) |
-> | **はし** | 箸 (đũa) | 橋 (cây cầu) |
-> | **かみ** | 神 (thần linh) | 紙 (giấy) / 髪 (tóc) |
-> | **かき** | 牡蠣 (hàu) | 柿 (quả hồng) |
-> | **さけ** | 鮭 (cá hồi) | 酒 (rượu) |
-> | **あつい** | 熱い・暑い (nóng) — L-H-L | 厚い (dày) — L-H-H |
-> | **かえる** | 帰る (về nhà) — H-L-L | 変える (thay đổi) — L-H-H |
-> | **きる** | 切る (cắt) — H-L | 着る (mặc) — L-H |
-> | **ふる** | 降る (rơi/mưa) — H-L | 振る (vẫy/lắc) — L-H |
-> | **はな** | 花 (hoa) — L-H + が(L) | 鼻 (mũi) — L-H + が(H) |
+> | **あめ** | 雨 (mưa) — **Atamadaka** H-L + が(L) | 飴 (kẹo) — **Heiban** L-H + が(H) |
+> | **はし** | 箸 (đũa) — **Atamadaka** H-L + が(L) | 橋 (cây cầu) — **Odaka** L-H + が(L) |
+> | **かみ** | 神 (thần linh) — **Atamadaka** H-L + が(L) | 紙 (giấy) / 髪 (tóc) — **Odaka** L-H + が(L) |
+> | **かき** | 牡蠣 (hàu) — **Atamadaka** H-L + が(L) | 柿 (quả hồng) — **Heiban** L-H + が(H) |
+> | **さけ** | 鮭 (cá hồi) — **Atamadaka** H-L + が(L) | 酒 (rượu) — **Heiban** L-H + が(H) |
+> | **あつい** | 熱い・暑い (nóng) — **Nakadaka** L-H-L | 厚い (dày) — **Heiban** L-H-H |
+> | **かえる** | 帰る (về nhà) — **Atamadaka** H-L-L | 変える (thay đổi) — **Heiban** L-H-H |
+> | **きる** | 切る (cắt) — **Atamadaka** H-L | 着る (mặc) — **Heiban** L-H |
+> | **ふる** | 降る (rơi/mưa) — **Atamadaka** H-L | 振る (vẫy/lắc) — **Heiban** L-H |
+> | **はな** | 花 (hoa) — **Odaka** L-H + が(L) | 鼻 (mũi) — **Heiban** L-H + が(H) |
 >
 > **Công cụ tự kiểm tra Trọng âm miễn phí:** Cài extension **Yomitan** (kèm từ điển Pitch Accent) trên máy tính hoặc tra trực tiếp trên **[OJAD (Đại học Tokyo)](https://www.gavo.t.u-tokyo.ac.jp/ojad/)** để xem đường cao độ và nghe mẫu chuẩn.
 

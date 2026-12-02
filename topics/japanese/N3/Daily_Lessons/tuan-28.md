@@ -77,37 +77,37 @@ Cuối cùng, không thể khẳng định một chiều cái nào ưu việt h�
 
 ### A. 16 từ & cụm từ cốt lõi trong Đọc hiểu Trung văn N3
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 電子書籍 | でんししょせき | đên-shi shô-sê-ki | Sách điện tử | 電子書籍を購入する (mua sách điện tử) |
-| 2 | 持ち運ぶ | もちはこぶ | mô-chi-ha-kô-bư | Mang theo bên mình | 軽くて持ち運びやすい (nhẹ và dễ mang theo) |
-| 3 | 端末 | たんまつ | tan-ma-tsư | Thiết bị đầu cuối | 一台の端末に保存する (lưu trong một thiết bị) |
-| 4 | 社会人 | しゃかいじん | sha-ka-i-jin | Người đã đi làm | 社会人として働く (làm việc như người trưởng thành) |
-| 5 | 普及する | ふきゅうする | fư-kyư: sư-rư | Phổ biến rộng rãi | スマホが急速に普及する (smartphone phổ biến nhanh) |
-| 6 | 感覚 | かんかく | kan-ka-kư | Cảm giác | ページをめくる感覚 (cảm giác lật trang) |
-| 7 | 味わう | あじわう | a-ji-wa-ư | Thưởng thức, cảm nhận | 達成感を味わう (cảm nhận niềm vui hoàn thành) |
-| 8 | 結局 | けっきょく | kêk-kyô-kư | Cuối cùng thì, rốt cuộc | 結局、元の案に戻った (cuối cùng quay lại phương án cũ) |
-| 9 | 優れる | すぐれる | sư-gư-rê-rư | Ưu việt, xuất sắc | 機能に優れている (ưu việt về tính năng) |
-| 10 | 一概に～ない | いちがいに～ない | i-chi-ga-i ni ~ na-i | Không thể nói vơ đũa cả nắm | 一概に悪いとは言えない (không thể nói chung là xấu) |
-| 11 | 使い分ける | つかいわける | tsư-ka-i-wa-kê-rư | Dùng phân biệt tùy lúc | 場合によって使い分ける (dùng linh hoạt tùy trường hợp) |
-| 12 | ますます | ますます | ma-sư-ma-sư | Ngày càng (tăng tiến) | ますます重要になる (ngày càng trở nên quan trọng) |
-| 13 | 中心に | ちゅうしんに | chư:-shin ni | Lấy… làm trung tâm | 若者を中心に人気だ (nổi tiếng chủ yếu ở giới trẻ) |
-| 14 | 少なくない | すくなくない | sư-kư-na-kư na-i | Không ít (nhấn mạnh là nhiều) | 反対する人も少なくない (người phản đối không ít) |
-| 15 | じっくり | じっくり | jik-kư-ri | Kỹ lưỡng, thong thả | じっくり考える (suy nghĩ thật kỹ) |
-| 16 | 目的 | もくてき | mô-kư-tê-ki | Mục đích | 目的に合わせる (phù hợp với mục đích) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 電子書籍 | でんししょせき | Sách điện tử | 電子書籍を購入する (mua sách điện tử) |
+| 2 | 持ち運ぶ | もちはこぶ | Mang theo bên mình | 軽くて持ち運びやすい (nhẹ và dễ mang theo) |
+| 3 | 端末 | たんまつ | Thiết bị đầu cuối | 一台の端末に保存する (lưu trong một thiết bị) |
+| 4 | 社会人 | しゃかいじん | Người đã đi làm | 社会人として働く (làm việc như người trưởng thành) |
+| 5 | 普及する | ふきゅうする | Phổ biến rộng rãi | スマホが急速に普及する (smartphone phổ biến nhanh) |
+| 6 | 感覚 | かんかく | Cảm giác | ページをめくる感覚 (cảm giác lật trang) |
+| 7 | 味わう | あじわう | Thưởng thức, cảm nhận | 達成感を味わう (cảm nhận niềm vui hoàn thành) |
+| 8 | 結局 | けっきょく | Cuối cùng thì, rốt cuộc | 結局、元の案に戻った (cuối cùng quay lại phương án cũ) |
+| 9 | 優れる | すぐれる | Ưu việt, xuất sắc | 機能に優れている (ưu việt về tính năng) |
+| 10 | 一概に～ない | いちがいに～ない | Không thể nói vơ đũa cả nắm | 一概に悪いとは言えない (không thể nói chung là xấu) |
+| 11 | 使い分ける | つかいわける | Dùng phân biệt tùy lúc | 場合によって使い分ける (dùng linh hoạt tùy trường hợp) |
+| 12 | ますます | ますます | Ngày càng (tăng tiến) | ますます重要になる (ngày càng trở nên quan trọng) |
+| 13 | 中心に | ちゅうしんに | Lấy… làm trung tâm | 若者を中心に人気だ (nổi tiếng chủ yếu ở giới trẻ) |
+| 14 | 少なくない | すくなくない | Không ít (nhấn mạnh là nhiều) | 反対する人も少なくない (người phản đối không ít) |
+| 15 | じっくり | じっくり | Kỹ lưỡng, thong thả | じっくり考える (suy nghĩ thật kỹ) |
+| 16 | 目的 | もくてき | Mục đích | 目的に合わせる (phù hợp với mục đích) |
 
 ### B. 8 Kanji hay nhầm trong mốc kiểm tra 400 Kanji
 
-| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Cặp dễ nhầm cần phân biệt |
+| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Cặp dễ nhầm cần phân biệt |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **普** | フ | — | fư | Phổ thông, rộng khắp | 普及 (fư-kyư:) ≠ 普通 (fư-tsư:) |
-| **及** | キュウ | およぶ | kyư: / ô-yô-bư | Lan tới, đạt tới | 普及 (fư-kyư:) ≠ 吸収 (kyư:-shư:) |
-| **感** | カン | — | kan | Cảm nhận | 感覚 (kan-ka-kư) ≠ 感謝 (kan-sha) |
-| **覚** | カク | おぼえる・さめる | ka-kư / ô-bô-ê-rư | Giác quan, ghi nhớ | 感覚 (kan-ka-kư) ≠ 覚悟 (ka-kư-gô) |
-| **優** | ユウ | やさしい・すぐれる | yư: / sư-gư-rê-rư | Ưu việt, dịu dàng | 優れる (sư-gư-rê-rư) ≠ 優しい (ya-sa-shi-i) |
-| **局** | キョク | — | kyô-kư | Cục, kết cục | 結局 (kêk-kyô-kư) ≠ 郵便局 (yư:-bin-kyô-kư) |
-| **適** | テキ | — | tê-ki | Thích hợp | 適切 (tê-ki-sê-tsư) ≠ 快適 (ka-i-tê-ki) |
-| **際** | サイ | きわ | sa-i / ki-wa | Dịp, thực tế | 実際 (jis-sa-i) ≠ 国際 (kô-kư-sa-i) |
+| **普** | フ | — | **PHỔ** | Phổ thông, rộng khắp | 普及 (fư-kyư:) ≠ 普通 (fư-tsư:) |
+| **及** | キュウ | およぶ | **CẬP** | Lan tới, đạt tới | 普及 (fư-kyư:) ≠ 吸収 (kyư:-shư:) |
+| **感** | カン | — | **CẢM** | Cảm nhận | 感覚 (kan-ka-kư) ≠ 感謝 (kan-sha) |
+| **覚** | カク | おぼえる・さめる | **GIÁC** | Giác quan, ghi nhớ | 感覚 (kan-ka-kư) ≠ 覚悟 (ka-kư-gô) |
+| **優** | ユウ | やさしい・すぐれる | **ƯU** | Ưu việt, dịu dàng | 優れる (sư-gư-rê-rư) ≠ 優しい (ya-sa-shi-i) |
+| **局** | キョク | — | **CỤC** | Cục, kết cục | 結局 (kêk-kyô-kư) ≠ 郵便局 (yư:-bin-kyô-kư) |
+| **適** | テキ | — | **THÍCH** | Thích hợp | 適切 (tê-ki-sê-tsư) ≠ 快適 (ka-i-tê-ki) |
+| **際** | サイ | きわ | **TẾ** | Dịp, thực tế | 実際 (jis-sa-i) ≠ 国際 (kô-kư-sa-i) |
 
 ---
 

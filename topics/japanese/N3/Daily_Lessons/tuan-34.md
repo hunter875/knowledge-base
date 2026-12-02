@@ -90,39 +90,39 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **休憩室** | `きゅうけいしつ` | `kiư:-kê:-shi-tsư` | phòng nghỉ giải lao | 会社の休憩室で話す |
-| 2 | **見た目** | `みため` | `mi-ta-mê` | vẻ bề ngoài | 見た目は古いが味がいい |
-| 3 | **量** | `りょう` | `riô:` | lượng, khẩu phần | 量が多い (lượng nhiều) |
-| 4 | **予定** | `よてい` | `yô-tê:` | dự định, lịch trình | 週末の予定を立てる |
-| 5 | **合格** | `ごうかく` | `gô:-ka-kư` | đỗ, đạt (kỳ thi) | 試験に合格する |
-| 6 | **後輩** | `こうはい` | `kô:-ha-i` | hậu bối, đàn em | 会社の後輩 (đàn em ở công ty) |
-| 7 | **受かる** | `うかる` | `ư-ka-rư` | thi đậu (văn nói của 合格) | 絶対受かる (chắc chắn đậu) |
-| 8 | **自信満々** | `じしんまんまん` | `ji-shin-man-man` | tràn đầy tự tin | 自信満々に言う |
-| 9 | **うらやましい** | `うらやましい` | `ư-ra-ya-ma-shi:` | ghen tị, ngưỡng mộ | 才能がうらやましい |
-| 10 | **文句** | `もんく` | `môn-kư` | lời phàn nàn | 文句ばかり言う |
-| 11 | **地域** | `ちいき` | `chi-i-ki` | khu vực, vùng miền | 関東から東北にかけての地域 |
-| 12 | **範囲** | `はんい` | `han-i` | phạm vi | 試験の範囲 (phạm vi thi) |
-| 13 | **基準** | `きじゅん` | `ki-jưn` | tiêu chuẩn, chuẩn mực | 基準を超える (vượt chuẩn) |
-| 14 | **想像** | `そうぞう` | `sô:-zô:` | tưởng tượng | 想像以上に難しい |
-| 15 | **我慢** | `がまん` | `ga-man` | chịu đựng, nhẫn nhịn | 我慢できないほど暑い |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **休憩室** | `きゅうけいしつ` | phòng nghỉ giải lao | 会社の休憩室で話す |
+| 2 | **見た目** | `みため` | vẻ bề ngoài | 見た目は古いが味がいい |
+| 3 | **量** | `りょう` | lượng, khẩu phần | 量が多い (lượng nhiều) |
+| 4 | **予定** | `よてい` | dự định, lịch trình | 週末の予定を立てる |
+| 5 | **合格** | `ごうかく` | đỗ, đạt (kỳ thi) | 試験に合格する |
+| 6 | **後輩** | `こうはい` | hậu bối, đàn em | 会社の後輩 (đàn em ở công ty) |
+| 7 | **受かる** | `うかる` | thi đậu (văn nói của 合格) | 絶対受かる (chắc chắn đậu) |
+| 8 | **自信満々** | `じしんまんまん` | tràn đầy tự tin | 自信満々に言う |
+| 9 | **うらやましい** | `うらやましい` | ghen tị, ngưỡng mộ | 才能がうらやましい |
+| 10 | **文句** | `もんく` | lời phàn nàn | 文句ばかり言う |
+| 11 | **地域** | `ちいき` | khu vực, vùng miền | 関東から東北にかけての地域 |
+| 12 | **範囲** | `はんい` | phạm vi | 試験の範囲 (phạm vi thi) |
+| 13 | **基準** | `きじゅん` | tiêu chuẩn, chuẩn mực | 基準を超える (vượt chuẩn) |
+| 14 | **想像** | `そうぞう` | tưởng tượng | 想像以上に難しい |
+| 15 | **我慢** | `がまん` | chịu đựng, nhẫn nhịn | 我慢できないほど暑い |
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :--- | :--- | :--- | :--- |
-| **憩** | ケイ / いこ(う) | `kê: / i-kô-ư` | nghỉ ngơi | 休憩 (`kiư:-kê:`) |
-| **量** | リョウ / はか(る) | `riô: / ha-ka-rư` | khối lượng, đo lường | 数量 (`sư:-riô:`), 音量 (`ôn-riô:`) |
-| **輩** | ハイ | `ha-i` | thế hệ, lớp người | 後輩 (`kô:-ha-i`), 先輩 (`sên-pa-i`) |
-| **満** | マン / み(ちる) | `man / mi-chi-rư` | đầy đủ, mãn nguyện | 自信満々 (`ji-shin-man-man`), 満足 (`man-zô-kư`) |
-| **域** | イキ | `i-ki` | khu vực, vùng | 地域 (`chi-i-ki`) |
-| **範** | ハン | `han` | khuôn mẫu, phạm vi | 範囲 (`han-i`) |
-| **囲** | イ / かこ(む) | `i / ka-kô-mư` | bao quanh | 範囲 (`han-i`), 周囲 (`shư:-i`) |
+| **憩** | ケイ / いこ(う) | **KHẾ** | nghỉ ngơi | 休憩 (`kiư:-kê:`) |
+| **量** | リョウ / はか(る) | **LƯỢNG** | khối lượng, đo lường | 数量 (`sư:-riô:`), 音量 (`ôn-riô:`) |
+| **輩** | ハイ | **BỐI** | thế hệ, lớp người | 後輩 (`kô:-ha-i`), 先輩 (`sên-pa-i`) |
+| **満** | マン / み(ちる) | **MÃN** | đầy đủ, mãn nguyện | 自信満々 (`ji-shin-man-man`), 満足 (`man-zô-kư`) |
+| **域** | イキ | **VỰC** | khu vực, vùng | 地域 (`chi-i-ki`) |
+| **範** | ハン | **PHẠM** | khuôn mẫu, phạm vi | 範囲 (`han-i`) |
+| **囲** | イ / かこ(む) | **VI** | bao quanh | 範囲 (`han-i`), 周囲 (`shư:-i`) |
 
 ---
 

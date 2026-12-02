@@ -85,28 +85,28 @@
 
 ### 2.1. 20 từ khóa "sống còn" xuất hiện liên tục trong tờ rơi & bảng biểu N3
 
-| STT | Từ / Cụm từ | Cách đọc | Phiên âm Việt | Nghĩa & Cách nhận diện trong bảng |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **対象（たいしょう）** | `たいしょう` | `ta-i-shô:` | Đối tượng áp dụng (độ tuổi, trình độ) |
-| 2 | **対象外** | `たいしょうがい` | `ta-i-shô:-ga-i` | Ngoài đối tượng áp dụng (**bẫy loại trừ**) |
-| 3 | **定員** | `ていいん` | `tê:-in` | Sĩ số tối đa / giới hạn người |
-| 4 | **先着順** | `せんちゃくじゅん` | `sên-cha-kư-jưn` | Ai đăng ký trước được trước |
-| 5 | **抽選** | `ちゅうせん` | `chư:-sên` | Bốc thăm chọn ngẫu nhiên |
-| 6 | **必着** | `ひっちゃく` | `hit-cha-kư` | Phải đến nơi chậm nhất vào ngày... (khác dấu bưu điện) |
-| 7 | **当日消印有効** | `とうじつけしいんゆうこう` | `tô:-ji-tsư kê-shi-in yư:-kô:` | Tính theo dấu bưu điện ngày hôm đó vẫn hợp lệ |
-| 8 | **事前予約** | `じぜんよやく` | `ji-zên yô-ya-kư` | Đặt trước (không thể đến thẳng) |
-| 9 | **窓口** | `まどぐち` | `ma-dô-gư-chi` | Quầy tiếp nhận / quầy giao dịch |
-| 10 | **在住・在勤** | `ざいじゅう・ざいきん` | `za-i-jư: / za-i-kin` | Đang cư trú / Đang làm việc (tại khu vực đó) |
-| 11 | **一律** | `いちりつ` | `i-chi-ri-tsư` | Đồng giá, áp dụng chung cho mọi đối tượng |
-| 12 | **別途** | `べっと` | `bêt-tô` | Thu riêng, tính riêng (ngoài phí chính) |
-| 13 | **不問** | `ふもん` | `phư-môn` | Không yêu cầu (tuổi tác, kinh nghiệm, trình độ) |
-| 14 | **不可** | `ふか` | `phư-ka` | Không được phép / không chấp nhận |
-| 15 | **無料 / 有料** | `むりょう / ゆうりょう` | `mư-riô: / yư:-riô:` | Miễn phí / Có tính phí |
-| 16 | **割引 / 半額** | `わりびき / はんがく` | `wa-ri-bi-ki / han-ga-kư` | Giảm giá / Giảm một nửa (50%) |
-| 17 | **休館日** | `きゅうかんび` | `kiư:-kan-bi` | Ngày đóng cửa (bảo tàng, thư viện, trung tâm) |
-| 18 | **祝日の場合は翌日** | `しゅくじつのばあいはよくじつ` | `shư-kư-ji-tsư nô ba-a-i wa yô-kư-ji-tsư` | Nếu trùng ngày lễ thì chuyển sang ngày hôm sau |
-| 19 | **～を除く** | `～をのぞく` | `ô nô-zô-kư` | Ngoại trừ ~ |
-| 20 | **～に限る** | `～にかぎる` | `ni ka-gi-rư` | Chỉ giới hạn cho ~ |
+| STT | Từ / Cụm từ | Cách đọc | Nghĩa & Cách nhận diện trong bảng |
+| :---: | :--- | :--- | :--- |
+| 1 | **対象（たいしょう）** | `たいしょう` | Đối tượng áp dụng (độ tuổi, trình độ) |
+| 2 | **対象外** | `たいしょうがい` | Ngoài đối tượng áp dụng (**bẫy loại trừ**) |
+| 3 | **定員** | `ていいん` | Sĩ số tối đa / giới hạn người |
+| 4 | **先着順** | `せんちゃくじゅん` | Ai đăng ký trước được trước |
+| 5 | **抽選** | `ちゅうせん` | Bốc thăm chọn ngẫu nhiên |
+| 6 | **必着** | `ひっちゃく` | Phải đến nơi chậm nhất vào ngày... (khác dấu bưu điện) |
+| 7 | **当日消印有効** | `とうじつけしいんゆうこう` | Tính theo dấu bưu điện ngày hôm đó vẫn hợp lệ |
+| 8 | **事前予約** | `じぜんよやく` | Đặt trước (không thể đến thẳng) |
+| 9 | **窓口** | `まどぐち` | Quầy tiếp nhận / quầy giao dịch |
+| 10 | **在住・在勤** | `ざいじゅう・ざいきん` | Đang cư trú / Đang làm việc (tại khu vực đó) |
+| 11 | **一律** | `いちりつ` | Đồng giá, áp dụng chung cho mọi đối tượng |
+| 12 | **別途** | `べっと` | Thu riêng, tính riêng (ngoài phí chính) |
+| 13 | **不問** | `ふもん` | Không yêu cầu (tuổi tác, kinh nghiệm, trình độ) |
+| 14 | **不可** | `ふか` | Không được phép / không chấp nhận |
+| 15 | **無料 / 有料** | `むりょう / ゆうりょう` | Miễn phí / Có tính phí |
+| 16 | **割引 / 半額** | `わりびき / はんがく` | Giảm giá / Giảm một nửa (50%) |
+| 17 | **休館日** | `きゅうかんび` | Ngày đóng cửa (bảo tàng, thư viện, trung tâm) |
+| 18 | **祝日の場合は翌日** | `しゅくじつのばあいはよくじつ` | Nếu trùng ngày lễ thì chuyển sang ngày hôm sau |
+| 19 | **～を除く** | `～をのぞく` | Ngoại trừ ~ |
+| 20 | **～に限る** | `～にかぎる` | Chỉ giới hạn cho ~ |
 
 ### 2.2. 4 Cái bẫy kinh điển của `情報検索` & Cách phá giải trong 3 phút
 

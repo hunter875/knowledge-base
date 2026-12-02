@@ -589,7 +589,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, culture, aging-society, disas
 
 # PHẦN 3: NGHE HIỂU (28 câu · 40 phút)
 
-> 🎧 **Audio Nghe hiểu MP3 Full 28 câu (Giọng Nhật Nam/Nữ):** [▶️ Mở file Audio de-thi-thu-n3-so-04.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-04.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
+> 🎧 **Audio Nghe hiểu MP3 Full 28 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n3-so-04.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-04.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
 ---
 

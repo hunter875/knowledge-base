@@ -67,7 +67,7 @@
 
 ### 2.1. Bảng Đối chiếu 7 Trợ từ cốt lõi Tuần 3 (Bài 4–6)
 
-| STT | Từ vựng / Trợ từ (Kana) | Kanji | Phiên âm Việt | Nghĩa / Chức năng | Cụm / Ví dụ chuẩn xác |
+| STT | Từ vựng / Trợ từ (Kana) | Kanji | Hán Việt | Nghĩa / Chức năng | Cụm / Ví dụ chuẩn xác |
 | :-: | :--- | :---: | :--- | :--- | :--- |
 | 1 | に *(thời gian)* | — | `ni` | vào lúc (mốc giờ/ngày có số) | 7時（しちじ）**に** 起（お）きます *(dậy lúc 7h)* |
 | 2 | に *(đối tượng gặp)* | — | `ni` | gặp ai đó | 友達（ともだち）**に** 会（あ）います *(gặp bạn)* |
@@ -77,10 +77,10 @@
 | 6 | で *(nơi hành động)* | — | `dê` | làm hành động tại địa điểm nào | 図書館（としょかん）**で** 勉強（べんきょう）します *(học ở thư viện)* |
 | 7 | と *(cùng ai / và)* | — | `tô` | cùng với ai / liệt kê danh từ | 家族（かぞく）**と** 食べます *(ăn cùng gia đình)* |
 | 8 | を *(đọc là `お`)* | — | `ô   ô` | tân ngữ của ngoại động từ | 音楽（おんがく）**を** 聞（き）きます *(nghe nhạc)* |
-| 9 | なにも ～ません | 何も | `na-ni-mô ma-sên` | không (làm/ăn) gì cả | 何**も** 食べませんでした *(đã không ăn gì cả)* |
+| 9 | なにも ～ません | 何も | **HÀ** | không (làm/ăn) gì cả | 何**も** 食べませんでした *(đã không ăn gì cả)* |
 | 10 | どこへも ～ません | — | `dô-kô-hê-mô ma-sên` | không đi đâu cả | どこへ**も** 行きませんでした *(đã không đi đâu cả)* |
 | 11 | じゃ、また あした | — | `ja, ma-ta a-shi-ta` | vậy hẹn gặp lại ngày mai | じゃ、また 来週（らいしゅう） *(hẹn gặp tuần sau)* |
-| 12 | ときどき / いつも | 時々 / — | `tô-ki-dô-ki, i-tsư-mô` | thỉnh thoảng / luôn luôn | ときどき 映画（えいが）を 見ます *(thỉnh thoảng xem phim)* |
+| 12 | ときどき / いつも | 時々 / — | **THỜI** | thỉnh thoảng / luôn luôn | ときどき 映画（えいが）を 見ます *(thỉnh thoảng xem phim)* |
 
 ### 2.2. Bảng Tổng duyệt 11 Kanji Tuần 3 (`日・月・時・分・行・来・年・食・飲・見・聞`)
 

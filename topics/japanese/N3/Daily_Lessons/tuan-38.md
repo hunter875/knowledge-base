@@ -102,39 +102,39 @@ Không chỉ dựa vào sức mạnh ý chí, mà tận dụng khéo léo cơ ch
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi chuyên trị Trung văn N3
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **やる気** | `やるき` | `ya-rư-ki` | động lực, tinh thần hăng hái | やる気にあふれる |
-| 2 | **結局** | `けっきょく` | `kêk-kiô-kư` | rốt cuộc, cuối cùng | 結局続かない |
-| 3 | **心理学** | `しんりがく` | `shin-ri-ga-kư` | tâm lý học | 心理学の研究によると |
-| 4 | **利益** | `りえき` | `ri-ê-ki` | lợi ích, lợi nhuận | 将来の大きな利益 |
-| 5 | **性質** | `せいしつ` | `sê:-shi-tsư` | tính chất, bản tính | 脳の性質 (bản tính của não) |
-| 6 | **資格** | `しかく` | `shi-ka-kư` | chứng chỉ, tư cách | 資格の合格を目指す |
-| 7 | **魅力的** | `みりょくてき` | `mi-riô-kư-tê-ki` | hấp dẫn, lôi cuốn | 魅力的な目標 |
-| 8 | **有効** | `ゆうこう` | `yư:-kô:` | hữu hiệu, có hiệu lực | 有効な対策 (biện pháp hiệu quả) |
-| 9 | **直後** | `ちょくご` | `chô-kư-gô` | ngay sau khi | 行動した直後に |
-| 10 | **お気に入り** | `おきにいり` | `ô-ki-ni-i-ri` | yêu thích nhất | お気に入りの音楽 |
-| 11 | **工夫** | `くふう` | `kư-fư:` | sáng kiến, cách làm khéo léo | このような工夫をする |
-| 12 | **意志** | `いし` | `i-shi` | ý chí | 意志の力に頼る |
-| 13 | **頼る** | `たよる` | `ta-yô-rư` | dựa dẫm, trông cậy vào | 他人に頼る |
-| 14 | **仕組み** | `しくみ` | `shi-kư-mi` | cơ chế, cấu trúc vận hành | 脳の仕組みを利用する |
-| 15 | **秘訣** | `ひけつ` | `hi-kê-tsư` | bí quyết | 長続きさせる秘訣 |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **やる気** | `やるき` | động lực, tinh thần hăng hái | やる気にあふれる |
+| 2 | **結局** | `けっきょく` | rốt cuộc, cuối cùng | 結局続かない |
+| 3 | **心理学** | `しんりがく` | tâm lý học | 心理学の研究によると |
+| 4 | **利益** | `りえき` | lợi ích, lợi nhuận | 将来の大きな利益 |
+| 5 | **性質** | `せいしつ` | tính chất, bản tính | 脳の性質 (bản tính của não) |
+| 6 | **資格** | `しかく` | chứng chỉ, tư cách | 資格の合格を目指す |
+| 7 | **魅力的** | `みりょくてき` | hấp dẫn, lôi cuốn | 魅力的な目標 |
+| 8 | **有効** | `ゆうこう` | hữu hiệu, có hiệu lực | 有効な対策 (biện pháp hiệu quả) |
+| 9 | **直後** | `ちょくご` | ngay sau khi | 行動した直後に |
+| 10 | **お気に入り** | `おきにいり` | yêu thích nhất | お気に入りの音楽 |
+| 11 | **工夫** | `くふう` | sáng kiến, cách làm khéo léo | このような工夫をする |
+| 12 | **意志** | `いし` | ý chí | 意志の力に頼る |
+| 13 | **頼る** | `たよる` | dựa dẫm, trông cậy vào | 他人に頼る |
+| 14 | **仕組み** | `しくみ` | cơ chế, cấu trúc vận hành | 脳の仕組みを利用する |
+| 15 | **秘訣** | `ひけつ` | bí quyết | 長続きさせる秘訣 |
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :--- | :--- | :--- | :--- |
-| **局** | キョク | `kiô-kư` | cục diện, bưu cục | 結局 (`kêk-kiô-kư`), 郵便局 (`yư:-bin-kiô-kư`) |
-| **益** | エキ | `ê-ki` | lợi ích | 利益 (`ri-ê-ki`), 有益 (`yư:-ê-ki`) |
-| **性** | セイ・ショウ | `sê: / shô:` | bản tính, giới tính | 性質 (`sê:-shi-tsư`), 可能性 (`ka-nô:-sê:`) |
-| **資** | シ | `shi` | tư liệu, tư cách | 資格 (`shi-ka-kư`), 資料 (`shi-riô:`) |
-| **魅** | ミ | `mi` | mê hoặc, cuốn hút | 魅力 (`mi-riô-kư`) |
-| **頼** | ライ / たの(む)・たよ(る) | `ra-i / ta-nô-mư` | nhờ cậy, dựa vào | 信頼 (`shin-ra-i`), 頼る (`ta-yô-rư`) |
-| **秘** | ヒ / ひ(める) | `hi / hi-mê-rư` | bí mật | 秘訣 (`hi-kê-tsư`), 秘密 (`hi-mi-tsư`) |
+| **局** | キョク | **CỤC** | cục diện, bưu cục | 結局 (`kêk-kiô-kư`), 郵便局 (`yư:-bin-kiô-kư`) |
+| **益** | エキ | **ÍCH** | lợi ích | 利益 (`ri-ê-ki`), 有益 (`yư:-ê-ki`) |
+| **性** | セイ・ショウ | **TÍNH** | bản tính, giới tính | 性質 (`sê:-shi-tsư`), 可能性 (`ka-nô:-sê:`) |
+| **資** | シ | **TƯ** | tư liệu, tư cách | 資格 (`shi-ka-kư`), 資料 (`shi-riô:`) |
+| **魅** | ミ | **MỊ** | mê hoặc, cuốn hút | 魅力 (`mi-riô-kư`) |
+| **頼** | ライ / たの(む)・たよ(る) | **LẠI** | nhờ cậy, dựa vào | 信頼 (`shin-ra-i`), 頼る (`ta-yô-rư`) |
+| **秘** | ヒ / ひ(める) | **BÍ** | bí mật | 秘訣 (`hi-kê-tsư`), 秘密 (`hi-mi-tsư`) |
 
 ---
 

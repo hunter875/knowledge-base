@@ -49,7 +49,7 @@
 <summary>Xem đáp án</summary>
 
 - **Câu chuẩn:** `外国語の勉強は大変ですが、毎日続けたおかげで、自信がつきました。`
-- **Phiên âm Việt:** `ga-i-kô-kư-gô nô bên-kiô:-wa ta-i-hên đê-sư-ga, ma-i-ni-chi tsư-zư-kê-ta ô-ka-gê-đê, ji-shin ga tsư-ki-ma-shi-ta.`
+- **Kana chuẩn (không dùng phiên âm Việt):** `ga-i-kô-kư-gô nô bên-kiô:-wa ta-i-hên đê-sư-ga, ma-i-ni-chi tsư-zư-kê-ta ô-ka-gê-đê, ji-shin ga tsư-ki-ma-shi-ta.`
 </details>
 
 5. **Phản xạ 5 (Chữ Hán dễ nhầm):** Đọc nhanh 2 từ: `確認` và `確率`?

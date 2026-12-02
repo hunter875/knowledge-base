@@ -64,29 +64,29 @@
 
 ### A. 12 Cụm từ vựng cốt lõi Bài 34–36 cần dùng được khi Nói/Viết
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | --- | --- | --- | --- | --- |
-| 1 | 説明書 | せつめいしょ | `sê-tsư-mê:-shô` | Sách hướng dẫn | 説明書のとおりに（theo đúng sách hướng dẫn） |
-| 2 | 組み立てます | くみたてます | `kư-mi-ta-tê-ma-sư` | Lắp ráp | 棚を組み立てます（lắp ráp cái kệ） |
-| 3 | 確認します | かくにんします | `ka-kư-nin-shi-ma-sư` | Xác nhận, kiểm tra | 内容をよく確認します（kiểm tra kỹ nội dung） |
-| 4 | 発音 | はつおん | `ha-tsư-ôn` | Phát âm | 発音を練習します（luyện phát âm） |
-| 5 | 復習します | ふくしゅうします | `phư-kư-shư:-shi-ma-sư` | Ôn tập | 習ったことを復習します（ôn lại điều đã học） |
-| 6 | 続けます | つづけます | `tsư-zư-kê-ma-sư` | Tiếp tục | 毎日勉強を続けます（tiếp tục học mỗi ngày） |
-| 7 | 慣れます | なれます | `na-rê-ma-sư` | Quen với | 日本の生活に慣れます（quen với cuộc sống ở Nhật） |
-| 8 | 困ります | こまります | `kô-ma-ri-ma-sư` | Gặp rắc rối | 道に迷って困ります（bị lạc đường nên rất rối） |
-| 9 | 治ります | なおります | `na-ô-ri-ma-sư` | Khỏi bệnh | 風邪が治ります（khỏi cảm cúm） |
-| 10 | 直ります | なおります | `na-ô-ri-ma-sư` | Hết hỏng, được sửa | パソコンが直ります（máy tính hết hỏng） |
-| 11 | 習慣 | しゅうかん | `shư:-kan` | Thói quen | いい習慣を作ります（tạo thói quen tốt） |
-| 12 | おかげで | おかげで | `ô-ka-gê-dê` | Nhờ vào... | 先生のおかげで（nhờ có thầy/cô） |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | --- | --- | --- | --- |
+| 1 | 説明書 | せつめいしょ | Sách hướng dẫn | 説明書のとおりに（theo đúng sách hướng dẫn） |
+| 2 | 組み立てます | くみたてます | Lắp ráp | 棚を組み立てます（lắp ráp cái kệ） |
+| 3 | 確認します | かくにんします | Xác nhận, kiểm tra | 内容をよく確認します（kiểm tra kỹ nội dung） |
+| 4 | 発音 | はつおん | Phát âm | 発音を練習します（luyện phát âm） |
+| 5 | 復習します | ふくしゅうします | Ôn tập | 習ったことを復習します（ôn lại điều đã học） |
+| 6 | 続けます | つづけます | Tiếp tục | 毎日勉強を続けます（tiếp tục học mỗi ngày） |
+| 7 | 慣れます | なれます | Quen với | 日本の生活に慣れます（quen với cuộc sống ở Nhật） |
+| 8 | 困ります | こまります | Gặp rắc rối | 道に迷って困ります（bị lạc đường nên rất rối） |
+| 9 | 治ります | なおります | Khỏi bệnh | 風邪が治ります（khỏi cảm cúm） |
+| 10 | 直ります | なおります | Hết hỏng, được sửa | パソコンが直ります（máy tính hết hỏng） |
+| 11 | 習慣 | しゅうかん | Thói quen | いい習慣を作ります（tạo thói quen tốt） |
+| 12 | おかげで | おかげで | Nhờ vào... | 先生のおかげで（nhờ có thầy/cô） |
 
 ### B. Ôn 4 Kanji trọng tâm Tuần 16 (dễ nhầm lẫn)
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa | Phân biệt nhanh |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa | Phân biệt nhanh |
 | :---: | --- | --- | --- | --- |
-| **治** | ジ・チ / なお（る） | `ji` | Khỏi (bệnh/vết thương) | Có bộ Thủy `氵` → trị bệnh (`病気が治る`) |
-| **直** | チョク / なお（る） | `chô-kư, na-ô-rư` | Sửa (đồ vật/lỗi sai) | Thẳng thắn, sửa ngay ngắn (`機械が直る`) |
-| **習** | シュウ / なら（う） | `shư:, na-ra-ư` | Học, luyện tập | `習慣` (thói quen), `練習` (luyện tập) |
-| **慣** | カン / な（れる） | `kan, na-rê-rư` | Quen thuộc | Có bộ Tâm đứng `忄` → quen trong lòng (`慣れる`) |
+| **治** | ジ・チ / なお（る） | **TRỊ** | Khỏi (bệnh/vết thương) | Có bộ Thủy `氵` → trị bệnh (`病気が治る`) |
+| **直** | チョク / なお（る） | **TRỰC** | Sửa (đồ vật/lỗi sai) | Thẳng thắn, sửa ngay ngắn (`機械が直る`) |
+| **習** | シュウ / なら（う） | **TẬP** | Học, luyện tập | `習慣` (thói quen), `練習` (luyện tập) |
+| **慣** | カン / な（れる） | **QUEN** | Quen thuộc | Có bộ Tâm đứng `忄` → quen trong lòng (`慣れる`) |
 
 ---
 

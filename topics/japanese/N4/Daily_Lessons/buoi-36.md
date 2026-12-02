@@ -65,27 +65,27 @@
 
 ### 2.2. Từ vựng Bổ sung Bài 42 & Tổng ôn Tuần 18
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **放課後** | `ほうかご` | `hô:-ka-gô` | sau giờ tan học | 放課後に 質問（しつもん）する (hỏi bài sau giờ học) |
-| 2 | **ローン** | `ローン` | `rô:n` | khoản vay trả góp | ローンを 払（はら）う (trả tiền vay) |
-| 3 | **ボーナス** | `ボーナス` | `bô:-na-sư` | tiền thưởng | ボーナスを 貯金（ちょきん）する (tiết kiệm tiền thưởng) |
-| 4 | **セット** | `セット` | `sêt-tô` | bộ, suất ăn combo | コーヒーと ケーキの セット (suất cà phê và bánh ngọt) |
-| 5 | **文化** | `ぶんか` | `bưn-ka` | văn hóa | 日本の 文化を 勉強（べんきょう）する (học văn hóa Nhật) |
-| 6 | **法律** | `ほうりつ` | `hô:-ri-tsư` | pháp luật | 法律を 守（まも）る (tuân thủ pháp luật) |
-| 7 | **戦争** | `せんそう` | `sên-sô:` | chiến tranh | 戦争が ないように 祈（いの）る (cầu mong không có chiến tranh) |
-| 8 | **体温計** | `たいおんけい` | `ta-i-ôn-kê:` | nhiệt kế đo thân nhiệt | 体温計で 熱（ねつ）を 測（はか）る (đo sốt bằng nhiệt kế) |
-| 9 | **ふろしき** | `ふろしき` | `phư-rô-shi-ki` | khăn vuông gói đồ (Nhật) | ふろしきは ものを 包（つつ）む のに 使う (khăn furoshiki dùng để gói đồ) |
-| 10 | **やかん** | `やかん` | `ya-kan` | ấm đun nước | やかんで お湯（ゆ）を 沸（わ）かす (đun sôi nước bằng ấm) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **放課後** | `ほうかご` | sau giờ tan học | 放課後に 質問（しつもん）する (hỏi bài sau giờ học) |
+| 2 | **ローン** | `ローン` | khoản vay trả góp | ローンを 払（はら）う (trả tiền vay) |
+| 3 | **ボーナス** | `ボーナス` | tiền thưởng | ボーナスを 貯金（ちょきん）する (tiết kiệm tiền thưởng) |
+| 4 | **セット** | `セット` | bộ, suất ăn combo | コーヒーと ケーキの セット (suất cà phê và bánh ngọt) |
+| 5 | **文化** | `ぶんか` | văn hóa | 日本の 文化を 勉強（べんきょう）する (học văn hóa Nhật) |
+| 6 | **法律** | `ほうりつ` | pháp luật | 法律を 守（まも）る (tuân thủ pháp luật) |
+| 7 | **戦争** | `せんそう` | chiến tranh | 戦争が ないように 祈（いの）る (cầu mong không có chiến tranh) |
+| 8 | **体温計** | `たいおんけい` | nhiệt kế đo thân nhiệt | 体温計で 熱（ねつ）を 測（はか）る (đo sốt bằng nhiệt kế) |
+| 9 | **ふろしき** | `ふろしき` | khăn vuông gói đồ (Nhật) | ふろしきは ものを 包（つつ）む のに 使う (khăn furoshiki dùng để gói đồ) |
+| 10 | **やかん** | `やかん` | ấm đun nước | やかんで お湯（ゆ）を 沸（わ）かす (đun sôi nước bằng ấm) |
 
 ### 2.3. Kanji mục tiêu N4 (4 chữ — Tổng ôn nhóm Học tập & Đời sống)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **目** | `mô-kư / mê` | `もく, ぼく` | `め` | Mắt, mục tiêu — 目的（もくてき: mục đích）, 目標（もくひょう: mục tiêu） |
-| **的** | `tê-ki / ma-tô` | `てき` | `まと` | Đích, tính chất — 目的（もくてき: mục đích）, 具体的（ぐたいてき: cụ thể） |
-| **役** | `ya-kư` | `やく, えき` | - | Vai trò, có ích — 役に立つ（やくにたつ: có ích）, 市役所（しやくしょ: tòa thị chính） |
-| **平** | `hê: / ta-i-ra` | `へい, びょう` | `たい.ら, ひら` | Bằng phẳng, hòa bình — 平和（へいわ: hòa bình）, 平日（へいじつ: ngày thường） |
+| **目** | **MỤC** | `もく, ぼく` | `め` | Mắt, mục tiêu — 目的（もくてき: mục đích）, 目標（もくひょう: mục tiêu） |
+| **的** | **ĐÍCH** | `てき` | `まと` | Đích, tính chất — 目的（もくてき: mục đích）, 具体的（ぐたいてき: cụ thể） |
+| **役** | **DỊCH** | `やく, えき` | - | Vai trò, có ích — 役に立つ（やくにたつ: có ích）, 市役所（しやくしょ: tòa thị chính） |
+| **平** | **BÌNH** | `へい, びょう` | `たい.ら, ひら` | Bằng phẳng, hòa bình — 平和（へいわ: hòa bình）, 平日（へいじつ: ngày thường） |
 
 ---
 

@@ -67,29 +67,29 @@
 
 ### 2.1. Bảng 12 từ vựng & cụm từ trọng tâm (Minna Bài 22 — Phần A)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | きます | 着ます | `ki-ma-sư` | mặc (phần thân trên: áo sơ mi, áo khoác) | シャツを きる (mặc áo sơ mi) |
-| 2 | はきます | 履きます | `ha-ki-ma-sư` | mặc/đi (phần thân dưới: quần, váy, giày) | くつを はく (đi giày) / ズボンを はく (mặc quần) |
-| 3 | かぶります | 被ります | `ka-bư-ri-ma-sư` | đội (mũ) | ぼうしを かぶる (đội mũ) |
+| 1 | きます | 着ます | **TRƯỚC** | mặc (phần thân trên: áo sơ mi, áo khoác) | シャツを きる (mặc áo sơ mi) |
+| 2 | はきます | 履きます | **—** | mặc/đi (phần thân dưới: quần, váy, giày) | くつを はく (đi giày) / ズボンを はく (mặc quần) |
+| 3 | かぶります | 被ります | **BỊ** | đội (mũ) | ぼうしを かぶる (đội mũ) |
 | 4 | かけます | — | `ka-kê-ma-sư` | đeo (kính) | めがねを かける (đeo kính) |
-| 5 | うまれます | 生まれます | `ư-ma-rê-ma-sư` | được sinh ra | わたしは ハノイで うまれました (Tôi sinh ra ở Hà Nội) |
+| 5 | うまれます | 生まれます | **SINH** | được sinh ra | わたしは ハノイで うまれました (Tôi sinh ra ở Hà Nội) |
 | 6 | コート | — | `kô:-tô` | áo khoác dáng dài | くろい コートを きています (đang mặc áo khoác đen) |
 | 7 | スーツ | — | `sư:-tsư` | bộ đồ vest | かいしゃへ いく とき、スーツを きます (Khi đi công ty thì mặc vest) |
 | 8 | セーター | — | `sê:-ta:` | áo len | ははが つくった セーター (chiếc áo len mẹ làm) |
-| 9 | ぼうし | 帽子 | `bô:-shi` | cái mũ | あかい ぼうしを かぶっている ひと (người đang đội mũ đỏ) |
-| 10 | めがね | 眼鏡 | `mê-ga-nê` | mắt kính | めがねを かけている せんせい (giáo viên đang đeo kính) |
+| 9 | ぼうし | 帽子 | **MÃO** | cái mũ | あかい ぼうしを かぶっている ひと (người đang đội mũ đỏ) |
+| 10 | めがね | 眼鏡 | **NHẢN** | mắt kính | めがねを かけている せんせい (giáo viên đang đeo kính) |
 | 11 | よく | — | `yô-kư` | thường xuyên, hay | よく いく レストラン (nhà hàng hay đi) |
 | 12 | おめでとうございます | — | `ô-mê-dê-tô:-gô-za-i-ma-sư` | xin chúc mừng | おたんじょうび おめでとうございます (Chúc mừng sinh nhật) |
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`買・売・読・書`)
 
-| Kanji | Phiên âm Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
 |---|---|---|---|---|
-| **買** | `ba-i / ka-ư` | か(う) | バイ | 買う (かう: mua), 買い物 (かいもの: mua sắm) |
-| **売** | `ba-i / ư-rư` | う(る) | バイ | 売る (うる: bán), 売り場 (うりば: quầy bán hàng) |
-| **読** | `dô-kư / yô-mư` | よ(む) | ドク | 読む (よむ: đọc), 読書 (どくしょ: việc đọc sách) |
-| **書** | `shô / ka-kư` | か(く) | ショ | 書く (かく: viết), 辞書 (じしょ: từ điển), 図書館 (としょかん: thư viện) |
+| **買** | **MÃI** | か(う) | バイ | 買う (かう: mua), 買い物 (かいもの: mua sắm) |
+| **売** | **MẠI** | う(る) | バイ | 売る (うる: bán), 売り場 (うりば: quầy bán hàng) |
+| **読** | **ĐỘC** | よ(む) | ドク | 読む (よむ: đọc), 読書 (どくしょ: việc đọc sách) |
+| **書** | **THƯ** | か(く) | ショ | 書く (かく: viết), 辞書 (じしょ: từ điển), 図書館 (としょかん: thư viện) |
 
 ---
 

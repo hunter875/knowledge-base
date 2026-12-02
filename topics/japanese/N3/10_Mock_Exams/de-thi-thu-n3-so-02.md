@@ -594,7 +594,7 @@ SNSは、同じ趣味や目標を持つ人同士が簡単につながれる便�
 
 # PHẦN 3: NGHE HIỂU (28 câu · 40 phút)
 
-> 🎧 **Audio Nghe hiểu MP3 Full 28 câu (Giọng Nhật Nam/Nữ):** [▶️ Mở file Audio de-thi-thu-n3-so-02.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-02.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
+> 🎧 **Audio Nghe hiểu MP3 Full 28 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n3-so-02.mp3](../../../../assets/audio/japanese/N3/de-thi-thu-n3-so-02.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
 ---
 
@@ -1115,7 +1115,7 @@ SNSは、同じ趣味や目標を持つ人同士が簡単につながれる便�
 <details>
 <summary>🔑 Bấm mở Đáp án & Giải thích đầy đủ 102 câu</summary>
 
-## 📊 Quy đổi điểm tham khảo (Thang 180 điểm)
+## 📊 Theo dõi % câu đúng (Lưu ý: JLPT thật chấm theo mô hình IRT, không quy đổi tuyến tính sang 180 điểm)
 - **Kiến thức ngôn ngữ (Từ vựng + Chữ Hán + Ngữ pháp — Câu 1–58, tổng 58 câu):** tối đa 60 điểm (liệt < 19 điểm).
 - **Đọc hiểu (Câu 59–74, tổng 16 câu):** tối đa 60 điểm (liệt < 19 điểm).
 - **Nghe hiểu (Câu 75–102, tổng 28 câu):** tối đa 60 điểm (liệt < 19 điểm).

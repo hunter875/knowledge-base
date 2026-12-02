@@ -67,30 +67,30 @@
 
 ### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 9 — Sở thích, Năng lực, Mức độ)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `わかります` | 分かります | `wa-ka-ri-ma-sư` | hiểu, nắm rõ | 日本語（にほんご）がわかります（hiểu tiếng Nhật） |
+| 1 | `わかります` | 分かります | **PHÂN** | hiểu, nắm rõ | 日本語（にほんご）がわかります（hiểu tiếng Nhật） |
 | 2 | `あります` | — | `a-ri-ma-sư` | có (sở hữu: tiền, thời gian) | 時間（じかん）があります（có thời gian） |
-| 3 | `すき（な）` | 好き | `sư-ki-na` | thích | 音楽（おんがく）が好（す）きです（thích âm nhạc） |
-| 4 | `きらい（な）` | 嫌い | `ki-ra-i-na` | ghét | 野菜（やさい）が嫌（きら）いです（ghét rau） |
-| 5 | `じょうず（な）` | 上手 | `jô:-zư-na` | giỏi, khéo | 料理（りょうり）が上手（じょうず）です（nấu ăn giỏi） |
-| 6 | `へた（な）` | 下手 | `hê-ta-na` | kém, dở | 歌（うた）が下手（へた）です（hát dở） |
-| 7 | `おんがく` | 音楽 | `ôn-ga-kư` | âm nhạc | 音楽（おんがく）を聞（き）きます（nghe nhạc） |
+| 3 | `すき（な）` | 好き | **HẢO** | thích | 音楽（おんがく）が好（す）きです（thích âm nhạc） |
+| 4 | `きらい（な）` | 嫌い | **HIỀM** | ghét | 野菜（やさい）が嫌（きら）いです（ghét rau） |
+| 5 | `じょうず（な）` | 上手 | **THƯỢNG** | giỏi, khéo | 料理（りょうり）が上手（じょうず）です（nấu ăn giỏi） |
+| 6 | `へた（な）` | 下手 | **HẠ** | kém, dở | 歌（うた）が下手（へた）です（hát dở） |
+| 7 | `おんがく` | 音楽 | **ÂM** | âm nhạc | 音楽（おんがく）を聞（き）きます（nghe nhạc） |
 | 8 | `スポーツ` | — | `sư-pô:-tsư` | thể thao | スポーツが好（す）きです（thích thể thao） |
 | 9 | `よく` | — | `yô-kư` | rõ, nhiều, thường xuyên | よくわかります（hiểu rất rõ） |
-| 10 | `だいたい` | 大体 | `da-i-ta-i` | đại khái, khoảng | だいたいわかります（hiểu đại khái） |
-| 11 | `すこし` | 少し | `sư-kô-shi` | một chút | 少（すこ）しわかります（hiểu một chút） |
-| 12 | `ぜんぜん` | 全然 | `zên-zên` | hoàn toàn không (+ phủ định) | 全然（ぜんぜん）わかりません（hoàn toàn không hiểu） |
+| 10 | `だいたい` | 大体 | **ĐẠI** | đại khái, khoảng | だいたいわかります（hiểu đại khái） |
+| 11 | `すこし` | 少し | **THIỂU** | một chút | 少（すこ）しわかります（hiểu một chút） |
+| 12 | `ぜんぜん` | 全然 | **TOÀN** | hoàn toàn không (+ phủ định) | 全然（ぜんぜん）わかりません（hoàn toàn không hiểu） |
 | 13 | `から` | — | `ka-ra` | vì, bởi vì | 時間（じかん）がありませんから（vì không có thời gian） |
 | 14 | `どうして` | — | `dô:-shi-tê` | tại sao | どうして休（やす）みましたか（Tại sao bạn đã nghỉ?） |
 
 ### 2.2. Kanji mục tiêu hôm nay (`高・安・好`)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **高** | `kô: / ta-ka-i` | `こう` | `たか（い）` | cao, đắt | 高（たか）い（cao/đắt）、高校（こうこう）（trường cấp 3） |
-| **安** | `an / ya-sư-i` | `あん` | `やす（い）` | rẻ, bình an | 安（やす）い（rẻ）、安心（あんしん）（an tâm） |
-| **好** | `kô: / sư-ki` | `こう` | `す（き）・この（む）` | thích, tốt | 好（す）き（thích）、大好（だいす）き（rất thích） |
+| **高** | **CAO** | `こう` | `たか（い）` | cao, đắt | 高（たか）い（cao/đắt）、高校（こうこう）（trường cấp 3） |
+| **安** | **AN** | `あん` | `やす（い）` | rẻ, bình an | 安（やす）い（rẻ）、安心（あんしん）（an tâm） |
+| **好** | **HẢO** | `こう` | `す（き）・この（む）` | thích, tốt | 好（す）き（thích）、大好（だいす）き（rất thích） |
 
 ---
 

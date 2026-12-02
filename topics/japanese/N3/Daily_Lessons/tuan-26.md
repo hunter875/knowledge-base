@@ -75,41 +75,41 @@ Dù vậy, làm việc tại nhà vẫn có sức hút lớn. Đổi lại cho v
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 26 (*Tango N3* + *Try! N3* Ch.3–4)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 在宅勤務 | ざいたくきんむ | za-i-ta-kư kin-mư | Làm việc tại nhà | 在宅勤務が認められる (được phép làm tại nhà) |
-| 2 | 認める | みとめる | mi-tô-mê-rư | Công nhận, chấp thuận | 自分の間違いを認める (thừa nhận lỗi của mình) |
-| 3 | 通勤する | つうきんする | tsư:-kin sư-rư | Đi làm hằng ngày | 電車で通勤する (đi làm bằng tàu điện) |
-| 4 | 余裕 | よゆう | yô-yư: | Dư dả (thời gian/tiền) | 時間に余裕がある (dư dả thời gian) |
-| 5 | 同僚 | どうりょう | đô:-ryô: | Đồng nghiệp | 同僚とランチに行く (đi ăn trưa với đồng nghiệp) |
-| 6 | 直接 | ちょくせつ | chô-kư-sê-tsư | Trực tiếp | 本人に直接聞く (hỏi trực tiếp đương sự) |
-| 7 | 機会 | きかい | ki-ka-i | Cơ hội, dịp | 話す機会が増える (tăng cơ hội nói chuyện) |
-| 8 | 誤解 | ごかい | gô-ka-i | Sự hiểu lầm | 誤解が生まれる (phát sinh hiểu lầm) |
-| 9 | 肩がこる | かたがこる | ka-ta ga kô-rư | Bị mỏi/cứng vai | パソコンで肩がこる (mỏi vai vì dùng máy tính) |
-| 10 | 魅力 | みりょく | mi-ryô-kư | Sức hút, sức hấp dẫn | 魅力を感じる (cảm thấy sức hấp dẫn) |
-| 11 | 工夫する | くふうする | kư-fư: sư-rư | Suy nghĩ tìm cách, cải tiến | 勉強法を工夫する (cải tiến cách học) |
-| 12 | 管理する | かんりする | kan-ri sư-rư | Quản lý | 健康を管理する (quản lý sức khỏe) |
-| 13 | 影響 | えいきょう | ê:-kyô: | Ảnh hưởng | 台風の影響を受ける (chịu ảnh hưởng của bão) |
-| 14 | 原因 | げんいん | gên-in | Nguyên nhân (thường xấu) | 事故の原因を調べる (điều tra nguyên nhân tai nạn) |
-| 15 | 結果 | けっか | kêk-ka | Kết quả | 試験の結果が出る (có kết quả kỳ thi) |
-| 16 | 比較する | ひかくする | hi-ka-kư sư-rư | So sánh | 二つの案を比較する (so sánh 2 phương án) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 在宅勤務 | ざいたくきんむ | Làm việc tại nhà | 在宅勤務が認められる (được phép làm tại nhà) |
+| 2 | 認める | みとめる | Công nhận, chấp thuận | 自分の間違いを認める (thừa nhận lỗi của mình) |
+| 3 | 通勤する | つうきんする | Đi làm hằng ngày | 電車で通勤する (đi làm bằng tàu điện) |
+| 4 | 余裕 | よゆう | Dư dả (thời gian/tiền) | 時間に余裕がある (dư dả thời gian) |
+| 5 | 同僚 | どうりょう | Đồng nghiệp | 同僚とランチに行く (đi ăn trưa với đồng nghiệp) |
+| 6 | 直接 | ちょくせつ | Trực tiếp | 本人に直接聞く (hỏi trực tiếp đương sự) |
+| 7 | 機会 | きかい | Cơ hội, dịp | 話す機会が増える (tăng cơ hội nói chuyện) |
+| 8 | 誤解 | ごかい | Sự hiểu lầm | 誤解が生まれる (phát sinh hiểu lầm) |
+| 9 | 肩がこる | かたがこる | Bị mỏi/cứng vai | パソコンで肩がこる (mỏi vai vì dùng máy tính) |
+| 10 | 魅力 | みりょく | Sức hút, sức hấp dẫn | 魅力を感じる (cảm thấy sức hấp dẫn) |
+| 11 | 工夫する | くふうする | Suy nghĩ tìm cách, cải tiến | 勉強法を工夫する (cải tiến cách học) |
+| 12 | 管理する | かんりする | Quản lý | 健康を管理する (quản lý sức khỏe) |
+| 13 | 影響 | えいきょう | Ảnh hưởng | 台風の影響を受ける (chịu ảnh hưởng của bão) |
+| 14 | 原因 | げんいん | Nguyên nhân (thường xấu) | 事故の原因を調べる (điều tra nguyên nhân tai nạn) |
+| 15 | 結果 | けっか | Kết quả | 試験の結果が出る (có kết quả kỳ thi) |
+| 16 | 比較する | ひかくする | So sánh | 二つの案を比較する (so sánh 2 phương án) |
 
 ### B. 8 Kanji mục tiêu Tuần 26
 
-| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **認** | ニン | みとめる | nin / mi-tô-mê-rư | Thừa nhận, xác nhận | 確認 (ka-kư-nin), 認める (mi-tô-mê-rư) |
-| **勤** | キン | つとめる | kin / tsư-tô-mê-rư | Làm việc, công sở | 通勤 (tsư:-kin), 出勤 (shưk-kin) |
-| **余** | ヨ | あまる・あます | yô / a-ma-rư | Thừa, dư ra | 余裕 (yô-yư:), 余る (a-ma-rư) |
-| **直** | チョク・ジキ | なおす・ただちに | chô-kư / na-ô-sư | Trực tiếp, sửa thẳng | 直接 (chô-kư-sê-tsư), 正直 (shô:-ji-ki) |
-| **誤** | ゴ | あやまる | gô / a-ya-ma-rư | Sai sót, nhầm lẫn | 誤解 (gô-ka-i), 誤り (a-ya-ma-ri) |
-| **影** | エイ | かげ | ê: / ka-gê | Bóng, ảnh hưởng | 影響 (ê:-kyô:), 撮影 (sa-tsư-ê:) |
-| **響** | キョウ | ひびく | kyô: / hi-bi-kư | Vang vọng, ảnh hưởng | 影響 (ê:-kyô:), 響く (hi-bi-kư) |
-| **比** | ヒ | くらべる | hi / kư-ra-bê-rư | So sánh, tỷ lệ | 比較 (hi-ka-kư), 比べる (kư-ra-bê-rư) |
+| **認** | ニン | みとめる | **NHẬN** | Thừa nhận, xác nhận | 確認 (ka-kư-nin), 認める (mi-tô-mê-rư) |
+| **勤** | キン | つとめる | **CẦN** | Làm việc, công sở | 通勤 (tsư:-kin), 出勤 (shưk-kin) |
+| **余** | ヨ | あまる・あます | **DƯ** | Thừa, dư ra | 余裕 (yô-yư:), 余る (a-ma-rư) |
+| **直** | チョク・ジキ | なおす・ただちに | **TRỰC** | Trực tiếp, sửa thẳng | 直接 (chô-kư-sê-tsư), 正直 (shô:-ji-ki) |
+| **誤** | ゴ | あやまる | **NGỘ** | Sai sót, nhầm lẫn | 誤解 (gô-ka-i), 誤り (a-ya-ma-ri) |
+| **影** | エイ | かげ | **ẢNH** | Bóng, ảnh hưởng | 影響 (ê:-kyô:), 撮影 (sa-tsư-ê:) |
+| **響** | キョウ | ひびく | **HƯỞNG** | Vang vọng, ảnh hưởng | 影響 (ê:-kyô:), 響く (hi-bi-kư) |
+| **比** | ヒ | くらべる | **TỶ** | So sánh, tỷ lệ | 比較 (hi-ka-kư), 比べる (kư-ra-bê-rư) |
 
 ---
 

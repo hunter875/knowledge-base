@@ -59,17 +59,17 @@
 
 ### 2.1. Từ vựng bổ sung Bài 18 & phó từ hay gặp trong đề N5
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `なかなか` | なかなか | `na-ka-na-ka` | mãi mà không (đi với phủ định) | なかなかできません (mãi mà không làm được) |
 | 2 | `ぜひ` | ぜひ | `zê-hi` | nhất định (đi với `たい`/`ください`) | ぜひ遊（あそ）びに来（き）てください (nhất định hãy đến chơi nhé) |
-| 3 | `ほんとうに` | 本当に | `hôn-tô:-ni` | thật sự | 本当にありがとうございます (thật sự cảm ơn) |
-| 4 | `こくさい` | 国際 | `kô-kư-sa-i` | quốc tế | 国際電話（こくさいでんわ）(điện thoại quốc tế) |
-| 5 | `どうぶつ` | 動物 | `dô:-bư-tsư` | động vật | 動物（どうぶつ）が好きです (thích động vật) |
-| 6 | `うま` | 馬 | `ư-ma` | con ngựa | 馬に乗（の）ることができます (có thể cưỡi ngựa) |
-| 7 | `かちょう` | 課長 | `ka-chô:` | trưởng nhóm/tổ trưởng | 課長にレポートを出します (nộp báo cáo cho tổ trưởng) |
-| 8 | `ぶちょう` | 部長 | `bư-chô:` | trưởng phòng | 部長は今（いま）出張中（しゅっちょうちゅう）です |
-| 9 | `しゃちょう` | 社長 | `sha-chô:` | giám đốc công ty | 社長に会（あ）いました (đã gặp giám đốc) |
+| 3 | `ほんとうに` | 本当に | **BẢN** | thật sự | 本当にありがとうございます (thật sự cảm ơn) |
+| 4 | `こくさい` | 国際 | **QUỐC** | quốc tế | 国際電話（こくさいでんわ）(điện thoại quốc tế) |
+| 5 | `どうぶつ` | 動物 | **ĐỘNG** | động vật | 動物（どうぶつ）が好きです (thích động vật) |
+| 6 | `うま` | 馬 | **MÃ** | con ngựa | 馬に乗（の）ることができます (có thể cưỡi ngựa) |
+| 7 | `かちょう` | 課長 | **KHÓA** | trưởng nhóm/tổ trưởng | 課長にレポートを出します (nộp báo cáo cho tổ trưởng) |
+| 8 | `ぶちょう` | 部長 | **BỘ** | trưởng phòng | 部長は今（いま）出張中（しゅっちょうちゅう）です |
+| 9 | `しゃちょう` | 社長 | **XÃ** | giám đốc công ty | 社長に会（あ）いました (đã gặp giám đốc) |
 | 10 | `ピアノ` | ピアノ | `pi-a-nô` | đàn piano | ピアノを弾（ひ）くことができます (có thể chơi piano) |
 
 ### 2.2. Bảng vàng tổng hợp 4 thể động từ đã học (Bài 1–18)

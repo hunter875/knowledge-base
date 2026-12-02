@@ -92,39 +92,39 @@ Nói tóm lại, ghi chép không đơn thuần là công cụ lưu trữ, mà c
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi chuyên trị Đoản văn *Shinkanzen Dokkai*
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **筆者** | `ひっしゃ` | `his-sha` | tác giả (người viết bài) | 筆者の言いたいこと |
-| 2 | **一般的** | `いっぱんてき` | `ip-pan-tê-ki` | mang tính phổ biến, thông thường | 一般的には～と言われている |
-| 3 | **記録** | `きろく` | `ki-rô-kư` | ghi chép, kỷ lục | 記録を残す (lưu lại bản ghi) |
-| 4 | **価値** | `かち` | `ka-chi` | giá trị | 本当の価値 (giá trị thật sự) |
-| 5 | **整理** | `せいり` | `sê:-ri` | sắp xếp, chỉnh lý | 頭の中の情報を整理する |
-| 6 | **見返す** | `みかえす` | `mi-ka-ê-sư` | xem lại, đọc lại | あとでメモを見返す |
-| 7 | **瞬間** | `しゅんかん` | `shưn-kan` | khoảnh khắc | 書いた瞬間に理解する |
-| 8 | **単なる** | `たんなる` | `tan-na-rư` | đơn thuần chỉ là | 単なる道具ではない |
-| 9 | **思考** | `しこう` | `shi-kô:` | tư duy, suy nghĩ | 思考を整理する |
-| 10 | **主張** | `しゅちょう` | `shư-chô:` | chủ trương, lập luận | 筆者の主張を読み取る |
-| 11 | **要するに** | `ようするに` | `yô:-sư-rư-ni` | tóm lại là (= つまり) | 要するに、実践が一番大切だ |
-| 12 | **むしろ** | `むしろ` | `mư-shi-rô` | trái lại, đúng hơn là | 損ではなく、むしろ得だ |
-| 13 | **逆** | `ぎゃく` | `gia-kư` | ngược lại | 実際はまったく逆だ |
-| 14 | **本質** | `ほんしつ` | `hôn-shi-tsư` | bản chất | 問題の本質を見抜く |
-| 15 | **結論** | `けつろん` | `kê-tsư-rôn` | kết luận | 結論を先に述べる |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **筆者** | `ひっしゃ` | tác giả (người viết bài) | 筆者の言いたいこと |
+| 2 | **一般的** | `いっぱんてき` | mang tính phổ biến, thông thường | 一般的には～と言われている |
+| 3 | **記録** | `きろく` | ghi chép, kỷ lục | 記録を残す (lưu lại bản ghi) |
+| 4 | **価値** | `かち` | giá trị | 本当の価値 (giá trị thật sự) |
+| 5 | **整理** | `せいり` | sắp xếp, chỉnh lý | 頭の中の情報を整理する |
+| 6 | **見返す** | `みかえす` | xem lại, đọc lại | あとでメモを見返す |
+| 7 | **瞬間** | `しゅんかん` | khoảnh khắc | 書いた瞬間に理解する |
+| 8 | **単なる** | `たんなる` | đơn thuần chỉ là | 単なる道具ではない |
+| 9 | **思考** | `しこう` | tư duy, suy nghĩ | 思考を整理する |
+| 10 | **主張** | `しゅちょう` | chủ trương, lập luận | 筆者の主張を読み取る |
+| 11 | **要するに** | `ようするに` | tóm lại là (= つまり) | 要するに、実践が一番大切だ |
+| 12 | **むしろ** | `むしろ` | trái lại, đúng hơn là | 損ではなく、むしろ得だ |
+| 13 | **逆** | `ぎゃく` | ngược lại | 実際はまったく逆だ |
+| 14 | **本質** | `ほんしつ` | bản chất | 問題の本質を見抜く |
+| 15 | **結論** | `けつろん` | kết luận | 結論を先に述べる |
 
 ### 2.2. 7 Kanji mục tiêu hay xuất hiện trong câu hỏi Đọc hiểu
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :--- | :--- | :--- | :--- |
-| **筆** | ヒツ / ふで | `hi-tsư / fư-dê` | bút viết | 筆者 (`his-sha`), 鉛筆 (`ên-pi-tsư`) |
-| **録** | ロク | `rô-kư` | ghi chép | 記録 (`ki-rô-kư`), 登録 (`tô:-rô-kư`) |
-| **整** | セイ / ととの(える) | `sê: / tô-tô-nô-ê-rư` | chỉnh đốn, sắp xếp | 整理 (`sê:-ri`), 調整 (`chô:-sê:`) |
-| **瞬** | シュン / またた(く) | `shưn / ma-ta-ta-kư` | chớp mắt, thoáng chốc | 瞬間 (`shưn-kan`) |
-| **単** | タン | `tan` | đơn lẻ, đơn giản | 単なる (`tan-na-rư`), 簡単 (`kan-tan`) |
-| **逆** | ギャク / さか(らう) | `gia-kư / sa-ka-ra-ư` | ngược chiều, đảo ngược | 逆転 (`gia-kư-tên`), 逆 (`gia-kư`) |
-| **論** | ロン | `rôn` | bàn luận, lý luận | 結論 (`kê-tsư-rôn`), 議論 (`gi-rôn`) |
+| **筆** | ヒツ / ふで | **BÚT** | bút viết | 筆者 (`his-sha`), 鉛筆 (`ên-pi-tsư`) |
+| **録** | ロク | **LỤC** | ghi chép | 記録 (`ki-rô-kư`), 登録 (`tô:-rô-kư`) |
+| **整** | セイ / ととの(える) | **CHỈNH** | chỉnh đốn, sắp xếp | 整理 (`sê:-ri`), 調整 (`chô:-sê:`) |
+| **瞬** | シュン / またた(く) | **THUẤN** | chớp mắt, thoáng chốc | 瞬間 (`shưn-kan`) |
+| **単** | タン | **ĐƠN** | đơn lẻ, đơn giản | 単なる (`tan-na-rư`), 簡単 (`kan-tan`) |
+| **逆** | ギャク / さか(らう) | **NGHỊCH** | ngược chiều, đảo ngược | 逆転 (`gia-kư-tên`), 逆 (`gia-kư`) |
+| **論** | ロン | **LUẬN** | bàn luận, lý luận | 結論 (`kê-tsư-rôn`), 議論 (`gi-rôn`) |
 
 ---
 

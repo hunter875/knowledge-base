@@ -72,30 +72,30 @@
 
 > Tra cứu đầy đủ bảng biến âm lượng từ tại: [Lượng từ & Số đếm](../01_Vocabulary/Word_List/luong-tu-va-so-dem.md).
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `ひとつ・ふたつ…` | 一つ・二つ… | `hi-tô-tsư, phư-ta-tsư` | 1 cái, 2 cái... (vật chung, 1–10) | りんごを４つ（よっつ）買（か）います（mua 4 quả táo） |
+| 1 | `ひとつ・ふたつ…` | 一つ・二つ… | **NHẤT** | 1 cái, 2 cái... (vật chung, 1–10) | りんごを４つ（よっつ）買（か）います（mua 4 quả táo） |
 | 2 | `いくつ` | — | `i-kư-tsư` | bao nhiêu cái / mấy tuổi | みかんをいくつ買（か）いましたか（Đã mua mấy quả quýt?） |
-| 3 | `〜にん` | 〜人 | `nin` | ~ người (`ひとり・ふたり・よにん`) | 家族（かぞく）は５人（ごにん）です（Gia đình có 5 người） |
-| 4 | `〜だい` | 〜台 | `da-i` | ~ chiếc (máy móc, xe cộ) | パソコンが２台（にだい）あります（Có 2 chiếc máy tính） |
-| 5 | `〜まい` | 〜枚 | `ma-i` | ~ tờ, tấm (vật mỏng phẳng) | 切手（きって）を３枚（さんまい）買（か）います（Mua 3 con tem） |
-| 6 | `〜かい` | 〜回 | `ka-i` | ~ lần | １週間（いっしゅうかん）に２回（にかい）（1 tuần 2 lần） |
-| 7 | `〜じかん` | 〜時間 | `ji-kan` | ~ tiếng đồng hồ | ２時間（にじかん）勉強（べんきょう）します（Học 2 tiếng） |
-| 8 | `〜しゅうかん` | 〜週間 | `shư:-kan` | ~ tuần | ２週間（にしゅうかん）休（やす）みます（Nghỉ 2 tuần） |
-| 9 | `〜かげつ` | 〜か月 | `ka-gê-tsư` | ~ tháng (khoảng thời gian) | ３か月（さんかげつ）日本（にほん）にいます（Ở Nhật 3 tháng） |
+| 3 | `〜にん` | 〜人 | **NHÂN** | ~ người (`ひとり・ふたり・よにん`) | 家族（かぞく）は５人（ごにん）です（Gia đình có 5 người） |
+| 4 | `〜だい` | 〜台 | **ĐÀI** | ~ chiếc (máy móc, xe cộ) | パソコンが２台（にだい）あります（Có 2 chiếc máy tính） |
+| 5 | `〜まい` | 〜枚 | **MAI** | ~ tờ, tấm (vật mỏng phẳng) | 切手（きって）を３枚（さんまい）買（か）います（Mua 3 con tem） |
+| 6 | `〜かい` | 〜回 | **HỒI** | ~ lần | １週間（いっしゅうかん）に２回（にかい）（1 tuần 2 lần） |
+| 7 | `〜じかん` | 〜時間 | **THỜI** | ~ tiếng đồng hồ | ２時間（にじかん）勉強（べんきょう）します（Học 2 tiếng） |
+| 8 | `〜しゅうかん` | 〜週間 | **CHU** | ~ tuần | ２週間（にしゅうかん）休（やす）みます（Nghỉ 2 tuần） |
+| 9 | `〜かげつ` | 〜か月 | **NGUYỆT** | ~ tháng (khoảng thời gian) | ３か月（さんかげつ）日本（にほん）にいます（Ở Nhật 3 tháng） |
 | 10 | `かかります` | — | `ka-ka-ri-ma-sư` | tốn, mất (thời gian / tiền) | １時間（いちじかん）かかります（Mất 1 tiếng） |
 | 11 | `どのくらい` | — | `dô-nô-kư-ra-i` | khoảng bao lâu / bao nhiêu | どのくらいかかりますか（Mất khoảng bao lâu?） |
-| 12 | `ぜんぶで` | 全部で | `zên-bư-dê` | tổng cộng | 全部（ぜんぶ）でいくらですか（Tổng cộng bao nhiêu tiền?） |
+| 12 | `ぜんぶで` | 全部で | **TOÀN** | tổng cộng | 全部（ぜんぶ）でいくらですか（Tổng cộng bao nhiêu tiền?） |
 | 13 | `だけ` | — | `da-kê` | chỉ | 休（やす）みは日曜日（にちようび）だけです（Ngày nghỉ chỉ có Chủ nhật） |
 
 ### 2.2. Kanji mục tiêu hôm nay (`左・右・前・後`)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **左** | `sa / hi-da-ri` | `さ` | `ひだり` | bên trái | 左（ひだり）（trái）、左手（ひだりて）（tay trái） |
-| **右** | `ư / mi-gi` | `う・ゆう` | `みぎ` | bên phải | 右（みぎ）（phải）、右手（みぎて）（tay phải） |
-| **前** | `zên / ma-ê` | `ぜん` | `まえ` | trước | 前（まえ）（trước）、午前（ごぜん）（buổi sáng）、名前（なまえ）（tên） |
-| **後** | `gô / ư-shi-rô` | `ご・こう` | `うし（ろ）・あと` | sau | 後（うし）ろ（phía sau）、午後（ごご）（buổi chiều） |
+| **左** | **TẢ** | `さ` | `ひだり` | bên trái | 左（ひだり）（trái）、左手（ひだりて）（tay trái） |
+| **右** | **HỮU** | `う・ゆう` | `みぎ` | bên phải | 右（みぎ）（phải）、右手（みぎて）（tay phải） |
+| **前** | **TIỀN** | `ぜん` | `まえ` | trước | 前（まえ）（trước）、午前（ごぜん）（buổi sáng）、名前（なまえ）（tên） |
+| **後** | **HẬU** | `ご・こう` | `うし（ろ）・あと` | sau | 後（うし）ろ（phía sau）、午後（ごご）（buổi chiều） |
 
 ---
 

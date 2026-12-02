@@ -61,15 +61,15 @@
 
 ### 2.1. Từ vựng thân mật & cốt lõi (Minna Bài 20)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `いります` | 要ります | `i-ri-ma-sư` | cần (trợ từ `が`) | ビザが要（い）る (cần visa) |
-| 2 | `しらべます` | 調べます | `shi-ra-bê-ma-sư` | tra cứu, điều tra | 辞書（じしょ）で調（しら）べる (tra bằng từ điển) |
-| 3 | `なおします` | 直します | `na-ô-shi-ma-sư` | sửa (đồ hỏng, bài viết) | 自転車（じてんしゃ）を直（なお）す (sửa xe đạp) |
-| 4 | `しゅうりします` | 修理します | `shư:-ri-shi-ma-sư` | sửa chữa (máy móc lớn) | パソコンを修理（しゅうり）する (sửa máy tính) |
-| 5 | `ぼく` | 僕 | `bô-kư` | tớ, mình (nam giới dùng thân mật) | 僕（ぼく）は行（い）かないよ |
-| 6 | `きみ` | 君 | `ki-mi` | cậu (nam dùng với bạn/người dưới) | 君（きみ）はどう思（おも）う？ |
-| 7 | `～くん` | ～君 | `~kưn` | bạn ~ (gọi nam đồng trang lứa/dưới) | ミン君（くん） |
+| 1 | `いります` | 要ります | **YẾU** | cần (trợ từ `が`) | ビザが要（い）る (cần visa) |
+| 2 | `しらべます` | 調べます | **ĐIỀU** | tra cứu, điều tra | 辞書（じしょ）で調（しら）べる (tra bằng từ điển) |
+| 3 | `なおします` | 直します | **TRỰC** | sửa (đồ hỏng, bài viết) | 自転車（じてんしゃ）を直（なお）す (sửa xe đạp) |
+| 4 | `しゅうりします` | 修理します | **TU** | sửa chữa (máy móc lớn) | パソコンを修理（しゅうり）する (sửa máy tính) |
+| 5 | `ぼく` | 僕 | **BỘC** | tớ, mình (nam giới dùng thân mật) | 僕（ぼく）は行（い）かないよ |
+| 6 | `きみ` | 君 | **QUÂN** | cậu (nam dùng với bạn/người dưới) | 君（きみ）はどう思（おも）う？ |
+| 7 | `～くん` | ～君 | **QUÂN** | bạn ~ (gọi nam đồng trang lứa/dưới) | ミン君（くん） |
 | 8 | `うん` | うん | `ưn` | ừ, ừm (thân mật của `はい`) | うん、わかった (Ừ, hiểu rồi) |
 | 9 | `ううん` | ううん | `ư:n` | không (thân mật của `いいえ`) | ううん、違（ちが）うよ (Không, sai rồi) |
 | 10 | `こっち／そっち／あっち／どっち` | - | `kôt-chi-sôt-chi-at-chi-dôt-chi` | bên này / kia / đằng kia / bên nào | こっちの方（ほう）がいいよ (Bên này tốt hơn đấy) |

@@ -67,29 +67,29 @@
 
 ### 2.1. Bảng 12 từ vựng & cụm từ chỉ đường và máy móc (Minna Bài 23 — Phần B)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | まがります | 曲がります | `ma-ga-ri-ma-sư` | rẽ, quẹo | みぎへ まがる (rẽ sang phải) / かどを ひだりへ まがる (rẽ trái ở góc đường) |
-| 2 | みち | 道 | `mi-chi` | con đường | この みちを まっすぐ いく (đi thẳng con đường này) |
-| 3 | こうさてん | 交差点 | `kô:-sa-tên` | ngã tư | こうさてんを みぎへ まがる (rẽ phải ở ngã tư) |
-| 4 | しんごう | 信号 | `shin-gô:` | đèn giao thông | ふたつめの しんごう (đèn giao thông thứ hai) |
-| 5 | かど | 角 | `ka-dô` | góc đường | あの かどを ひだりへ まがる (rẽ trái ở góc đường kia) |
-| 6 | はし | 橋 | `ha-shi` | cây cầu | おおきい はしを わたる (băng qua cây cầu lớn) |
-| 7 | ちゅうしゃじょう | 駐車場 | `chư:-sha-jô:` | bãi đỗ xe | ちゅうしゃじょうに くるまを とめる (đỗ xe ở bãi đỗ xe) |
+| 1 | まがります | 曲がります | **KHÚC** | rẽ, quẹo | みぎへ まがる (rẽ sang phải) / かどを ひだりへ まがる (rẽ trái ở góc đường) |
+| 2 | みち | 道 | **ĐẠO** | con đường | この みちを まっすぐ いく (đi thẳng con đường này) |
+| 3 | こうさてん | 交差点 | **GIAO** | ngã tư | こうさてんを みぎへ まがる (rẽ phải ở ngã tư) |
+| 4 | しんごう | 信号 | **TÍN** | đèn giao thông | ふたつめの しんごう (đèn giao thông thứ hai) |
+| 5 | かど | 角 | **GÓC** | góc đường | あの かどを ひだりへ まがる (rẽ trái ở góc đường kia) |
+| 6 | はし | 橋 | **KIỀU** | cây cầu | おおきい はしを わたる (băng qua cây cầu lớn) |
+| 7 | ちゅうしゃじょう | 駐車場 | **TRÚ** | bãi đỗ xe | ちゅうしゃじょうに くるまを とめる (đỗ xe ở bãi đỗ xe) |
 | 8 | まっすぐ | — | `mas-sư-gư` | thẳng | まっすぐ あるく (đi bộ thẳng) |
-| 9 | きかい | 機械 | `ki-ka-i` | máy móc | コピーきかい (máy photocopy) |
+| 9 | きかい | 機械 | **CƠ** | máy móc | コピーきかい (máy photocopy) |
 | 10 | つまみ | — | `tsư-ma-mi` | núm vặn | つまみを まわす (vặn núm) |
-| 11 | こしょう | 故障 | `kô-shô:` | sự hỏng hóc | きかいが こしょうしました (Máy bị hỏng rồi) |
-| 12 | おと | 音 | `ô-tô` | âm thanh | おとが おおきい / ちいさい (âm thanh to / nhỏ) |
+| 11 | こしょう | 故障 | **CỐ** | sự hỏng hóc | きかいが こしょうしました (Máy bị hỏng rồi) |
+| 12 | おと | 音 | **ÂM** | âm thanh | おとが おおきい / ちいさい (âm thanh to / nhỏ) |
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`右・左・道・電`)
 
-| Kanji | Phiên âm Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
 |---|---|---|---|---|
-| **右** | `ư / mi-gi` | みぎ | ウ・ユウ | 右 (みぎ: bên phải), 右側 (みぎがわ: phía bên phải) |
-| **左** | `sa / hi-da-ri` | ひだり | サ | 左 (ひだり: bên trái), 左手 (ひだりて: tay trái) |
-| **道** | `dô: / mi-chi` | みち | ドウ | 道 (みち: con đường), 水道 (すいどう: nước máy) |
-| **電** | `dên` | — | デン | 電気 (でんき: điện/đèn), 電車 (でんしゃ: tàu điện), 電話 (でんわ: điện thoại) |
+| **右** | **HỮU** | みぎ | ウ・ユウ | 右 (みぎ: bên phải), 右側 (みぎがわ: phía bên phải) |
+| **左** | **TẢ** | ひだり | サ | 左 (ひだり: bên trái), 左手 (ひだりて: tay trái) |
+| **道** | **ĐẠO** | みち | ドウ | 道 (みち: con đường), 水道 (すいどう: nước máy) |
+| **電** | **ĐIỆN** | — | デン | 電気 (でんき: điện/đèn), 電車 (でんしゃ: tàu điện), 電話 (でんわ: điện thoại) |
 
 ---
 

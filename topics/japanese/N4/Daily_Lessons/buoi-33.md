@@ -78,29 +78,29 @@
 
 ### 2.2. Từ vựng Minna Bài 41 theo Cụm thực chiến
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **いただきます** | `いただきます` | `i-ta-da-ki-ma-sư` | nhận (từ bề trên) | 先生（せんせい）に 辞書（じしょ）を いただく (nhận từ điển từ thầy) |
-| 2 | **くださいます** | `くださいます` | `kư-da-sa-i-ma-sư` | cho (bề trên cho mình) | 部長（ぶちょう）が 教（おし）えて くださる (trưởng phòng chỉ bảo cho) |
-| 3 | **やります** | `やります` | `ya-ri-ma-sư` | cho (cây, thú cưng, bề dưới) | 花（はな）に 水（みず）を やる (tưới nước cho hoa) |
-| 4 | **呼ぶ** | `よぶ` | `yô-bư` | gọi, mời | 結婚式（けっこんしき）に 呼ぶ (mời đến lễ cưới) |
-| 5 | **取り替える** | `とりかえる` | `tô-ri-ka-ê-rư` | thay thế, đổi cái mới | 新（あたら）しいのと 取り替える (đổi lấy cái mới) |
-| 6 | **親切にする** | `しんせつにする` | `shin-sê-tsư-ni-sư-rư` | đối xử tốt bụng | 外国人（がいこくじん）に 親切にする (tốt bụng với người nước ngoài) |
-| 7 | **お祝い** | `おいわい` | `ô-i-wa-i` | quà/lời chúc mừng | 結婚（けっこん）の お祝いを 渡（わた）す (trao quà mừng cưới) |
-| 8 | **お見舞い** | `おみまい` | `ô-mi-ma-i` | thăm người ốm | 病院（びょういん）へ お見舞いに 行（い）く (đi thăm người ốm ở viện) |
-| 9 | **お年玉** | `おとしだま` | `ô-tô-shi-da-ma` | tiền lì xì năm mới | 子どもに お年玉を やる (lì xì cho trẻ con) |
-| 10 | **孫** | `まご` | `ma-gô` | cháu (của ông bà) | 孫に おもちゃを 買（か）って やる (mua đồ chơi cho cháu) |
-| 11 | **興味** | `きょうみ` | `kiô:-mi` | sự hứng thú | 日本の 文化（ぶんか）に 興味が ある (có hứng thú với văn hóa Nhật) |
-| 12 | **情報** | `じょうほう` | `jô:-hô:` | thông tin | 役に立つ 情報を いただく (nhận được thông tin hữu ích) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **いただきます** | `いただきます` | nhận (từ bề trên) | 先生（せんせい）に 辞書（じしょ）を いただく (nhận từ điển từ thầy) |
+| 2 | **くださいます** | `くださいます` | cho (bề trên cho mình) | 部長（ぶちょう）が 教（おし）えて くださる (trưởng phòng chỉ bảo cho) |
+| 3 | **やります** | `やります` | cho (cây, thú cưng, bề dưới) | 花（はな）に 水（みず）を やる (tưới nước cho hoa) |
+| 4 | **呼ぶ** | `よぶ` | gọi, mời | 結婚式（けっこんしき）に 呼ぶ (mời đến lễ cưới) |
+| 5 | **取り替える** | `とりかえる` | thay thế, đổi cái mới | 新（あたら）しいのと 取り替える (đổi lấy cái mới) |
+| 6 | **親切にする** | `しんせつにする` | đối xử tốt bụng | 外国人（がいこくじん）に 親切にする (tốt bụng với người nước ngoài) |
+| 7 | **お祝い** | `おいわい` | quà/lời chúc mừng | 結婚（けっこん）の お祝いを 渡（わた）す (trao quà mừng cưới) |
+| 8 | **お見舞い** | `おみまい` | thăm người ốm | 病院（びょういん）へ お見舞いに 行（い）く (đi thăm người ốm ở viện) |
+| 9 | **お年玉** | `おとしだま` | tiền lì xì năm mới | 子どもに お年玉を やる (lì xì cho trẻ con) |
+| 10 | **孫** | `まご` | cháu (của ông bà) | 孫に おもちゃを 買（か）って やる (mua đồ chơi cho cháu) |
+| 11 | **興味** | `きょうみ` | sự hứng thú | 日本の 文化（ぶんか）に 興味が ある (có hứng thú với văn hóa Nhật) |
+| 12 | **情報** | `じょうほう` | thông tin | 役に立つ 情報を いただく (nhận được thông tin hữu ích) |
 
 ### 2.3. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **祝** | `shư-kư / i-wa-ư` | `しゅく` | `いわ.う` | Chúc mừng — お祝い（おいわい: quà mừng）, 祝日（しゅくじつ: ngày lễ） |
-| **礼** | `rê:` | `れい, らい` | - | Lễ nghi, cảm ơn — お礼（おれい: lời/quà cảm ơn）, 失礼（しつれい: thất lễ） |
-| **情** | `jô: / na-sa-kê` | `じょう` | `なさ.け` | Tình cảm, tình hình — 情報（じょうほう: thông tin）, 事情（じじょう: hoàn cảnh） |
-| **報** | `hô: / mư-kư-i-rư` | `ほう` | `むく.いる` | Báo tin — 情報（じょうほう: thông tin）, 報告（ほうこく: báo cáo） |
+| **祝** | **CHÚC** | `しゅく` | `いわ.う` | Chúc mừng — お祝い（おいわい: quà mừng）, 祝日（しゅくじつ: ngày lễ） |
+| **礼** | **LỄ** | `れい, らい` | - | Lễ nghi, cảm ơn — お礼（おれい: lời/quà cảm ơn）, 失礼（しつれい: thất lễ） |
+| **情** | **TÌNH** | `じょう` | `なさ.け` | Tình cảm, tình hình — 情報（じょうほう: thông tin）, 事情（じじょう: hoàn cảnh） |
+| **報** | **BÁO** | `ほう` | `むく.いる` | Báo tin — 情報（じょうほう: thông tin）, 報告（ほうこく: báo cáo） |
 
 ---
 

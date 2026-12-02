@@ -83,39 +83,39 @@ Trải nghiệm ngày hôm đó thực sự khiến tôi toát mồ hôi lạnh,
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **出張** | `しゅっちょう` | `shưt-chô:` | đi công tác | 大阪へ出張に行く |
-| 2 | **必死** | `ひっし` | `his-shi` | hết sức, bán sống bán chết | 必死で走る (chạy hết tốc lực) |
-| 3 | **なんとか** | `なんとか` | `nan-tô-ka` | rốt cuộc cũng, xoay xở được | なんとか間に合った |
-| 4 | **取引先** | `とりひきさき` | `tô-ri-hi-ki-sa-ki` | đối tác kinh doanh | 取引先と打ち合わせする |
-| 5 | **打ち合わせ** | `うちあわせ` | `ư-chi-a-wa-sê` | họp bàn, trao đổi trước | 打ち合わせの最中 |
-| 6 | **画面** | `がめん` | `ga-mên` | màn hình | 画面が真っ暗になる |
-| 7 | **真っ暗** | `まっくら` | `mak-kư-ra` | tối đen như mực | 部屋が真っ暗だ |
-| 8 | **保存** | `ほぞん` | `hô-zôn` | lưu trữ, bảo quản | データを保存する |
-| 9 | **真っ白** | `まっしろ` | `mas-shi-rô` | trắng xóa (đầu óc trống rỗng) | 頭が真っ白になる |
-| 10 | **幸い** | `さいわい` | `sa-i-wa-i` | may mắn thay | 幸い、雨は降らなかった |
-| 11 | **印刷** | `いんさつ` | `in-sa-tsư` | in ấn | 資料を印刷する |
-| 12 | **冷や汗** | `ひやあせ` | `hi-ya-a-sê` | mồ hôi lạnh (hú vía) | 冷や汗が出る |
-| 13 | **当時** | `とうじ` | `tô:-ji` | lúc bấy giờ, thời đó | 当時の緊張感を思い出す |
-| 14 | **事前** | `じぜん` | `ji-zên` | trước (sự kiện) | 事前の準備 (chuẩn bị trước) |
-| 15 | **対応** | `たいおう` | `ta-i-ô:` | ứng phó, xử lý | 落ち着いて対応する |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **出張** | `しゅっちょう` | đi công tác | 大阪へ出張に行く |
+| 2 | **必死** | `ひっし` | hết sức, bán sống bán chết | 必死で走る (chạy hết tốc lực) |
+| 3 | **なんとか** | `なんとか` | rốt cuộc cũng, xoay xở được | なんとか間に合った |
+| 4 | **取引先** | `とりひきさき` | đối tác kinh doanh | 取引先と打ち合わせする |
+| 5 | **打ち合わせ** | `うちあわせ` | họp bàn, trao đổi trước | 打ち合わせの最中 |
+| 6 | **画面** | `がめん` | màn hình | 画面が真っ暗になる |
+| 7 | **真っ暗** | `まっくら` | tối đen như mực | 部屋が真っ暗だ |
+| 8 | **保存** | `ほぞん` | lưu trữ, bảo quản | データを保存する |
+| 9 | **真っ白** | `まっしろ` | trắng xóa (đầu óc trống rỗng) | 頭が真っ白になる |
+| 10 | **幸い** | `さいわい` | may mắn thay | 幸い、雨は降らなかった |
+| 11 | **印刷** | `いんさつ` | in ấn | 資料を印刷する |
+| 12 | **冷や汗** | `ひやあせ` | mồ hôi lạnh (hú vía) | 冷や汗が出る |
+| 13 | **当時** | `とうじ` | lúc bấy giờ, thời đó | 当時の緊張感を思い出す |
+| 14 | **事前** | `じぜん` | trước (sự kiện) | 事前の準備 (chuẩn bị trước) |
+| 15 | **対応** | `たいおう` | ứng phó, xử lý | 落ち着いて対応する |
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :--- | :--- | :--- | :--- |
-| **張** | チョウ / は(る) | `chô: / ha-rư` | căng ra, mở rộng | 出張 (`shưt-chô:`), 緊張 (`kin-chô:`) |
-| **必** | ヒツ / かなら(ず) | `hi-tsư / ka-na-ra-zư` | tất yếu, chắc chắn | 必死 (`his-shi`), 必要 (`hi-tsư-yô:`) |
-| **保** | ホ / たも(つ) | `hô / ta-mô-tsư` | giữ gìn, bảo vệ | 保存 (`hô-zôn`), 保証 (`hô-shô:`) |
-| **存** | ソン・ゾン | `sôn / zôn` | tồn tại, lưu giữ | 保存 (`hô-zôn`), 存在 (`sôn-za-i`) |
-| **幸** | コウ / さいわ(い)・しあわ(せ) | `kô: / sa-i-wa-i` | may mắn, hạnh phúc | 幸い (`sa-i-wa-i`), 幸福 (`kô:-fư-kư`) |
-| **刷** | サツ / す(る) | `sa-tsư / sư-rư` | in ấn | 印刷 (`in-sa-tsư`) |
-| **応** | オウ / こた(える) | `ô: / kô-ta-ê-rư` | đáp lại, ứng phó | 対応 (`ta-i-ô:`), 応援 (`ô:-ên`) |
+| **張** | チョウ / は(る) | **TRƯƠNG** | căng ra, mở rộng | 出張 (`shưt-chô:`), 緊張 (`kin-chô:`) |
+| **必** | ヒツ / かなら(ず) | **TẤT** | tất yếu, chắc chắn | 必死 (`his-shi`), 必要 (`hi-tsư-yô:`) |
+| **保** | ホ / たも(つ) | **BẢO** | giữ gìn, bảo vệ | 保存 (`hô-zôn`), 保証 (`hô-shô:`) |
+| **存** | ソン・ゾン | **TỒN** | tồn tại, lưu giữ | 保存 (`hô-zôn`), 存在 (`sôn-za-i`) |
+| **幸** | コウ / さいわ(い)・しあわ(せ) | **HẠNH** | may mắn, hạnh phúc | 幸い (`sa-i-wa-i`), 幸福 (`kô:-fư-kư`) |
+| **刷** | サツ / す(る) | **LOÁT** | in ấn | 印刷 (`in-sa-tsư`) |
+| **応** | オウ / こた(える) | **ỨNG** | đáp lại, ứng phó | 対応 (`ta-i-ô:`), 応援 (`ô:-ên`) |
 
 ---
 

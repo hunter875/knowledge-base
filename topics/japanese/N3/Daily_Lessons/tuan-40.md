@@ -73,26 +73,26 @@
 
 ### 2.1. 18 cụm từ "xương sống" cho Hội thoại Công nghệ / Công sở N3
 
-| STT | Từ / Cụm từ | Cách đọc | Phiên âm Việt | Nghĩa & Ngữ cảnh sử dụng |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **報連相（ほうれんそう）** | `ほうれんそう` | `hô:-rên-sô:` | Báo cáo – Liên lạc – Thảo luận |
-| 2 | **お忙しいところ恐れ入ります** | `おいそがしいところおそれいります` | `ô-i-sô-ga-shi-i tô-kô-rô ô-sô-rê-i-ri-ma-sư` | Xin lỗi làm phiền lúc anh/chị đang bận |
-| 3 | **承知いたしました** | `しょうちいたしました` | `shô:-chi i-ta-shi-ma-shi-ta` | Tôi đã rõ ạ (lịch sự hơn `わかりました`) |
-| 4 | **確認いたします** | `かくにんいたします` | `ka-kư-nin i-ta-shi-ma-sư` | Tôi sẽ kiểm tra ạ (Khiêm nhường ngữ) |
-| 5 | **ご覧になりましたか** | `ごらんになりましたか` | `gô-ran ni na-ri-ma-shi-ta ka` | Anh/chị đã xem chưa ạ? (Tôn kính ngữ của `見る`) |
-| 6 | **おっしゃる通りです** | `おっしゃるとおりです` | `ôs-sha-rư tô:-ri dê-sư` | Đúng như anh/chị đã nói ạ |
-| 7 | **共有させていただきます** | `きょうゆうさせていただきます` | `kiô:-yư: sa-sê-tê i-ta-da-ki-ma-sư` | Tôi xin phép được chia sẻ ạ |
-| 8 | **進捗（しんちょく）** | `しんちょく` | `shin-chô-kư` | Tiến độ công việc |
-| 9 | **仕様変更** | `しようへんこう` | `shi-yô: hên-kô:` | Thay đổi đặc tả / yêu cầu kỹ thuật |
-| 10 | **不具合 / エラー** | `ふぐあい / エラー` | `phư-gư-a-i / ê-ra:` | Lỗi phần mềm / trục trặc kỹ thuật |
-| 11 | **原因を特定する** | `げんいんをとくていする` | `gên-in ô tô-kư-tê: sư-rư` | Xác định chính xác nguyên nhân |
-| 12 | **修正を進める** | `しゅうせいをすすめる` | `shư:-sê: ô sư-sư-mê-rư` | Tiến hành chỉnh sửa / fix lỗi |
-| 13 | **見込みです** | `みこみです` | `mi-kô-mi dê-sư` | Dự kiến là... (mang tính ước lượng chuyên nghiệp) |
-| 14 | **完了次第** | `かんりょうしだい` | `kan-riô: shi-da-i` | Ngay sau khi hoàn tất |
-| 15 | **念のため** | `ねんのため` | `nên nô ta-mê` | Để cho chắc chắn / đề phòng |
-| 16 | **効率が上がる** | `こうりつがあがる` | `kô:-ri-tsư ga a-ga-rư` | Hiệu suất tăng lên |
-| 17 | **生産性** | `せいさんせい` | `sê:-san-sê:` | Năng suất lao động |
-| 18 | **一方で** | `いっぽうで` | `ip-pô: dê` | Mặt khác (dùng để nêu 2 mặt ưu/nhược khi nói & đọc) |
+| STT | Từ / Cụm từ | Cách đọc | Nghĩa & Ngữ cảnh sử dụng |
+| :---: | :--- | :--- | :--- |
+| 1 | **報連相（ほうれんそう）** | `ほうれんそう` | Báo cáo – Liên lạc – Thảo luận |
+| 2 | **お忙しいところ恐れ入ります** | `おいそがしいところおそれいります` | Xin lỗi làm phiền lúc anh/chị đang bận |
+| 3 | **承知いたしました** | `しょうちいたしました` | Tôi đã rõ ạ (lịch sự hơn `わかりました`) |
+| 4 | **確認いたします** | `かくにんいたします` | Tôi sẽ kiểm tra ạ (Khiêm nhường ngữ) |
+| 5 | **ご覧になりましたか** | `ごらんになりましたか` | Anh/chị đã xem chưa ạ? (Tôn kính ngữ của `見る`) |
+| 6 | **おっしゃる通りです** | `おっしゃるとおりです` | Đúng như anh/chị đã nói ạ |
+| 7 | **共有させていただきます** | `きょうゆうさせていただきます` | Tôi xin phép được chia sẻ ạ |
+| 8 | **進捗（しんちょく）** | `しんちょく` | Tiến độ công việc |
+| 9 | **仕様変更** | `しようへんこう` | Thay đổi đặc tả / yêu cầu kỹ thuật |
+| 10 | **不具合 / エラー** | `ふぐあい / エラー` | Lỗi phần mềm / trục trặc kỹ thuật |
+| 11 | **原因を特定する** | `げんいんをとくていする` | Xác định chính xác nguyên nhân |
+| 12 | **修正を進める** | `しゅうせいをすすめる` | Tiến hành chỉnh sửa / fix lỗi |
+| 13 | **見込みです** | `みこみです` | Dự kiến là... (mang tính ước lượng chuyên nghiệp) |
+| 14 | **完了次第** | `かんりょうしだい` | Ngay sau khi hoàn tất |
+| 15 | **念のため** | `ねんのため` | Để cho chắc chắn / đề phòng |
+| 16 | **効率が上がる** | `こうりつがあがる` | Hiệu suất tăng lên |
+| 17 | **生産性** | `せいさんせい` | Năng suất lao động |
+| 18 | **一方で** | `いっぽうで` | Mặt khác (dùng để nêu 2 mặt ưu/nhược khi nói & đọc) |
 
 ### 2.2. Bảng phân bổ thời gian chuẩn cho bài Kiểm tra Dokkai Tháng 9 (40 phút)
 

@@ -1,7 +1,7 @@
 # Đọc hiểu JLPT N5: 5 đoạn văn ngắn thực chiến (Kèm Furigana & Đáp án)
 
-> **Mục tiêu:** Rèn tốc độ đọc đoạn văn ngắn chuẩn JLPT N5 (thư nhắn, nhật ký, thông báo, lịch trình) trước khi bước vào 10 đề thi thử.
-> **Cách học:** Đọc thành tiếng 1 lượt không tra từ → Tự chọn đáp án → Bấm mở hộp **Xem đáp án & dịch nghĩa** để kiểm tra.
+> **Mục tiêu:** Rèn tốc độ đọc đoạn văn ngắn trình độ N5 (thư nhắn, nhật ký, thông báo, lịch trình) trước khi bước vào 5 đề thi thử.
+> **Cách học:** Đọc thành tiếng 1 lượt không tra từ → Tự chọn đáp án → Bấm mở hộp **Xem đáp án & dịch nghĩa** để kiểm tra. *(Lưu ý: Bài 3 và Bài 4 có 1–2 dạng thể khả năng/nối câu xuất hiện phổ biến ngoài đời thực — đã chú thích rõ ở mục từ vựng gợi ý).*
 
 ---
 
@@ -69,7 +69,7 @@
 > - やすみ：げつようび
 > - ほんは ひとり 5さつまで、2しゅうかん かりられます。
 
-**Từ vựng gợi ý:** さつ (cuốn sách) · かりられます (có thể mượn)
+**Từ vựng gợi ý:** さつ (cuốn sách) · かりられます (có thể mượn — thể khả năng của `かります`, tương đương `かりることができます`, học chi tiết ở đầu N4)
 
 **Câu 3.** どようびの ごご 4じに としょかんへ いきました。ほんを かりられますか。
 1. はい、5さつまで かりられます。  
@@ -93,7 +93,7 @@
 > せんしゅうの にちようびは ともだちと きょうとへ いきました。  
 > てんきが よかったので、きれいな しゃしんが たくさん とれました。
 
-**Từ vựng gợi ý:** しゅうまつ (cuối tuần) · とり (chim) · とれました (đã chụp được)
+**Từ vựng gợi ý:** しゅうまつ (cuối tuần) · とり (chim) · ので (vì — sắc thái khách quan hơn `から`, học chi tiết ở N4) · とれました (đã chụp được — thể khả năng quá khứ của `とります`, học chi tiết ở đầu N4)
 
 **Câu 4.** せんしゅうの にちようびの てんきは どうでしたか。
 1. あめでした。  

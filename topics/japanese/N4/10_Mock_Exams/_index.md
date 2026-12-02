@@ -1,30 +1,30 @@
 ---
-title: "Mục lục — Bộ 5 Đề Thi Thử JLPT N4 Full-Length (Chuẩn Đề Thật)"
+title: "Mục lục — Bộ 5 Đề Thi Thử JLPT N4 Full-Length (Ngân hàng Luyện tập Nội bộ)"
 level: N4
 type: index
 total_exams: 5
 tags: [japanese, jlpt, n4, mock-exam, index]
 ---
 
-# 📚 BỘ 5 ĐỀ THI THỬ JLPT N4 FULL-LENGTH (CHUẨN PHÒNG THI THẬT)
+# 📚 BỘ 5 ĐỀ THI THỬ JLPT N4 FULL-LENGTH (NGÂN HÀNG LUYỆN TẬP NỘI BỘ)
 
-> **Cấu trúc chuẩn 100% đề thi JLPT N4 thật:** **115 phút | 98 câu trắc nghiệm | Thang 180 điểm**
-> - **Phần 1 — Từ vựng & Chữ Hán (文字・語彙 — 25 phút):** 35 câu *(5 dạng chuẩn JLPT)*
-> - **Phần 2 — Ngữ pháp & Đọc hiểu (文法・読解 — 55 phút):** 35 câu *(Ngữ pháp 15 · Sắp xếp `★` 5 · Điền đoạn 5 · 4 Đoản văn + 1 Trung văn + 1 Tìm kiếm thông tin)*
-> - **Phần 3 — Nghe hiểu (聴解 — 35 phút | 🎧 Audio MP3 Full 28 câu Nam/Nữ):** 28 câu *(4 dạng: 8 + 7 + 5 + 8 — kịch bản ẩn sẵn trong `<details>`)*
-> - **Điều kiện ĐẬU JLPT N4:** Tổng điểm **≥ 90/180** *(không điểm liệt: Kiến thức+Đọc ≥ 38/120, Nghe ≥ 19/60)*
+> **Lưu ý kiểm định & Phân tách nguồn đánh giá:**
+> - **Vai trò:** Đây là **5 đề mô phỏng tự soạn** tham chiếu cấu trúc JLPT N4 (**115 phút | 98 câu**) phục vụ luyện tập và tìm điểm yếu — **không tuyên bố tương đương 100% đề thi thật**. Dùng **[JLPT Official Practice Workbook N4 Vol. 1 & 2](https://www.jlpt.jp/e/reference/workbook.html)** làm **bài đánh giá năng lực độc lập** ở cổng chuyển cấp lên N3.
+> - **Cấu trúc tham chiếu:** Phần 1 Từ vựng & Chữ Hán (25p · 35 câu) · Phần 2 Ngữ pháp & Đọc hiểu (55p · 35 câu) · Phần 3 Nghe hiểu (35p · 28 câu, kịch bản ẩn trong `<details>`).
+> - **Audio MP3 đi kèm:** Được tạo bằng **AI TTS (`edge-tts` giọng Nam/Nữ)** để hỗ trợ tự học **offline** — **không phải thu âm người bản ngữ**. Luôn kết hợp audio bản ngữ từ *Irodori Elementary 1 & 2*, *Minna II* và *JLPT Official Workbook*.
+> - **Cách chấm điểm (Tránh quy đổi máy móc):** JLPT chính thức chấm bằng mô hình **IRT (điểm chuẩn hóa)**, không quy đổi tuyến tính % câu đúng sang 180 điểm. Hãy ghi nhận **% câu đúng từng phần** (ngưỡng tham khảo nội bộ: **≥ 75–80%**, không phần nào dưới **50%**). *(Tham chiếu chuẩn JLPT thật: Tổng ≥ 90/180, Kiến thức NN+Đọc ≥ 38/120, Nghe ≥ 19/60).*
 
 ---
 
 ## Bảng Theo Dõi Điểm 5 Đề Thi Thử Full N4
 
-| Đề | Chủ đề trọng tâm | Thời gian | Audio MP3 (28 câu) | Phần 1+2 (/120) | Phần 3 Nghe (/60) | Tổng (/180) | Kết quả |
+| Đề | Chủ đề trọng tâm | Thời gian | Audio MP3 TTS (28 câu) | Phần 1+2 (% đúng /70) | Phần 3 Nghe (% đúng /28) | Tổng (% đúng /98) | Đạt ngưỡng nội bộ (≥75%) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **[Đề 01](./de-thi-thu-n4-so-01.md)** | Công sở, dự án mới, đồng nghiệp & công tác | 115 phút | [▶️ MP3 01](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-01.mp3) | `___/120` | `___/60` | `___/180` | [ ] Đạt |
-| **[Đề 02](./de-thi-thu-n4-so-02.md)** | Thuê nhà, chuyển nhà, thủ tục & mua online | 115 phút | [▶️ MP3 02](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-02.mp3) | `___/120` | `___/60` | `___/180` | [ ] Đạt |
-| **[Đề 03](./de-thi-thu-n4-so-03.md)** | Du lịch, văn hóa lễ hội, ẩm thực & thiên nhiên | 115 phút | [▶️ MP3 03](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-03.mp3) | `___/120` | `___/60` | `___/180` | [ ] Đạt |
-| **[Đề 04](./de-thi-thu-n4-so-04.md)** | Học tập, công nghệ, sức khỏe & giao thông | 115 phút | [▶️ MP3 04](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-04.mp3) | `___/120` | `___/60` | `___/180` | [ ] Đạt |
-| **[Đề 05](./de-thi-thu-n4-so-05.md)** | **Tổng duyệt cuối khóa** (bẫy Tự/Tha, Bị động, Kính ngữ) | 115 phút | [▶️ MP3 05](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-05.mp3) | `___/120` | `___/60` | `___/180` | [ ] Đạt |
+| **[Đề 01](./de-thi-thu-n4-so-01.md)** | Công sở, dự án mới, đồng nghiệp & công tác | 115 phút | [▶️ MP3 01](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-01.mp3) | `___%` | `___%` | `___%` | [ ] Đạt |
+| **[Đề 02](./de-thi-thu-n4-so-02.md)** | Thuê nhà, chuyển nhà, thủ tục & mua online | 115 phút | [▶️ MP3 02](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-02.mp3) | `___%` | `___%` | `___%` | [ ] Đạt |
+| **[Đề 03](./de-thi-thu-n4-so-03.md)** | Du lịch, văn hóa lễ hội, ẩm thực & thiên nhiên | 115 phút | [▶️ MP3 03](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-03.mp3) | `___%` | `___%` | `___%` | [ ] Đạt |
+| **[Đề 04](./de-thi-thu-n4-so-04.md)** | Học tập, công nghệ, sức khỏe & giao thông | 115 phút | [▶️ MP3 04](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-04.mp3) | `___%` | `___%` | `___%` | [ ] Đạt |
+| **[Đề 05](./de-thi-thu-n4-so-05.md)** | **Tổng duyệt cuối khóa** (bẫy Tự/Tha, Bị động, Kính ngữ) | 115 phút | [▶️ MP3 05](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-05.mp3) | `___%` | `___%` | `___%` | [ ] Đạt |
 
 ---
 

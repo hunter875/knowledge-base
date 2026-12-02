@@ -65,31 +65,31 @@
 
 ### 2.1. Bảng 12 từ vựng & cụm từ trọng tâm (Minna Bài 25 — Phần A)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | かんがえます | 考えます | `kan-ga-ê-ma-sư` | suy nghĩ, cân nhắc | よく かんがえる (suy nghĩ kỹ) |
-| 2 | つきます | 着きます | `tsư-ki-ma-sư` | đến nơi | えきに ついたら、でんわします (Khi đến ga tôi sẽ gọi) |
-| 3 | とります | 取ります | `tô-ri-ma-sư` | thêm tuổi (`としを〜`) | としを とっても、げんきです (Dù có tuổi vẫn khỏe) |
-| 4 | たります | 足ります | `ta-ri-ma-sư` | đủ | おかねが たりない (không đủ tiền) |
-| 5 | いなか | 田舎 | `i-na-ka` | miền quê | いなかに すむ (sống ở miền quê) |
-| 6 | たいしかん | 大使館 | `ta-i-shi-kan` | đại sứ quán | ベトナムたいしかん (Đại sứ quán Việt Nam) |
+| 1 | かんがえます | 考えます | **KHẢO** | suy nghĩ, cân nhắc | よく かんがえる (suy nghĩ kỹ) |
+| 2 | つきます | 着きます | **TRƯỚC** | đến nơi | えきに ついたら、でんわします (Khi đến ga tôi sẽ gọi) |
+| 3 | とります | 取ります | **THỦ** | thêm tuổi (`としを〜`) | としを とっても、げんきです (Dù có tuổi vẫn khỏe) |
+| 4 | たります | 足ります | **TÚC** | đủ | おかねが たりない (không đủ tiền) |
+| 5 | いなか | 田舎 | **ĐIỀN** | miền quê | いなかに すむ (sống ở miền quê) |
+| 6 | たいしかん | 大使館 | **ĐẠI** | đại sứ quán | ベトナムたいしかん (Đại sứ quán Việt Nam) |
 | 7 | グループ | — | `gư-rư:-pư` | nhóm | グループで はなす (nói chuyện theo nhóm) |
 | 8 | チャンス | — | `chan-sư` | cơ hội | チャンスが あったら、ちょうせんします (Nếu có cơ hội sẽ thử sức) |
-| 9 | おく | 億 | `ô-kư` | trăm triệu (100.000.000) | １おくえん (100 triệu yên) |
+| 9 | おく | 億 | **ỨC** | trăm triệu (100.000.000) | １おくえん (100 triệu yên) |
 | 10 | もし (〜たら) | — | `mô-shi ta-ra` | nếu như (đi cặp với `〜たら`) | もし じかんが あったら (Nếu có thời gian) |
 | 11 | いくら (〜ても) | — | `i-kư-ra tê-mô` | cho dù bao nhiêu (đi cặp với `〜ても`) | いくら かんがえても わからない (Dù nghĩ mấy cũng không hiểu) |
-| 12 | てんきん | 転勤 | `tên-kin` | chuyển công tác | おおさかへ てんきんする (chuyển công tác đi Osaka) |
+| 12 | てんきん | 転勤 | **CHUYỂN** | chuyển công tác | おおさかへ てんきんする (chuyển công tác đi Osaka) |
 
 ### 2.2. Bảng 6 Kanji cuối chốt mốc 100–120 Kanji N5 (`考・着・足・多・少・古`)
 
-| Kanji | Phiên âm Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
 |---|---|---|---|---|
-| **考** | `kô: / kan-ga-ê-rư` | かんが(える) | コウ | 考える (かんがえる: suy nghĩ) |
-| **着** | `cha-kư / tsư-kư` | つ(く), き(る) | チャク | 着く (つく: đến nơi), 着る (きる: mặc) |
-| **足** | `sô-kư / a-shi` | あし, た(りる) | ソク | 足 (あし: chân), 足りる (たりる: đủ) |
-| **多** | `ta / ô:-i` | おお(い) | タ | 多い (おおい: nhiều), 多分 (たぶん: có lẽ) |
-| **少** | `shô: / sư-kư-na-i` | すく(ない), すこ(し) | ショウ | 少ない (すくない: ít), 少し (すこし: một chút) |
-| **古** | `kô / phư-rư-i` | ふる(い) | コ | 古い (ふるい: cũ) |
+| **考** | **KHẢO** | かんが(える) | コウ | 考える (かんがえる: suy nghĩ) |
+| **着** | **TRƯỚC** | つ(く), き(る) | チャク | 着く (つく: đến nơi), 着る (きる: mặc) |
+| **足** | **TÚC** | あし, た(りる) | ソク | 足 (あし: chân), 足りる (たりる: đủ) |
+| **多** | **ĐA** | おお(い) | タ | 多い (おおい: nhiều), 多分 (たぶん: có lẽ) |
+| **少** | **THIỂU** | すく(ない), すこ(し) | ショウ | 少ない (すくない: ít), 少し (すこし: một chút) |
+| **古** | **CỔ** | ふる(い) | コ | 古い (ふるい: cũ) |
 
 ---
 

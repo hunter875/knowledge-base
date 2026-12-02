@@ -61,18 +61,18 @@
 
 ### 2.1. Từ vựng giao tiếp thân mật & đời sống (Minna Bài 20)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | `ことば` | 言葉 | `kô-tô-ba` | từ ngữ, ngôn ngữ | 外国（がいこく）の言葉（ことば）(ngoại ngữ) |
-| 2 | `きもの` | 着物 | `ki-mô-nô` | áo Kimono | 着物（きもの）を着（き）てみたい (muốn mặc thử kimono) |
+| 1 | `ことば` | 言葉 | **NGÔN** | từ ngữ, ngôn ngữ | 外国（がいこく）の言葉（ことば）(ngoại ngữ) |
+| 2 | `きもの` | 着物 | **TRƯỚC** | áo Kimono | 着物（きもの）を着（き）てみたい (muốn mặc thử kimono) |
 | 3 | `ビザ` | ビザ | `bi-za` | thị thực (visa) | 日本へ行くのにビザが要（い）る (đi Nhật cần visa) |
-| 4 | `はじめ` | 初め | `ha-ji-mê` | ban đầu, lúc đầu | 初めは難（むずか）しかった (lúc đầu thấy khó) |
-| 5 | `おわり` | 終わり | `ô-wa-ri` | kết thúc, cuối | 今月（こんげつ）の終わり (cuối tháng này) |
-| 6 | `このあいだ` | この間 | `kô-nô-a-i-da` | hôm nọ, dạo gần đây | この間、ありがとう (cảm ơn chuyện hôm nọ) |
+| 4 | `はじめ` | 初め | **SƠ** | ban đầu, lúc đầu | 初めは難（むずか）しかった (lúc đầu thấy khó) |
+| 5 | `おわり` | 終わり | **CHUNG** | kết thúc, cuối | 今月（こんげつ）の終わり (cuối tháng này) |
+| 6 | `このあいだ` | この間 | **GIAN** | hôm nọ, dạo gần đây | この間、ありがとう (cảm ơn chuyện hôm nọ) |
 | 7 | `みんなで` | みんなで | `min-na-dê` | tất cả mọi người cùng... | みんなで写真（しゃしん）を撮（と）った (cả nhóm đã chụp ảnh) |
 | 8 | `～けど` | ～けど | `~kê-dô` | nhưng mà (thân mật của `～が`) | 高いけど、おいしいよ (đắt nhưng ngon lắm) |
 | 9 | `よかったら` | よかったら | `yô-kat-ta-ra` | nếu bạn thấy tiện / nếu được | よかったら、一緒（いっしょ）に行（い）かない？ |
-| 10 | `またこんど` | また今度 | `ma-ta-kôn-dô` | để lần sau nhé | 今日は忙しいから、また今度ね |
+| 10 | `またこんど` | また今度 | **KIM** | để lần sau nhé | 今日は忙しいから、また今度ね |
 
 ### 2.2. Bảng chuyển đổi Lịch sự ↔ Thông thường cho **Mẫu câu kép (Bài 13–19)**
 

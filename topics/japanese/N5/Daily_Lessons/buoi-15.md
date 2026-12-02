@@ -65,30 +65,30 @@
 
 ### 2.1. Bảng Từ vựng theo Cụm (Minna Bài 5)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ thực tế |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ thực tế |
 | :-: | :--- | :---: | :--- | :--- | :--- |
-| 1 | いきます | 行きます | `i-ki-ma-sư` | đi (rời xa vị trí nói) | 日本（にほん）へ 行きます *(đi Nhật)* |
-| 2 | きます | 来ます | `ki-ma-sư` | đến (tiến về vị trí nói) | 日本へ 来ました *(đã đến Nhật)* |
-| 3 | かえります | 帰ります | `ka-ê-ri-ma-sư` | về (nhà, quê hương) | うちへ 帰ります *(về nhà)* |
-| 4 | がっこう / スーパー | 学校 / — | `gak-kô:, sư:-pa:` | trường học / siêu thị | 学校へ 行きます *(đi học/đến trường)* |
-| 5 | えき | 駅 | `ê-ki` | nhà ga | 駅まで 歩（ある）いて 行きます *(đi bộ ra ga)* |
-| 6 | ひこうき / ふね | 飛行機 / 船 | `hi-kô:-ki, phư-nê` | máy bay / tàu thủy | 飛行機で 行きます *(đi bằng máy bay)* |
-| 7 | でんしゃ / ちかてつ | 電車 / 地下鉄 | `dên-sha, chi-ka-tê-tsư` | tàu điện / tàu điện ngầm | 地下鉄で 会社へ 行きます *(đi làm bằng tàu điện ngầm)* |
-| 8 | じてんしゃ / バス | 自転車 / — | `ji-tên-sha, ba-sư` | xe đạp / xe buýt | 自転車で 学校へ 行きます *(đi học bằng xe đạp)* |
-| 9 | あるいて | 歩いて | `a-rư-i-tê` | đi bộ *(không dùng `で`)* | 歩いて 帰ります *(đi bộ về nhà)* |
-| 10 | ともだち / かぞく | 友達 / 家族 | `tô-mô-da-chi, ka-zô-kư` | bạn bè / gia đình | 家族と 旅行（りょこう）します *(du lịch cùng gia đình)* |
-| 11 | ひとりで | 一人で | `hi-tô-ri-dê` | một mình *(không dùng `と`)* | 一人で 東京（とうきょう）へ 行きます *(đi Tokyo một mình)* |
-| 12 | せんしゅう / こんしゅう / らいしゅう | 先週 / 今週 / 来週 | `sên-shư:, kôn-shư:, ra-i-shư:` | tuần trước / tuần này / tuần sau | 先週 大阪（おおさか）へ 行きました *(tuần trước đã đi Osaka)* |
-| 13 | せんげつ / こんげつ / らいげつ | 先月 / 今月 / 来月 | `sên-gê-tsư, kôn-gê-tsư, ra-i-gê-tsư` | tháng trước / tháng này / tháng sau | 来月 国（くに）へ 帰ります *(tháng sau về nước)* |
-| 14 | きょねん / ことし / らいねん | 去年 / 今年 / 来年 | `kiô-nên, kô-tô-shi, ra-i-nên` | năm ngoái / năm nay / năm sau | 去年 日本へ 来ました *(năm ngoái đã đến Nhật)* |
+| 1 | いきます | 行きます | **HÀNH** | đi (rời xa vị trí nói) | 日本（にほん）へ 行きます *(đi Nhật)* |
+| 2 | きます | 来ます | **LAI** | đến (tiến về vị trí nói) | 日本へ 来ました *(đã đến Nhật)* |
+| 3 | かえります | 帰ります | **QUY** | về (nhà, quê hương) | うちへ 帰ります *(về nhà)* |
+| 4 | がっこう / スーパー | 学校 / — | **HỌC** | trường học / siêu thị | 学校へ 行きます *(đi học/đến trường)* |
+| 5 | えき | 駅 | **DỊCH** | nhà ga | 駅まで 歩（ある）いて 行きます *(đi bộ ra ga)* |
+| 6 | ひこうき / ふね | 飛行機 / 船 | **PHI** | máy bay / tàu thủy | 飛行機で 行きます *(đi bằng máy bay)* |
+| 7 | でんしゃ / ちかてつ | 電車 / 地下鉄 | **ĐIỆN** | tàu điện / tàu điện ngầm | 地下鉄で 会社へ 行きます *(đi làm bằng tàu điện ngầm)* |
+| 8 | じてんしゃ / バス | 自転車 / — | **TỰ** | xe đạp / xe buýt | 自転車で 学校へ 行きます *(đi học bằng xe đạp)* |
+| 9 | あるいて | 歩いて | **BỘ** | đi bộ *(không dùng `で`)* | 歩いて 帰ります *(đi bộ về nhà)* |
+| 10 | ともだち / かぞく | 友達 / 家族 | **HỮU** | bạn bè / gia đình | 家族と 旅行（りょこう）します *(du lịch cùng gia đình)* |
+| 11 | ひとりで | 一人で | **NHẤT** | một mình *(không dùng `と`)* | 一人で 東京（とうきょう）へ 行きます *(đi Tokyo một mình)* |
+| 12 | せんしゅう / こんしゅう / らいしゅう | 先週 / 今週 / 来週 | **TIÊN** | tuần trước / tuần này / tuần sau | 先週 大阪（おおさか）へ 行きました *(tuần trước đã đi Osaka)* |
+| 13 | せんげつ / こんげつ / らいげつ | 先月 / 今月 / 来月 | **TIÊN** | tháng trước / tháng này / tháng sau | 来月 国（くに）へ 帰ります *(tháng sau về nước)* |
+| 14 | きょねん / ことし / らいねん | 去年 / 今年 / 来年 | **KHỨ** | năm ngoái / năm nay / năm sau | 去年 日本へ 来ました *(năm ngoái đã đến Nhật)* |
 
 ### 2.2. Bảng 3 Kanji mục tiêu hôm nay (`行・来・年`)
 
-| Kanji | Phiên âm Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
+| Kanji | Hán Việt | Âm Ôn (音読み) | Âm Kun (訓読み) | Nghĩa cốt lõi | Từ ghép bắt buộc nhớ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **行** | `i-kư` | コウ・ギョウ | い（く）・ゆ（く） | đi, ngân hàng | 行きます（いきます）、銀行（ぎんこう）、旅行（りょこう） |
-| **来** | `kư-rư` | ライ | く（る）・き（ます） | đến, sắp tới | 来ます（きます）、来週（らいしゅう）、来年（らいねん） |
-| **年** | `tô-shi` | ネン | とし | năm | 今年（ことし）、去年（きょねん）、来年（らいねん）、何年（なんねん） |
+| **行** | **HÀNH** | コウ・ギョウ | い（く）・ゆ（く） | đi, ngân hàng | 行きます（いきます）、銀行（ぎんこう）、旅行（りょこう） |
+| **来** | **LAI** | ライ | く（る）・き（ます） | đến, sắp tới | 来ます（きます）、来週（らいしゅう）、来年（らいねん） |
+| **年** | **NIÊN** | ネン | とし | năm | 今年（ことし）、去年（きょねん）、来年（らいねん）、何年（なんねん） |
 
 ---
 

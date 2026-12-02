@@ -79,41 +79,41 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 27 (*Tango N3* + *Try! N3* Ch.5–6)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 満席 | まんせき | man-sê-ki | Kín chỗ, hết chỗ | レストランが満席だ (nhà hàng kín chỗ) |
-| 2 | 話題 | わだい | wa-đa-i | Chủ đề, đề tài hot | SNSで話題になる (thành chủ đề hot trên MXH) |
-| 3 | 人気 | にんき | nin-ki | Sự nổi tiếng, được ưa chuộng | 若者に人気がある (được giới trẻ ưa chuộng) |
-| 4 | 発表 | はっぴょう | hap-pyô: | Phát biểu, thuyết trình | 研究結果を発表する (thuyết trình kết quả nghiên cứu) |
-| 5 | 資料 | しりょう | shi-ryô: | Tài liệu | 会議の資料を配る (phát tài liệu cuộc họp) |
-| 6 | 文句 | もんく | môn-kư | Lời phàn nàn, càu nhàu | 文句を言う (phàn nàn, kêu ca) |
-| 7 | 協力する | きょうりょくする | kyô:-ryô-kư sư-rư | Hợp tác, chung sức | みんなで協力する (mọi người cùng hợp tác) |
-| 8 | 成功する | せいこうする | sê:-kô: sư-rư | Thành công | プロジェクトを成功させる (làm dự án thành công) |
-| 9 | 評価 | ひょうか | hyô:-ka | Sự đánh giá | 高い評価を受ける (nhận được đánh giá cao) |
-| 10 | 態度 | たいど | ta-i-đô | Thái độ | 態度が悪い (thái độ tồi) |
-| 11 | 努力する | どりょくする | đô-ryô-kư sư-rư | Nỗ lực, cố gắng | 目標のために努力する (nỗ lực vì mục tiêu) |
-| 12 | 無理をする | むりをする | mư-ri ô sư-rư | Cố quá sức | 体を壊すほど無理をする (cố quá sức đến hỏng người) |
-| 13 | 満足する | まんぞくする | man-zô-kư sư-rư | Hài lòng, thỏa mãn | 結果に満足する (hài lòng với kết quả) |
-| 14 | 期待する | きたいする | ki-ta-i sư-rư | Kỳ vọng, mong đợi | 活躍を期待する (kỳ vọng vào sự tỏa sáng) |
-| 15 | 予想 | よそう | yô-sô: | Dự đoán | 予想以上に難しい (khó hơn dự đoán) |
-| 16 | 反対する | はんたいする | han-ta-i sư-rư | Phản đối | その意見に反対する (phản đối ý kiến đó) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 満席 | まんせき | Kín chỗ, hết chỗ | レストランが満席だ (nhà hàng kín chỗ) |
+| 2 | 話題 | わだい | Chủ đề, đề tài hot | SNSで話題になる (thành chủ đề hot trên MXH) |
+| 3 | 人気 | にんき | Sự nổi tiếng, được ưa chuộng | 若者に人気がある (được giới trẻ ưa chuộng) |
+| 4 | 発表 | はっぴょう | Phát biểu, thuyết trình | 研究結果を発表する (thuyết trình kết quả nghiên cứu) |
+| 5 | 資料 | しりょう | Tài liệu | 会議の資料を配る (phát tài liệu cuộc họp) |
+| 6 | 文句 | もんく | Lời phàn nàn, càu nhàu | 文句を言う (phàn nàn, kêu ca) |
+| 7 | 協力する | きょうりょくする | Hợp tác, chung sức | みんなで協力する (mọi người cùng hợp tác) |
+| 8 | 成功する | せいこうする | Thành công | プロジェクトを成功させる (làm dự án thành công) |
+| 9 | 評価 | ひょうか | Sự đánh giá | 高い評価を受ける (nhận được đánh giá cao) |
+| 10 | 態度 | たいど | Thái độ | 態度が悪い (thái độ tồi) |
+| 11 | 努力する | どりょくする | Nỗ lực, cố gắng | 目標のために努力する (nỗ lực vì mục tiêu) |
+| 12 | 無理をする | むりをする | Cố quá sức | 体を壊すほど無理をする (cố quá sức đến hỏng người) |
+| 13 | 満足する | まんぞくする | Hài lòng, thỏa mãn | 結果に満足する (hài lòng với kết quả) |
+| 14 | 期待する | きたいする | Kỳ vọng, mong đợi | 活躍を期待する (kỳ vọng vào sự tỏa sáng) |
+| 15 | 予想 | よそう | Dự đoán | 予想以上に難しい (khó hơn dự đoán) |
+| 16 | 反対する | はんたいする | Phản đối | その意見に反対する (phản đối ý kiến đó) |
 
 ### B. 8 Kanji mục tiêu Tuần 27
 
-| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **満** | マン | みちる・みたす | man / mi-chi-rư | Đầy đủ, mãn nguyện | 満席 (man-sê-ki), 満足 (man-zô-kư) |
-| **席** | セキ | — | sê-ki | Chỗ ngồi | 満席 (man-sê-ki), 出席 (shưs-sê-ki) |
-| **協** | キョウ | — | kyô: | Hợp sức, hiệp lực | 協力 (kyô:-ryô-kư), 協会 (kyô:-ka-i) |
-| **成** | セイ・ジョウ | なる | sê: / na-rư | Thành đạt, trở thành | 成功 (sê:-kô:), 成長 (sê:-chô:) |
-| **功** | コウ | — | kô: | Công lao, thành công | 成功 (sê:-kô:), 功績 (kô:-sê-ki) |
-| **評** | ヒョウ | — | hyô: | Đánh giá, phê bình | 評価 (hyô:-ka), 評判 (hyô:-ban) |
-| **努** | ド | つとめる | đô / tsư-tô-mê-rư | Nỗ lực, ráng sức | 努力 (đô-ryô-kư) |
-| **期** | キ | — | ki | Kỳ hạn, mong đợi | 期待 (ki-ta-i), 期間 (ki-kan) |
+| **満** | マン | みちる・みたす | **MÃN** | Đầy đủ, mãn nguyện | 満席 (man-sê-ki), 満足 (man-zô-kư) |
+| **席** | セキ | — | **TỊCH** | Chỗ ngồi | 満席 (man-sê-ki), 出席 (shưs-sê-ki) |
+| **協** | キョウ | — | **HIẾP** | Hợp sức, hiệp lực | 協力 (kyô:-ryô-kư), 協会 (kyô:-ka-i) |
+| **成** | セイ・ジョウ | なる | **THÀNH** | Thành đạt, trở thành | 成功 (sê:-kô:), 成長 (sê:-chô:) |
+| **功** | コウ | — | **CÔNG** | Công lao, thành công | 成功 (sê:-kô:), 功績 (kô:-sê-ki) |
+| **評** | ヒョウ | — | **BÌNH** | Đánh giá, phê bình | 評価 (hyô:-ka), 評判 (hyô:-ban) |
+| **努** | ド | つとめる | **NỖ** | Nỗ lực, ráng sức | 努力 (đô-ryô-kư) |
+| **期** | キ | — | **KỲ** | Kỳ hạn, mong đợi | 期待 (ki-ta-i), 期間 (ki-kan) |
 
 ---
 

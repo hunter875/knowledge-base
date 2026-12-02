@@ -86,40 +86,40 @@ Tất nhiên, ban đầu có thể sẽ thấy hơi bất tiện. Thế nhưng, 
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi cho bài Độc thoại Vấn đề – Giải pháp
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **睡眠不足** | `すいみんぶそく` | `sư-i-min-bư-sô-kư` | thiếu ngủ | 睡眠不足が深刻だ (thiếu ngủ trầm trọng) |
-| 2 | **調査** | `ちょうさ` | `chô:-sa` | điều tra, khảo sát | 調査によると (theo khảo sát) |
-| 3 | **未満** | `みまん` | `mi-man` | chưa đủ, dưới (mức) | 6時間未満 (dưới 6 tiếng) |
-| 4 | **年々** | `ねんねん` | `nên-nên` | từng năm, năm này qua năm khác | 年々増えている (đang tăng từng năm) |
-| 5 | **直前** | `ちょくぜん` | `chô-kư-zên` | ngay trước khi | 寝る直前まで (cho đến sát giờ ngủ) |
-| 6 | **次から次へと** | `つぎからつぎへと` | `tsư-gi-ka-ra tsư-gi-ê-tô` | hết cái này đến cái khác | 情報が次から次へと出る |
-| 7 | **勘違い** | `かんちがい` | `kan-chi-ga-i` | hiểu nhầm, nhầm lẫn | 脳が昼間だと勘違いする |
-| 8 | **対策** | `たいさく` | `ta-i-sa-kư` | đối sách, biện pháp | 対策を提案する (đề xuất biện pháp) |
-| 9 | **提案** | `ていあん` | `tê:-an` | đề xuất, đề án | 二つの案を提案する |
-| 10 | **無意識** | `むいしき` | `mư-i-shi-ki` | vô thức | 無意識に触る (vô thức chạm vào) |
-| 11 | **防ぐ** | `ふせぐ` | `fư-sê-gư` | phòng ngừa, ngăn chặn | 事故を防ぐ (ngăn chặn tai nạn) |
-| 12 | **集中力** | `しゅうちゅうりょく` | `shư:-chư:-riô-kư` | khả năng tập trung | 集中力が上がる (tăng sự tập trung) |
-| 13 | **効率** | `こうりつ` | `kô:-ri-tsư` | hiệu suất | 仕事の効率が良くなる |
-| 14 | **見直す** | `みなおす` | `mi-na-ô-sư` | xem xét lại, điều chỉnh lại | 習慣を見直す (xem lại thói quen) |
-| 15 | **深刻** | `しんこく` | `shin-kô-kư` | nghiêm trọng, trầm trọng | 深刻な問題になる |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **睡眠不足** | `すいみんぶそく` | thiếu ngủ | 睡眠不足が深刻だ (thiếu ngủ trầm trọng) |
+| 2 | **調査** | `ちょうさ` | điều tra, khảo sát | 調査によると (theo khảo sát) |
+| 3 | **未満** | `みまん` | chưa đủ, dưới (mức) | 6時間未満 (dưới 6 tiếng) |
+| 4 | **年々** | `ねんねん` | từng năm, năm này qua năm khác | 年々増えている (đang tăng từng năm) |
+| 5 | **直前** | `ちょくぜん` | ngay trước khi | 寝る直前まで (cho đến sát giờ ngủ) |
+| 6 | **次から次へと** | `つぎからつぎへと` | hết cái này đến cái khác | 情報が次から次へと出る |
+| 7 | **勘違い** | `かんちがい` | hiểu nhầm, nhầm lẫn | 脳が昼間だと勘違いする |
+| 8 | **対策** | `たいさく` | đối sách, biện pháp | 対策を提案する (đề xuất biện pháp) |
+| 9 | **提案** | `ていあん` | đề xuất, đề án | 二つの案を提案する |
+| 10 | **無意識** | `むいしき` | vô thức | 無意識に触る (vô thức chạm vào) |
+| 11 | **防ぐ** | `ふせぐ` | phòng ngừa, ngăn chặn | 事故を防ぐ (ngăn chặn tai nạn) |
+| 12 | **集中力** | `しゅうちゅうりょく` | khả năng tập trung | 集中力が上がる (tăng sự tập trung) |
+| 13 | **効率** | `こうりつ` | hiệu suất | 仕事の効率が良くなる |
+| 14 | **見直す** | `みなおす` | xem xét lại, điều chỉnh lại | 習慣を見直す (xem lại thói quen) |
+| 15 | **深刻** | `しんこく` | nghiêm trọng, trầm trọng | 深刻な問題になる |
 
 ### 2.2. 8 Kanji mục tiêu cần nắm chắc nét & âm đọc
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :--- | :--- | :--- | :--- |
-| **眠** | ミン / ねむ(る) | `min / nê-mư-rư` | ngủ | 睡眠 (`sư-i-min`), 眠い (`nê-mư-i`) |
-| **調** | チョウ / しら(べる) | `chô: / shi-ra-bê-rư` | điều tra, điều chỉnh | 調査 (`chô:-sa`), 体調 (`ta-i-chô:`) |
-| **直** | チョク / なお(す) | `chô-kư / na-ô-sư` | thẳng, trực tiếp, sửa | 直前 (`chô-kư-zên`), 正直 (`shô:-ji-ki`) |
-| **勘** | カン | `kan` | trực giác, phán đoán | 勘違い (`kan-chi-ga-i`), 勘定 (`kan-jô:`) |
-| **策** | サク | `sa-kư` | kế sách, biện pháp | 対策 (`ta-i-sa-kư`), 政策 (`sê:-sa-kư`) |
-| **防** | ボウ / ふせ(ぐ) | `bô: / fư-sê-gư` | phòng thủ, ngăn ngừa | 予防 (`yô-bô:`), 防ぐ (`fư-sê-gư`) |
-| **効** | コウ / き(く) | `kô: / ki-kư` | hiệu quả, công hiệu | 効率 (`kô:-ri-tsư`), 効果 (`kô:-ka`) |
-| **率** | リツ / ソツ | `ri-tsư / sô-tsư` | tỷ lệ, hiệu suất | 効率 (`kô:-ri-tsư`), 確率 (`ka-kư-ri-tsư`) |
+| **眠** | ミン / ねむ(る) | **MIÊN** | ngủ | 睡眠 (`sư-i-min`), 眠い (`nê-mư-i`) |
+| **調** | チョウ / しら(べる) | **ĐIỀU** | điều tra, điều chỉnh | 調査 (`chô:-sa`), 体調 (`ta-i-chô:`) |
+| **直** | チョク / なお(す) | **TRỰC** | thẳng, trực tiếp, sửa | 直前 (`chô-kư-zên`), 正直 (`shô:-ji-ki`) |
+| **勘** | カン | **KHÁM** | trực giác, phán đoán | 勘違い (`kan-chi-ga-i`), 勘定 (`kan-jô:`) |
+| **策** | サク | **SÁCH** | kế sách, biện pháp | 対策 (`ta-i-sa-kư`), 政策 (`sê:-sa-kư`) |
+| **防** | ボウ / ふせ(ぐ) | **PHÒNG** | phòng thủ, ngăn ngừa | 予防 (`yô-bô:`), 防ぐ (`fư-sê-gư`) |
+| **効** | コウ / き(く) | **HIỆU** | hiệu quả, công hiệu | 効率 (`kô:-ri-tsư`), 効果 (`kô:-ka`) |
+| **率** | リツ / ソツ | **SUẤT** | tỷ lệ, hiệu suất | 効率 (`kô:-ri-tsư`), 確率 (`ka-kư-ri-tsư`) |
 
 ---
 

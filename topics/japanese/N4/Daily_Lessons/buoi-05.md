@@ -62,29 +62,29 @@
 
 ### A. 12 Cụm từ vựng mở rộng chủ đề Năng lực & Công việc (Minna Bài 27)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 店長(てんちょう) | てんちょう | `tên-chô:` | Quản lý cửa hàng | カフェの店長(てんちょう) (Quản lý quán cà phê) |
-| 2 | 日常会話(にちじょうかいわ) | にちじょうかいわ | `ni-chi-jô:-ka-i-wa` | Giao tiếp hằng ngày | 日常会話(にちじょうかいわ)ができる (Có thể giao tiếp hằng ngày) |
-| 3 | 平日(へいじつ) | へいじつ | `hê:-ji-tsư` | Ngày thường (T2–T6) | 平日(へいじつ)は学校(がっこう)がある (Ngày thường có lịch học) |
-| 4 | 土日(どにち) | どにち | `dô-ni-chi` | Cuối tuần (T7 & CN) | 土日(どにち)にアルバイトをする (Làm thêm vào cuối tuần) |
-| 5 | 現金(げんきん) | げんきん | `gên-kin` | Tiền mặt | 現金(げんきん)で払(はら)う (Trả bằng tiền mặt) |
-| 6 | カード払(ばら)い | かーどばらい | `ka:-dô-ba-ra-i` | Thanh toán bằng thẻ | カードで払(はら)えますか (Có trả bằng thẻ được không?) |
-| 7 | 予約(よやく)します | よやくします | `yô-ya-kư-shi-ma-sư` | Đặt trước | ネットで予約(よやく)できる (Có thể đặt qua mạng) |
-| 8 | キャンセルします | きゃんせるします | `kian-sê-rư-shi-ma-sư` | Hủy bỏ | 予約(よやく)をキャンセルする (Hủy đặt chỗ) |
-| 9 | 見学(けんがく)します | けんがくします | `kên-ga-kư-shi-ma-sư` | Tham quan học tập | 工場(こうじょう)を見学(けんがく)する (Tham quan nhà máy) |
-| 10 | 素晴(すば)らしい | すばらしい | `sư-ba-ra-shi-i` | Tuyệt vời | 素晴(すば)らしい景色(けしき) (Phong cảnh tuyệt đẹp) |
-| 11 | はっきり | はっきり | `hak-ki-ri` | Rõ ràng | はっきり見(み)える・聞(き)こえる (Nhìn thấy/nghe thấy rõ) |
-| 12 | いつか | いつか | `i-tsư-ka` | Một ngày nào đó | いつか日本(にほん)に住(す)みたい (Một ngày nào đó muốn sống ở Nhật) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 店長(てんちょう) | てんちょう | Quản lý cửa hàng | カフェの店長(てんちょう) (Quản lý quán cà phê) |
+| 2 | 日常会話(にちじょうかいわ) | にちじょうかいわ | Giao tiếp hằng ngày | 日常会話(にちじょうかいわ)ができる (Có thể giao tiếp hằng ngày) |
+| 3 | 平日(へいじつ) | へいじつ | Ngày thường (T2–T6) | 平日(へいじつ)は学校(がっこう)がある (Ngày thường có lịch học) |
+| 4 | 土日(どにち) | どにち | Cuối tuần (T7 & CN) | 土日(どにち)にアルバイトをする (Làm thêm vào cuối tuần) |
+| 5 | 現金(げんきん) | げんきん | Tiền mặt | 現金(げんきん)で払(はら)う (Trả bằng tiền mặt) |
+| 6 | カード払(ばら)い | かーどばらい | Thanh toán bằng thẻ | カードで払(はら)えますか (Có trả bằng thẻ được không?) |
+| 7 | 予約(よやく)します | よやくします | Đặt trước | ネットで予約(よやく)できる (Có thể đặt qua mạng) |
+| 8 | キャンセルします | きゃんせるします | Hủy bỏ | 予約(よやく)をキャンセルする (Hủy đặt chỗ) |
+| 9 | 見学(けんがく)します | けんがくします | Tham quan học tập | 工場(こうじょう)を見学(けんがく)する (Tham quan nhà máy) |
+| 10 | 素晴(すば)らしい | すばらしい | Tuyệt vời | 素晴(すば)らしい景色(けしき) (Phong cảnh tuyệt đẹp) |
+| 11 | はっきり | はっきり | Rõ ràng | はっきり見(み)える・聞(き)こえる (Nhìn thấy/nghe thấy rõ) |
+| 12 | いつか | いつか | Một ngày nào đó | いつか日本(にほん)に住(す)みたい (Một ngày nào đó muốn sống ở Nhật) |
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :---: | :--- | :--- | :--- |
-| **開** | `ka-i / hi-ra-kư` | カイ | ひら(く)・あ(ける)・あ(く) | 開(ひら)く (mở lớp/hội), 開(あ)ける (mở cửa), 開始(かいし) (bắt đầu) |
-| **閉** | `hê: / shi-mê-rư` | ヘイ | し(める)・し(まる)・と(じる) | 閉(し)める (đóng cửa), 閉店(へいてん) (đóng cửa tiệm) |
-| **払** | `phư-tsư / ha-ra-ư` | フツ | はら(う) | 払(はら)う (trả tiền), 支払(しはら)い (sự thanh toán) |
-| **予** | `yô` | ヨ | — | 予約(よやく) (đặt trước), 予習(よしゅう) (chuẩn bị bài), 予定(よてい) (dự định) |
+| **開** | **KHAI** | カイ | ひら(く)・あ(ける)・あ(く) | 開(ひら)く (mở lớp/hội), 開(あ)ける (mở cửa), 開始(かいし) (bắt đầu) |
+| **閉** | **BẾ** | ヘイ | し(める)・し(まる)・と(じる) | 閉(し)める (đóng cửa), 閉店(へいてん) (đóng cửa tiệm) |
+| **払** | **PHẤT** | フツ | はら(う) | 払(はら)う (trả tiền), 支払(しはら)い (sự thanh toán) |
+| **予** | **DỰ** | ヨ | — | 予約(よやく) (đặt trước), 予習(よしゅう) (chuẩn bị bài), 予定(よてい) (dự định) |
 
 ---
 

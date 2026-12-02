@@ -69,7 +69,7 @@
 
 ### 2.1. Bảng đối chiếu 12 Cặp Trợ từ & Cụm cốt lõi Bài 1–12 (Chống nhầm trước kỳ thi)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `〜は〜です` | — | `ha-dê-sư` | chủ đề câu | わたしは会社員（かいしゃいん）です（Tôi là nhân viên công ty） |
 | 2 | `〜に（thời gian）` | — | `ni` | vào lúc (mốc giờ/ngày) | ６時（ろくじ）に起（お）きます（Dậy lúc 6 giờ） |
@@ -82,7 +82,7 @@
 | 9 | `〜から（lý do）` | — | `ka-ra` | vì ~ nên | 暑（あつ）いですから、水（みず）を飲（の）みます |
 | 10 | `〜や〜など` | — | `ya-na-dô` | ~ và ~ v.v. | 机（つくえ）の上（うえ）に本（ほん）やペンなどがあります |
 | 11 | `〜より／のほうが` | — | `yô-ri-nô-hô:-ga` | so sánh hơn (2 đối tượng) | 夏（なつ）より冬（ふゆ）のほうが好（す）きです |
-| 12 | `〜で〜がいちばん` | 一番 | `dê-ga-i-chi-ban` | so sánh nhất (≥ 3 đối tượng) | 季節（きせつ）で秋（あき）がいちばん好（す）きです |
+| 12 | `〜で〜がいちばん` | 一番 | **NHẤT** | so sánh nhất (≥ 3 đối tượng) | 季節（きせつ）で秋（あき）がいちばん好（す）きです |
 
 ### 2.2. Bảng Tổng ôn Kanji trọng điểm Bài 1–12 (Tháng 1)
 

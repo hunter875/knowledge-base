@@ -65,29 +65,29 @@
 
 ### 2.1. Từ vựng Minna Bài 42 theo Cụm thực chiến
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **包む** | `つつむ` | `tsư-tsư-mư` | gói, bọc | プレゼントを 紙（かみ）で 包む (gói quà bằng giấy) |
-| 2 | **沸かす** | `わかす` | `wa-ka-sư` | đun sôi (tha động từ) | お湯（ゆ）を 沸かす (đun nước sôi) |
-| 3 | **混ぜる** | `まぜる` | `ma-zê-rư` | trộn, khuấy | よく 混ぜて から 焼（や）く (trộn đều rồi nướng) |
-| 4 | **計算する** | `けいさんする` | `kê:-san-sư-rư` | tính toán | 費用（ひよう）を 計算する (tính toán chi phí) |
-| 5 | **貯金する** | `ちょきんする` | `chô-kin-sư-rư` | tiết kiệm tiền | 将来（しょうらい）の ために 貯金する (tiết kiệm cho tương lai) |
-| 6 | **役に立つ** | `やくにたつ` | `ya-kư-ni-ta-tsư` | có ích, hữu dụng | 仕事（しごと）の 役に立つ (có ích cho công việc) |
-| 7 | **費用** | `ひよう` | `hi-yô:` | chi phí | 留学（りゅうがく）の 費用が かかる (tốn chi phí du học) |
-| 8 | **将来** | `しょうらい` | `shô:-ra-i` | tương lai | 将来の 夢（ゆめ） (ước mơ tương lai) |
-| 9 | **健康** | `けんこう` | `kên-kô:` | sức khỏe | 健康の ために 運動（うんどう）する (tập thể dục vì sức khỏe) |
-| 10 | **目的** | `もくてき` | `mô-kư-tê-ki` | mục đích | 日本へ 来（き）た 目的 (mục đích đến Nhật) |
-| 11 | **平和** | `へいわ` | `hê:-wa` | hòa bình | 世界（せかい）の 平和の ために (vì hòa bình thế giới) |
-| 12 | **缶切り・栓抜き** | `かんきり・せんぬき` | `kan-ki-ri, sên-nư-ki` | đồ mở hộp / đồ khui nắp chai | 缶を 開（あ）ける のに 使う (dùng để mở đồ hộp) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **包む** | `つつむ` | gói, bọc | プレゼントを 紙（かみ）で 包む (gói quà bằng giấy) |
+| 2 | **沸かす** | `わかす` | đun sôi (tha động từ) | お湯（ゆ）を 沸かす (đun nước sôi) |
+| 3 | **混ぜる** | `まぜる` | trộn, khuấy | よく 混ぜて から 焼（や）く (trộn đều rồi nướng) |
+| 4 | **計算する** | `けいさんする` | tính toán | 費用（ひよう）を 計算する (tính toán chi phí) |
+| 5 | **貯金する** | `ちょきんする` | tiết kiệm tiền | 将来（しょうらい）の ために 貯金する (tiết kiệm cho tương lai) |
+| 6 | **役に立つ** | `やくにたつ` | có ích, hữu dụng | 仕事（しごと）の 役に立つ (có ích cho công việc) |
+| 7 | **費用** | `ひよう` | chi phí | 留学（りゅうがく）の 費用が かかる (tốn chi phí du học) |
+| 8 | **将来** | `しょうらい` | tương lai | 将来の 夢（ゆめ） (ước mơ tương lai) |
+| 9 | **健康** | `けんこう` | sức khỏe | 健康の ために 運動（うんどう）する (tập thể dục vì sức khỏe) |
+| 10 | **目的** | `もくてき` | mục đích | 日本へ 来（き）た 目的 (mục đích đến Nhật) |
+| 11 | **平和** | `へいわ` | hòa bình | 世界（せかい）の 平和の ために (vì hòa bình thế giới) |
+| 12 | **缶切り・栓抜き** | `かんきり・せんぬき` | đồ mở hộp / đồ khui nắp chai | 缶を 開（あ）ける のに 使う (dùng để mở đồ hộp) |
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **計** | `kê: / ha-ka-rư` | `けい` | `はか.る` | Tính toán, kế hoạch — 計算（けいさん: tính toán）, 計画（けいかく: kế hoạch）, 時計（とけい: đồng hồ） |
-| **算** | `san` | `さん` | - | Tính toán — 計算（けいさん: tính toán）, 予算（よさん: dự toán/ngân sách） |
-| **貯** | `chô / ta-mê-rư` | `ちょ` | `た.める` | Tích trữ — 貯金（ちょきん: tiết kiệm tiền） |
-| **費** | `hi / tsư-i-ya-sư` | `ひ` | `つい.やす` | Chi phí — 費用（ひよう: chi phí）, 食費（しょくひ: tiền ăn） |
+| **計** | **KẾ** | `けい` | `はか.る` | Tính toán, kế hoạch — 計算（けいさん: tính toán）, 計画（けいかく: kế hoạch）, 時計（とけい: đồng hồ） |
+| **算** | **TOÁN** | `さん` | - | Tính toán — 計算（けいさん: tính toán）, 予算（よさん: dự toán/ngân sách） |
+| **貯** | **TRỮ** | `ちょ` | `た.める` | Tích trữ — 貯金（ちょきん: tiết kiệm tiền） |
+| **費** | **PHÍ** | `ひ` | `つい.やす` | Chi phí — 費用（ひよう: chi phí）, 食費（しょくひ: tiền ăn） |
 
 ---
 

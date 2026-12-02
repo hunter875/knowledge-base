@@ -84,29 +84,29 @@
 
 ### 2.1. Từ vựng Công sở & *Irodori E2* Bài 7–8 (12 cụm thực chiến)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **お世話になる** | `おせわになる` | `ô-sê-wa-ni-na-rư` | được giúp đỡ, chiếu cố | いつもお世話になっております *(cảm ơn đã luôn giúp đỡ)* |
-| 2 | **申し訳ない** | `もうしわけない` | `mô:-shi-wa-kê-na-i` | vô cùng xin lỗi | 申し訳ございません *(thành thật xin lỗi ạ)* |
-| 3 | **外出する** | `がいしゅつする` | `ga-i-shư-tsư-sư-rư` | đi ra ngoài | ただいま外出しております *(hiện đang ra ngoài)* |
-| 4 | **応接室** | `おうせつしつ` | `ô:-sê-tsư-shi-tsư` | phòng tiếp khách | 応接室へご案内する *(dẫn vào phòng tiếp khách)* |
-| 5 | **ご案内する** | `ごあんないする` | `gô-an-na-i-sư-rư` | hướng dẫn | 会場をご案内します *(tôi xin hướng dẫn hội trường)* |
-| 6 | **少々** | `しょうしょう` | `shô:-shô:` | một chút (trang trọng) | 少々お待ちください *(xin vui lòng đợi một lát)* |
-| 7 | **そちら / こちら** | `そちら / こちら` | `sô-chi-ra, kô-chi-ra` | đằng đó / đằng này (lịch sự) | どうぞこちらへ *(xin mời lối này ạ)* |
-| 8 | **名刺** | `めいし` | `mê:-shi` | danh thiếp | 名刺を交換する *(trao đổi danh thiếp)* |
-| 9 | **確認する** | `かくにんする` | `ka-kư-nin-sư-rư` | xác nhận | 内容をご確認ください *(xin vui lòng xác nhận nội dung)* |
-| 10 | **連絡する** | `れんらくする` | `rên-ra-kư-sư-rư` | liên lạc | 折り返しご連絡します *(tôi sẽ liên lạc lại ngay)* |
-| 11 | **お疲れ様です** | `おつかれさまです` | `ô-tsư-ka-rê-sa-ma-dê-sư` | anh/chị vất vả rồi (chào công sở) | 本日もお疲れ様でした *(hôm nay anh/chị đã vất vả rồi)* |
-| 12 | **お先に失礼します** | `おさきにしつれいします` | `ô-sa-ki-ni-shi-tsư-rê:-shi-ma-sư` | tôi xin phép về trước | 部長、お先に失礼します *(trưởng phòng, em xin phép về trước)* |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **お世話になる** | `おせわになる` | được giúp đỡ, chiếu cố | いつもお世話になっております *(cảm ơn đã luôn giúp đỡ)* |
+| 2 | **申し訳ない** | `もうしわけない` | vô cùng xin lỗi | 申し訳ございません *(thành thật xin lỗi ạ)* |
+| 3 | **外出する** | `がいしゅつする` | đi ra ngoài | ただいま外出しております *(hiện đang ra ngoài)* |
+| 4 | **応接室** | `おうせつしつ` | phòng tiếp khách | 応接室へご案内する *(dẫn vào phòng tiếp khách)* |
+| 5 | **ご案内する** | `ごあんないする` | hướng dẫn | 会場をご案内します *(tôi xin hướng dẫn hội trường)* |
+| 6 | **少々** | `しょうしょう` | một chút (trang trọng) | 少々お待ちください *(xin vui lòng đợi một lát)* |
+| 7 | **そちら / こちら** | `そちら / こちら` | đằng đó / đằng này (lịch sự) | どうぞこちらへ *(xin mời lối này ạ)* |
+| 8 | **名刺** | `めいし` | danh thiếp | 名刺を交換する *(trao đổi danh thiếp)* |
+| 9 | **確認する** | `かくにんする` | xác nhận | 内容をご確認ください *(xin vui lòng xác nhận nội dung)* |
+| 10 | **連絡する** | `れんらくする` | liên lạc | 折り返しご連絡します *(tôi sẽ liên lạc lại ngay)* |
+| 11 | **お疲れ様です** | `おつかれさまです` | anh/chị vất vả rồi (chào công sở) | 本日もお疲れ様でした *(hôm nay anh/chị đã vất vả rồi)* |
+| 12 | **お先に失礼します** | `おさきにしつれいします` | tôi xin phép về trước | 部長、お先に失礼します *(trưởng phòng, em xin phép về trước)* |
 
 ### 2.2. Kanji mục tiêu (4 chữ N4)
 
-| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **案** | `an` | 10 | `あん` | - | 案内 (`あんない`), 提案 (`ていあん`) |
-| **内** | `na-i / ư-chi` | 4 | `ない` | `うち` | 案内 (`あんない`), 国内 (`こくない`), 内容 (`ないよう`) |
-| **連** | `rên / tsư-rê-rư` | 10 | `れん` | `つ.れる` | 連絡 (`れんらく`), 連休 (`れんきゅう`) |
-| **絡** | `ra-kư / ka-ra-mư` | 12 | `らく` | `から.む` | 連絡 (`れんらく`) |
+| **案** | **AN** | 10 | `あん` | - | 案内 (`あんない`), 提案 (`ていあん`) |
+| **内** | **NỘI** | 4 | `ない` | `うち` | 案内 (`あんない`), 国内 (`こくない`), 内容 (`ないよう`) |
+| **連** | **LIÊN** | 10 | `れん` | `つ.れる` | 連絡 (`れんらく`), 連休 (`れんきゅう`) |
+| **絡** | **LẠC** | 12 | `らく` | `から.む` | 連絡 (`れんらく`) |
 
 ---
 

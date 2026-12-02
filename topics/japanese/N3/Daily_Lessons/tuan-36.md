@@ -89,36 +89,36 @@ Giả sử có dùng sách tham khảo tốt đến đâu đi nữa, nếu khôn
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi cho ôn thi & phân tích lỗi
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **模擬試験** | `もぎしけん` | `mô-gi-shi-kên` | kỳ thi thử | 模擬試験を受ける |
-| 2 | **書き留める** | `かきとめる` | `ka-ki-tô-mê-rư` | ghi chép lại | 間違いを書き留める |
-| 3 | **繰り返す** | `くりかえす` | `kư-ri-ka-ê-sư` | lặp đi lặp lại | 同じミスを繰り返す |
-| 4 | **弱点** | `じゃくてん` | `ja-kư-tên` | điểm yếu | 自分の弱点を知る |
-| 5 | **使い分け** | `つかいわけ` | `tsư-ka-i-wa-kê` | phân biệt cách dùng | 文法の使い分け |
-| 6 | **当日** | `とうじつ` | `tô:-ji-tsư` | đúng ngày hôm đó | 試験の当日 |
-| 7 | **本番** | `ほんばん` | `hôn-ban` | thi thật, diễn thật | 本番に強い (vững tâm khi thi thật) |
-| 8 | **参考書** | `さんこうしょ` | `san-kô:-shô` | sách tham khảo | 良い参考書を選ぶ |
-| 9 | **身につく** | `みにつく` | `mi-ni-tsư-kư` | ngấm vào người, thành thạo | 知識が身につく |
-| 10 | **向き合う** | `むきあう` | `mư-ki-a-ư` | đối diện, đối mặt | 弱点と向き合う |
-| 11 | **近道** | `ちかみち` | `chi-ka-mi-chi` | đường tắt | 合格への近道 |
-| 12 | **正確** | `せいかく` | `sê:-ka-kư` | chính xác | 正確に答える |
-| 13 | **共通** | `きょうつう` | `kiô:-tsư:` | điểm chung, chung | 共通の意味を持つ |
-| 14 | **区別** | `くべつ` | `kư-bê-tsư` | phân biệt | 二つの意味を区別する |
-| 15 | **克服** | `こくふく` | `kô-kư-fư-kư` | khắc phục | 苦手を克服する |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **模擬試験** | `もぎしけん` | kỳ thi thử | 模擬試験を受ける |
+| 2 | **書き留める** | `かきとめる` | ghi chép lại | 間違いを書き留める |
+| 3 | **繰り返す** | `くりかえす` | lặp đi lặp lại | 同じミスを繰り返す |
+| 4 | **弱点** | `じゃくてん` | điểm yếu | 自分の弱点を知る |
+| 5 | **使い分け** | `つかいわけ` | phân biệt cách dùng | 文法の使い分け |
+| 6 | **当日** | `とうじつ` | đúng ngày hôm đó | 試験の当日 |
+| 7 | **本番** | `ほんばん` | thi thật, diễn thật | 本番に強い (vững tâm khi thi thật) |
+| 8 | **参考書** | `さんこうしょ` | sách tham khảo | 良い参考書を選ぶ |
+| 9 | **身につく** | `みにつく` | ngấm vào người, thành thạo | 知識が身につく |
+| 10 | **向き合う** | `むきあう` | đối diện, đối mặt | 弱点と向き合う |
+| 11 | **近道** | `ちかみち` | đường tắt | 合格への近道 |
+| 12 | **正確** | `せいかく` | chính xác | 正確に答える |
+| 13 | **共通** | `きょうつう` | điểm chung, chung | 共通の意味を持つ |
+| 14 | **区別** | `くべつ` | phân biệt | 二つの意味を区別する |
+| 15 | **克服** | `こくふく` | khắc phục | 苦手を克服する |
 
 ### 2.2. 8 Chữ Kanji trọng điểm (4 cặp siêu dễ nhầm trong mốc 520 Kanji N3)
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa gốc | Cặp dễ nhầm & Mẹo phân biệt |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Cặp dễ nhầm & Mẹo phân biệt |
 | :---: | :--- | :--- | :--- | :--- |
-| **末** | マツ / すえ | `ma-tsư / sư-ê` | cuối, ngọn | Nét ngang trên **dài hơn** (週末 `shư:-ma-tsư`) ≠ **未** |
-| **未** | ミ | `mi` | chưa | Nét ngang trên **ngắn hơn** (未満 `mi-man`, 未来 `mi-ra-i`) |
-| **待** | タイ / ま(つ) | `ta-i / ma-tsư` | chờ đợi | Bộ nhân kép `彳` (期待 `ki-ta-i`, 待つ `ma-tsư`) ≠ **持** |
-| **持** | ジ / も(つ) | `ji / mô-tsư` | cầm, mang | Bộ thủ `扌` — tay cầm (気持ち `ki-mô-chi`) |
-| **適** | テキ | `tê-ki` | thích hợp | Bên trong là `商` biến thể (適切 `tê-ki-sê-tsư`) ≠ **摘** |
-| **摘** | テキ / つ(む) | `tê-ki / tsư-mư` | hái, chỉ ra | Bộ thủ `扌` — tay chỉ ra (指摘 `shi-tê-ki`) |
-| **復** | フク | `fư-kư` | lặp lại, khôi phục | Bộ nhân kép `彳` (復習 `fư-kư-shư:`, 回復 `ka-i-fư-kư`) ≠ **腹** |
-| **腹** | フク / はら | `fư-kư / ha-ra` | bụng | Bộ nguyệt/nhục `月` — cơ thể (空腹 `kư:-fư-kư`, お腹 `ô-na-ka`) |
+| **末** | マツ / すえ | **MẠT** | cuối, ngọn | Nét ngang trên **dài hơn** (週末 `shư:-ma-tsư`) ≠ **未** |
+| **未** | ミ | **VỊ** | chưa | Nét ngang trên **ngắn hơn** (未満 `mi-man`, 未来 `mi-ra-i`) |
+| **待** | タイ / ま(つ) | **ĐÃI** | chờ đợi | Bộ nhân kép `彳` (期待 `ki-ta-i`, 待つ `ma-tsư`) ≠ **持** |
+| **持** | ジ / も(つ) | **TRÌ** | cầm, mang | Bộ thủ `扌` — tay cầm (気持ち `ki-mô-chi`) |
+| **適** | テキ | **THÍCH** | thích hợp | Bên trong là `商` biến thể (適切 `tê-ki-sê-tsư`) ≠ **摘** |
+| **摘** | テキ / つ(む) | **TRÍCH** | hái, chỉ ra | Bộ thủ `扌` — tay chỉ ra (指摘 `shi-tê-ki`) |
+| **復** | フク | **PHỤC** | lặp lại, khôi phục | Bộ nhân kép `彳` (復習 `fư-kư-shư:`, 回復 `ka-i-fư-kư`) ≠ **腹** |
+| **腹** | フク / はら | **PHỤC** | bụng | Bộ nguyệt/nhục `月` — cơ thể (空腹 `kư:-fư-kư`, お腹 `ô-na-ka`) |
 
 ---
 

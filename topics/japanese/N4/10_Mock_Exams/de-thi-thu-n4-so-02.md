@@ -579,7 +579,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length]
 
 # PHẦN 3: NGHE HIỂU (28 câu · 35 phút)
 
-> 🎧 **Audio Nghe hiểu MP3 Full 28 câu (Giọng Nhật Nam/Nữ):** [▶️ Mở file Audio de-thi-thu-n4-so-02.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-02.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
+> 🎧 **Audio Nghe hiểu MP3 Full 28 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n4-so-02.mp3](../../../../assets/audio/japanese/N4/de-thi-thu-n4-so-02.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
 ## 問題 1：まず 質問を 聞いて ください。それから 話を 聞いて、問題用紙の 1から 4の 中から、最も よい ものを 一つ えらんで ください。
 *(Hiểu nhiệm vụ — Câu 71 đến Câu 78 · 4 đáp án)*

@@ -2,11 +2,11 @@
 
 > [← Về Bảng Điều khiển (START-HERE)](./START-HERE.md) · [Bộ Sách & Tài liệu N3](./01-bo-sach-va-tai-lieu-chuan.md) · [Văn nói Rút gọn N3](./N3/03_Grammar/Grammar_Comparison/van-noi-rut-gon-n3.md) · [Sổ Lỗi Sai N3](./N3/11_Error_Log/error-log.md)
 >
-> **Nhịp chuẩn 6 ngày/tuần (4 tiếng/ngày):**
-> - **Thứ 2 – Thứ 5:** Anki (20p) · *Tango N3* + Kanji (40p) · Ngữ pháp *Try!/Shinkanzen* (30p) · Đọc *NHK News Web Easy / Dokkai* (40p) · Nghe *Choukai / Japanese with Shun* (50p) · Nói & Retelling (60p).
-> - **Thứ 6:** Chuyên sâu Nghe văn nói rút gọn + Shadowing + Độc thoại trình bày quan điểm (3–5 phút).
-> - **Thứ 7:** Hội thoại không kịch bản (10–15 phút) + Tổng hợp từ vựng & sắc thái tuần.
-> - **Chủ nhật:** Mini-test bấm giờ + Vá toàn bộ lỗi trong `Error Log`.
+> **Nhịp chuẩn 6 ngày học + 1 ngày nghỉ phục hồi (4 tiếng/ngày gồm nghỉ ngắn giữa phiên):**
+> - **Thứ 2 – Thứ 5 (4 ngày nạp & luyện):** Anki (20p) · *Tango N3* + Kanji (35p) · Ngữ pháp *Try!/Shinkanzen* (30p) · Đọc *NHK News Web Easy / Dokkai* (35p) · Nghe *Choukai / Japanese with Shun* (40p) · Nói & Retelling (40p) + **40p nghỉ ngắn** giữa các khối.
+> - **Thứ 6 (Đào sâu Nghe–Nói):** Chuyên sâu Nghe văn nói rút gọn + Shadowing + Độc thoại trình bày quan điểm (3–5 phút).
+> - **Thứ 7 (Tổng hợp & Kiểm tra tuần):** Hội thoại không kịch bản (10–15 phút) + Mini-test bấm giờ + Vá lỗi trong `Error Log`.
+> - **Chủ nhật (Nghỉ phục hồi):** Nghỉ học kiến thức mới hoàn toàn (chỉ ôn Anki đến hạn ≤ 15–20p nếu cần để giữ mạch SRS).
 
 ---
 

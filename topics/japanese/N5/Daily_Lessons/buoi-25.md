@@ -67,31 +67,31 @@
 
 ### 2.1. Từ vựng & Cụm thực chiến (Minna Bài 10 — Tồn tại & Vị trí cơ bản)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 | :---: | :--- | :--- | :--- | :--- | :--- |
 | 1 | `あります` | — | `a-ri-ma-sư` | có, ở (vật, cây cối) | 机（つくえ）の上（うえ）に本（ほん）があります（Trên bàn có sách） |
 | 2 | `います` | — | `i-ma-sư` | có, ở (người, động vật) | 部屋（へや）に猫（ねこ）がいます（Trong phòng có mèo） |
-| 3 | `うえ` | 上 | `ư-ê` | trên | テーブルの上（うえ）（trên bàn） |
-| 4 | `した` | 下 | `shi-ta` | dưới | いすの下（した）（dưới ghế） |
-| 5 | `なか` | 中 | `na-ka` | trong | 箱（はこ）の中（なか）（trong hộp） |
-| 6 | `そと` | 外 | `sô-tô` | ngoài | うちの外（そと）（bên ngoài nhà） |
-| 7 | `まえ` | 前 | `ma-ê` | trước | 駅（えき）の前（まえ）（trước nhà ga） |
-| 8 | `うしろ` | 後ろ | `ư-shi-rô` | sau | 銀行（ぎんこう）の後（うし）ろ（sau ngân hàng） |
-| 9 | `みぎ` | 右 | `mi-gi` | bên phải | コンビニの右（みぎ）（bên phải cửa hàng tiện lợi） |
-| 10 | `ひだり` | 左 | `hi-da-ri` | bên trái | 郵便局（ゆうびんきょく）の左（ひだり）（bên trái bưu điện） |
-| 11 | `となり` | 隣 | `tô-na-ri` | bên cạnh (cùng loại) | 銀行（ぎんこう）の隣（となり）（bên cạnh ngân hàng） |
-| 12 | `ちかく` | 近く | `chi-ka-kư` | gần | 駅（えき）の近（ちか）く（gần nhà ga） |
-| 13 | `あいだ` | 間 | `a-i-da` | ở giữa (A và B) | 本屋（ほんや）と花屋（はなや）の間（あいだ）（giữa hiệu sách và tiệm hoa） |
+| 3 | `うえ` | 上 | **THƯỢNG** | trên | テーブルの上（うえ）（trên bàn） |
+| 4 | `した` | 下 | **HẠ** | dưới | いすの下（した）（dưới ghế） |
+| 5 | `なか` | 中 | **TRUNG** | trong | 箱（はこ）の中（なか）（trong hộp） |
+| 6 | `そと` | 外 | **NGOẠI** | ngoài | うちの外（そと）（bên ngoài nhà） |
+| 7 | `まえ` | 前 | **TIỀN** | trước | 駅（えき）の前（まえ）（trước nhà ga） |
+| 8 | `うしろ` | 後ろ | **HẬU** | sau | 銀行（ぎんこう）の後（うし）ろ（sau ngân hàng） |
+| 9 | `みぎ` | 右 | **HỮU** | bên phải | コンビニの右（みぎ）（bên phải cửa hàng tiện lợi） |
+| 10 | `ひだり` | 左 | **TẢ** | bên trái | 郵便局（ゆうびんきょく）の左（ひだり）（bên trái bưu điện） |
+| 11 | `となり` | 隣 | **LÂN** | bên cạnh (cùng loại) | 銀行（ぎんこう）の隣（となり）（bên cạnh ngân hàng） |
+| 12 | `ちかく` | 近く | **CẬN** | gần | 駅（えき）の近（ちか）く（gần nhà ga） |
+| 13 | `あいだ` | 間 | **GIAN** | ở giữa (A và B) | 本屋（ほんや）と花屋（はなや）の間（あいだ）（giữa hiệu sách và tiệm hoa） |
 | 14 | `いろいろ（な）` | — | `i-rô-i-rô-na` | nhiều loại, đa dạng | いろいろな店（みせ）があります（có nhiều loại cửa hàng） |
 
 ### 2.2. Kanji mục tiêu hôm nay (`上・下・中・外`)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa | Từ ghép mẫu |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **上** | `jô: / ư-ê` | `じょう` | `うえ・あ（がる）` | trên, lên | 上（うえ）（trên）、上手（じょうず）（giỏi） |
-| **下** | `ka / shi-ta` | `か・げ` | `した・さ（がる）` | dưới, xuống | 下（した）（dưới）、下手（へた）（kém）、地下鉄（ちかてつ）（tàu điện ngầm） |
-| **中** | `chư: / na-ka` | `ちゅう` | `なか` | trong, giữa | 中（なか）（bên trong）、中国（ちゅうごく）（Trung Quốc） |
-| **外** | `ga-i / sô-tô` | `がい・げ` | `そと・ほか` | ngoài | 外（そと）（bên ngoài）、外国（がいこく）（nước ngoài） |
+| **上** | **THƯỢNG** | `じょう` | `うえ・あ（がる）` | trên, lên | 上（うえ）（trên）、上手（じょうず）（giỏi） |
+| **下** | **HẠ** | `か・げ` | `した・さ（がる）` | dưới, xuống | 下（した）（dưới）、下手（へた）（kém）、地下鉄（ちかてつ）（tàu điện ngầm） |
+| **中** | **TRUNG** | `ちゅう` | `なか` | trong, giữa | 中（なか）（bên trong）、中国（ちゅうごく）（Trung Quốc） |
+| **外** | **NGOẠI** | `がい・げ` | `そと・ほか` | ngoài | 外（そと）（bên ngoài）、外国（がいこく）（nước ngoài） |
 
 ---
 

@@ -47,32 +47,32 @@
 
 ### 1.1. Từ vựng cốt lõi Khiêm nhường ngữ & Công sở (16 từ)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa Tiếng Việt & Ngữ cảnh dùng |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **参ります** | `まいります` | `ma-i-ri-ma-sư` | đi, đến (khiêm nhường của `行きます・来ます`) |
-| 2 | **おります** | `おります` | `ô-ri-ma-sư` | ở, có mặt (khiêm nhường của `います`) |
-| 3 | **いただきます** | `いただきます` | `i-ta-da-ki-ma-sư` | ăn, uống, nhận (khiêm nhường của `食べます・飲みます・もらいます`) |
-| 4 | **申します** | `もうします` | `mô:-shi-ma-sư` | nói, gọi là (khiêm nhường của `言います`) |
-| 5 | **いたします** | `いたします` | `i-ta-shi-ma-sư` | làm (khiêm nhường của `します`) |
-| 6 | **拝見します** | `はいけんします` | `ha-i-kên-shi-ma-sư` | xem, đọc (khiêm nhường của `見ます`) |
-| 7 | **存じます** | `ぞんじます` | `zôn-ji-ma-sư` | biết (khiêm nhường của `知ります` → `存じ上げております`) |
-| 8 | **伺います** | `うかがいます` | `ư-ka-ga-i-ma-sư` | hỏi, nghe, đến thăm (khiêm nhường của `聞きます・行きます`) |
-| 9 | **お目にかかります** | `おめに かかります` | `ô-mê-ni ka-ka-ri-ma-sư` | gặp mặt (khiêm nhường của `会います`) |
-| 10 | **ございます** | `ございます` | `gô-za-i-ma-sư` | có (lịch sự trang trọng của `あります`) |
-| 11 | **～でございます** | `～で ございます` | `~dê gô-za-i-ma-sư` | là ~ (lịch sự trang trọng của `～です`) |
-| 12 | **私（わたくし）** | `わたくし` | `wa-ta-kư-shi` | tôi (trang trọng hơn `わたし`) |
-| 13 | **ガイド** | `ガイド` | `ga-i-dô` | hướng dẫn viên du lịch |
-| 14 | **メールアドレス** | `メールアドレス` | `mê:-rư-a-dô-rê-sư` | địa chỉ email |
-| 15 | **スケジュール** | `スケジュール` | `sư-kê-jư:-rư` | lịch trình, thời gian biểu |
-| 16 | **緊張します** | `きんちょうします` | `kin-chô:-shi-ma-sư` | căng thẳng, hồi hộp |
+| STT | Từ vựng | Cách đọc | Nghĩa Tiếng Việt & Ngữ cảnh dùng |
+| :---: | :--- | :--- | :--- |
+| 1 | **参ります** | `まいります` | đi, đến (khiêm nhường của `行きます・来ます`) |
+| 2 | **おります** | `おります` | ở, có mặt (khiêm nhường của `います`) |
+| 3 | **いただきます** | `いただきます` | ăn, uống, nhận (khiêm nhường của `食べます・飲みます・もらいます`) |
+| 4 | **申します** | `もうします` | nói, gọi là (khiêm nhường của `言います`) |
+| 5 | **いたします** | `いたします` | làm (khiêm nhường của `します`) |
+| 6 | **拝見します** | `はいけんします` | xem, đọc (khiêm nhường của `見ます`) |
+| 7 | **存じます** | `ぞんじます` | biết (khiêm nhường của `知ります` → `存じ上げております`) |
+| 8 | **伺います** | `うかがいます` | hỏi, nghe, đến thăm (khiêm nhường của `聞きます・行きます`) |
+| 9 | **お目にかかります** | `おめに かかります` | gặp mặt (khiêm nhường của `会います`) |
+| 10 | **ございます** | `ございます` | có (lịch sự trang trọng của `あります`) |
+| 11 | **～でございます** | `～で ございます` | là ~ (lịch sự trang trọng của `～です`) |
+| 12 | **私（わたくし）** | `わたくし` | tôi (trang trọng hơn `わたし`) |
+| 13 | **ガイド** | `ガイド` | hướng dẫn viên du lịch |
+| 14 | **メールアドレス** | `メールアドレス` | địa chỉ email |
+| 15 | **スケジュール** | `スケジュール` | lịch trình, thời gian biểu |
+| 16 | **緊張します** | `きんちょうします` | căng thẳng, hồi hộp |
 
 ### 1.2. Kanji trọng tâm (3 chữ)
 
-| Kanji | Phiên âm Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
+| Kanji | Hán Việt | Nét | Âm On | Âm Kun | Từ ghép cốt lõi |
 | :---: | :--- | :---: | :--- | :--- | :--- |
-| **参** | `san / ma-i-rư` | 8 | `さん` | `まい.る` | **参る** (`まいる` — đi/đến khiêm nhường), **参加** (`さんか` — tham gia) |
-| **申** | `shin / mô:-sư` | 5 | `しん` | `もう.す` | **申す** (`もうす` — nói khiêm nhường), **申し込む** (`もうしこむ` — đăng ký) |
-| **伺** | `shi / ư-ka-ga-ư` | 7 | `し` | `うかが.う` | **伺う** (`うかがう` — hỏi/đến thăm khiêm nhường) |
+| **参** | **THAM** | 8 | `さん` | `まい.る` | **参る** (`まいる` — đi/đến khiêm nhường), **参加** (`さんか` — tham gia) |
+| **申** | **THÂN** | 5 | `しん` | `もう.す` | **申す** (`もうす` — nói khiêm nhường), **申し込む** (`もうしこむ` — đăng ký) |
+| **伺** | **TỨ** | 7 | `し` | `うかが.う` | **伺う** (`うかがう` — hỏi/đến thăm khiêm nhường) |
 
 ### 1.3. Cụm từ thực chiến (Collocations) cần thuộc lòng
 

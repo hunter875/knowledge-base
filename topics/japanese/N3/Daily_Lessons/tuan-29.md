@@ -76,41 +76,41 @@ Nhân tiện, vừa nãy trưởng phòng có liên lạc. Nghe nói anh Suzuki 
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 29 (*Tango N3* + *Try! N3* Ch.7–8)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 気温 | きおん | ki-ôn | Nhiệt độ không khí | 気温が急に下がる (nhiệt độ đột ngột hạ) |
-| 2 | 不規則 | ふきそく | fư-ki-sô-kư | Không đều đặn, thất thường | 不規則な生活 (lối sống thất thường) |
-| 3 | 夜更かし | よふかし | yô-fư-ka-shi | Thức khuya | 夜更かしを控える (hạn chế thức khuya) |
-| 4 | 切り上げる | きりあげる | ki-ri-a-gê-rư | Dừng sớm, kết thúc giữa chừng | 仕事を早めに切り上げる (nghỉ việc sớm) |
-| 5 | 例年 | れいねん | rê:-nên | Mọi năm, năm thường | 例年に比べて暖かい (ấm hơn mọi năm) |
-| 6 | 流行る | はやる | ha-ya-rư | Thịnh hành, lây lan (dịch) | 風邪が流行っている (cảm cúm đang lây lan) |
-| 7 | 感染する | かんせんする | kan-sên sư-rư | Bị lây nhiễm | ウイルスに感染する (nhiễm vi-rút) |
-| 8 | 徹底する | てっていする | têt-tê: sư-rư | Triệt để, làm đến nơi đến chốn | 衛生管理を徹底する (quản lý vệ sinh triệt để) |
-| 9 | 体調不良 | たいちょうふりょう | ta-i-chô: fư-ryô: | Sức khỏe không tốt | 体調不良で休む (nghỉ vì không khỏe) |
-| 10 | 回復する | かいふくする | ka-i-fư-kư sư-rư | Hồi phục | 体力が回復する (thể lực hồi phục) |
-| 11 | 出社する | しゅっしゃする | shưs-sha sư-rư | Đến công ty làm việc | 朝9時に出社する (9 giờ sáng đến công ty) |
-| 12 | 情報 | じょうほう | jô:-hô: | Thông tin | 正確な情報を集める (thu thập thông tin chính xác) |
-| 13 | 報道 | ほうどう | hô:-đô: | Tin tức, bản tin báo chí | ニュースの報道によると (theo bản tin thời sự) |
-| 14 | 忘れっぽい | わすれっぽい | wa-sư-rêp-pô-i | Hay quên, đãng trí | 最近忘れっぽくなった (dạo này hay quên) |
-| 15 | 怒りっぽい | おこりっぽい | ô-kô-rip-pô-i | Dễ nổi nóng, nóng tính | 彼は少し怒りっぽい (anh ấy hơi dễ cáu) |
-| 16 | 遠慮がち | えんりょがち | ên-ryô ga-chi | Có xu hướng rụt rè, ngại ngùng | 遠慮がちに質問する (hỏi một cách rụt rè) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 気温 | きおん | Nhiệt độ không khí | 気温が急に下がる (nhiệt độ đột ngột hạ) |
+| 2 | 不規則 | ふきそく | Không đều đặn, thất thường | 不規則な生活 (lối sống thất thường) |
+| 3 | 夜更かし | よふかし | Thức khuya | 夜更かしを控える (hạn chế thức khuya) |
+| 4 | 切り上げる | きりあげる | Dừng sớm, kết thúc giữa chừng | 仕事を早めに切り上げる (nghỉ việc sớm) |
+| 5 | 例年 | れいねん | Mọi năm, năm thường | 例年に比べて暖かい (ấm hơn mọi năm) |
+| 6 | 流行る | はやる | Thịnh hành, lây lan (dịch) | 風邪が流行っている (cảm cúm đang lây lan) |
+| 7 | 感染する | かんせんする | Bị lây nhiễm | ウイルスに感染する (nhiễm vi-rút) |
+| 8 | 徹底する | てっていする | Triệt để, làm đến nơi đến chốn | 衛生管理を徹底する (quản lý vệ sinh triệt để) |
+| 9 | 体調不良 | たいちょうふりょう | Sức khỏe không tốt | 体調不良で休む (nghỉ vì không khỏe) |
+| 10 | 回復する | かいふくする | Hồi phục | 体力が回復する (thể lực hồi phục) |
+| 11 | 出社する | しゅっしゃする | Đến công ty làm việc | 朝9時に出社する (9 giờ sáng đến công ty) |
+| 12 | 情報 | じょうほう | Thông tin | 正確な情報を集める (thu thập thông tin chính xác) |
+| 13 | 報道 | ほうどう | Tin tức, bản tin báo chí | ニュースの報道によると (theo bản tin thời sự) |
+| 14 | 忘れっぽい | わすれっぽい | Hay quên, đãng trí | 最近忘れっぽくなった (dạo này hay quên) |
+| 15 | 怒りっぽい | おこりっぽい | Dễ nổi nóng, nóng tính | 彼は少し怒りっぽい (anh ấy hơi dễ cáu) |
+| 16 | 遠慮がち | えんりょがち | Có xu hướng rụt rè, ngại ngùng | 遠慮がちに質問する (hỏi một cách rụt rè) |
 
 ### B. 8 Kanji mục tiêu Tuần 29
 
-| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **規** | キ | — | ki | Quy tắc, khuôn phép | 規則 (ki-sô-kư), 不規則 (fư-ki-sô-kư) |
-| **則** | ソク | — | sô-kư | Luật lệ, nguyên tắc | 規則 (ki-sô-kư), 原則 (gên-sô-kư) |
-| **例** | レイ | たとえる | rê: / ta-tô-ê-rư | Ví dụ, thông lệ | 例年 (rê:-nên), 例えば (ta-tô-ê-ba) |
-| **流** | リュウ | ながれる | ryư: / na-ga-rê-rư | Dòng chảy, lan truyền | 流行 (ryư:-kô:), 交流 (kô:-ryư:) |
-| **染** | セン | そめる・しみる | sên / sô-mê-rư | Nhuộm, lây nhiễm | 感染 (kan-sên), 汚染 (ô-sên) |
-| **復** | フク | — | fư-kư | Khôi phục, lặp lại | 回復 (ka-i-fư-kư), 復習 (fư-kư-shư:) |
-| **情** | ジョウ | なさけ | jô: / na-sa-kê | Tình cảm, thông tin | 情報 (jô:-hô:), 事情 (ji-jô:) |
-| **報** | ホウ | むくいる | hô: / mư-kư-i-rư | Báo tin, đền đáp | 情報 (jô:-hô:), 報告 (hô:-kô-kư) |
+| **規** | キ | — | **QUY** | Quy tắc, khuôn phép | 規則 (ki-sô-kư), 不規則 (fư-ki-sô-kư) |
+| **則** | ソク | — | **TẮC** | Luật lệ, nguyên tắc | 規則 (ki-sô-kư), 原則 (gên-sô-kư) |
+| **例** | レイ | たとえる | **LỆ** | Ví dụ, thông lệ | 例年 (rê:-nên), 例えば (ta-tô-ê-ba) |
+| **流** | リュウ | ながれる | **LƯU** | Dòng chảy, lan truyền | 流行 (ryư:-kô:), 交流 (kô:-ryư:) |
+| **染** | セン | そめる・しみる | **NHUỘM** | Nhuộm, lây nhiễm | 感染 (kan-sên), 汚染 (ô-sên) |
+| **復** | フク | — | **PHỤC** | Khôi phục, lặp lại | 回復 (ka-i-fư-kư), 復習 (fư-kư-shư:) |
+| **情** | ジョウ | なさけ | **TÌNH** | Tình cảm, thông tin | 情報 (jô:-hô:), 事情 (ji-jô:) |
+| **報** | ホウ | むくいる | **BÁO** | Báo tin, đền đáp | 情報 (jô:-hô:), 報告 (hô:-kô-kư) |
 
 ---
 

@@ -65,29 +65,29 @@
 
 ### 2.1. Từ vựng Minna Bài 40 theo Cụm thực chiến
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **数える** | `かぞえる` | `ka-zô-ê-rư` | đếm | 人数（にんずう）を 数える (đếm số người) |
-| 2 | **測る・量る** | `はかる` | `ha-ka-rư` | đo (chiều dài, nhiệt độ) / cân | 熱（ねつ）を 測る (đo sốt) / 重（おも）さを 量る (cân trọng lượng) |
-| 3 | **確かめる** | `たしかめる` | `ta-shi-ka-mê-rư` | xác nhận, kiểm chứng | 時間（じかん）を 確かめる (xác nhận lại thời gian) |
-| 4 | **合う** | `あう` | `a-ư` | vừa (kích cỡ), hợp | サイズが 合う (vừa kích cỡ) |
-| 5 | **出発する** | `しゅっぱつする` | `shưp-pa-tsư-sư-rư` | xuất phát, khởi hành | 朝（あさ） 8時（じ）に 出発する (khởi hành lúc 8h sáng) |
-| 6 | **到着する** | `とうちゃくする` | `tô:-cha-kư-sư-rư` | đến nơi | 空港（くうこう）に 到着する (đến sân bay) |
-| 7 | **酔う** | `よう` | `yô:` | say (rượu, xe) | 車（くるま）に 酔う (say xe) / お酒（さけ）に 酔う (say rượu) |
-| 8 | **間違い** | `まちがい` | `ma-chi-ga-i` | lỗi sai, sự nhầm lẫn | 間違いが あるかどうか 調（しら）べる (kiểm tra xem có lỗi sai không) |
-| 9 | **傷** | `きず` | `ki-zư` | vết thương, vết xước | 傷が 付（つ）いて いないか 見（み）る (xem có bị trầy xước không) |
-| 10 | **ズボン** | `ズボン` | `zư-bôn` | quần dài | ズボンを はいて みる (mặc thử quần) |
-| 11 | **長さ・重さ** | `ながさ・おもさ` | `na-ga-sa, ô-mô-sa` | chiều dài / trọng lượng | 荷物の 重さを 量る (cân trọng lượng hành lý) |
-| 12 | **忘年会** | `ぼうねんかい` | `bô:-nên-ka-i` | tiệc tất niên | 忘年会に 参加（さんか）する (tham gia tiệc tất niên) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **数える** | `かぞえる` | đếm | 人数（にんずう）を 数える (đếm số người) |
+| 2 | **測る・量る** | `はかる` | đo (chiều dài, nhiệt độ) / cân | 熱（ねつ）を 測る (đo sốt) / 重（おも）さを 量る (cân trọng lượng) |
+| 3 | **確かめる** | `たしかめる` | xác nhận, kiểm chứng | 時間（じかん）を 確かめる (xác nhận lại thời gian) |
+| 4 | **合う** | `あう` | vừa (kích cỡ), hợp | サイズが 合う (vừa kích cỡ) |
+| 5 | **出発する** | `しゅっぱつする` | xuất phát, khởi hành | 朝（あさ） 8時（じ）に 出発する (khởi hành lúc 8h sáng) |
+| 6 | **到着する** | `とうちゃくする` | đến nơi | 空港（くうこう）に 到着する (đến sân bay) |
+| 7 | **酔う** | `よう` | say (rượu, xe) | 車（くるま）に 酔う (say xe) / お酒（さけ）に 酔う (say rượu) |
+| 8 | **間違い** | `まちがい` | lỗi sai, sự nhầm lẫn | 間違いが あるかどうか 調（しら）べる (kiểm tra xem có lỗi sai không) |
+| 9 | **傷** | `きず` | vết thương, vết xước | 傷が 付（つ）いて いないか 見（み）る (xem có bị trầy xước không) |
+| 10 | **ズボン** | `ズボン` | quần dài | ズボンを はいて みる (mặc thử quần) |
+| 11 | **長さ・重さ** | `ながさ・おもさ` | chiều dài / trọng lượng | 荷物の 重さを 量る (cân trọng lượng hành lý) |
+| 12 | **忘年会** | `ぼうねんかい` | tiệc tất niên | 忘年会に 参加（さんか）する (tham gia tiệc tất niên) |
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **試** | `shi / kô-kô-rô-mi-rư` | `し` | `こころ.みる, ため.す` | Thử — 試験（しけん: kỳ thi）, 試す（ためす: thử nghiệm） |
-| **験** | `kên` | `けん` | - | Kiểm nghiệm — 経験（けいけん: kinh nghiệm）, 実験（じっけん: thí nghiệm） |
-| **確** | `ka-kư / ta-shi-ka` | `かく` | `たし.か, たし.かめる` | Chắc chắn — 確認（かくにん: xác nhận）, 確かめる（たしかめる: kiểm chứng） |
-| **発** | `ha-tsư` | `はつ, ほつ` | - | Phát ra — 出発（しゅっぱつ: xuất phát）, 発音（はつおん: phát âm） |
+| **試** | **THÍ** | `し` | `こころ.みる, ため.す` | Thử — 試験（しけん: kỳ thi）, 試す（ためす: thử nghiệm） |
+| **験** | **NGHIỆM** | `けん` | - | Kiểm nghiệm — 経験（けいけん: kinh nghiệm）, 実験（じっけん: thí nghiệm） |
+| **確** | **XÁC** | `かく` | `たし.か, たし.かめる` | Chắc chắn — 確認（かくにん: xác nhận）, 確かめる（たしかめる: kiểm chứng） |
+| **発** | **PHÁT** | `はつ, ほつ` | - | Phát ra — 出発（しゅっぱつ: xuất phát）, 発音（はつおん: phát âm） |
 
 ---
 

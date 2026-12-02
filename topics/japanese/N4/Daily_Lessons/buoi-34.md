@@ -53,29 +53,29 @@
 
 ### 2.1. Từ vựng Thực chiến về Biết ơn, Quà cáp & Giao tiếp công sở
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **一人暮らし** | `ひとりぐらし` | `hi-tô-ri-gư-ra-shi` | sống một mình | 日本（にほん）で 一人暮らしを している (đang sống một mình ở Nhật) |
-| 2 | **同僚** | `どうりょう` | `dô:-riô:` | đồng nghiệp | 同僚に 手伝（てつだ）って もらう (được đồng nghiệp giúp đỡ) |
-| 3 | **感謝する** | `かんしゃする` | `kan-sha-sư-rư` | biết ơn, cảm tạ | 先生（せんせい）に 感謝する (biết ơn thầy cô) |
-| 4 | **おかげさまで** | `おかげさまで` | `ô-ka-gê-sa-ma-dê` | nhờ ơn (anh/chị) | おかげさまで 元気（げんき）に なりました (nhờ ơn anh tôi đã khỏe rồi) |
-| 5 | **預かる** | `あずかる` | `a-zư-ka-rư` | giữ hộ, trông hộ | 荷物（にもつ）を 預かって いただく (nhờ giữ hộ hành lý) |
-| 6 | **届ける** | `とどける` | `tô-dô-kê-rư` | giao đến, gửi tận nơi | 忘（わす）れ物（もの）を 届けて くれる (mang đồ bỏ quên đến cho) |
-| 7 | **紹介する** | `しょうかいする` | `shô:-ka-i-sư-rư` | giới thiệu | いい 病院（びょういん）を 紹介して くださる (giới thiệu bệnh viện tốt cho) |
-| 8 | **案内する** | `あんないする` | `an-na-i-sư-rư` | hướng dẫn, dẫn đường | 町（まち）を 案内して もらう (được dẫn đi tham quan phố) |
-| 9 | **修理する** | `しゅうりする` | `shư:-ri-sư-rư` | sửa chữa | パソコンを 修理して いただく (nhờ/được sửa máy tính cho) |
-| 10 | **気に入る** | `きにいる` | `ki-ni-i-rư` | ưng ý, thích | いただいた カバンが とても 気に入った (rất ưng chiếc cặp được tặng) |
-| 11 | **お返し** | `おかえし` | `ô-ka-ê-shi` | quà đáp lễ | お祝い（おいわい）の お返しを 贈（おく）る (tặng quà đáp lễ quà mừng) |
-| 12 | **丁寧な** | `ていねいな` | `tê:-nê:-na` | lịch sự, cẩn thận | 丁寧に 説明（せつめい）して くださる (giải thích rất tận tình cho) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **一人暮らし** | `ひとりぐらし` | sống một mình | 日本（にほん）で 一人暮らしを している (đang sống một mình ở Nhật) |
+| 2 | **同僚** | `どうりょう` | đồng nghiệp | 同僚に 手伝（てつだ）って もらう (được đồng nghiệp giúp đỡ) |
+| 3 | **感謝する** | `かんしゃする` | biết ơn, cảm tạ | 先生（せんせい）に 感謝する (biết ơn thầy cô) |
+| 4 | **おかげさまで** | `おかげさまで` | nhờ ơn (anh/chị) | おかげさまで 元気（げんき）に なりました (nhờ ơn anh tôi đã khỏe rồi) |
+| 5 | **預かる** | `あずかる` | giữ hộ, trông hộ | 荷物（にもつ）を 預かって いただく (nhờ giữ hộ hành lý) |
+| 6 | **届ける** | `とどける` | giao đến, gửi tận nơi | 忘（わす）れ物（もの）を 届けて くれる (mang đồ bỏ quên đến cho) |
+| 7 | **紹介する** | `しょうかいする` | giới thiệu | いい 病院（びょういん）を 紹介して くださる (giới thiệu bệnh viện tốt cho) |
+| 8 | **案内する** | `あんないする` | hướng dẫn, dẫn đường | 町（まち）を 案内して もらう (được dẫn đi tham quan phố) |
+| 9 | **修理する** | `しゅうりする` | sửa chữa | パソコンを 修理して いただく (nhờ/được sửa máy tính cho) |
+| 10 | **気に入る** | `きにいる` | ưng ý, thích | いただいた カバンが とても 気に入った (rất ưng chiếc cặp được tặng) |
+| 11 | **お返し** | `おかえし` | quà đáp lễ | お祝い（おいわい）の お返しを 贈（おく）る (tặng quà đáp lễ quà mừng) |
+| 12 | **丁寧な** | `ていねいな` | lịch sự, cẩn thận | 丁寧に 説明（せつめい）して くださる (giải thích rất tận tình cho) |
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **感** | `kan` | `かん` | - | Cảm thấy — 感謝（かんしゃ: cảm tạ）, 感想（かんそう: cảm tưởng） |
-| **謝** | `sha / a-ya-ma-rư` | `しゃ` | `あやま.る` | Cảm ơn / Xin lỗi — 感謝（かんしゃ: biết ơn）, 謝る（あやまる: xin lỗi） |
-| **紹** | `shô:` | `しょう` | - | Giới thiệu — 紹介（しょうかい: giới thiệu）, 自己紹介（じこしょうかい: tự giới thiệu） |
-| **介** | `ka-i` | `かい` | - | Trung gian — 紹介（しょうかい: giới thiệu）, 介護（かいご: chăm sóc điều dưỡng） |
+| **感** | **CẢM** | `かん` | - | Cảm thấy — 感謝（かんしゃ: cảm tạ）, 感想（かんそう: cảm tưởng） |
+| **謝** | **TẠ** | `しゃ` | `あやま.る` | Cảm ơn / Xin lỗi — 感謝（かんしゃ: biết ơn）, 謝る（あやまる: xin lỗi） |
+| **紹** | **THIỆU** | `しょう` | - | Giới thiệu — 紹介（しょうかい: giới thiệu）, 自己紹介（じこしょうかい: tự giới thiệu） |
+| **介** | **GIỚI** | `かい` | - | Trung gian — 紹介（しょうかい: giới thiệu）, 介護（かいご: chăm sóc điều dưỡng） |
 
 ---
 

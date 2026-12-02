@@ -91,39 +91,39 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### 2.1. 15 Từ vựng & Cụm cốt lõi
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **営業部** | `えいぎょうぶ` | `ê:-giô:-bư` | phòng kinh doanh | 営業部から電話がある |
-| 2 | **先方** | `せんぽう` | `sên-pô:` | phía đối tác, bên kia | 先方の都合で変更する |
-| 3 | **都合** | `つごう` | `tsư-gô:` | sự thuận tiện, lý do hoàn cảnh | 都合が悪い (không tiện) |
-| 4 | **開始** | `かいし` | `ka-i-shi` | bắt đầu, khởi đầu | 開始時間が遅れる |
-| 5 | **今日中** | `きょうじゅう` | `kiô:-jư:` | trong ngày hôm nay | 今日中にメールを送る |
-| 6 | **珍しい** | `めずらしい` | `mê-zư-ra-shi:` | hiếm có, lạ thường | 遅刻するなんて珍しい |
-| 7 | **慌てる** | `あわてる` | `a-wa-tê-rư` | vội vã, luống cuống | 慌てて家を出る |
-| 8 | **とにかく** | `とにかく` | `tô-ni-ka-kư` | dù sao đi nữa, trước hết | とにかく落ち着こう |
-| 9 | **精一杯** | `せいいっぱい` | `sê:-ip-pa-i` | hết sức mình | 精一杯サポートする |
-| 10 | **協力** | `きょうりょく` | `kiô:-riô-kư` | hợp tác, chung sức | みんなで協力する |
-| 11 | **伝言** | `でんごん` | `dên-gôn` | lời nhắn | 伝言を預かる (nhận lời nhắn) |
-| 12 | **確か** | `たしか` | `ta-shi-ka` | chắc chắn; nếu nhớ không nhầm | 確かな証拠 (bằng chứng chắc chắn) |
-| 13 | **根拠** | `こんきょ` | `kôn-kiô` | căn cứ, cơ sở | 根拠のない噂 (tin đồn vô căn cứ) |
-| 14 | **噂** | `うわさ` | `ư-wa-sa` | tin đồn | 噂によると (theo tin đồn) |
-| 15 | **感謝** | `かんしゃ` | `kan-sha` | cảm tạ, biết ơn | こちらこそ感謝しています |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **営業部** | `えいぎょうぶ` | phòng kinh doanh | 営業部から電話がある |
+| 2 | **先方** | `せんぽう` | phía đối tác, bên kia | 先方の都合で変更する |
+| 3 | **都合** | `つごう` | sự thuận tiện, lý do hoàn cảnh | 都合が悪い (không tiện) |
+| 4 | **開始** | `かいし` | bắt đầu, khởi đầu | 開始時間が遅れる |
+| 5 | **今日中** | `きょうじゅう` | trong ngày hôm nay | 今日中にメールを送る |
+| 6 | **珍しい** | `めずらしい` | hiếm có, lạ thường | 遅刻するなんて珍しい |
+| 7 | **慌てる** | `あわてる` | vội vã, luống cuống | 慌てて家を出る |
+| 8 | **とにかく** | `とにかく` | dù sao đi nữa, trước hết | とにかく落ち着こう |
+| 9 | **精一杯** | `せいいっぱい` | hết sức mình | 精一杯サポートする |
+| 10 | **協力** | `きょうりょく` | hợp tác, chung sức | みんなで協力する |
+| 11 | **伝言** | `でんごん` | lời nhắn | 伝言を預かる (nhận lời nhắn) |
+| 12 | **確か** | `たしか` | chắc chắn; nếu nhớ không nhầm | 確かな証拠 (bằng chứng chắc chắn) |
+| 13 | **根拠** | `こんきょ` | căn cứ, cơ sở | 根拠のない噂 (tin đồn vô căn cứ) |
+| 14 | **噂** | `うわさ` | tin đồn | 噂によると (theo tin đồn) |
+| 15 | **感謝** | `かんしゃ` | cảm tạ, biết ơn | こちらこそ感謝しています |
 
 ### 2.2. 7 Kanji mục tiêu
 
-| Kanji | Âm On / Kun | Phiên âm Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
+| Kanji | Âm On / Kun | Hán Việt | Nghĩa gốc | Từ ghép N3 hay gặp |
 | :---: | :--- | :--- | :--- | :--- |
-| **営** | エイ / いとな(む) | `ê: / i-tô-na-mư` | kinh doanh, vận hành | 営業 (`ê:-giô:`), 経営 (`kê:-ê:`) |
-| **都** | ト・ツ / みやこ | `tô / tsư / mi-ya-kô` | đô thị, sự thuận tiện | 都合 (`tsư-gô:`), 首都 (`shư-tô`) |
-| **珍** | チン / めずら(しい) | `chin / mê-zư-ra-shi:` | quý hiếm, lạ | 珍しい (`mê-zư-ra-shi:`) |
-| **慌** | コウ / あわ(てる) | `kô: / a-wa-tê-rư` | hoảng hốt, vội vàng | 慌てる (`a-wa-tê-rư`) |
-| **協** | キョウ | `kiô:` | hiệp lực, hợp tác | 協力 (`kiô:-riô-kư`), 協会 (`kiô:-ka-i`) |
-| **確** | カク / たし(か) | `ka-kư / ta-shi-ka` | xác thực, chắc chắn | 確認 (`ka-kư-nin`), 確か (`ta-shi-ka`) |
-| **伝** | デン / つた(える) | `dên / tsư-ta-ê-rư` | truyền đạt | 伝言 (`dên-gôn`), 伝える (`tsư-ta-ê-rư`) |
+| **営** | エイ / いとな(む) | **DOANH** | kinh doanh, vận hành | 営業 (`ê:-giô:`), 経営 (`kê:-ê:`) |
+| **都** | ト・ツ / みやこ | **ĐÔ** | đô thị, sự thuận tiện | 都合 (`tsư-gô:`), 首都 (`shư-tô`) |
+| **珍** | チン / めずら(しい) | **TRÂN** | quý hiếm, lạ | 珍しい (`mê-zư-ra-shi:`) |
+| **慌** | コウ / あわ(てる) | **HOẢNG** | hoảng hốt, vội vàng | 慌てる (`a-wa-tê-rư`) |
+| **協** | キョウ | **HIẾP** | hiệp lực, hợp tác | 協力 (`kiô:-riô-kư`), 協会 (`kiô:-ka-i`) |
+| **確** | カク / たし(か) | **XÁC** | xác thực, chắc chắn | 確認 (`ka-kư-nin`), 確か (`ta-shi-ka`) |
+| **伝** | デン / つた(える) | **TRUYỀN** | truyền đạt | 伝言 (`dên-gôn`), 伝える (`tsư-ta-ê-rư`) |
 
 ---
 

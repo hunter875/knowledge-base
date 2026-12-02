@@ -65,29 +65,29 @@
 
 ### 2.1. Bảng 12 từ vựng & cụm từ trọng tâm (Minna Bài 23 — Phần A)
 
-| STT | Từ vựng (Kana) | Kanji | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
+| STT | Từ vựng (Kana) | Kanji | Hán Việt | Nghĩa | Cụm / Ví dụ |
 |---:|---|---|---|---|---|
-| 1 | ききます | 聞きます | `ki-ki-ma-sư` | hỏi (ai đó) | せんせいに きく (hỏi thầy giáo — đi với trợ từ に!) |
-| 2 | まわします | 回します | `ma-wa-shi-ma-sư` | vặn, xoay | つまみを みぎへ まわす (vặn núm sang phải) |
-| 3 | ひきます | 引きます | `hi-ki-ma-sư` | kéo | ドアを ひく (kéo cửa) |
-| 4 | かえます | 変えます | `ka-ê-ma-sư` | thay đổi | いろを かえる (đổi màu) |
-| 5 | さわります | 触ります | `sa-wa-ri-ma-sư` | chạm, sờ vào | ドアに さわる (chạm vào cửa — đi với trợ từ に!) |
-| 6 | でます | 出ます | `dê-ma-sư` | ra, chảy ra (tiền thối/nước) | おつりが でる (tiền thối chạy ra) |
-| 7 | うごきます | 動きます | `ư-gô-ki-ma-sư` | chuyển động, hoạt động (máy móc) | とけいが うごく (đồng hồ chạy) |
-| 8 | あるきます | 歩きます | `a-rư-ki-ma-sư` | đi bộ | みちを あるく (đi bộ trên đường) |
-| 9 | わたります | 渡ります | `wa-ta-ri-ma-sư` | băng qua (cầu, đường) | はしを わたる (băng qua cầu) |
-| 10 | きをつけます | 気をつけます | `ki-ô-tsư-kê-ma-sư` | chú ý, cẩn thận | くるまに きをつける (cẩn thận xe cộ — đi với に!) |
-| 11 | ひっこしします | 引っ越しします | `hik-kô-shi-shi-ma-sư` | chuyển nhà | らいげつ ひっこしします (Tháng sau tôi chuyển nhà) |
-| 12 | おつり | お釣り | `ô-tsư-ri` | tiền thối lại | おつりを とる (lấy tiền thối) |
+| 1 | ききます | 聞きます | **VĂN** | hỏi (ai đó) | せんせいに きく (hỏi thầy giáo — đi với trợ từ に!) |
+| 2 | まわします | 回します | **HỒI** | vặn, xoay | つまみを みぎへ まわす (vặn núm sang phải) |
+| 3 | ひきます | 引きます | **DẪN** | kéo | ドアを ひく (kéo cửa) |
+| 4 | かえます | 変えます | **BIẾN** | thay đổi | いろを かえる (đổi màu) |
+| 5 | さわります | 触ります | **XÚC** | chạm, sờ vào | ドアに さわる (chạm vào cửa — đi với trợ từ に!) |
+| 6 | でます | 出ます | **XUẤT** | ra, chảy ra (tiền thối/nước) | おつりが でる (tiền thối chạy ra) |
+| 7 | うごきます | 動きます | **ĐỘNG** | chuyển động, hoạt động (máy móc) | とけいが うごく (đồng hồ chạy) |
+| 8 | あるきます | 歩きます | **BỘ** | đi bộ | みちを あるく (đi bộ trên đường) |
+| 9 | わたります | 渡ります | **ĐÒ** | băng qua (cầu, đường) | はしを わたる (băng qua cầu) |
+| 10 | きをつけます | 気をつけます | **KHÍ** | chú ý, cẩn thận | くるまに きをつける (cẩn thận xe cộ — đi với に!) |
+| 11 | ひっこしします | 引っ越しします | **DẪN** | chuyển nhà | らいげつ ひっこしします (Tháng sau tôi chuyển nhà) |
+| 12 | おつり | お釣り | **ĐIẾU** | tiền thối lại | おつりを とる (lấy tiền thối) |
 
 ### 2.2. Bảng 4 Kanji mục tiêu hôm nay (`聞・出・歩・動`)
 
-| Kanji | Phiên âm Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
+| Kanji | Hán Việt | Âm Kun (đọc Nhật) | Âm On (đọc Hán) | Từ ghép thực chiến N5 |
 |---|---|---|---|---|
-| **聞** | `bưn / ki-kư` | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
-| **出** | `shư-tsư / dê-rư` | で(る), だ(す) | シュツ | 出る (でる: đi ra/chảy ra), 出口 (でぐち: lối ra) |
-| **歩** | `hô / a-rư-kư` | ある(く) | ホ | 歩く (あるく: đi bộ), 散歩 (さんぽ: đi dạo) |
-| **動** | `dô: / ư-gô-kư` | うご(く) | ドウ | 動く (うごく: chuyển động), 動物 (どうぶつ: động vật), 運動 (うんどう: vận động) |
+| **聞** | **VĂN** | き(く) | ブン・モン | 聞く (きく: nghe/hỏi), 新聞 (しんぶん: báo) |
+| **出** | **XUẤT** | で(る), だ(す) | シュツ | 出る (でる: đi ra/chảy ra), 出口 (でぐち: lối ra) |
+| **歩** | **BỘ** | ある(く) | ホ | 歩く (あるく: đi bộ), 散歩 (さんぽ: đi dạo) |
+| **動** | **ĐỘNG** | うご(く) | ドウ | 動く (うごく: chuyển động), 動物 (どうぶつ: động vật), 運動 (うんどう: vận động) |
 
 ---
 

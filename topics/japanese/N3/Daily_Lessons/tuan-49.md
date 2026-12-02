@@ -35,7 +35,7 @@
 <summary>Xem đáp án</summary>
 
 - **Câu chuẩn:** `ご報告があります。現在、少しエラーが発生しております。`
-- **Phiên âm Việt:** `gô-hô:-kô-kư ga a-ri-ma-sư. Gên-za-i, sư-kô-shi ê-ra: ga has-sê-i shi-tê ô-ri-ma-sư.`
+- **Kana chuẩn (không dùng phiên âm Việt):** `gô-hô:-kô-kư ga a-ri-ma-sư. Gên-za-i, sư-kô-shi ê-ra: ga has-sê-i shi-tê ô-ri-ma-sư.`
 </details>
 
 3. **Phản xạ 3 (Khiêm nhường ngữ đặc biệt):** Động từ `言う` (nói), `行く・来る` (đi/đến), `知っている` (biết) chuyển sang Khiêm nhường ngữ là gì?
@@ -61,7 +61,7 @@
 <summary>Xem đáp án</summary>
 
 - **Câu chuẩn:** `今、5分ほどよろしいでしょうか。`
-- **Phiên âm Việt:** `i-ma, gô-phưn hô-đô yô-rô-shi: đê-shô:-ka.`
+- **Kana chuẩn (không dùng phiên âm Việt):** `i-ma, gô-phưn hô-đô yô-rô-shi: đê-shô:-ka.`
 </details>
 
 ---
@@ -89,16 +89,16 @@
 
 ### 2.2. Bảng đối chiếu nhanh Tôn kính ngữ (Hành động đối phương) vs Khiêm nhường ngữ (Hành động của mình)
 
-| Động từ gốc | Tôn kính ngữ (Sếp / Khách làm) | Phiên âm Việt | Khiêm nhường ngữ (Mình làm) | Phiên âm Việt |
-| :--- | :--- | :--- | :--- | :--- |
-| **する** (làm) | `なさる` | `na-sa-rư` | `いたす` | `i-ta-sư` |
-| **行く / 来る** (đi / đến) | `いらっしゃる` | `i-ras-sha-rư` | `参る / 伺う` | `ma-i-rư / ư-ka-ga-ư` |
-| **いる** (có mặt) | `いらっしゃる` | `i-ras-sha-rư` | `おる` | `ô-rư` |
-| **言う** (nói) | `おっしゃる` | `ôs-sha-rư` | `申す / 申し上げる` | `mô:-sư / mô:-shi-a-gê-rư` |
-| **見る** (xem) | `ご覧になる` | `gô-ran ni na-rư` | `拝見する` | `ha-i-kên sư-rư` |
-| **聞く / 訪ねる** (hỏi / ghé thăm) | `お聞きになる` | `ô-ki-ki ni na-rư` | `伺う` | `ư-ka-ga-ư` |
-| **もらう** (nhận) | — | — | `いただく` | `i-ta-đa-kư` |
-| **あげる** (tặng / đưa) | `くださる` *(họ cho mình)* | `kư-đa-sa-rư` | `差し上げる` | `sa-shi-a-gê-rư` |
+| Động từ gốc | Tôn kính ngữ (Sếp / Khách làm) | Khiêm nhường ngữ (Mình làm) | Cách đọc (Kana) |
+| :--- | :--- | :--- | :--- |
+| **する** (làm) | `なさる` | `いたす` | `なさる / いたす` |
+| **行く / 来る** (đi / đến) | `いらっしゃる` | `参る / 伺う` | `まいる / うかがう` |
+| **いる** (có mặt) | `いらっしゃる` | `おる` | `いらっしゃる / おる` |
+| **言う** (nói) | `おっしゃる` | `申す / 申し上げる` | `もうす / もうしあげる` |
+| **見る** (xem) | `ご覧になる` | `拝見する` | `ごらんになる / はいけんする` |
+| **聞く / 訪ねる** (hỏi / ghé thăm) | `お聞きになる` | `伺う` | `おききになる / うかがう` |
+| **もらう** (nhận) | — | `いただく` | `いただく` |
+| **あげる / くれる** (tặng / cho) | `くださる` *(của `くれる`: họ cho mình)* | `差し上げる` *(của `あげる`)* | `くださる / さしあげる` |
 
 *(Xem trọn bộ kịch bản công sở & mẫu câu IT tại [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md).)*
 

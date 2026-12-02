@@ -26,15 +26,15 @@
 <summary>Bấm xem 5 câu phản xạ ôn bài cũ (Việt → Nhật)</summary>
 
 1. **Trong lúc tôi đang ngủ thì điện thoại reo.**
-   → 私が寝ている間に、電話が鳴りました。*(Wa-ta-shi ga nê-tê i-rư ai-đa ni, đên-wa ga na-ri-ma-shi-ta.)*
+   → 私が寝ている間に、電話が鳴りました。
 2. **Cậu chỉ toàn chơi game thôi, học bài đi chứ.**
-   → ゲームばかりしていないで、勉強しなさいよ。*(Gê:-mư ba-ka-ri shi-tê i-na-i đê, bên-kyô: shi-na-sa-i yô.)*
+   → ゲームばかりしていないで、勉強しなさいよ。
 3. **Dạo này tôi đã dần đọc được tin tức bằng tiếng Nhật rồi.**
-   → 最近、日本語でニュースが読めるようになりました。*(Sa-i-kin, ni-hôn-gô đê nyư:-sư ga yô-mê-rư yô: ni na-ri-ma-shi-ta.)*
+   → 最近、日本語でニュースが読めるようになりました。
 4. **Hôm nay nóng đến mức không muốn ra ngoài luôn.**
-   → 今日は外に出たくないくらい暑いです。*(Kyô: wa sô-tô ni đê-ta-kư na-i kư-ra-i a-tsư-i đê-sư.)*
+   → 今日は外に出たくないくらい暑いです。
 5. **Hãy thử nói chuyện với người Nhật trước khi quên cách dùng này nhé.**
-   → この使い方を忘れない前に、日本人と話してみてください。*(Kô-nô tsư-ka-i-ka-ta ô wa-sư-rê-na-i ma-ê ni, ni-hôn-jin tô ha-na-shi-tê mi-tê kư-đa-sa-i.)*
+   → この使い方を忘れる前に、日本人と話してみてください。*(Lưu ý: `～前に` luôn đi với thể từ điển `V-る`, không dùng `× 忘れない前に`; nếu muốn dùng thể `ない` thì đổi sang mẫu bài hôm nay: `忘れないうちに`.)*
 
 </details>
 
@@ -76,41 +76,41 @@ Gần đây việc nấu ăn của tôi cũng tiến bộ từng chút một. C�
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 25 (*Tango N3* + *Try! N3* Ch.1–2)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 実家 | じっか | jik-ka | Nhà bố mẹ đẻ | 実家に帰る (về quê thăm bố mẹ) |
-| 2 | 家事 | かじ | ka-ji | Việc nhà | 家事を分担する (chia sẻ việc nhà) |
-| 3 | 突然 | とつぜん | tô-tsư-zên | Đột nhiên, bất ngờ | 突然雨が降り出す (trời bất chợt đổ mưa) |
-| 4 | あわてる | あわてる | a-wa-tê-rư | Vội vàng, cuống cuồng | あわてて家を出る (vội vã rời khỏi nhà) |
-| 5 | 取り込む | とりこむ | tô-ri-kô-mư | Thu vào, cất vào | 洗濯物を取り込む (rút quần áo phơi vào) |
-| 6 | 滑る | すべる | sư-bê-rư | Trượt chân, trơn trượt | 足を滑らせる (bị trượt chân) |
-| 7 | 転ぶ | ころぶ | kô-rô-bư | Ngã, té | 道で転んでけがをする (ngã ngoài đường bị thương) |
-| 8 | 幸い | さいわい | sa-i-wa-i | May mắn thay | 幸いけがはなかった (may mà không bị thương) |
-| 9 | 干す | ほす | hô-sư | Phơi (đồ, chăn) | 布団を干す (phơi chăn nệm) |
-| 10 | 後悔する | こうかいする | kô:-ka-i sư-rư | Hối hận | あとで後悔する (sau này hối hận) |
-| 11 | 上達する | じょうたつする | jô:-ta-tsư sư-rư | Tiến bộ, giỏi lên | 日本語が上達する (tiếng Nhật tiến bộ) |
-| 12 | 自炊する | じすいする | ji-sư-i sư-rư | Tự nấu ăn | 節約のために自炊する (tự nấu ăn để tiết kiệm) |
-| 13 | 経験 | けいけん | kê:-kên | Kinh nghiệm | 貴重な経験をする (có trải nghiệm quý giá) |
-| 14 | 途端（に） | とたん（に） | tô-tan (ni) | Ngay vừa lúc | 立ち上がった途端に (ngay vừa lúc đứng dậy) |
-| 15 | 気がつく | きがつく | ki ga tsư-kư | Nhận ra, để ý thấy | 間違いに気がつく (nhận ra lỗi sai) |
-| 16 | 習慣 | しゅうかん | shư:-kan | Thói quen | 良い習慣を身につける (rèn thói quen tốt) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 実家 | じっか | Nhà bố mẹ đẻ | 実家に帰る (về quê thăm bố mẹ) |
+| 2 | 家事 | かじ | Việc nhà | 家事を分担する (chia sẻ việc nhà) |
+| 3 | 突然 | とつぜん | Đột nhiên, bất ngờ | 突然雨が降り出す (trời bất chợt đổ mưa) |
+| 4 | あわてる | あわてる | Vội vàng, cuống cuồng | あわてて家を出る (vội vã rời khỏi nhà) |
+| 5 | 取り込む | とりこむ | Thu vào, cất vào | 洗濯物を取り込む (rút quần áo phơi vào) |
+| 6 | 滑る | すべる | Trượt chân, trơn trượt | 足を滑らせる (bị trượt chân) |
+| 7 | 転ぶ | ころぶ | Ngã, té | 道で転んでけがをする (ngã ngoài đường bị thương) |
+| 8 | 幸い | さいわい | May mắn thay | 幸いけがはなかった (may mà không bị thương) |
+| 9 | 干す | ほす | Phơi (đồ, chăn) | 布団を干す (phơi chăn nệm) |
+| 10 | 後悔する | こうかいする | Hối hận | あとで後悔する (sau này hối hận) |
+| 11 | 上達する | じょうたつする | Tiến bộ, giỏi lên | 日本語が上達する (tiếng Nhật tiến bộ) |
+| 12 | 自炊する | じすいする | Tự nấu ăn | 節約のために自炊する (tự nấu ăn để tiết kiệm) |
+| 13 | 経験 | けいけん | Kinh nghiệm | 貴重な経験をする (có trải nghiệm quý giá) |
+| 14 | 途端（に） | とたん（に） | Ngay vừa lúc | 立ち上がった途端に (ngay vừa lúc đứng dậy) |
+| 15 | 気がつく | きがつく | Nhận ra, để ý thấy | 間違いに気がつく (nhận ra lỗi sai) |
+| 16 | 習慣 | しゅうかん | Thói quen | 良い習慣を身につける (rèn thói quen tốt) |
 
 ### B. 8 Kanji mục tiêu Tuần 25
 
-| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **実** | ジツ | み・みのる | ji-tsư / mi | Thực tế, quả | 実家 (jik-ka), 実際 (jis-sa-i) |
-| **突** | トツ | つく | tô-tsư / tsư-kư | Đột ngột, đâm | 突然 (tô-tsư-zên), 衝突 (shô:-tô-tsư) |
-| **然** | ゼン・ネン | — | zên / nên | Tự nhiên, như vậy | 突然 (tô-tsư-zên), 自然 (shi-zên) |
-| **幸** | コウ | さいわい・しあわせ | kô: / sa-i-wa-i | May mắn, hạnh phúc | 幸い (sa-i-wa-i), 幸福 (kô:-fư-kư) |
-| **悔** | カイ | くいる・くやしい | ka-i / kư-ya-shi-i | Hối hận, cay cú | 後悔 (kô:-ka-i), 悔しい (kư-ya-shi-i) |
-| **達** | タツ | たち | ta-tsư / ta-chi | Đạt tới, thành thạo | 上達 (jô:-ta-tsư), 配達 (ha-i-ta-tsư) |
-| **経** | ケイ | へる・たつ | kê: / ta-tsư | Trải qua, kinh qua | 経験 (kê:-kên), 経済 (kê:-za-i) |
-| **慣** | カン | なれる | kan / na-rê-rư | Quen thuộc | 習慣 (shư:-kan), 慣れる (na-rê-rư) |
+| **実** | ジツ | み・みのる | **THỰC** | Thực tế, quả | 実家 (jik-ka), 実際 (jis-sa-i) |
+| **突** | トツ | つく | **ĐỘT** | Đột ngột, đâm | 突然 (tô-tsư-zên), 衝突 (shô:-tô-tsư) |
+| **然** | ゼン・ネン | — | **NHIÊN** | Tự nhiên, như vậy | 突然 (tô-tsư-zên), 自然 (shi-zên) |
+| **幸** | コウ | さいわい・しあわせ | **HẠNH** | May mắn, hạnh phúc | 幸い (sa-i-wa-i), 幸福 (kô:-fư-kư) |
+| **悔** | カイ | くいる・くやしい | **HỐI** | Hối hận, cay cú | 後悔 (kô:-ka-i), 悔しい (kư-ya-shi-i) |
+| **達** | タツ | たち | **ĐẠT** | Đạt tới, thành thạo | 上達 (jô:-ta-tsư), 配達 (ha-i-ta-tsư) |
+| **経** | ケイ | へる・たつ | **KINH** | Trải qua, kinh qua | 経験 (kê:-kên), 経済 (kê:-za-i) |
+| **慣** | カン | なれる | **QUEN** | Quen thuộc | 習慣 (shư:-kan), 慣れる (na-rê-rư) |
 
 ---
 

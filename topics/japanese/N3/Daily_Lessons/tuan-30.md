@@ -80,41 +80,41 @@
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 30 (*Tango N3* + *Try! N3* Ch.9–10)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 調査 | ちょうさ | chô:-sa | Điều tra, khảo sát | アンケート調査を行う (tiến hành khảo sát) |
-| 2 | まとめる | まとめる | ma-tô-mê-rư | Tổng hợp, gom lại | 意見をまとめる (tổng hợp ý kiến) |
-| 3 | 一応 | いちおう | i-chi-ô: | Tạm thời, sơ bộ | 一応確認しておく (tạm xác nhận trước) |
-| 4 | 世代 | せだい | sê-đa-i | Thế hệ | 若い世代に人気だ (nổi tiếng với thế hệ trẻ) |
-| 5 | 厳しい | きびしい | ki-bi-shi-i | Khắt khe, nghiêm khắc | 厳しい意見が出る (có ý kiến khắt khe) |
-| 6 | 発売する | はつばいする | ha-tsư-ba-i sư-rư | Mở bán, phát hành | 新商品を発売する (mở bán sản phẩm mới) |
-| 7 | 話し合う | はなしあう | ha-na-shi-a-ư | Thảo luận, bàn bạc | チームで話し合う (bàn bạc trong nhóm) |
-| 8 | 改善 | かいぜん | ka-i-zên | Cải thiện | 改善案を出す (đưa ra phương án cải thiện) |
-| 9 | 事例 | じれい | ji-rê: | Ví dụ thực tế, trường hợp | 成功事例を調べる (tìm hiểu ví dụ thành công) |
-| 10 | 任せる | まかせる | ma-ka-sê-rư | Giao phó, tin tưởng giao | 彼に仕事を任せる (giao việc cho anh ấy) |
-| 11 | 関心 | かんしん | kan-shin | Sự quan tâm | 環境問題に関心がある (quan tâm vấn đề môi trường) |
-| 12 | 態度 | たいど | ta-i-đô | Thái độ (đối xử) | 客に対して丁寧な態度 (thái độ lịch sự với khách) |
-| 13 | 批判する | ひはんする | hi-han sư-rư | Phê phán, chỉ trích | 政策を批判する (chỉ trích chính sách) |
-| 14 | 賛成する | さんせいする | san-sê: sư-rư | Tán thành, đồng ý | その提案に賛成する (tán thành đề xuất đó) |
-| 15 | 対象 | たいしょう | ta-i-shô: | Đối tượng | 学生を対象にした調査 (khảo sát nhắm vào sinh viên) |
-| 16 | 解決する | かいけつする | ka-i-kê-tsư sư-rư | Giải quyết | 問題を解決する (giải quyết vấn đề) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 調査 | ちょうさ | Điều tra, khảo sát | アンケート調査を行う (tiến hành khảo sát) |
+| 2 | まとめる | まとめる | Tổng hợp, gom lại | 意見をまとめる (tổng hợp ý kiến) |
+| 3 | 一応 | いちおう | Tạm thời, sơ bộ | 一応確認しておく (tạm xác nhận trước) |
+| 4 | 世代 | せだい | Thế hệ | 若い世代に人気だ (nổi tiếng với thế hệ trẻ) |
+| 5 | 厳しい | きびしい | Khắt khe, nghiêm khắc | 厳しい意見が出る (có ý kiến khắt khe) |
+| 6 | 発売する | はつばいする | Mở bán, phát hành | 新商品を発売する (mở bán sản phẩm mới) |
+| 7 | 話し合う | はなしあう | Thảo luận, bàn bạc | チームで話し合う (bàn bạc trong nhóm) |
+| 8 | 改善 | かいぜん | Cải thiện | 改善案を出す (đưa ra phương án cải thiện) |
+| 9 | 事例 | じれい | Ví dụ thực tế, trường hợp | 成功事例を調べる (tìm hiểu ví dụ thành công) |
+| 10 | 任せる | まかせる | Giao phó, tin tưởng giao | 彼に仕事を任せる (giao việc cho anh ấy) |
+| 11 | 関心 | かんしん | Sự quan tâm | 環境問題に関心がある (quan tâm vấn đề môi trường) |
+| 12 | 態度 | たいど | Thái độ (đối xử) | 客に対して丁寧な態度 (thái độ lịch sự với khách) |
+| 13 | 批判する | ひはんする | Phê phán, chỉ trích | 政策を批判する (chỉ trích chính sách) |
+| 14 | 賛成する | さんせいする | Tán thành, đồng ý | その提案に賛成する (tán thành đề xuất đó) |
+| 15 | 対象 | たいしょう | Đối tượng | 学生を対象にした調査 (khảo sát nhắm vào sinh viên) |
+| 16 | 解決する | かいけつする | Giải quyết | 問題を解決する (giải quyết vấn đề) |
 
 ### B. 8 Kanji mục tiêu Tuần 30
 
-| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **調** | チョウ | しらべる | chô: / shi-ra-bê-rư | Điều tra, điều chỉnh | 調査 (chô:-sa), 調べる (shi-ra-bê-rư) |
-| **査** | サ | — | sa | Kiểm tra, rà soát | 調査 (chô:-sa), 検査 (kên-sa) |
-| **関** | カン | かかわる | kan / ka-ka-wa-rư | Liên quan, cửa ải | 関心 (kan-shin), 関係 (kan-kê:) |
-| **対** | タイ・ツイ | — | ta-i / tsư-i | Đối diện, đối lập | 対象 (ta-i-shô:), 反対 (han-ta-i) |
-| **改** | カイ | あらためる | ka-i / a-ra-ta-mê-rư | Cải đổi, sửa lại | 改善 (ka-i-zên), 改正 (ka-i-sê:) |
-| **善** | ゼン | よい | zên / yô-i | Tốt lành, thiện | 改善 (ka-i-zên), 最善 (sa-i-zên) |
-| **任** | ニン | まかせる | nin / ma-ka-sê-rư | Giao phó, trách nhiệm | 責任 (sê-ki-nin), 任せる (ma-ka-sê-rư) |
-| **賛** | サン | — | san | Tán thành, ủng hộ | 賛成 (san-sê:) |
+| **調** | チョウ | しらべる | **ĐIỀU** | Điều tra, điều chỉnh | 調査 (chô:-sa), 調べる (shi-ra-bê-rư) |
+| **査** | サ | — | **TRA** | Kiểm tra, rà soát | 調査 (chô:-sa), 検査 (kên-sa) |
+| **関** | カン | かかわる | **QUAN** | Liên quan, cửa ải | 関心 (kan-shin), 関係 (kan-kê:) |
+| **対** | タイ・ツイ | — | **ĐỐI** | Đối diện, đối lập | 対象 (ta-i-shô:), 反対 (han-ta-i) |
+| **改** | カイ | あらためる | **CẢI** | Cải đổi, sửa lại | 改善 (ka-i-zên), 改正 (ka-i-sê:) |
+| **善** | ゼン | よい | **THIỆN** | Tốt lành, thiện | 改善 (ka-i-zên), 最善 (sa-i-zên) |
+| **任** | ニン | まかせる | **NHIỆM** | Giao phó, trách nhiệm | 責任 (sê-ki-nin), 任せる (ma-ka-sê-rư) |
+| **賛** | サン | — | **TÁN** | Tán thành, ủng hộ | 賛成 (san-sê:) |
 
 ---
 

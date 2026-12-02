@@ -131,18 +131,18 @@ Japanese/
 
 ---
 
-## 5. Phương án Học Offline 100% (Khi không có Internet / AI)
+## 5. Kiểm định Phụ thuộc & Phương án Học Offline (Khi không có Internet / AI / Sách giấy)
 
-Nếu có giai đoạn học trong môi trường hạn chế thiết bị hoặc không có mạng (ví dụ thời gian đi nghĩa vụ), chuẩn bị sẵn bộ chuyển đổi tương đương trước khi bắt đầu:
+Bảng dưới đây công khai mọi điểm phụ thuộc hiện có trong giáo trình, mức độ cần thiết và phương án thay thế offline (không sao chép/phân phối trái phép tài liệu có bản quyền):
 
-| Hoạt động Online | Phương án Thay thế Offline 100% |
-| :--- | :--- |
-| Anki đồng bộ đám mây | Anki offline trên thiết bị hoặc **Flashcard giấy** chia hộp 5 ngăn (Leitner Box) |
-| AI hỏi đáp & Roleplay | **Bộ thẻ câu hỏi & tình huống in sẵn** (tự bốc thẻ và tự đóng 2 vai thành tiếng) |
-| Nghe trực tuyến / YouTube | File **MP3 tải sẵn** (*Minna, Irodori, Shadowing, Tadoku*) chép vào máy nghe/điện thoại |
-| Từ điển online (Mazii / Jisho) | Từ điển offline (ứng dụng offline hoặc sách từ điển bỏ túi) |
-| AI sửa ngữ pháp | Sách giải thích ngữ pháp + **Đáp án & sổ `Error_Log` viết tay** |
-| Đọc online (*NHK Easy, Tadoku*) | In sẵn **PDF Tadoku / bài đọc mẫu** và **Đề thi JLPT Official** thành tập |
+| Nguồn phụ thuộc | Hoạt động chịu ảnh hưởng | Mức độ cần thiết | Phương án Thay thế Offline / Tự chủ |
+| :--- | :--- | :---: | :--- |
+| **Internet** | Đồng bộ AnkiWeb, đọc *NHK News Web Easy*, tra *OJAD / Jisho*, nghe YouTube/Podcast. | Trung bình | Dùng **Anki offline** trên PC/điện thoại (hoặc Flashcard giấy hộp Leitner 5 ngăn); tải sẵn PDF *Tadoku* & bài đọc trong repo (`05_Reading/`); dùng từ điển offline (Takoboto / Jsho / sách từ điển). |
+| **AI (ChatGPT / Claude)** | Chấm bài viết (`08_Writing/`), đóng vai hội thoại Roleplay, giải thích lỗi sai. | Tùy chọn *(không bắt buộc)* | Dùng **đáp án mẫu & giải thích có sẵn** trong `Daily_Lessons/`, `07_Speaking/`, `09_Exercises/`, đối chiếu ngữ pháp trong *Tae Kim PDF* và tự ghi nhận vào sổ `Error_Log` viết tay; tự bốc thẻ tình huống & đóng 2 vai thành tiếng + thu âm tự nghe lại. |
+| **Giáo viên** | Sửa phát âm/ngữ điệu nâng cao, phản hồi giao tiếp tự do N3. | Thấp *(tự học chủ đạo)* | Dùng audio bản ngữ (*Irodori*, *JLPT Official*) làm chuẩn đối chiếu, thu âm giọng mình so với audio gốc (Repetition/Shadowing); chỉ cần nhờ người bản ngữ/giáo viên kiểm tra định kỳ nếu có điều kiện. |
+| **Website bên ngoài** | *Tofugu*, *JF Minato*, *JLPT Sensei*, *Tadoku*, *NHK Easy*. | Thấp – Trung bình | Toàn bộ bảng Kana, ngữ pháp lõi, từ vựng N5–N3, Kanji và bài đọc/viết mẫu đã nằm trực tiếp trong repo `topics/japanese/`; tải sẵn PDF miễn phí chính chủ (*Irodori*, *Tadoku*, *JLPT Official Workbooks*) trước khi offline. |
+| **Sách thương mại chưa có** | *Minna no Nihongo I & II*, *Tango*, *Try! N3*, *Shinkanzen Master*. | Trung bình *(cần mua hợp pháp nếu dùng)* | Nếu chưa có sách thương mại: dùng trực tiếp bộ miễn phí chính chủ đã có sẵn trong kho (**Tae Kim PDF**, **Irodori Starter & Elementary 1–2**, **Anki Kaishi 1.5k**) kết hợp ngữ pháp nhúng & bài tập trong `Daily_Lessons/`. |
+| **Audio chưa chuẩn bị / nặng (> 100 MB)** | Audio bản ngữ *Irodori* (`local_oversized/` ~503 MB) & Audio *JLPT Official Workbook* (cần tải từ `jlpt.jp`). | **Cao** *(quan trọng cho nghe–nói)* | Copy sẵn thư mục `local_oversized/` vào ổ cứng/điện thoại/USB trước khi học offline; tải trước gói MP3 miễn phí của *JLPT Official Workbook Vol. 1 & 2*. Các file MP3 trong `assets/audio/japanese/` (đã có sẵn trong repo) là **AI TTS (`edge-tts`)**, chỉ dùng bổ trợ khi luyện đề offline. |
 
 ---
 

@@ -63,29 +63,29 @@
 
 ### 2.1. Từ vựng Minna Bài 43 theo Cụm thực chiến
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **増える** | `ふえる` | `phư-ê-rư` | tăng lên (tự động từ) | 輸出（ゆしゅつ）が 増える (xuất khẩu tăng lên) |
-| 2 | **減る** | `へる` | `hê-rư` | giảm xuống (tự động từ) | 人口（じんこう）が 減る (dân số giảm xuống) |
-| 3 | **上がる** | `あがる` | `a-ga-rư` | tăng lên (giá cả) | 値段（ねだん）が 上がる (giá cả tăng lên) |
-| 4 | **下がる** | `さがる` | `sa-ga-rư` | giảm xuống (giá, nhiệt độ) | 熱（ねつ）が 下がる (hạ sốt) |
-| 5 | **切れる** | `きれる` | `ki-rê-rư` | bị đứt (dây), hết hạn/hết pin | ひもが 切れそうだ (dây sắp đứt rồi) |
-| 6 | **取れる** | `とれる` | `tô-rê-rư` | bị tuột, rơi ra (cúc áo) | ボタンが 取れそうだ (cúc áo sắp tuột) |
-| 7 | **落ちる** | `おちる` | `ô-chi-rư` | bị rơi, rụng | 荷物が 落ちそうだ (hành lý sắp rơi) |
-| 8 | **なくなる** | `なくなる` | `na-kư-na-rư` | hết sạch, mất (xăng, tiền) | ガソリンが なくなりそうだ (sắp hết xăng rồi) |
-| 9 | **丈夫な** | `じょうぶな` | `jô:-bư-na` | bền chắc, khỏe mạnh | 丈夫そうな カバン (chiếc cặp trông có vẻ bền) |
-| 10 | **変な** | `へんな` | `hên-na` | kỳ lạ, bất thường | 変な 音（おと）が する (có tiếng động lạ) |
-| 11 | **幸せな** | `しあわせな` | `shi-a-wa-sê-na` | hạnh phúc | 幸せそうに 笑（わら）う (cười trông rất hạnh phúc) |
-| 12 | **今にも** | `いまにも` | `i-ma-ni-mô` | ngay lúc này, sắp sửa đến nơi | 今にも 泣（な）き出しそうだ (trông như sắp bật khóc đến nơi) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **増える** | `ふえる` | tăng lên (tự động từ) | 輸出（ゆしゅつ）が 増える (xuất khẩu tăng lên) |
+| 2 | **減る** | `へる` | giảm xuống (tự động từ) | 人口（じんこう）が 減る (dân số giảm xuống) |
+| 3 | **上がる** | `あがる` | tăng lên (giá cả) | 値段（ねだん）が 上がる (giá cả tăng lên) |
+| 4 | **下がる** | `さがる` | giảm xuống (giá, nhiệt độ) | 熱（ねつ）が 下がる (hạ sốt) |
+| 5 | **切れる** | `きれる` | bị đứt (dây), hết hạn/hết pin | ひもが 切れそうだ (dây sắp đứt rồi) |
+| 6 | **取れる** | `とれる` | bị tuột, rơi ra (cúc áo) | ボタンが 取れそうだ (cúc áo sắp tuột) |
+| 7 | **落ちる** | `おちる` | bị rơi, rụng | 荷物が 落ちそうだ (hành lý sắp rơi) |
+| 8 | **なくなる** | `なくなる` | hết sạch, mất (xăng, tiền) | ガソリンが なくなりそうだ (sắp hết xăng rồi) |
+| 9 | **丈夫な** | `じょうぶな` | bền chắc, khỏe mạnh | 丈夫そうな カバン (chiếc cặp trông có vẻ bền) |
+| 10 | **変な** | `へんな` | kỳ lạ, bất thường | 変な 音（おと）が する (có tiếng động lạ) |
+| 11 | **幸せな** | `しあわせな` | hạnh phúc | 幸せそうに 笑（わら）う (cười trông rất hạnh phúc) |
+| 12 | **今にも** | `いまにも` | ngay lúc này, sắp sửa đến nơi | 今にも 泣（な）き出しそうだ (trông như sắp bật khóc đến nơi) |
 
 ### 2.2. Kanji mục tiêu N4 (4 chữ)
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
+| Kanji | Hán Việt | Âm On | Âm Kun | Nghĩa & Từ ghép N4 |
 | :---: | :---: | :--- | :--- | :--- |
-| **増** | `zô: / phư-ê-rư` | `ぞう` | `ふ.える, ふ.やす` | Tăng — 増える（ふえる: tăng lên）, 増加（ぞうか: sự gia tăng） |
-| **減** | `gên / hê-rư` | `げん` | `へ.る, へ.らす` | Giảm — 減る（へる: giảm xuống）, 減らす（へらす: làm giảm） |
-| **落** | `ra-kư / ô-chi-rư` | `らく` | `お.ちる, お.とす` | Rơi — 落ちる（おちる: rơi xuống）, 落とす（おとす: đánh rơi） |
-| **幸** | `kô: / sa-i-wa-i` | `こう` | `さいわ.い, しあわ.せ` | Hạnh phúc — 幸せ（しあわせ: hạnh phúc）, 幸福（こうふく: hạnh phúc） |
+| **増** | **TĂNG** | `ぞう` | `ふ.える, ふ.やす` | Tăng — 増える（ふえる: tăng lên）, 増加（ぞうか: sự gia tăng） |
+| **減** | **GIẢM** | `げん` | `へ.る, へ.らす` | Giảm — 減る（へる: giảm xuống）, 減らす（へらす: làm giảm） |
+| **落** | **LẠC** | `らく` | `お.ちる, お.とす` | Rơi — 落ちる（おちる: rơi xuống）, 落とす（おとす: đánh rơi） |
+| **幸** | **HẠNH** | `こう` | `さいわ.い, しあわ.せ` | Hạnh phúc — 幸せ（しあわせ: hạnh phúc）, 幸福（こうふく: hạnh phúc） |
 
 ---
 

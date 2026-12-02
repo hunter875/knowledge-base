@@ -500,7 +500,7 @@ B：「ええ、おねがいします。」
 
 # PHẦN 3: NGHE HIỂU (聴解 — 24 câu · 30 phút)
 
-> 🎧 **Audio Nghe hiểu MP3 Full 24 câu (Giọng Nhật Nam/Nữ):** [▶️ Mở file Audio de-thi-thu-n5-so-03.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-03.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
+> 🎧 **Audio Nghe hiểu MP3 Full 24 câu (AI TTS edge-tts giọng Nam/Nữ — luyện tập offline; đối chiếu thêm Audio bản ngữ từ JLPT Official Workbook):** [▶️ Mở file Audio de-thi-thu-n5-so-03.mp3](../../../../assets/audio/japanese/N5/de-thi-thu-n5-so-03.mp3) *(Nghe trước — KHÔNG mở kịch bản cho tới khi chọn xong đáp án!)*
 
 ### 問題 1：Nghe đoạn hội thoại và chọn đáp án đúng nhất cho câu hỏi (Câu 63–69).
 

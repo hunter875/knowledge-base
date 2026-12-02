@@ -62,29 +62,29 @@
 
 ### A. 12 Cụm từ vựng trọng tâm Minna Bài 27
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 飼(か)います | かいます | `ka-i-ma-sư` | Nuôi (thú cưng) | 犬(いぬ)を飼(か)う (Nuôi chó) |
-| 2 | 建(た)てます | たてます | `ta-tê-ma-sư` | Xây dựng | 家(いえ)を建(た)てる (Xây nhà) |
-| 3 | 走(はし)ります | はしります | `ha-shi-ri-ma-sư` | Chạy | 公園(こうえん)を走(はし)る (Chạy bộ trong công viên) |
-| 4 | 取(と)ります | とります | `tô-ri-ma-sư` | Xin nghỉ / Lấy | 休(やす)みを取(と)る (Xin nghỉ phép) |
-| 5 | 見(み)えます | みえます | `mi-ê-ma-sư` | Nhìn thấy (tự lọt vào mắt) | 山(やま)が見(み)える (Nhìn thấy núi) |
-| 6 | 聞(き)こえます | きこえます | `ki-kô-ê-ma-sư` | Nghe thấy (tự lọt vào tai) | 音(おと)が聞(き)こえる (Nghe thấy âm thanh) |
-| 7 | できます | できます | `dê-ki-ma-sư` | Hoàn thành, xây xong | 新(あたら)しい駅(えき)ができる (Nhà ga mới được xây xong) |
-| 8 | 開(ひら)きます | ひらきます | `hi-ra-ki-ma-sư` | Mở (lớp học, hội nghị) | 教室(きょうしつ)を開(ひら)く (Mở lớp học) |
-| 9 | 声(こえ) | こえ | `kô-ê` | Giọng nói, tiếng kêu | 鳥(とり)の声(こえ) (Tiếng chim) |
-| 10 | 音(おと) | おと | `ô-tô` | Âm thanh (đồ vật, tiếng động) | ピアノの音(おと) (Tiếng đàn piano) |
-| 11 | 道具(どうぐ) | どうぐ | `dô:-gư` | Dụng cụ | 料理(りょうり)の道具(どうぐ) (Dụng cụ nấu ăn) |
-| 12 | 夢(ゆめ) | ゆめ | `yư-mê` | Giấc mơ, ước mơ | 将来(しょうらい)の夢(ゆめ) (Ước mơ tương lai) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 飼(か)います | かいます | Nuôi (thú cưng) | 犬(いぬ)を飼(か)う (Nuôi chó) |
+| 2 | 建(た)てます | たてます | Xây dựng | 家(いえ)を建(た)てる (Xây nhà) |
+| 3 | 走(はし)ります | はしります | Chạy | 公園(こうえん)を走(はし)る (Chạy bộ trong công viên) |
+| 4 | 取(と)ります | とります | Xin nghỉ / Lấy | 休(やす)みを取(と)る (Xin nghỉ phép) |
+| 5 | 見(み)えます | みえます | Nhìn thấy (tự lọt vào mắt) | 山(やま)が見(み)える (Nhìn thấy núi) |
+| 6 | 聞(き)こえます | きこえます | Nghe thấy (tự lọt vào tai) | 音(おと)が聞(き)こえる (Nghe thấy âm thanh) |
+| 7 | できます | できます | Hoàn thành, xây xong | 新(あたら)しい駅(えき)ができる (Nhà ga mới được xây xong) |
+| 8 | 開(ひら)きます | ひらきます | Mở (lớp học, hội nghị) | 教室(きょうしつ)を開(ひら)く (Mở lớp học) |
+| 9 | 声(こえ) | こえ | Giọng nói, tiếng kêu | 鳥(とり)の声(こえ) (Tiếng chim) |
+| 10 | 音(おと) | おと | Âm thanh (đồ vật, tiếng động) | ピアノの音(おと) (Tiếng đàn piano) |
+| 11 | 道具(どうぐ) | どうぐ | Dụng cụ | 料理(りょうり)の道具(どうぐ) (Dụng cụ nấu ăn) |
+| 12 | 夢(ゆめ) | ゆめ | Giấc mơ, ước mơ | 将来(しょうらい)の夢(ゆめ) (Ước mơ tương lai) |
 
 ### B. 4 Kanji N4 mục tiêu hôm nay
 
-| Kanji | Phiên âm Việt | Âm On | Âm Kun | Từ ghép thông dụng |
+| Kanji | Hán Việt | Âm On | Âm Kun | Từ ghép thông dụng |
 | :---: | :---: | :--- | :--- | :--- |
-| **建** | `kên / ta-tê-rư` | ケン | た(てる)・た(つ) | 建物(たてもの) (tòa nhà), 建(た)てる (xây dựng) |
-| **走** | `sô: / ha-shi-rư` | ソウ | はし(る) | 走(はし)る (chạy), 競争(きょうそう) (cạnh tranh) |
-| **声** | `sê: / kô-ê` | セイ | こえ | 声(こえ) (giọng nói), 大声(おおごえ) (giọng to) |
-| **音** | `ôn / ô-tô` | オン | おと・ね | 音楽(おんがく) (âm nhạc), 音(おと) (âm thanh), 発音(はつおん) (phát âm) |
+| **建** | **KIẾN** | ケン | た(てる)・た(つ) | 建物(たてもの) (tòa nhà), 建(た)てる (xây dựng) |
+| **走** | **TẨU** | ソウ | はし(る) | 走(はし)る (chạy), 競争(きょうそう) (cạnh tranh) |
+| **声** | **THANH** | セイ | こえ | 声(こえ) (giọng nói), 大声(おおごえ) (giọng to) |
+| **音** | **ÂM** | オン | おと・ね | 音楽(おんがく) (âm nhạc), 音(おと) (âm thanh), 発音(はつおん) (phát âm) |
 
 ---
 

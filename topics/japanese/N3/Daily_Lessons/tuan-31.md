@@ -75,41 +75,41 @@ Gần đây, tôi cũng mắc một sai lầm lớn trong công việc và có l
 
 ---
 
-## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu — Dùng Phiên âm Việt (45p)
+## Bước 2: Từ vựng theo Cụm (Chunking) & Kanji mục tiêu  (45p)
 
 ### A. 16 từ & cụm từ trọng tâm Tuần 31 (*Tango N3* + *Try! N3* Ch.11)
 
-| STT | Từ vựng | Cách đọc | Phiên âm Việt | Nghĩa | Cụm / Ví dụ |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | 挑戦する | ちょうせんする | chô:-sên sư-rư | Thử thách, thách thức | 新しい仕事に挑戦する (thử sức công việc mới) |
-| 2 | 不安 | ふあん | fư-an | Bất an, lo lắng | 将来に不安を感じる (cảm thấy bất an về tương lai) |
-| 3 | むしろ | むしろ | mư-shi-rô | Đúng hơn là, thà rằng | むしろ逆の効果がある (đúng hơn là có tác dụng ngược) |
-| 4 | 分析する | ぶんせきする | bưn-sê-ki sư-rư | Phân tích | データを分析する (phân tích dữ liệu) |
-| 5 | 落ち込む | おちこむ | ô-chi-kô-mư | Chán nản, suy sụp | 失敗して落ち込む (thất bại nên chán nản) |
-| 6 | 責める | せめる | sê-mê-rư | Trách móc, đổ lỗi | 自分を責める (tự trách bản thân) |
-| 7 | 状況 | じょうきょう | jô:-kyô: | Tình hình, hoàn cảnh | 状況が変わる (tình hình thay đổi) |
-| 8 | 切り替える | きりかえる | ki-ri-ka-ê-rư | Chuyển đổi (tâm trạng/chế độ) | 気持ちを切り替える (xốc lại/chuyển đổi tâm trạng) |
-| 9 | 自信 | じしん | ji-shin | Sự tự tin | 自信を失う (đánh mất sự tự tin) |
-| 10 | 失う | うしなう | ư-shi-na-ư | Đánh mất | 信用を失う (đánh mất uy tín) |
-| 11 | 励ます | はげます | ha-gê-ma-sư | Động viên, khích lệ | 友達を励ます (động viên bạn bè) |
-| 12 | 成長する | せいちょうする | sê:-chô: sư-rư | Trưởng thành, phát triển | 大きく成長する (trưởng thành vượt bậc) |
-| 13 | 完璧 | かんぺき | kan-pê-ki | Hoàn hảo | 完璧を求める (đòi hỏi sự hoàn hảo) |
-| 14 | 踏み出す | ふみだす | fư-mi-đa-sư | Bước ra (bước đầu tiên) | 第一歩を踏み出す (bước ra bước đầu tiên) |
-| 15 | 勇気 | ゆうき | yư:-ki | Dũng khí, lòng dũng cảm | 勇気を出して言う (lấy hết can đảm để nói) |
-| 16 | あきらめる | あきらめる | a-ki-ra-mê-rư | Từ bỏ, bỏ cuộc | 最後まであきらめない (không bỏ cuộc đến phút cuối) |
+| STT | Từ vựng | Cách đọc | Nghĩa | Cụm / Ví dụ |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 挑戦する | ちょうせんする | Thử thách, thách thức | 新しい仕事に挑戦する (thử sức công việc mới) |
+| 2 | 不安 | ふあん | Bất an, lo lắng | 将来に不安を感じる (cảm thấy bất an về tương lai) |
+| 3 | むしろ | むしろ | Đúng hơn là, thà rằng | むしろ逆の効果がある (đúng hơn là có tác dụng ngược) |
+| 4 | 分析する | ぶんせきする | Phân tích | データを分析する (phân tích dữ liệu) |
+| 5 | 落ち込む | おちこむ | Chán nản, suy sụp | 失敗して落ち込む (thất bại nên chán nản) |
+| 6 | 責める | せめる | Trách móc, đổ lỗi | 自分を責める (tự trách bản thân) |
+| 7 | 状況 | じょうきょう | Tình hình, hoàn cảnh | 状況が変わる (tình hình thay đổi) |
+| 8 | 切り替える | きりかえる | Chuyển đổi (tâm trạng/chế độ) | 気持ちを切り替える (xốc lại/chuyển đổi tâm trạng) |
+| 9 | 自信 | じしん | Sự tự tin | 自信を失う (đánh mất sự tự tin) |
+| 10 | 失う | うしなう | Đánh mất | 信用を失う (đánh mất uy tín) |
+| 11 | 励ます | はげます | Động viên, khích lệ | 友達を励ます (động viên bạn bè) |
+| 12 | 成長する | せいちょうする | Trưởng thành, phát triển | 大きく成長する (trưởng thành vượt bậc) |
+| 13 | 完璧 | かんぺき | Hoàn hảo | 完璧を求める (đòi hỏi sự hoàn hảo) |
+| 14 | 踏み出す | ふみだす | Bước ra (bước đầu tiên) | 第一歩を踏み出す (bước ra bước đầu tiên) |
+| 15 | 勇気 | ゆうき | Dũng khí, lòng dũng cảm | 勇気を出して言う (lấy hết can đảm để nói) |
+| 16 | あきらめる | あきらめる | Từ bỏ, bỏ cuộc | 最後まであきらめない (không bỏ cuộc đến phút cuối) |
 
 ### B. 8 Kanji mục tiêu Tuần 31
 
-| Kanji | Âm On | Âm Kun | Phiên âm Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
+| Kanji | Âm On | Âm Kun | Hán Việt | Nghĩa cốt lõi | Từ ghép hay gặp |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **挑** | チョウ | いどむ | chô: / i-đô-mư | Thách thức | 挑戦 (chô:-sên) |
-| **戦** | セン | たたかう | sên / ta-ta-ka-ư | Chiến đấu, thi đấu | 挑戦 (chô:-sên), 戦争 (sên-sô:) |
-| **析** | セキ | — | sê-ki | Phân tích, tách ra | 分析 (bưn-sê-ki) |
-| **責** | セキ | せめる | sê-ki / sê-mê-rư | Trách nhiệm, trách móc | 責任 (sê-ki-nin), 責める (sê-mê-rư) |
-| **況** | キョウ | — | kyô: | Tình trạng, hoàn cảnh | 状況 (jô:-kyô:), 不況 (fư-kyô:) |
-| **失** | シツ | うしなう | shi-tsư / ư-shi-na-ư | Mất, thất bại | 失敗 (ship-pa-i), 失う (ư-shi-na-ư) |
-| **完** | カン | — | kan | Hoàn thành, trọn vẹn | 完璧 (kan-pê-ki), 完成 (kan-sê:) |
-| **勇** | ユウ | いさむ | yư: / i-sa-mư | Dũng cảm | 勇気 (yư:-ki) |
+| **挑** | チョウ | いどむ | **VẸO** | Thách thức | 挑戦 (chô:-sên) |
+| **戦** | セン | たたかう | **CHIẾN** | Chiến đấu, thi đấu | 挑戦 (chô:-sên), 戦争 (sên-sô:) |
+| **析** | セキ | — | **TÍCH** | Phân tích, tách ra | 分析 (bưn-sê-ki) |
+| **責** | セキ | せめる | **TRÁCH** | Trách nhiệm, trách móc | 責任 (sê-ki-nin), 責める (sê-mê-rư) |
+| **況** | キョウ | — | **HUỐNG** | Tình trạng, hoàn cảnh | 状況 (jô:-kyô:), 不況 (fư-kyô:) |
+| **失** | シツ | うしなう | **THẤT** | Mất, thất bại | 失敗 (ship-pa-i), 失う (ư-shi-na-ư) |
+| **完** | カン | — | **HOÀN** | Hoàn thành, trọn vẹn | 完璧 (kan-pê-ki), 完成 (kan-sê:) |
+| **勇** | ユウ | いさむ | **DŨNG** | Dũng cảm | 勇気 (yư:-ki) |
 
 ---
 

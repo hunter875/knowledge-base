@@ -74,26 +74,26 @@
 
 ### 2.1. 18 mẫu câu & tín hiệu "ăn điểm tuyệt đối" cho Dạng 3 & Dạng 4
 
-| STT | Cụm từ / Mẫu câu | Cách đọc | Phiên âm Việt | Dùng cho Dạng & Sắc thái chuẩn |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | **要するに / つまり** | `ようするに / つまり` | `yô:-sư-rư ni / tsư-ma-ri` | **Dạng 3:** Nói tóm lại là... (ngay sau đây là ĐÁP ÁN!) |
-| 2 | **～と言われているが、実は…** | `～といわれているが、じつは` | `tô i-wa-rê-tê i-rư ga, ji-tsư wa` | **Dạng 3:** Người ta hay nói ~, nhưng thực ra... (đảo ý!) |
-| 3 | **～ではなく、～だ** | `～ではなく、～だ` | `dê wa na-kư, ... da` | **Dạng 3:** Không phải A, mà là B (chốt vế B) |
-| 4 | **～にこそおすすめ** | `～にこそおすすめ` | `ni kô-sô ô-sư-sư-mê` | **Dạng 3:** Chính người ~ mới càng nên dùng/đọc |
-| 5 | **～ていただけませんか** | `～ていただけませんか` | `tê i-ta-da-kê-ma-sên ka` | **Dạng 4:** Nhờ cấp trên / người lạ làm giúp (lịch sự cao) |
-| 6 | **～てもらえませんか** | `～てもらえませんか` | `tê mô-ra-ê-ma-sên ka` | **Dạng 4:** Nhờ bạn bè / đồng nghiệp làm giúp |
-| 7 | **～てもよろしいでしょうか** | `～てもよろしいでしょうか` | `tê mô yô-rô-shi-i dê-shô:-ka` | **Dạng 4:** Xin phép cấp trên / người lạ cho **MÌNH** làm |
-| 8 | **～させていただきたいんですが** | `～させていただきたいんですが` | `sa-sê-tê i-ta-da-ki-ta-i n dê-sư ga` | **Dạng 4:** Tôi xin phép được làm ~ (công sở, lịch sự cao) |
-| 9 | **～んですが…（bỏ lửng）** | `～んですが` | `n dê-sư ga` | **Dạng 4:** Trình bày hoàn cảnh để nhờ ngầm cực tự nhiên |
-| 10 | **お先に失礼します** | `おさきにしつれいします` | `ô-sa-ki ni shi-tsư-rê: shi-ma-sư` | **Dạng 4:** Xin phép về trước (nói với đồng nghiệp/sếp) |
-| 11 | **お疲れ様でした** | `おつかれさまでした` | `ô-tsư-ka-rê-sa-ma dê-shi-ta` | **Dạng 4:** Chào người cùng công ty khi xong việc |
-| 12 | **お邪魔します** | `おじゃまします` | `ô-ja-ma shi-ma-sư` | **Dạng 4:** Xin phép vào nhà / phòng người khác |
-| 13 | **お待たせしました** | `おまたせしました` | `ô-ma-ta-sê shi-ma-shi-ta` | **Dạng 4:** Xin lỗi đã để anh/chị phải chờ lâu |
-| 14 | **恐れ入りますが** | `おそれいりますが` | `ô-sô-rê-i-ri-ma-sư ga` | **Dạng 4:** Xin lỗi làm phiền (mở đầu câu nhờ người lạ/khách) |
-| 15 | **ちょっとよろしいでしょうか** | `ちょっとよろしいでしょうか` | `chôt-tô yô-rô-shi-i dê-shô:-ka` | **Dạng 4:** Anh/chị có rảnh một chút không ạ? (gọi sếp) |
-| 16 | **あいにく～まして** | `あいにく～まして` | `a-i-ni-kư ... ma-shi-tê` | **Dạng 4:** Tiếc là / thật không may... (từ chối lịch sự) |
-| 17 | **せっかくですが** | `せっかくですが` | `sêk-ka-kư dê-sư ga` | **Dạng 4:** Đã cất công mời/đề nghị nhưng... (từ chối khéo) |
-| 18 | **お気になさらないでください** | `おきになさらないでください` | `ô-ki ni na-sa-ra-na-i dê kư-da-sa-i` | **Dạng 4:** Anh/chị đừng để tâm nhé (đáp lại lời xin lỗi) |
+| STT | Cụm từ / Mẫu câu | Cách đọc | Dùng cho Dạng & Sắc thái chuẩn |
+| :---: | :--- | :--- | :--- |
+| 1 | **要するに / つまり** | `ようするに / つまり` | **Dạng 3:** Nói tóm lại là... (ngay sau đây là ĐÁP ÁN!) |
+| 2 | **～と言われているが、実は…** | `～といわれているが、じつは` | **Dạng 3:** Người ta hay nói ~, nhưng thực ra... (đảo ý!) |
+| 3 | **～ではなく、～だ** | `～ではなく、～だ` | **Dạng 3:** Không phải A, mà là B (chốt vế B) |
+| 4 | **～にこそおすすめ** | `～にこそおすすめ` | **Dạng 3:** Chính người ~ mới càng nên dùng/đọc |
+| 5 | **～ていただけませんか** | `～ていただけませんか` | **Dạng 4:** Nhờ cấp trên / người lạ làm giúp (lịch sự cao) |
+| 6 | **～てもらえませんか** | `～てもらえませんか` | **Dạng 4:** Nhờ bạn bè / đồng nghiệp làm giúp |
+| 7 | **～てもよろしいでしょうか** | `～てもよろしいでしょうか` | **Dạng 4:** Xin phép cấp trên / người lạ cho **MÌNH** làm |
+| 8 | **～させていただきたいんですが** | `～させていただきたいんですが` | **Dạng 4:** Tôi xin phép được làm ~ (công sở, lịch sự cao) |
+| 9 | **～んですが…（bỏ lửng）** | `～んですが` | **Dạng 4:** Trình bày hoàn cảnh để nhờ ngầm cực tự nhiên |
+| 10 | **お先に失礼します** | `おさきにしつれいします` | **Dạng 4:** Xin phép về trước (nói với đồng nghiệp/sếp) |
+| 11 | **お疲れ様でした** | `おつかれさまでした` | **Dạng 4:** Chào người cùng công ty khi xong việc |
+| 12 | **お邪魔します** | `おじゃまします` | **Dạng 4:** Xin phép vào nhà / phòng người khác |
+| 13 | **お待たせしました** | `おまたせしました` | **Dạng 4:** Xin lỗi đã để anh/chị phải chờ lâu |
+| 14 | **恐れ入りますが** | `おそれいりますが` | **Dạng 4:** Xin lỗi làm phiền (mở đầu câu nhờ người lạ/khách) |
+| 15 | **ちょっとよろしいでしょうか** | `ちょっとよろしいでしょうか` | **Dạng 4:** Anh/chị có rảnh một chút không ạ? (gọi sếp) |
+| 16 | **あいにく～まして** | `あいにく～まして` | **Dạng 4:** Tiếc là / thật không may... (từ chối lịch sự) |
+| 17 | **せっかくですが** | `せっかくですが` | **Dạng 4:** Đã cất công mời/đề nghị nhưng... (từ chối khéo) |
+| 18 | **お気になさらないでください** | `おきになさらないでください` | **Dạng 4:** Anh/chị đừng để tâm nhé (đáp lại lời xin lỗi) |
 
 ### 2.2. Chiến thuật vàng cho Dạng 3 & Dạng 4
 
