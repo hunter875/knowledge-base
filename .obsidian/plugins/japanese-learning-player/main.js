@@ -748,28 +748,69 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
     const shell = container.createDiv({ cls: "jlp-player-shell" });
     const top = shell.createDiv({ cls: "jlp-topbar" });
     const topRow = top.createDiv({ cls: "jlp-topbar-row" });
-    const menuBtn = topRow.createEl("button", { text: "\u2630", cls: "jlp-icon-btn", title: "Danh s\xE1ch b\xE0i" });
+    const menuBtn = topRow.createEl("button", { text: "\u2630", cls: "jlp-top-btn", title: "Danh s\xE1ch b\xE0i" });
     menuBtn.onclick = async () => {
       await this.plugin.persistProgress();
       this.mode = "HOME";
       this.render();
     };
+    const shortLesson = lesson.meta.title.replace(/\s*—\s*/g, " ");
     const titleBox = topRow.createDiv({ cls: "jlp-title-box" });
-    titleBox.createDiv({ text: lesson.meta.title, cls: "jlp-lesson-sub" });
-    titleBox.createDiv({
-      text: `B\u01B0\u1EDBc ${sess.stepIndex + 1} / ${total} \xB7 ${ACTIVITY_LABELS[step.type] ?? step.type}`,
-      cls: "jlp-step-meta"
+    titleBox.createSpan({
+      text: `${shortLesson} \xB7 ${sess.stepIndex + 1}/${total}`,
+      cls: "jlp-top-title"
     });
-    this.timerBadgeEl = topRow.createDiv({
-      text: sess.isPaused ? "\u23F8 T\u1EA1m d\u1EEBng" : `\u23F1 ${formatTime(sess.activeStudySec)}`,
+    this.timerBadgeEl = topRow.createSpan({
+      text: sess.isPaused ? "\u23F8" : `\u23F1 ${formatTime(sess.activeStudySec)}`,
       cls: "jlp-timer-badge"
     });
+    const pauseBtn = topRow.createEl("button", {
+      text: sess.isPaused ? "\u25B6" : "\u23F8",
+      cls: "jlp-top-btn",
+      title: sess.isPaused ? "Ti\u1EBFp t\u1EE5c t\xEDnh gi\u1EDD" : "T\u1EA1m d\u1EEBng"
+    });
+    pauseBtn.onclick = async () => {
+      sess.isPaused = !sess.isPaused;
+      pauseBtn.setText(sess.isPaused ? "\u25B6" : "\u23F8");
+      pauseBtn.setAttribute("title", sess.isPaused ? "Ti\u1EBFp t\u1EE5c t\xEDnh gi\u1EDD" : "T\u1EA1m d\u1EEBng");
+      if (this.timerBadgeEl) {
+        this.timerBadgeEl.setText(
+          sess.isPaused ? "\u23F8" : `\u23F1 ${formatTime(sess.activeStudySec)}`
+        );
+      }
+      await this.plugin.persistProgress();
+    };
+    const flagBtn = topRow.createEl("button", {
+      text: "\u{1F516}",
+      cls: `jlp-top-btn ${isFlagged ? "is-flagged" : ""}`,
+      title: "\u0110\xE1nh d\u1EA5u c\u1EA7n \xF4n l\u1EA1i"
+    });
+    flagBtn.onclick = async () => {
+      const nowFlagged = this.plugin.progress.toggleFlagStep(step.id);
+      flagBtn.toggleClass("is-flagged", nowFlagged);
+      await this.plugin.persistProgress();
+      new import_obsidian.Notice(nowFlagged ? "\u0110\xE3 \u0111\xE1nh d\u1EA5u b\u01B0\u1EDBc n\xE0y c\u1EA7n \xF4n l\u1EA1i." : "\u0110\xE3 b\u1ECF \u0111\xE1nh d\u1EA5u \xF4n l\u1EA1i.");
+    };
+    const srcBtn = topRow.createEl("button", {
+      text: "\u{1F4C4}",
+      cls: "jlp-top-btn",
+      title: "M\u1EDF file Markdown g\u1ED1c"
+    });
+    srcBtn.onclick = async () => {
+      await this.plugin.persistProgress();
+      await this.app.workspace.openLinkText(lesson.meta.sourcePath, "", true);
+    };
     const barTrack = top.createDiv({ cls: "jlp-progress-track" });
     const barFill = barTrack.createDiv({ cls: "jlp-progress-fill" });
     barFill.style.width = `${pct}%`;
     const stage = shell.createDiv({ cls: "jlp-stage" });
     stage.scrollTop = 0;
     const card = stage.createDiv({ cls: "jlp-card jlp-step-card" });
+    const badgeRow = card.createDiv({ cls: "jlp-step-kicker-row" });
+    badgeRow.createSpan({
+      text: `B\u01B0\u1EDBc ${sess.stepIndex + 1}/${total} \xB7 ${ACTIVITY_LABELS[step.type] ?? step.type}`,
+      cls: "jlp-kicker"
+    });
     card.createEl("h3", { text: step.title, cls: "jlp-step-heading" });
     if (step.isBreak) {
       this.renderBreakStage(card, step, async () => {
@@ -827,7 +868,7 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
       );
     }
     const nav = shell.createDiv({ cls: "jlp-bottombar" });
-    const prevBtn = nav.createEl("button", { text: "\u2190 Quay l\u1EA1i", cls: "jlp-btn jlp-btn-ghost" });
+    const prevBtn = nav.createEl("button", { text: "\u2190 Tr\u01B0\u1EDBc", cls: "jlp-btn jlp-btn-ghost jlp-btn-prev" });
     prevBtn.disabled = sess.stepIndex === 0;
     prevBtn.onclick = async () => {
       if (sess.stepIndex > 0) {
@@ -836,43 +877,6 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
         await this.plugin.persistProgress();
         this.render();
       }
-    };
-    const pauseBtn = nav.createEl("button", {
-      text: sess.isPaused ? "\u25B6" : "\u23F8",
-      cls: "jlp-icon-btn",
-      title: sess.isPaused ? "Ti\u1EBFp t\u1EE5c t\xEDnh gi\u1EDD" : "T\u1EA1m d\u1EEBng"
-    });
-    pauseBtn.onclick = async () => {
-      sess.isPaused = !sess.isPaused;
-      pauseBtn.setText(sess.isPaused ? "\u25B6" : "\u23F8");
-      pauseBtn.setAttribute("title", sess.isPaused ? "Ti\u1EBFp t\u1EE5c t\xEDnh gi\u1EDD" : "T\u1EA1m d\u1EEBng");
-      if (this.timerBadgeEl) {
-        this.timerBadgeEl.setText(
-          sess.isPaused ? "\u23F8 T\u1EA1m d\u1EEBng" : `\u23F1 ${formatTime(sess.activeStudySec)}`
-        );
-      }
-      await this.plugin.persistProgress();
-    };
-    const flagBtn = nav.createEl("button", {
-      text: isFlagged ? "\u{1F516} \u0110\xE3 \u0111\xE1nh d\u1EA5u" : "\u{1F516}",
-      cls: `jlp-icon-btn ${isFlagged ? "is-flagged" : ""}`,
-      title: "\u0110\xE1nh d\u1EA5u c\u1EA7n \xF4n l\u1EA1i"
-    });
-    flagBtn.onclick = async () => {
-      const nowFlagged = this.plugin.progress.toggleFlagStep(step.id);
-      flagBtn.setText(nowFlagged ? "\u{1F516} \u0110\xE3 \u0111\xE1nh d\u1EA5u" : "\u{1F516}");
-      flagBtn.toggleClass("is-flagged", nowFlagged);
-      await this.plugin.persistProgress();
-      new import_obsidian.Notice(nowFlagged ? "\u0110\xE3 \u0111\xE1nh d\u1EA5u b\u01B0\u1EDBc n\xE0y c\u1EA7n \xF4n l\u1EA1i." : "\u0110\xE3 b\u1ECF \u0111\xE1nh d\u1EA5u \xF4n l\u1EA1i.");
-    };
-    const srcBtn = nav.createEl("button", {
-      text: "\u{1F4C4}",
-      cls: "jlp-icon-btn",
-      title: "M\u1EDF file Markdown g\u1ED1c"
-    });
-    srcBtn.onclick = async () => {
-      await this.plugin.persistProgress();
-      await this.app.workspace.openLinkText(lesson.meta.sourcePath, "", true);
     };
     const isLast = sess.stepIndex === total - 1;
     const nextBtn = nav.createEl("button", {

@@ -2,12 +2,14 @@
 
 .jlp-root {
   height: 100%;
+  max-height: 100%;
   display: flex;
   flex-direction: column;
   padding: 0 !important;
-  overflow: hidden;
+  overflow: hidden !important;
   background: var(--background-primary);
   color: var(--text-normal);
+  box-sizing: border-box;
 }
 
 .jlp-home {
@@ -127,15 +129,16 @@
 
 /* --- SESSION PLAYER SHELL --- */
 .jlp-player-shell {
+  flex: 1 1 0;
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  height: 100%;
   width: 100%;
+  overflow: hidden;
 }
 
 .jlp-topbar {
   flex-shrink: 0;
-  padding: 10px 14px 8px;
   background: var(--background-secondary);
   border-bottom: 1px solid var(--background-modifier-border);
 }
@@ -143,40 +146,58 @@
 .jlp-topbar-row {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-bottom: 8px;
+  gap: 5px;
+  padding: 5px 8px;
+  min-height: 36px;
 }
 
 .jlp-title-box {
   flex: 1;
   min-width: 0;
+  overflow: hidden;
 }
 
-.jlp-lesson-sub {
-  font-size: 0.8rem;
-  color: var(--text-muted);
+.jlp-top-title {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-.jlp-step-meta {
-  font-size: 0.92rem;
-  font-weight: 700;
+.jlp-top-btn {
+  padding: 4px 7px;
+  min-height: 30px;
+  min-width: 30px;
+  font-size: 0.85rem;
+  border-radius: 7px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  cursor: pointer;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.jlp-top-btn.is-flagged {
+  border-color: var(--interactive-accent);
+  background: rgba(99, 102, 241, 0.2);
 }
 
 .jlp-timer-badge {
-  font-size: 0.82rem;
+  font-size: 0.76rem;
   font-weight: 600;
-  padding: 4px 8px;
-  border-radius: 8px;
+  padding: 3px 6px;
+  border-radius: 6px;
   background: var(--background-primary);
   border: 1px solid var(--background-modifier-border);
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
 }
 
 .jlp-progress-track {
-  height: 6px;
-  border-radius: 999px;
+  height: 3px;
   background: var(--background-modifier-border);
   overflow: hidden;
 }
@@ -188,19 +209,27 @@
 }
 
 .jlp-stage {
-  flex: 1;
+  flex: 1 1 0;
+  min-height: 0;
   overflow-y: auto;
-  padding: 14px;
+  -webkit-overflow-scrolling: touch;
+  padding: 10px 10px 20px;
 }
 
 .jlp-step-card {
   max-width: 780px;
-  margin: 0 auto 20px;
+  margin: 0 auto 12px;
+  padding: 14px;
+}
+
+.jlp-step-kicker-row {
+  margin-bottom: 4px;
 }
 
 .jlp-step-heading {
-  margin: 0 0 12px;
-  font-size: 1.15rem;
+  margin: 0 0 10px;
+  font-size: 1.08rem;
+  line-height: 1.35;
 }
 
 /* Audio Deck */
@@ -321,24 +350,35 @@
   margin-top: 14px;
 }
 
-/* Sticky Bottom Bar */
+/* Clean 2-Button Bottom Bar — lifted cleanly above Obsidian Mobile navbar */
 .jlp-bottombar {
   flex-shrink: 0;
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 12px;
+  gap: 10px;
+  padding: 8px 12px calc(env(safe-area-inset-bottom, 0px) + 10px);
   background: var(--background-secondary);
   border-top: 1px solid var(--background-modifier-border);
+  z-index: 10;
+}
+
+body.is-mobile .jlp-bottombar {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
 }
 
 .jlp-btn {
   padding: 10px 14px;
-  border-radius: 10px;
+  border-radius: 12px;
   font-weight: 600;
   cursor: pointer;
   border: 1px solid transparent;
-  min-height: 42px;
+  min-height: 44px;
+  font-size: 0.92rem;
+}
+
+.jlp-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
 }
 
 .jlp-btn-primary {
@@ -359,7 +399,7 @@
 }
 
 .jlp-btn-ghost {
-  background: transparent;
+  background: var(--background-primary);
   border-color: var(--background-modifier-border);
   color: var(--text-normal);
 }
@@ -368,18 +408,31 @@
   width: 100%;
 }
 
-.jlp-btn-next {
-  margin-left: auto;
-  min-width: 120px;
+.jlp-btn-prev {
+  flex: 1;
 }
 
-.jlp-icon-btn {
-  padding: 8px 10px;
-  border-radius: 8px;
-  border: 1px solid var(--background-modifier-border);
-  background: var(--background-primary);
-  cursor: pointer;
-  min-height: 40px;
+.jlp-btn-next {
+  flex: 2;
+}
+
+/* Landscape Mode on phones (max-height <= 520px):
+   Unlock fixed chrome so 100% of screen height scrolls naturally for reading! */
+@media (max-height: 520px) {
+  .jlp-player-shell {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .jlp-stage {
+    flex: none;
+    overflow: visible;
+    padding: 8px 10px 10px;
+  }
+
+  .jlp-bottombar {
+    padding: 8px 10px 16px;
+  }
 }
 
 .jlp-icon-btn.is-flagged {

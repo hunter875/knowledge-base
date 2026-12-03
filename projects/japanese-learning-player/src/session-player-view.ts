@@ -305,28 +305,67 @@ export class SessionPlayerView extends ItemView {
 
     const shell = container.createDiv({ cls: "jlp-player-shell" });
 
-    // --- STICKY TOP BAR ---
+    // --- SLIM SINGLE-ROW TOP BAR ---
     const top = shell.createDiv({ cls: "jlp-topbar" });
     const topRow = top.createDiv({ cls: "jlp-topbar-row" });
 
-    const menuBtn = topRow.createEl("button", { text: "☰", cls: "jlp-icon-btn", title: "Danh sách bài" });
+    const menuBtn = topRow.createEl("button", { text: "☰", cls: "jlp-top-btn", title: "Danh sách bài" });
     menuBtn.onclick = async () => {
       await this.plugin.persistProgress();
       this.mode = "HOME";
       this.render();
     };
 
+    const shortLesson = lesson.meta.title.replace(/\s*—\s*/g, " ");
     const titleBox = topRow.createDiv({ cls: "jlp-title-box" });
-    titleBox.createDiv({ text: lesson.meta.title, cls: "jlp-lesson-sub" });
-    titleBox.createDiv({
-      text: `Bước ${sess.stepIndex + 1} / ${total} · ${ACTIVITY_LABELS[step.type] ?? step.type}`,
-      cls: "jlp-step-meta",
+    titleBox.createSpan({
+      text: `${shortLesson} · ${sess.stepIndex + 1}/${total}`,
+      cls: "jlp-top-title",
     });
 
-    this.timerBadgeEl = topRow.createDiv({
-      text: sess.isPaused ? "⏸ Tạm dừng" : `⏱ ${formatTime(sess.activeStudySec)}`,
+    this.timerBadgeEl = topRow.createSpan({
+      text: sess.isPaused ? "⏸" : `⏱ ${formatTime(sess.activeStudySec)}`,
       cls: "jlp-timer-badge",
     });
+
+    const pauseBtn = topRow.createEl("button", {
+      text: sess.isPaused ? "▶" : "⏸",
+      cls: "jlp-top-btn",
+      title: sess.isPaused ? "Tiếp tục tính giờ" : "Tạm dừng",
+    });
+    pauseBtn.onclick = async () => {
+      sess.isPaused = !sess.isPaused;
+      pauseBtn.setText(sess.isPaused ? "▶" : "⏸");
+      pauseBtn.setAttribute("title", sess.isPaused ? "Tiếp tục tính giờ" : "Tạm dừng");
+      if (this.timerBadgeEl) {
+        this.timerBadgeEl.setText(
+          sess.isPaused ? "⏸" : `⏱ ${formatTime(sess.activeStudySec)}`
+        );
+      }
+      await this.plugin.persistProgress();
+    };
+
+    const flagBtn = topRow.createEl("button", {
+      text: "🔖",
+      cls: `jlp-top-btn ${isFlagged ? "is-flagged" : ""}`,
+      title: "Đánh dấu cần ôn lại",
+    });
+    flagBtn.onclick = async () => {
+      const nowFlagged = this.plugin.progress.toggleFlagStep(step.id);
+      flagBtn.toggleClass("is-flagged", nowFlagged);
+      await this.plugin.persistProgress();
+      new Notice(nowFlagged ? "Đã đánh dấu bước này cần ôn lại." : "Đã bỏ đánh dấu ôn lại.");
+    };
+
+    const srcBtn = topRow.createEl("button", {
+      text: "📄",
+      cls: "jlp-top-btn",
+      title: "Mở file Markdown gốc",
+    });
+    srcBtn.onclick = async () => {
+      await this.plugin.persistProgress();
+      await this.app.workspace.openLinkText(lesson.meta.sourcePath, "", true);
+    };
 
     const barTrack = top.createDiv({ cls: "jlp-progress-track" });
     const barFill = barTrack.createDiv({ cls: "jlp-progress-fill" });
@@ -337,6 +376,11 @@ export class SessionPlayerView extends ItemView {
     stage.scrollTop = 0;
 
     const card = stage.createDiv({ cls: "jlp-card jlp-step-card" });
+    const badgeRow = card.createDiv({ cls: "jlp-step-kicker-row" });
+    badgeRow.createSpan({
+      text: `Bước ${sess.stepIndex + 1}/${total} · ${ACTIVITY_LABELS[step.type] ?? step.type}`,
+      cls: "jlp-kicker",
+    });
     card.createEl("h3", { text: step.title, cls: "jlp-step-heading" });
 
     if (step.isBreak) {
@@ -402,10 +446,10 @@ export class SessionPlayerView extends ItemView {
       );
     }
 
-    // --- STICKY BOTTOM NAVIGATION BAR (Thumb-friendly on OPPO A52) ---
+    // --- CLEAN 2-BUTTON BOTTOM NAVIGATION BAR (Thumb-friendly, never crowded) ---
     const nav = shell.createDiv({ cls: "jlp-bottombar" });
 
-    const prevBtn = nav.createEl("button", { text: "← Quay lại", cls: "jlp-btn jlp-btn-ghost" });
+    const prevBtn = nav.createEl("button", { text: "← Trước", cls: "jlp-btn jlp-btn-ghost jlp-btn-prev" });
     prevBtn.disabled = sess.stepIndex === 0;
     prevBtn.onclick = async () => {
       if (sess.stepIndex > 0) {
@@ -414,46 +458,6 @@ export class SessionPlayerView extends ItemView {
         await this.plugin.persistProgress();
         this.render();
       }
-    };
-
-    const pauseBtn = nav.createEl("button", {
-      text: sess.isPaused ? "▶" : "⏸",
-      cls: "jlp-icon-btn",
-      title: sess.isPaused ? "Tiếp tục tính giờ" : "Tạm dừng",
-    });
-    pauseBtn.onclick = async () => {
-      sess.isPaused = !sess.isPaused;
-      pauseBtn.setText(sess.isPaused ? "▶" : "⏸");
-      pauseBtn.setAttribute("title", sess.isPaused ? "Tiếp tục tính giờ" : "Tạm dừng");
-      if (this.timerBadgeEl) {
-        this.timerBadgeEl.setText(
-          sess.isPaused ? "⏸ Tạm dừng" : `⏱ ${formatTime(sess.activeStudySec)}`
-        );
-      }
-      await this.plugin.persistProgress();
-    };
-
-    const flagBtn = nav.createEl("button", {
-      text: isFlagged ? "🔖 Đã đánh dấu" : "🔖",
-      cls: `jlp-icon-btn ${isFlagged ? "is-flagged" : ""}`,
-      title: "Đánh dấu cần ôn lại",
-    });
-    flagBtn.onclick = async () => {
-      const nowFlagged = this.plugin.progress.toggleFlagStep(step.id);
-      flagBtn.setText(nowFlagged ? "🔖 Đã đánh dấu" : "🔖");
-      flagBtn.toggleClass("is-flagged", nowFlagged);
-      await this.plugin.persistProgress();
-      new Notice(nowFlagged ? "Đã đánh dấu bước này cần ôn lại." : "Đã bỏ đánh dấu ôn lại.");
-    };
-
-    const srcBtn = nav.createEl("button", {
-      text: "📄",
-      cls: "jlp-icon-btn",
-      title: "Mở file Markdown gốc",
-    });
-    srcBtn.onclick = async () => {
-      await this.plugin.persistProgress();
-      await this.app.workspace.openLinkText(lesson.meta.sourcePath, "", true);
     };
 
     const isLast = sess.stepIndex === total - 1;
