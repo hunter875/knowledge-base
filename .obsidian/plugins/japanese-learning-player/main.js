@@ -522,7 +522,9 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
     this.currentLesson = null;
     this.mode = "HOME";
     this.activeAudioEls = [];
+    this.activeBlobUrls = [];
     this.stepRenderComponent = null;
+    this.renderToken = 0;
     this.studyTimerId = null;
     this.breakTimerId = null;
     this.breakRemainingSec = 600;
@@ -568,10 +570,19 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
     for (const el of this.activeAudioEls) {
       try {
         el.pause();
+        el.removeAttribute("src");
+        el.load();
       } catch {
       }
     }
     this.activeAudioEls = [];
+    for (const url of this.activeBlobUrls) {
+      try {
+        URL.revokeObjectURL(url);
+      } catch {
+      }
+    }
+    this.activeBlobUrls = [];
   }
   stopTimers() {
     if (this.studyTimerId !== null) {
@@ -629,6 +640,7 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
     this.render();
   }
   render() {
+    this.renderToken++;
     this.stopAllAudio();
     this.unloadStepComponent();
     if (this.breakTimerId !== null) {
@@ -909,9 +921,34 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
       return false;
     }
   }
+  getAudioMimeType(vaultPath) {
+    const lower = vaultPath.toLowerCase();
+    if (lower.endsWith(".wav")) return "audio/wav";
+    if (lower.endsWith(".m4a")) return "audio/mp4";
+    return "audio/mpeg";
+  }
+  /**
+   * Build a 100% Android-safe playable audio URL.
+   * On Obsidian Android (Capacitor WebView), adapter.getResourcePath() fails on filenames
+   * containing square brackets `[` `]` (which 147 Irodori tracks have) or special chars.
+   * Loading via adapter.readBinary() -> Blob URL bypasses WebView URL-encoding bugs completely,
+   * and is revoked automatically when leaving the step.
+   */
+  async loadPlayableAudioUrl(vaultPath) {
+    try {
+      const buf = await this.app.vault.adapter.readBinary(vaultPath);
+      const blob = new Blob([buf], { type: this.getAudioMimeType(vaultPath) });
+      const blobUrl = URL.createObjectURL(blob);
+      this.activeBlobUrls.push(blobUrl);
+      return blobUrl;
+    } catch {
+      return this.app.vault.adapter.getResourcePath(vaultPath);
+    }
+  }
   renderAudioDeck(parent, step) {
     const deck = parent.createDiv({ cls: "jlp-audio-deck" });
     const sess = this.plugin.progress.data.activeSession;
+    const token = this.renderToken;
     for (const aud of step.audios) {
       const box = deck.createDiv({ cls: "jlp-audio-item" });
       const hdr = box.createDiv({ cls: "jlp-audio-hdr" });
@@ -921,7 +958,9 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
       });
       hdr.createSpan({ text: aud.label, cls: "jlp-audio-label" });
       const bodySlot = box.createDiv();
-      void this.vaultFileExists(aud.vaultPath).then((exists) => {
+      void (async () => {
+        const exists = await this.vaultFileExists(aud.vaultPath);
+        if (token !== this.renderToken) return;
         if (!exists) {
           bodySlot.createDiv({
             text: `\u26A0\uFE0F Kh\xF4ng t\xECm th\u1EA5y audio c\u1EE5c b\u1ED9: ${aud.vaultPath}. B\u1EA1n v\u1EABn c\xF3 th\u1EC3 b\u1ECF qua b\u01B0\u1EDBc n\xE0y ho\u1EB7c ch\xE9p local_oversized/ v\xE0o vault.`,
@@ -929,12 +968,19 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
           });
           return;
         }
-        const audioUrl = this.app.vault.adapter.getResourcePath(aud.vaultPath);
+        const audioUrl = await this.loadPlayableAudioUrl(aud.vaultPath);
+        if (token !== this.renderToken) return;
         const audioEl = bodySlot.createEl("audio", {
           cls: "jlp-audio-el",
           attr: { controls: "true", preload: "metadata", src: audioUrl }
         });
         this.activeAudioEls.push(audioEl);
+        audioEl.addEventListener("error", () => {
+          bodySlot.createDiv({
+            text: `\u26A0\uFE0F Tr\xECnh ph\xE1t g\u1EB7p l\u1ED7i khi gi\u1EA3i m\xE3 audio: ${aud.vaultPath}`,
+            cls: "jlp-missing-warn"
+          });
+        });
         audioEl.addEventListener("play", () => {
           for (const other of this.activeAudioEls) {
             if (other !== audioEl && !other.paused) {
@@ -988,7 +1034,7 @@ var SessionPlayerView = class extends import_obsidian.ItemView {
             rBtn.addClass("is-active");
           };
         }
-      });
+      })();
     }
   }
   renderBreakStage(parent, step, onSkip) {

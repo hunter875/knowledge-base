@@ -38,7 +38,9 @@ export class SessionPlayerView extends ItemView {
   private mode: "HOME" | "PLAYER" = "HOME";
 
   private activeAudioEls: HTMLAudioElement[] = [];
+  private activeBlobUrls: string[] = [];
   private stepRenderComponent: Component | null = null;
+  private renderToken = 0;
   private studyTimerId: number | null = null;
   private breakTimerId: number | null = null;
   private breakRemainingSec = 600;
@@ -97,11 +99,21 @@ export class SessionPlayerView extends ItemView {
     for (const el of this.activeAudioEls) {
       try {
         el.pause();
+        el.removeAttribute("src");
+        el.load();
       } catch {
         // ignore
       }
     }
     this.activeAudioEls = [];
+    for (const url of this.activeBlobUrls) {
+      try {
+        URL.revokeObjectURL(url);
+      } catch {
+        // ignore
+      }
+    }
+    this.activeBlobUrls = [];
   }
 
   private stopTimers(): void {
@@ -169,6 +181,7 @@ export class SessionPlayerView extends ItemView {
   }
 
   private render(): void {
+    this.renderToken++;
     this.stopAllAudio();
     this.unloadStepComponent();
     if (this.breakTimerId !== null) {
@@ -495,9 +508,36 @@ export class SessionPlayerView extends ItemView {
     }
   }
 
+  private getAudioMimeType(vaultPath: string): string {
+    const lower = vaultPath.toLowerCase();
+    if (lower.endsWith(".wav")) return "audio/wav";
+    if (lower.endsWith(".m4a")) return "audio/mp4";
+    return "audio/mpeg";
+  }
+
+  /**
+   * Build a 100% Android-safe playable audio URL.
+   * On Obsidian Android (Capacitor WebView), adapter.getResourcePath() fails on filenames
+   * containing square brackets `[` `]` (which 147 Irodori tracks have) or special chars.
+   * Loading via adapter.readBinary() -> Blob URL bypasses WebView URL-encoding bugs completely,
+   * and is revoked automatically when leaving the step.
+   */
+  private async loadPlayableAudioUrl(vaultPath: string): Promise<string> {
+    try {
+      const buf = await this.app.vault.adapter.readBinary(vaultPath);
+      const blob = new Blob([buf], { type: this.getAudioMimeType(vaultPath) });
+      const blobUrl = URL.createObjectURL(blob);
+      this.activeBlobUrls.push(blobUrl);
+      return blobUrl;
+    } catch {
+      return this.app.vault.adapter.getResourcePath(vaultPath);
+    }
+  }
+
   private renderAudioDeck(parent: HTMLElement, step: ActivityStep): void {
     const deck = parent.createDiv({ cls: "jlp-audio-deck" });
     const sess = this.plugin.progress.data.activeSession!;
+    const token = this.renderToken;
 
     for (const aud of step.audios) {
       const box = deck.createDiv({ cls: "jlp-audio-item" });
@@ -509,7 +549,9 @@ export class SessionPlayerView extends ItemView {
       hdr.createSpan({ text: aud.label, cls: "jlp-audio-label" });
 
       const bodySlot = box.createDiv();
-      void this.vaultFileExists(aud.vaultPath).then((exists) => {
+      void (async () => {
+        const exists = await this.vaultFileExists(aud.vaultPath);
+        if (token !== this.renderToken) return;
         if (!exists) {
           bodySlot.createDiv({
             text: `⚠️ Không tìm thấy audio cục bộ: ${aud.vaultPath}. Bạn vẫn có thể bỏ qua bước này hoặc chép local_oversized/ vào vault.`,
@@ -518,12 +560,21 @@ export class SessionPlayerView extends ItemView {
           return;
         }
 
-        const audioUrl = this.app.vault.adapter.getResourcePath(aud.vaultPath);
+        const audioUrl = await this.loadPlayableAudioUrl(aud.vaultPath);
+        if (token !== this.renderToken) return;
+
         const audioEl = bodySlot.createEl("audio", {
           cls: "jlp-audio-el",
           attr: { controls: "true", preload: "metadata", src: audioUrl },
         });
         this.activeAudioEls.push(audioEl);
+
+        audioEl.addEventListener("error", () => {
+          bodySlot.createDiv({
+            text: `⚠️ Trình phát gặp lỗi khi giải mã audio: ${aud.vaultPath}`,
+            cls: "jlp-missing-warn",
+          });
+        });
 
         // Mutual exclusion: pause any other track on this step when this one starts playing
         audioEl.addEventListener("play", () => {
@@ -585,7 +636,7 @@ export class SessionPlayerView extends ItemView {
             rBtn.addClass("is-active");
           };
         }
-      });
+      })();
     }
   }
 
