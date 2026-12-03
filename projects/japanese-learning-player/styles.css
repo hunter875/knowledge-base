@@ -362,8 +362,13 @@
   z-index: 10;
 }
 
+body.is-mobile .jlp-home {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 96px);
+}
+
 body.is-mobile .jlp-bottombar {
-  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
+  padding-top: 8px;
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 78px);
 }
 
 .jlp-btn {
@@ -431,7 +436,7 @@ body.is-mobile .jlp-bottombar {
   }
 
   .jlp-bottombar {
-    padding: 8px 10px 16px;
+    padding: 8px 10px calc(env(safe-area-inset-bottom, 0px) + 72px);
   }
 }
 
