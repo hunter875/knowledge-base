@@ -1,0 +1,19 @@
+{
+  "name": "japanese-learning-player",
+  "version": "0.1.0",
+  "description": "Offline Guided Learning Session Player for the Japanese N5-N3 curriculum in Obsidian (Desktop & Android).",
+  "private": true,
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "latest",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.8"
+  }
+}

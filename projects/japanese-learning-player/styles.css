@@ -1,0 +1,385 @@
+/* Mobile-first, Light & Dark Mode compatible styles using Obsidian CSS variables */
+
+.jlp-root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0 !important;
+  overflow: hidden;
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+
+.jlp-home {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.jlp-home-title {
+  margin: 0 0 12px;
+  font-size: 1.35rem;
+}
+
+.jlp-card {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.jlp-hero h3 {
+  margin: 4px 0 8px;
+}
+
+.jlp-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--interactive-accent);
+}
+
+.jlp-muted {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.jlp-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.jlp-stat-pill {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.jlp-stat-lbl {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.jlp-stat-val {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.jlp-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.jlp-tab {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.jlp-tab.is-active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+.jlp-lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 32px;
+}
+
+.jlp-lesson-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 14px;
+  border-radius: 10px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  cursor: pointer;
+}
+
+.jlp-lesson-row:hover {
+  border-color: var(--interactive-accent);
+}
+
+.jlp-badge {
+  font-size: 0.78rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--background-primary-alt);
+  color: var(--text-muted);
+}
+
+/* --- SESSION PLAYER SHELL --- */
+.jlp-player-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.jlp-topbar {
+  flex-shrink: 0;
+  padding: 10px 14px 8px;
+  background: var(--background-secondary);
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.jlp-topbar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.jlp-title-box {
+  flex: 1;
+  min-width: 0;
+}
+
+.jlp-lesson-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.jlp-step-meta {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.jlp-timer-badge {
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.jlp-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--background-modifier-border);
+  overflow: hidden;
+}
+
+.jlp-progress-fill {
+  height: 100%;
+  background: var(--interactive-accent);
+  transition: width 0.2s ease;
+}
+
+.jlp-stage {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+}
+
+.jlp-step-card {
+  max-width: 780px;
+  margin: 0 auto 20px;
+}
+
+.jlp-step-heading {
+  margin: 0 0 12px;
+  font-size: 1.15rem;
+}
+
+/* Audio Deck */
+.jlp-audio-deck {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.jlp-audio-item {
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.jlp-audio-hdr {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.jlp-audio-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+.jlp-audio-tag.is-native {
+  background: rgba(34, 197, 94, 0.16);
+  color: #16a34a;
+}
+
+.jlp-audio-tag.is-tts {
+  background: rgba(245, 158, 11, 0.18);
+  color: #d97706;
+}
+
+.jlp-audio-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.jlp-audio-el {
+  width: 100%;
+  height: 38px;
+}
+
+.jlp-audio-controls {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.jlp-mini-btn {
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  cursor: pointer;
+}
+
+.jlp-missing-warn {
+  font-size: 0.82rem;
+  color: var(--text-warning);
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(245, 158, 11, 0.1);
+}
+
+.jlp-pdf-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.jlp-md-body {
+  overflow-x: auto;
+  line-height: 1.65;
+}
+
+.jlp-md-body table {
+  width: 100%;
+  font-size: 0.92rem;
+}
+
+/* Break Stage */
+.jlp-break-box {
+  text-align: center;
+  padding: 18px 8px;
+}
+
+.jlp-break-clock {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin: 10px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.jlp-break-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+/* Sticky Bottom Bar */
+.jlp-bottombar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--background-secondary);
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.jlp-btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  min-height: 42px;
+}
+
+.jlp-btn-primary {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.jlp-btn-secondary {
+  background: var(--background-primary);
+  border-color: var(--background-modifier-border);
+  color: var(--text-normal);
+}
+
+.jlp-btn-warn {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: #f59e0b;
+  color: var(--text-normal);
+}
+
+.jlp-btn-ghost {
+  background: transparent;
+  border-color: var(--background-modifier-border);
+  color: var(--text-normal);
+}
+
+.jlp-btn-full {
+  width: 100%;
+}
+
+.jlp-btn-next {
+  margin-left: auto;
+  min-width: 120px;
+}
+
+.jlp-icon-btn {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  cursor: pointer;
+  min-height: 40px;
+}
+
+.jlp-icon-btn.is-flagged {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.16);
+}
+
+.jlp-undo-row {
+  margin-bottom: 12px;
+}

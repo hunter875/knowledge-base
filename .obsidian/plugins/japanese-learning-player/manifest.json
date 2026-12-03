@@ -1,0 +1,9 @@
+{
+  "id": "japanese-learning-player",
+  "name": "Japanese Learning Player",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Guided step-by-step Japanese N5-N3 offline learning player with inline native audio, KanjiVG stroke order, PDF page jumping, breaks, and session resume.",
+  "author": "hunter875",
+  "isDesktopOnly": false
+}

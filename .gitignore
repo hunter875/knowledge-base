@@ -25,3 +25,8 @@ scripts/.hotkey.pid
 *.swp
 *.swo
 *~
+
+# Japanese Learning Player plugin dependencies & personal progress data
+projects/japanese-learning-player/node_modules/
+.obsidian/plugins/japanese-learning-player/data.json
+.obsidian/plugins/japanese-learning-player/data.backup.json
