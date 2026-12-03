@@ -105,7 +105,7 @@ Sử dụng trực tiếp **Audio MP3** của Đề 05–06 (hoặc Podcast *Jap
 
 ## Bước 3: Luyện Nói Độc thoại 5 Phút & Phản xạ Tình huống
 
-- **Bài tập Nói 5 phút:** Chọn 1 chủ đề xã hội trong [5 Bài Trình bày Quan điểm N3](nhìn từ một góc độ khác thì...).
+- **Bài tập Nói 5 phút:** Chọn 1 chủ đề xã hội trong [5 Bài Trình bày Quan điểm N3](../07_Speaking/Giving_Opinions/trinh-bay-quan-diem-n3.md) (*nhìn từ một góc độ khác thì...*).
 - **Luyện Viết giữ tay:** Hoàn thành 1 đề ngắn trong [8 Đề Viết N3](../08_Writing/bai-tap-viet-n3.md) trong 15 phút.
 - **Ôn bổ trợ nhanh (10p):** Đọc lại các cụm Horenso cơ bản tại [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md) để chuẩn bị cho tuần hội thoại công sở (Tuần 49), và lướt nhanh 5 cặp chữ Hán tại [35 Cặp Kanji Dễ nhầm](../02_Kanji/cap-kanji-de-nham-n5-n3.md).
 
