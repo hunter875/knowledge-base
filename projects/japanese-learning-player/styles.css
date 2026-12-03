@@ -269,6 +269,13 @@
   cursor: pointer;
 }
 
+.jlp-mini-btn.is-active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+  font-weight: 600;
+}
+
 .jlp-missing-warn {
   font-size: 0.82rem;
   color: var(--text-warning);

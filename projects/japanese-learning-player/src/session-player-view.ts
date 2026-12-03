@@ -1,7 +1,7 @@
-import { ItemView, MarkdownRenderer, Notice, TFile, WorkspaceLeaf } from "obsidian";
+import { Component, ItemView, MarkdownRenderer, Notice, TFile, WorkspaceLeaf } from "obsidian";
 import type JapaneseLearningPlugin from "./main";
 import { discoverCurriculumLessons } from "./curriculum-index";
-import { parseLessonMarkdown } from "./lesson-parser";
+import { parseLessonMarkdown, stripExtractedAudioEmbeds } from "./lesson-parser";
 import { ActivityStep, JLPTLevel, LessonMeta, ParsedLesson } from "./types";
 
 export const SESSION_PLAYER_VIEW_TYPE = "japanese-learning-player-view";
@@ -38,6 +38,7 @@ export class SessionPlayerView extends ItemView {
   private mode: "HOME" | "PLAYER" = "HOME";
 
   private activeAudioEls: HTMLAudioElement[] = [];
+  private stepRenderComponent: Component | null = null;
   private studyTimerId: number | null = null;
   private breakTimerId: number | null = null;
   private breakRemainingSec = 600;
@@ -81,7 +82,15 @@ export class SessionPlayerView extends ItemView {
   async onClose(): Promise<void> {
     this.stopAllAudio();
     this.stopTimers();
+    this.unloadStepComponent();
     await this.plugin.persistProgress();
+  }
+
+  private unloadStepComponent(): void {
+    if (this.stepRenderComponent) {
+      this.stepRenderComponent.unload();
+      this.stepRenderComponent = null;
+    }
   }
 
   private stopAllAudio(): void {
@@ -161,6 +170,7 @@ export class SessionPlayerView extends ItemView {
 
   private render(): void {
     this.stopAllAudio();
+    this.unloadStepComponent();
     if (this.breakTimerId !== null) {
       window.clearInterval(this.breakTimerId);
       this.breakTimerId = null;
@@ -283,8 +293,13 @@ export class SessionPlayerView extends ItemView {
   private renderPlayer(container: HTMLElement): void {
     const lesson = this.currentLesson!;
     const sess = this.plugin.progress.data.activeSession!;
-    const step: ActivityStep = lesson.steps[sess.stepIndex];
     const total = lesson.steps.length;
+    // Defensive clamp in case the underlying lesson file was edited mid-session
+    if (sess.stepIndex < 0 || sess.stepIndex >= total) {
+      sess.stepIndex = Math.min(Math.max(0, sess.stepIndex), total - 1);
+      sess.stepId = lesson.steps[sess.stepIndex].id;
+    }
+    const step: ActivityStep = lesson.steps[sess.stepIndex];
     const pct = Math.round(((sess.stepIndex + 1) / total) * 100);
     const isFlagged = sess.flaggedStepIds.includes(step.id);
 
@@ -325,7 +340,14 @@ export class SessionPlayerView extends ItemView {
     card.createEl("h3", { text: step.title, cls: "jlp-step-heading" });
 
     if (step.isBreak) {
-      this.renderBreakStage(card, step);
+      this.renderBreakStage(card, step, async () => {
+        if (sess.stepIndex < total - 1) {
+          const nextStep = lesson.steps[sess.stepIndex + 1];
+          this.plugin.progress.moveToStep(sess.stepIndex + 1, nextStep.id, step.id);
+          await this.plugin.persistProgress();
+          this.render();
+        }
+      });
     } else {
       // Dedicated Audio Deck (Native vs AI TTS clearly labeled)
       if (step.audios.length > 0) {
@@ -336,12 +358,19 @@ export class SessionPlayerView extends ItemView {
       if (step.pdfs.length > 0) {
         const pdfRow = card.createDiv({ cls: "jlp-pdf-row" });
         for (const pdf of step.pdfs) {
-          const exists = !!this.app.vault.getAbstractFileByPath(pdf.vaultPath);
           const pBtn = pdfRow.createEl("button", {
             text: `📖 ${pdf.label} (Trang ${pdf.page})`,
-            cls: `jlp-btn ${exists ? "jlp-btn-secondary" : "jlp-btn-warn"}`,
+            cls: "jlp-btn jlp-btn-secondary",
+          });
+          // Verify existence via vault index OR adapter (handles local_oversized reliably)
+          void this.vaultFileExists(pdf.vaultPath).then((exists) => {
+            if (!exists) {
+              pBtn.removeClass("jlp-btn-secondary");
+              pBtn.addClass("jlp-btn-warn");
+            }
           });
           pBtn.onclick = async () => {
+            const exists = await this.vaultFileExists(pdf.vaultPath);
             if (!exists) {
               new Notice(
                 `Thiếu file PDF cục bộ: ${pdf.vaultPath}. Hãy chép thư mục local_oversized/ vào vault.`
@@ -358,14 +387,18 @@ export class SessionPlayerView extends ItemView {
         }
       }
 
-      // Render Step Markdown natively via Obsidian MarkdownRenderer
+      // Render Step Markdown natively via Obsidian MarkdownRenderer with a dedicated child Component
       const bodyEl = card.createDiv({ cls: "jlp-md-body markdown-rendered" });
+      const renderMd =
+        step.audios.length > 0 ? stripExtractedAudioEmbeds(step.markdown) : step.markdown;
+      this.stepRenderComponent = new Component();
+      this.stepRenderComponent.load();
       void MarkdownRenderer.render(
         this.app,
-        step.markdown,
+        renderMd,
         bodyEl,
         lesson.meta.sourcePath,
-        this
+        this.stepRenderComponent
       );
     }
 
@@ -390,8 +423,14 @@ export class SessionPlayerView extends ItemView {
     });
     pauseBtn.onclick = async () => {
       sess.isPaused = !sess.isPaused;
+      pauseBtn.setText(sess.isPaused ? "▶" : "⏸");
+      pauseBtn.setAttribute("title", sess.isPaused ? "Tiếp tục tính giờ" : "Tạm dừng");
+      if (this.timerBadgeEl) {
+        this.timerBadgeEl.setText(
+          sess.isPaused ? "⏸ Tạm dừng" : `⏱ ${formatTime(sess.activeStudySec)}`
+        );
+      }
       await this.plugin.persistProgress();
-      this.render();
     };
 
     const flagBtn = nav.createEl("button", {
@@ -401,9 +440,10 @@ export class SessionPlayerView extends ItemView {
     });
     flagBtn.onclick = async () => {
       const nowFlagged = this.plugin.progress.toggleFlagStep(step.id);
+      flagBtn.setText(nowFlagged ? "🔖 Đã đánh dấu" : "🔖");
+      flagBtn.toggleClass("is-flagged", nowFlagged);
       await this.plugin.persistProgress();
       new Notice(nowFlagged ? "Đã đánh dấu bước này cần ôn lại." : "Đã bỏ đánh dấu ôn lại.");
-      this.render();
     };
 
     const srcBtn = nav.createEl("button", {
@@ -418,7 +458,7 @@ export class SessionPlayerView extends ItemView {
 
     const isLast = sess.stepIndex === total - 1;
     const nextBtn = nav.createEl("button", {
-      text: isLast ? "✅ Hoàn thành" : "Tiếp theo →",
+      text: isLast ? "✅ Hoàn thành" : step.isBreak ? "Bỏ qua nghỉ →" : "Tiếp theo →",
       cls: "jlp-btn jlp-btn-primary jlp-btn-next",
     });
     nextBtn.onclick = async () => {
@@ -442,6 +482,15 @@ export class SessionPlayerView extends ItemView {
     };
   }
 
+  private async vaultFileExists(vaultPath: string): Promise<boolean> {
+    if (this.app.vault.getAbstractFileByPath(vaultPath)) return true;
+    try {
+      return await this.app.vault.adapter.exists(vaultPath);
+    } catch {
+      return false;
+    }
+  }
+
   private renderAudioDeck(parent: HTMLElement, step: ActivityStep): void {
     const deck = parent.createDiv({ cls: "jlp-audio-deck" });
     const sess = this.plugin.progress.data.activeSession!;
@@ -455,65 +504,92 @@ export class SessionPlayerView extends ItemView {
       });
       hdr.createSpan({ text: aud.label, cls: "jlp-audio-label" });
 
-      const tfile = this.app.vault.getAbstractFileByPath(aud.vaultPath);
-      if (!(tfile instanceof TFile)) {
-        box.createDiv({
-          text: `⚠️ Không tìm thấy audio cục bộ: ${aud.vaultPath}. Bạn vẫn có thể bỏ qua bước này hoặc chép local_oversized/ vào vault.`,
-          cls: "jlp-missing-warn",
+      const bodySlot = box.createDiv();
+      void this.vaultFileExists(aud.vaultPath).then((exists) => {
+        if (!exists) {
+          bodySlot.createDiv({
+            text: `⚠️ Không tìm thấy audio cục bộ: ${aud.vaultPath}. Bạn vẫn có thể bỏ qua bước này hoặc chép local_oversized/ vào vault.`,
+            cls: "jlp-missing-warn",
+          });
+          return;
+        }
+
+        const audioUrl = this.app.vault.adapter.getResourcePath(aud.vaultPath);
+        const audioEl = bodySlot.createEl("audio", {
+          cls: "jlp-audio-el",
+          attr: { controls: "true", preload: "metadata", src: audioUrl },
         });
-        continue;
-      }
+        this.activeAudioEls.push(audioEl);
 
-      const audioUrl = this.app.vault.adapter.getResourcePath(tfile.path);
-      const audioEl = box.createEl("audio", {
-        cls: "jlp-audio-el",
-        attr: { controls: "true", preload: "metadata", src: audioUrl },
-      });
-      this.activeAudioEls.push(audioEl);
-
-      // Restore saved playback position if available
-      const savedPos = sess.audioPositions[aud.vaultPath];
-      if (savedPos && savedPos > 2) {
-        audioEl.addEventListener(
-          "loadedmetadata",
-          () => {
-            if (savedPos < audioEl.duration - 2) {
-              audioEl.currentTime = savedPos;
+        // Mutual exclusion: pause any other track on this step when this one starts playing
+        audioEl.addEventListener("play", () => {
+          for (const other of this.activeAudioEls) {
+            if (other !== audioEl && !other.paused) {
+              try {
+                other.pause();
+              } catch {
+                // ignore
+              }
             }
-          },
-          { once: true }
-        );
-      }
+          }
+        });
 
-      let lastSaved = 0;
-      audioEl.addEventListener("timeupdate", () => {
-        const cur = Math.floor(audioEl.currentTime);
-        if (Math.abs(cur - lastSaved) >= 5) {
-          lastSaved = cur;
-          this.plugin.progress.saveAudioPosition(aud.vaultPath, cur);
+        // Restore saved playback position if available
+        const savedPos = sess.audioPositions[aud.vaultPath];
+        if (savedPos && savedPos > 2) {
+          audioEl.addEventListener(
+            "loadedmetadata",
+            () => {
+              if (Number.isFinite(audioEl.duration) && savedPos < audioEl.duration - 2) {
+                audioEl.currentTime = savedPos;
+              }
+            },
+            { once: true }
+          );
+        }
+
+        let lastSaved = 0;
+        audioEl.addEventListener("timeupdate", () => {
+          const cur = Math.floor(audioEl.currentTime);
+          if (Math.abs(cur - lastSaved) >= 5) {
+            lastSaved = cur;
+            this.plugin.progress.saveAudioPosition(aud.vaultPath, cur);
+          }
+        });
+
+        // Quick seek & speed controls with active speed highlight
+        const ctrl = bodySlot.createDiv({ cls: "jlp-audio-controls" });
+        const back5 = ctrl.createEl("button", { text: "-5s", cls: "jlp-mini-btn" });
+        back5.onclick = () => {
+          audioEl.currentTime = Math.max(0, audioEl.currentTime - 5);
+        };
+        const fwd5 = ctrl.createEl("button", { text: "+5s", cls: "jlp-mini-btn" });
+        fwd5.onclick = () => {
+          const maxT = Number.isFinite(audioEl.duration) ? audioEl.duration : audioEl.currentTime + 5;
+          audioEl.currentTime = Math.min(maxT, audioEl.currentTime + 5);
+        };
+        const rateButtons: HTMLButtonElement[] = [];
+        for (const rate of [0.75, 1.0, 1.25]) {
+          const rBtn = ctrl.createEl("button", {
+            text: `${rate}x`,
+            cls: `jlp-mini-btn ${rate === 1.0 ? "is-active" : ""}`,
+          });
+          rateButtons.push(rBtn);
+          rBtn.onclick = () => {
+            audioEl.playbackRate = rate;
+            for (const b of rateButtons) b.removeClass("is-active");
+            rBtn.addClass("is-active");
+          };
         }
       });
-
-      // Quick seek & speed controls
-      const ctrl = box.createDiv({ cls: "jlp-audio-controls" });
-      const back5 = ctrl.createEl("button", { text: "-5s", cls: "jlp-mini-btn" });
-      back5.onclick = () => {
-        audioEl.currentTime = Math.max(0, audioEl.currentTime - 5);
-      };
-      const fwd5 = ctrl.createEl("button", { text: "+5s", cls: "jlp-mini-btn" });
-      fwd5.onclick = () => {
-        audioEl.currentTime = Math.min(audioEl.duration || 9999, audioEl.currentTime + 5);
-      };
-      for (const rate of [0.75, 1.0, 1.25]) {
-        const rBtn = ctrl.createEl("button", { text: `${rate}x`, cls: "jlp-mini-btn" });
-        rBtn.onclick = () => {
-          audioEl.playbackRate = rate;
-        };
-      }
     }
   }
 
-  private renderBreakStage(parent: HTMLElement, step: ActivityStep): void {
+  private renderBreakStage(
+    parent: HTMLElement,
+    step: ActivityStep,
+    onSkip: () => Promise<void>
+  ): void {
     const box = parent.createDiv({ cls: "jlp-break-box" });
     this.breakRemainingSec = step.estimatedMin * 60;
     const clock = box.createDiv({ text: formatTime(this.breakRemainingSec), cls: "jlp-break-clock" });
@@ -548,5 +624,11 @@ export class SessionPlayerView extends ItemView {
         }
       }, 1000);
     };
+
+    const skipBtn = btnRow.createEl("button", {
+      text: "Bỏ qua nghỉ →",
+      cls: "jlp-btn jlp-btn-ghost",
+    });
+    skipBtn.onclick = () => void onSkip();
   }
 }

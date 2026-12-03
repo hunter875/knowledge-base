@@ -16,7 +16,7 @@ export function discoverCurriculumLessons(app: App): LessonMeta[] {
     const matched = allFiles
       .filter((f: TFile) => {
         const p = f.path.replace(/\\/g, "/");
-        return p.startsWith(prefix) && !p.endsWith("/_index.md");
+        return p.startsWith(prefix) && /^(buoi|tuan)-\d+$/i.test(f.basename);
       })
       .map((f: TFile) => {
         const numMatch = f.basename.match(/(\d+)$/);

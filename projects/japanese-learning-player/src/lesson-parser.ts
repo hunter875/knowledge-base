@@ -20,20 +20,32 @@ function slugifyHeading(text: string): string {
 
 export function classifyActivityType(heading: string, body: string): ActivityType {
   const h = heading.toLowerCase();
-  if (/bước 0|khởi động|kéo lại trí nhớ|ôn tập|spaced review/.test(h)) return "REVIEW";
+  if (/bước 0|khởi động|kéo lại trí nhớ|ôn tập|spaced review|sổ lỗi sai|error log|error drill|tổng kết|tự đánh giá/.test(h)) return "REVIEW";
   if (/hiragana|katakana|kana|bảng chữ cái|phát âm/.test(h)) return "KANA";
   if (/từ vựng|từ mới|cụm từ|chunking/.test(h)) return "VOCABULARY";
   if (/kanji|chữ hán/.test(h)) return "KANJI";
-  if (/drill|phản xạ|lắp câu|biến đổi/.test(h)) return "DRILL";
-  if (/ngữ pháp|trợ từ|chia thể|mẫu câu/.test(h)) return "GRAMMAR";
+  if (/drill|phản xạ|lắp câu|biến đổi|substitution|transformation/.test(h)) return "DRILL";
+  if (/ngữ pháp|trợ từ|chia thể|mẫu câu|cấu trúc|kính ngữ|bị động|sai khiến|điều kiện|truyền đạt|so sánh|thể\s+[a-z\u3040-\u309f]/.test(h)) return "GRAMMAR";
   if (/nghe|listening|irodori|audio/.test(h)) return "LISTENING";
   if (/đọc|reading|ngữ cảnh thật|hội thoại|đoạn văn/.test(h)) return "READING";
-  if (/nói|speaking|roleplay|giao tiếp/.test(h)) return "SPEAKING";
+  if (/nói|speaking|roleplay|giao tiếp|shadowing|mô phỏng/.test(h)) return "SPEAKING";
   if (/viết|writing/.test(h)) return "WRITING";
-  if (/mini-test|kiểm tra|cổng chốt|tự kiểm tra/.test(h)) return "QUIZ";
-  if (/lộ trình|mục tiêu|lịch phân bổ/.test(h)) return "OVERVIEW";
-  if (/!\[[^\]]*\]\([^)]+\.mp3\)/i.test(body)) return "LISTENING";
+  if (/mini-test|kiểm tra|cổng chốt|tự kiểm tra|đề thi|thang điểm/.test(h)) return "QUIZ";
+  if (/lộ trình|mục tiêu|lịch phân bổ|tổng quan|kế hoạch/.test(h)) return "OVERVIEW";
+  if (/!\[[^\]]*\]\([^)]+\.(?:mp3|wav|m4a)\)/i.test(body)) return "LISTENING";
   return "MARKDOWN_CONTENT";
+}
+
+/**
+ * Remove standalone audio embed lines already surfaced in the dedicated Audio Deck
+ * so Obsidian does not render duplicate <audio> players in the step body.
+ * Never mutates the underlying Markdown file.
+ */
+export function stripExtractedAudioEmbeds(markdown: string): string {
+  return markdown
+    .replace(/^[ \t]*!\[[^\]]*\]\([^)]+\.(?:mp3|wav|m4a)(?:#[^)]*)?\)[ \t]*$/gim, "")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
 }
 
 function extractDurationMin(heading: string, type: ActivityType): number {
@@ -117,7 +129,7 @@ export function parseLessonMarkdown(meta: LessonMeta, rawContent: string): Parse
   const rawSections: { level: number; heading: string; lines: string[] }[] = [];
 
   let inFence = false;
-  let inDetails = false;
+  let detailsDepth = 0;
   let current: { level: number; heading: string; lines: string[] } | null = null;
 
   for (const line of lines) {
@@ -128,11 +140,12 @@ export function parseLessonMarkdown(meta: LessonMeta, rawContent: string): Parse
       inFence = !inFence;
     }
     if (!inFence) {
-      if (/<details\b/i.test(trimmed)) inDetails = true;
-      if (/<\/details>/i.test(trimmed)) inDetails = false;
+      // Only treat line-start HTML <details> / </details> as block tags (never inline `<details>` prose)
+      if (/^<details\b/i.test(trimmed)) detailsDepth++;
+      if (/^<\/details>/i.test(trimmed)) detailsDepth = Math.max(0, detailsDepth - 1);
     }
 
-    if (!inFence && !inDetails) {
+    if (!inFence && detailsDepth === 0) {
       // Capture goal blockquote near top of file
       if (!goalSummary && /^>\s*\*\*Mục tiêu/.test(trimmed)) {
         goalSummary = trimmed.replace(/^>\s*/, "").replace(/\*\*/g, "").trim();
