@@ -169,8 +169,8 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 **Câu 21.** 弟は やさいが 嫌いなので、母に 毎日 むりやり 食べ（　）て います。
 1. られ
 2. させられ
-3. させて
-4. くれて
+3. させ
+4. くれ
 
 **Câu 22.** 引っ越しの 日は 友達が （　）くれたので、早く 片づきました。
 1. 手伝って
@@ -202,7 +202,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 
 **Câu 26.** 田中さんは **めったに** お酒を 飲みません。
 1. 毎日 たくさん
-2. ほとんど ～ない
+2. ほとんど 飲まない
 3. ときどき 少し
 4. いつも かならず
 
@@ -645,7 +645,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 **Câu 74.** 女の 人は 先生に 何を 持って 行きますか。
 1. レポートと USBメモリー
 2. レポートと 学生証
-3. 訂正した レポートだけ
+3. 紙の レポートだけ
 4. ノートと USBメモリー
 
 <details><summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
@@ -729,7 +729,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 
 ---
 
-**Câu 78.** 男の 人は これから どこへ 行きますか。
+**Câu 78.** 男の 人は これから まず どこへ 行きますか。
 1. 郵便局
 2. 銀行
 3. コンビニ
@@ -835,7 +835,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 
 ---
 
-**Câu 83.** 明日（日曜日）の 午後の 天気は どう なる そうですか。
+**Câu 83.** 明日の 天気は どう なる そうですか。
 1. 1日中 きれいに 晴れる
 2. 朝から 強い 雨が 降る
 3. 午前中は 曇りで、午後から 雨が 降る
@@ -1092,7 +1092,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 **Câu 97.** 
 1. じゃ、お先に 失礼します。
 2. ええ、せっかく なので いただきます。
-3. いいえ、ちっとも かまいませんよ。
+3. ええ、ちっとも かまいませんよ。
 
 <details><summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
 
@@ -1101,7 +1101,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length, final-review]
 > 男：  
 > 1. じゃ、お先に 失礼します。  
 > 2. ええ、せっかく なので いただきます。  
-> 3. いいえ、ちっとも かまいませんよ。
+> 3. ええ、ちっとも かまいませんよ。
 
 </details>
 

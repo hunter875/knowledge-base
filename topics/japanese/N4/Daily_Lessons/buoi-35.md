@@ -115,9 +115,11 @@
 - **Sai 1 — Quên chữ `の` sau Danh từ trước `ために`:**
   - ❌ 健康（けんこう）ために 走（はし）ります。
   - ✅ 健康（けんこう）**の** ために 走（はし）ります。
-- **Sai 2 — Dùng `ために` với động từ chỉ công dụng `使います` hoặc `かかります`:**
-  - ❌ この ナイフは パンを 切る **ために** 使います。 *(Không tự nhiên)*
-  - ✅ この ナイフは パンを 切る **のに** 使います。 *(Công dụng của đồ vật → luôn dùng `のに`!)*
+- **Lưu ý 2 — Phân biệt `のに` và `ために` khi đi với `使います` và `かかります・便利です`:**
+  - Với **`使います`** (nói về công dụng đồ vật): `このナイフはパンを切る**のに**使います` là cách nói **tự nhiên và tiêu chuẩn nhất** trong *Minna no Nihongo II (Bài 42)* khi mô tả chức năng vốn có của đồ vật. Câu `このナイフはパンを切る**ために**使います` **không sai ngữ pháp** (vẫn dùng được khi nhấn mạnh mục đích cụ thể của người dùng), nhưng ít tự nhiên hơn `のに` khi giới thiệu công dụng chung.
+  - Tuyệt đối **KHÔNG** dùng `ために` với các vị ngữ đánh giá / tiêu tốn (`かかります・便利です・役に立ちます・いいです・必要です`):
+    - ❌ 空港（くうこう）へ 行（い）く **ために** 1時間 かかります。
+    - ✅ 空港（くうこう）へ 行（い）く **のに** 1時間 かかります。
 - **Sai 3 — Dùng động từ thể khả năng hoặc phủ định trước `ために`:**
   - ❌ 日本語が **話せる** ために 勉強します。 *(Thể khả năng không đi với `ために`! Phải dùng `ように` — sẽ tổng ôn sâu ở Ngày 108).*
 

@@ -132,7 +132,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length]
 
 *Chọn từ thích hợp nhất điền vào chỗ trống `(　　)` (Câu 16–25).*
 
-**Câu 16.** 会議の時間が変更になったので、みんなに（　　）してください。
+**Câu 16.** 会議の時間が変更になったので、みんなに（　　）ください。
 - A. 知らせて
 - B. 調べて
 - C. 選んで
@@ -156,7 +156,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length]
 - C. 相談
 - D. 紹介
 
-**Câu 20.** 部長は今、電話中ですので、少し（　　）お待ちください。
+**Câu 20.** 部長は今、電話中ですので、（　　）お待ちください。
 - A. しっかり
 - B. ゆっくり
 - C. しばらく
@@ -358,7 +358,7 @@ tags: [japanese, jlpt, n4, mock-exam, full-length]
 
 **Câu 50.** 天気予報によると、明日、出張先の福岡は雨が降る（　　）。
 - A. ようです
-- B. らしいです
+- B. つもりです
 - C. そうです
 - D. みたいです
 
