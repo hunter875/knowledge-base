@@ -3,6 +3,7 @@
 [← Tuần 28 (Kiểm tra Tháng 6)](./tuan-28.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 30 →](./tuan-30.md)
 
 > **Mục tiêu trọng tâm Tuần 29:** *Try! N3* Chương 7–8 (Xu hướng & Cảm giác `～がち / ～気味 / ～っぽい`, Truyền đạt thông tin `～によると / ～とのことだ`) · Nạp từ vựng *Tango N3* · Nghe & ghi chú **3 tập *Japanese with Shun*** (văn nói tự nhiên).
+> **📌 Lát cắt chuẩn Tuần 29 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 321–400** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 53–65** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 

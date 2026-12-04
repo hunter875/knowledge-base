@@ -3,6 +3,7 @@
 [← Tuần 41](./tuan-41.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 43 →](./tuan-43.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Choukai* — **Dạng 3 (Hiểu khái quát `概要理解`: nắm ý chính/mục đích toàn bài khi KHÔNG có đáp án in sẵn)** & **Dạng 4 (Phát ngôn tình huống `発話表現`: nhìn tranh mũi tên chọn lời mở đầu, xin phép, nhờ vả, từ chối tinh tế)**.
+> **📌 Lát cắt chuẩn Tuần 42 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1361–1440** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 223–235** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

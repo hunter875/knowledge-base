@@ -3,6 +3,7 @@
 [← Tuần 40 (Kiểm tra Tháng 9)](./tuan-40.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 42 →](./tuan-42.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Choukai* — **Dạng 1 (Hiểu nhiệm vụ `課題理解`: việc phải làm NGAY sau đây)** & **Dạng 2 (Điểm chính `ポイント理解`: lý do, điều kiện, lựa chọn chốt cuối)** + Nhận diện văn nói rút gọn tốc độ thật.
+> **📌 Lát cắt chuẩn Tuần 41 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1281–1360** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 210–222** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

@@ -3,6 +3,7 @@
 [← Tuần 33](./tuan-33.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 35 →](./tuan-35.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Bunpou* Phần 2 — Làm chủ 3 nhóm ngữ pháp dễ bẫy nhất đề thi: **Nhượng bộ** (`～わりには / ～くせに / ～としても`), **Mục đích & Phạm vi** (`～ように / ～ために / ～にかけて`), **Mức độ** (`～くらい / ～ほど`).
+> **📌 Lát cắt chuẩn Tuần 34 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 721–800** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 118–130** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

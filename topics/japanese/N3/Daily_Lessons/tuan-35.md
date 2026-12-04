@@ -3,6 +3,7 @@
 [← Tuần 34](./tuan-34.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 36 (Kiểm tra Tháng 8) →](./tuan-36.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Bunpou* Phần 3 — Làm chủ 3 nhóm ngữ pháp cuối sách hay gặp nhất trong cả Đọc hiểu lẫn Nghe hiểu: **Phỏng đoán** (`～に違いない / ～はずがない`), **Truyền đạt thông tin** (`～とのことだ / ～そうだ`), **Khẳng định & Nhấn mạnh** (`～に決まっている / ～こそ`).
+> **📌 Lát cắt chuẩn Tuần 35 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 801–880** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 131–143** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

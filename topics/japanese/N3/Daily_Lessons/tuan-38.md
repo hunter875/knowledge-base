@@ -3,6 +3,7 @@
 [← Tuần 37](./tuan-37.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 39 →](./tuan-39.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Dokkai* — Chinh phục **Trung văn (中文 400–600 chữ)** · Làm chủ kỹ thuật **lần dấu chủ ngữ ẩn** trong câu dài nhiều mệnh đề và **giải mã từ chỉ thị (`これ・それ・あれ・このような`)** — đọc đến đâu chắc nghĩa đến đó, không bị lạc mạch.
+> **📌 Lát cắt chuẩn Tuần 38 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1041–1120** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 171–183** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

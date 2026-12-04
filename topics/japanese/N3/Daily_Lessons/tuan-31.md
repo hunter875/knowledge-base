@@ -3,6 +3,7 @@
 [← Tuần 30](./tuan-30.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 32 (Kiểm tra Tháng 7) →](./tuan-32.md)
 
 > **Mục tiêu trọng tâm Tuần 31:** Hoàn thành **chương cuối cùng *Try! N3* Chương 11** (`～わけだ / ～わけではない / ～しかない / ～ことはない`) · Nạp nốt *Tango N3* · Chinh phục **Đọc trung văn 400 chữ** bấm giờ chuẩn tốc độ thi JLPT N3.
+> **📌 Lát cắt chuẩn Tuần 31 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 481–560** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 79–91** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 

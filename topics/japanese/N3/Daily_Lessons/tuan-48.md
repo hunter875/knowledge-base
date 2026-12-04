@@ -3,6 +3,7 @@
 [← Tuần 47](./tuan-47.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 49 →](./tuan-49.md)
 
 > **Mục tiêu trọng tâm:** **0 từ mới — thuần luyện đề, vá lỗi & tăng phản xạ!** Thi thử bấm giờ chuẩn JLPT **Đề thi thử N3 số 05 & 06** (Audio MP3) + **Shadowing tốc độ tự nhiên 30 phút/ngày** để mở khóa hoàn toàn kỹ năng Nghe hiểu.
+> **📌 Lát cắt chuẩn Tuần 48 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1841–1917** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 301–313** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

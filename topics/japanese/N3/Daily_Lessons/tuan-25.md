@@ -3,6 +3,7 @@
 *(Đầu lộ trình N3)* | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 26 →](./tuan-26.md)
 
 > **Mục tiêu trọng tâm Tuần 25:** Khởi động *Try! N3* Chương 1–2 (Thời điểm `～うちに / ～最中に`, Mức độ & Tần suất `～ほど / ～ばかり`) · Nạp từ vựng *Tango N3* Chương 1 · Đọc & kể lại (Retelling) 5 bài *NHK News Web Easy*.
+> **📌 Lát cắt chuẩn Tuần 25 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1–80** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 1–13** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 

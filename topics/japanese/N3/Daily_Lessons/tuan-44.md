@@ -3,6 +3,7 @@
 [← Tuần 43](./tuan-43.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 45 →](./tuan-45.md)
 
 > **Mục tiêu trọng tâm:** **Kiểm tra Tháng 10 (0 từ mới)** — Bấm giờ làm **1 đề thi thử JLPT N3 đầy đủ** tại [Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md) (có sẵn Audio MP3) để lấy **mốc chuẩn điểm số** trước giai đoạn nước rút + Phân tích sâu 3 kỹ năng (Từ vựng/Kanji · Ngữ pháp/Đọc hiểu · Nghe hiểu) & vá toàn bộ lỗ hổng vào [Sổ Lỗi Sai N3](../11_Error_Log/error-log.md).
+> **📌 Lát cắt chuẩn Tuần 44 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1521–1600** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 249–261** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

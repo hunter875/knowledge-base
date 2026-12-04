@@ -3,6 +3,7 @@
 [← Tuần 42](./tuan-42.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 44 (Kiểm tra Tháng 10) →](./tuan-44.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Choukai* — **Dạng 5 (Trả lời tức thì `即時応答`: bẫy kính ngữ, từ chối gián tiếp, văn nói rút gọn trong 3 giây)** + **Hoàn tất 100% vốn từ & Kanji N3** trước khi bước vào giai đoạn Thi thử & Nước rút.
+> **📌 Lát cắt chuẩn Tuần 43 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1441–1520** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 236–248** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

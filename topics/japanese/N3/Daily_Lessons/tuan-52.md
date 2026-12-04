@@ -2,7 +2,7 @@
 
 [← Tuần 51](./tuan-51.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | *(Hoàn thành trọn lộ trình 12 tháng: 0 → N3!)*
 
-> **Mục tiêu trọng tâm:** **0 từ mới — thuần luyện đề, vá lỗi & tăng phản xạ!** **Thi thử tổng kết Đề thi thử N3 số 10** (Audio MP3 — chuẩn 140 phút) + **Kiểm tra đầu ra giao tiếp 15 phút** + hoàn tất **Checklist 10 tiêu chí tốt nghiệp N3** → **Đạt chuẩn JLPT N3 toàn diện (Nghe – Nói – Đọc – Viết)!**
+> **Mục tiêu trọng tâm:** **0 từ mới — thuần luyện đề, vá lỗi & kiểm định đầu ra độc lập!** Hoàn thành **Đề đánh giá độc lập cuối khóa (Đề nội bộ số 05 + đối chiếu *JLPT Official Practice Workbook N3*)** (chuẩn 140 phút) + **Cổng Giao tiếp 15 phút** + hoàn tất **Cổng Chuyển tiếp & Sẵn sàng Thi JLPT N3** (tách rõ **JLPT Readiness** và **Communication Readiness** — JLPT chính thức không chấm Nói & Viết).
 
 ---
 
@@ -11,8 +11,8 @@
 | Ngày | Phiên 1 (Sáng/Trưa) | Phiên 2 (Tối) |
 | :---: | :--- | :--- |
 | **Thứ 2** | Xả Anki (20p) + Đọc lại tờ A4 "Tử huyệt cá nhân" (40p) + Nghe Podcast 1.0x thư giãn (30p) | Nghỉ ngơi nhẹ, kiểm tra lại đồng hồ bấm giờ, tai nghe và phiếu tô đáp án cho ngày mai |
-| **Thứ 3** | **THI THỬ TỔNG KẾT ĐỀ SỐ 10** (Đủ 140 phút chuẩn phòng thi JLPT) | Chấm điểm Đề 10 + Điền Bảng tổng kết 10 đề + Tự thưởng cho bản thân! |
-| **Thứ 4** | Xả Anki (20p) + Mổ xẻ kỹ từng câu sai cuối cùng của Đề 10 + Đóng sổ `Error Log` (90p) | Chuẩn bị tâm thế cho bài Kiểm tra đầu ra giao tiếp 15 phút ngày mai |
+| **Thứ 3** | **THI THỬ ĐÁNH GIÁ ĐỘC LẬP CUỐI KHÓA (Đề số 05 nội bộ chưa từng mở / hoặc *JLPT Official Workbook N3*)** (Đủ 140 phút chuẩn phòng thi) | Chấm theo **% câu đúng từng phần** (không quy đổi tuyến tính sang thang IRT 180) + Ghi nhận vào Bảng tổng kết 5 đề nội bộ |
+| **Thứ 4** | Xả Anki (20p) + Mổ xẻ kỹ từng câu sai cuối cùng của Đề 05 + Đóng sổ `Error Log` (90p) | Chuẩn bị tâm thế cho bài Kiểm tra đầu ra giao tiếp 15 phút ngày mai |
 | **Thứ 5** | Xả Anki (20p) + **KIỂM TRA ĐẦU RA GIAO TIẾP 15 PHÚT** với AI Giám khảo (Hội thoại + Quan điểm + Keigo) | Nhận điểm chấm đầu ra, xem lại bản ghi hội thoại và ghi nhận sự tiến bộ sau 12 tháng |
 | **Thứ 6** | Xả Anki (20p) + Viết bài tổng kết 150–200 chữ tiếng Nhật kể hành trình học tiếng Nhật 1 năm qua | Làm 5 câu "tử huyệt" cuối cùng Bước 5 + Rà soát **Checklist 10 tiêu chí tốt nghiệp N3** |
 | **Thứ 7** | Hoàn tất Checklist tốt nghiệp N3 + Lập kế hoạch duy trì / bước lên **JLPT N2** | **Lễ Tốt nghiệp N3 cá nhân — Nghỉ ngơi trọn vẹn!** |
@@ -61,28 +61,25 @@
 
 ---
 
-## Bước 1: Thi thử Tổng kết Chuẩn JLPT N3 — Đề số 10 (Final Mock Exam)
+## Bước 1: Thi thử Đánh giá Độc lập Cuối khóa — Đề số 05 (Final Mock Exam)
 
-> **Bài thi quyết định:** Làm trọn vẹn **Đề thi thử N3 số 10** trong đúng **140 phút** không gián đoạn, nghe Audio MP3 đúng 1 lượt duy nhất. Đây là thước đo chính xác nhất năng lực thực chiến của bạn trước kỳ thi JLPT N3 chính thức.
+> **Bài thi quyết định (Phân tách Đề luyện tập vs Đề đánh giá độc lập):** Trong kho nội bộ có **5 đề thi thử N3 full-length** (Đề 01–03 dùng để luyện tập có giải thích; **Đề 04–05** giữ nguyên trạng chưa từng mở làm đề đánh giá độc lập; kết hợp thêm *JLPT Official Practice Workbook N3 Vol. 1 & 2* làm chuẩn đối chiếu ngoài). Làm trọn vẹn **Đề số 05** trong đúng **140 phút** không gián đoạn, nghe Audio MP3 đúng 1 lượt duy nhất ở **Exam Mode** (KHÔNG mở trước câu hỏi/phương án của dạng `概要理解`).
 
-- **Đề thi Tổng kết Thứ 3:** [Đề thi thử N3 số 10](../10_Mock_Exams/_index.md) *(kèm Audio MP3)*
-- **Đối chiếu toàn bộ hành trình 10 đề:** [Kho 5 Đề Thi thử Full N3 (Có Audio MP3)](../10_Mock_Exams/_index.md)
+- **Đề thi Tổng kết Thứ 3:** [Đề thi thử N3 số 05](../10_Mock_Exams/de-thi-thu-n3-so-05.md) *(kèm Audio MP3 AI TTS)*
+- **Đối chiếu toàn bộ kho 5 đề & chuẩn ngoài:** [Kho 5 Đề Thi thử Full N3 & Bản đồ Đánh giá Độc lập](../10_Mock_Exams/_index.md)
 
 ---
 
-## Bước 2: Bảng Tổng kết Điểm Đề 10 & Đánh giá Năng lực Sau 10 Đề
+## Bước 2: Bảng Tổng kết % Câu Đúng Đề 05 (Không quy đổi tuyến tính sang điểm IRT 180)
 
-| Kỹ năng | Điểm Đề 10 (/60) | Chuẩn đỗ JLPT | Chuẩn tốt nghiệp xuất sắc | Trạng thái |
-| :--- | :---: | :---: | :---: | :---: |
-| **Từ vựng & Kanji** | `___ / 60` | ≥ 19 | ≥ 42 | `[ ] Đạt` |
-| **Ngữ pháp & Đọc hiểu** | `___ / 60` | ≥ 19 | ≥ 40 | `[ ] Đạt` |
-| **Nghe hiểu** | `___ / 60` | ≥ 19 | ≥ 40 | `[ ] Đạt` |
-| **TỔNG ĐIỂM ĐỀ 10** | **`___ / 180`** | **≥ 95 / 180** | **≥ 122 / 180** | **`[ ] TỐT NGHIỆP N3`** |
+> **Lưu ý chuẩn JLPT chính thức:** JLPT N3 chấm theo mô hình **IRT** (tổng đậu ≥ **95/180**, điểm liệt từng phần ≥ **19/60** cho 3 phần Từ vựng–Ngữ pháp / Đọc hiểu / Nghe hiểu). Tuyệt đối **không** hiểu 95/180 là chỉ cần đúng 52,8% câu hỏi. Dưới đây là **ngưỡng an toàn nội bộ theo % câu đúng**:
 
-> **Cách đọc kết quả Đề 10:**
-> - **≥ 125/180 (không phần nào < 38):** Bạn đã **vượt chuẩn N3 vững chắc**, hoàn toàn tự tin đi thi thật và sẵn sàng chuyển tiếp lên N2.
-> - **105 – 124/180:** Đã **đạt chuẩn đỗ N3 an toàn**. Dành thêm 1 tuần ôn lại riêng kỹ năng có điểm thấp nhất trước ngày thi thật.
-> - **< 105/180 hoặc có kỹ năng < 28:** Đừng vội nhảy lên N2! Hãy quay lại mổ xẻ kỹ `Error Log` và làm lại 2 đề điểm thấp nhất để vá chắc nền tảng.
+| Nhóm kỹ năng (Đề 05 — 102 câu) | Tỷ lệ đúng thực tế (%) | Ngưỡng an toàn nội bộ | Trạng thái |
+| :--- | :---: | :---: | :---: |
+| **Từ vựng & Ngữ pháp (Câu 1–58)** | `___ / 58 (___%)` | ≥ 75% | `[ ] Đạt` |
+| **Đọc hiểu (Câu 59–74)** | `___ / 16 (___%)` | ≥ 75% | `[ ] Đạt` |
+| **Nghe hiểu (Câu 75–102)** | `___ / 28 (___%)` | ≥ 75% | `[ ] Đạt` |
+| **TỔNG ĐỀ 05 (102 CÂU)** | **`___ / 102 (___%)`** | **≥ 80% tổng (không phần nào < 75%)** | **`[ ] ĐẠT CỔNG JLPT N3`** |
 
 ---
 
@@ -158,11 +155,11 @@ Hãy bắt đầu Phần 1 ngay nhé!
 </details>
 
 3. **Tử huyệt 3 (Kính ngữ):** お忙しいところ、お時間を（　　　）ありがとうございます。
-   - A. いただき　B. くださり　C. なさり　D. 申し上げ
+   - A. いただき　B. さしあげ　C. なさり　D. 申し上げ
 <details>
 <summary>Xem đáp án</summary>
 
-- **Đáp án đúng:** **A. いただき** (`お時間をいただき、ありがとうございます` — Cảm ơn ngài đã dành thời gian giữa lúc bận rộn ạ).
+- **Đáp án đúng:** **A. いただき** (`お時間をいただき、ありがとうございます` — Cảm ơn ngài đã dành thời gian giữa lúc bận rộn ạ). *(Lưu ý thực tế: `お時間をくださり、ありがとうございます` cũng là cách nói kính ngữ đúng và tự nhiên trong tiếng Nhật, nên không đặt `くださり` làm phương án nhiễu ở câu trắc nghiệm 1 đáp án.)*
 </details>
 
 4. **Tử huyệt 4 (Đọc hiểu kết nối):** この方法はコストが低い。（　　　）、時間がかかりすぎるという欠点がある。

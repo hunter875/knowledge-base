@@ -3,6 +3,7 @@
 [← Tuần 35](./tuan-35.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 37 →](./tuan-37.md)
 
 > **Mục tiêu trọng tâm:** Tổng hợp trọn bộ *Shinkanzen N3 Bunpou* (Phần 1–3) · Làm chủ kỹ thuật **phân biệt cặp mẫu gần nghĩa dễ sập bẫy** · Kiểm tra mốc **520 Kanji tích lũy** · Vá sạch toàn bộ lỗ hổng trong `Error Log` trước khi sang giai đoạn Đọc hiểu *Shinkanzen Dokkai*.
+> **📌 Lát cắt chuẩn Tuần 36 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 881–960** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 144–156** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

@@ -126,7 +126,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, environment, health, sleep]
 ## 問題 3：Chọn từ thích hợp nhất điền vào chỗ trống （　）. (Câu 15–25)
 
 **Câu 15.** 飲み終わった ペットボトルは、ラベルを はがして （　）を すすいでから 出して ください。
-1. 中身
+1. 中
 2. 表面
 3. 成分
 4. 原料
@@ -207,15 +207,15 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, environment, health, sleep]
 3. かなり
 4. ようやく
 
-**Câu 28.** 寝る 前に 温かい ハーブティーを 飲むと、気持ちが **穏やかに** なる。
+**Câu 28.** 寝る 前に 温かい ハーブティーを 飲むと、気持ちが **穏やかに なる**。
 1. 落ち着く
 2. 明るくなる
 3. 元気になる
 4. 楽しくなる
 
-**Câu 29.** 最近の 家電は 省エネ性能が **優れて** いて、電気代が 安く すむ。
+**Câu 29.** 最近の 家電は 省エネ性能が **優れて いて**、電気代が 安く すむ。
 1. とても よい
-2. とても 高い
+2. とても 強い
 3. とても 新しい
 4. とても 珍しい
 
@@ -286,7 +286,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, environment, health, sleep]
 **Câu 39.** 夜 遅くに コーヒーを 飲んだ （　）、なかなか 寝付けなかった。
 1. おかげで
 2. せいで
-3. ために
+3. わりに
 4. うちに
 
 **Câu 40.** プラスチックごみの 問題は、日本 （　）世界中で 深刻に なって いる。
@@ -1043,7 +1043,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, environment, health, sleep]
 
 **Câu 95.** Chọn câu đáp lại phù hợp nhất (1, 2 hoặc 3).
 1. いえ、まだ 食べて いません。
-2. ありがとう、お気遣い 感謝します。
+2. ありがとうございます、お気遣い 感謝します。
 3. ええ、明日 寝る つもりです。
 
 <details>
@@ -1052,7 +1052,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, environment, health, sleep]
 > **[Kịch bản]**
 > 女：最近 残業が 続いて いますから、無理なさらず しっかり 休んで くださいね。
 > 1. いえ、まだ 食べて いません。
-> 2. ありがとう、お気遣い 感謝します。
+> 2. ありがとうございます、お気遣い 感謝します。
 > 3. ええ、明日 寝る つもりです。
 
 </details>

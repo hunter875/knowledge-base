@@ -3,6 +3,7 @@
 [← Tuần 45](./tuan-45.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 47 →](./tuan-47.md)
 
 > **Mục tiêu trọng tâm:** **0 từ mới — thuần luyện đề, vá lỗi & tăng phản xạ!** Tập trung **vá kỹ năng yếu nhất** (Đọc trung văn hoặc Nghe hiểu) sau kết quả Đề 01–02 + luyện nói trình bày quan điểm trôi chảy **4 phút** không vấp.
+> **📌 Lát cắt chuẩn Tuần 46 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1681–1760** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 275–287** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

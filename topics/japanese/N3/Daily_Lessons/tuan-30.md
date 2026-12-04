@@ -3,6 +3,7 @@
 [← Tuần 29](./tuan-29.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 31 →](./tuan-31.md)
 
 > **Mục tiêu trọng tâm Tuần 30:** *Try! N3* Chương 9–10 (Liên quan & Đối tượng `～について / ～に関して / ～に対して / ～にとって`) · Làm chủ **Văn nói Rút gọn N3** (`～ちゃう / ～とく / ～なきゃ / ～って`) · Nghe bắt ý tốc độ tự nhiên.
+> **📌 Lát cắt chuẩn Tuần 30 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 401–480** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 66–78** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 

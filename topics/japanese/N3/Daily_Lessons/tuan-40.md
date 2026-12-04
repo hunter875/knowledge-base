@@ -3,6 +3,7 @@
 [← Tuần 39](./tuan-39.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 41 →](./tuan-41.md)
 
 > **Mục tiêu trọng tâm:** **Kiểm tra Tháng 9** — Bấm giờ **1 đề Dokkai N3 hoàn chỉnh** (đo tốc độ & độ chính xác 4 dạng: Đoản văn, Trung văn, Trường văn, Tìm kiếm thông tin) + **Hội thoại 10 phút** chủ đề Công nghệ / Công việc kết hợp [Kính ngữ Keigo & IT/BrSE](../03_Grammar/Grammar_List/kinh-ngu-keigo-va-horenso-cong-so.md).
+> **📌 Lát cắt chuẩn Tuần 40 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1201–1280** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 197–209** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

@@ -296,7 +296,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, telework, office]
 3. について
 4. によって
 
-**Câu 42.** 退社するときは、パソコンの電源を切らずに開け（　　　）にしないでください。
+**Câu 42.** 退社するときは、パソコンの電源を切らずにつけ（　　　）にしないでください。
 1. がち
 2. かけ
 3. っぱなし
@@ -305,7 +305,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, telework, office]
 **Câu 43.** 集中力を保つため、私は毎朝仕事の前に10分だけ机の上を片づける（　　　）。
 1. ことにしている
 2. ことになっている
-3. ようにしている
+3. わけがない
 4. ようになっている
 
 **Câu 44.** 部長、先ほどお送りした企画書ですが、もう（　　　）でしょうか。
@@ -322,9 +322,9 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, telework, office]
 
 **Câu 46.** 同僚「あ、今日の会議の資料、まだコピーしてなかった！」  
 私「大丈夫、さっき私が人数分コピーし（　　　）から。」
-1. ちゃった
+1. ちゃう
 2. といた
-3. てる
+3. てくる
 4. なきゃ
 
 **Câu 47.** 後輩「先輩、すみません。うっかり元のデータを消し（　　　）んです！」  
@@ -350,11 +350,11 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, telework, office]
 3. こんなに楽なのかと
 4. 朝が
 
-**Câu 50.** 報連相が ＿＿＿　＿＿＿　★　＿＿＿ 仕事は進まない。
-1. どんなに
-2. 個人の能力が
-3. できなければ、
-4. 高くても
+**Câu 50.** ＿＿＿　＿＿＿　★　＿＿＿ 仕事は進まない。
+1. チーム内の
+2. なければ、
+3. 連携が
+4. どんなに優秀でも
 
 **Câu 51.** 締め切りまで ＿＿＿　＿＿＿　★　＿＿＿ おいたほうがいい。
 1. 今のうちに
@@ -853,6 +853,8 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, telework, office]
 ---
 
 ### 問題 3　概要理解（Câu 87〜89）
+
+> **🎧 Quy tắc Exam Mode (Chuẩn JLPT N3):** Trong kỳ thi thật, dạng **概要理解 (Câu 87–89)** **KHÔNG in sẵn câu hỏi và 4 phương án**. Khi thi thử, hãy che phần lựa chọn và chỉ nghe Audio trước, sau khi nghe xong mới đối chiếu.
 > *Nghe toàn bộ đoạn nói/hội thoại và nắm bắt ý chính, chủ đề hoặc quan điểm của người nói. (4 đáp án)*
 
 **Câu 87.** 女の人は何について話していますか。

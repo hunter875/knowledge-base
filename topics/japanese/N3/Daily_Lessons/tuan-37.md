@@ -3,6 +3,7 @@
 [← Tuần 36 (Kiểm tra Tháng 8)](./tuan-36.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 38 →](./tuan-38.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Dokkai* — Làm chủ **Đoản văn (短文 150–250 chữ)** & kỹ thuật săn tìm **ý chính tác giả (`筆者の言いたいこと`)** qua hệ thống từ nối vàng (`しかし / つまり / むしろ`) và đuôi câu chủ trương, giải quyết 1 bài đoản văn trong tối đa **2,5 phút**.
+> **📌 Lát cắt chuẩn Tuần 37 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 961–1040** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 157–170** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

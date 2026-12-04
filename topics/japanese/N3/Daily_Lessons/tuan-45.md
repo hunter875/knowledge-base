@@ -3,6 +3,7 @@
 [← Tuần 44 (Kiểm tra Tháng 10)](./tuan-44.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 46 →](./tuan-46.md)
 
 > **Mục tiêu trọng tâm:** **0 từ mới** — Thi thử bấm giờ trọn vẹn **[Đề thi thử N3 số 01](../10_Mock_Exams/de-thi-thu-n3-so-01.md)** (tái đấu / hoàn thiện nếu Tuần 44 chưa đạt ≥ 75/100) & **[Đề thi thử N3 số 02](../10_Mock_Exams/de-thi-thu-n3-so-02.md)** (có sẵn Audio MP3) + Mổ xẻ toàn bộ lỗi sai về Ngữ pháp Thời gian (`～うちに` / `最中に` / `たびに` / `以来`), Đọc hiểu & Nghe hiểu.
+> **📌 Lát cắt chuẩn Tuần 45 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1601–1680** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 262–274** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

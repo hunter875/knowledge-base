@@ -3,6 +3,7 @@
 [← Tuần 38](./tuan-38.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 40 (Kiểm tra Tháng 9) →](./tuan-40.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Dokkai* — Tìm kiếm thông tin (`情報検索`: tờ rơi, bảng biểu, thông báo sự kiện, điều kiện loại trừ nhanh trong **≤ 3 phút/bài**).
+> **📌 Lát cắt chuẩn Tuần 39 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 1121–1200** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 184–196** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

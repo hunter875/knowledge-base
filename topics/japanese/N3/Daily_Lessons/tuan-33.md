@@ -3,6 +3,7 @@
 [← Tuần 32 (Kiểm tra Tháng 7)](./tuan-32.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 34 →](./tuan-34.md)
 
 > **Mục tiêu trọng tâm:** *Shinkanzen N3 Bunpou* Phần 1 — Làm chủ 3 nhóm ngữ pháp trọng điểm: **Thời gian** (`～たびに / ～とたんに / ～最中に`), **Nguyên nhân** (`～ことから / ～ものだから`), **Điều kiện** (`～さえ～ば`) · Phân biệt sắc thái & nối câu tự nhiên.
+> **📌 Lát cắt chuẩn Tuần 33 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 641–720** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 105–117** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

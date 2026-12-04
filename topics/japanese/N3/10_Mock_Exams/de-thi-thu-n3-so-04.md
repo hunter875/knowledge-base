@@ -28,7 +28,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, culture, aging-society, disas
 
 ### 問題 1　＿＿＿のことばの読み方として最もよいものを、1・2・3・4から一つ選びなさい。
 
-**Câu 1.** 災害に備えて、水や食料を3日分以上**備蓄**しておくことが勧められている。
+**Câu 1.** 災害のときに困らないよう、水や食料を3日分以上**備蓄**することが勧められている。
 1. びちく
 2. びっく
 3. ひちく
@@ -132,7 +132,7 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, culture, aging-society, disas
 3. 親しい
 4. 涼しい
 
-**Câu 17.** 地震で電車が止まり、駅から自宅まで2時間も歩いたので足が（　　　）に疲れた。
+**Câu 17.** 地震で電車が止まり、駅から自宅まで2時間も歩いたので、（　　　）に疲れた。
 1. ぺこぺこ
 2. くたくた
 3. ばらばら
@@ -846,6 +846,8 @@ tags: [japanese, jlpt, n3, mock-exam, full-length, culture, aging-society, disas
 ---
 
 ### 問題 3　概要理解（Câu 87〜89）
+
+> **🎧 Quy tắc Exam Mode (Chuẩn JLPT N3):** Trong kỳ thi thật, dạng **概要理解 (Câu 87–89)** **KHÔNG in sẵn câu hỏi và 4 phương án**. Khi thi thử, hãy che phần lựa chọn và chỉ nghe Audio trước, sau khi nghe xong mới đối chiếu.
 > *Nghe toàn bộ đoạn nói và nắm bắt chủ旨, ý chính hoặc thông điệp của người nói. (4 đáp án)*
 
 **Câu 87.** 女の人は主に何について話していますか。

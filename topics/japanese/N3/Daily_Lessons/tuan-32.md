@@ -3,6 +3,7 @@
 [← Tuần 31](./tuan-31.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 33 →](./tuan-33.md)
 
 > **Mục tiêu trọng tâm:** Tổng ôn trọn bộ *Try! N3* (Chương 1–11) · Củng cố toàn bộ khung ngữ pháp nền tảng N3 · Luyện Độc thoại giải thích **Vấn đề – Nguyên nhân – Giải pháp** dài 3 phút không vấp · Chốt bài Kiểm tra tổng hợp Tháng 7.
+> **📌 Lát cắt chuẩn Tuần 32 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 561–640** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 92–104** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ---
 

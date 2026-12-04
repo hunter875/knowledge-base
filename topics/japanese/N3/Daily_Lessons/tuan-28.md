@@ -3,6 +3,7 @@
 [← Tuần 27](./tuan-27.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 29 →](./tuan-29.md)
 
 > **Mục tiêu trọng tâm Tuần 28 (Kiểm tra Tháng 6):** Tổng ôn toàn bộ *Try! N3* Chương 1–6 · Kiểm tra đọc/nhận mặt **400 Kanji** (N4 + nửa đầu N3) · Hoàn thành **Mini-Test tổng hợp & Đọc trung văn 10 câu** đạt chuẩn ≥ 80%.
+> **📌 Lát cắt chuẩn Tuần 28 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 241–320** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 40–52** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 

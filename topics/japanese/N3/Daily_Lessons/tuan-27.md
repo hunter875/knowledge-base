@@ -3,6 +3,7 @@
 [← Tuần 26](./tuan-26.md) | [Lịch N3](../../N3-LICH-HOC-HANG-NGAY.md) | [START-HERE](../../START-HERE.md) | [Tuần 28 (Kiểm tra Tháng 6) →](./tuan-28.md)
 
 > **Mục tiêu trọng tâm Tuần 27:** *Try! N3* Chương 5–6 (Nhượng bộ & Phê phán `～にもかかわらず / ～くせに / ～わりに / ～たとえ～ても`) · Nạp từ vựng *Tango N3* · Luyện nói so sánh A vs B có lập luận rõ ràng.
+> **📌 Lát cắt chuẩn Tuần 27 (Khớp 100% Lịch tổng & Session Player):** Ngoài các từ/Kanji trọng điểm minh họa trong Bước 2, học viên nạp đủ **Từ vựng STT 161–240** trong [ull-tu-vung-n3.md](../01_Vocabulary/Word_List/full-tu-vung-n3.md) / Anki [jlpt-n3-full.csv](../01_Vocabulary/Flashcards/jlpt-n3-full.csv) và **Kanji STT 27–39** trong [ull-kanji-n3.md](../02_Kanji/full-kanji-n3.md) (theo họ từ Word Family).
 
 ### Lịch phân bổ 6 ngày học + Chủ nhật nghỉ phục hồi (200p thực học + 40p nghỉ ngắn = 4 tiếng/ngày)
 
