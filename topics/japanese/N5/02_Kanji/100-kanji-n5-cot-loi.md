@@ -1,4 +1,4 @@
-# 100 Kanji N5 Cốt Lõi (Theo 8 Chủ Đề)
+# 120 Kanji N5 Cốt Lõi (Hợp nhất 79 + 100 + 18 chữ thiết yếu — Theo 10 Chủ Đề)
 
 > **Mẹo học Kanji N5:** Không học thuộc lòng âm On/Kun rời rạc. Hãy nhớ **Nghĩa Hán Việt** để liên tưởng nhanh, sau đó học thẳng qua **Từ vựng thực tế (Kana)**.
 
@@ -163,4 +163,41 @@
 | **白** | ![白\|60](../../../../assets/images/japanese/kanjivg/0767d.svg) | **BẠCH** | Màu trắng | 白い (しろい), 面白い (おもしろい) |
 | **早** | ![早\|60](../../../../assets/images/japanese/kanjivg/065e9.svg) | **TẢO** | Sớm / Nhanh | 早い (はやい), 早く (はやく) |
 | **好** | ![好\|60](../../../../assets/images/japanese/kanjivg/0597d.svg) | **HẢO** | Thích | 好き (すき), 大好き (だいすき) |
+
+---
+
+## 9. Gia đình, Quốc gia & Thời điểm trong ngày (12 chữ — Hợp nhất & Mở rộng N5)
+
+| Kanji | Thứ tự nét | Hán Việt | Nghĩa | Từ vựng thực tế (Kana) |
+| :---: | :---: | :--- | :--- | :--- |
+| **午** | ![午\|60](../../../../assets/images/japanese/kanjivg/05348.svg) | **NGỌ** | Buổi trưa (Ngọ) | 午前 (ごぜん), 午後 (ごご), 正午 (しょうご) |
+| **国** | ![国\|60](../../../../assets/images/japanese/kanjivg/056fd.svg) | **QUỐC** | Đất nước / Quốc gia | 国 (くに), 外国 (がいこく), 中国 (ちゅうごく), 外国人 (がいこくじん) |
+| **家** | ![家\|60](../../../../assets/images/japanese/kanjivg/05bb6.svg) | **GIA** | Nhà / Gia đình | 家 (いえ / うち), 家族 (かぞく), 作家 (さっか) |
+| **族** | ![族\|60](../../../../assets/images/japanese/kanjivg/065cf.svg) | **TỘC** | Gia tộc / Họ hàng | 家族 (かぞく), 水族館 (すいぞくかん) |
+| **兄** | ![兄\|60](../../../../assets/images/japanese/kanjivg/05144.svg) | **HUYNH** | Anh trai | 兄 (あに), お兄さん (おにいさん), 兄弟 (きょうだい) |
+| **弟** | ![弟\|60](../../../../assets/images/japanese/kanjivg/05f1f.svg) | **ĐỆ** | Em trai | 弟 (おとうと), 兄弟 (きょうだい) |
+| **姉** | ![姉\|60](../../../../assets/images/japanese/kanjivg/059c9.svg) | **TỶ** | Chị gái | 姉 (あね), お姉さん (おねえさん) |
+| **妹** | ![妹\|60](../../../../assets/images/japanese/kanjivg/059b9.svg) | **MUỘI** | Em gái | 妹 (いもうと), 姉妹 (しまい) |
+| **京** | ![京\|60](../../../../assets/images/japanese/kanjivg/04eac.svg) | **KINH** | Kinh đô (Tokyo/Kyoto) | 東京 (とうきょう), 京都 (きょうと) |
+| **朝** | ![朝\|60](../../../../assets/images/japanese/kanjivg/0671d.svg) | **TRIÊU** | Buổi sáng | 朝 (あさ), 毎朝 (まいあさ), 朝ごはん (あさごはん) |
+| **昼** | ![昼\|60](../../../../assets/images/japanese/kanjivg/0663c.svg) | **TRÚ** | Buổi trưa | 昼 (ひる), 昼ごはん (ひるごはん), 昼休み (ひるやすみ) |
+| **夜** | ![夜\|60](../../../../assets/images/japanese/kanjivg/0591c.svg) | **DẠ** | Buổi tối / Đêm | 夜 (よる), 今夜 (こんや), 夜ごはん (よるごはん) |
+
+---
+
+## 10. Bốn mùa, Thiên nhiên, Đồ ăn & Sức khỏe (8 chữ — Chuẩn bị lên N4)
+
+| Kanji | Thứ tự nét | Hán Việt | Nghĩa | Từ vựng thực tế (Kana) |
+| :---: | :---: | :--- | :--- | :--- |
+| **春** | ![春\|60](../../../../assets/images/japanese/kanjivg/06625.svg) | **XUÂN** | Mùa xuân | 春 (はる), 春休み (はるやすみ) |
+| **夏** | ![夏\|60](../../../../assets/images/japanese/kanjivg/0590f.svg) | **HẠ** | Mùa hè | 夏 (なつ), 夏休み (なつやすみ) |
+| **秋** | ![秋\|60](../../../../assets/images/japanese/kanjivg/079cb.svg) | **THU** | Mùa thu | 秋 (あき), 秋分 (しゅうぶん) |
+| **冬** | ![冬\|60](../../../../assets/images/japanese/kanjivg/051ac.svg) | **ĐÔNG** | Mùa đông | 冬 (ふゆ), 冬休み (ふゆやすみ) |
+| **海** | ![海\|60](../../../../assets/images/japanese/kanjivg/06d77.svg) | **HẢI** | Biển | 海 (うみ), 海外 (かいがい), 北海道 (ほっかいどう) |
+| **魚** | ![魚\|60](../../../../assets/images/japanese/kanjivg/09b5a.svg) | **NGƯ** | Cá | 魚 (さかな), 金魚 (きんぎょ), 焼き魚 (やきざかな) |
+| **肉** | ![肉\|60](../../../../assets/images/japanese/kanjivg/08089.svg) | **NHỤC** | Thịt | 肉 (にく), 牛肉 (ぎゅうにく), 豚肉 (ぶたにく), 鶏肉 (とりにく) |
+| **病** | ![病\|60](../../../../assets/images/japanese/kanjivg/075c5.svg) | **BỆNH** | Bệnh tật | 病院 (びょういん), 病気 (びょうき) |
+
+---
+
 > *Hình thứ tự nét Kanji: [KanjiVG](../../../../assets/images/japanese/kanjivg/ATTRIBUTION.md) (© Ulrich Apel, CC BY-SA 3.0 — hiển thị offline).*

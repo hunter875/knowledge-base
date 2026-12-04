@@ -232,7 +232,7 @@ tags: [japanese, jlpt, n5, mock-exam, full-length, final-review]
 ## 問題 1：Chọn ngữ pháp thích hợp nhất điền vào chỗ trống （　）. (Câu 31–46)
 
 **Câu 31.** まいあさ いぬと こうえん （　） さんぽします。
-1. で  
+1. が  
 2. に  
 3. を  
 4. へ  
@@ -268,8 +268,8 @@ tags: [japanese, jlpt, n5, mock-exam, full-length, final-review]
 4. ほど  
 
 **Câu 37.** わたしは いつも ラジオを （　）あさごはんを たべます。
-1. きいてから  
-2. きくまえに  
+1. きくながら  
+2. きいてながら  
 3. ききながら  
 4. きいたり  
 
@@ -809,7 +809,7 @@ B:「とても （　）。」
 <details><summary>📜 Mở Kịch bản (chỉ xem SAU khi đã nghe Audio)</summary>
 
 > **[Kịch bản]**  
-> びじゅつかんで しゃしんを とりたいです。みせの ひとに なんといいますか。  
+> びじゅつかんで しゃしんを とりたいです。びじゅつかんの ひとに なんといいますか。  
 > 1. ここで しゃしんを とらなければ なりませんか。  
 > 2. ここで しゃしんを とっても いいですか。  
 > 3. ここで しゃしんを とらないで ください。

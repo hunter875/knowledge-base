@@ -1,6 +1,7 @@
-# 25 Mẫu Câu Ngữ Pháp N5 Thực Chiến (Minna no Nihongo Bài 1–25)
+# 35 Mẫu Câu & Kiến Thức Ngữ Pháp N5 Cốt Lõi (Đầy đủ 23 Nhóm — Minna I Bài 1–25 & Nền Tảng Lên N4)
 
-> **Cấu trúc mỗi mẫu:** Công thức → Chức năng → 2 ví dụ tự nhiên + dịch → Lỗi thường gặp cần tránh.
+> **Cấu trúc mỗi mẫu:** Công thức → Chức năng → Ví dụ tự nhiên + dịch → Lỗi thường gặp. Cuối tài liệu có **Bài tập 3 cấp độ (Nhận diện · Phân biệt · Vận dụng)** kèm đáp án kiểm định.
+> **Tài liệu bổ trợ:** [Hệ thống 15 Trợ từ N5](../Grammar_List/tro-tu-n5.md) · [Lượng từ & Số đếm](../../01_Vocabulary/Word_List/luong-tu-va-so-dem.md)
 
 ---
 
@@ -229,3 +230,158 @@
   1. お金（かね）があったら、車（くるま）を買いたいです。 → Nếu có tiền, tôi muốn mua ô tô.
   2. 雨（あめ）が降（ふ）っても、出（で）かけます。 → Dù trời có mưa, tôi vẫn ra ngoài.
 - **Lỗi thường gặp:** Chia thể điều kiện sai ở tính từ đuôi い (安い → **安かったら** / **安くても**).
+
+---
+
+### 26. Phân nhóm Động từ (Nhóm I · II · III) & Bảng Chia 5 Thể N5 Bắt buộc
+- **Quy tắc phân nhóm (từ thể ます):**
+  - **Nhóm I (五段):** Âm trước `ます` thuộc hàng **い** (`書きます・飲みます・買います・話します・待ちます`).
+  - **Nhóm II (一段):** Âm trước `ます` thuộc hàng **え** (`食べます・寝ます・教えます`) + **ngoại lệ hàng い bắt buộc nhớ ở N5**: `起きます・見ます・います・借ります・降ります・浴びます・できます・着ます`.
+  - **Nhóm III (Bất quy tắc):** Chỉ có `来ます (きます)` và `します` (+ `N します` như `勉強します`).
+- **Bảng chuyển thể cốt lõi (Nền tảng bắt buộc trước khi lên N4):**
+
+| Nhóm | Thể ます | Thể Từ điển (`辞書形`) | Thể `て` (`て形`) | Thể `た` (`た形`) | Thể `ない` (`ない形`) |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **I (い・ち・り)** | 買います / 待ちます | 買う / 待つ | 買**って** / 待**って** | 買**った** / 待**った** | 買**わ**ない / 待**た**ない |
+| **I (み・び・に)** | 飲みます / 遊びます | 飲む / 遊ぶ | 飲**んで** / 遊**んで** | 飲**んだ** / 遊**んだ** | 飲**ま**ない / 遊**ば**ない |
+| **I (き / ぎ)** | 書きます / 急ぎます | 書く / 急ぐ | 書**いて** / 急**いで** | 書**いた** / 急**いだ** | 書**か**ない / 急**が**ない |
+| **I (ngoại lệ)** | **行きます** | 行く | **行って** | **行った** | 行かない |
+| **I (し)** | 話します | 話す | 話**して** | 話**した** | 話**さ**ない |
+| **II** | 食べます / 起きます | 食べる / 起きる | 食べ**て** / 起き**て** | 食べ**た** / 起き**た** | 食べ**ない** / 起き**ない** |
+| **III** | 来ます / します | 来る (`くる`) / する | 来て (`きて`) / して | 来た (`きた`) / した | 来ない (`こない`) / しない |
+
+- **Lỗi thường gặp:** Nhầm `帰ります (かえります)` là Nhóm II (đây là **Nhóm I**: `帰る・帰って・帰らない`); nhầm `来ない` đọc là ~~きない~~ (đúng là **`こない`**).
+
+---
+
+### 27. Hệ thống Đại từ Chỉ định `こ・そ・あ・ど` (Bài 2 & 3)
+- **Bảng đối chiếu đầy đủ:**
+
+| Loại | Gần người nói (`こ`) | Gần người nghe (`そ`) | Xa cả hai (`あ`) | Nghi vấn (`ど`) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Đồ vật (độc lập)** | これ | それ | あれ | どれ |
+| **Bổ nghĩa (+ N)** | この + N | その + N | あの + N | どの + N |
+| **Địa điểm** | ここ | そこ | あそこ | どこ |
+| **Phương hướng / Lịch sự** | こちら | そちら | あちら | どちら |
+
+- **Ví dụ:** 1. こちらの部屋は静かです。 → Căn phòng phía này yên tĩnh. 2. どの靴がいちばん安いですか。 → Đôi giày nào rẻ nhất?
+- **Lỗi thường gặp:** Dùng `これ本` thay vì **`この本`**; nhầm `どちら` (hỏi giữa 2 thứ) với `どれ` (hỏi từ 3 thứ trở lên).
+
+---
+
+### 28. Từ Nghi vấn + `か` (Bất định) & `も + Phủ định` (Phủ định hoàn toàn)
+- **Công thức:** `だれか / なにか / どこか` (ai đó / cái gì đó / đâu đó) · `だれも〜ません / なにも〜ません / どこへも〜ません` (không ai / không gì / không đi đâu cả).
+- **Ví dụ:**
+  1. 部屋にだれかいますか。— いいえ、だれもいません。 → Trong phòng có ai không? — Không, chẳng có ai cả.
+  2. 日曜日はどこへも行きませんでした。 → Chủ nhật tôi chẳng đi đâu cả.
+- **Lỗi thường gặp:** Giữ lại `が / を` khi dùng `か / も` (sai: ~~なにかを食べます~~ → chuẩn N5 thường bỏ `を`: **なにか食べます**; phủ định luôn bỏ `は/が/を`: **なにも食べません**).
+
+---
+
+### 29. Thể Lịch sự (`丁寧体`) vs Thể Thông thường (`普通体` — Bài 20)
+- **Chức năng:** Dùng với bạn bè/gia đình và **bắt buộc dùng** trước các mẫu câu N5–N4 (`〜と思います`, `〜と言いました`, `〜でしょう`, mệnh đề bổ nghĩa danh từ, `〜とき`).
+- **Quy đổi 4 loại từ:**
+  - **Động từ:** `食べます → 食べる` / `食べません → 食べない` / `食べました → 食べた` / `食べませんでした → 食べなかった`
+  - **い-adj:** Bỏ `です` (`高い・高くない・高かった・高くなかった`)
+  - **な-adj & Danh từ:** `です → だ` / `じゃありません → じゃない` / `でした → だった` / `じゃありませんでした → じゃなかった`
+- **Ví dụ:** 1. あした、東京へ行く？— うん、行く。 → Mai cậu đi Tokyo à? — Ừ, đi. 2. きのうはひまだった。 → Hôm qua tớ rảnh.
+- **Lỗi thường gặp:** Quên đổi `です → だ` khi đứng trước `と思います` (`雨だと思います`, không nói ~~雨と思います~~).
+
+---
+
+### 30. Trình tự Hành động: `V1 てから、V2` · `V(辞書形)/N の 前に` · `V(た形)/N の あとで` (Bài 16 & 18)
+- **Chức năng:** `てから` (sau khi làm xong V1 thì làm V2); `前に` (trước khi...); `あとで` (sau khi...).
+- **Ví dụ:**
+  1. 寝（ね）る前（まえ）に、歯（は）をみがきます。 → Trước khi ngủ tôi đánh răng.
+  2. 仕事（しごと）が終（お）わってから、ジムへ行きます。 → Sau khi tan làm tôi đi phòng gym.
+  3. 映画（えいが）を見たあとで、レストランで食べました。 → Sau khi xem phim tôi đã ăn ở nhà hàng.
+- **Lỗi thường gặp:** Chia động từ trước `前に` sang thể quá khứ (TRƯỚC `前に` **luôn luôn dùng Thể Từ điển** dù câu ở quá khứ: `日本へ行く前に、日本語を勉強しました`).
+
+---
+
+### 31. Không cần thiết: `V(ない) なくてもいいです` (Bài 17)
+- **Chức năng:** Diễn tả việc không bắt buộc phải làm ("Không cần phải... cũng được") — cặp đối lập với `V なければなりません` (Phải...).
+- **Ví dụ:**
+  1. あしたは休みですから、早く起きなくてもいいです。 → Mai là ngày nghỉ nên không cần dậy sớm.
+  2. 靴（くつ）を脱（ぬ）がなくてもいいですか。 → Không cần cởi giày có được không?
+- **Lỗi thường gặp:** Nhầm `なくてもいいです` (không cần phải làm) với `てはいけません` (bị cấm không được làm).
+
+---
+
+### 32. Cho & Nhận đầy đủ: `くれます` & `V てあげます / もらいます / くれます` (Bài 24)
+- **Chức năng:**
+  - **くれます:** Người khác cho **mình** (hoặc người nhà mình): `友達が私に本をくれました。`
+  - **V てあげます:** Mình làm giúp người khác (`母に料理を作ってあげました`).
+  - **V てもらいます:** Mình nhờ / được người khác làm cho (`先生に漢字を教えてもらいました`).
+  - **V てくれます:** Người khác chủ động làm giúp mình (`山田さんが駅まで送ってくれました`).
+- **Lỗi thường gặp:** Nói ~~友達が私に本をあげました~~ (SAI — người khác cho mình **bắt buộc dùng くれました**).
+
+---
+
+### 33. Chuyển biến Trạng thái: `い-adj(く) なります` / `な-adj・N に なります` (Bài 19)
+- **Chức năng:** Diễn tả sự thay đổi trạng thái theo thời gian ("Trở nên..., thành...").
+- **Ví dụ:**
+  1. 3月になって、だんだん暖（あたた）かくなりました。 → Sang tháng 3, trời dần trở nên ấm áp hơn.
+  2. 妹（いもうと）は来年（らいねん）20歳（はたち）になります。 → Sang năm em gái tôi sẽ tròn 20 tuổi.
+- **Lỗi thường gặp:** Dùng `に` sau tính từ đuôi `い` (sai: ~~暖かになります~~ → đúng: **`暖かくなります`**).
+
+---
+
+### 34. Song song `V(ます) ながら` & Điều kiện tự nhiên `V(辞書形) と` (Bài 23)
+- **Chức năng:**
+  - **V1(ます) ながら V2:** Vừa làm V1 vừa làm V2 (V2 là hành động chính).
+  - **V(辞書形) と、〜:** Cứ hễ làm V thì tất yếu xảy ra kết quả tự nhiên / chỉ đường / hướng dẫn máy móc.
+- **Ví dụ:**
+  1. 音楽（おんがく）を聞（き）きながら、勉強（べんきょう）します。 → Tôi vừa nghe nhạc vừa học bài.
+  2. このボタンを押（お）すと、切符（きっぷ）が出（で）ます。 → Hễ ấn nút này thì vé sẽ ra.
+  3. 次の角（かど）を右へ曲がると、左に銀行があります。 → Cứ rẽ phải ở góc tới là thấy ngân hàng bên trái.
+- **Lỗi thường gặp:** Dùng câu mệnh lệnh / rủ rê (`ください・ましょう・たい`) ở vế sau của `〜と` (sai: ~~駅に着くと電話してください~~ → phải dùng **`駅に着いたら電話してください`**).
+
+---
+
+### 35. Phỏng đoán & Xác nhận: `普通形 + でしょう` (Bài 21)
+- **Chức năng:** Dự đoán lịch sự ("Chắc là...") hoặc hỏi xác nhận nhẹ nhàng với giọng lên ở cuối (`〜でしょう？`: "...phải không?").
+- **Ví dụ:**
+  1. 明日（あした）は雨（あめ）でしょう。 → Ngày mai chắc là sẽ mưa.
+  2. 日本の夏は暑いでしょう？ → Mùa hè ở Nhật nóng lắm phải không?
+- **Lỗi thường gặp:** Thêm `だ` sau danh từ/tính từ đuôi `な` trước `でしょう` (sai: ~~雨だでしょう~~ → đúng: **`雨でしょう`**).
+
+---
+
+## Ngân hàng Bài tập Ngữ pháp N5 — 3 Cấp độ (Nhận diện · Phân biệt · Vận dụng)
+
+### Cấp 1 — Nhận diện & Chia thể đúng
+1. Chia sang thể `て` và thể `ない`: `書きます`, `行きます`, `帰ります`, `来ます`, `飲みます`, `起きます`.
+2. Chọn đáp án đúng: 寝る（　）に、日記を書きます。 `(1. あと  2. まえ  3. から  4. まで)`
+3. Chọn đáp án đúng: あしたは休みですから、会社へ行か（　）。 `(1. なければなりません  2. なくてもいいです  3. てはいけません  4. ないでください)`
+
+### Cấp 2 — Phân biệt cặp ngữ pháp dễ nhầm
+4. Chọn đúng giữa `あげました / もらいました / くれました`:
+   - (a) 誕生日に、友達が私に花を（　）。
+   - (b) 私は先生に日本語を教えて（　）。
+5. Chọn đúng giữa `〜と` và `〜たら`:
+   - (a) 春になる（　）、桜が咲きます。
+   - (b) うちに帰っ（　）、すぐ電話してください。
+6. Chọn đúng: きのう私が（　）本は、とても面白かったです。 `(1. 買いました  2. 買った  3. 買う  4. 買って)`
+
+### Cấp 3 — Vận dụng viết câu hoàn chỉnh
+7. Dịch sang tiếng Nhật: *"Sau khi tan làm, tôi sẽ đến siêu thị mua rau rồi về nhà."*
+8. Dịch sang tiếng Nhật: *"Tôi nghĩ là anh Tanaka ngày mai sẽ không đến bữa tiệc."*
+9. Dịch sang tiếng Nhật: *"Dù trời có mưa, tôi vẫn sẽ đi chạy bộ ở công viên."*
+10. Dịch sang tiếng Nhật: *"Trong các môn thể thao, tôi thích bơi lội nhất, nhưng tôi không giỏi lắm."*
+
+<details>
+<summary>🔑 Xem đáp án & giải thích Bài tập Ngữ pháp 3 Cấp</summary>
+
+1. `書いて/書かない` · `行って/行かない` · `帰って/帰らない` (Nhóm I) · `来て(きて)/来ない(こない)` · `飲んで/飲まない` · `起きて/起きない` (Nhóm II ngoại lệ).
+2. **2 (`まえ`)** — `V(辞書形) + 前に`.
+3. **2 (`なくてもいいです`)** — ngày nghỉ nên không cần phải đi làm.
+4. (a) **くれました** (bạn cho mình); (b) **もらいました** (mình được thầy dạy cho).
+5. (a) **と** (quy luật tự nhiên sang xuân hoa nở); (b) **たら** (vế sau là yêu cầu `ください`, không dùng `と`).
+6. **2 (`買った`)** — mệnh đề bổ nghĩa danh từ dùng thể thông thường (quá khứ).
+7. `仕事が終わってから、スーパーで野菜を買って、うちへ帰ります。`
+8. `田中さんはあしたパーティーに来ないと思います。`
+9. `雨が降っても、公園を走ります。` (hoặc `公園でジョギングします。`)
+10. `スポーツの中で水泳がいちばん好きですが、あまり上手じゃありません。`
+
+</details>
