@@ -28,7 +28,10 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 
 ## 2. Dự án Cụ thể (`projects/`)
 
-*(Chưa có bài viết dự án nào — sẽ tự động cập nhật khi xử lý dữ liệu)*
+### AWS Security Lab (`projects/aws-security-lab/`) — 3 bài
+- [AWS Security Lab — Tổng quan & Đánh giá Tình hình](./projects/aws-security-lab/tong-quan-va-danh-gia.md) — Tình hình thực tế bộ lab (0/12 NOT RUN), bảng theo dõi 12 phiếu `SEC-01..12` & lộ trình Đợt A/B/C.
+- [Bảo mật AWS cho SaaS quản lý kho (`Design.md`)](./projects/aws-security-lab/thiet-ke-he-thong.md) — Hồ sơ thiết kế 6 tài khoản AWS, sơ đồ Mermaid, mạng 3 tầng, IAM JIT, OIDC, rotation & 12 phiếu triển khai.
+- [SEC-08 — Điều tra thay đổi ngoài lịch](./projects/aws-security-lab/sec-08-dieu-tra-thay-doi-ngoai-lich.md) — Bài lab local phân tích 3.000 dòng `events.jsonl` bằng PowerShell, kiểm chứng SHA-256 & đáp án đối chiếu.
 
 ---
 
