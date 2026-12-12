@@ -28,10 +28,17 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 
 ## 2. Dự án Cụ thể (`projects/`)
 
-### AWS Security Lab (`projects/aws-security-lab/`) — 3 bài
-- [AWS Security Lab — Tổng quan & Đánh giá Tình hình](./projects/aws-security-lab/tong-quan-va-danh-gia.md) — Tình hình thực tế bộ lab (0/12 NOT RUN), bảng theo dõi 12 phiếu `SEC-01..12` & lộ trình Đợt A/B/C.
-- [Bảo mật AWS cho SaaS quản lý kho (`Design.md`)](./projects/aws-security-lab/thiet-ke-he-thong.md) — Hồ sơ thiết kế 6 tài khoản AWS, sơ đồ Mermaid, mạng 3 tầng, IAM JIT, OIDC, rotation & 12 phiếu triển khai.
-- [SEC-08 — Điều tra thay đổi ngoài lịch](./projects/aws-security-lab/sec-08-dieu-tra-thay-doi-ngoai-lich.md) — Bài lab local phân tích 3.000 dòng `events.jsonl` bằng PowerShell, kiểm chứng SHA-256 & đáp án đối chiếu.
+### AWS Security Lab (`projects/aws-security-lab/`) — 10 tài liệu · [Mở mục lục nhánh `_index.md`](./projects/aws-security-lab/_index.md)
+- [00 — Project Overview & Executive Summary](./projects/aws-security-lab/00-project-overview.md) — Document Control, Executive Summary, Objectives, Scope & bản đồ đọc theo vai trò.
+- [01 — Requirements & RACI Matrix](./projects/aws-security-lab/01-requirements.md) — Yêu cầu chức năng/phi chức năng, ma trận trách nhiệm và ràng buộc.
+- [02A — High-Level Design (6 Sơ đồ chuẩn)](./projects/aws-security-lab/02-architecture/high-level-design.md) — AWS Org, Network 3-Tier, IAM JIT Sequence, CI/CD OIDC Sequence, Logging & IR Workflow.
+- [02B — Low-Level Design](./projects/aws-security-lab/02-architecture/low-level-design.md) — Hợp đồng mạng, Multi-Tenant, ma trận 50 nhân sự, đồng hồ JIT, OIDC & RDS Rotation.
+- [03 — Architecture Decisions (`ADR-001` & `ADR-002`)](./projects/aws-security-lab/03-decisions/ADR-001-multi-account.md) — Đánh đổi kiến trúc 6 tài khoản và quản lý định danh JIT/OIDC.
+- [04 — Implementation Plan & 12 Tickets](./projects/aws-security-lab/04-implementation/implementation-plan.md) — Lộ trình 3 đợt (A/B/C), đồ thị phụ thuộc, 5 cổng duyệt & danh mục `SEC-01..12`.
+- [05 — Testing & Acceptance Criteria](./projects/aws-security-lab/05-testing/test-strategy.md) — Chiến lược kiểm thử, quy tắc chấm trạng thái và chuẩn gói bằng chứng.
+- [06 — Operations, Rollback & DR Runbook](./projects/aws-security-lab/06-operations/runbook.md) — Rollback Playbook, quy trình sự cố, DR PostgreSQL và tiêu chí Go/No-Go.
+- [07 — Risk Register, Cost Governance & Open Questions](./projects/aws-security-lab/07-risk-and-cost/risk-and-cost.md) — Sổ rủi ro `R1`–`R4`, quy tắc trần ngân sách `B` và tài liệu tham khảo.
+- [08 — Evidence Report: SEC-08](./projects/aws-security-lab/08-evidence/SEC-08-report.md) — Biên bản kiểm chứng điều tra thay đổi ngoài lịch (PASS local).
 
 ---
 
