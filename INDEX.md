@@ -40,6 +40,12 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 - [07 — Risk Register, Cost Governance & Open Questions](./projects/aws-security-lab/07-risk-and-cost/risk-and-cost.md) — Sổ rủi ro `R1`–`R4`, quy tắc trần ngân sách `B` và tài liệu tham khảo.
 - [08 — Evidence Report: SEC-08](./projects/aws-security-lab/08-evidence/SEC-08-report.md) — Biên bản kiểm chứng điều tra thay đổi ngoài lịch (PASS local).
 
+### Behavioral Profiles (projects/behavioral-profiles/) — Khung & Biểu mẫu · [Mở mục lục nhánh _index.md](./projects/behavioral-profiles/_index.md)
+- [Mục lục & Quy ước Dự án (_index.md)](./projects/behavioral-profiles/_index.md) — Quy ước phân biệt Dữ kiện/Suy luận/Giả thuyết, mức bằng chứng 🟢/🟡/⚪ và ranh giới riêng tư local-only.
+- [Khung Phân tích Hành vi (5 Tầng – 45 Khía cạnh)](./projects/behavioral-profiles/framework.md) — Đầy đủ 45 khía cạnh kèm hướng dẫn đánh giá từng mục, Top 10 biến, ID 21, cơ chế diễn giải & giới hạn dự đoán.
+- [Biểu mẫu Hồ sơ 45 Khía cạnh (profile-template.md)](./projects/behavioral-profiles/_template/profile-template.md) — Khung chuẩn khởi tạo hồ sơ đối tượng mới (giữ local trong subject-*/, loại trừ qua .gitignore).
+- [Biểu mẫu Ghi nhận Quan sát (observation-template.md)](./projects/behavioral-profiles/_template/observation-template.md) — Khung ghi từng sự kiện thực tế tách riêng dự đoán trước, dữ kiện và suy luận.
+
 ---
 
 ## 3. Ghi chú Nhanh (`notes/`)

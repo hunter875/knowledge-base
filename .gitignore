@@ -30,3 +30,8 @@ scripts/.hotkey.pid
 projects/japanese-learning-player/node_modules/
 .obsidian/plugins/japanese-learning-player/data.json
 .obsidian/plugins/japanese-learning-player/data.backup.json
+
+# Behavioral Profiles: giữ hồ sơ đối tượng thực tế & hội thoại gốc chỉ ở máy local (KHÔNG đẩy lên GitHub)
+projects/behavioral-profiles/subject-*/
+projects/behavioral-profiles/raw-conversations/
+projects/behavioral-profiles/**/raw-*.md
