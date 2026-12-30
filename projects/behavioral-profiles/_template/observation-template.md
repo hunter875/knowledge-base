@@ -11,6 +11,7 @@ related_ids: []
 
 > [!NOTE]
 > Tách rõ **3 phần**: (1) Dự đoán trước (nếu có — không sửa sau khi biết kết quả), (2) **[Dữ kiện]** thuần túy về những gì đã xảy ra, và (3) **[Suy luận] / [Giả thuyết]** kèm cách giải thích thay thế.
+> Nếu chỉ cần ghi nhanh trong 1–2 phút sau một tương tác ngắn, dùng mẫu tối giản tại [quick-log-template.md](./quick-log-template.md).
 
 ---
 

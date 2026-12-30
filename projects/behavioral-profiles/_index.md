@@ -2,7 +2,7 @@
 title: "Behavioral Profiles — Mục lục & Quy ước Dự án"
 category: "projects/behavioral-profiles"
 tags: [behavioral-profiles, psychology, behavioral-modeling, index]
-updated: 2026-12-28
+updated: 2026-12-30
 summary: "Khung nghiên cứu và ghi chép hồ sơ hành vi theo mô hình 5 tầng – 45 khía cạnh, ưu tiên đọc hiểu trên Obsidian và tách biệt dữ liệu cá nhân local-only."
 ---
 
@@ -22,9 +22,11 @@ summary: "Khung nghiên cứu và ghi chép hồ sơ hành vi theo mô hình 5 t
 
 | Tài liệu | Vai trò |
 | :--- | :--- |
-| [framework.md](./framework.md) | Khung lý thuyết đầy đủ: 5 tầng – 15 nhóm – 45 khía cạnh kèm **hướng dẫn đánh giá từng mục**, Top 10 biến ưu tiên, phân tích sâu ID 21, luồng diễn giải hành vi, nguyên tắc dự đoán trước và giới hạn dự đoán. |
+| [framework.md](./framework.md) | Khung lý thuyết đầy đủ: 5 tầng – 15 nhóm – 45 khía cạnh kèm hướng dẫn đánh giá, các khung bổ trợ (Big Five, 5P, ABC, CAPS, COM-B), 5 vòng kiểm chứng cách hiểu, Top 10 biến, ID 21, khung chấm dự đoán Brier Score và 12 nguồn học thuật. |
+| [conversation-prompts.md](./conversation-prompts.md) | 10 kịch bản trò chuyện tự nhiên theo 10 biến ưu tiên (`ID 21, 30, 09, 19, 41, 44, 12, 26, 07, 22`) và bảng chọn nhánh câu hỏi khi nghe chuyện. |
 | [_template/profile-template.md](./_template/profile-template.md) | Biểu mẫu chuẩn để tạo hồ sơ mới (`subject-XX/profile.md`) với đầy đủ 45 khía cạnh, vùng tách dữ kiện/suy luận/giả thuyết, điểm mù và dự đoán chờ kiểm chứng. |
-| [_template/observation-template.md](./_template/observation-template.md) | Biểu mẫu ghi nhận từng sự kiện hoặc quan sát thực tế (`subject-XX/observations/YYYY-MM-DD-XX.md`). |
+| [_template/observation-template.md](./_template/observation-template.md) | Biểu mẫu đầy đủ ghi nhận từng sự kiện hoặc quan sát thực tế (`subject-XX/observations/YYYY-MM-DD-XX.md`). |
+| [_template/quick-log-template.md](./_template/quick-log-template.md) | Mẫu ghi nhanh 5 dòng sau tương tác ngắn + quy trình 5 bước bảo trì hồ sơ không cần phần mềm riêng. |
 
 ---
 
@@ -33,10 +35,12 @@ summary: "Khung nghiên cứu và ghi chép hồ sơ hành vi theo mô hình 5 t
 ```text
 projects/behavioral-profiles/
 ├── _index.md                        # [Git] Trang mục lục & quy ước này
-├── framework.md                     # [Git] Khung lý thuyết 45 khía cạnh & hướng dẫn đánh giá
+├── framework.md                     # [Git] Khung lý thuyết 45 khía cạnh, kiểm chứng & Brier Score
+├── conversation-prompts.md          # [Git] 10 kịch bản trò chuyện tự nhiên theo ID
 ├── _template/                       # [Git] Biểu mẫu chuẩn cho hồ sơ & quan sát
 │   ├── profile-template.md
-│   └── observation-template.md
+│   ├── observation-template.md
+│   └── quick-log-template.md
 └── subject-XX/                      # [LOCAL ONLY — nằm trong .gitignore]
     ├── profile.md                   # Ảnh chụp nhận định mới nhất (45 khía cạnh)
     ├── timeline.md                  # Lịch sử sự kiện & lịch sử chỉnh sửa nhận định
@@ -87,5 +91,8 @@ projects/behavioral-profiles/
 ---
 
 ## Liên quan
-- [Khung lý thuyết 45 khía cạnh & Hướng dẫn đánh giá](./framework.md)
+- [Khung lý thuyết 45 khía cạnh & Kiểm chứng](./framework.md)
+- [10 Kịch bản Trò chuyện Tự nhiên theo ID](./conversation-prompts.md)
+- [Kỹ thuật Giao tiếp & Ứng biến](../../topics/communication/ky-thuat-giao-tiep-va-ung-bien.md)
+- [Chương trình Thực hành Giao tiếp 20 Buổi](../../topics/communication/chuong-trinh-thuc-hanh-20-buoi.md)
 - [Bản đồ Tổng Kho Tri thức](../../INDEX.md)

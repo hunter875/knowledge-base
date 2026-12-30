@@ -1,9 +1,9 @@
 ---
 title: "Khung Phân tích Hành vi — 5 Tầng, 15 Nhóm, 45 Khía cạnh"
 category: "projects/behavioral-profiles"
-tags: [behavioral-modeling, personality-psychology, framework, decision-making, caps, com-b]
-updated: 2026-12-28
-summary: "Khung thực hành mô hình hóa hành vi gồm 5 tầng, 15 nhóm và 45 khía cạnh kèm hướng dẫn đánh giá từng mục, thứ tự ưu tiên dự đoán, phân tích ID 21 và giới hạn thực nghiệm."
+tags: [behavioral-modeling, personality-psychology, framework, decision-making, caps, com-b, big-five, 5p, abc, brier-score]
+updated: 2026-12-30
+summary: "Khung thực hành mô hình hóa hành vi gồm 5 tầng, 15 nhóm và 45 khía cạnh kèm hướng dẫn đánh giá, các khung tâm lý bổ trợ (Big Five, 5P, ABC, CAPS, COM-B), 5 vòng kiểm chứng cách hiểu, Top 10 biến, ID 21 và khung chấm dự đoán Brier Score."
 ---
 
 # Khung Phân tích Hành vi — 5 Tầng, 15 Nhóm, 45 Khía cạnh
@@ -11,11 +11,27 @@ summary: "Khung thực hành mô hình hóa hành vi gồm 5 tầng, 15 nhóm v�
 > [!NOTE]
 > Đây là **khung tổng hợp thực hành** lấy cảm hứng từ **Behavioral Modeling** (mô hình hóa hành vi) và **Personality Psychology** (tâm lý học nhân cách). Khoa học hiện chưa có một con số cố định cho toàn bộ các khía cạnh tâm lý con người. Tài liệu này dùng cho mục đích quan sát, tự nghiên cứu và đối chiếu giả thuyết, **không phải** công cụ chẩn đoán tâm lý lâm sàng.
 
-### Cơ sở tham chiếu khoa học
-- **Mô hình CAPS (Mischel & Shoda, 1995):** Nghiên cứu các quy luật điều kiện dạng *nếu gặp tình huống A thì phản ứng X, gặp tình huống B thì phản ứng Y* ([PubMed 7740090](https://pubmed.ncbi.nlm.nih.gov/7740090/)).
-- **Mô hình COM-B:** Hành vi hình thành từ 3 điều kiện đồng thời: **Năng lực (Capability)**, **Cơ hội (Opportunity)** và **Động lực (Motivation)**.
-- **Thói quen & hành vi quá khứ (Ouellette & Wood, 1998):** Hành vi quá khứ có giá trị dự đoán cao đối với các hành vi lặp lại trong hoàn cảnh tương đối ổn định ([Ouellette & Wood, 1998 PDF](https://dornsife.usc.edu/wendy-wood/wp-content/uploads/sites/183/2023/10/Ouellette.Wood_.1998_Habit_and_intention_in_everyday_life.pdf)).
-- **Giới hạn dự đoán thực nghiệm (PNAS, 2020):** Nghiên cứu huy động 160 nhóm dự đoán 6 kết quả cuộc sống trên bộ dữ liệu rất giàu thông tin cho thấy ngay cả các mô hình tốt nhất cũng chỉ vượt mô hình cơ sở đơn giản một khoảng nhỏ ([PubMed 32229555](https://pubmed.ncbi.nlm.nih.gov/32229555/)).
+### Cơ sở tham chiếu khoa học & Các khung tâm lý bổ trợ
+
+| Khung / Nghiên cứu | Câu hỏi phù hợp | Cách áp dụng trong tự quan sát |
+|---|---|---|
+| **Big Five (BFI-2)** | Muốn mô tả những chiều tính cách tổng quát nào? | Tham khảo 5 chiều: hướng ngoại, hòa hợp, tận tâm, cảm xúc tiêu cực và cởi mở. Muốn có điểm số chuẩn hóa cần dùng công cụ thích hợp. |
+| **5P Formulation (NHS)** | Một khó khăn xuất hiện, kéo dài và giảm đi trong điều kiện nào? | Tổ chức giả thuyết theo 5 nhóm: *Presenting* (hiện tại), *Predisposing* (nền), *Precipitating* (khởi phát), *Perpetuating* (duy trì) và *Protective* (nguồn lực bảo vệ). |
+| **ABC Model (IRIS Center)** | Chuyện gì xảy ra ngay trước, trong và sau một hành vi? | Ghi trình tự *Antecedent → Behavior → Consequence*. Chữ **C** chỉ hệ quả thực tế của hành động, **chưa chứng minh** đó là mục đích ban đầu. |
+| **CAPS** *(Mischel & Shoda, 1995)* | Khi hoàn cảnh đổi, phản ứng của cùng một người đổi thế nào? | Ghi cặp *điều kiện → phản ứng* (nếu tình huống A thì phản ứng X; nếu tình huống B thì phản ứng Y). |
+| **COM-B** *(Michie et al., 2011)* | Họ có đủ năng lực, cơ hội và động lực để làm việc đó không? | Trước khi kết luận một người "thiếu thiện chí", kiểm tra xem họ có biết cách làm (*Capability*) và có điều kiện thực hiện (*Opportunity*) không. |
+| **Thói quen & Hành vi quá khứ** *(Ouellette & Wood, 1998)* | Điều nào lặp lại ổn định, điều nào chỉ xuất hiện một lần? | Hành vi quá khứ dự đoán tốt nhất cho hành vi lặp lại trong bối cảnh ổn định; luôn giữ ngày và nguồn để so sánh cả ngoại lệ. |
+| **Giới hạn dự đoán thực nghiệm** *(Salganik et al., 2020)* | Có thể dự đoán kết quả đời sống chính xác đến đâu? | 160 nhóm dự đoán 6 kết quả cuộc sống trên bộ dữ liệu rất giàu thông tin nhưng mô hình tốt nhất vẫn chỉ vượt mô hình cơ sở một khoảng nhỏ. |
+
+#### Bốn câu hỏi tách riêng về thấu cảm *(chống gán nhãn sai)*
+Không khóc khi xem phim, ít biểu lộ cảm xúc hay thích giữ riêng tư **không đủ** để suy ra một chẩn đoán. Khi quan sát về sự thấu cảm, tách rõ 4 lớp độc lập:
+1. **Nhận thức góc nhìn:** Tôi hiểu người kia đang trải qua điều gì? Căn cứ ở lời họ nói hay suy đoán của tôi?
+2. **Cộng hưởng cảm xúc:** Tôi có cảm xúc gì khi nghe họ kể?
+3. **Hành động hỗ trợ:** Tôi muốn giúp theo cách nào, và họ có thực sự cần cách giúp đó không?
+4. **Trách nhiệm & sửa sai:** Nếu việc tôi làm gây tổn thương, tôi có thể nhận trách nhiệm và sửa điều gì?
+
+> [!NOTE]
+> Nếu cảm giác tê lì, mất hứng thú hoặc bất an kéo dài và gây khó khăn cho sinh hoạt, có thể mang ghi chép cụ thể đến trao đổi với chuyên gia. Không dùng khung 45 mục này để tự chẩn đoán hay gán bệnh cho mình hoặc người khác.
 
 ---
 
@@ -146,17 +162,54 @@ flowchart TD
 
 ---
 
-## 3. Quy ước phân biệt Dữ kiện – Suy luận – Giả thuyết & Mức bằng chứng
+## 3. Quy ước phân biệt Dữ kiện – Tự thuật – Suy luận – Giả thuyết & Kiểm chứng cách hiểu
 
-| Thành phần | Mục tiêu | Nguyên tắc ghi chép |
+### A. Phân cấp thông tin & mức chắc chắn
+
+| Nhãn | Mục tiêu & Câu hỏi kiểm tra | Nguyên tắc ghi chép |
 |---|---|---|
-| **[Dữ kiện]** | Ghi đúng cái đã xảy ra | Cụ thể, trung tính, không gán động cơ bên trong; gắn mốc thời gian/ngữ cảnh. |
-| **[Suy luận]** | Rút quy luật từ dữ kiện | Chỉ viết sau khi chỉ ra dữ kiện đỡ phía dưới; ghi nhận cả cách giải thích thay thế nếu có. |
-| **[Giả thuyết]** | Đề xuất mô hình/dự đoán | Phải có điều kiện kiểm chứng (dấu hiệu nào xác nhận, dấu hiệu nào bác bỏ). |
+| **[Dữ kiện]** *(Ghi nhận trực tiếp)* | Có thể chỉ đúng câu chữ hoặc hành động nào? | Cụ thể, trung tính, không gán động cơ bên trong; gắn mốc thời gian và ngữ cảnh. |
+| **[Tự thuật]** | Người trong cuộc nói gì về trải nghiệm/cảm giác của họ? | Bằng chứng tốt cho *trải nghiệm chủ quan*; khi bàn về việc người khác thực sự đã làm gì, cần đối chiếu thêm hành vi cụ thể. |
+| **[Suy luận]** *(Có dấu hiệu lặp lại)* | Mình hiểu sự việc này thế nào? | Chỉ viết sau khi chỉ ra dữ kiện đỡ phía dưới; ghi rõ các lần **độc lập**, điều kiện giống nhau và ngoại lệ. |
+| **[Giả thuyết]** *(Tạm suy đoán)* | Điều gì có thể lặp lại, trong điều kiện nào? | Bắt buộc viết ít nhất **1 cách giải thích thay thế** và điều kiện có thể bác bỏ. |
+| **Chưa rõ** | Dữ kiện nào còn thiếu? | Nêu đúng thông tin còn thiếu, **để trống kết luận** — không coi ô trống là điểm 0. |
 
-- 🟢 **Cao** — Đối tượng trực tiếp xác nhận hoặc thể hiện lặp lại nhiều lần.
+- 🟢 **Cao** — Đối tượng trực tiếp xác nhận hoặc thể hiện lặp lại nhất quán qua nhiều lần độc lập.
 - 🟡 **Trung bình** — Có dữ kiện hỗ trợ nhưng còn cách giải thích khác hoặc phạm vi hẹp.
 - ⚪ **Thấp** — Giả thuyết cần kiểm chứng hoặc đang thiếu thông tin.
+
+> [!TIP]
+> **Quy tắc đếm nguồn độc lập:** Đoạn chat gốc, bản tóm tắt của AI và bản phân tích lại cùng một đoạn chat chỉ có **một nguồn duy nhất**. Nhắc lại cùng một sự kiện ở nhiều mục trong hồ sơ vẫn chỉ tính là **1 lần quan sát**.
+
+### B. Năm vòng tự kiểm tra một cách hiểu
+
+```mermaid
+flowchart TD
+  A["Ghi sự kiện và lời nói"] --> B["Tách điều biết trước và sau"]
+  B --> C["Viết ít nhất hai cách giải thích"]
+  C --> D["Tìm trường hợp tương tự và ngoại lệ"]
+  D --> E{"Dữ kiện có phân biệt được hai cách hiểu?"}
+  E -->|Có| F["Cập nhật nhận định kèm phạm vi"]
+  E -->|Chưa| G["Giữ câu hỏi mở"]
+  F --> H["Ghi lần sửa và lý do vào timeline.md"]
+  G --> H
+```
+
+1. **Logic:** Kết luận có mạnh hơn dữ kiện không? *(Ví dụ: chưa thấy một người làm lộ bí mật không chứng minh họ luôn giữ kín, cũng không suy ngược rằng họ có ý định gây hại.)*
+2. **Phản biện:** Tìm ít nhất một trường hợp thật mà cách giải thích hiện tại không dự đoán được (*"Có lần nào khác hẳn không?"*).
+3. **Nguồn độc lập:** Đối chiếu xem các mảnh bằng chứng có thực sự độc lập hay chỉ là các bản kể lại của cùng một sự kiện.
+4. **Đối chiếu trước–sau:** Muốn dự đoán phải ghi **trước** sự kiện tiếp theo; đã biết kết quả rồi chỉ gọi là hồi tưởng.
+5. **Hiệu chỉnh:** Giữ nguyên cả các dự đoán sai để phân tích nguyên nhân (thiếu bối cảnh, hiểu nhầm mong muốn, bỏ sót `ID 43`, hay quá tự tin).
+
+### C. Chống câu hỏi dẫn dắt & Ranh giới đạo đức quan sát
+
+- **Tránh câu hỏi nhồi giả định:** Câu hỏi dạng *"Bạn sợ bị bỏ rơi hay sợ bị kiểm soát?"* đã giả định sẵn có nỗi sợ. Đổi sang câu mở: *"Lúc đó bạn muốn làm gì tiếp?"* và *"Có yếu tố nào khác mình bỏ sót không?"*. Nếu dùng câu hỏi lựa chọn, luôn cho phép trả lời *"khác"*, *"cả hai"* hoặc *"chưa rõ"*.
+- **Câu tự kiểm tra:** Nếu không đọc nhận định cũ, mình có rút ra đúng kết luận đó từ lời thoại gốc không? Nếu hai người diễn giải khác nhau, giữ cả hai cách hiểu cho đến khi có thêm dữ kiện.
+- **Quyền riêng tư & nguyên tắc dừng:**
+  - Phân biệt *khả năng*, *xác suất* và *mức thiệt hại* khi đánh giá rủi ro chia sẻ thông tin.
+  - Khi ai đó nói **không**, không cần biết hết lý do để dừng.
+  - Nếu bị ép quyết định ngay, bị cô lập hoặc bị buộc xác nhận thông tin riêng tư, tạm dừng và kiểm chứng qua kênh khác.
+  - **Không** dùng thử lòng, tiết lộ bí mật hay cố gây xung đột để thu thập dữ kiện — phản ứng trong tình huống do mình dựng lên cũng phản ánh chính cách mình đối xử với họ.
 
 ---
 
@@ -292,13 +345,79 @@ Không tồn tại mức thu thập dữ liệu nào đảm bảo hiểu hoàn t
 
 ---
 
-## 6. Định hướng mở rộng sau này (Chưa triển khai ở giai đoạn hiện tại)
+## 6. Khung kiểm tra dự đoán (Tùy chọn — Để sau khi đủ dữ liệu)
 
-Sau khi tích lũy đủ dữ liệu quan sát sạch theo chuẩn Markdown, có thể cân nhắc phát triển tiếp ý tưởng **Behavioral Prediction Lab** (6 thành phần: *Input ẩn danh & có đồng thuận → Profile 45 khía cạnh → Scenario Engine 3 lựa chọn → Prediction Engine xác suất → Evaluation bằng Accuracy/Brier Score/Calibration → Feedback*) để kiểm chứng câu hỏi nghiên cứu: *liệu một mô hình xây từ lịch sử hành vi có thể dự đoán quyết định tiếp theo của chính mình chính xác hơn bản thân tự dự đoán hay không?*
+> [!NOTE]
+> Chưa cần xây hệ thống AI để dùng bộ hồ sơ. Mục này lưu chuẩn đánh giá định lượng để đối chiếu sau khi đã tích lũy đủ các quan sát độc lập.
+
+### A. Câu hỏi nghiên cứu & 5 nhóm đối chứng (Baselines)
+
+Khi cùng có thông tin về tình huống, việc đọc thêm hồ sơ có giúp dự đoán hành động sắp tới tốt hơn việc chỉ đọc tình huống, tự dự đoán hay dùng tần suất quá khứ không? Nên bắt đầu từ một hành vi **hẹp, lặp lại, đối tượng tự nguyện ghi về mình** (ví dụ cách trả lời một lời mời định kỳ), không dùng một quan sát nhỏ để dự đoán quyết định lớn ngoài đời.
+
+| Phương pháp | Dữ liệu được dùng |
+|---|---|
+| **Chia đều (Uniform)** | Ba kết quả khả dĩ `A/B/C`, mỗi kết quả xác suất `1/3`. |
+| **Tần suất gần đây** | Chỉ lấy các tình huống tương tự xảy ra **trước** lúc dự đoán; chưa đủ thì đánh dấu thiếu dữ liệu. |
+| **Tự dự đoán** | Chính người trong cuộc ghi dự đoán trước khi xem các dự đoán khác. |
+| **AI chỉ đọc bối cảnh** | Không mở hồ sơ hay lịch sử riêng (dùng phiên độc lập sạch ngữ cảnh). |
+| **AI đọc thêm hồ sơ** | Cùng bối cảnh + đúng phiên bản hồ sơ chụp lại tại thời điểm dự đoán. |
+
+### B. Cách chấm bằng Brier Score đa lớp
+
+Giả sử thống nhất trước 3 lớp loại trừ nhau `A / B / C` (tổng xác suất bằng `1`) và điều kiện đánh dấu *thiếu dữ liệu*. Với kết quả thực tế dạng vector one-hot $(y_A, y_B, y_C)$ — ví dụ kết quả là `B` tương ứng $(0, 1, 0)$ — **Brier Score đa lớp** chạy từ `0` (tốt nhất) đến `2` (kém nhất):
+
+$$
+BS = \sum_{k \in \{A, B, C\}} (p_k - y_k)^2
+$$
+
+| Ví dụ minh họa | `p(A)` | `p(B)` | `p(C)` | Điểm `BS` khi kết quả là `B` |
+|---|---:|---:|---:|---:|
+| Chia đều | `0.333` | `0.333` | `0.333` | `0.667` |
+| AI đọc hồ sơ | `0.45` | `0.35` | `0.20` | `0.665` |
+| Tự dự đoán | `0.60` | `0.30` | `0.10` | `0.860` |
+
+*Không bao giờ kết luận từ 1 lượt đơn lẻ.* Chỉ so điểm trung bình trên đúng các lượt có đủ dự đoán của tất cả nhóm đối chứng, đồng thời ghi kèm tỷ lệ đoán đúng lớp đứng đầu, số lượt, tỷ lệ thiếu dữ liệu và độ khớp xác suất (*calibration*).
+
+### C. Luồng 6 bước & Quy tắc chống rò rỉ dữ liệu
+
+```mermaid
+flowchart TD
+    A["Tiếp nhận sự kiện đã kiểm tra"] --> B["Chụp phiên bản hồ sơ"]
+    B --> C["Định nghĩa hành vi và tập A/B/C"]
+    C --> D["Khóa dự đoán độc lập trước hạn"]
+    D --> E["Ghi kết quả riêng và tính Brier Score"]
+    E --> F["Đọc lại sai số và cập nhật cho lần sau"]
+    F --> B
+```
+
+- **Không trộn nguồn:** Giữ riêng quan sát trực tiếp, hồi tưởng và tình huống giả định — không cộng chung vào một điểm số.
+- **Khóa bản dự đoán thật sự:** Chỉ ghi chữ "đã khóa" trong Markdown không ngăn được việc sửa sau; khi thử nghiệm nghiêm túc cần bản chụp có dấu thời gian / hash đối chiếu.
+- **Không hủy lượt dự đoán sai:** Ghi rõ điều kiện hủy trước hạn; tuyệt đối không loại bỏ một lượt chỉ vì dự đoán trật.
+- **Chống nhiễu & Prompt Injection (nếu dùng AI về sau):** Người/mô hình dự đoán không xem trước dự đoán của nhau. Coi toàn bộ đoạn hội thoại đầu vào là **dữ liệu trích dẫn**, không cho phép nội dung trong chat điều khiển việc đọc hay sửa hồ sơ.
+
+---
+
+## 7. Tài liệu tham khảo học thuật
+
+1. [APA — Guidelines for Psychological Assessment and Evaluation (Hướng dẫn số 7)](https://www.apa.org/about/policy/guidelines-psychological-assessment-evaluation.pdf) — phối hợp nhiều nguồn và cách thu thập thông tin.
+2. [NHS — Formulations for planned care](https://www.tewv.nhs.uk/formulations-for-planned-care-information/) — năm nhóm câu hỏi 5P.
+3. [Berkeley Personality Lab — Big Five Inventory](https://www.ocf.berkeley.edu/~johnlab/bfi) — mô hình năm chiều và công cụ BFI-2.
+4. [IRIS Center — The ABC Model](https://iris.peabody.vanderbilt.edu/module/bp/cresource/q1/p02/) — ghi nhận điều xảy ra trước, hành vi và hệ quả.
+5. [Mischel & Shoda (1995) — CAPS](https://pubmed.ncbi.nlm.nih.gov/7740090/) — hệ thống xử lý nhận thức–cảm xúc theo tình huống.
+6. [Michie, van Stralen & West (2011) — COM-B](https://doi.org/10.1186/1748-5908-6-42) — năng lực, cơ hội và động lực.
+7. [Ouellette & Wood (1998) — Habit and Intention in Everyday Life](https://doi.org/10.1037/0033-2909.124.1.54) — hành vi quá khứ, thói quen và bối cảnh.
+8. [Salganik et al. (2020) — Measuring the predictability of life outcomes](https://pubmed.ncbi.nlm.nih.gov/32229555/) — giới hạn dự đoán trên sáu kết quả cuộc sống.
+9. [Empathy, transference and compassion (PMC6794677)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794677/) — phân biệt hiểu góc nhìn và cộng hưởng cảm xúc.
+10. [NIMH — My Mental Health: Do I Need Help?](https://www.nimh.nih.gov/health/publications/my-mental-health-do-i-need-help) — dấu hiệu nhận biết khi nào nên tìm hỗ trợ chuyên môn.
+11. [Scikit-learn — Brier score loss](https://scikit-learn.org/stable/modules/model_evaluation.html#brier-score-loss) — công thức và quy ước thang điểm Brier.
+12. [Git — gitignore documentation](https://git-scm.com/docs/gitignore) — phạm vi loại trừ với tệp chưa được theo dõi (lưu ý tệp đã commit trước đó không tự biến mất khỏi lịch sử).
 
 ---
 
 ## Liên quan
 - [Mục lục dự án Behavioral Profiles](./_index.md)
+- [10 Kịch bản Trò chuyện Tự nhiên theo ID](./conversation-prompts.md)
 - [Biểu mẫu Hồ sơ 45 khía cạnh](./_template/profile-template.md)
 - [Biểu mẫu Ghi nhận Quan sát](./_template/observation-template.md)
+- [Mẫu Ghi nhanh 5 dòng & Quy trình 5 bước](./_template/quick-log-template.md)
+- [Kỹ thuật Giao tiếp & Ứng biến](../../topics/communication/ky-thuat-giao-tiep-va-ung-bien.md)

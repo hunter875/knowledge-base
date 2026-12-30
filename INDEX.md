@@ -6,6 +6,10 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 
 ## 1. Lĩnh vực Kiến thức Chung (`topics/`)
 
+### Giao tiếp & Ứng biến (`topics/communication/`) — 2 bài
+- [Kỹ thuật Giao tiếp, Ứng biến và Đặt ranh giới Tự nhiên](./topics/communication/ky-thuat-giao-tiep-va-ung-bien.md) — Công thức Đáp–Góp–Mở–Dừng, mẫu câu giữ riêng tư, 7 hướng khi bí chủ đề, 7 kỹ thuật tạo tiếng cười, 5 chiều độ thân & lộ trình 5 bậc.
+- [Chương trình Thực hành Giao tiếp 20 Buổi & Thang Tự chấm](./topics/communication/chuong-trinh-thuc-hanh-20-buoi.md) — 20 buổi luyện 30 phút/buổi, thang tự chấm 8 kỹ năng (0/5/10) và mẫu tự đánh giá sau buổi.
+
 ### Tiếng Anh Giao Tiếp (`topics/english-speaking/`) — 9 bài · [Mở mục lục nhánh `_index.md`](./topics/english-speaking/_index.md)
 - [Tổng quan Phương pháp Học Nói Tiếng Anh & Lộ trình](./topics/english-speaking/tong-quan-phuong-phap-va-lo-trinh.md) — 12 phương pháp học nói, Chunking + Sentence Patterns, lịch 30 phút/ngày.
 - [Giai đoạn 1 – Xây dựng Phản xạ Tạo câu](./topics/english-speaking/giai-doan-01-phan-xa-tao-cau.md) — 15 patterns, 40 chunks nền tảng & 8 lỗi ngữ pháp cơ bản.
@@ -40,12 +44,13 @@ Trang mục lục trung tâm dùng để tra cứu nhanh trên điện thoại (
 - [07 — Risk Register, Cost Governance & Open Questions](./projects/aws-security-lab/07-risk-and-cost/risk-and-cost.md) — Sổ rủi ro `R1`–`R4`, quy tắc trần ngân sách `B` và tài liệu tham khảo.
 - [08 — Evidence Report: SEC-08](./projects/aws-security-lab/08-evidence/SEC-08-report.md) — Biên bản kiểm chứng điều tra thay đổi ngoài lịch (PASS local).
 
-### Behavioral Profiles (projects/behavioral-profiles/) — Khung & Biểu mẫu · [Mở mục lục nhánh _index.md](./projects/behavioral-profiles/_index.md)
-- [Mục lục & Quy ước Dự án (_index.md)](./projects/behavioral-profiles/_index.md) — Quy ước phân biệt Dữ kiện/Suy luận/Giả thuyết, mức bằng chứng 🟢/🟡/⚪ và ranh giới riêng tư local-only.
-- [Khung Phân tích Hành vi (5 Tầng – 45 Khía cạnh)](./projects/behavioral-profiles/framework.md) — Đầy đủ 45 khía cạnh kèm hướng dẫn đánh giá từng mục, Top 10 biến, ID 21, cơ chế diễn giải & giới hạn dự đoán.
-- [Biểu mẫu Hồ sơ 45 Khía cạnh (profile-template.md)](./projects/behavioral-profiles/_template/profile-template.md) — Khung chuẩn khởi tạo hồ sơ đối tượng mới (giữ local trong subject-*/, loại trừ qua .gitignore).
-- [Biểu mẫu Ghi nhận Quan sát (observation-template.md)](./projects/behavioral-profiles/_template/observation-template.md) — Khung ghi từng sự kiện thực tế tách riêng dự đoán trước, dữ kiện và suy luận.
-
+### Behavioral Profiles (`projects/behavioral-profiles/`) — Khung, Kịch bản & Biểu mẫu · [Mở mục lục nhánh `_index.md`](./projects/behavioral-profiles/_index.md)
+- [Mục lục & Quy ước Dự án (`_index.md`)](./projects/behavioral-profiles/_index.md) — Quy ước phân biệt Dữ kiện/Tự thuật/Suy luận/Giả thuyết, mức bằng chứng 🟢/🟡/⚪ và ranh giới riêng tư local-only.
+- [Khung Phân tích Hành vi (5 Tầng – 45 Khía cạnh)](./projects/behavioral-profiles/framework.md) — 45 khía cạnh, Big Five/5P/ABC/CAPS/COM-B, 5 vòng kiểm chứng cách hiểu, Top 10 biến, ID 21, Brier Score & 12 nguồn học thuật.
+- [10 Kịch bản Trò chuyện Tự nhiên theo ID (`conversation-prompts.md`)](./projects/behavioral-profiles/conversation-prompts.md) — Câu hỏi mở tự nhiên cho 10 biến ưu tiên và bảng chọn nhánh nối chuyện.
+- [Biểu mẫu Hồ sơ 45 Khía cạnh (`profile-template.md`)](./projects/behavioral-profiles/_template/profile-template.md) — Khung chuẩn khởi tạo hồ sơ đối tượng mới (giữ local trong `subject-*/`, loại trừ qua `.gitignore`).
+- [Biểu mẫu Ghi nhận Quan sát (`observation-template.md`)](./projects/behavioral-profiles/_template/observation-template.md) — Khung đầy đủ ghi từng sự kiện thực tế tách riêng dự đoán trước, dữ kiện và suy luận.
+- [Mẫu Ghi nhanh 5 Dòng & Quy trình 5 Bước (`quick-log-template.md`)](./projects/behavioral-profiles/_template/quick-log-template.md) — Mẫu ghi nhanh 1–2 phút sau tương tác ngắn và quy trình bảo trì hồ sơ thủ công.
 ---
 
 ## 3. Ghi chú Nhanh (`notes/`)
